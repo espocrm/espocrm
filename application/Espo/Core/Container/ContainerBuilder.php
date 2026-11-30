@@ -63,8 +63,6 @@ class ContainerBuilder
     private string $configClassName = Config::class;
     /** @var class-string */
     private string $fileManagerClassName = FileManager::class;
-    /** @var class-string<Module> */
-    private string $moduleClassName = Module::class;
     private ?BindingLoader $bindingLoader = null;
     /** @var array<string, object> */
     private $services = [];
@@ -186,10 +184,18 @@ class ContainerBuilder
 
         /** @var Module $module */
         $module = $this->services['module'] ?? (
-            new $this->moduleClassName($fileManager, $dataCache, $useCache)
+            new Module(
+                fileManager: $fileManager,
+                dataCache: $dataCache,
+                useCache: $useCache && !$this->params?->noCache,
+                noCustom: $this->params->noCustomModules ?? false,
+            )
         );
 
-        $systemConfig = new Config\SystemConfig($config);
+        $systemConfig = new Config\SystemConfig(
+            config: $config,
+            forceNoCache: $this->params->noCache ?? false,
+        );
 
         $this->services['config'] = $config;
         $this->services['fileManager'] = $fileManager;

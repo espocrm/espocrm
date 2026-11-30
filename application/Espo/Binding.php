@@ -303,6 +303,11 @@ class Binding implements BindingProcessor
             'Espo\\Tools\\Pipeline\\PipelineDataProvider',
             'pipelineDataProvider'
         );
+
+        $binder->bindService(
+            'Espo\\Tools\\InstanceManager\\InstanceManager',
+            'instanceManager'
+        );
     }
 
     private function bindCore(Binder $binder): void
