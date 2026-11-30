@@ -97,3 +97,12 @@ Branches:
 If you want to improve existing translation or add a language that is not available yet, you can contribute on our [POEditor](https://poeditor.com/join/project/gLDKZtUF4i) project. See instructions [here](https://www.espocrm.com/blog/how-to-use-poeditor-to-translate-espocrm/). It may be reasonable to let us know about your intention to join the POEditor project by posting on our forum or via the contact form on our website.
 
 Changes on POEditor are usually merged to the GitHub repository before minor releases.
+
+## Week 3 – Day 1: EspoCRM Setup
+
+This repository is my fork of the official EspoCRM project.
+As part of my Cynaris Solutions Full Stack Development Internship,
+I am completing the Week 3 Day 1 task focused on forking,
+cloning, and setting up EspoCRM locally using Docker.
+
+Local development URL: http://localhost:8080
