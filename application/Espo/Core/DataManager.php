@@ -29,6 +29,7 @@
 
 namespace Espo\Core;
 
+use Espo\Core\Application\ApplicationParams;
 use Espo\Core\Binding\Attributes\Qualify;
 use Espo\Core\Exceptions\Error;
 use Espo\Core\Hook\Control;
@@ -79,6 +80,7 @@ class DataManager
         #[Qualify(DataCache::QUALIFIER_SYSTEM)]
         private DataCache $systemDataCache,
         private DataCacheProvider $dataCacheProvider,
+        private ApplicationParams $applicationParams,
     ) {}
 
     /**
@@ -89,6 +91,7 @@ class DataManager
      */
     public function rebuild(?array $entityTypeList = null): void
     {
+        $this->checkRebuild();
         $this->clearCache();
         $this->disableHooks();
         $this->checkModules();
@@ -293,6 +296,16 @@ class DataManager
                 "There is a same module in both `custom` and `internal` directories. " .
                 "Should be only in one location."
             );
+        }
+    }
+
+    /**
+     * @throws Error
+     */
+    private function checkRebuild(): void
+    {
+        if ($this->applicationParams->noCustomModules) {
+            throw new Error("Cannot rebuild when 'noCustomModules'.");
         }
     }
 }

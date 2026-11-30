@@ -39,11 +39,12 @@ class SystemConfig
 {
     public function __construct(
         private Config $config,
+        private bool $forceNoCache = false,
     ) {}
 
     public function useCache(): bool
     {
-        return (bool) $this->config->get('useCache');
+        return $this->config->get('useCache') && !$this->forceNoCache;
     }
 
     public function getVersion(): string

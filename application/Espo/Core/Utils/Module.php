@@ -55,7 +55,8 @@ class Module
     public function __construct(
         private FileManager $fileManager,
         private ?DataCache $dataCache = null,
-        private bool $useCache = false
+        private bool $useCache = false,
+        private bool $noCustom = false,
     ) {}
 
     /**
@@ -166,7 +167,7 @@ class Module
         if ($this->list === null) {
             $this->list = array_merge(
                 $this->getInternalList(),
-                $this->fileManager->getDirList($this->customPath)
+                $this->getCustomList()
             );
         }
 
@@ -218,5 +219,17 @@ class Module
         $data['order'] = $data['order'] ?? self::DEFAULT_ORDER;
 
         return $data;
+    }
+
+    /**
+     * @return string[]
+     */
+    private function getCustomList(): array
+    {
+        if ($this->noCustom) {
+            return [];
+        }
+
+        return $this->fileManager->getDirList($this->customPath);
     }
 }

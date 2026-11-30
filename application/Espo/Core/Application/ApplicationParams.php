@@ -42,10 +42,14 @@ readonly class ApplicationParams
      * @param bool $noErrorHandler Disable error handling for tests.
      * @param ?BindingProcessor $binding Additional DI binding for integration tests. Since v9.3.
      * @param ?array<string, object> $services Instances of services. Since 10.0.
+     * @param bool $noCustomModules Custom modules are not loaded. Rebuild cannot be done. Since v10.2.
+     * @param bool $noCache Disable cache. Since v10.2.
      */
     public function __construct(
         public bool $noErrorHandler = false,
         public ?BindingProcessor $binding = null,
         public ?array $services = null,
+        public bool $noCustomModules = false,
+        public bool $noCache = false,
     ) {}
 }

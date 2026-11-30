@@ -103,5 +103,8 @@
     },
     "pipelineDataProvider": {
         "className": "Espo\\Tools\\Pipeline\\PipelineDataProvider"
+    },
+    "instanceManager": {
+        "className": "Espo\\Tools\\InstanceManager\\InstanceManager"
     }
 }
