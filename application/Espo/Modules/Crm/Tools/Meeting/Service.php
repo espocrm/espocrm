@@ -230,7 +230,7 @@ class Service
         ];
 
         $linkList = array_filter($linkList, function ($item) use ($entityType) {
-            return $this->acl->checkField($item, $entityType);
+            return $this->acl->checkField($entityType, $item);
         });
 
         $linkList = array_values($linkList);
