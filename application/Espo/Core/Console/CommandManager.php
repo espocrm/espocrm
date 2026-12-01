@@ -43,8 +43,8 @@ use Espo\Core\Console\Command\Params;
  */
 class CommandManager
 {
-    private const DEFAULT_COMMAND = 'Help';
-    private const DEFAULT_COMMAND_FLAG = 'help';
+    private const string DEFAULT_COMMAND = 'Help';
+    private const string DEFAULT_COMMAND_FLAG = 'help';
 
     public function __construct(
         private InjectableFactory $injectableFactory,
@@ -86,9 +86,12 @@ class CommandManager
         $commandObj = $this->createCommand($command);
 
         if (!$commandObj instanceof Command) {
+            // @todo Remove in v11.0.
             // for backward compatibility
             assert(method_exists($commandObj, 'run'));
 
+            /** @noinspection PhpParamsInspection */
+            /** @noinspection PhpMethodParametersCountMismatchInspection */
             $commandObj->run($params->getOptions(), $params->getFlagList(), $params->getArgumentList());
 
             return 0;
