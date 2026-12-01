@@ -1,0 +1,22 @@
+# Week 5 Day 2 – EspoCRM REST API Testing
+
+## 1. GET Leads
+- Method: GET
+- Endpoint: `http://localhost/api/v1/Lead`
+- Purpose: Retrieves all Lead records.
+- Result: Success – JSON response received.
+
+## 2. GET Accounts
+- Method: GET
+- Endpoint: `http://localhost/api/v1/Account`
+- Purpose: Retrieves all Account records.
+- Result: Success – JSON response received.
+
+## 3. GET Opportunities
+- Method: GET
+- Endpoint: `http://localhost/api/v1/Opportunity`
+- Purpose: Retrieves all Opportunity records.
+- Result: Success – JSON response received.
+
+## Conclusion
+Successfully tested three EspoCRM REST API GET endpoints and retrieved CRM records in JSON format.
