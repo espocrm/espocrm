@@ -124,7 +124,7 @@ class Params
 
         foreach ($args as $i => $item) {
             if (str_starts_with($item, '--') && strpos($item, '=') > 2) {
-                [$name, $value] = explode('=', substr($item, 2));
+                [$name, $value] = explode('=', substr($item, 2), 2);
 
                 $name = Util::hyphenToCamelCase($name);
 
