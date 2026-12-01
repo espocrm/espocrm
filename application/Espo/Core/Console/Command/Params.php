@@ -121,8 +121,21 @@ class Params
         $argumentList = [];
         $options = [];
         $flagList = [];
+        $endOfOptions = false;
 
         foreach ($args as $i => $item) {
+            if ($endOfOptions) {
+                $argumentList[] = $item;
+
+                continue;
+            }
+
+            if ($item === '--' && $i > 0) {
+                $endOfOptions = true;
+
+                continue;
+            }
+
             if (str_starts_with($item, '--') && strpos($item, '=') > 2) {
                 [$name, $value] = explode('=', substr($item, 2), 2);
 
