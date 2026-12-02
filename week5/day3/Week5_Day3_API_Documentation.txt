@@ -1,0 +1,28 @@
+WEEK 5 - DAY 3
+Enterprise CRM Architecture - API Documentation
+
+Project: EspoCRM
+Environment: Localhost
+Authentication: API Key
+Method: GET
+
+API CALL 1 - LEADS
+Endpoint: GET /api/v1/Lead?maxSize=10
+Purpose: Retrieve Lead records.
+Result: Lead API tested successfully. Rahul Sharma record was retrieved using its ID.
+
+API CALL 2 - ACCOUNTS
+Endpoint: GET /api/v1/Account?maxSize=10
+Purpose: Retrieve Account records.
+Result: Successful. Account records were returned, including Tech Solutions.
+
+API CALL 3 - OPPORTUNITIES
+Endpoint: GET /api/v1/Opportunity?maxSize=10
+Purpose: Retrieve Opportunity records.
+Result: Successful. Opportunity records were returned, including project details and stage.
+
+Authentication:
+Used EspoCRM API Key authentication through the X-Api-Key HTTP header.
+
+Status:
+All three API entity requests tested.
