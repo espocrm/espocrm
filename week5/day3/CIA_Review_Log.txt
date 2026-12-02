@@ -1,0 +1,15 @@
+WEEK 5 - DAY 3
+CIA REVIEW LOG
+
+Interaction 1:
+Reviewed the EspoCRM Lead, Account, Opportunity and Activity workflow.
+Verified that records were created and saved successfully.
+
+Interaction 2:
+Reviewed EspoCRM REST API testing.
+Tested GET requests for Lead, Account and Opportunity entities.
+Verified that API responses returned CRM records successfully.
+
+Review Outcome:
+Workflow and API testing completed.
+Screenshots and API documentation prepared.
