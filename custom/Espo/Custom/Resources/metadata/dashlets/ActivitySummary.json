@@ -1,0 +1,25 @@
+{
+    "view": "activity-summary:views/dashlets/activity-summary",
+    "aclScope": "Account",
+    "options": {
+        "fields": {
+            "title": {
+                "type": "varchar",
+                "required": true
+            }
+        },
+        "layout": [
+            {
+                "rows": [
+                    [
+                        {"name": "title"},
+                        false
+                    ]
+                ]
+            }
+        ],
+        "defaults": {
+            "title": "Activities per Account — Last 30 Days"
+        }
+    }
+}
