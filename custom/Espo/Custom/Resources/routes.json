@@ -1,0 +1,7 @@
+[
+    {
+        "route": "/ActivityDashboard/summary",
+        "method": "get",
+        "actionClassName": "Espo\\Custom\\Api\\GetActivityDashboard"
+    }
+]
