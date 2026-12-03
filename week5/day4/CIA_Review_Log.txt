@@ -1,0 +1,25 @@
+WEEK 5 - DAY 4
+CODE REVIEW & VERIFICATION LOG
+
+1. Backend Architecture Review:
+   - Verified ReportService follows EspoCRM SalesByMonth conventions:
+     SelectBuilderFactory, EntityManager, QueryBuilder, withStrictAccessControl(),
+     and QueryExecutor::execute().
+   - Verified ACL enforcement on Account and per-activity entity types (Call, Meeting, Email).
+   - Verified DISTINCT subquery wrapping via fromQuery() prevents duplicate row counts
+     when team-based ACL joins are active.
+   - Verified input validation for `days` (1..365) in both GetActivityDashboard and ReportService.
+
+2. Database & SQL Verification:
+   - Verified week5/day4/activity-dashboard.sql executes cleanly against NeonDB PostgreSQL.
+   - Verified 30-day rolling filter excludes activities older than 30 days (45-day-old Call excluded).
+   - Verified ReportService output matches SQL summary totals 100% (Call: 3, Meeting: 2, Email: 4).
+
+3. Frontend & Registration Verification:
+   - Verified dashlet metadata, i18n labels, and custom routes via `php command.php rebuild`.
+   - Verified Apache serves client/custom/src/views/dashlets/activity-dashboard.js (HTTP 200)
+     and enforces auth on /api/v1/ActivityDashboard/summary (HTTP 401 unauthenticated).
+   - Added ActivityDashboard dashlet to admin user dashboardLayout.
+
+4. Unit Tests:
+   - Executed `php vendor/bin/phpunit tests/unit/Espo/Custom` -> 6 tests, 18 assertions passed.
