@@ -1,0 +1,33 @@
+{
+    "view": "custom:views/dashlets/activity-dashboard",
+    "aclScope": "Account",
+    "options": {
+        "view": "views/dashlets/options/base",
+        "fields": {
+            "title": {
+                "type": "varchar",
+                "required": true
+            },
+            "days": {
+                "type": "int",
+                "required": true,
+                "min": 1,
+                "max": 365,
+                "default": 30
+            }
+        },
+        "layout": [
+            {
+                "rows": [
+                    [
+                        {"name": "title"},
+                        {"name": "days"}
+                    ]
+                ]
+            }
+        ],
+        "defaults": {
+            "days": 30
+        }
+    }
+}
