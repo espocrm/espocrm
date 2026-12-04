@@ -1,0 +1,155 @@
+================================================================================
+WEEK 5 - DAY 5
+AI Conversation Summarizer (Groq Integration) - API Documentation
+================================================================================
+
+1. ENDPOINT
+--------------------------------------------------------------------------------
+URL:    /api/v1/AiSummarizer/summarize
+Method: POST
+
+2. AUTHENTICATION
+--------------------------------------------------------------------------------
+Required: Yes (EspoCRM authenticated user session or API Key).
+Header:   X-Api-Key: <your-espocrm-api-key>
+          (or authenticated EspoCRM web session cookie + Authorization header)
+Notes:    Unauthenticated requests are rejected with HTTP 401 Unauthorized.
+          System user requests are rejected with HTTP 403 Forbidden.
+          When entityType and entityId are provided, EspoCRM read ACL is enforced.
+
+3. REQUEST HEADERS
+--------------------------------------------------------------------------------
+Content-Type: application/json
+Accept:       application/json
+X-Api-Key:    <your-espocrm-api-key>
+
+4. REQUEST BODY & VALIDATION RULES
+--------------------------------------------------------------------------------
+Schema (JSON object):
+{
+  "conversationText": "string (required)",
+  "entityType":       "string (optional)",
+  "entityId":         "string (optional)"
+}
+
+Validation Rules:
+- Request body must be a valid JSON object.
+- conversationText:
+  - Required, must be a string.
+  - Trimmed and stripped of unsafe control characters.
+  - Cannot be empty or whitespace-only (HTTP 400 INVALID_INPUT).
+  - Maximum length: 20,000 characters (HTTP 400 INVALID_INPUT).
+- entityType (optional):
+  - Must be a valid EspoCRM entity name when provided.
+  - Required if entityId is provided.
+  - User must have scope read permission (HTTP 403 Forbidden otherwise).
+- entityId (optional):
+  - Record must exist (HTTP 404 Not Found otherwise).
+  - User must have record-level read permission (HTTP 403 Forbidden otherwise).
+
+5. EXAMPLE REQUEST (FICTIONAL CONVERSATION DATA)
+--------------------------------------------------------------------------------
+POST /api/v1/AiSummarizer/summarize HTTP/1.1
+Host: localhost
+Content-Type: application/json
+X-Api-Key: example_espocrm_api_key_placeholder
+
+{
+  "entityType": "Case",
+  "entityId": "67890abc12345def",
+  "conversationText": "Agent (Priya): Hi Vikram, thanks for joining the onboarding call for Northstar Logistics.\nCustomer (Vikram): Thanks Priya. We need SSO via Okta enabled before our March 15 go-live, and our warehouse team is frustrated that manual CSV imports take 40 minutes every morning.\nAgent (Priya): Understood. We agreed to prioritize the Okta SAML configuration in staging this week and schedule an automated SFTP import demo.\nCustomer (Vikram): Sounds good. I still need to get the Okta metadata XML from our IT security lead, and we have not decided whether sandbox users need MFA enforced.\nAgent (Priya): Great, I will send the SAML checklist today and follow up on Thursday at 11:00 AM IST."
+}
+
+6. SUCCESSFUL RESPONSE (HTTP 200 OK)
+--------------------------------------------------------------------------------
+{
+  "model": "llama-3.3-70b-versatile",
+  "characterCount": 681,
+  "summary": {
+    "conversationSummary": "Priya from support met with Vikram at Northstar Logistics regarding their upcoming March 15 onboarding go-live. They aligned on prioritizing Okta SAML SSO setup in staging and demonstrating automated SFTP imports to replace manual CSV uploads.",
+    "keyDiscussionPoints": [
+      "Onboarding readiness ahead of the March 15 go-live date",
+      "Okta SAML SSO configuration in the staging environment",
+      "Automating daily imports via SFTP"
+    ],
+    "customerRequirements": [
+      "Enable SSO via Okta before March 15",
+      "Replace manual morning CSV imports with automated SFTP imports"
+    ],
+    "customerPainPoints": [
+      "Manual CSV imports currently take the warehouse team 40 minutes every morning"
+    ],
+    "decisionsMade": [
+      "Prioritize Okta SAML configuration in staging this week",
+      "Schedule an automated SFTP import demonstration"
+    ],
+    "pendingIssues": [
+      "Waiting on Okta metadata XML from Northstar Logistics IT security lead",
+      "Undecided whether MFA should be enforced for sandbox users"
+    ],
+    "actionItems": [
+      "Priya to send the SAML setup checklist today",
+      "Vikram to obtain Okta metadata XML from IT security lead"
+    ],
+    "suggestedFollowUp": "Follow up with Vikram on Thursday at 11:00 AM IST to review the SAML checklist, collect the Okta metadata XML, and confirm sandbox MFA preferences."
+  }
+}
+
+7. ERROR RESPONSES
+--------------------------------------------------------------------------------
+A. Missing or Invalid Input (HTTP 400 Bad Request)
+{
+  "error": {
+    "code": "INVALID_INPUT",
+    "message": "Conversation text cannot be empty."
+  }
+}
+
+B. Unauthenticated Request (HTTP 401 Unauthorized)
+Empty body with HTTP 401 status returned by EspoCRM authentication middleware.
+
+C. Unauthorized Entity / Record Access (HTTP 403 Forbidden)
+HTTP 403 Forbidden with X-Status-Reason header when user lacks read permission.
+
+D. Referenced Record Not Found (HTTP 404 Not Found)
+HTTP 404 Not Found when entityType + entityId does not exist.
+
+E. Groq Rate Limit Exceeded (HTTP 429 Too Many Requests)
+{
+  "error": {
+    "code": "AI_RATE_LIMITED",
+    "message": "AI provider rate limit exceeded. Please wait a moment and try again."
+  }
+}
+
+F. Groq Authentication / Malformed Response (HTTP 502 Bad Gateway)
+{
+  "error": {
+    "code": "AI_AUTH_ERROR",
+    "message": "AI provider authentication failed. Please verify the configured Groq API key."
+  }
+}
+or
+{
+  "error": {
+    "code": "AI_INVALID_RESPONSE",
+    "message": "AI response was not valid JSON."
+  }
+}
+
+G. Missing Server Configuration / Provider Outage (HTTP 503 Service Unavailable)
+{
+  "error": {
+    "code": "AI_NOT_CONFIGURED",
+    "message": "Groq AI integration is not configured. Set GROQ_API_KEY on the server."
+  }
+}
+
+H. Groq Request Timeout (HTTP 504 Gateway Timeout)
+{
+  "error": {
+    "code": "AI_TIMEOUT",
+    "message": "AI summarization request timed out. Please try again."
+  }
+}
+================================================================================
