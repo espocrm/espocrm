@@ -1,10 +1,11 @@
 [
     {
         "name":"name",
-        "width": 35,
+        "width": 25,
         "notSortable": false
     },
-    {"name":"version","notSortable": true, "width": 12},
+    {"name":"version","notSortable": true, "width": 8},
+    {"name": "canonicalName", "notSortable": true, "width": 15},
     {"name":"description","notSortable": true},
     {"name":"isInstalled","notSortable": true, "width": 8}
 ]

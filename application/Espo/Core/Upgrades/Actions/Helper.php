@@ -30,6 +30,7 @@
 namespace Espo\Core\Upgrades\Actions;
 
 use Espo\Core\Exceptions\Error;
+use Espo\Core\Upgrades\Util\CanonicalNameUtil;
 use Espo\Entities\Extension;
 use Espo\ORM\EntityManager;
 use RuntimeException;
@@ -64,12 +65,15 @@ class Helper
 
         /** @var array<string, string[]|string> $dependencyList */
 
-        foreach ($dependencyList as $extensionName => $extensionVersion) {
+        foreach ($dependencyList as $name => $extensionVersion) {
+            // If already a canonical form name, it will convert to the exact same string.
+            $canonicalName = CanonicalNameUtil::toCanonicalName($name);
+
             $entity = $this->entityManager
                 ->getRDBRepositoryByClass(Extension::class)
                 ->where([
-                    'name' => trim($extensionName),
-                    'isInstalled' => true,
+                    Extension::FIELD_CANONICAL_NAME => $canonicalName,
+                    Extension::FIELD_IS_INSTALLED => true,
                 ])
                 ->findOne();
 
@@ -77,7 +81,7 @@ class Helper
                 implode(', ', $extensionVersion) :
                 $extensionVersion;
 
-            $errorMessage = "Dependency error: Extension '$extensionName' with version '$versionString' is missing.";
+            $errorMessage = "Dependency error: Extension '$name' of version '$versionString' is missing.";
 
             if (
                 !$entity ||

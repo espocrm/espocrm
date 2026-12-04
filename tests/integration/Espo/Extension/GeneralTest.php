@@ -30,9 +30,11 @@
 namespace tests\integration\Espo\Extension;
 
 use Espo\Core\Upgrades\ExtensionManager;
+use Espo\Entities\Extension;
 use Espo\Entities\User;
 use integration\Core\NoTransaction;
 use tests\integration\Core\BaseTestCase;
+use ZipArchive;
 
 class GeneralTest extends BaseTestCase
 {
@@ -89,6 +91,11 @@ class GeneralTest extends BaseTestCase
         $fileData = file_get_contents($this->normalizePath($this->packagePath));
         $fileData = 'data:application/zip;base64,' . base64_encode($fileData);
 
+        return $this->upload($fileData);
+    }
+
+    private function upload(string $fileData): string
+    {
         $extensionManager = new ExtensionManager($this->getContainer());
         $extensionId = $extensionManager->upload($fileData);
 
@@ -119,12 +126,117 @@ class GeneralTest extends BaseTestCase
         $this->assertFileDoesNotExist('extension.php');
         $this->assertFileDoesNotExist('upgrade.php');
 
+        $extension = $this->getEntityManager()
+            ->getRDBRepositoryByClass(Extension::class)
+            ->getById($extensionId);
+
+        $this->assertNotNull($extension);
+        $this->assertTrue($extension->isInstalled());
+        $this->assertSame('Test Extension', $extension->getName());
+        $this->assertSame('test-extension', $extension->getCanonicalName());
+        $this->assertSame('1.0.0', $extension->getVersion());
+
         return $extensionId;
+    }
+
+    /**
+     * A package with a different name but the same canonical name is treated as an upgrade.
+     *
+     * @noinspection PhpUnhandledExceptionInspection
+     */
+    private function testUpgrade(): string
+    {
+        $previousId = $this->testInstall();
+
+        $extensionId = $this->upload(
+            $this->createPackageData([
+                'name' => 'Test-Extension',
+                'version' => '1.0.1',
+                // Directories are not deleted to bypass a known bug: when upgrading, the delete-file list
+                // is cached before the previous version is uninstalled, so a directory that the previous
+                // version deleted is not backed up and cannot be restored on uninstall.
+                // @todo Add 'vendor/symfony' once fixed.
+                'delete' => [
+                    'upgrade.php',
+                    'extension.php',
+                ],
+            ])
+        );
+
+        $extensionManager = new ExtensionManager($this->getContainer());
+        $extensionManager->install(['id' => $extensionId]);
+
+        $this->assertNotSame($previousId, $extensionId);
+
+        $repository = $this->getEntityManager()->getRDBRepositoryByClass(Extension::class);
+
+        // The previous version is uninstalled and deleted.
+        $this->assertNull($repository->getById($previousId));
+        $this->assertFileDoesNotExist('data/.backup/extensions/' . $previousId);
+        $this->assertFileDoesNotExist('data/upload/extensions/' . $previousId . 'z');
+
+        $installedCount = $repository
+            ->where([
+                Extension::FIELD_CANONICAL_NAME => 'test-extension',
+                Extension::FIELD_IS_INSTALLED => true,
+            ])
+            ->count();
+
+        $this->assertSame(1, $installedCount);
+
+        $extension = $repository->getById($extensionId);
+
+        $this->assertNotNull($extension);
+        $this->assertTrue($extension->isInstalled());
+        $this->assertSame('Test-Extension', $extension->getName());
+        $this->assertSame('test-extension', $extension->getCanonicalName());
+        $this->assertSame('1.0.1', $extension->getVersion());
+
+        $this->assertFileExists('data/upload/extensions/' . $extensionId . 'z');
+        $this->assertFileExists('data/.backup/extensions/' . $extensionId);
+
+        $this->assertFileExists('application/Espo/Modules/Test/Resources/metadata/scopes/TestEntity.json');
+        $this->assertFileExists('client/modules/test/src/views/test-entity/fields/custom-type.js');
+
+        return $extensionId;
+    }
+
+    /**
+     * Creates a copy of the test package with manifest values overridden.
+     *
+     * @param array<string, mixed> $manifestOverrides
+     */
+    private function createPackageData(array $manifestOverrides): string
+    {
+        $path = tempnam(sys_get_temp_dir(), 'espo-extension-test-');
+
+        $this->assertNotFalse($path);
+        $this->assertTrue(copy($this->normalizePath($this->packagePath), $path));
+
+        $zip = new ZipArchive();
+
+        $this->assertTrue($zip->open($path));
+
+        $manifestContents = $zip->getFromName('manifest.json');
+
+        $this->assertIsString($manifestContents);
+
+        $manifest = json_decode($manifestContents, true);
+        $manifest = array_merge($manifest, $manifestOverrides);
+
+        $zip->addFromString('manifest.json', json_encode($manifest, JSON_PRETTY_PRINT | JSON_UNESCAPED_SLASHES));
+        $zip->close();
+
+        $fileData = file_get_contents($path);
+
+        unlink($path);
+
+        return 'data:application/zip;base64,' . base64_encode($fileData);
     }
 
     private function testUninstall(): string
     {
-        $extensionId = $this->testInstall();
+        $extensionId = $this->testUpgrade();
 
         $extensionManager = new ExtensionManager($this->getContainer());
         $extensionManager->uninstall(['id' => $extensionId]);

@@ -50,6 +50,9 @@ use Composer\Semver\Semver;
 use Espo\ORM\EntityManager;
 use Throwable;
 
+/**
+ * @phpstan-import-type Manifest from ActionManager
+ */
 abstract class Base
 {
     /** Directory name of files in a package. */
@@ -368,7 +371,7 @@ abstract class Base
     }
 
     /**
-     * @param array<string, string[]> $dependencyList
+     * @param array<string, string[]|string> $dependencyList
      */
     protected function checkDependencies(array $dependencyList): bool
     {
@@ -746,7 +749,7 @@ abstract class Base
     }
 
     /**
-     * @return array<string, mixed>
+     * @return Manifest
      * @throws Error
      */
     public function getManifest(): array

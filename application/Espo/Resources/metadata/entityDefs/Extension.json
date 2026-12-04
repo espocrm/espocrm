@@ -4,6 +4,10 @@
             "type": "varchar",
             "required": true
         },
+        "canonicalName": {
+            "type": "varchar",
+            "required": true
+        },
         "version": {
             "type": "varchar",
             "required": true,

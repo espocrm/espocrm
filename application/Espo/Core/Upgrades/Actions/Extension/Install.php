@@ -29,7 +29,9 @@
 
 namespace Espo\Core\Upgrades\Actions\Extension;
 
+use Espo\Core\Name\Field;
 use Espo\Core\Upgrades\Base;
+use Espo\Core\Upgrades\Util\CanonicalNameUtil;
 use Espo\Core\Utils\Util;
 use Espo\Core\Exceptions\Error;
 
@@ -39,7 +41,7 @@ use Throwable;
 
 class Install extends \Espo\Core\Upgrades\Actions\Base\Install
 {
-    protected ?Extension $extensionEntity = null;
+    private ?Extension $extensionEntity = null;
 
     /**
      * @throws Error
@@ -116,11 +118,21 @@ class Install extends \Espo\Core\Upgrades\Actions\Base\Install
     {
         $manifest = $this->getManifest();
 
+        $name = trim($manifest['name']);
+        $canonicalName = CanonicalNameUtil::toCanonicalName($name);
+
         $this->extensionEntity = $this->getEntityManager()
             ->getRDBRepositoryByClass(Extension::class)
             ->where([
-                'name' => $manifest['name'],
-                'isInstalled' => true,
+                'OR' => [
+                    Extension::FIELD_CANONICAL_NAME => $canonicalName,
+                    [
+                        // For edge-case if migration didn't run.
+                        Extension::FIELD_CANONICAL_NAME => null,
+                        Field::NAME => $name,
+                    ],
+                ],
+                Extension::FIELD_IS_INSTALLED => true,
             ])
             ->findOne();
     }
@@ -147,20 +159,23 @@ class Install extends \Espo\Core\Upgrades\Actions\Base\Install
         $manifest = $this->getManifest();
         $fileList = $this->getCopyFileList();
 
-        $data = [
-            'id' => $this->getProcessId(),
-            'name' => trim($manifest['name']),
-            'isInstalled' => true,
-            'version' => $manifest['version'],
-            'fileList' => $fileList,
-            'description' => $manifest['description'],
-        ];
+        $name = trim($manifest['name']);
+
+        $canonicalName = CanonicalNameUtil::toCanonicalName($name);
+
+        $extensionEntity->setMultiple([
+            Attribute::ID => $this->getProcessId(),
+            Field::NAME => $name,
+            Extension::FIELD_CANONICAL_NAME => $canonicalName,
+            Extension::FIELD_IS_INSTALLED => true,
+            Extension::FIELD_VERSION => $manifest['version'],
+            Extension::FIELD_FILE_LIST => $fileList,
+            Field::DESCRIPTION => $manifest['description'] ?? null,
+        ]);
 
         if (!empty($manifest['checkVersionUrl'])) {
-            $data['checkVersionUrl'] = $manifest['checkVersionUrl'];
+            $extensionEntity->set(Extension::FIELD_CHECK_VERSION_URL, $manifest['checkVersionUrl']);
         }
-
-        $extensionEntity->set($data);
 
         try {
             $entityManager->saveEntity($extensionEntity);

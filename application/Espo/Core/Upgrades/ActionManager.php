@@ -33,6 +33,21 @@ use Espo\Core\Container;
 use Espo\Core\Exceptions\Error;
 use Espo\Core\Upgrades\Actions\Base as ActionBase;
 
+/**
+ * @phpstan-type Manifest array{
+ *     name: string,
+ *     version: string,
+ *     description?: ?string,
+ *     author?: ?string,
+ *     acceptableVersions?: string[],
+ *     php?: string[],
+ *     dependencies?: array<string, string[]|string>,
+ *     delete?: string[],
+ *     deleteBeforeCopy?: string[],
+ *     checkVersionUrl?: ?string,
+ *     database?: array<string, string>,
+ * }
+ */
 class ActionManager
 {
     private string $managerName;
@@ -104,7 +119,7 @@ class ActionManager
     }
 
     /**
-     * @return array<string, mixed>
+     * @return Manifest
      * @throws Error
      */
     public function getManifest(): array

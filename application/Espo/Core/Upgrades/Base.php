@@ -32,6 +32,9 @@ namespace Espo\Core\Upgrades;
 use Espo\Core\Container;
 use Espo\Core\Exceptions\Error;
 
+/**
+ * @phpstan-import-type Manifest from ActionManager
+ */
 abstract class Base
 {
     protected ActionManager $actionManager;
@@ -51,7 +54,7 @@ abstract class Base
     }
 
     /**
-     * @return array<string, mixed>
+     * @return Manifest
      * @throws Error
      */
     public function getManifest(): array
@@ -60,7 +63,7 @@ abstract class Base
     }
 
     /**
-     * @return array<string, mixed>
+     * @return Manifest
      * @throws Error
      */
     public function getManifestById(string $processId): array
