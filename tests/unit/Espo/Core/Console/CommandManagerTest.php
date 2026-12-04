@@ -30,9 +30,9 @@
 namespace tests\unit\Espo\Core\Console;
 
 use Espo\Core\ApplicationUser;
+use Espo\Core\Console\CommandFactory;
 use Espo\Core\Console\Exceptions\InvalidArgument;
-use Espo\Core\InjectableFactory;
-use Espo\Core\Utils\Metadata;
+use Espo\Core\Console\MetadataProvider;
 use Espo\Core\Console\CommandManager;
 use Espo\Core\Console\Command;
 use Espo\Core\Console\Command\Params;
@@ -41,50 +41,48 @@ use PHPUnit\Framework\TestCase;
 
 class CommandManagerTest extends TestCase
 {
-    private ?InjectableFactory $injectableFactory = null;
-    private ?Metadata $metadata = null;
+    private ?CommandFactory $commandFactory = null;
+    private ?MetadataProvider $metadataProvider = null;
     private ?CommandManager $manager = null;
 
     private $command;
 
     protected function setUp() : void
     {
-        $this->injectableFactory = $this->createMock(InjectableFactory::class);
-        $this->metadata = $this->createMock(Metadata::class);
+        $this->commandFactory = $this->createMock(CommandFactory::class);
+        $this->metadataProvider = $this->createMock(MetadataProvider::class);
 
         $applicationUser = $this->createMock(ApplicationUser::class);
 
-        $this->manager = new CommandManager($this->injectableFactory, $this->metadata, $applicationUser);
+        $this->manager = new CommandManager($applicationUser, $this->commandFactory, $this->metadataProvider);
 
         $this->command = $this->createMock(Command::class);
     }
 
     private function initTest(?array $allowedOptions = null, ?array $allowedFlags = null)
     {
-        $className = 'Test';
-
-        $map = [
-            [['app', 'consoleCommands', 'commandName', 'className'], null, $className],
-            [['app', 'consoleCommands', 'commandName', 'noSystemUser'], null, false],
-        ];
-
-        if ($allowedOptions !== null) {
-            $map[] = [['app', 'consoleCommands', 'commandName', 'allowedOptions'], null, $allowedOptions];
-        }
-
-        if ($allowedFlags!== null) {
-            $map[] = [['app', 'consoleCommands', 'commandName', 'allowedFlags'], null, $allowedFlags];
-        }
-
-        $this->metadata
+        $this->metadataProvider
             ->expects($this->any())
-            ->method('get')
-            ->willReturnMap($map);
+            ->method('noSystemUser')
+            ->with('CommandName')
+            ->willReturn(false);
 
-        $this->injectableFactory
+        $this->metadataProvider
+            ->expects($this->any())
+            ->method('getAllowedOptions')
+            ->with('CommandName')
+            ->willReturn($allowedOptions);
+
+        $this->metadataProvider
+            ->expects($this->any())
+            ->method('getAllowedFlags')
+            ->with('CommandName')
+            ->willReturn($allowedFlags);
+
+        $this->commandFactory
             ->expects($this->any())
             ->method('create')
-            ->with($className)
+            ->with('CommandName')
             ->willReturn($this->command);
     }
 

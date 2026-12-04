@@ -31,11 +31,8 @@ namespace Espo\Core\Console;
 
 use Espo\Core\ApplicationUser;
 use Espo\Core\Console\Exceptions\InvalidArgument;
-use Espo\Core\InjectableFactory;
-use Espo\Core\Utils\Metadata;
 use Espo\Core\Utils\Util;
 use Espo\Core\Console\Exceptions\CommandNotSpecified;
-use Espo\Core\Console\Exceptions\CommandNotFound;
 use Espo\Core\Console\Command\Params;
 
 /**
@@ -47,9 +44,9 @@ class CommandManager
     private const string DEFAULT_COMMAND_FLAG = 'help';
 
     public function __construct(
-        private InjectableFactory $injectableFactory,
-        private Metadata $metadata,
-        private ApplicationUser $applicationUser
+        private ApplicationUser $applicationUser,
+        private CommandFactory $commandFactory,
+        private MetadataProvider $metadataProvider,
     ) {}
 
     /**
@@ -58,11 +55,11 @@ class CommandManager
      */
     public function run(array $argv): int
     {
-        $command = $this->getCommandNameFromArgv($argv);
+        $name = $this->getCommandNameFromArgv($argv);
         $params = $this->createParamsFromArgv($argv);
 
         if (
-            $command === null &&
+            $name === null &&
             (
                 $params->hasFlag(self::DEFAULT_COMMAND_FLAG) ||
                 count($params->getFlagList()) === 0 &&
@@ -70,34 +67,22 @@ class CommandManager
                 count($params->getArgumentList()) === 0
             )
         ) {
-            $command = self::DEFAULT_COMMAND;
+            $name = self::DEFAULT_COMMAND;
         }
 
-        if ($command === null) {
+        if ($name === null) {
             throw new CommandNotSpecified("Command name is not specified.");
         }
 
-        $this->checkParams($command, $params);
+        $this->checkParams($name, $params);
 
         $io = new IO();
 
-        $this->setupUser($command);
+        $this->setupUser($name);
 
-        $commandObj = $this->createCommand($command);
+        $command = $this->commandFactory->create($name);
 
-        if (!$commandObj instanceof Command) {
-            // @todo Remove in v11.0.
-            // for backward compatibility
-            assert(method_exists($commandObj, 'run'));
-
-            /** @noinspection PhpParamsInspection */
-            /** @noinspection PhpMethodParametersCountMismatchInspection */
-            $commandObj->run($params->getOptions(), $params->getFlagList(), $params->getArgumentList());
-
-            return 0;
-        }
-
-        $commandObj->run($params, $io);
+        $command->run($params, $io);
 
         return $io->getExitStatus();
     }
@@ -120,36 +105,6 @@ class CommandManager
         return ucfirst(Util::hyphenToCamelCase($command));
     }
 
-    private function createCommand(string $command): object
-    {
-        $className = $this->getClassName($command);
-
-        return $this->injectableFactory->create($className);
-    }
-
-    /**
-     * @return class-string<Command>
-     */
-    private function getClassName(string $command): string
-    {
-        /** @var ?class-string<Command> $className */
-        $className =
-            $this->metadata->get(['app', 'consoleCommands', lcfirst($command), 'className']);
-
-        if ($className) {
-            return $className;
-        }
-
-        $className = 'Espo\\Core\\Console\\Commands\\' . $command;
-
-        if (!class_exists($className)) {
-            throw new CommandNotFound("Command '" . Util::camelCaseToHyphen($command) ."' does not exist.");
-        }
-
-        /** @var class-string<Command> */
-        return $className;
-    }
-
     /**
      * @param array<int, string> $argv
      */
@@ -160,9 +115,7 @@ class CommandManager
 
     private function setupUser(string $command): void
     {
-        $noSystemUser = $this->metadata->get(['app', 'consoleCommands', lcfirst($command), 'noSystemUser']);
-
-        if ($noSystemUser) {
+        if ($this->metadataProvider->noSystemUser($command)) {
             return;
         }
 
@@ -177,9 +130,9 @@ class CommandManager
 
     private function checkOptions(string $command, Params $params): void
     {
-        $allowedOptions = $this->metadata->get(['app', 'consoleCommands', lcfirst($command), 'allowedOptions']);
+        $allowedOptions = $this->metadataProvider->getAllowedOptions($command);
 
-        if (!is_array($allowedOptions)) {
+        if ($allowedOptions === null) {
             return;
         }
 
@@ -196,9 +149,9 @@ class CommandManager
 
     private function checkFlags(string $command, Params $params): void
     {
-        $allowedFlags = $this->metadata->get(['app', 'consoleCommands', lcfirst($command), 'allowedFlags']);
+        $allowedFlags = $this->metadataProvider->getAllowedFlags($command);
 
-        if (!is_array($allowedFlags)) {
+        if ($allowedFlags === null) {
             return;
         }
 

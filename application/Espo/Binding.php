@@ -308,6 +308,16 @@ class Binding implements BindingProcessor
     private function bindCore(Binder $binder): void
     {
         $binder->bindImplementation(
+            'Espo\\Core\\Console\\CommandFactory',
+            'Espo\\Core\\Console\\DefaultCommandFactory'
+        );
+
+        $binder->bindImplementation(
+            'Espo\\Core\\Console\\MetadataProvider',
+            'Espo\\Core\\Console\\DefaultMetadataProvider'
+        );
+
+        $binder->bindImplementation(
             'Espo\\ORM\\PDO\\PDOProvider',
             'Espo\\ORM\\PDO\\DefaultPDOProvider'
         );
