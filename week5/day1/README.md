@@ -27,9 +27,12 @@ Created and tested the following records:
 
 ## 4. API Documentation and Testing
 
-Status: Pending.
+Status: Completed (see [Week5_Day2_API_Documentation.txt](../day2/Week5_Day2_API_Documentation.txt) and [Week5_Day3_API_Documentation.txt](../day3/Week5_Day3_API_Documentation.txt)).
 
-The `/api/v1/` documentation needs to be reviewed and three API calls need to be tested and documented.
+Reviewed EspoCRM REST API `/api/v1/` conventions and tested three endpoints with `X-Api-Key` authentication:
+- `GET /api/v1/Lead`
+- `GET /api/v1/Account`
+- `GET /api/v1/Opportunity`
 
 ## 5. Screenshots
 
