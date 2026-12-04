@@ -5,7 +5,7 @@
         "notSortable": false
     },
     {"name":"version","notSortable": true, "width": 8},
-    {"name": "canonicalName", "notSortable": true, "width": 15},
+    {"name": "canonicalName", "width": 15},
     {"name":"description","notSortable": true},
     {"name":"isInstalled","notSortable": true, "width": 8}
 ]
