@@ -256,6 +256,12 @@ define('custom:views/modals/ai-summarizer', ['views/modal'], function (Dep) {
 
             Espo.Ajax.getRequest(this.scope + '/' + this.model.id + '/stream', {
                 maxSize: 10,
+            }, {
+                error: xhr => {
+                    if (xhr && typeof xhr === 'object') {
+                        xhr.errorIsHandled = true;
+                    }
+                },
             })
                 .then(response => {
                     const notes = (response && Array.isArray(response.list)) ? response.list : [];
@@ -328,7 +334,13 @@ define('custom:views/modals/ai-summarizer', ['views/modal'], function (Dep) {
 
             this.setLoadingState(true);
 
-            Espo.Ajax.postRequest('AiSummarizer/summarize', payload)
+            Espo.Ajax.postRequest('AiSummarizer/summarize', payload, {
+                error: xhr => {
+                    if (xhr && typeof xhr === 'object') {
+                        xhr.errorIsHandled = true;
+                    }
+                },
+            })
                 .then(response => {
                     this.lastResult = response;
                     this.renderSummaryResult(response);

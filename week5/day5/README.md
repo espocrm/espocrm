@@ -11,7 +11,7 @@ Sales, account, and support teams spend significant time reading long email thre
 ---
 
 ## 3. Why Groq is Used
-- **Low-latency inference**: Groq LPU hardware executes open-weight LLMs (e.g., `llama-3.3-70b-versatile`) with fast turnaround suitable for interactive CRM modals.
+- **Low-latency inference**: Groq LPU hardware executes open-weight LLMs (e.g., `openai/gpt-oss-20b`, `openai/gpt-oss-120b`, `qwen/qwen3.8-27b`) with fast turnaround suitable for interactive CRM modals.
 - **OpenAI-compatible REST API**: Clean `POST /openai/v1/chat/completions` JSON interface with `response_format: {"type": "json_object"}` for deterministic schema parsing.
 - **Configurable model & cost control**: Model name, timeout, and API URL are configurable via environment/server configuration without code edits.
 
@@ -93,7 +93,7 @@ Response Validation & Normalization -> EspoCRM Modal (8 Sections + Copy Summary)
 2. Set your real Groq API key in `.env`:
    ```dotenv
    GROQ_API_KEY=gsk_your_real_key_here
-   GROQ_MODEL=llama-3.3-70b-versatile
+   GROQ_MODEL=openai/gpt-oss-20b
    GROQ_API_URL=https://api.groq.com/openai/v1/chat/completions
    GROQ_TIMEOUT_SECONDS=30
    ```

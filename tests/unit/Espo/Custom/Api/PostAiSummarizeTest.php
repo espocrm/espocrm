@@ -20,7 +20,7 @@ class PostAiSummarizeTest extends TestCase
             ->method('summarize')
             ->with('Customer asked for SSO.', 'Case', 'case-1')
             ->willReturn((object) [
-                'model' => 'llama-3.3-70b-versatile',
+                'model' => 'openai/gpt-oss-20b',
                 'characterCount' => 23,
                 'summary' => (object) [
                     'conversationSummary' => 'Customer requested SAML SSO setup.',
@@ -49,7 +49,7 @@ class PostAiSummarizeTest extends TestCase
         $rawJson = (string) $response->getBody();
         $decoded = json_decode($rawJson, true, 512, JSON_THROW_ON_ERROR);
 
-        $this->assertSame('llama-3.3-70b-versatile', $decoded['model']);
+        $this->assertSame('openai/gpt-oss-20b', $decoded['model']);
         $this->assertSame('Customer requested SAML SSO setup.', $decoded['summary']['conversationSummary']);
         $this->assertArrayNotHasKey('apiKey', $decoded);
         $this->assertArrayNotHasKey('groqApiKey', $decoded);

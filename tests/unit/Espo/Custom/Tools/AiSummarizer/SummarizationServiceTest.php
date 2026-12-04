@@ -35,7 +35,7 @@ class SummarizationServiceTest extends TestCase
         $this->groqConfig = $this->createMock(GroqConfig::class);
         $this->log = $this->createMock(Log::class);
 
-        $this->groqConfig->method('getModel')->willReturn('llama-3.3-70b-versatile');
+        $this->groqConfig->method('getModel')->willReturn('openai/gpt-oss-20b');
         $this->groqConfig->method('getApiKey')->willReturn('gsk_secret_should_never_leak');
 
         $this->service = new SummarizationService(
@@ -102,7 +102,7 @@ class SummarizationServiceTest extends TestCase
             'case-123'
         );
 
-        $this->assertSame('llama-3.3-70b-versatile', $result->model);
+        $this->assertSame('openai/gpt-oss-20b', $result->model);
         $this->assertSame(76, $result->characterCount);
         $this->assertSame(
             'Customer requested PostgreSQL backup automation before Friday.',

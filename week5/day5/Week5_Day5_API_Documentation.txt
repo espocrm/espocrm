@@ -63,7 +63,7 @@ X-Api-Key: example_espocrm_api_key_placeholder
 6. SUCCESSFUL RESPONSE (HTTP 200 OK)
 --------------------------------------------------------------------------------
 {
-  "model": "llama-3.3-70b-versatile",
+  "model": "openai/gpt-oss-20b",
   "characterCount": 681,
   "summary": {
     "conversationSummary": "Priya from support met with Vikram at Northstar Logistics regarding their upcoming March 15 onboarding go-live. They aligned on prioritizing Okta SAML SSO setup in staging and demonstrating automated SFTP imports to replace manual CSV uploads.",

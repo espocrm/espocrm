@@ -128,11 +128,20 @@ class GroqClient
         }
 
         if ($statusCode < 200 || $statusCode >= 300) {
-            $this->log->error(sprintf('Groq API returned unexpected status HTTP %d.', $statusCode));
+            $providerDetail = $this->extractSafeProviderErrorMessage($body, $apiKey);
+            $this->log->error(sprintf(
+                'Groq API returned unexpected status HTTP %d%s',
+                $statusCode,
+                $providerDetail !== '' ? ': ' . $providerDetail : '.'
+            ));
 
-            throw SummarizationException::invalidResponse(
-                sprintf('AI provider rejected the request (HTTP %d).', $statusCode)
-            );
+            $clientMessage = sprintf('AI provider rejected the request (HTTP %d).', $statusCode);
+
+            if ($providerDetail !== '') {
+                $clientMessage .= ' ' . $providerDetail;
+            }
+
+            throw SummarizationException::invalidResponse($clientMessage);
         }
 
         return $this->extractMessageContent($body);
@@ -194,5 +203,28 @@ class GroqClient
         }
 
         return $apiKey !== '' ? str_replace($apiKey, '[REDACTED]', $raw) : $raw;
+    }
+
+    private function extractSafeProviderErrorMessage(string $body, string $apiKey): string
+    {
+        if (trim($body) === '') {
+            return '';
+        }
+
+        try {
+            $decoded = json_decode($body, true, 512, JSON_THROW_ON_ERROR);
+        } catch (JsonException) {
+            return '';
+        }
+
+        $message = $decoded['error']['message'] ?? null;
+
+        if (!is_string($message) || trim($message) === '') {
+            return '';
+        }
+
+        $trimmed = trim($message);
+
+        return $apiKey !== '' ? str_replace($apiKey, '[REDACTED]', $trimmed) : $trimmed;
     }
 }

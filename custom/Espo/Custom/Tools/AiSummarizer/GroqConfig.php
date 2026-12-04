@@ -11,7 +11,7 @@ use Espo\Core\Utils\Config;
 class GroqConfig
 {
     public const string DEFAULT_API_URL = 'https://api.groq.com/openai/v1/chat/completions';
-    public const string DEFAULT_MODEL = 'llama-3.3-70b-versatile';
+    public const string DEFAULT_MODEL = 'openai/gpt-oss-20b';
     public const int DEFAULT_TIMEOUT_SECONDS = 30;
     public const int MIN_TIMEOUT_SECONDS = 5;
     public const int MAX_TIMEOUT_SECONDS = 120;
