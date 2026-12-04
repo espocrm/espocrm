@@ -40,7 +40,7 @@
     "chromedriver": ">=155.0.0",
     "espo-frontend-build-tools": "github:espocrm/frontend-build-tools#0.3.2",
     "fstream": ">=1.0.12",
-    "glob": "^13.0.6",
+    "glob": "^14.0.7",
     "grunt": "^1.5.3",
     "grunt-contrib-clean": "~2.0.0",
     "grunt-contrib-concat": "^2.0.0",
