@@ -181,4 +181,38 @@ class GroqClientTest extends TestCase
             $this->assertSame('AI_INVALID_RESPONSE', $e->getErrorCode());
         }
     }
+
+    public function testHandlesSslCertificateErrorWithoutExposingSecret(): void
+    {
+        $httpClient = $this->createMock(Client::class);
+        $httpClient
+            ->method('send')
+            ->willThrowException(new \RuntimeException(
+                'previous',
+                0,
+                new \RuntimeException('cURL error 60: SSL certificate problem with ' . self::MOCK_SECRET_KEY)
+            ));
+
+        $factory = $this->createMock(ClientFactory::class);
+        $factory->method('create')->willReturn($httpClient);
+
+        $log = $this->createMock(Log::class);
+        $log->expects($this->once())
+            ->method('error')
+            ->with($this->callback(function (string $msg): bool {
+                return str_contains($msg, 'cURL error 60')
+                    && !str_contains($msg, self::MOCK_SECRET_KEY);
+            }));
+
+        $client = new GroqClient($this->createConfig(), $factory, $log);
+
+        try {
+            $client->requestStructuredCompletion('sys', 'user');
+            $this->fail('Expected SummarizationException was not thrown.');
+        } catch (SummarizationException $e) {
+            $this->assertSame(503, $e->getStatusCode());
+            $this->assertSame('AI_SSL_ERROR', $e->getErrorCode());
+            $this->assertStringNotContainsString(self::MOCK_SECRET_KEY, $e->getMessage());
+        }
+    }
 }

@@ -98,6 +98,8 @@ Response Validation & Normalization -> EspoCRM Modal (8 Sections + Copy Summary)
    GROQ_TIMEOUT_SECONDS=30
    ```
    Alternatively, set `GROQ_API_KEY` as a Windows/Apache environment variable (`SetEnv GROQ_API_KEY "..."`), or add `'groqApiKey' => '...'` to `data/config-internal.php` (never `data/config.php` or frontend files).
+3. **Windows PHP SSL CA Bundle (Required if cURL error 60 occurs)**:
+   Ensure `curl.cainfo` and `openssl.cafile` in `C:\php\php.ini` point to a valid CA bundle (e.g., `C:\Program Files\Git\mingw64\etc\ssl\certs\ca-bundle.crt`) and restart Apache.
 
 ---
 

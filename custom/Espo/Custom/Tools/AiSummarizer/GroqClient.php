@@ -96,7 +96,12 @@ class GroqClient
 
             throw SummarizationException::serviceUnavailable($e);
         } catch (Throwable $e) {
-            $this->log->error('Unexpected HTTP client failure while calling Groq API.');
+            $detail = $this->extractSafeExceptionDetail($e, $apiKey);
+            $this->log->error(sprintf('Unexpected HTTP client failure while calling Groq API: %s', $detail));
+
+            if (str_contains($detail, 'cURL error 60') || str_contains($detail, 'SSL certificate')) {
+                throw SummarizationException::sslConfigurationError($e);
+            }
 
             throw SummarizationException::serviceUnavailable($e);
         }
@@ -173,5 +178,21 @@ class GroqClient
         }
 
         return $content;
+    }
+
+    private function extractSafeExceptionDetail(Throwable $exception, string $apiKey): string
+    {
+        $raw = $exception->getMessage();
+        $previous = $exception->getPrevious();
+
+        if ($previous !== null && $previous->getMessage() !== '') {
+            $raw = $raw !== '' ? $raw . ' | ' . $previous->getMessage() : $previous->getMessage();
+        }
+
+        if ($raw === '') {
+            return $exception::class;
+        }
+
+        return $apiKey !== '' ? str_replace($apiKey, '[REDACTED]', $raw) : $raw;
     }
 }

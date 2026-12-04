@@ -90,4 +90,14 @@ class SummarizationException extends RuntimeException
             $previous
         );
     }
+
+    public static function sslConfigurationError(?Throwable $previous = null): self
+    {
+        return new self(
+            'SSL certificate verification failed when connecting to Groq API. Configure curl.cainfo in php.ini.',
+            503,
+            'AI_SSL_ERROR',
+            $previous
+        );
+    }
 }
