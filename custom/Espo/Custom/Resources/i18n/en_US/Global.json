@@ -1,5 +1,11 @@
 {
     "dashlets": {
         "ActivityDashboard": "Account Activities (Last 30 Days)"
+    },
+    "labels": {
+        "AI Summarize": "AI Summarize"
+    },
+    "actions": {
+        "aiSummarize": "AI Summarize"
     }
 }

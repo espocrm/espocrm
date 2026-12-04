@@ -1,0 +1,14 @@
+{
+    "detailActionList": [
+        "__APPEND__",
+        {
+            "name": "aiSummarize",
+            "label": "AI Summarize",
+            "handler": "custom:handlers/ai-summarizer",
+            "actionFunction": "summarize",
+            "checkVisibilityFunction": "isAvailable",
+            "iconClass": "fas fa-wand-magic-sparkles",
+            "groupIndex": 4
+        }
+    ]
+}

@@ -3,5 +3,10 @@
         "route": "/ActivityDashboard/summary",
         "method": "get",
         "actionClassName": "Espo\\Custom\\Api\\GetActivityDashboard"
+    },
+    {
+        "route": "/AiSummarizer/summarize",
+        "method": "post",
+        "actionClassName": "Espo\\Custom\\Api\\PostAiSummarize"
     }
 ]
