@@ -31,13 +31,17 @@ namespace Espo\Core\Upgrades\Migrations\V10_2;
 
 use Espo\Core\Name\Field;
 use Espo\Core\Upgrades\Migration\Script;
+use Espo\Core\Upgrades\Util\CanonicalNameUtil;
 use Espo\Core\Utils\SystemUser;
 use Espo\Entities\Email;
+use Espo\Entities\Extension;
 use Espo\ORM\EntityManager;
 use Espo\ORM\Query\UpdateBuilder;
 
 class AfterUpgrade implements Script
 {
+    private const string EXTENSION_FIELD_CANONICAL_NAME = 'canonicalName';
+
     public function __construct(
         private EntityManager $entityManager,
         private SystemUser $systemUser,
@@ -45,6 +49,7 @@ class AfterUpgrade implements Script
 
     public function run(): void
     {
+        $this->updateExtensions();
         $this->updateEmails();
     }
 
@@ -60,5 +65,23 @@ class AfterUpgrade implements Script
             ->build();
 
         $this->entityManager->getQueryExecutor()->execute($query);
+    }
+
+    private function updateExtensions(): void
+    {
+        $extensions = $this->entityManager
+            ->getRDBRepositoryByClass(Extension::class)
+            ->where([
+                self::EXTENSION_FIELD_CANONICAL_NAME => null,
+            ])
+            ->find();
+
+        foreach ($extensions as $extension) {
+            $canonicalName = CanonicalNameUtil::toCanonicalName($extension->getName());
+
+            $extension->set(self::EXTENSION_FIELD_CANONICAL_NAME, $canonicalName);
+
+            $this->entityManager->saveEntity($extension);
+        }
     }
 }

@@ -34,6 +34,7 @@ use Espo\Core\Console\Command\Params;
 use Espo\Core\Console\IO;
 use Espo\Core\Exceptions\Error;
 use Espo\Core\Name\Field;
+use Espo\Core\Upgrades\Util\CanonicalNameUtil;
 use Espo\Entities\Extension as ExtensionEntity;
 use Espo\ORM\EntityManager;
 use Espo\Core\Upgrades\ExtensionManager;
@@ -41,6 +42,7 @@ use Espo\Core\Container;
 use Espo\Core\Utils\File\Manager as FileManager;
 
 use Espo\ORM\Name\Attribute;
+use RuntimeException;
 use Throwable;
 
 /**
@@ -87,12 +89,12 @@ class Extension implements Command
             $io->writeLine("");
             $io->writeLine("Install extension:");
             $io->writeLine("");
-            $io->writeLine(" bin/command extension --file=\"path/to/package.zip\"");
+            $io->writeLine(" bin/command extension --file=\"{path/to/package.zip}\"");
             $io->writeLine("");
 
             $io->writeLine("Uninstall extension:");
             $io->writeLine("");
-            $io->writeLine(" bin/command extension -u --name=\"Extension Name\"");
+            $io->writeLine(" bin/command extension -u --name=\"{name}\"");
             $io->writeLine("");
 
             $io->writeLine("List all extensions:");
@@ -145,6 +147,8 @@ class Extension implements Command
             return;
         }
 
+        $canonicalName = CanonicalNameUtil::toCanonicalName($name);
+
         $io->write("Installing... Do not close the terminal. This may take a while...");
 
         try {
@@ -158,7 +162,10 @@ class Extension implements Command
         }
 
         $io->writeLine("");
-        $io->writeLine("Extension '$name' v$version is installed.\nExtension ID: '$id'.");
+        $io->writeLine("Extension '$name' has been installed.");
+        $io->writeLine(" ID: $id");
+        $io->writeLine(" Canonical Name: $canonicalName");
+        $io->writeLine(" Version: $version");
     }
 
     protected function runUninstall(Params $params, IO $io): void
@@ -168,11 +175,15 @@ class Extension implements Command
         $toKeep = $params->hasFlag('k');
 
         if ($id) {
+            if ($name) {
+                throw new RuntimeException("Specify only `id` or `name`.");
+            }
+
             $record = $this->entityManager
-                ->getRDBRepository(ExtensionEntity::ENTITY_TYPE)
+                ->getRDBRepositoryByClass(ExtensionEntity::class)
                 ->where([
                     Attribute::ID => $id,
-                    'isInstalled' => true,
+                    ExtensionEntity::FIELD_IS_INSTALLED => true,
                 ])
                 ->findOne();
 
@@ -184,30 +195,30 @@ class Extension implements Command
             }
 
             $name = $record->get(Field::NAME);
-        } else {
-            if (!$name) {
-                $io->writeLine("Can't uninstall. No --name or --id specified.");
-                $io->setExitStatus(1);
-
-                return;
-            }
+        } else if ($name) {
+            $canonicalName = CanonicalNameUtil::toCanonicalName($name);
 
             $record = $this->entityManager
-                ->getRDBRepository(ExtensionEntity::ENTITY_TYPE)
+                ->getRDBRepositoryByClass(ExtensionEntity::class)
                 ->where([
-                    'name' => $name,
-                    'isInstalled' => true,
+                    ExtensionEntity::FIELD_CANONICAL_NAME => $canonicalName,
+                    ExtensionEntity::FIELD_IS_INSTALLED => true,
                 ])
                 ->findOne();
 
             if (!$record) {
-                $io->writeLine("Extension '$name' is not installed.");
+                $io->writeLine("Extension '$canonicalName' is not installed.");
                 $io->setExitStatus(1);
 
                 return;
             }
 
             $id = $record->getId();
+        } else {
+            $io->writeLine("No `name` or `id` specified.");
+            $io->setExitStatus(1);
+
+            return;
         }
 
         $manager = $this->createExtensionManager();
@@ -270,6 +281,7 @@ class Extension implements Command
             $isInstalled = $extension->isInstalled();
 
             $io->writeLine(' Name: ' . $extension->getName());
+            $io->writeLine(' Canonical Name: ' . $extension->getCanonicalName());
             $io->writeLine(' ID: ' . $extension->getId());
             $io->writeLine(' Version: ' . $extension->getVersion());
             $io->writeLine(' Installed: ' . ($isInstalled ? 'yes' : 'no'));

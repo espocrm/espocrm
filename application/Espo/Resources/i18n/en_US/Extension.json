@@ -2,6 +2,7 @@
     "fields": {
         "name": "Name",
         "version": "Version",
+        "canonicalName": "Canonical Name",
         "description": "Description",
         "isInstalled": "Installed",
         "checkVersionUrl": "An URL for checking new versions"

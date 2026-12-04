@@ -71,7 +71,7 @@ class Extension extends RecordBase
             'id' => $id,
             'version' => $manifest['version'],
             'name' => $manifest['name'],
-            'description' => $manifest['description'],
+            'description' => $manifest['description'] ?? null,
         ];
     }
 
