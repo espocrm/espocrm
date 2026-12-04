@@ -717,19 +717,19 @@ class DefaultTable implements Table
 
         $map = array_fill_keys($this->user->getScopes(), true);
 
-        if (array_key_exists(Scope::GLOBAL, $map)) {
-            return;
-        }
-
         if ($this->isAdmin() && array_key_exists(Scope::ADMIN, $map)) {
             // Grant an effective admin access to everything.
             return;
         }
 
-        foreach ($this->getScopeList() as $scope) {
-            $value = $this->getAclMetaValue($scope);
+        $isGlobal = array_key_exists(Scope::GLOBAL, $map);
 
-            if (!$value || array_key_exists($scope, $map)) {
+        foreach ($this->getScopeList() as $scope) {
+            if (array_key_exists($scope, $map)) {
+                continue;
+            }
+
+            if ($isGlobal && $this->getAclMetaValue($scope)) {
                 continue;
             }
 

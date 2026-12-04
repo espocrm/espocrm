@@ -31,11 +31,18 @@ namespace integration\Espo\Core\Acl;
 
 use Espo\Core\Acl\Scope;
 use Espo\Core\Acl\Table;
+use Espo\Entities\Attachment;
+use Espo\Entities\EmailAddress;
+use Espo\Entities\Integration;
+use Espo\Entities\Job;
+use Espo\Entities\OAuthAccount;
 use Espo\Entities\Role;
 use Espo\Entities\User;
 use Espo\Modules\Crm\Entities\Account;
 use Espo\Modules\Crm\Entities\Contact;
 use Espo\Modules\Crm\Entities\Lead;
+use Espo\Tools\OAuthServer\Entities\AccessToken;
+use Espo\Tools\OAuthServer\Entities\Client;
 use Espo\Tools\Stream\GlobalRecordService;
 use RuntimeException;
 use tests\integration\Core\BaseTestCase;
@@ -236,6 +243,70 @@ class TableTest extends BaseTestCase
 
         $this->assertEquals(Table::LEVEL_ALL, $table->getScopeData(Account::ENTITY_TYPE)->getRead());
         $this->assertEquals(Table::LEVEL_NO, $table->getScopeData(Lead::ENTITY_TYPE)->getRead());
+    }
+
+    public function testScopesAdminNonAclScopes(): void
+    {
+        $user = $this->createUser(
+            userData: [
+                User::FIELD_USER_NAME => 'test',
+                User::FIELD_TYPE => User::TYPE_ADMIN,
+            ]
+        );
+
+        $factory = $this->getInjectableFactory()->create(Table\DefaultTableFactory::class);
+
+        $nonAclScopes = [
+            Integration::ENTITY_TYPE,
+            Job::ENTITY_TYPE,
+            Client::ENTITY_TYPE,
+            AccessToken::ENTITY_TYPE,
+            OAuthAccount::ENTITY_TYPE,
+            EmailAddress::ENTITY_TYPE,
+        ];
+
+        // Not stripped without scopes.
+
+        $table = $factory->create($this->reFetchUser($user));
+
+        foreach ($nonAclScopes as $scope) {
+            $this->assertFalse($table->getScopeData($scope)->isFalse(), "No scopes, $scope.");
+        }
+
+        // Not stripped with the Admin scope.
+
+        foreach ([[Scope::ADMIN], [Scope::GLOBAL, Scope::ADMIN]] as $scopes) {
+            $user = $this->reFetchUser($user);
+            $user->setScopes($scopes);
+
+            $table = $factory->create($user);
+
+            foreach ($nonAclScopes as $scope) {
+                $this->assertFalse(
+                    $table->getScopeData($scope)->isFalse(),
+                    implode(', ', $scopes) . ", $scope."
+                );
+            }
+        }
+
+        // Stripped without the Admin scope.
+
+        foreach ([[Contact::ENTITY_TYPE], [Scope::GLOBAL]] as $scopes) {
+            $user = $this->reFetchUser($user);
+            $user->setScopes($scopes);
+
+            $table = $factory->create($user);
+
+            foreach ($nonAclScopes as $scope) {
+                $this->assertTrue(
+                    $table->getScopeData($scope)->isFalse(),
+                    implode(', ', $scopes) . ", $scope."
+                );
+            }
+
+            $this->assertEquals(Table::LEVEL_ALL, $table->getScopeData(Contact::ENTITY_TYPE)->getRead());
+            $this->assertEquals(Table::LEVEL_OWN, $table->getScopeData(Attachment::ENTITY_TYPE)->getRead());
+        }
     }
 
     private function reFetchUser(User $user): User
