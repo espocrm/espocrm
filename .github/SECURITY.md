@@ -8,6 +8,9 @@ What reports we do not accept:
 
 - Executing PHP code by an extension, during extension installation or upgrade process.
 - Exposing contacts through a target list, campaign or mass email features, considering the user has access to these features.
+- Field-level ACL bypasses in features that require the field value (e.g. a forbidden Name field is still visible in the Activities panel).
+- Field-level ACL bypass in full-text search.
+- Certain destructive or confidentiality-impacting capabilities available to regular users through documented privileged access scopes (e.g. Import).
 - SSRF in IMAP/SMTP with TOCTOU.
 
 Submitting multiple unverified reports without a proper proof of concept
