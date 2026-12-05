@@ -29,6 +29,7 @@
 
 namespace Espo\Classes\FieldDuplicators;
 
+use Espo\Core\Acl;
 use Espo\Core\Record\Duplicator\FieldDuplicator;
 use Espo\ORM\Entity;
 use Espo\ORM\EntityManager;
@@ -40,15 +41,17 @@ use stdClass;
 
 class File implements FieldDuplicator
 {
-    private $entityManager;
-
-    public function __construct(EntityManager $entityManager)
-    {
-        $this->entityManager = $entityManager;
-    }
+    public function __construct(
+        private EntityManager $entityManager,
+        private Acl $acl,
+    ) {}
 
     public function duplicate(Entity $entity, string $field): stdClass
     {
+        if (!$this->acl->checkField($entity->getEntityType(), $field)) {
+            return (object) [];
+        }
+
         $valueMap = (object) [];
 
         /** @var Attachment|null $attachment */
