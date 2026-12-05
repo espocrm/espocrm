@@ -114,7 +114,7 @@ class DefaultFilter implements Filter
             !str_contains($attribute, '.') &&
             $this->metadataProvider->getFieldType($this->entityType, $attribute) === FieldType::PHONE
         ) {
-            if (!preg_match("#[0-9()\-+% ]+$#", $filter)) {
+            if (!preg_match("#^[0-9()\-+% ]+$#", $filter)) {
                 return;
             }
 
