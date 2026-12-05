@@ -239,7 +239,6 @@ class Extension implements Command
 
         if ($toKeep) {
             $io->writeLine("Extension '$name' is uninstalled.");
-            $io->setExitStatus(1);
 
             return;
         }
