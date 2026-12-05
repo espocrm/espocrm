@@ -42,6 +42,8 @@ class AfterUpgrade implements Script
 {
     private const string EXTENSION_FIELD_CANONICAL_NAME = 'canonicalName';
 
+    private const string EMAIL_FIELD_IS_IMPORTED = 'isImported';
+
     public function __construct(
         private EntityManager $entityManager,
         private SystemUser $systemUser,
@@ -57,7 +59,7 @@ class AfterUpgrade implements Script
     {
         $query = UpdateBuilder::create()
             ->in(Email::ENTITY_TYPE)
-            ->set([Email::FIELD_IS_IMPORTED => true])
+            ->set([self::EMAIL_FIELD_IS_IMPORTED => true])
             ->where([
                 Email::FIELD_STATUS => Email::STATUS_ARCHIVED,
                 Field::CREATED_BY . 'Id' => $this->systemUser->getId(),
