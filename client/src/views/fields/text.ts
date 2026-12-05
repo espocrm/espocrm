@@ -158,6 +158,8 @@ class TextFieldView<
 
     private autoHeightDisabled: boolean
 
+    private textareaResizeObserver: ResizeObserver | null = null
+
     private onKeyDownMarkdownBind: any
     private controlSeeMoreBind: any
     private onPasteBind: any
@@ -190,6 +192,8 @@ class TextFieldView<
 
         this.on('remove', () => {
             $(window).off('resize.see-more-' + this.cid);
+
+            this.disconnectTextareaResizeObserver();
 
             if (this.textAreaElement) {
                 this.textAreaElement.removeEventListener('keydown', this.onKeyDownMarkdownBind);
@@ -299,7 +303,8 @@ class TextFieldView<
         const clientHeight = this.$element?.prop('clientHeight');
 
         if (typeof lastHeight === 'undefined' && clientHeight === 0) {
-            setTimeout(this.controlTextareaHeight.bind(this), 10);
+            // Needed for mobile. Timeout does not work well.
+            this.controlTextareaHeightWhenVisible();
 
             return;
         }
@@ -370,6 +375,42 @@ class TextFieldView<
         }
     }
 
+    private controlTextareaHeightWhenVisible() {
+        const element = this.textAreaElement;
+
+        if (!element) {
+            return;
+        }
+
+        if (this.textareaResizeObserver) {
+            this.disconnectTextareaResizeObserver();
+        }
+
+        const observer = new ResizeObserver(() => {
+            if (this.textAreaElement !== element) {
+                this.disconnectTextareaResizeObserver();
+
+                return;
+            }
+
+            if (element.clientHeight === 0) {
+                return;
+            }
+
+            this.disconnectTextareaResizeObserver();
+            this.controlTextareaHeight();
+        });
+
+        this.textareaResizeObserver = observer;
+
+        observer.observe(element);
+    }
+
+    private disconnectTextareaResizeObserver() {
+        this.textareaResizeObserver?.disconnect();
+        this.textareaResizeObserver = null;
+    }
+
     protected isCut(): boolean {
         return !this.seeMoreText && !this.seeMoreDisabled;
     }
@@ -389,6 +430,8 @@ class TextFieldView<
     }
 
     protected afterRender() {
+        this.disconnectTextareaResizeObserver();
+
         this.textAreaElement = null;
 
         if (this.mode === this.MODE_EDIT) {
@@ -641,6 +684,14 @@ class TextFieldView<
     private _lastEnteredKeyIsEnter: boolean = false
 
     private onKeyDownMarkdown(event: KeyboardEvent) {
+        // An IME composition is in progress. The key is handled by the IME, the textarea must not be modified.
+        // noinspection JSDeprecatedSymbols
+        if (event.isComposing || event.keyCode === 229) {
+            this._lastEnteredKeyIsEnter = false;
+
+            return;
+        }
+
         const key = Espo.Utils.getKeyFromKeyEvent(event);
 
         if (key !== 'Enter') {
@@ -664,7 +715,7 @@ class TextFieldView<
         const {selectionStart, selectionEnd, value} = target;
 
         const before = value.substring(0, selectionStart);
-        const after = value.substring(selectionEnd);
+        //const after = value.substring(selectionEnd);
 
         // Last line, a list item syntax.
         const match = before.match(/(^|\n)( *[-*]|\d+\.) ([^\n]*)$/);
@@ -681,9 +732,11 @@ class TextFieldView<
 
         event.preventDefault();
 
+
         if (match[3].trim() === '' && lastEnteredKeyIsEnter) {
-            target.value = before.substring(0, match.index) + '\n' + after;
-            target.selectionStart = target.selectionEnd = target.value.length - after.length;
+            target.setSelectionRange(match.index ?? 0, selectionEnd);
+
+            this.insertTextIntoTextarea(target, '\n');
 
             this.controlTextareaHeight();
 
@@ -704,10 +757,22 @@ class TextFieldView<
 
         const newLine = "\n" + itemPart + " ";
 
-        target.value = before + newLine + after;
-        target.selectionStart = target.selectionEnd = target.value.length - after.length;
+        this.insertTextIntoTextarea(target, newLine);
 
         this.controlTextareaHeight();
+    }
+
+    private insertTextIntoTextarea(target: HTMLTextAreaElement, text: string) {
+        // Using execCommand rather than setting the value to preserve the undo history and not to reset
+        // the IME state (mobile keyboards re-initialize when the value is set programmatically).
+
+        // noinspection JSDeprecatedSymbols
+        if (document.execCommand('insertText', false, text)) {
+            return;
+        }
+
+        target.setRangeText(text, target.selectionStart, target.selectionEnd, 'end');
+        target.dispatchEvent(new Event('input', {bubbles: true}));
     }
 
     private handleKeyDownMarkdown(event: KeyboardEvent, key: string) {
