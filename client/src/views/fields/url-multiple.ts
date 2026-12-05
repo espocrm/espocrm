@@ -101,11 +101,9 @@ class UrlMultipleFieldView<
         }
 
         try {
-            if (decodeURIComponent(value) !== value) {
-                return value;
+            if (decodeURIComponent(value) === value) {
+                value = encodeURI(value);
             }
-
-            value = encodeURI(value);
         } catch (e) {
             console.warn(`Malformed URI ${value}.`);
         }
@@ -118,7 +116,6 @@ class UrlMultipleFieldView<
 
             return;
         }
-
 
         super.addValueFromUi(value);
     }
