@@ -1,0 +1,22 @@
+{
+    "sidePanels": {
+        "detail": [
+            "__APPEND__",
+            {
+                "name": "smartReminder",
+                "label": "Smart Reminder",
+                "view": "custom:views/lead/record/panels/smart-reminder",
+                "isForm": false
+            }
+        ],
+        "detailSmall": [
+            "__APPEND__",
+            {
+                "name": "smartReminder",
+                "label": "Smart Reminder",
+                "view": "custom:views/lead/record/panels/smart-reminder",
+                "isForm": false
+            }
+        ]
+    }
+}

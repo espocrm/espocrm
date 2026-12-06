@@ -8,5 +8,15 @@
         "route": "/AiSummarizer/summarize",
         "method": "post",
         "actionClassName": "Espo\\Custom\\Api\\PostAiSummarize"
+    },
+    {
+        "route": "/SmartReminder/suggestTiming",
+        "method": "post",
+        "actionClassName": "Espo\\Custom\\Api\\PostSmartReminderSuggestTiming"
+    },
+    {
+        "route": "/SmartReminder/status",
+        "method": "get",
+        "actionClassName": "Espo\\Custom\\Api\\GetSmartReminderStatus"
     }
 ]
