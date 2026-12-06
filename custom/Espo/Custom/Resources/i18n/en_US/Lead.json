@@ -1,0 +1,11 @@
+{
+    "fields": {
+        "smartReminderStatus": "Smart Reminder Status",
+        "smartReminderLastSentAt": "Last Reminder Sent",
+        "smartReminderLastContactReference": "Reminder Reference",
+        "smartReminderLastError": "Reminder Last Error"
+    },
+    "labels": {
+        "Smart Reminder": "Smart Reminder"
+    }
+}

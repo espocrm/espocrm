@@ -1,0 +1,45 @@
+{
+    "fields": {
+        "smartReminderStatus": {
+            "type": "enum",
+            "options": [
+                "Pending",
+                "Reminded",
+                "Contacted",
+                "Skipped"
+            ],
+            "default": "Pending",
+            "readOnly": true,
+            "layoutDetailDisabled": true,
+            "layoutListDisabled": true,
+            "layoutMassUpdateDisabled": true,
+            "importDisabled": true
+        },
+        "smartReminderLastSentAt": {
+            "type": "datetime",
+            "readOnly": true,
+            "layoutDetailDisabled": true,
+            "layoutListDisabled": true,
+            "layoutMassUpdateDisabled": true,
+            "importDisabled": true
+        },
+        "smartReminderLastContactReference": {
+            "type": "varchar",
+            "maxLength": 64,
+            "readOnly": true,
+            "layoutDetailDisabled": true,
+            "layoutListDisabled": true,
+            "layoutMassUpdateDisabled": true,
+            "importDisabled": true
+        },
+        "smartReminderLastError": {
+            "type": "varchar",
+            "maxLength": 255,
+            "readOnly": true,
+            "layoutDetailDisabled": true,
+            "layoutListDisabled": true,
+            "layoutMassUpdateDisabled": true,
+            "importDisabled": true
+        }
+    }
+}

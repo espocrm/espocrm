@@ -1,0 +1,7 @@
+{
+    "ProcessSmartLeadReminders": {
+        "jobClassName": "Espo\\Custom\\Jobs\\ProcessSmartLeadReminders",
+        "scheduling": "0 * * * *",
+        "isDefault": true
+    }
+}
