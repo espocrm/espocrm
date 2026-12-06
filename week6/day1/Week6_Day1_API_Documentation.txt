@@ -1,0 +1,105 @@
+================================================================================
+EspoCRM Internship - Week 6 Day 1 API Documentation
+Feature: Smart Reminders (Inactivity Status & Groq AI Follow-Up Timing)
+================================================================================
+
+Base URL (local): http://localhost/api/v1
+Authentication: Required on all endpoints (EspoCRM Session cookie or X-Api-Key header).
+Permissions: Authenticated non-system CRM user with Lead "read" scope & record ACL.
+
+--------------------------------------------------------------------------------
+1. GET /api/v1/SmartReminder/status
+--------------------------------------------------------------------------------
+Description:
+  Computes and returns the Lead's last logged contact timestamp, inactivity
+  duration in days, eligibility status, reminder tracking state, and suggested
+  next action.
+
+Query Parameters:
+  - leadId (string, required): Valid EspoCRM Lead record ID.
+
+Success Response (200 OK):
+{
+  "success": true,
+  "leadId": "6753a1b2c3d4e5f6a1b2c3d4",
+  "leadName": "Priya Sharma",
+  "lastContactedAt": "2026-12-03T10:00:00+05:30",
+  "referenceAt": "2026-12-03T10:00:00+05:30",
+  "hasContactHistory": true,
+  "inactiveDays": 3,
+  "thresholdDays": 3,
+  "reminderStatus": "Pending",
+  "lastReminderSentAt": null,
+  "eligible": true,
+  "ineligibilityReason": null,
+  "suggestedNextAction": "Send a personalized follow-up email or schedule a check-in call (3 days since last contact).",
+  "timeZone": "Asia/Kolkata"
+}
+
+Error Responses:
+  - 400 Bad Request: Missing or syntactically invalid `leadId`.
+  - 403 Forbidden: Unauthenticated user, system user, or Lead read ACL denied.
+  - 404 Not Found: Lead does not exist or is soft-deleted.
+
+--------------------------------------------------------------------------------
+2. POST /api/v1/SmartReminder/suggestTiming
+--------------------------------------------------------------------------------
+Description:
+  Analyzes a Lead's metadata and real EspoCRM activity history (Held Calls,
+  Held Meetings, Sent/Archived Emails, Completed Tasks, Stream Notes, and
+  upcoming planned activities) via Groq AI (`openai/gpt-oss-20b`) and returns
+  a validated follow-up timing recommendation. Falls back to deterministic
+  next-business-hour scheduling when Groq is unavailable.
+
+Request Headers:
+  Content-Type: application/json
+  X-Api-Key: <USER_API_KEY>   (or active EspoCRM browser session)
+
+Request Body:
+{
+  "leadId": "6753a1b2c3d4e5f6a1b2c3d4"
+}
+
+Success Response - Groq AI (200 OK):
+{
+  "success": true,
+  "suggested_follow_up": "2026-12-07T10:30:00+05:30",
+  "confidence": "medium",
+  "reason": "The lead completed a morning discovery call on 2026-12-03 and has had no follow-up for 3 days.",
+  "recommended_action": "Send a follow-up email",
+  "source": "groq_ai",
+  "fallback": false,
+  "has_history": true,
+  "interaction_count": 2,
+  "upcoming_count": 0,
+  "model": "openai/gpt-oss-20b"
+}
+
+Success Response - Deterministic Fallback when Groq Unavailable (200 OK):
+{
+  "success": true,
+  "suggested_follow_up": "2026-12-07T10:30:00+05:30",
+  "confidence": "low",
+  "reason": "Deterministic fallback scheduled for the next business window (based on limited interaction history) because Groq AI is currently unavailable (AI_TIMEOUT).",
+  "recommended_action": "Send a follow-up email",
+  "source": "deterministic_fallback",
+  "fallback": true,
+  "fallback_reason": "AI_TIMEOUT",
+  "has_history": false,
+  "interaction_count": 0,
+  "upcoming_count": 0,
+  "model": "openai/gpt-oss-20b"
+}
+
+Error Responses:
+  - 400 Bad Request: Invalid JSON body, missing `leadId`, or invalid `leadId`.
+    {
+      "success": false,
+      "error": {
+        "code": "INVALID_INPUT",
+        "message": "Parameter `leadId` is required and must be a valid CRM ID."
+      }
+    }
+  - 403 Forbidden: Unauthenticated user, system user, or Lead read ACL denied.
+  - 404 Not Found: Lead does not exist or is soft-deleted.
+================================================================================
