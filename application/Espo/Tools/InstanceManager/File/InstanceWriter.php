@@ -62,6 +62,8 @@ class InstanceWriter
             if ($meta->params !== []) {
                 $it->params = (object) $meta->params;
             }
+
+            $repositoriesRaw[] = $it;
         }
 
         $requirementsRaw = [];
