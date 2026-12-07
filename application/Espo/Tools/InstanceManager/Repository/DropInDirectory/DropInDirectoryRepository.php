@@ -49,6 +49,7 @@ class DropInDirectoryRepository implements Repository
     public function __construct(
         private FileManager $fileManager,
         private IntegrityUtil $integrityUtil,
+        private ZipOpener $zipOpener,
         private string $url,
     ) {}
 
@@ -119,15 +120,9 @@ class DropInDirectoryRepository implements Repository
 
     private function extractRelease(string $dir, string $file, string $name): Release
     {
-        $zip = new ZipArchive();
-
         $filePath = $dir . $file;
 
-        $openResult = $zip->open($filePath);
-
-        if ($openResult !== true) {
-            throw new RuntimeException("Could not open archive '$file'.");
-        }
+        $zip = $this->zipOpener->open($filePath);
 
         try {
             return $this->extractReleaseInternal(
