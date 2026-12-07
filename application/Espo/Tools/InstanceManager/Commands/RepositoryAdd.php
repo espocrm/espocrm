@@ -34,6 +34,7 @@ use Espo\Core\Console\Command\Params;
 use Espo\Core\Console\IO;
 use Espo\Tools\InstanceManager\InstanceManager;
 use Espo\Tools\InstanceManager\Repository\Espo\EspoRepositoryFactory;
+use Espo\Tools\InstanceManager\Repository\RepositoryTypeRegistry;
 use Espo\Tools\InstanceManager\RepositoryMeta;
 use RuntimeException;
 
@@ -44,6 +45,7 @@ class RepositoryAdd implements Command
 {
     public function __construct(
         private InstanceManager $instanceManager,
+        private RepositoryTypeRegistry $typeRegistry,
     ) {}
 
     public function run(Params $params, IO $io): void
@@ -58,6 +60,10 @@ class RepositoryAdd implements Command
 
         if (!$url) {
             throw new RuntimeException("No URL argument.");
+        }
+
+        if (!$this->typeRegistry->isSupported($type)) {
+            throw new RuntimeException("Type '$type' is not supported.");
         }
 
         $owns = null;

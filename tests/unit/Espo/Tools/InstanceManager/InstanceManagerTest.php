@@ -39,6 +39,7 @@ use Espo\Tools\InstanceManager\LockRegistry;
 use Espo\Tools\InstanceManager\Release;
 use Espo\Tools\InstanceManager\Repository\Espo\EspoRepositoryFactory;
 use Espo\Tools\InstanceManager\Repository\RepositoryFactory;
+use Espo\Tools\InstanceManager\Repository\RepositoryTypeRegistry;
 use Espo\Tools\InstanceManager\RepositoryManager;
 use Espo\Tools\InstanceManager\RepositoryMeta;
 use Espo\Tools\InstanceManager\RepositoryRegistry;
@@ -98,6 +99,7 @@ class InstanceManagerTest extends TestCase
             instanceWriter: $this->createStub(InstanceWriter::class),
             lockReader: $this->createStub(LockReader::class),
             lockWriter: $this->createStub(LockWriter::class),
+            repositoryTypeRegistry: new RepositoryTypeRegistry(),
         );
     }
 
