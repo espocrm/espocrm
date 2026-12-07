@@ -29,7 +29,7 @@
 
 namespace tests\unit\Espo\Tools\InstanceManager\Util;
 
-use Espo\Tools\InstanceManager\PackageRequire\StabilityLevel;
+use Espo\Tools\InstanceManager\Process\PackageRequire\StabilityLevel;
 use Espo\Tools\InstanceManager\Release;
 use Espo\Tools\InstanceManager\Release\Requirements;
 use Espo\Tools\InstanceManager\Util\ConstraintUtil;

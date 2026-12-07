@@ -27,11 +27,11 @@
  * these Appropriate Legal Notices must retain the display of the "EspoCRM" word.
  ************************************************************************/
 
-namespace Espo\Tools\InstanceManager\Update;
+namespace Espo\Tools\InstanceManager\Process\Update;
 
 use Espo\Core\Console\IO;
-use Espo\Tools\InstanceManager\Install\InstallProcessor;
-use Espo\Tools\InstanceManager\Install\Params as InstallParams;
+use Espo\Tools\InstanceManager\Process\Install\InstallProcessor;
+use Espo\Tools\InstanceManager\Process\Install\Params as InstallParams;
 use Espo\Tools\InstanceManager\InstallManager;
 use Espo\Tools\InstanceManager\InstanceManager;
 use Espo\Tools\InstanceManager\Release;

@@ -32,8 +32,8 @@ namespace Espo\Tools\InstanceManager\Commands;
 use Espo\Core\Console\Command;
 use Espo\Core\Console\Command\Params;
 use Espo\Core\Console\IO;
-use Espo\Tools\InstanceManager\Update\Params as UpdateParams;
-use Espo\Tools\InstanceManager\Update\UpdateProcessor;
+use Espo\Tools\InstanceManager\Process\Update\Params as UpdateParams;
+use Espo\Tools\InstanceManager\Process\Update\UpdateProcessor;
 
 class Update implements Command
 {

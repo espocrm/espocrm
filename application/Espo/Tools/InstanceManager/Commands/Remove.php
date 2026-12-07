@@ -31,9 +31,9 @@ namespace Espo\Tools\InstanceManager\Commands;
 
 use Espo\Core\Console\Command;
 use Espo\Core\Console\Command\Params;
-use Espo\Tools\InstanceManager\Remove\Params as RemoveParams;
+use Espo\Tools\InstanceManager\Process\Remove\Params as RemoveParams;
 use Espo\Core\Console\IO;
-use Espo\Tools\InstanceManager\Remove\RemoveProcessor;
+use Espo\Tools\InstanceManager\Process\Remove\RemoveProcessor;
 
 /**
  * @noinspection PhpUnused

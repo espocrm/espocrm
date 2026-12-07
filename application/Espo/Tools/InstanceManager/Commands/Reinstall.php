@@ -32,8 +32,8 @@ namespace Espo\Tools\InstanceManager\Commands;
 use Espo\Core\Console\Command;
 use Espo\Core\Console\Command\Params;
 use Espo\Core\Console\IO;
-use Espo\Tools\InstanceManager\Reinstall\Params as ReinstallParams;
-use Espo\Tools\InstanceManager\Reinstall\ReinstallProcessor;
+use Espo\Tools\InstanceManager\Process\Reinstall\Params as ReinstallParams;
+use Espo\Tools\InstanceManager\Process\Reinstall\ReinstallProcessor;
 
 /**
  * @noinspection PhpUnused

@@ -27,7 +27,7 @@
  * these Appropriate Legal Notices must retain the display of the "EspoCRM" word.
  ************************************************************************/
 
-namespace Espo\Tools\InstanceManager\Update;
+namespace Espo\Tools\InstanceManager\Process\Update;
 
 readonly class Params
 {

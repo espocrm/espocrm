@@ -30,7 +30,7 @@
 namespace Espo\Tools\InstanceManager\Util;
 
 use Composer\Semver\VersionParser;
-use Espo\Tools\InstanceManager\PackageRequire\StabilityLevel;
+use Espo\Tools\InstanceManager\Process\PackageRequire\StabilityLevel;
 use Espo\Tools\InstanceManager\Requirement;
 use Exception;
 use LogicException;

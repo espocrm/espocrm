@@ -32,8 +32,8 @@ namespace Espo\Tools\InstanceManager\Commands;
 use Espo\Core\Console\Command;
 use Espo\Core\Console\Command\Params;
 use Espo\Core\Console\IO;
-use Espo\Tools\InstanceManager\Install\InstallProcessor;
-use Espo\Tools\InstanceManager\Install\Params as InstallParams;
+use Espo\Tools\InstanceManager\Process\Install\InstallProcessor;
+use Espo\Tools\InstanceManager\Process\Install\Params as InstallParams;
 
 class Install implements Command
 {

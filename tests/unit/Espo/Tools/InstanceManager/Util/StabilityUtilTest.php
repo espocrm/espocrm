@@ -29,7 +29,7 @@
 
 namespace tests\unit\Espo\Tools\InstanceManager\Util;
 
-use Espo\Tools\InstanceManager\PackageRequire\StabilityLevel;
+use Espo\Tools\InstanceManager\Process\PackageRequire\StabilityLevel;
 use Espo\Tools\InstanceManager\Util\StabilityUtil;
 use PHPUnit\Framework\Attributes\DataProvider;
 use PHPUnit\Framework\TestCase;

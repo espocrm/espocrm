@@ -29,8 +29,8 @@
 
 namespace tests\unit\Espo\Tools\InstanceManager\Install;
 
-use Espo\Tools\InstanceManager\Install\InstallProcessor;
-use Espo\Tools\InstanceManager\Install\Params;
+use Espo\Tools\InstanceManager\Process\Install\InstallProcessor;
+use Espo\Tools\InstanceManager\Process\Install\Params;
 use Espo\Tools\InstanceManager\Util\ConstraintUtil;
 use RuntimeException;
 use tests\unit\Espo\Tools\InstanceManager\ProcessorTestCase;

@@ -27,7 +27,7 @@
  * these Appropriate Legal Notices must retain the display of the "EspoCRM" word.
  ************************************************************************/
 
-namespace Espo\Tools\InstanceManager\Remove;
+namespace Espo\Tools\InstanceManager\Process\PackageRequire;
 
 readonly class Params
 {
@@ -36,7 +36,8 @@ readonly class Params
      */
     public function __construct(
         public array $items,
-        public bool $noInstall,
-        public bool $dryRun,
+        public bool $noInstall = false,
+        public bool $noUpdate = false,
+        public bool $dryRun = false,
     ) {}
 }
