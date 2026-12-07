@@ -30,6 +30,7 @@
 namespace tests\unit\Espo\Tools\InstanceManager\Util;
 
 use Espo\Core\Utils\Config\SystemConfig;
+use Espo\Tools\InstanceManager\Release;
 use Espo\Tools\InstanceManager\Release\Requirements;
 use Espo\Tools\InstanceManager\Util\PhpVersionProvider;
 use Espo\Tools\InstanceManager\Util\RequirementsUtil;
@@ -119,5 +120,88 @@ class RequirementsUtilTest extends TestCase
             'php fails' => ['^9.0', '>=8.4', false],
             'both fail' => ['^10.0', '>=8.4', false],
         ];
+    }
+
+    /**
+     * @param array<string, string> $extensions
+     */
+    private function createRelease(string $name, string $version, array $extensions = []): Release
+    {
+        return new Release(
+            name: $name,
+            version: $version,
+            integrity: null,
+            requirements: new Requirements('*', '*', $extensions),
+        );
+    }
+
+    public function testMassCheckDependenciesEmpty(): void
+    {
+        $this->assertSame([], RequirementsUtil::massCheckDependencies([]));
+    }
+
+    public function testMassCheckDependenciesSatisfied(): void
+    {
+        $releases = [
+            $this->createRelease('app', '1.0.0', ['lib' => '^2.0', 'util' => '>=1.1']),
+            $this->createRelease('lib', '2.3.0', ['util' => '^1.0']),
+            $this->createRelease('util', '1.4.0'),
+        ];
+
+        $this->assertSame([], RequirementsUtil::massCheckDependencies($releases));
+    }
+
+    public function testMassCheckDependenciesMissing(): void
+    {
+        $releases = [
+            $this->createRelease('app', '1.0.0', ['lib' => '^2.0']),
+        ];
+
+        $this->assertSame(
+            [
+                "'app' 1.0.0 requires 'lib' ^2.0, which is missing. Add it with `bin/instance require lib`, " .
+                "or run update if it is already required.",
+            ],
+            RequirementsUtil::massCheckDependencies($releases)
+        );
+    }
+
+    public function testMassCheckDependenciesVersionMismatch(): void
+    {
+        $releases = [
+            $this->createRelease('app', '1.0.0', ['lib' => '^2.0']),
+            $this->createRelease('lib', '3.0.0'),
+        ];
+
+        $this->assertSame(
+            ["'app' 1.0.0 requires 'lib' ^2.0, but 3.0.0 is selected."],
+            RequirementsUtil::massCheckDependencies($releases)
+        );
+    }
+
+    public function testMassCheckDependenciesPreReleaseWithinRange(): void
+    {
+        $releases = [
+            $this->createRelease('app', '1.0.0', ['lib' => '^2.0']),
+            $this->createRelease('lib', '2.1.0-beta1'),
+        ];
+
+        $this->assertSame([], RequirementsUtil::massCheckDependencies($releases));
+    }
+
+    public function testMassCheckDependenciesMultipleProblems(): void
+    {
+        $releases = [
+            $this->createRelease('app', '1.0.0', ['lib' => '^2.0', 'missing' => '*']),
+            $this->createRelease('lib', '1.5.0', ['util' => '>=2.0']),
+            $this->createRelease('util', '1.0.0'),
+        ];
+
+        $problems = RequirementsUtil::massCheckDependencies($releases);
+
+        $this->assertCount(3, $problems);
+        $this->assertSame("'app' 1.0.0 requires 'lib' ^2.0, but 1.5.0 is selected.", $problems[0]);
+        $this->assertStringStartsWith("'app' 1.0.0 requires 'missing' *, which is missing.", $problems[1]);
+        $this->assertSame("'lib' 1.5.0 requires 'util' >=2.0, but 1.0.0 is selected.", $problems[2]);
     }
 }
