@@ -51,7 +51,7 @@ class LockWriter
                 'requirements' => (object) [
                     'espo' => $release->requirements->espo,
                     'php' => $release->requirements->php,
-                    'extensions' => (object) $release->requirements->extensions,
+                    'dependencies' => (object) $release->requirements->dependencies,
                 ],
                 'repository' => $release->repositoryName,
             ];

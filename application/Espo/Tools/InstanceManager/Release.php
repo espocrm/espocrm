@@ -37,7 +37,7 @@ final readonly class Release
      * @param string $name A package name.
      * @param string $version A version.
      * @param ?string $integrity Null if the source doesn't provide one.
-     * @param Requirements $requirements Espo/PHP/extensions constraints.
+     * @param Requirements $requirements Espo/PHP/dependency constraints.
      * @param string $repositoryName A repository name.
      */
     public function __construct(

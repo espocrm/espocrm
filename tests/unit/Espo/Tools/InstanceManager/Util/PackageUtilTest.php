@@ -39,12 +39,12 @@ use RuntimeException;
 class PackageUtilTest extends TestCase
 {
     /**
-     * @param array<string, string> $extensions
+     * @param array<string, string> $dependencies
      */
     private function createRelease(
         string $name,
         string $version,
-        array $extensions = [],
+        array $dependencies = [],
         string $repositoryName = '',
         ?string $integrity = null,
     ): Release {
@@ -56,7 +56,7 @@ class PackageUtilTest extends TestCase
             requirements: new Requirements(
                 espo: '*',
                 php: '*',
-                extensions: $extensions,
+                dependencies: $dependencies,
             ),
             repositoryName: $repositoryName,
         );
@@ -158,7 +158,7 @@ class PackageUtilTest extends TestCase
         $requirements = new Requirements(
             espo: '>=9.0',
             php: '>=8.2',
-            extensions: ['dep' => '^1.0'],
+            dependencies: ['dep' => '^1.0'],
         );
 
         $release = new Release(
@@ -289,7 +289,7 @@ class PackageUtilTest extends TestCase
     public function testSortByDependencyDepthSimple(): void
     {
         $releases = [
-            $this->createRelease('app', '1.0.0', extensions: ['lib' => '^1.0']),
+            $this->createRelease('app', '1.0.0', dependencies: ['lib' => '^1.0']),
             $this->createRelease('lib', '1.0.0'),
         ];
 
@@ -301,9 +301,9 @@ class PackageUtilTest extends TestCase
     public function testSortByDependencyDepthChain(): void
     {
         $releases = [
-            $this->createRelease('a', '1.0.0', extensions: ['b' => '*']),
-            $this->createRelease('b', '1.0.0', extensions: ['c' => '*']),
-            $this->createRelease('c', '1.0.0', extensions: ['d' => '*']),
+            $this->createRelease('a', '1.0.0', dependencies: ['b' => '*']),
+            $this->createRelease('b', '1.0.0', dependencies: ['c' => '*']),
+            $this->createRelease('c', '1.0.0', dependencies: ['d' => '*']),
             $this->createRelease('d', '1.0.0'),
         ];
 
@@ -315,9 +315,9 @@ class PackageUtilTest extends TestCase
     public function testSortByDependencyDepthDiamond(): void
     {
         $releases = [
-            $this->createRelease('top', '1.0.0', extensions: ['left' => '*', 'right' => '*']),
-            $this->createRelease('right', '1.0.0', extensions: ['base' => '*']),
-            $this->createRelease('left', '1.0.0', extensions: ['base' => '*']),
+            $this->createRelease('top', '1.0.0', dependencies: ['left' => '*', 'right' => '*']),
+            $this->createRelease('right', '1.0.0', dependencies: ['base' => '*']),
+            $this->createRelease('left', '1.0.0', dependencies: ['base' => '*']),
             $this->createRelease('base', '1.0.0'),
         ];
 
@@ -331,9 +331,9 @@ class PackageUtilTest extends TestCase
     {
         // 'base' is required directly by 'top' and indirectly via 'mid'.
         $releases = [
-            $this->createRelease('top', '1.0.0', extensions: ['base' => '*', 'mid' => '*']),
+            $this->createRelease('top', '1.0.0', dependencies: ['base' => '*', 'mid' => '*']),
             $this->createRelease('base', '1.0.0'),
-            $this->createRelease('mid', '1.0.0', extensions: ['base' => '*']),
+            $this->createRelease('mid', '1.0.0', dependencies: ['base' => '*']),
         ];
 
         $result = PackageUtil::sortByDependencyDepth($releases);
@@ -344,8 +344,8 @@ class PackageUtilTest extends TestCase
     public function testSortByDependencyDepthIndependentTreesStable(): void
     {
         $releases = [
-            $this->createRelease('x-app', '1.0.0', extensions: ['x-lib' => '*']),
-            $this->createRelease('y-app', '1.0.0', extensions: ['y-lib' => '*']),
+            $this->createRelease('x-app', '1.0.0', dependencies: ['x-lib' => '*']),
+            $this->createRelease('y-app', '1.0.0', dependencies: ['y-lib' => '*']),
             $this->createRelease('standalone', '1.0.0'),
             $this->createRelease('y-lib', '1.0.0'),
             $this->createRelease('x-lib', '1.0.0'),
@@ -359,7 +359,7 @@ class PackageUtilTest extends TestCase
     public function testSortByDependencyDepthIgnoresMissingDependencies(): void
     {
         $releases = [
-            $this->createRelease('a', '1.0.0', extensions: ['not-in-list' => '*']),
+            $this->createRelease('a', '1.0.0', dependencies: ['not-in-list' => '*']),
             $this->createRelease('b', '1.0.0'),
         ];
 
@@ -371,8 +371,8 @@ class PackageUtilTest extends TestCase
     public function testSortByDependencyDepthIgnoresSelfDependency(): void
     {
         $releases = [
-            $this->createRelease('a', '1.0.0', extensions: ['a' => '*']),
-            $this->createRelease('b', '1.0.0', extensions: ['a' => '*']),
+            $this->createRelease('a', '1.0.0', dependencies: ['a' => '*']),
+            $this->createRelease('b', '1.0.0', dependencies: ['a' => '*']),
         ];
 
         $result = PackageUtil::sortByDependencyDepth($releases);
@@ -384,7 +384,7 @@ class PackageUtilTest extends TestCase
     {
         // Numeric string array keys get cast to int by PHP.
         $releases = [
-            $this->createRelease('app', '1.0.0', extensions: ['123' => '*']), // @phpstan-ignore argument.type
+            $this->createRelease('app', '1.0.0', dependencies: ['123' => '*']), // @phpstan-ignore argument.type
             $this->createRelease('123', '1.0.0'),
         ];
 
@@ -396,7 +396,7 @@ class PackageUtilTest extends TestCase
     public function testSortByDependencyDepthReturnsList(): void
     {
         $releases = [
-            'first' => $this->createRelease('app', '1.0.0', extensions: ['lib' => '*']),
+            'first' => $this->createRelease('app', '1.0.0', dependencies: ['lib' => '*']),
             'second' => $this->createRelease('lib', '1.0.0'),
         ];
 
@@ -408,7 +408,7 @@ class PackageUtilTest extends TestCase
 
     public function testSortByDependencyDepthReturnsSameInstances(): void
     {
-        $app = $this->createRelease('app', '1.0.0', extensions: ['lib' => '*']);
+        $app = $this->createRelease('app', '1.0.0', dependencies: ['lib' => '*']);
         $lib = $this->createRelease('lib', '1.0.0');
 
         $result = PackageUtil::sortByDependencyDepth([$app, $lib]);
@@ -420,8 +420,8 @@ class PackageUtilTest extends TestCase
     public function testSortByDependencyDepthCircularThrows(): void
     {
         $releases = [
-            $this->createRelease('a', '1.0.0', extensions: ['b' => '*']),
-            $this->createRelease('b', '1.0.0', extensions: ['a' => '*']),
+            $this->createRelease('a', '1.0.0', dependencies: ['b' => '*']),
+            $this->createRelease('b', '1.0.0', dependencies: ['a' => '*']),
         ];
 
         $this->expectException(RuntimeException::class);
@@ -432,9 +432,9 @@ class PackageUtilTest extends TestCase
     public function testSortByDependencyDepthIndirectCircularThrows(): void
     {
         $releases = [
-            $this->createRelease('a', '1.0.0', extensions: ['b' => '*']),
-            $this->createRelease('b', '1.0.0', extensions: ['c' => '*']),
-            $this->createRelease('c', '1.0.0', extensions: ['a' => '*']),
+            $this->createRelease('a', '1.0.0', dependencies: ['b' => '*']),
+            $this->createRelease('b', '1.0.0', dependencies: ['c' => '*']),
+            $this->createRelease('c', '1.0.0', dependencies: ['a' => '*']),
             $this->createRelease('d', '1.0.0'),
         ];
 

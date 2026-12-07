@@ -126,13 +126,13 @@ class LockReader
             throw new RuntimeException("No 'repository' for package '$name' in lock file");
         }
 
-        $requirementsExtensions = ($it->requirements->extensions ?? null) ?
-            get_object_vars($it->requirements->extensions) : [];
+        $requirementsDependencies = ($it->requirements->dependencies ?? null) ?
+            get_object_vars($it->requirements->dependencies) : [];
 
         $requirements = new Release\Requirements(
             espo: $it->requirements->espo ?? throw new RuntimeException("No 'espo' requirements for package '$name'."),
             php: $it->requirements->php ?? '*',
-            extensions: $requirementsExtensions,
+            dependencies: $requirementsDependencies,
         );
 
         return new Release(

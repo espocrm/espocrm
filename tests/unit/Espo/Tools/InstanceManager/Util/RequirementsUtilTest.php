@@ -94,11 +94,11 @@ class RequirementsUtilTest extends TestCase
         ];
     }
 
-    public function testCheckExtensions(): void
+    public function testCheckDependencies(): void
     {
         $util = $this->createUtil('9.0.0', '8.3.0');
 
-        $this->assertTrue($util->checkExtensions(new Requirements('*', '*', ['other' => '^1.0'])));
+        $this->assertTrue($util->checkDependencies(new Requirements('*', '*', ['other' => '^1.0'])));
     }
 
     #[DataProvider('checkProvider')]
@@ -123,15 +123,15 @@ class RequirementsUtilTest extends TestCase
     }
 
     /**
-     * @param array<string, string> $extensions
+     * @param array<string, string> $dependencies
      */
-    private function createRelease(string $name, string $version, array $extensions = []): Release
+    private function createRelease(string $name, string $version, array $dependencies = []): Release
     {
         return new Release(
             name: $name,
             version: $version,
             integrity: null,
-            requirements: new Requirements('*', '*', $extensions),
+            requirements: new Requirements('*', '*', $dependencies),
         );
     }
 

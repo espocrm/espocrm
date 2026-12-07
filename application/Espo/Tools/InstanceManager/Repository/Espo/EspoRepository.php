@@ -233,13 +233,13 @@ class EspoRepository implements Repository
         $version = $it->version ?? throw new RuntimeException("No version.");
         $integrity = $it->integrity ?? null;
 
-        $requirementsExtensions = ($it->requirements->extensions ?? null) ?
-            get_object_vars($it->requirements->extensions) : [];
+        $requirementsDependencies = ($it->requirements->dependencies ?? null) ?
+            get_object_vars($it->requirements->dependencies) : [];
 
         $requirements = new Release\Requirements(
             espo: $it->requirements->espo ?? throw new RuntimeException("No 'espo' requirements."),
             php: $it->requirements->php ?? '*',
-            extensions: $requirementsExtensions,
+            dependencies: $requirementsDependencies,
         );
 
         return new Release(

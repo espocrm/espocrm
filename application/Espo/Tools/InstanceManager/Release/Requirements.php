@@ -34,11 +34,11 @@ final readonly class Requirements
     /**
      * @param string $espo EspoCRM version requirements.
      * @param string $php PHP version requirements.
-     * @param array<string, string> $extensions Extension requirements.
+     * @param array<string, string> $dependencies Required packages. A canonical name => version constraint.
      */
     public function __construct(
         public string $espo,
         public string $php,
-        public array $extensions = [],
+        public array $dependencies = [],
     ) {}
 }

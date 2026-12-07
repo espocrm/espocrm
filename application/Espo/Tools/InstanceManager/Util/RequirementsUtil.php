@@ -53,7 +53,7 @@ class RequirementsUtil
             return false;
         }
 
-        if (!$this->checkExtensions($requirements)) {
+        if (!$this->checkDependencies($requirements)) {
             return false;
         }
 
@@ -77,7 +77,7 @@ class RequirementsUtil
      *
      * @todo Consider supporting
      */
-    public function checkExtensions(Requirements $requirements): bool
+    public function checkDependencies(Requirements $requirements): bool
     {
         return true;
     }
@@ -93,7 +93,7 @@ class RequirementsUtil
         $map = array_column($releases, null, 'name');
 
         foreach ($releases as $release) {
-            foreach ($release->requirements->extensions as $depName => $constraint) {
+            foreach ($release->requirements->dependencies as $depName => $constraint) {
                 $depRelease = $map[$depName] ?? null;
 
                 if (!$depRelease) {

@@ -247,10 +247,10 @@ class InstallProcessor
             $output = false;
         }
 
-        if (!$this->requirementsUtil->checkExtensions($requirements)) {
-            $part = implode(', ', array_keys($requirements->extensions));
+        if (!$this->requirementsUtil->checkDependencies($requirements)) {
+            $part = implode(', ', array_keys($requirements->dependencies));
 
-            $io->writeLine("$namePart does not satisfy the dependent extensions requirement '$part'.");
+            $io->writeLine("$namePart does not satisfy the dependencies requirement '$part'.");
 
             $output = false;
         }

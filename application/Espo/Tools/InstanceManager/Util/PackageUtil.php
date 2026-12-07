@@ -102,7 +102,7 @@ class PackageUtil
         $dependents = [];
 
         foreach ($releases as $release) {
-            foreach (array_keys($release->requirements->extensions) as $dependency) {
+            foreach (array_keys($release->requirements->dependencies) as $dependency) {
                 $dependency = (string) $dependency;
 
                 if ($dependency === $release->name || !isset($names[$dependency])) {

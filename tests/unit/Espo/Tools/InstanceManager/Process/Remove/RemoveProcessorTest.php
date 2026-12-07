@@ -139,7 +139,7 @@ class RemoveProcessorTest extends ProcessorTestCase
                 name: 'ext-b',
                 version: '2.1.0',
                 integrity: null,
-                requirements: new Release\Requirements(espo: '*', php: '*', extensions: ['ext-a' => '^1.0']),
+                requirements: new Release\Requirements(espo: '*', php: '*', dependencies: ['ext-a' => '^1.0']),
             )
         );
         $this->installedNames = ['ext-a', 'ext-b'];

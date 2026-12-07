@@ -87,7 +87,7 @@ class LockWriterTest extends TestCase
                         "requirements": {
                             "espo": ">=9.0",
                             "php": ">=8.3",
-                            "extensions": {"ext-b": "^2.0"}
+                            "dependencies": {"ext-b": "^2.0"}
                         },
                         "repository": "main"
                     },
@@ -97,7 +97,7 @@ class LockWriterTest extends TestCase
                         "requirements": {
                             "espo": "*",
                             "php": "*",
-                            "extensions": {}
+                            "dependencies": {}
                         },
                         "repository": "main"
                     }

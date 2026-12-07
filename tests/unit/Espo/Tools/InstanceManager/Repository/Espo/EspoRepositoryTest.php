@@ -180,7 +180,7 @@ class EspoRepositoryTest extends TestCase
                         'requirements' => [
                             'espo' => '>=9.0',
                             'php' => '>=8.3',
-                            'extensions' => ['other-ext' => '^2.0'],
+                            'dependencies' => ['other-ext' => '^2.0'],
                         ],
                     ],
                     [
@@ -204,7 +204,7 @@ class EspoRepositoryTest extends TestCase
                 requirements: new Release\Requirements(
                     espo: '>=9.0',
                     php: '>=8.3',
-                    extensions: ['other-ext' => '^2.0'],
+                    dependencies: ['other-ext' => '^2.0'],
                 ),
             ),
             $releases[0]
@@ -213,7 +213,7 @@ class EspoRepositoryTest extends TestCase
         // Defaults for omitted fields.
         $this->assertNull($releases[1]->integrity);
         $this->assertSame('*', $releases[1]->requirements->php);
-        $this->assertSame([], $releases[1]->requirements->extensions);
+        $this->assertSame([], $releases[1]->requirements->dependencies);
 
         // The discovery document is fetched only once.
         $repository->fetchReleases('my-ext');

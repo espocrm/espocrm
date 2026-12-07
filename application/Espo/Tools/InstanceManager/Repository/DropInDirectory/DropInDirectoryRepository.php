@@ -213,7 +213,7 @@ class DropInDirectoryRepository implements Repository
             throw new RuntimeException("Bad 'dependencies' in manifest in '$file'.");
         }
 
-        $extensions = $this->prepareExtensions($file, $dependencies);
+        $preparedDependencies = $this->prepareDependencies($file, $dependencies);
 
         return new Release(
             name: $name,
@@ -222,7 +222,7 @@ class DropInDirectoryRepository implements Repository
             requirements: new Release\Requirements(
                 espo: $acceptableVersions ? implode(' || ', $acceptableVersions) : '*',
                 php: $php ? implode(' || ', $php) : '*',
-                extensions: $extensions,
+                dependencies: $preparedDependencies,
             )
         );
     }
@@ -230,9 +230,9 @@ class DropInDirectoryRepository implements Repository
     /**
      * @return array<string, string>
      */
-    private function prepareExtensions(string $file, stdClass $dependencies): array
+    private function prepareDependencies(string $file, stdClass $dependencies): array
     {
-        $extensions = array_map(function ($it) use ($file) {
+        $output = array_map(function ($it) use ($file) {
             if (is_string($it)) {
                 return $it;
             }
@@ -243,8 +243,8 @@ class DropInDirectoryRepository implements Repository
         }, get_object_vars($dependencies));
 
         return array_combine(
-            keys: array_map(fn ($key) => CanonicalNameUtil::toCanonicalName($key), array_keys($extensions)),
-            values: $extensions,
+            keys: array_map(fn ($key) => CanonicalNameUtil::toCanonicalName($key), array_keys($output)),
+            values: $output,
         );
     }
 }

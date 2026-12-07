@@ -88,7 +88,7 @@ class ReinstallProcessorTest extends ProcessorTestCase
                 name: 'ext-a',
                 version: '1.0.0',
                 integrity: null,
-                requirements: new Release\Requirements(espo: '*', php: '*', extensions: ['ext-b' => '^2.0']),
+                requirements: new Release\Requirements(espo: '*', php: '*', dependencies: ['ext-b' => '^2.0']),
             )
         );
 
