@@ -32,6 +32,7 @@ namespace Espo\Tools\InstanceManager\Util;
 use GuzzleHttp\Psr7\Uri;
 use GuzzleHttp\Psr7\UriResolver;
 use LogicException;
+use RuntimeException;
 
 class UrlUtil
 {
@@ -53,5 +54,28 @@ class UrlUtil
             callback: fn (array $m) => rawurlencode(($variables[$m[1]] ?? '')),
             subject: $template,
         ) ?? throw new LogicException();
+    }
+
+    public static function urlToFilePath(string $url): string
+    {
+        $uri = new Uri($url);
+
+        if ($uri->getScheme() !== 'file') {
+            throw new LogicException("Non-file URL '$url'.");
+        }
+
+        $host = strtolower($uri->getHost());
+
+        if ($host !== '' && $host !== 'localhost') {
+            throw new RuntimeException("Not supported host '$host' in file URL.");
+        }
+
+        $path = rawurldecode($uri->getPath());
+
+        if ($path === '' || str_contains($path, "\0")) {
+            throw new RuntimeException("Bad file URL '$url'.");
+        }
+
+        return $path;
     }
 }

@@ -36,6 +36,7 @@ use Espo\Core\HttpClient\Exceptions\SendException;
 use Espo\Core\HttpClient\Options;
 use Espo\Core\HttpClient\RequestCreator;
 use Espo\Core\Utils\File\Manager as FileManager;
+use Espo\Tools\InstanceManager\Util\UrlUtil;
 use GuzzleHttp\Psr7\LazyOpenStream;
 use GuzzleHttp\Psr7\Response;
 use GuzzleHttp\Psr7\Uri;
@@ -174,7 +175,7 @@ class Fetcher
 
     private function fetchLocal(string $url): Response
     {
-        $originalFilePath = self::uriToFilePath($url);
+        $originalFilePath = UrlUtil::urlToFilePath($url);
 
         if (!$this->fileManager->isFile($originalFilePath)) {
             return new Response(404);
@@ -185,28 +186,5 @@ class Fetcher
         }
 
         return new Response(200, [], new LazyOpenStream($originalFilePath, 'rb'));
-    }
-
-    private static function uriToFilePath(string $url): string
-    {
-        $uri = new Uri($url);
-
-        if ($uri->getScheme() !== 'file') {
-            throw new LogicException("Non-file URL '$uri'.");
-        }
-
-        $host = strtolower($uri->getHost());
-
-        if ($host !== '' && $host !== 'localhost') {
-            throw new RuntimeException("Not supported host '$host' in file URL.");
-        }
-
-        $path = rawurldecode($uri->getPath());
-
-        if ($path === '' || str_contains($path, "\0")) {
-            throw new RuntimeException("Bad file URL '$uri'.");
-        }
-
-        return $path;
     }
 }
