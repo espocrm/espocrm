@@ -73,7 +73,9 @@ class RequirementsUtil
     }
 
     /**
-     * @todo
+     * Not supported currently.
+     *
+     * @todo Consider supporting
      */
     public function checkExtensions(Requirements $requirements): bool
     {
