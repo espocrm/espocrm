@@ -45,7 +45,6 @@ class PackageUtilTest extends TestCase
         string $name,
         string $version,
         array $dependencies = [],
-        string $repositoryName = '',
         ?string $integrity = null,
     ): Release {
 
@@ -58,7 +57,6 @@ class PackageUtilTest extends TestCase
                 php: '*',
                 dependencies: $dependencies,
             ),
-            repositoryName: $repositoryName,
         );
     }
 
@@ -80,12 +78,12 @@ class PackageUtilTest extends TestCase
         return array_map(fn (Release $release) => $release->version, $releases);
     }
 
-    public function testPrepareAndSortEmpty(): void
+    public function testSortEmpty(): void
     {
-        $this->assertSame([], PackageUtil::prepareAndSortPackageReleases([], 'repo'));
+        $this->assertSame([], PackageUtil::sortPackageReleases([]));
     }
 
-    public function testPrepareAndSortByVersionDescending(): void
+    public function testSortByVersionDescending(): void
     {
         $releases = [
             $this->createRelease('ext', '1.10.0'),
@@ -95,12 +93,12 @@ class PackageUtilTest extends TestCase
             $this->createRelease('ext', '0.1.0'),
         ];
 
-        $result = PackageUtil::prepareAndSortPackageReleases($releases, 'repo');
+        $result = PackageUtil::sortPackageReleases($releases);
 
         $this->assertSame(['2.0.0', '1.10.0', '1.9.3', '1.2.0', '0.1.0'], $this->getVersions($result));
     }
 
-    public function testPrepareAndSortStableBeforePreRelease(): void
+    public function testSortStableBeforePreRelease(): void
     {
         $releases = [
             $this->createRelease('ext', '1.0.0'),
@@ -110,7 +108,7 @@ class PackageUtilTest extends TestCase
             $this->createRelease('ext', '0.9.0'),
         ];
 
-        $result = PackageUtil::prepareAndSortPackageReleases($releases, 'repo');
+        $result = PackageUtil::sortPackageReleases($releases);
 
         $this->assertSame(
             ['1.0.0', '1.0.0-rc1', '1.0.0-beta1', '1.0.0-alpha1', '0.9.0'],
@@ -118,7 +116,7 @@ class PackageUtilTest extends TestCase
         );
     }
 
-    public function testPrepareAndSortEqualVersionsKeepOrder(): void
+    public function testSortEqualVersionsKeepOrder(): void
     {
         $releases = [
             $this->createRelease('ext', '1.0.0', integrity: 'b'),
@@ -126,66 +124,21 @@ class PackageUtilTest extends TestCase
             $this->createRelease('ext', '1.0.0', integrity: 'a'),
         ];
 
-        $result = PackageUtil::prepareAndSortPackageReleases($releases, 'repo');
+        $result = PackageUtil::sortPackageReleases($releases);
 
         $this->assertSame(['1.0.0', '1.0.0', '0.5.0'], $this->getVersions($result));
         $this->assertSame('b', $result[0]->integrity);
         $this->assertSame('a', $result[1]->integrity);
     }
 
-    public function testPrepareAndSortSetsRepositoryName(): void
-    {
-        $releases = [
-            $this->createRelease('ext', '2.0.0', repositoryName: 'old'),
-            $this->createRelease('ext', '1.0.0'),
-        ];
-
-        $result = PackageUtil::prepareAndSortPackageReleases($releases, 'new-repo');
-
-        $this->assertCount(2, $result);
-
-        foreach ($result as $release) {
-            $this->assertSame('new-repo', $release->repositoryName);
-        }
-
-        // Original releases are not modified.
-        $this->assertSame('old', $releases[0]->repositoryName);
-        $this->assertSame('', $releases[1]->repositoryName);
-    }
-
-    public function testPrepareAndSortKeepsOtherProperties(): void
-    {
-        $requirements = new Requirements(
-            espo: '>=9.0',
-            php: '>=8.2',
-            dependencies: ['dep' => '^1.0'],
-        );
-
-        $release = new Release(
-            name: 'ext',
-            version: '1.2.3',
-            integrity: 'sha384-abc',
-            requirements: $requirements,
-        );
-
-        $result = PackageUtil::prepareAndSortPackageReleases([$release], 'repo');
-
-        $this->assertCount(1, $result);
-        $this->assertSame('ext', $result[0]->name);
-        $this->assertSame('1.2.3', $result[0]->version);
-        $this->assertSame('sha384-abc', $result[0]->integrity);
-        $this->assertSame($requirements, $result[0]->requirements);
-        $this->assertSame('repo', $result[0]->repositoryName);
-    }
-
-    public function testPrepareAndSortReturnsList(): void
+    public function testSortReturnsList(): void
     {
         $releases = [
             'a' => $this->createRelease('ext', '1.0.0'),
             'b' => $this->createRelease('ext', '2.0.0'),
         ];
 
-        $result = PackageUtil::prepareAndSortPackageReleases($releases, 'repo');
+        $result = PackageUtil::sortPackageReleases($releases);
 
         $this->assertTrue(array_is_list($result));
         $this->assertSame(['2.0.0', '1.0.0'], $this->getVersions($result));

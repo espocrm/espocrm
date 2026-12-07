@@ -118,7 +118,7 @@ class InstanceManagerTest extends TestCase
         $this->addRepository('open-2', ['my-ext' => ['1.10.0', '1.2.0', '2.0.0']]);
         $this->addRepository('open-3', ['my-ext' => ['3.0.0']]);
 
-        $releases = $this->createManager()->getAvailableReleases('my-ext');
+        $releases = iterator_to_array($this->createManager()->getAvailableReleases('my-ext'), false);
 
         // Newest first.
         $this->assertSame(['2.0.0', '1.10.0', '1.2.0'], self::versions($releases));
@@ -135,7 +135,7 @@ class InstanceManagerTest extends TestCase
         $this->addRepository('open', ['my-ext' => ['2.0.0']]);
         $this->addRepository('bound', ['my-ext' => ['1.0.0']], owns: ['my-ext']);
 
-        $releases = $this->createManager()->getAvailableReleases('my-ext');
+        $releases = iterator_to_array($this->createManager()->getAvailableReleases('my-ext'), false);
 
         $this->assertSame(['1.0.0'], self::versions($releases));
         $this->assertSame('bound', $releases[0]->repositoryName);

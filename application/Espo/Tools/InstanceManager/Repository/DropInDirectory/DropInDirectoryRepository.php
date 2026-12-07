@@ -53,7 +53,7 @@ class DropInDirectoryRepository implements Repository
         private string $url,
     ) {}
 
-    public function fetchReleases(string $name): ?array
+    public function fetchReleases(string $name): ?iterable
     {
         $dir = $this->getDir();
 
@@ -82,7 +82,7 @@ class DropInDirectoryRepository implements Repository
             $releases[] = $release;
         }
 
-        return $releases;
+        return PackageUtil::sortPackageReleases($releases);
     }
 
     public function download(Release $release): DownloadResult

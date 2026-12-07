@@ -38,11 +38,12 @@ interface Repository
 {
     /**
      * Should return null if the package is not available in the repository.
+     * The list should be sorted in the descending order.
      *
      * @param string $name A package name.
-     * @return ?Release[]
+     * @return ?iterable<int, Release>
      */
-    public function fetchReleases(string $name): ?array;
+    public function fetchReleases(string $name): ?iterable;
 
     /**
      * Provides a local file of the release package and returns its path.

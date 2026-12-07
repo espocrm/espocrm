@@ -32,6 +32,7 @@ namespace tests\unit\Espo\Tools\InstanceManager;
 use Espo\Tools\InstanceManager\Release;
 use Espo\Tools\InstanceManager\Repository;
 use Espo\Tools\InstanceManager\Repository\DownloadResult;
+use Espo\Tools\InstanceManager\Util\PackageUtil;
 use LogicException;
 
 /**
@@ -42,13 +43,13 @@ class FakeRepository implements Repository
     public int $fetchCount = 0;
 
     /**
-     * @param array<string, string[]> $packages A package name => versions.
+     * @param array<string, string[]> $packages A package name => versions, in any order.
      */
     public function __construct(
         private array $packages,
     ) {}
 
-    public function fetchReleases(string $name): ?array
+    public function fetchReleases(string $name): ?iterable
     {
         $this->fetchCount++;
 
@@ -56,7 +57,7 @@ class FakeRepository implements Repository
             return null;
         }
 
-        return array_map(
+        $releases = array_map(
             fn ($version) => new Release(
                 name: $name,
                 version: $version,
@@ -65,6 +66,9 @@ class FakeRepository implements Repository
             ),
             $this->packages[$name]
         );
+
+        // Newest first, as required by the contract.
+        return PackageUtil::sortPackageReleases($releases);
     }
 
     public function download(Release $release): DownloadResult

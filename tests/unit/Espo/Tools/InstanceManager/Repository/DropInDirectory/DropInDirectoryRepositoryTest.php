@@ -126,7 +126,7 @@ class DropInDirectoryRepositoryTest extends TestCase
 
         self::assertNotNull($releases);
 
-        return $releases;
+        return iterator_to_array($releases, false);
     }
 
     public function testFetchReleases(): void
@@ -155,10 +155,11 @@ class DropInDirectoryRepositoryTest extends TestCase
                 integrity: new IntegrityUtil()->compute($path),
                 requirements: new Release\Requirements(espo: '*', php: '*', dependencies: []),
             ),
-            $releases[0]
+            $releases[1]
         );
 
-        $this->assertSame(['1.2.0', '1.3.0-beta.1'], array_map(fn ($it) => $it->version, $releases));
+        // Newest first.
+        $this->assertSame(['1.3.0-beta.1', '1.2.0'], array_map(fn ($it) => $it->version, $releases));
 
         // Opened by the full path and closed.
         $this->assertEqualsCanonicalizing(

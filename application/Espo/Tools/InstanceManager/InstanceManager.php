@@ -35,13 +35,12 @@ use Espo\Tools\InstanceManager\File\LockReader;
 use Espo\Tools\InstanceManager\File\LockWriter;
 use Espo\Tools\InstanceManager\Repository\DownloadResult;
 use Espo\Tools\InstanceManager\Repository\RepositoryTypeRegistry;
-use Espo\Tools\InstanceManager\Util\PackageUtil;
 use RuntimeException;
 
 class InstanceManager
 {
     /**
-     * @var array<string, Release[]>
+     * @var array<string, iterable<int, Release>>
      */
     private array $availableReleasesCache = [];
 
@@ -90,9 +89,9 @@ class InstanceManager
     }
 
     /**
-     * @return Release[] Ordered from newest to oldest.
+     * @return iterable<int, Release> Ordered from newest to oldest.
      */
-    public function getAvailableReleases(string $name): array
+    public function getAvailableReleases(string $name): iterable
     {
         if (!array_key_exists($name, $this->availableReleasesCache)) {
             $this->availableReleasesCache[$name] = $this->fetchAvailableReleases($name);
@@ -108,10 +107,7 @@ class InstanceManager
         return $repository->download($release);
     }
 
-    /**
-     * @return Release[]
-     */
-    private function fetchAvailableReleases(string $name): array
+    private function fetchAvailableReleases(string $name): ReleaseList
     {
         $meta = $this->repositoryRegistry->getBound($name);
 
@@ -123,7 +119,7 @@ class InstanceManager
                 throw new RuntimeException("Bound repository '$meta->name' does not contain '$name'.");
             }
 
-            return PackageUtil::prepareAndSortPackageReleases($releases, $meta->name);
+            return new ReleaseList($releases, $meta->name);
         }
 
         $releases = null;
@@ -148,6 +144,6 @@ class InstanceManager
             throw new RuntimeException("No repository containing '$name' found.");
         }
 
-        return PackageUtil::prepareAndSortPackageReleases($releases, $repositoryName);
+        return new ReleaseList($releases, $repositoryName);
     }
 }

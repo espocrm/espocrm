@@ -194,6 +194,8 @@ class EspoRepositoryTest extends TestCase
         $releases = $repository->fetchReleases('my-ext');
 
         $this->assertNotNull($releases);
+
+        $releases = iterator_to_array($releases, false);
         $this->assertCount(2, $releases);
 
         $this->assertEquals(
@@ -361,6 +363,8 @@ class EspoRepositoryTest extends TestCase
         $releases = $repository->fetchReleases('my-ext');
 
         $this->assertNotNull($releases);
+
+        $releases = iterator_to_array($releases, false);
         $this->assertCount(1, $releases);
         $this->assertSame('1.2.0', $releases[0]->version);
 

@@ -34,6 +34,7 @@ use Espo\Core\Utils\Json;
 use Espo\Tools\InstanceManager\Release;
 use Espo\Tools\InstanceManager\Repository;
 use Espo\Tools\InstanceManager\Repository\DownloadResult;
+use Espo\Tools\InstanceManager\Util\PackageUtil;
 use Psr\Http\Message\ResponseInterface;
 use RuntimeException;
 use SensitiveParameter;
@@ -64,7 +65,7 @@ class EspoRepository implements Repository
         private ?string $token = null,
     ) {}
 
-    public function fetchReleases(string $name): ?array
+    public function fetchReleases(string $name): ?iterable
     {
         $url = $this->getDiscovery()->getPackageUrl($name);
 
@@ -94,7 +95,7 @@ class EspoRepository implements Repository
             $output[] = $this->createReleaseFromRaw($it, $name);
         }
 
-        return $output;
+        return PackageUtil::sortPackageReleases($output);
     }
 
     public function download(Release $release): DownloadResult

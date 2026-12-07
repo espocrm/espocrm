@@ -42,7 +42,7 @@ class PackageUtil
      * @param Release[] $releases
      * @return Release[]
      */
-    public static function prepareAndSortPackageReleases(array $releases, string $repositoryName): array
+    public static function sortPackageReleases(array $releases): array
     {
         usort($releases, function (Release $a, Release $b) {
             if (Comparator::equalTo($a->version, $b->version)) {
@@ -51,10 +51,6 @@ class PackageUtil
 
             return Comparator::greaterThan($a->version, $b->version) ? -1 : 1;
         });
-
-        foreach ($releases as $i => $release) {
-            $releases[$i] = $release->withRepositoryName($repositoryName);
-        }
 
         return $releases;
     }
