@@ -38,7 +38,7 @@ use Espo\Tools\InstanceManager\ExtensionRequire\RequireProcessor;
 /**
  * @noinspection PhpUnused
  */
-class ExtensionRequire implements Command
+class PackageRequire implements Command
 {
     public function __construct(
         private RequireProcessor $processor,

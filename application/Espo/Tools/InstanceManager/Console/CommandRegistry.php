@@ -29,7 +29,7 @@
 
 namespace Espo\Tools\InstanceManager\Console;
 
-use Espo\Tools\InstanceManager\Commands\ExtensionRequire;
+use Espo\Tools\InstanceManager\Commands\PackageRequire;
 use Espo\Tools\InstanceManager\Commands\Help;
 use Espo\Tools\InstanceManager\Commands\Install;
 use Espo\Tools\InstanceManager\Commands\Reinstall;
@@ -93,7 +93,7 @@ class CommandRegistry
             ),
             new CommandDefinition(
                 name: 'require',
-                className: ExtensionRequire::class,
+                className: PackageRequire::class,
                 description: 'Adds extensions to the requirements, updates the lock file and installs them.',
                 arguments: [
                     '<name>[:<constraint>]...' =>
