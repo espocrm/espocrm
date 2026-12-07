@@ -37,27 +37,6 @@ use tests\unit\Espo\Tools\InstanceManager\Process\ProcessorTestCase;
 
 class RemoveProcessorTest extends ProcessorTestCase
 {
-    /** @var string[] Names of installed extensions. */
-    private array $installedNames = [];
-
-    /** @var string[] */
-    private array $uninstalled = [];
-
-    protected function setUp(): void
-    {
-        parent::setUp();
-
-        $this->installManager->method('isInstalledByName')->willReturnCallback(
-            fn (string $name) => in_array($name, $this->installedNames, true)
-        );
-
-        $this->installManager->method('uninstallAndRemoveByName')->willReturnCallback(
-            function (string $name): void {
-                $this->uninstalled[] = $name;
-            }
-        );
-    }
-
     /**
      * @param string[] $items
      */

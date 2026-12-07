@@ -68,8 +68,14 @@ abstract class ProcessorTestCase extends TestCase
     protected LockWriter&MockObject $lockWriter;
     protected InstallManager&MockObject $installManager;
 
-    /** @var string[] Installed releases as 'name version'. */
+    /** @var string[] Releases installed during the test as 'name version'. */
     protected array $installed = [];
+
+    /** @var string[] Names of extensions installed before the test, for `isInstalledByName`. */
+    protected array $installedNames = [];
+
+    /** @var string[] Names of extensions uninstalled during the test. */
+    protected array $uninstalled = [];
 
     protected string $output = '';
 
@@ -116,6 +122,16 @@ abstract class ProcessorTestCase extends TestCase
                 $this->assertSame("/tmp/$release->name.zip", $filePath);
 
                 $this->installed[] = "$release->name $release->version";
+            }
+        );
+
+        $this->installManager->method('isInstalledByName')->willReturnCallback(
+            fn (string $name) => in_array($name, $this->installedNames, true)
+        );
+
+        $this->installManager->method('uninstallAndRemoveByName')->willReturnCallback(
+            function (string $name): void {
+                $this->uninstalled[] = $name;
             }
         );
     }

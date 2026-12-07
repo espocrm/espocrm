@@ -241,8 +241,12 @@ class UpdateProcessor
 
     private function uninstall(Release $release, Params $params, IO $io): void
     {
+        if (!$this->installManager->isInstalledByName($release->name)) {
+            return;
+        }
+
         if ($params->dryRun) {
-            $io->writeLine("Would remove '$release->name'.");
+            $io->writeLine("Would uninstall '$release->name'.");
 
             return;
         }
