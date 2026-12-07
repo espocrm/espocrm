@@ -45,7 +45,7 @@ interface Repository
     public function fetchReleases(string $name): ?array;
 
     /**
-     * Downloads to a temporary local file and returns its path.
+     * Provides a local file of the release package and returns its path.
      */
     public function download(Release $release): DownloadResult;
 }

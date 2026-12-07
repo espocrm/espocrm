@@ -32,7 +32,7 @@ namespace Espo\Tools\InstanceManager\Repository;
 readonly class DownloadResult
 {
     /**
-     * @param string $filePath A temporary file.
+     * @param string $filePath A file path.
      */
     public function __construct(
         public string $filePath,

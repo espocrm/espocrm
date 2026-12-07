@@ -34,17 +34,20 @@ use Espo\Tools\InstanceManager\File\InstanceWriter;
 use Espo\Tools\InstanceManager\File\LockReader;
 use Espo\Tools\InstanceManager\File\LockWriter;
 use Espo\Tools\InstanceManager\Repository\DownloadResult;
+use Espo\Tools\InstanceManager\Repository\DropInDirectory\DropInDirectoryRepositoryFactory;
 use Espo\Tools\InstanceManager\Repository\Espo\EspoRepositoryFactory;
+use Espo\Tools\InstanceManager\Repository\RepositoryFactory;
 use Espo\Tools\InstanceManager\Util\PackageUtil;
 use RuntimeException;
 
 class InstanceManager
 {
     /**
-     * @var array<string, class-string<EspoRepositoryFactory>>
+     * @var array<string, class-string<RepositoryFactory>>
      */
     private array $repositoryTypes = [
         EspoRepositoryFactory::TYPE => EspoRepositoryFactory::class,
+        DropInDirectoryRepositoryFactory::TYPE => DropInDirectoryRepositoryFactory::class,
     ];
 
     /**

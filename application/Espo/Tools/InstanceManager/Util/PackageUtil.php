@@ -29,6 +29,7 @@
 
 namespace Espo\Tools\InstanceManager\Util;
 
+use Composer\Semver\VersionParser;
 use Espo\Core\Console\IO;
 use Espo\Core\Upgrades\Util\CanonicalNameUtil;
 use Espo\Tools\InstanceManager\Release;
@@ -162,5 +163,10 @@ class PackageUtil
 
             throw new RuntimeException("Could not process because of problems.");
         }
+    }
+
+    public static function isValidSemver(string $version): bool
+    {
+        return new VersionParser()->isValid($version);
     }
 }
