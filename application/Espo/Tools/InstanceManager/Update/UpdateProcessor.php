@@ -40,6 +40,7 @@ use Espo\Tools\InstanceManager\Util\ConstraintUtil;
 use Espo\Tools\InstanceManager\Util\LogUtil;
 use Espo\Tools\InstanceManager\Util\PackageUtil;
 use Espo\Tools\InstanceManager\Util\StabilityUtil;
+use LogicException;
 use RuntimeException;
 use Throwable;
 
@@ -136,9 +137,7 @@ class UpdateProcessor
         );
 
         foreach ($toUpdate as $release) {
-            $filePath = $filePaths[$release->name] ?? null;
-
-            if (!$filePath) {
+            if (!array_key_exists($release->name, $filePaths)) {
                 continue;
             }
 
@@ -147,6 +146,8 @@ class UpdateProcessor
 
                 continue;
             }
+
+            $filePath = $filePaths[$release->name] ?? throw new LogicException();
 
             $this->installProcessor->installRelease(
                 release: $release,

@@ -42,6 +42,7 @@ use Espo\Tools\InstanceManager\Util\PackageUtil;
 use Espo\Tools\InstanceManager\Util\RequirementsUtil;
 use Espo\Tools\InstanceManager\Util\RequireUtil;
 use Espo\Tools\InstanceManager\Util\StabilityUtil;
+use LogicException;
 use RuntimeException;
 
 class RequireProcessor
@@ -108,9 +109,7 @@ class RequireProcessor
         );
 
         foreach ($toInstall as $release) {
-            $filePath = $filePaths[$release->name] ?? null;
-
-            if (!$filePath) {
+            if (!array_key_exists($release->name, $filePaths)) {
                 continue;
             }
 
@@ -119,6 +118,8 @@ class RequireProcessor
 
                 continue;
             }
+
+            $filePath = $filePaths[$release->name] ?? throw new LogicException();
 
             $this->installProcessor->installRelease(
                 release: $release,

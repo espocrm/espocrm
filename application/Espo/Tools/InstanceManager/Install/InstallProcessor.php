@@ -89,9 +89,7 @@ class InstallProcessor
         );
 
         foreach ($toInstall as $release) {
-            $filePath = $filePaths[$release->name] ?? null;
-
-            if (!$filePath) {
+            if (!array_key_exists($release->name, $filePaths)) {
                 continue;
             }
 
@@ -100,6 +98,8 @@ class InstallProcessor
 
                 continue;
             }
+
+            $filePath = $filePaths[$release->name] ?? throw new LogicException();
 
             $this->installRelease($release, $io, $filePath);
         }

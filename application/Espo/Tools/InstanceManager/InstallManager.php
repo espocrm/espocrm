@@ -48,7 +48,8 @@ class InstallManager
 
     public function isInstalledByName(string $name): bool
     {
-        $one = $this->entityManager->getRDBRepositoryByClass(Extension::class)
+        $one = $this->entityManager
+            ->getRDBRepositoryByClass(Extension::class)
             ->where([
                 Extension::FIELD_CANONICAL_NAME => $name,
                 Extension::FIELD_IS_INSTALLED => true,
@@ -60,7 +61,8 @@ class InstallManager
 
     private function isInstalledSameVersion(Release $release): bool
     {
-        $one = $this->entityManager->getRDBRepositoryByClass(Extension::class)
+        $one = $this->entityManager
+            ->getRDBRepositoryByClass(Extension::class)
             ->where([
                 Extension::FIELD_CANONICAL_NAME => $release->name,
                 Extension::FIELD_VERSION => $release->version,
@@ -75,7 +77,7 @@ class InstallManager
     {
         $args = [
             'extension',
-            "--file=\"$filePath",
+            "--file=$filePath",
         ];
 
         $this->runProcess($args, $io, "Extension '$release->name' $release->version install");
@@ -86,7 +88,7 @@ class InstallManager
         $args = [
             'extension',
             '-u',
-            "--name=\"$name",
+            "--name=$name",
         ];
 
         $this->runProcess($args, $io, "Extension '$name' uninstall");
@@ -98,7 +100,8 @@ class InstallManager
      *
      * @param Release[] $releases
      * @param Closure(Release): string $provider
-     * @return array<string, string>
+     * @return array<string, ?string> A package name => file path. Contains only packages to be installed.
+     *   In dry-run mode, file paths are null.
      */
     public function prepare(
         array $releases,
@@ -106,7 +109,7 @@ class InstallManager
         bool $dryRun,
         IO $io,
         bool $skipInstalled = true,
-    ): array  {
+    ): array {
 
         $output = [];
         $fail = false;
@@ -120,6 +123,8 @@ class InstallManager
 
             if ($dryRun) {
                 $io->writeLine("Would download '$release->name' $release->version.");
+
+                $output[$release->name] = null;
 
                 continue;
             }
