@@ -62,36 +62,35 @@ class RepositoryRegistry
 
         $this->registry[] = $meta;
 
-        if ($meta->owns !== null) {
-            foreach ($meta->owns as $extension) {
-                if (array_key_exists($extension, $this->boundRegistry)) {
-                    continue;
-                }
-
-                $this->boundRegistry[$extension] = $meta->name;
-            }
-        } else {
-            $this->openMap[$meta->name] = true;
-        }
+        $this->index($meta);
     }
 
     public function unregister(string $name): void
     {
-        $index = array_find_key($this->registry, fn ($it) => $it->name === $name);
+        $this->registry = array_values(array_filter($this->registry, fn ($it) => $it->name !== $name));
 
-        if ($index !== null) {
-            $registry = $this->registry;
-            unset($registry[$index]);
+        $this->boundRegistry = [];
+        $this->openMap = [];
 
-            $this->registry = $registry;
+        foreach ($this->registry as $meta) {
+            $this->index($meta);
+        }
+    }
+
+    private function index(RepositoryMeta $meta): void
+    {
+        if ($meta->owns === null) {
+            $this->openMap[$meta->name] = true;
+
+            return;
         }
 
-        unset($this->openMap[$name]);
-
-        foreach ($this->boundRegistry as $key => $itName) {
-            if ($itName === $name) {
-                unset($this->boundRegistry[$key]);
+        foreach ($meta->owns as $extension) {
+            if (array_key_exists($extension, $this->boundRegistry)) {
+                continue;
             }
+
+            $this->boundRegistry[$extension] = $meta->name;
         }
     }
 
