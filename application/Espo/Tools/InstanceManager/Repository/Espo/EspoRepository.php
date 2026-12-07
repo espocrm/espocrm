@@ -29,18 +29,11 @@
 
 namespace Espo\Tools\InstanceManager\Repository\Espo;
 
-use Espo\Core\Api\Method;
-use Espo\Core\HttpClient;
-use Espo\Core\HttpClient\ClientFactory;
-use Espo\Core\HttpClient\Exceptions\SendException;
-use Espo\Core\HttpClient\Options;
-use Espo\Core\HttpClient\RequestCreator;
 use Espo\Core\Utils\File\Manager as FileManager;
 use Espo\Core\Utils\Json;
 use Espo\Tools\InstanceManager\Release;
 use Espo\Tools\InstanceManager\Repository;
 use Espo\Tools\InstanceManager\Repository\DownloadResult;
-use GuzzleHttp\Psr7\Uri;
 use Psr\Http\Message\ResponseInterface;
 use RuntimeException;
 use SensitiveParameter;
@@ -64,8 +57,8 @@ class EspoRepository implements Repository
     private ?Discovery $discovery = null;
 
     public function __construct(
-        private ClientFactory $clientFactory,
         private FileManager $fileManager,
+        private Fetcher $fetcher,
         private string $url,
         #[SensitiveParameter]
         private ?string $token = null,
@@ -263,100 +256,17 @@ class EspoRepository implements Repository
         bool $nullOnNotFound = false,
     ): ResponseInterface {
 
-        $this->assertUrl($url);
-
-        $request = RequestCreator::create(Method::GET, $url);
-
-        if ($this->token !== null && $this->isSameOrigin($url)) {
-            $request = $request->withAddedHeader('Authorization', 'Bearer ' . $this->token);
-        }
-
-        $options = new Options(
-            redirect: new HttpClient\Options\Redirect(
-                allow: true,
-                protocols: [HttpClient\Protocol::https],
-            ),
+        return $this->fetcher->fetch(
+            url: $url,
+            repoUrl: $this->url,
+            token: $this->token,
             stream: $stream,
+            nullOnNotFound: $nullOnNotFound,
         );
-
-        $client = $this->clientFactory->create($options);
-
-        try {
-            $response = $client->send($request);
-        } catch (SendException $e) {
-            throw new RuntimeException($e->getMessage(), previous: $e);
-        }
-
-        $code = $response->getStatusCode();
-
-        if ($nullOnNotFound && $code === 404) {
-            return $response;
-        }
-
-        if ($code === 401) {
-            throw new RuntimeException("'$url' returned $code. Check the token.");
-        }
-
-        if ($code === 403) {
-            throw new RuntimeException("'$url' returned $code. Access forbidden.");
-        }
-
-        if ($code < 200 || $code >= 300) {
-            throw new RuntimeException("'$url' returned $code.");
-        }
-
-        return $response;
     }
 
     private function getMaxSize(): int
     {
         return self::MAX_SIZE_MB * 1024 * 1024;
-    }
-
-    private function assertUrl(string $url): void
-    {
-        $uri = new Uri(trim($url));
-
-        $scheme = $uri->getScheme();
-        $host = strtolower($uri->getHost());
-
-        if ($scheme === 'file') {
-            $repoUri = new Uri($this->url);
-
-            $repoScheme = $repoUri->getScheme();
-
-            if ($repoScheme !== 'file') {
-                $message = "URL '$url' is not allowed. Local files are only supported for local repositories.";
-
-                throw new RuntimeException($message);
-            }
-
-            return;
-        }
-
-        $isLocal = in_array($host, [
-            'localhost',
-            '127.0.0.1',
-            '[::1]',
-        ], true);
-
-        if ($scheme === 'http' && $isLocal) {
-            return;
-        }
-
-        if ($scheme !== 'https') {
-            throw new RuntimeException("URL '$url' is not allowed. Only HTTPS is supported.");
-        }
-    }
-
-    private function isSameOrigin(string $url): bool
-    {
-        $repoUri = new Uri($this->url);
-
-        $uri = new Uri(trim($url));
-
-        return
-            strtolower($uri->getHost()) === strtolower($repoUri->getHost()) &&
-            $uri->getPort() === $repoUri->getPort();
     }
 }

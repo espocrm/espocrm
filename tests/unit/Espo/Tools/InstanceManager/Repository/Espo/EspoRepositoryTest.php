@@ -34,6 +34,7 @@ use Espo\Core\HttpClient\ClientFactory;
 use Espo\Core\Utils\File\Manager as FileManager;
 use Espo\Tools\InstanceManager\Release;
 use Espo\Tools\InstanceManager\Repository\Espo\EspoRepository;
+use Espo\Tools\InstanceManager\Repository\Espo\Fetcher;
 use GuzzleHttp\Psr7\Response;
 use PHPUnit\Framework\TestCase;
 use Psr\Http\Message\RequestInterface;
@@ -49,6 +50,8 @@ class EspoRepositoryTest extends TestCase
     /** @var string[] */
     private array $tempFiles = [];
 
+    private ?string $tempDir = null;
+
     protected function tearDown(): void
     {
         foreach ($this->tempFiles as $file) {
@@ -56,6 +59,57 @@ class EspoRepositoryTest extends TestCase
                 unlink($file);
             }
         }
+
+        if ($this->tempDir !== null) {
+            self::removeDir($this->tempDir);
+        }
+    }
+
+    private static function removeDir(string $dir): void
+    {
+        foreach (scandir($dir) ?: [] as $item) {
+            if ($item === '.' || $item === '..') {
+                continue;
+            }
+
+            $path = $dir . '/' . $item;
+
+            is_dir($path) ? self::removeDir($path) : unlink($path);
+        }
+
+        rmdir($dir);
+    }
+
+    /**
+     * Creates files in a temporary directory.
+     *
+     * @param array<string, string> $files A relative path => content.
+     * @return string The directory path.
+     */
+    private function createTempDir(array $files): string
+    {
+        $dir = sys_get_temp_dir() . '/espo-repository-test-' . bin2hex(random_bytes(6));
+
+        mkdir($dir);
+
+        $this->tempDir = $dir;
+
+        foreach ($files as $path => $content) {
+            $filePath = $dir . '/' . $path;
+
+            if (!is_dir(dirname($filePath))) {
+                mkdir(dirname($filePath), recursive: true);
+            }
+
+            file_put_contents($filePath, $content);
+        }
+
+        return $dir;
+    }
+
+    private static function pathToFileUrl(string $path): string
+    {
+        return 'file://' . implode('/', array_map(rawurlencode(...), explode('/', $path)));
     }
 
     /**
@@ -78,9 +132,11 @@ class EspoRepositoryTest extends TestCase
         $clientFactory = $this->createStub(ClientFactory::class);
         $clientFactory->method('create')->willReturn($client);
 
+        $fileManager = new FileManager();
+
         return new EspoRepository(
-            clientFactory: $clientFactory,
-            fileManager: new FileManager(),
+            fileManager: $fileManager,
+            fetcher: new Fetcher($clientFactory, $fileManager),
             url: $url,
             token: $token,
         );
@@ -280,5 +336,43 @@ class EspoRepositoryTest extends TestCase
         // Comparing hashes to avoid a huge diff on failure.
         $this->assertSame(strlen($content), filesize($result->filePath));
         $this->assertSame(md5($content), md5_file($result->filePath));
+    }
+
+    public function testLocalRepositoryWithSpacesInPath(): void
+    {
+        $content = 'zip-content';
+
+        $dir = $this->createTempDir([
+            'my repo/repository.json' => json_encode(['protocols' => [['version' => 1]]], JSON_THROW_ON_ERROR),
+            'my repo/packages/my-ext/meta.json' => json_encode([
+                'releases' => [
+                    ['version' => '1.2.0', 'requirements' => ['espo' => '*']],
+                ],
+            ], JSON_THROW_ON_ERROR),
+            'my repo/packages/my-ext/downloads/my-ext-1.2.0.zip' => $content,
+        ]);
+
+        $url = self::pathToFileUrl($dir . '/my repo/repository.json');
+
+        $this->assertStringContainsString('my%20repo', $url);
+
+        $repository = $this->createRepository([], url: $url);
+
+        $releases = $repository->fetchReleases('my-ext');
+
+        $this->assertNotNull($releases);
+        $this->assertCount(1, $releases);
+        $this->assertSame('1.2.0', $releases[0]->version);
+
+        $this->assertNull($repository->fetchReleases('other-ext'));
+
+        $result = $repository->download(self::createRelease());
+
+        $this->tempFiles[] = $result->filePath;
+
+        $this->assertSame($content, file_get_contents($result->filePath));
+
+        // No HTTP requests for a local repository.
+        $this->assertSame([], $this->requests);
     }
 }
