@@ -99,7 +99,7 @@ class RepositoryAdd implements Command
             $arg1->name !== $arg2->name ||
             $arg1->url !== $arg2->url ||
             $arg1->type !== $arg2->type ||
-            self::ownsAreSame($arg1, $arg2) ||
+            !self::ownsAreSame($arg1, $arg2) ||
             $arg1->params !== $arg2->params
         ) {
             return false;
@@ -111,18 +111,12 @@ class RepositoryAdd implements Command
     private static function ownsAreSame(RepositoryMeta $arg1, RepositoryMeta $arg2): bool
     {
         if ($arg1->owns === null || $arg2->owns === null) {
-            if (
-                $arg1->owns === null && $arg2->owns !== null ||
-                $arg1->owns !== null && $arg2->owns === null
-            ) {
-                return false;
-            }
-
-            return true;
+            return $arg1->owns === $arg2->owns;
         }
 
+        // Order does not matter.
         return
-            array_diff($arg1->owns, $arg2->owns) !== [] &&
-            array_diff($arg2->owns, $arg1->owns) !== [];
+            array_diff($arg1->owns, $arg2->owns) === [] &&
+            array_diff($arg2->owns, $arg1->owns) === [];
     }
 }
