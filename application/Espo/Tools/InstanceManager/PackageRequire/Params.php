@@ -27,7 +27,7 @@
  * these Appropriate Legal Notices must retain the display of the "EspoCRM" word.
  ************************************************************************/
 
-namespace Espo\Tools\InstanceManager\ExtensionRequire;
+namespace Espo\Tools\InstanceManager\PackageRequire;
 
 readonly class Params
 {

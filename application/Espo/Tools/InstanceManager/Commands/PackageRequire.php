@@ -32,8 +32,8 @@ namespace Espo\Tools\InstanceManager\Commands;
 use Espo\Core\Console\Command;
 use Espo\Core\Console\Command\Params;
 use Espo\Core\Console\IO;
-use Espo\Tools\InstanceManager\ExtensionRequire\Params as RequireParams;
-use Espo\Tools\InstanceManager\ExtensionRequire\RequireProcessor;
+use Espo\Tools\InstanceManager\PackageRequire\Params as RequireParams;
+use Espo\Tools\InstanceManager\PackageRequire\RequireProcessor;
 
 /**
  * @noinspection PhpUnused

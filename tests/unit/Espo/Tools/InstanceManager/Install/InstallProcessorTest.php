@@ -29,176 +29,24 @@
 
 namespace tests\unit\Espo\Tools\InstanceManager\Install;
 
-use Espo\Core\Console\IO;
-use Espo\Core\InjectableFactory;
-use Espo\Core\Utils\Config\SystemConfig;
-use Espo\Tools\InstanceManager\File\InstanceReader;
-use Espo\Tools\InstanceManager\File\InstanceWriter;
-use Espo\Tools\InstanceManager\File\LockReader;
-use Espo\Tools\InstanceManager\File\LockWriter;
 use Espo\Tools\InstanceManager\Install\InstallProcessor;
 use Espo\Tools\InstanceManager\Install\Params;
-use Espo\Tools\InstanceManager\InstallManager;
-use Espo\Tools\InstanceManager\InstanceManager;
-use Espo\Tools\InstanceManager\LockRegistry;
-use Espo\Tools\InstanceManager\Release;
-use Espo\Tools\InstanceManager\Repository\Espo\EspoRepositoryFactory;
-use Espo\Tools\InstanceManager\Repository\RepositoryFactory;
-use Espo\Tools\InstanceManager\RepositoryManager;
-use Espo\Tools\InstanceManager\RepositoryMeta;
-use Espo\Tools\InstanceManager\RepositoryRegistry;
-use Espo\Tools\InstanceManager\Requirement;
-use Espo\Tools\InstanceManager\RequirementRegistry;
 use Espo\Tools\InstanceManager\Util\ConstraintUtil;
-use Espo\Tools\InstanceManager\Util\PhpVersionProvider;
-use Espo\Tools\InstanceManager\Util\RequirementsUtil;
-use PHPUnit\Framework\MockObject\MockObject;
-use PHPUnit\Framework\TestCase;
 use RuntimeException;
-use tests\unit\Espo\Tools\InstanceManager\FakeRepository;
+use tests\unit\Espo\Tools\InstanceManager\ProcessorTestCase;
 
-class InstallProcessorTest extends TestCase
+class InstallProcessorTest extends ProcessorTestCase
 {
-    private RequirementRegistry $requirementRegistry;
-    private LockRegistry $lockRegistry;
-    private RepositoryRegistry $repositoryRegistry;
-
-    private FakeRepository $repository;
-    private LockWriter&MockObject $lockWriter;
-    private InstallManager&MockObject $installManager;
-
-    /** @var string[] Installed releases as 'name version'. */
-    private array $installed = [];
-
-    private string $output = '';
-
-    protected function setUp(): void
-    {
-        $this->requirementRegistry = new RequirementRegistry();
-        $this->lockRegistry = new LockRegistry(new RequirementRegistry());
-        $this->repositoryRegistry = new RepositoryRegistry();
-
-        $this->repositoryRegistry->register(
-            new RepositoryMeta(
-                name: 'repo',
-                type: EspoRepositoryFactory::TYPE,
-                url: 'https://repo.example.com/',
-                owns: null,
-                params: [],
-            )
-        );
-
-        $this->repository = new FakeRepository([
-            'ext-a' => ['1.0.0', '1.5.0', '2.0.0'],
-            'ext-b' => ['2.1.0'],
-        ]);
-
-        $this->lockWriter = $this->createMock(LockWriter::class);
-
-        $this->installManager = $this->createMock(InstallManager::class);
-
-        // Mimics InstallManager: nothing is installed yet; no file paths in dry-run mode.
-        $this->installManager->method('prepare')->willReturnCallback(
-            function (array $releases, $provider, bool $dryRun): array {
-                $map = [];
-
-                foreach ($releases as $release) {
-                    $map[$release->name] = $dryRun ? null : "/tmp/$release->name.zip";
-                }
-
-                return $map;
-            }
-        );
-
-        $this->installManager->method('install')->willReturnCallback(
-            function (Release $release, string $filePath): void {
-                $this->assertSame("/tmp/$release->name.zip", $filePath);
-
-                $this->installed[] = "$release->name $release->version";
-            }
-        );
-    }
-
     private function createProcessor(bool $lockExists): InstallProcessor
     {
-        $repositoryFactory = $this->createStub(RepositoryFactory::class);
-        $repositoryFactory->method('create')->willReturn($this->repository);
-
-        $injectableFactory = $this->createStub(InjectableFactory::class);
-        $injectableFactory->method('create')->willReturn($repositoryFactory);
-
-        $lockReader = $this->createStub(LockReader::class);
-        $lockReader->method('fileExists')->willReturn($lockExists);
-
-        $manager = new InstanceManager(
-            requirementRegistry: $this->requirementRegistry,
-            lockRegistry: $this->lockRegistry,
-            repositoryRegistry: $this->repositoryRegistry,
-            repositoryManager: new RepositoryManager($injectableFactory),
-            instanceReader: $this->createStub(InstanceReader::class),
-            instanceWriter: $this->createStub(InstanceWriter::class),
-            lockReader: $lockReader,
-            lockWriter: $this->lockWriter,
-        );
-
-        $systemConfig = $this->createStub(SystemConfig::class);
-        $systemConfig->method('getVersion')->willReturn('9.2.0');
-
-        $phpVersionProvider = $this->createStub(PhpVersionProvider::class);
-        $phpVersionProvider->method('get')->willReturn('8.4.0');
-
-        $requirementsUtil = new RequirementsUtil($systemConfig, $phpVersionProvider);
+        $requirementsUtil = $this->createRequirementsUtil();
 
         return new InstallProcessor(
-            manager: $manager,
+            manager: $this->createInstanceManager($lockExists),
             requirementsUtil: $requirementsUtil,
             constraintUtil: new ConstraintUtil($requirementsUtil),
             installManager: $this->installManager,
         );
-    }
-
-    private function createIo(): IO
-    {
-        $io = $this->createStub(IO::class);
-
-        $io->method('write')->willReturnCallback(function (string $string): void {
-            $this->output .= $string;
-        });
-
-        $io->method('writeLine')->willReturnCallback(function (string $string): void {
-            $this->output .= $string . "\n";
-        });
-
-        return $io;
-    }
-
-    private function requireAndLock(string $name, string $constraint, ?string $lockedVersion = null): void
-    {
-        $requirement = new Requirement($name, $constraint);
-
-        $this->requirementRegistry->register($requirement);
-
-        if ($lockedVersion === null) {
-            return;
-        }
-
-        $this->lockRegistry->registerRequirement($requirement);
-        $this->lockRegistry->registerRelease(
-            new Release(
-                name: $name,
-                version: $lockedVersion,
-                integrity: null,
-                requirements: new Release\Requirements(espo: '*', php: '*'),
-            )
-        );
-    }
-
-    /**
-     * @return array<string, string> A name => version.
-     */
-    private function getLockedVersions(): array
-    {
-        return array_column($this->lockRegistry->getAllReleases(), 'version', 'name');
     }
 
     public function testWithoutLock(): void

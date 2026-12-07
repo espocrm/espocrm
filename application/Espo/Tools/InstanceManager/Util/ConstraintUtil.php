@@ -30,7 +30,7 @@
 namespace Espo\Tools\InstanceManager\Util;
 
 use Composer\Semver\Semver;
-use Espo\Tools\InstanceManager\ExtensionRequire\StabilityLevel;
+use Espo\Tools\InstanceManager\PackageRequire\StabilityLevel;
 use Espo\Tools\InstanceManager\Release;
 
 class ConstraintUtil
