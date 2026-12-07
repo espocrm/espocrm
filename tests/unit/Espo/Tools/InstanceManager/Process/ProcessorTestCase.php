@@ -77,6 +77,9 @@ abstract class ProcessorTestCase extends TestCase
     /** @var string[] Names of extensions uninstalled during the test. */
     protected array $uninstalled = [];
 
+    /** The `skipInstalled` argument of the last `InstallManager::prepare` call. */
+    protected ?bool $prepareSkipInstalled = null;
+
     protected string $output = '';
 
     protected function setUp(): void
@@ -106,7 +109,9 @@ abstract class ProcessorTestCase extends TestCase
 
         // Mimics InstallManager: nothing is installed yet; no file paths in dry-run mode.
         $this->installManager->method('prepare')->willReturnCallback(
-            function (array $releases, $provider, bool $dryRun): array {
+            function (array $releases, $provider, bool $dryRun, $io, bool $skipInstalled = true): array {
+                $this->prepareSkipInstalled = $skipInstalled;
+
                 $map = [];
 
                 foreach ($releases as $release) {

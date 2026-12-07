@@ -58,6 +58,8 @@ class ReinstallProcessor
 
         $releases = $this->getReleases($params, $io);
 
+        $releases = PackageUtil::sortByDependencyDepth($releases);
+
         // Downloads packages, checks checksums. Fails if any does not match.
         $filePaths = $this->installManager->prepare(
             releases: $releases,
@@ -73,7 +75,7 @@ class ReinstallProcessor
 
         foreach ($releases as $release) {
             if ($params->dryRun) {
-                $io->writeLine("Would install '$release->name'.");
+                $io->writeLine("Would install '$release->name' $release->version.");
 
                 continue;
             }
