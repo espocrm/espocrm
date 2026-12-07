@@ -93,7 +93,7 @@ class InstanceManager
     }
 
     /**
-     * @return Release[] Already ordered.
+     * @return Release[] Ordered from newest to oldest.
      */
     public function getAvailableReleases(string $name): array
     {

@@ -48,7 +48,7 @@ class PackageUtil
                 return 0;
             }
 
-            return Comparator::lessThan($a->version, $b->version) ? -1 : 1;
+            return Comparator::greaterThan($a->version, $b->version) ? -1 : 1;
         });
 
         foreach ($releases as $i => $release) {
