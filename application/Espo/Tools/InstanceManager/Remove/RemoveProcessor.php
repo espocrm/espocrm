@@ -65,6 +65,8 @@ class RemoveProcessor
             );
         }
 
+        PackageUtil::assertDependencies($this->manager->lockRegistry->getAllReleases(), $io);
+
         if (!$params->dryRun) {
             if ($this->manager->lockFileExists()) {
                 $this->manager->writeLock();

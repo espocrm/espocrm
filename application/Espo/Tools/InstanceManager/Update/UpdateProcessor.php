@@ -110,6 +110,8 @@ class UpdateProcessor
             throw new RuntimeException("Cannot update.");
         }
 
+        PackageUtil::assertDependencies($this->manager->lockRegistry->getAllReleases(), $io);
+
         if (!$params->dryRun) {
             $this->manager->writeLock();
         }

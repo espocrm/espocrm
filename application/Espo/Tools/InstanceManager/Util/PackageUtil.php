@@ -29,6 +29,7 @@
 
 namespace Espo\Tools\InstanceManager\Util;
 
+use Espo\Core\Console\IO;
 use Espo\Core\Upgrades\Util\CanonicalNameUtil;
 use Espo\Tools\InstanceManager\Release;
 use Composer\Semver\Comparator;
@@ -145,5 +146,21 @@ class PackageUtil
         usort($releases, fn ($a, $b) => $depths[$b->name] <=> $depths[$a->name]);
 
         return $releases;
+    }
+
+    /**
+     * @param Release[] $releases
+     */
+    public static function assertDependencies(array $releases, IO $io): void
+    {
+        $dependencyProblems = RequirementsUtil::massCheckDependencies($releases);
+
+        if ($dependencyProblems !== []) {
+            foreach ($dependencyProblems as $problem) {
+                $io->writeLine($problem);
+            }
+
+            throw new RuntimeException("Could not process because of problems.");
+        }
     }
 }

@@ -210,6 +210,8 @@ class InstallProcessor
             throw new RuntimeException("Cannot proceed as at least one release was not found.");
         }
 
+        PackageUtil::assertDependencies($this->manager->lockRegistry->getAllReleases(), $io);
+
         foreach ($toInstall as $release) {
             $this->logRegisterInLock($io, $release, $params->dryRun);
         }

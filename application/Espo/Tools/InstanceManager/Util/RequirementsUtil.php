@@ -31,6 +31,7 @@ namespace Espo\Tools\InstanceManager\Util;
 
 use Composer\Semver\Semver;
 use Espo\Core\Utils\Config\SystemConfig;
+use Espo\Tools\InstanceManager\Release;
 use Espo\Tools\InstanceManager\Release\Requirements;
 
 class RequirementsUtil
@@ -77,5 +78,39 @@ class RequirementsUtil
     public function checkExtensions(Requirements $requirements): bool
     {
         return true;
+    }
+
+    /**
+     * @param Release[] $releases Releases.
+     * @return string[] Problems.
+     */
+    public static function massCheckDependencies(array $releases): array
+    {
+        $problems = [];
+
+        $map = array_column($releases, null, 'name');
+
+        foreach ($releases as $release) {
+            foreach ($release->requirements->extensions as $depName => $constraint) {
+                $depRelease = $map[$depName] ?? null;
+
+                if (!$depRelease) {
+                    $problems[] =
+                        "'$release->name' $release->version requires '$depName' $constraint, " .
+                        "which is missing. Add it with `bin/instance require $depName`, " .
+                        "or run update if it is already required.";
+
+                    continue;
+                }
+
+                if (!Semver::satisfies($depRelease->version, $constraint)) {
+                    $problems[] =
+                        "'$release->name' $release->version requires '$depName' $constraint, " .
+                        "but $depRelease->version is selected.";
+                }
+            }
+        }
+
+        return $problems;
     }
 }

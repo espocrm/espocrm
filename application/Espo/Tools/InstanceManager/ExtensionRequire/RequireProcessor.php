@@ -76,6 +76,10 @@ class RequireProcessor
             );
         }
 
+        if (!$params->noUpdate) {
+            PackageUtil::assertDependencies($this->manager->lockRegistry->getAllReleases(), $io);
+        }
+
         if (!$params->dryRun) {
             if ($changed) {
                 $this->manager->writeInstance();
