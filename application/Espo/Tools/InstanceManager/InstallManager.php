@@ -128,7 +128,11 @@ class InstallManager
 
             if (!$filePath) {
                 $fail = true;
+
+                continue;
             }
+
+            $output[$release->name] = $filePath;
         }
 
         if ($fail) {
