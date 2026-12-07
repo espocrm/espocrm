@@ -27,7 +27,7 @@
  * these Appropriate Legal Notices must retain the display of the "EspoCRM" word.
  ************************************************************************/
 
-namespace tests\unit\Espo\Tools\InstanceManager;
+namespace tests\unit\Espo\Tools\InstanceManager\Process;
 
 use Espo\Core\Console\IO;
 use Espo\Core\InjectableFactory;
@@ -51,6 +51,7 @@ use Espo\Tools\InstanceManager\Util\PhpVersionProvider;
 use Espo\Tools\InstanceManager\Util\RequirementsUtil;
 use PHPUnit\Framework\MockObject\MockObject;
 use PHPUnit\Framework\TestCase;
+use tests\unit\Espo\Tools\InstanceManager\FakeRepository;
 
 /**
  * A base for processor tests. Uses real registries and a real instance manager with a single

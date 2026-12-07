@@ -27,14 +27,14 @@
  * these Appropriate Legal Notices must retain the display of the "EspoCRM" word.
  ************************************************************************/
 
-namespace tests\unit\Espo\Tools\InstanceManager\PackageRequire;
+namespace tests\unit\Espo\Tools\InstanceManager\Process\PackageRequire;
 
 use Espo\Tools\InstanceManager\Process\PackageRequire\Params;
 use Espo\Tools\InstanceManager\Process\PackageRequire\RequireProcessor;
 use Espo\Tools\InstanceManager\Process\Install\InstallProcessor;
 use Espo\Tools\InstanceManager\Util\ConstraintUtil;
 use RuntimeException;
-use tests\unit\Espo\Tools\InstanceManager\ProcessorTestCase;
+use tests\unit\Espo\Tools\InstanceManager\Process\ProcessorTestCase;
 
 class RequireProcessorTest extends ProcessorTestCase
 {
