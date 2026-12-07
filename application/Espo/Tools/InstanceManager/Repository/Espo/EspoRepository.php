@@ -117,6 +117,12 @@ class EspoRepository implements Repository
 
         $filePath = tempnam(sys_get_temp_dir(), 'espo-extension');
 
+        register_shutdown_function(function () use ($filePath): void {
+            if ($this->fileManager->isFile($filePath)) {
+                $this->fileManager->remove($filePath);
+            }
+        });
+
         while (!$body->eof()) {
             $part = $body->read(self::CHUNK_SIZE);
 
@@ -128,14 +134,8 @@ class EspoRepository implements Repository
                 throw new RuntimeException("Extension size exceeded {$maxSize}Mb.");
             }
 
-            file_put_contents($filePath, $part);
+            $this->fileManager->putContents($filePath, $part, FILE_APPEND);
         }
-
-        register_shutdown_function(function () use ($filePath): void {
-            if ($this->fileManager->isFile($filePath)) {
-                $this->fileManager->remove($filePath);
-            }
-        });
 
         return new DownloadResult(
             filePath: $filePath,
@@ -170,7 +170,7 @@ class EspoRepository implements Repository
 
     private function fetchJson(string $url, bool $nullOnNotFound = false): mixed
     {
-        $response = $this->fetch($url, nullOnNotFound: true);
+        $response = $this->fetch($url, nullOnNotFound: $nullOnNotFound);
 
         if ($response->getStatusCode() === 404 && $nullOnNotFound) {
             return null;
