@@ -169,6 +169,33 @@ class DropInDirectoryRepositoryTest extends TestCase
         $this->assertSame([1, 1], array_values($this->closed));
     }
 
+    public function testLazy(): void
+    {
+        $repository = $this->createRepository([
+            'my-ext-1.9.0.zip' => ['name' => 'My Ext', 'version' => '1.9.0'],
+            'my-ext-1.10.0.zip' => ['name' => 'My Ext', 'version' => '1.10.0'],
+            // Broken, but never opened.
+            'my-ext-0.9.0.zip' => null,
+            'my-ext-1.2.0.zip' => ['name' => 'My Ext', 'version' => '1.2.0'],
+        ]);
+
+        $releases = $repository->fetchReleases('my-ext');
+
+        $this->assertNotNull($releases);
+        // Nothing is opened until iterated.
+        $this->assertSame([], $this->opened);
+
+        foreach ($releases as $release) {
+            // The newest, sorted by file names.
+            $this->assertSame('1.10.0', $release->version);
+
+            break;
+        }
+
+        $this->assertSame(["$this->dir/my-ext-1.10.0.zip"], $this->opened);
+        $this->assertSame([1], array_values($this->closed));
+    }
+
     public function testRequirements(): void
     {
         $repository = $this->createRepository([
@@ -246,7 +273,8 @@ class DropInDirectoryRepositoryTest extends TestCase
         $this->expectExceptionMessage($message);
 
         try {
-            $repository->fetchReleases('my-ext');
+            // Releases are extracted lazily, when iterated.
+            self::fetch($repository);
         } finally {
             // Closed on failure too.
             $this->assertSame([1], array_values($this->closed));

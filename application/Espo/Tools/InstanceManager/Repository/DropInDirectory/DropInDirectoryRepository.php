@@ -29,6 +29,7 @@
 
 namespace Espo\Tools\InstanceManager\Repository\DropInDirectory;
 
+use Composer\Semver\Comparator;
 use Espo\Core\Upgrades\Util\CanonicalNameUtil;
 use Espo\Core\Utils\File\Manager as FileManager;
 use Espo\Core\Utils\Json;
@@ -38,6 +39,7 @@ use Espo\Tools\InstanceManager\Repository\DownloadResult;
 use Espo\Tools\InstanceManager\Util\IntegrityUtil;
 use Espo\Tools\InstanceManager\Util\PackageUtil;
 use Espo\Tools\InstanceManager\Util\UrlUtil;
+use Generator;
 use JsonException;
 use LogicException;
 use RuntimeException;
@@ -64,25 +66,38 @@ class DropInDirectoryRepository implements Repository
         $filter = '(?-i)^' . preg_quote($name, '/') .
             '-\d+\.\d+\.\d+(?:-[0-9A-Za-z.-]+)?(?:\+[0-9A-Za-z.-]+)?\.zip$';
 
+        /** @var string[] $files */
         $files = $this->fileManager->getFileList($dir, filter: $filter, onlyFileType: true);
 
-        $releases = [];
+        usort($files, function ($a, $b) use ($name) {
+            $v1 = self::extractVersion($a, $name);
+            $v2 = self::extractVersion($b, $name);
 
+            return Comparator::compare($v1, '>', $v2) ? -1 : 1;
+        });
+
+        return $this->getGenerator(
+            dir: $dir,
+            name: $name,
+            files: $files,
+        );
+    }
+
+    /**
+     * @param string[] $files
+     * @return Generator<int, Release>
+     */
+    private function getGenerator(string $dir, string $name, array $files): Generator
+    {
         foreach ($files as $file) {
-            if (!is_string($file)) {
-                throw new LogicException();
-            }
-
             $release = $this->extractRelease(
                 dir: $dir,
                 file: $file,
                 name: $name,
             );
 
-            $releases[] = $release;
+            yield $release;
         }
-
-        return PackageUtil::sortPackageReleases($releases);
     }
 
     public function download(Release $release): DownloadResult
@@ -241,5 +256,17 @@ class DropInDirectoryRepository implements Repository
             keys: array_map(fn ($key) => CanonicalNameUtil::toCanonicalName($key), array_keys($output)),
             values: $output,
         );
+    }
+
+    private static function extractVersion(string $file, string $name): string
+    {
+        $prefix = $name . '-';
+        $suffix = '.zip';
+
+        if (!str_starts_with($file, $prefix) || !str_ends_with($file, $suffix)) {
+            throw new LogicException("Unexpected file name '$file'.");
+        }
+
+        return substr($file, strlen($prefix), - strlen($suffix));
     }
 }
