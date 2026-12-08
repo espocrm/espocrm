@@ -38,6 +38,7 @@ use Espo\Tools\InstanceManager\Commands\RepositoryAdd;
 use Espo\Tools\InstanceManager\Commands\RepositoryList;
 use Espo\Tools\InstanceManager\Commands\RepositoryRemove;
 use Espo\Tools\InstanceManager\Commands\RepositorySetToken;
+use Espo\Tools\InstanceManager\Commands\RepositoryUpdate;
 use Espo\Tools\InstanceManager\Commands\Update;
 
 class CommandRegistry
@@ -164,6 +165,21 @@ class CommandRegistry
                     'type' => "A repository type. Defaults to 'espo'.",
                     'owns' => "A comma-separated list of extensions that will be fetched only from this repository. " .
                         "If omitted, the repository is used for any extension not bound to another repository.",
+                ],
+            ),
+            new CommandDefinition(
+                name: 'repository:update',
+                className: RepositoryUpdate::class,
+                description: "Updates a repository. Only the specified options are changed. " .
+                    "The repository keeps its position in the lookup order and its stored token.",
+                arguments: [
+                    '<name>' => 'A repository name.',
+                ],
+                options: [
+                    'url' => 'A new repository URL.',
+                    'type' => 'A new repository type.',
+                    'owns' => "A new comma-separated list of extensions that will be fetched only from this " .
+                        "repository. An empty value removes the restriction.",
                 ],
             ),
             new CommandDefinition(

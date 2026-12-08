@@ -149,4 +149,31 @@ class RepositoryRegistryTest extends TestCase
         $this->assertSame('repo-2', $this->registry->getBound('ext-a')?->name);
         $this->assertSame([], $this->registry->getOpen());
     }
+
+    public function testReplace(): void
+    {
+        $this->registry->register(self::createMeta('repo-1'));
+        $this->registry->register(self::createMeta('repo-2', ['ext-a']));
+        $this->registry->register(self::createMeta('repo-3'));
+
+        $this->registry->replace(self::createMeta('repo-2'));
+
+        // The position is kept.
+        $this->assertSame(['repo-1', 'repo-2', 'repo-3'], self::names($this->registry->getAll()));
+        // Indexes are rebuilt.
+        $this->assertNull($this->registry->getBound('ext-a'));
+        $this->assertSame(['repo-1', 'repo-2', 'repo-3'], self::names($this->registry->getOpen()));
+
+        $this->registry->replace(self::createMeta('repo-1', ['ext-b']));
+
+        $this->assertSame('repo-1', $this->registry->getBound('ext-b')?->name);
+        $this->assertSame(['repo-2', 'repo-3'], self::names($this->registry->getOpen()));
+    }
+
+    public function testReplaceNotExisting(): void
+    {
+        $this->expectException(RuntimeException::class);
+
+        $this->registry->replace(self::createMeta('repo-1'));
+    }
 }

@@ -69,6 +69,27 @@ class RepositoryRegistry
     {
         $this->registry = array_values(array_filter($this->registry, fn ($it) => $it->name !== $name));
 
+        $this->reindex();
+    }
+
+    /**
+     * Replaces a repository with the same name.
+     */
+    public function replace(RepositoryMeta $meta): void
+    {
+        $index = array_find_key($this->registry, fn ($it) => $it->name === $meta->name);
+
+        if ($index === null) {
+            throw new RuntimeException("Repository with name '$meta->name' does not exist.");
+        }
+
+        $this->registry[$index] = $meta;
+
+        $this->reindex();
+    }
+
+    private function reindex(): void
+    {
         $this->boundRegistry = [];
         $this->openMap = [];
 

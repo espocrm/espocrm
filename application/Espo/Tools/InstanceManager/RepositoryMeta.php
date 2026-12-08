@@ -42,4 +42,32 @@ readonly class RepositoryMeta
         public ?array $owns,
         public array $params,
     ) {}
+
+    /**
+     * Whether all values are the same. The order of `owns` does not matter.
+     */
+    public function equals(self $other): bool
+    {
+        return
+            $this->name === $other->name &&
+            $this->url === $other->url &&
+            $this->type === $other->type &&
+            $this->params === $other->params &&
+            self::ownsAreSame($this->owns, $other->owns);
+    }
+
+    /**
+     * @param ?string[] $owns1
+     * @param ?string[] $owns2
+     */
+    private static function ownsAreSame(?array $owns1, ?array $owns2): bool
+    {
+        if ($owns1 === null || $owns2 === null) {
+            return $owns1 === $owns2;
+        }
+
+        return
+            array_diff($owns1, $owns2) === [] &&
+            array_diff($owns2, $owns1) === [];
+    }
 }

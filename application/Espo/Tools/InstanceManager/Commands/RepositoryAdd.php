@@ -81,42 +81,13 @@ class RepositoryAdd implements Command
             params: [],
         );
 
-        if (self::areSame($this->instanceManager->repositoryRegistry->get($name), $meta)) {
+        $existing = $this->instanceManager->repositoryRegistry->get($name);
+
+        if ($existing && $existing->equals($meta)) {
             return;
         }
 
         $this->instanceManager->repositoryRegistry->register($meta);
         $this->instanceManager->writeInstance();
-    }
-
-    private static function areSame(?RepositoryMeta $arg1, RepositoryMeta $arg2): bool
-    {
-        if (!$arg1) {
-            return false;
-        }
-
-        if (
-            $arg1->name !== $arg2->name ||
-            $arg1->url !== $arg2->url ||
-            $arg1->type !== $arg2->type ||
-            !self::ownsAreSame($arg1, $arg2) ||
-            $arg1->params !== $arg2->params
-        ) {
-            return false;
-        }
-
-        return true;
-    }
-
-    private static function ownsAreSame(RepositoryMeta $arg1, RepositoryMeta $arg2): bool
-    {
-        if ($arg1->owns === null || $arg2->owns === null) {
-            return $arg1->owns === $arg2->owns;
-        }
-
-        // Order does not matter.
-        return
-            array_diff($arg1->owns, $arg2->owns) === [] &&
-            array_diff($arg2->owns, $arg1->owns) === [];
     }
 }
