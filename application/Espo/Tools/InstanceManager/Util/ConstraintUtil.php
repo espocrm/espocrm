@@ -37,6 +37,7 @@ class ConstraintUtil
 {
     public function __construct(
         private RequirementsUtil $requirementsUtil,
+        private ConflictUtil $conflictUtil,
     ) {}
 
     public function releaseSatisfies(Release $release, string $constraint, StabilityLevel $allowedStability): bool
@@ -44,6 +45,7 @@ class ConstraintUtil
         return
             Semver::satisfies($release->version, $constraint) &&
             $this->requirementsUtil->check($release->requirements) &&
-            StabilityUtil::isStabilityAllowed($release->version, $allowedStability);
+            StabilityUtil::isStabilityAllowed($release->version, $allowedStability) &&
+            !$this->conflictUtil->conflicts($release->name, $release->version);
     }
 }

@@ -32,7 +32,6 @@ namespace tests\unit\Espo\Tools\InstanceManager\Process\Update;
 use Espo\Tools\InstanceManager\Process\Install\InstallProcessor;
 use Espo\Tools\InstanceManager\Process\Update\Params;
 use Espo\Tools\InstanceManager\Process\Update\UpdateProcessor;
-use Espo\Tools\InstanceManager\Util\ConstraintUtil;
 use RuntimeException;
 use tests\unit\Espo\Tools\InstanceManager\Process\ProcessorTestCase;
 
@@ -50,7 +49,7 @@ class UpdateProcessorTest extends ProcessorTestCase
 
         $manager = $this->createInstanceManager($lockExists);
         $requirementsUtil = $this->createRequirementsUtil();
-        $constraintUtil = new ConstraintUtil($requirementsUtil);
+        $constraintUtil = $this->createConstraintUtil($requirementsUtil);
 
         $processor = new UpdateProcessor(
             manager: $manager,
@@ -59,6 +58,7 @@ class UpdateProcessorTest extends ProcessorTestCase
                 requirementsUtil: $requirementsUtil,
                 constraintUtil: $constraintUtil,
                 installManager: $this->installManager,
+                conflictUtil: $this->createConflictUtil(),
             ),
             constraintUtil: $constraintUtil,
             installManager: $this->installManager,
@@ -93,6 +93,18 @@ class UpdateProcessorTest extends ProcessorTestCase
         $this->assertSame(['ext-a 1.5.0'], $this->installed);
         // Only ext-a is looked up.
         $this->assertSame(1, $this->repository->fetchCount);
+    }
+
+    public function testConflictingReleaseSkipped(): void
+    {
+        $this->requireAndLock('ext-a', '^1.0', lockedVersion: '1.5.0');
+        $this->conflicts['ext-a'] = '>=1.5';
+
+        $this->process(['ext-a']);
+
+        // The locked version conflicts, an older one is selected.
+        $this->assertSame(['ext-a' => '1.0.0'], $this->getLockedVersions());
+        $this->assertSame(['ext-a 1.0.0'], $this->installed);
     }
 
     public function testAddsRequiredAndDropsNotRequired(): void

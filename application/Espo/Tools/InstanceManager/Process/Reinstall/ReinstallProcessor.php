@@ -34,6 +34,7 @@ use Espo\Tools\InstanceManager\InstallManager;
 use Espo\Tools\InstanceManager\InstanceManager;
 use Espo\Tools\InstanceManager\Release;
 use Espo\Tools\InstanceManager\Requirement;
+use Espo\Tools\InstanceManager\Util\ConflictUtil;
 use Espo\Tools\InstanceManager\Util\PackageUtil;
 use LogicException;
 use RuntimeException;
@@ -44,6 +45,7 @@ class ReinstallProcessor
     public function __construct(
         private InstanceManager $manager,
         private InstallManager $installManager,
+        private ConflictUtil $conflictUtil,
     ) {}
 
     public function process(Params $params, IO $io): void
@@ -57,6 +59,8 @@ class ReinstallProcessor
         }
 
         $releases = $this->getReleases($params, $io);
+
+        $this->warnAboutConflicts($releases, $io);
 
         $releases = PackageUtil::sortByDependencyDepth($releases);
 
@@ -134,6 +138,24 @@ class ReinstallProcessor
         }
 
         return $releases;
+    }
+
+    /**
+     * @param Release[] $releases
+     */
+    private function warnAboutConflicts(array $releases, IO $io): void
+    {
+        foreach ($releases as $release) {
+            if (!$this->conflictUtil->conflicts($release->name, $release->version)) {
+                continue;
+            }
+
+            $message =
+                "Warning: '$release->name' $release->version is incompatible with the current EspoCRM version. " .
+                "To update the package, run `bin/instance update $release->name`.";
+
+            $io->writeLine($message);
+        }
     }
 
     private function installItem(Release $release, IO $io, string $filePath): void

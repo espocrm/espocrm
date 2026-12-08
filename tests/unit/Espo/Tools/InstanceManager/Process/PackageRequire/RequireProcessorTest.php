@@ -32,7 +32,6 @@ namespace tests\unit\Espo\Tools\InstanceManager\Process\PackageRequire;
 use Espo\Tools\InstanceManager\Process\PackageRequire\Params;
 use Espo\Tools\InstanceManager\Process\PackageRequire\RequireProcessor;
 use Espo\Tools\InstanceManager\Process\Install\InstallProcessor;
-use Espo\Tools\InstanceManager\Util\ConstraintUtil;
 use RuntimeException;
 use tests\unit\Espo\Tools\InstanceManager\Process\ProcessorTestCase;
 
@@ -47,7 +46,7 @@ class RequireProcessorTest extends ProcessorTestCase
 
         $manager = $this->createInstanceManager(lockExists: true);
         $requirementsUtil = $this->createRequirementsUtil();
-        $constraintUtil = new ConstraintUtil($requirementsUtil);
+        $constraintUtil = $this->createConstraintUtil($requirementsUtil);
 
         $processor = new RequireProcessor(
             manager: $manager,
@@ -59,7 +58,9 @@ class RequireProcessorTest extends ProcessorTestCase
                 requirementsUtil: $requirementsUtil,
                 constraintUtil: $constraintUtil,
                 installManager: $this->installManager,
+                conflictUtil: $this->createConflictUtil(),
             ),
+            conflictUtil: $this->createConflictUtil(),
         );
 
         $params = new Params(
@@ -94,6 +95,27 @@ class RequireProcessorTest extends ProcessorTestCase
         $this->assertSame(['ext-a 1.5.0'], $this->installed);
     }
 
+    public function testConflictingReleaseSkipped(): void
+    {
+        $this->conflicts['ext-a'] = '>=1.5';
+
+        $this->process('ext-a:^1.0');
+
+        $this->assertSame(['ext-a' => '1.0.0'], $this->getLockedVersions());
+        $this->assertSame(['ext-a 1.0.0'], $this->installed);
+    }
+
+    public function testWithoutConstraintConflictingReleaseSkipped(): void
+    {
+        $this->conflicts['ext-a'] = '>=2.0';
+
+        $this->process('ext-a');
+
+        // Determined from the newest non-conflicting release.
+        $this->assertSame(['ext-a' => '^1.5'], $this->getRequirements());
+        $this->assertSame(['ext-a' => '1.5.0'], $this->getLockedVersions());
+    }
+
     public function testLockedSatisfyingIsKept(): void
     {
         $this->requireAndLock('ext-a', '^1.0', lockedVersion: '1.0.0');
@@ -106,6 +128,17 @@ class RequireProcessorTest extends ProcessorTestCase
         $this->assertSame(['ext-a' => '1.0.0'], $this->getLockedVersions());
         $this->assertSame(['ext-a 1.0.0'], $this->installed);
         $this->assertSame(0, $this->repository->fetchCount);
+    }
+
+    public function testLockedConflictingIsReplaced(): void
+    {
+        $this->requireAndLock('ext-a', '^1.0', lockedVersion: '1.0.0');
+        $this->conflicts['ext-a'] = '<1.5';
+
+        $this->process('ext-a');
+
+        $this->assertSame(['ext-a' => '1.5.0'], $this->getLockedVersions());
+        $this->assertSame(['ext-a 1.5.0'], $this->installed);
     }
 
     public function testConstraintChangeUpdatesLocked(): void

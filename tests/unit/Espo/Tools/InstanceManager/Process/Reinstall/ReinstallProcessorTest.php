@@ -45,6 +45,7 @@ class ReinstallProcessorTest extends ProcessorTestCase
         $processor = new ReinstallProcessor(
             manager: $this->createInstanceManager($lockExists),
             installManager: $this->installManager,
+            conflictUtil: $this->createConflictUtil(),
         );
 
         $processor->process(new Params(items: $items, dryRun: $dryRun), $this->createIo());
@@ -77,6 +78,34 @@ class ReinstallProcessorTest extends ProcessorTestCase
         $this->process(['ext-b']);
 
         $this->assertSame(['ext-b 2.1.0'], $this->installed);
+    }
+
+    public function testConflictingIsReinstalledWithWarning(): void
+    {
+        $this->requireAndLock('ext-a', '^1.0', lockedVersion: '1.0.0');
+        $this->requireAndLock('ext-b', '^2.0', lockedVersion: '2.1.0');
+        $this->conflicts['ext-a'] = '<1.5';
+
+        $this->process();
+
+        // Not checked, only warned about.
+        $this->assertSame(['ext-a 1.0.0', 'ext-b 2.1.0'], $this->installed);
+        $this->assertStringContainsString(
+            "Warning: 'ext-a' 1.0.0 is incompatible with the current EspoCRM version.",
+            $this->output
+        );
+        $this->assertStringNotContainsString("'ext-b' 2.1.0 is incompatible", $this->output);
+    }
+
+    public function testConflictingSpecificIsReinstalledWithWarning(): void
+    {
+        $this->requireAndLock('ext-a', '^1.0', lockedVersion: '1.0.0');
+        $this->conflicts['ext-a'] = '<1.5';
+
+        $this->process(['ext-a']);
+
+        $this->assertSame(['ext-a 1.0.0'], $this->installed);
+        $this->assertStringContainsString("Warning: 'ext-a' 1.0.0 is incompatible", $this->output);
     }
 
     public function testDependenciesFirst(): void

@@ -31,7 +31,10 @@ namespace tests\unit\Espo\Tools\InstanceManager\Util;
 
 use Espo\Tools\InstanceManager\Process\PackageRequire\StabilityLevel;
 use Espo\Tools\InstanceManager\Release;
+use Espo\Core\Utils\Log;
+use Espo\Core\Utils\Metadata;
 use Espo\Tools\InstanceManager\Release\Requirements;
+use Espo\Tools\InstanceManager\Util\ConflictUtil;
 use Espo\Tools\InstanceManager\Util\ConstraintUtil;
 use Espo\Tools\InstanceManager\Util\RequirementsUtil;
 use PHPUnit\Framework\Attributes\DataProvider;
@@ -54,7 +57,12 @@ class ConstraintUtilTest extends TestCase
         $requirementsUtil = $this->createStub(RequirementsUtil::class);
         $requirementsUtil->method('check')->willReturn($requirementsMet);
 
-        return new ConstraintUtil($requirementsUtil);
+        return new ConstraintUtil($requirementsUtil, $this->createConflictUtil());
+    }
+
+    private function createConflictUtil(): ConflictUtil
+    {
+        return new ConflictUtil($this->createStub(Metadata::class), $this->createStub(Log::class));
     }
 
     #[DataProvider('satisfiesProvider')]
@@ -111,7 +119,7 @@ class ConstraintUtilTest extends TestCase
             ->with($this->identicalTo($release->requirements))
             ->willReturn(true);
 
-        $util = new ConstraintUtil($requirementsUtil);
+        $util = new ConstraintUtil($requirementsUtil, $this->createConflictUtil());
 
         $this->assertTrue($util->releaseSatisfies($release, '^1.0', StabilityLevel::Stable));
     }

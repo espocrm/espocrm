@@ -36,6 +36,7 @@ use Espo\Tools\InstanceManager\InstanceManager;
 use Espo\Tools\InstanceManager\Release;
 use Espo\Tools\InstanceManager\Requirement;
 use Espo\Tools\InstanceManager\RequirementRegistry;
+use Espo\Tools\InstanceManager\Util\ConflictUtil;
 use Espo\Tools\InstanceManager\Util\ConstraintUtil;
 use Espo\Tools\InstanceManager\Util\PackageUtil;
 use Espo\Tools\InstanceManager\Util\RequirementsUtil;
@@ -51,6 +52,7 @@ class InstallProcessor
         private RequirementsUtil $requirementsUtil,
         private ConstraintUtil $constraintUtil,
         private InstallManager $installManager,
+        private ConflictUtil $conflictUtil,
     ) {}
 
     public function process(Params $params, IO $io): void
@@ -257,6 +259,16 @@ class InstallProcessor
 
         if ($output && !$this->requirementsUtil->check($requirements)) {
             throw new LogicException();
+        }
+
+        if ($this->conflictUtil->conflicts($release->name, $release->version)) {
+            $message =
+                "$namePart is incompatible with the current EspoCRM version. " .
+                "To update the package, run `bin/instance update $release->name`.";
+
+            $io->writeLine($message);
+
+            $output = false;
         }
 
         $requirement = $requirementRegistry->get($release->name);

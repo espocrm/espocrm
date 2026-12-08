@@ -31,7 +31,6 @@ namespace tests\unit\Espo\Tools\InstanceManager\Process\Install;
 
 use Espo\Tools\InstanceManager\Process\Install\InstallProcessor;
 use Espo\Tools\InstanceManager\Process\Install\Params;
-use Espo\Tools\InstanceManager\Util\ConstraintUtil;
 use RuntimeException;
 use tests\unit\Espo\Tools\InstanceManager\Process\ProcessorTestCase;
 
@@ -44,8 +43,9 @@ class InstallProcessorTest extends ProcessorTestCase
         return new InstallProcessor(
             manager: $this->createInstanceManager($lockExists),
             requirementsUtil: $requirementsUtil,
-            constraintUtil: new ConstraintUtil($requirementsUtil),
+            constraintUtil: $this->createConstraintUtil($requirementsUtil),
             installManager: $this->installManager,
+            conflictUtil: $this->createConflictUtil(),
         );
     }
 
@@ -123,6 +123,25 @@ class InstallProcessorTest extends ProcessorTestCase
         } finally {
             $this->assertStringContainsString("'ext-a' 1.0.0 does not satisfy the constraint '^2.0'.", $this->output);
             $this->assertStringContainsString("'ext-b' is required but missing in the lock file.", $this->output);
+        }
+    }
+
+    public function testWithLockConflicting(): void
+    {
+        $this->requireAndLock('ext-a', '^1.0', lockedVersion: '1.0.0');
+        $this->conflicts['ext-a'] = '<1.5';
+
+        $this->installManager->expects($this->never())->method('install');
+
+        $this->expectException(RuntimeException::class);
+
+        try {
+            $this->createProcessor(lockExists: true)->process(new Params(), $this->createIo());
+        } finally {
+            $this->assertStringContainsString(
+                "'ext-a' 1.0.0 is incompatible with the current EspoCRM version.",
+                $this->output
+            );
         }
     }
 }

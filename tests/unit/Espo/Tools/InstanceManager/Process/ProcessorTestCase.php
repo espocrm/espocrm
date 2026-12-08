@@ -32,6 +32,8 @@ namespace tests\unit\Espo\Tools\InstanceManager\Process;
 use Espo\Core\Console\IO;
 use Espo\Core\InjectableFactory;
 use Espo\Core\Utils\Config\SystemConfig;
+use Espo\Core\Utils\Log;
+use Espo\Core\Utils\Metadata;
 use Espo\Tools\InstanceManager\File\InstanceReader;
 use Espo\Tools\InstanceManager\File\InstanceWriter;
 use Espo\Tools\InstanceManager\File\LockReader;
@@ -48,6 +50,8 @@ use Espo\Tools\InstanceManager\RepositoryMeta;
 use Espo\Tools\InstanceManager\RepositoryRegistry;
 use Espo\Tools\InstanceManager\Requirement;
 use Espo\Tools\InstanceManager\RequirementRegistry;
+use Espo\Tools\InstanceManager\Util\ConflictUtil;
+use Espo\Tools\InstanceManager\Util\ConstraintUtil;
 use Espo\Tools\InstanceManager\Util\PhpVersionProvider;
 use Espo\Tools\InstanceManager\Util\RequirementsUtil;
 use PHPUnit\Framework\MockObject\MockObject;
@@ -80,6 +84,9 @@ abstract class ProcessorTestCase extends TestCase
 
     /** The `skipInstalled` argument of the last `InstallManager::prepare` call. */
     protected ?bool $prepareSkipInstalled = null;
+
+    /** @var array<string, string> Conflicts in metadata. A name => a constraint. */
+    protected array $conflicts = [];
 
     protected string $output = '';
 
@@ -175,6 +182,29 @@ abstract class ProcessorTestCase extends TestCase
         $phpVersionProvider->method('get')->willReturn('8.4.0');
 
         return new RequirementsUtil($systemConfig, $phpVersionProvider);
+    }
+
+    /**
+     * Reads conflicts from the `conflicts` property.
+     */
+    protected function createConflictUtil(): ConflictUtil
+    {
+        $metadata = $this->createStub(Metadata::class);
+
+        $metadata->method('get')->willReturnCallback(function (mixed $key): ?string {
+            if (!is_string($key) || !preg_match('/^app\.extensions\.(.+)\.conflict$/', $key, $matches)) {
+                return null;
+            }
+
+            return $this->conflicts[$matches[1]] ?? null;
+        });
+
+        return new ConflictUtil($metadata, $this->createStub(Log::class));
+    }
+
+    protected function createConstraintUtil(RequirementsUtil $requirementsUtil): ConstraintUtil
+    {
+        return new ConstraintUtil($requirementsUtil, $this->createConflictUtil());
     }
 
     /**

@@ -36,6 +36,7 @@ use Espo\Tools\InstanceManager\InstallManager;
 use Espo\Tools\InstanceManager\Release;
 use Espo\Tools\InstanceManager\Requirement;
 use Espo\Tools\InstanceManager\InstanceManager;
+use Espo\Tools\InstanceManager\Util\ConflictUtil;
 use Espo\Tools\InstanceManager\Util\ConstraintUtil;
 use Espo\Tools\InstanceManager\Util\LogUtil;
 use Espo\Tools\InstanceManager\Util\PackageUtil;
@@ -53,6 +54,7 @@ class RequireProcessor
         private ConstraintUtil $constraintUtil,
         private InstallManager $installManager,
         private InstallProcessor $installProcessor,
+        private ConflictUtil $conflictUtil,
     ) {}
 
     public function process(Params $params, IO $io): void
@@ -236,7 +238,8 @@ class RequireProcessor
         foreach ($this->manager->getAvailableReleases($name) as $release) {
             if (
                 !$this->requirementsUtil->check($release->requirements) ||
-                !StabilityUtil::isStabilityAllowed($release->version, StabilityLevel::Stable)
+                !StabilityUtil::isStabilityAllowed($release->version, StabilityLevel::Stable) ||
+                $this->conflictUtil->conflicts($release->name, $release->version)
             ) {
                 continue;
             }
