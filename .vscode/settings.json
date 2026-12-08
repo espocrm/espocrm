@@ -20,6 +20,18 @@
         },
         {
             "fileMatch": [
+                "*/data/instance.json"
+            ],
+            "url": "./schema/instance.json"
+        },
+        {
+            "fileMatch": [
+                "*/data/instance-lock.json"
+            ],
+            "url": "./schema/instance-lock.json"
+        },
+        {
+            "fileMatch": [
                 "*/Resources/layouts/*/detail.json",
                 "*/Resources/layouts/*/detailSmall.json",
                 "*/Resources/layouts/*/detailConvert.json"

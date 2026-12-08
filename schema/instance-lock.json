@@ -1,0 +1,100 @@
+{
+    "$schema": "https://json-schema.org/draft/2020-12/schema",
+    "$id": "https://www.espocrm.com/schema/instance-lock.json",
+    "title": "instance-lock",
+    "description": "Instance manager lock file. The file data/instance-lock.json. Written by the instance manager, not intended for manual editing.",
+    "type": "object",
+    "properties": {
+        "requirements": {
+            "type": "object",
+            "description": "The requirements the lock file was resolved for. An extension name => a version constraint.",
+            "propertyNames": {
+                "$ref": "#/definitions/packageName"
+            },
+            "additionalProperties": {
+                "$ref": "#/definitions/constraint"
+            }
+        },
+        "packages": {
+            "type": "object",
+            "description": "Locked releases. An extension name => a release.",
+            "propertyNames": {
+                "$ref": "#/definitions/packageName"
+            },
+            "additionalProperties": {
+                "$ref": "#/definitions/package"
+            }
+        }
+    },
+    "additionalProperties": false,
+    "definitions": {
+        "packageName": {
+            "type": "string",
+            "description": "A canonical extension name: lowercase letters, digits and hyphens, starting with a letter.",
+            "pattern": "^[a-z][a-z0-9]*(-[a-z0-9]+)*$"
+        },
+        "constraint": {
+            "type": "string",
+            "description": "A version constraint in the Composer syntax. Examples: `^1.2`, `~1.2.3`, `>=1.0 <2.0`, `1.2.*`.",
+            "minLength": 1
+        },
+        "package": {
+            "type": "object",
+            "description": "A locked release.",
+            "properties": {
+                "version": {
+                    "type": "string",
+                    "description": "A release version, in the semver format.",
+                    "pattern": "^(0|[1-9]\\d*)\\.(0|[1-9]\\d*)\\.(0|[1-9]\\d*)(?:-((?:0|[1-9]\\d*|\\d*[a-zA-Z-][0-9a-zA-Z-]*)(?:\\.(?:0|[1-9]\\d*|\\d*[a-zA-Z-][0-9a-zA-Z-]*))*))?(?:\\+([0-9a-zA-Z-]+(?:\\.[0-9a-zA-Z-]+)*))?$"
+                },
+                "integrity": {
+                    "type": [
+                        "string",
+                        "null"
+                    ],
+                    "description": "A package checksum in the Subresource Integrity format, e.g. `sha512-{base64}`. Null if the repository does not provide it.",
+                    "pattern": "^sha(256|384|512)-[A-Za-z0-9+/]+={0,2}(\\s+sha(256|384|512)-[A-Za-z0-9+/]+={0,2})*$"
+                },
+                "requirements": {
+                    "type": "object",
+                    "description": "Release requirements.",
+                    "properties": {
+                        "espo": {
+                            "$ref": "#/definitions/constraint",
+                            "description": "An EspoCRM version constraint."
+                        },
+                        "php": {
+                            "$ref": "#/definitions/constraint",
+                            "description": "A PHP version constraint."
+                        },
+                        "dependencies": {
+                            "type": "object",
+                            "description": "Required extensions. An extension name => a version constraint.",
+                            "propertyNames": {
+                                "$ref": "#/definitions/packageName"
+                            },
+                            "additionalProperties": {
+                                "$ref": "#/definitions/constraint"
+                            }
+                        }
+                    },
+                    "required": [
+                        "espo"
+                    ],
+                    "additionalProperties": false
+                },
+                "repository": {
+                    "type": "string",
+                    "description": "A name of the repository the release was obtained from.",
+                    "minLength": 1
+                }
+            },
+            "required": [
+                "version",
+                "requirements",
+                "repository"
+            ],
+            "additionalProperties": false
+        }
+    }
+}
