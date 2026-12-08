@@ -45,7 +45,7 @@ class InitProcessor
     public function process(IO $io): void
     {
         if (!$this->manager->instanceFileExists() && $this->manager->lockFileExists()) {
-            $message = "Failed. `" . self::FILE_LOCK . "` exists but `" . self::FILE_INSTANCE . "` does not exist.";
+            $message = "Failed. '" . self::FILE_LOCK . "' exists but '" . self::FILE_INSTANCE . "' does not exist.";
 
             throw new RuntimeException($message);
         }
@@ -53,13 +53,13 @@ class InitProcessor
         if (!$this->manager->instanceFileExists()) {
             $this->manager->writeInstance();
 
-            $io->writeLine("`" . self::FILE_INSTANCE . "` created.");
+            $io->writeLine("'" . self::FILE_INSTANCE . "' created.");
         } else {
-            $io->writeLine("`" . self::FILE_INSTANCE . "` already exists.");
+            $io->writeLine("'" . self::FILE_INSTANCE . "' already exists.");
 
             if (!$this->manager->lockFileExists() && $this->manager->requirementRegistry->getAll() !== []) {
                 $message =
-                    "`" . self::FILE_LOCK . "` does not exist. " .
+                    "'" . self::FILE_LOCK . "' does not exist. " .
                     "Run `bin/instance install` to install the required packages and write the lock file.";
 
                 $io->writeLine($message);
@@ -72,9 +72,9 @@ class InitProcessor
         if (!$this->manager->lockFileExists()) {
             $this->manager->writeLock();
 
-            $io->writeLine("`" . self::FILE_LOCK . "` created.");
+            $io->writeLine("'" . self::FILE_LOCK . "' created.");
         } else {
-            $io->writeLine("`" . self::FILE_LOCK . "` already exists.");
+            $io->writeLine("'" . self::FILE_LOCK . "' already exists.");
         }
     }
 }

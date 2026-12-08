@@ -48,7 +48,7 @@ class RemoveProcessor
     public function process(Params $params, IO $io): void
     {
         if ($params->dryRun) {
-            $io->writeLine("Dry run.");
+            $io->writeLine("Dry run.\n");
         }
 
         $items = $this->getItems($params);

@@ -56,7 +56,7 @@ class InstallProcessor
     public function process(Params $params, IO $io): void
     {
         if ($params->dryRun) {
-            $io->writeLine("Dry run.");
+            $io->writeLine("Dry run.\n");
         }
 
         $lockExists = $this->manager->lockFileExists();
@@ -263,7 +263,7 @@ class InstallProcessor
 
         if (!$requirement) {
             $message = "Warning: '$release->name' is not in the requirements but listed in the lock file. ".
-                "Adding it to the requirements or run `update` to remove it.";
+                "Adding it to the requirements or run 'update' to remove it.";
 
             $io->writeLine($message);
 
@@ -349,7 +349,7 @@ class InstallProcessor
                 io: $io,
             )
         ) {
-            $io->writeLine("Note: Recommended to run `update` to reconcile the lock file with the requirements.");
+            $io->writeLine("Note: Recommended to run 'update' to reconcile the lock file with the requirements.");
         }
     }
 

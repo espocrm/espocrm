@@ -62,7 +62,7 @@ class UpdateProcessor
 
             if ($params->noInstall) {
                 if ($params->dryRun) {
-                    $io->writeLine("Dry run.");
+                    $io->writeLine("Dry run.\n");
                 }
 
                 // Will create the lock file if not dry-run.
@@ -87,7 +87,7 @@ class UpdateProcessor
         }
 
         if ($params->dryRun) {
-            $io->writeLine("Dry run.");
+            $io->writeLine("Dry run.\n");
         }
 
         /** @var Release[] $toRemove */
