@@ -30,6 +30,7 @@
 namespace Espo\Tools\InstanceManager;
 
 use Closure;
+use Composer\Semver\Comparator;
 use Espo\Core\Console\IO;
 use Espo\Core\Utils\System;
 use Espo\Entities\Extension;
@@ -59,6 +60,19 @@ class InstallManager
         return $one !== null;
     }
 
+    private function getInstalledVersion(string $name): ?string
+    {
+        $extension = $this->entityManager
+            ->getRDBRepositoryByClass(Extension::class)
+            ->where([
+                Extension::FIELD_CANONICAL_NAME => $name,
+                Extension::FIELD_IS_INSTALLED => true,
+            ])
+            ->findOne();
+
+        return $extension?->getVersion();
+    }
+
     private function isInstalledSameVersion(Release $release): bool
     {
         $one = $this->entityManager
@@ -73,8 +87,17 @@ class InstallManager
         return $one !== null;
     }
 
+    /**
+     * If a newer version is installed, it's uninstalled first, as the extension installer does not allow downgrades.
+     */
     public function install(Release $release, string $filePath, IO $io): void
     {
+        $installedVersion = $this->getInstalledVersion($release->name);
+
+        if ($installedVersion !== null && Comparator::greaterThan($installedVersion, $release->version)) {
+            $this->uninstallAndRemoveByName($release->name, $io);
+        }
+
         $args = [
             'extension',
             "--file=$filePath",

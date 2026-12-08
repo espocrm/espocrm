@@ -62,7 +62,7 @@ class InstallManagerTest extends TestCase
     /**
      * @param array<string, string> $installed Installed extensions. A name => version.
      */
-    private function createManager(array $installed = []): InstallManager
+    private function createManager(array $installed = [], ?System $system = null): InstallManager
     {
         $repository = $this->createStub(RDBRepository::class);
 
@@ -73,8 +73,11 @@ class InstallManagerTest extends TestCase
             $isInstalled = array_key_exists($name, $installed) &&
                 ($version === null || $installed[$name] === $version);
 
+            $extension = $this->createStub(Extension::class);
+            $extension->method('getVersion')->willReturn($installed[$name] ?? '');
+
             $builder = $this->createStub(RDBSelectBuilder::class);
-            $builder->method('findOne')->willReturn($isInstalled ? $this->createStub(Extension::class) : null);
+            $builder->method('findOne')->willReturn($isInstalled ? $extension : null);
 
             return $builder;
         });
@@ -84,7 +87,7 @@ class InstallManagerTest extends TestCase
 
         return new InstallManager(
             integrityUtil: new IntegrityUtil(),
-            system: $this->createStub(System::class),
+            system: $system ?? $this->createStub(System::class),
             entityManager: $entityManager,
         );
     }
@@ -109,6 +112,33 @@ class InstallManagerTest extends TestCase
         }
 
         return $paths;
+    }
+
+    /**
+     * Creates a fake PHP binary that logs `command.php` calls, one per line.
+     *
+     * @return array{System, string} A system and a log file path.
+     */
+    private function createLoggingSystem(): array
+    {
+        [$script, $log] = array_values($this->createFiles('script', 'log'));
+
+        file_put_contents($log, '');
+        file_put_contents($script, "#!/bin/sh\nshift\necho \"$@\" >> " . escapeshellarg($log) . "\n");
+        chmod($script, 0700);
+
+        $system = $this->createStub(System::class);
+        $system->method('getPhpBinary')->willReturn($script);
+
+        return [$system, $log];
+    }
+
+    /**
+     * @return string[]
+     */
+    private static function readLog(string $log): array
+    {
+        return file($log, FILE_IGNORE_NEW_LINES) ?: [];
     }
 
     private static function createRelease(string $name, string $version = '1.0.0', ?string $integrity = null): Release
@@ -211,5 +241,44 @@ class InstallManagerTest extends TestCase
             // All are downloaded, so that all failures are reported at once.
             $this->assertSame(['ext-a', 'ext-b'], $this->provided);
         }
+    }
+
+    public function testInstallOlderUninstallsFirst(): void
+    {
+        [$system, $log] = $this->createLoggingSystem();
+
+        $manager = $this->createManager(['ext-a' => '1.3.0'], $system);
+
+        $manager->install(self::createRelease('ext-a', '1.2.0'), '/tmp/ext-a.zip', $this->createStub(IO::class));
+
+        $this->assertSame(
+            [
+                'extension -u --name=ext-a',
+                'extension --file=/tmp/ext-a.zip',
+            ],
+            self::readLog($log)
+        );
+    }
+
+    public function testInstallNewerOrSameNotUninstalled(): void
+    {
+        [$system, $log] = $this->createLoggingSystem();
+
+        $manager = $this->createManager(['ext-a' => '1.2.0', 'ext-b' => '1.0.0'], $system);
+        $io = $this->createStub(IO::class);
+
+        $manager->install(self::createRelease('ext-a', '1.3.0'), '/tmp/ext-a.zip', $io);
+        $manager->install(self::createRelease('ext-b', '1.0.0'), '/tmp/ext-b.zip', $io);
+        // Not installed.
+        $manager->install(self::createRelease('ext-c', '1.0.0'), '/tmp/ext-c.zip', $io);
+
+        $this->assertSame(
+            [
+                'extension --file=/tmp/ext-a.zip',
+                'extension --file=/tmp/ext-b.zip',
+                'extension --file=/tmp/ext-c.zip',
+            ],
+            self::readLog($log)
+        );
     }
 }
