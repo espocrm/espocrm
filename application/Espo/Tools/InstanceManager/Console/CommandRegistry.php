@@ -204,7 +204,7 @@ class CommandRegistry
                 description: 'Lists repositories.',
             ),
             new CommandDefinition(
-                name: 'repository:setToken',
+                name: 'repository:set-token',
                 className: RepositorySetToken::class,
                 description: 'Stores an access token for a repository.',
                 arguments: [
