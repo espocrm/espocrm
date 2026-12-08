@@ -51,7 +51,7 @@ class InstanceCommandRunner implements Runner
         try {
             $exitStatus = $commandManager->run($_SERVER['argv']);
         } catch (Exception $e) {
-            echo $e->getMessage() . "\n";
+            echo "\n\n\033[31mError\033[0m\n\n  ". $e->getMessage() . "\n";
 
             exit(1);
         }
