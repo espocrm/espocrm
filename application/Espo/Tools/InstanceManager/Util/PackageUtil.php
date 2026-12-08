@@ -111,21 +111,13 @@ class PackageUtil
      */
     public static function sortByDependencyDepth(array $releases): array
     {
-        $releases = array_values($releases);
-
-        $names = [];
-
-        foreach ($releases as $release) {
-            $names[$release->name] = true;
-        }
+        $names = array_fill_keys(array_column($releases, 'name'), true);
 
         /** @var array<string, string[]> $dependents */
         $dependents = [];
 
         foreach ($releases as $release) {
             foreach (array_keys($release->requirements->dependencies) as $dependency) {
-                $dependency = (string) $dependency;
-
                 if ($dependency === $release->name || !isset($names[$dependency])) {
                     continue;
                 }
@@ -158,7 +150,9 @@ class PackageUtil
 
             unset($visiting[$name]);
 
-            return $depths[$name] = $depth;
+            $depths[$name] = $depth;
+
+            return $depth;
         };
 
         foreach ($releases as $release) {
@@ -187,7 +181,7 @@ class PackageUtil
     }
 
     /**
-     * Strict semver (no `v` prefix, exactly three parts) that Composer can also compare.
+     * Strict semver that Composer can also compare.
      */
     public static function isValidSemver(string $version): bool
     {
