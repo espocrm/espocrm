@@ -1,7 +1,7 @@
 {
     "$schema": "https://json-schema.org/draft/2020-12/schema",
     "$id": "https://www.espocrm.com/schema/metadata/app/consoleCommands.json",
-    "title": "app/appParams",
+    "title": "app/consoleCommands",
     "description": "Console commands.",
     "type": "object",
     "additionalProperties": {
@@ -33,6 +33,11 @@
                     "type": "string"
                 },
                 "description": "Allowed flags."
+            },
+            "maxArgumentCount": {
+                "type": ["integer", "null"],
+                "minimum": 0,
+                "description": "Max argument count. As of v10.2."
             }
         }
     }

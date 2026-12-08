@@ -69,4 +69,9 @@ class DefaultMetadataProvider implements MetadataProvider
 
         return $value;
     }
+
+    public function getMaxArgumentCount(string $name): ?int
+    {
+        return $this->metadata->get(['app', 'consoleCommands', lcfirst($name), 'maxArgumentCount']);
+    }
 }

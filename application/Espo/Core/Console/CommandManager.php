@@ -124,6 +124,7 @@ class CommandManager
 
     private function checkParams(string $command, Params $params): void
     {
+        $this->checkArguments($command, $params);
         $this->checkOptions($command, $params);
         $this->checkFlags($command, $params);
     }
@@ -164,5 +165,18 @@ class CommandManager
         $msg = sprintf("Not allowed flags: %s.", implode(', ', $notAllowedFlags));
 
         throw new InvalidArgument($msg);
+    }
+
+    private function checkArguments(string $command, Params $params): void
+    {
+        $maxArgumentCount = $this->metadataProvider->getMaxArgumentCount($command);
+
+        if ($maxArgumentCount === null) {
+            return;
+        }
+
+        if (count($params->getArgumentList()) > $maxArgumentCount) {
+            throw new InvalidArgument("Too many arguments. Max: $maxArgumentCount.");
+        }
     }
 }

@@ -54,4 +54,9 @@ interface MetadataProvider
      * @return ?string[]
      */
     public function getAllowedFlags(string $name): ?array;
+
+    /**
+     * Max number of positional arguments. Null means not limited.
+     */
+    public function getMaxArgumentCount(string $name): ?int;
 }

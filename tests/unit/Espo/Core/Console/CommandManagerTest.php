@@ -59,8 +59,11 @@ class CommandManagerTest extends TestCase
         $this->command = $this->createMock(Command::class);
     }
 
-    private function initTest(?array $allowedOptions = null, ?array $allowedFlags = null)
-    {
+    private function initTest(
+        ?array $allowedOptions = null,
+        ?array $allowedFlags = null,
+        ?int $maxArgumentCount = null,
+    ) {
         $this->metadataProvider
             ->expects($this->any())
             ->method('noSystemUser')
@@ -78,6 +81,12 @@ class CommandManagerTest extends TestCase
             ->method('getAllowedFlags')
             ->with('CommandName')
             ->willReturn($allowedFlags);
+
+        $this->metadataProvider
+            ->expects($this->any())
+            ->method('getMaxArgumentCount')
+            ->with('CommandName')
+            ->willReturn($maxArgumentCount);
 
         $this->commandFactory
             ->expects($this->any())
@@ -208,6 +217,36 @@ class CommandManagerTest extends TestCase
         $this->initTest(null, ['a']);
 
         $this->expectException(InvalidArgument::class);
+
+        $this->manager->run($argv);
+    }
+
+    public function testAllowedArgumentCount(): void
+    {
+        $argv = ['bin/command', 'command-name', 'a1', '--flag'];
+
+        $this->initTest(maxArgumentCount: 1);
+
+        $this->command
+            ->expects($this->once())
+            ->method('run')
+            ->with(new Params([], ['flag'], ['a1']), new IO());
+
+        $this->manager->run($argv);
+    }
+
+    public function testArgumentCountExceeded(): void
+    {
+        $argv = ['bin/command', 'command-name', 'a1'];
+
+        $this->initTest(maxArgumentCount: 0);
+
+        $this->command
+            ->expects($this->never())
+            ->method('run');
+
+        $this->expectException(InvalidArgument::class);
+        $this->expectExceptionMessage('Too many arguments. Max: 0.');
 
         $this->manager->run($argv);
     }
