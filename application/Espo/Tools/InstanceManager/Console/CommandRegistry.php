@@ -31,6 +31,7 @@ namespace Espo\Tools\InstanceManager\Console;
 
 use Espo\Tools\InstanceManager\Commands\PackageRequire;
 use Espo\Tools\InstanceManager\Commands\Help;
+use Espo\Tools\InstanceManager\Commands\Init;
 use Espo\Tools\InstanceManager\Commands\Install;
 use Espo\Tools\InstanceManager\Commands\Reinstall;
 use Espo\Tools\InstanceManager\Commands\Remove;
@@ -91,6 +92,12 @@ class CommandRegistry
                 flags: [
                     'help' => 'Shows the list of available commands.',
                 ],
+            ),
+            new CommandDefinition(
+                name: 'init',
+                className: Init::class,
+                description: "Creates empty instance and lock files, so that they can be committed before " .
+                    "adding anything. Existing files are not changed.",
             ),
             new CommandDefinition(
                 name: 'require',

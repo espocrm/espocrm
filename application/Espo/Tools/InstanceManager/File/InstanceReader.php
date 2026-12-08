@@ -87,6 +87,11 @@ class InstanceReader
         }
     }
 
+    public function fileExists(): bool
+    {
+        return $this->fileManager->isFile($this->filePath);
+    }
+
     private function getInstanceMetaRaw(): stdClass
     {
         if (!$this->fileManager->isFile($this->filePath)) {

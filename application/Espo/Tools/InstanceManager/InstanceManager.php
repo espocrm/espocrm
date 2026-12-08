@@ -73,6 +73,11 @@ class InstanceManager
         $this->lockReader->read($this->lockRegistry);
     }
 
+    public function instanceFileExists(): bool
+    {
+        return $this->instanceReader->fileExists();
+    }
+
     public function lockFileExists(): bool
     {
         return $this->lockReader->fileExists();
