@@ -318,6 +318,12 @@
         },
         {
             "fileMatch": [
+                "*/Resources/metadata/app/extensions.json"
+            ],
+            "url": "./schema/metadata/app/extensions.json"
+        },
+        {
+            "fileMatch": [
                 "*/Resources/metadata/app/fieldProcessing.json"
             ],
             "url": "./schema/metadata/app/fieldProcessing.json"

@@ -794,6 +794,25 @@
             </SchemaInfo>
           </value>
         </entry>
+        <entry key="metadata/app/extensions">
+          <value>
+            <SchemaInfo>
+              <option name="generatedName" value="New Schema" />
+              <option name="name" value="metadata/app/extensions" />
+              <option name="relativePathToSchema" value="schema/metadata/app/extensions.json" />
+              <option name="schemaVersion" value="JSON Schema 7" />
+              <option name="patterns">
+                <list>
+                  <Item>
+                    <option name="pattern" value="true" />
+                    <option name="path" value="*/Resources/metadata/app/extensions.json" />
+                    <option name="mappingKind" value="Pattern" />
+                  </Item>
+                </list>
+              </option>
+            </SchemaInfo>
+          </value>
+        </entry>
         <entry key="metadata/app/fieldProcessing">
           <value>
             <SchemaInfo>

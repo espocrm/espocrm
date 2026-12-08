@@ -1,0 +1,24 @@
+{
+    "$schema": "https://json-schema.org/draft/2020-12/schema",
+    "$id": "https://www.espocrm.com/schema/metadata/app/extensions.json",
+    "title": "app/extensions",
+    "description": "Built-in knowledge about extensions, used by the instance manager. An extension name => parameters.",
+    "type": "object",
+    "propertyNames": {
+        "type": "string",
+        "description": "A canonical extension name: lowercase letters, digits and hyphens, starting with a letter.",
+        "pattern": "^[a-z][a-z0-9]*(-[a-z0-9]+)*$"
+    },
+    "additionalProperties": {
+        "type": "object",
+        "description": "Extension parameters.",
+        "properties": {
+            "conflict": {
+                "type": "string",
+                "description": "Extension versions incompatible with the current EspoCRM version. A version constraint in the Composer syntax. Matching releases are not selected, and locked ones are not installed. Example: `<2.3.1`.",
+                "minLength": 1
+            }
+        },
+        "additionalProperties": false
+    }
+}
