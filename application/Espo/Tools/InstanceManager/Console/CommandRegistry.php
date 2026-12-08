@@ -169,7 +169,8 @@ class CommandRegistry
                     '<url>' => 'A repository URL.',
                 ],
                 options: [
-                    'type' => "A repository type. Defaults to 'espo'.",
+                    'type' => "A repository type: 'espo' (default), 'drop-in-directory' or 'github'. " .
+                        "A 'github' repository requires 'owns' with exactly one extension.",
                     'owns' => "A comma-separated list of extensions that will be fetched only from this repository. " .
                         "If omitted, the repository is used for any extension not bound to another repository.",
                 ],
@@ -184,7 +185,7 @@ class CommandRegistry
                 ],
                 options: [
                     'url' => 'A new repository URL.',
-                    'type' => 'A new repository type.',
+                    'type' => "A new repository type: 'espo', 'drop-in-directory' or 'github'.",
                     'owns' => "A new comma-separated list of extensions that will be fetched only from this " .
                         "repository. An empty value removes the restriction.",
                 ],

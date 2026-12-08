@@ -39,6 +39,14 @@ use RuntimeException;
 class PackageUtil
 {
     /**
+     * From semver.org.
+     */
+    private const string SEMVER_PATTERN =
+        '/^(0|[1-9]\d*)\.(0|[1-9]\d*)\.(0|[1-9]\d*)' .
+        '(?:-((?:0|[1-9]\d*|\d*[a-zA-Z-][0-9a-zA-Z-]*)(?:\.(?:0|[1-9]\d*|\d*[a-zA-Z-][0-9a-zA-Z-]*))*))?' .
+        '(?:\+([0-9a-zA-Z-]+(?:\.[0-9a-zA-Z-]+)*))?$/';
+
+    /**
      * @param Release[] $releases
      * @return Release[]
      */
@@ -53,6 +61,23 @@ class PackageUtil
         });
 
         return $releases;
+    }
+
+    /**
+     * @param string[] $versions
+     * @return string[]
+     */
+    public static function sortVersions(array $versions): array
+    {
+        usort($versions, function ($a, $b) {
+            if (Comparator::equalTo($a, $b)) {
+                return 0;
+            }
+
+            return Comparator::greaterThan($a, $b) ? -1 : 1;
+        });
+
+        return $versions;
     }
 
     public static function assertAndNormalizeName(string $name): string
@@ -161,8 +186,13 @@ class PackageUtil
         }
     }
 
+    /**
+     * Strict semver (no `v` prefix, exactly three parts) that Composer can also compare.
+     */
     public static function isValidSemver(string $version): bool
     {
-        return new VersionParser()->isValid($version);
+        return
+            preg_match(self::SEMVER_PATTERN, $version) === 1 &&
+            new VersionParser()->isValid($version);
     }
 }

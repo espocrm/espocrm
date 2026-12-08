@@ -37,6 +37,7 @@ use Espo\Tools\InstanceManager\Release;
 use Espo\Tools\InstanceManager\Repository;
 use Espo\Tools\InstanceManager\Repository\DownloadResult;
 use Espo\Tools\InstanceManager\Util\IntegrityUtil;
+use Espo\Tools\InstanceManager\Util\ManifestRequirementsUtil;
 use Espo\Tools\InstanceManager\Util\PackageUtil;
 use Espo\Tools\InstanceManager\Util\UrlUtil;
 use Generator;
@@ -117,22 +118,6 @@ class DropInDirectoryRepository implements Repository
         );
     }
 
-    /**
-     * @phpstan-assert string[] $value
-     */
-    private static function assertArrayOfStrings(mixed $value, string $file, string $key): void
-    {
-        if (!is_array($value)) {
-            throw new RuntimeException("Bad '$key' in '$file'.");
-        }
-
-        foreach ($value as $it) {
-            if (!is_string($it)) {
-                throw new RuntimeException("Bad '$key' in '$file'.");
-            }
-        }
-    }
-
     private function extractRelease(string $dir, string $file, string $name): Release
     {
         $filePath = $dir . $file;
@@ -199,62 +184,13 @@ class DropInDirectoryRepository implements Repository
             throw new RuntimeException("Version in manifest does not match the file name in '$file'.");
         }
 
-        $acceptableVersions = $manifest->acceptableVersions ?? null;
-        $php = $manifest->php ?? null;
-        $dependencies = $manifest->dependencies ?? (object) [];
-
-        if (is_string($acceptableVersions)) {
-            $acceptableVersions = [$acceptableVersions];
-        }
-
-        if (is_string($php)) {
-            $php = [$php];
-        }
-
-        if ($acceptableVersions !== null) {
-            self::assertArrayOfStrings($acceptableVersions, $file, 'acceptableVersions');
-        }
-
-        if ($php !== null) {
-            self::assertArrayOfStrings($php, $file, 'php');
-        }
-
-        if (!$dependencies instanceof stdClass) {
-            throw new RuntimeException("Bad 'dependencies' in manifest in '$file'.");
-        }
-
-        $preparedDependencies = $this->prepareDependencies($file, $dependencies);
+        $requirements = ManifestRequirementsUtil::fromManifest($manifest, $file);
 
         return new Release(
             name: $name,
             version: $version,
             integrity: $this->integrityUtil->compute($filePath),
-            requirements: new Release\Requirements(
-                espo: $acceptableVersions ? implode(' || ', $acceptableVersions) : '*',
-                php: $php ? implode(' || ', $php) : '*',
-                dependencies: $preparedDependencies,
-            )
-        );
-    }
-
-    /**
-     * @return array<string, string>
-     */
-    private function prepareDependencies(string $file, stdClass $dependencies): array
-    {
-        $output = array_map(function ($it) use ($file) {
-            if (is_string($it)) {
-                return $it;
-            }
-
-            self::assertArrayOfStrings($it, $file, 'dependencies');
-
-            return implode(' || ', $it);
-        }, get_object_vars($dependencies));
-
-        return array_combine(
-            keys: array_map(fn ($key) => CanonicalNameUtil::toCanonicalName($key), array_keys($output)),
-            values: $output,
+            requirements: $requirements,
         );
     }
 

@@ -31,17 +31,20 @@ namespace Espo\Tools\InstanceManager\Repository;
 
 use Espo\Tools\InstanceManager\Repository\DropInDirectory\DropInDirectoryRepositoryFactory;
 use Espo\Tools\InstanceManager\Repository\Espo\EspoRepositoryFactory;
+use Espo\Tools\InstanceManager\Repository\Github\GithubRepositoryFactory;
 use RuntimeException;
 
 class RepositoryTypeRegistry
 {
     private const string TYPE_ESPO = EspoRepositoryFactory::TYPE;
     private const string TYPE_DROP_IN_DIRECTORY = DropInDirectoryRepositoryFactory::TYPE;
+    private const string TYPE_GITHUB = GithubRepositoryFactory::TYPE;
 
     /** @var array<string, class-string<RepositoryFactory>> */
     private array $factoryClassNameMap = [
         self::TYPE_ESPO => EspoRepositoryFactory::class,
         self::TYPE_DROP_IN_DIRECTORY => DropInDirectoryRepositoryFactory::class,
+        self::TYPE_GITHUB => GithubRepositoryFactory::class,
     ];
 
     public function isSupported(string $type): bool
@@ -57,6 +60,7 @@ class RepositoryTypeRegistry
         return [
             self::TYPE_ESPO,
             self::TYPE_DROP_IN_DIRECTORY,
+            self::TYPE_GITHUB,
         ];
     }
 
