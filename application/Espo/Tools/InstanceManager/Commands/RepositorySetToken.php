@@ -69,5 +69,7 @@ class RepositorySetToken implements Command
         }
 
         $this->tokenUtil->store($name, $token);
+
+        $io->writeLine("Token for repository '$name' is set.");
     }
 }

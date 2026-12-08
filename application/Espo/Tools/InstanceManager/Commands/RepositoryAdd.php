@@ -84,10 +84,14 @@ class RepositoryAdd implements Command
         $existing = $this->instanceManager->repositoryRegistry->get($name);
 
         if ($existing && $existing->equals($meta)) {
+            $io->writeLine("Identical repository '$name' already exists.");
+
             return;
         }
 
         $this->instanceManager->repositoryRegistry->register($meta);
         $this->instanceManager->writeInstance();
+
+        $io->writeLine("Repository '$name' added.");
     }
 }

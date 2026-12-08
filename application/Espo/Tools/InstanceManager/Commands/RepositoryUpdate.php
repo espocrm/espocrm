@@ -80,12 +80,16 @@ class RepositoryUpdate implements Command
         );
 
         if ($existing->equals($meta)) {
+            $io->writeLine("Nothing to change. Repository '$name' already has the same values.");
+
             return;
         }
 
         $registry->replace($meta);
 
         $this->instanceManager->writeInstance();
+
+        $io->writeLine("Repository '$name' updated.");
     }
 
     private function prepareUrl(Params $params, RepositoryMeta $existing): string
