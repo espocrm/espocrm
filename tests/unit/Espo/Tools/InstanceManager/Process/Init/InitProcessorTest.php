@@ -103,8 +103,8 @@ class InitProcessorTest extends TestCase
 
         $this->process(instanceExists: false, lockExists: false);
 
-        $this->assertStringContainsString('`data/instance.json` created.', $this->output);
-        $this->assertStringContainsString('`data/instance-lock.json` created.', $this->output);
+        $this->assertStringContainsString("'data/instance.json' created.", $this->output);
+        $this->assertStringContainsString("'data/instance-lock.json' created.", $this->output);
         $this->assertSame(0, $this->exitStatus);
     }
 
@@ -115,8 +115,8 @@ class InitProcessorTest extends TestCase
 
         $this->process(instanceExists: true, lockExists: true);
 
-        $this->assertStringContainsString('`data/instance.json` already exists.', $this->output);
-        $this->assertStringContainsString('`data/instance-lock.json` already exists.', $this->output);
+        $this->assertStringContainsString("'data/instance.json' already exists.", $this->output);
+        $this->assertStringContainsString("'data/instance-lock.json' already exists.", $this->output);
         $this->assertSame(0, $this->exitStatus);
     }
 
@@ -127,7 +127,7 @@ class InitProcessorTest extends TestCase
 
         $this->process(instanceExists: true, lockExists: false);
 
-        $this->assertStringContainsString('`data/instance-lock.json` created.', $this->output);
+        $this->assertStringContainsString("'data/instance-lock.json' created.", $this->output);
         $this->assertSame(0, $this->exitStatus);
     }
 
@@ -151,7 +151,7 @@ class InitProcessorTest extends TestCase
         $this->lockWriter->expects($this->never())->method('write');
 
         $this->expectException(RuntimeException::class);
-        $this->expectExceptionMessage('`data/instance-lock.json` exists but `data/instance.json` does not exist.');
+        $this->expectExceptionMessage("'data/instance-lock.json' exists but 'data/instance.json' does not exist.");
 
         $this->process(instanceExists: false, lockExists: true);
     }
