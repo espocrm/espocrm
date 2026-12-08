@@ -27,11 +27,11 @@
  * these Appropriate Legal Notices must retain the display of the "EspoCRM" word.
  ************************************************************************/
 
-namespace tests\unit\Espo\Tools\InstanceManager\Util;
+namespace tests\unit\Espo\Core\Upgrades\Util;
 
 use Espo\Core\Utils\Log;
 use Espo\Core\Utils\Metadata;
-use Espo\Tools\InstanceManager\Util\ConflictUtil;
+use Espo\Core\Upgrades\Util\ConflictUtil;
 use PHPUnit\Framework\Attributes\DataProvider;
 use PHPUnit\Framework\TestCase;
 

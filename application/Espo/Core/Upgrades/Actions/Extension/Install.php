@@ -258,4 +258,12 @@ class Install extends \Espo\Core\Upgrades\Actions\Base\Install
     {
         return $this->getHelper()->checkDependencies($dependencyList);
     }
+
+    /**
+     * @throws Error
+     */
+    protected function checkConflict(): bool
+    {
+        return $this->getHelper()->checkConflict();
+    }
 }

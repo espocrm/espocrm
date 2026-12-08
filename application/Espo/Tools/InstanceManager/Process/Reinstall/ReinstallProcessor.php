@@ -30,11 +30,11 @@
 namespace Espo\Tools\InstanceManager\Process\Reinstall;
 
 use Espo\Core\Console\IO;
+use Espo\Core\Upgrades\Util\ConflictUtil;
 use Espo\Tools\InstanceManager\InstallManager;
 use Espo\Tools\InstanceManager\InstanceManager;
 use Espo\Tools\InstanceManager\Release;
 use Espo\Tools\InstanceManager\Requirement;
-use Espo\Tools\InstanceManager\Util\ConflictUtil;
 use Espo\Tools\InstanceManager\Util\PackageUtil;
 use LogicException;
 use RuntimeException;

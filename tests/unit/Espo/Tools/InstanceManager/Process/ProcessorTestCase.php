@@ -31,6 +31,7 @@ namespace tests\unit\Espo\Tools\InstanceManager\Process;
 
 use Espo\Core\Console\IO;
 use Espo\Core\InjectableFactory;
+use Espo\Core\Upgrades\Util\ConflictUtil;
 use Espo\Core\Utils\Config\SystemConfig;
 use Espo\Core\Utils\Log;
 use Espo\Core\Utils\Metadata;
@@ -50,7 +51,6 @@ use Espo\Tools\InstanceManager\RepositoryMeta;
 use Espo\Tools\InstanceManager\RepositoryRegistry;
 use Espo\Tools\InstanceManager\Requirement;
 use Espo\Tools\InstanceManager\RequirementRegistry;
-use Espo\Tools\InstanceManager\Util\ConflictUtil;
 use Espo\Tools\InstanceManager\Util\ConstraintUtil;
 use Espo\Tools\InstanceManager\Util\PhpVersionProvider;
 use Espo\Tools\InstanceManager\Util\RequirementsUtil;

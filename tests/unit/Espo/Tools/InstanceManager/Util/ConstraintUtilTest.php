@@ -29,12 +29,12 @@
 
 namespace tests\unit\Espo\Tools\InstanceManager\Util;
 
-use Espo\Tools\InstanceManager\Process\PackageRequire\StabilityLevel;
-use Espo\Tools\InstanceManager\Release;
+use Espo\Core\Upgrades\Util\ConflictUtil;
 use Espo\Core\Utils\Log;
 use Espo\Core\Utils\Metadata;
+use Espo\Tools\InstanceManager\Process\PackageRequire\StabilityLevel;
+use Espo\Tools\InstanceManager\Release;
 use Espo\Tools\InstanceManager\Release\Requirements;
-use Espo\Tools\InstanceManager\Util\ConflictUtil;
 use Espo\Tools\InstanceManager\Util\ConstraintUtil;
 use Espo\Tools\InstanceManager\Util\RequirementsUtil;
 use PHPUnit\Framework\Attributes\DataProvider;

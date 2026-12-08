@@ -287,6 +287,8 @@ abstract class Base
             $res &= $this->checkDependencies($manifest['dependencies']);
         }
 
+        $res &= $this->checkConflict();
+
         return (bool) $res;
     }
 
@@ -374,6 +376,16 @@ abstract class Base
      * @param array<string, string[]|string> $dependencyList
      */
     protected function checkDependencies(array $dependencyList): bool
+    {
+        return true;
+    }
+
+    /**
+     * Check whether the package version is known to be incompatible with the current EspoCRM version.
+     *
+     * @throws Error
+     */
+    protected function checkConflict(): bool
     {
         return true;
     }
@@ -964,7 +976,7 @@ abstract class Base
     protected function getHelper(): Helper
     {
         if (!$this->helper) {
-            $this->helper = new Helper($this->getEntityManager());
+            $this->helper = $this->getInjectableFactory()->create(Helper::class);
         }
 
         $this->helper->setActionObject($this);

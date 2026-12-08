@@ -30,6 +30,7 @@
 namespace Espo\Tools\InstanceManager\Util;
 
 use Composer\Semver\Semver;
+use Espo\Core\Upgrades\Util\ConflictUtil;
 use Espo\Tools\InstanceManager\Process\PackageRequire\StabilityLevel;
 use Espo\Tools\InstanceManager\Release;
 

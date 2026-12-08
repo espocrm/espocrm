@@ -27,7 +27,7 @@
  * these Appropriate Legal Notices must retain the display of the "EspoCRM" word.
  ************************************************************************/
 
-namespace Espo\Tools\InstanceManager\Util;
+namespace Espo\Core\Upgrades\Util;
 
 use Composer\Semver\Semver;
 use Espo\Core\Utils\Log;
