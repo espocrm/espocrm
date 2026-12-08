@@ -63,4 +63,24 @@ class InstanceMetadataProvider implements MetadataProvider
 
         return array_keys($definition->options);
     }
+
+    /**
+     * Derived from the argument usages. Null if any argument is variadic (`...`).
+     */
+    public function getMaxArgumentCount(string $name): ?int
+    {
+        $definition = $this->registry->get($name);
+
+        if (!$definition) {
+            return null;
+        }
+
+        foreach (array_keys($definition->arguments) as $usage) {
+            if (str_contains($usage, '...')) {
+                return null;
+            }
+        }
+
+        return count($definition->arguments);
+    }
 }
