@@ -180,7 +180,6 @@ class InstallManager
         );
 
         $process->setTimeout(null);
-        $process->start();
 
         $process->run(function (string $type, string $buffer) use ($io): void {
             if ($type === Process::ERR) {
