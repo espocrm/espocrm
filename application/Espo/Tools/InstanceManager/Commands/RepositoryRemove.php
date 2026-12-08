@@ -54,9 +54,20 @@ class RepositoryRemove implements Command
             throw new RuntimeException("No name argument.");
         }
 
+        $exists = $this->instanceManager->repositoryRegistry->get($name) !== null;
+
+        if (!$exists) {
+            $io->writeLine("Repository '$name' does not exist.");
+
+            $io->setExitStatus(1);
+
+            return;
+        }
+
         $this->instanceManager->repositoryRegistry->unregister($name);
         $this->instanceManager->writeInstance();
 
         $this->tokenUtil->remove($name);
+        $io->writeLine("Repository '$name' removed.");
     }
 }
