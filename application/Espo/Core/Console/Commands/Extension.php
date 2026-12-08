@@ -72,7 +72,7 @@ class Extension implements Command
             $id = $params->getOption('id');
 
             if (!$name && !$id) {
-                $io->writeLine("Can't uninstall. Specify --name=\"Extension Name\".");
+                $io->writeErrorLine("Can't uninstall. Specify --name=\"Extension Name\".");
                 $io->setExitStatus(1);
 
                 return;
@@ -116,7 +116,7 @@ class Extension implements Command
         $manager = $this->createExtensionManager();
 
         if (!$this->fileManager->isFile($file)) {
-            $io->writeLine("File does not exist.");
+            $io->writeErrorLine("File does not exist.");
             $io->setExitStatus(1);
 
             return;
@@ -129,7 +129,7 @@ class Extension implements Command
         try {
             $id = $manager->upload($fileDataEncoded);
         } catch (Throwable $e) {
-            $io->writeLine($e->getMessage());
+            $io->writeErrorLine($e->getMessage());
             $io->setExitStatus(1);
 
             return;
@@ -141,7 +141,7 @@ class Extension implements Command
         $version = $manifest['version'] ?? null;
 
         if (!$name) {
-            $io->writeLine("Can't install. Bad manifest.json file.");
+            $io->writeErrorLine("Cannot install. Bad manifest.json.");
             $io->setExitStatus(1);
 
             return;
@@ -155,7 +155,7 @@ class Extension implements Command
             $manager->install(['id' => $id]);
         } catch (Throwable $e) {
             $io->writeLine("");
-            $io->writeLine($e->getMessage());
+            $io->writeErrorLine($e->getMessage());
             $io->setExitStatus(1);
 
             return;
@@ -188,7 +188,7 @@ class Extension implements Command
                 ->findOne();
 
             if (!$record) {
-                $io->writeLine("Extension with ID '$id' is not installed.");
+                $io->writeErrorLine("Extension with ID '$id' is not installed.");
                 $io->setExitStatus(1);
 
                 return;
@@ -207,7 +207,7 @@ class Extension implements Command
                 ->findOne();
 
             if (!$record) {
-                $io->writeLine("Extension '$canonicalName' is not installed.");
+                $io->writeErrorLine("Extension '$canonicalName' is not installed.");
                 $io->setExitStatus(1);
 
                 return;
@@ -215,7 +215,7 @@ class Extension implements Command
 
             $id = $record->getId();
         } else {
-            $io->writeLine("No `name` or `id` specified.");
+            $io->writeErrorLine("No `name` or `id` specified.");
             $io->setExitStatus(1);
 
             return;
@@ -229,7 +229,7 @@ class Extension implements Command
             $manager->uninstall(['id' => $id]);
         } catch (Throwable $e) {
             $io->writeLine("");
-            $io->writeLine($e->getMessage());
+            $io->writeErrorLine($e->getMessage());
             $io->setExitStatus(1);
 
             return;
