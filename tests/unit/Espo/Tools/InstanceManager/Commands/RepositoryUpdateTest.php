@@ -40,6 +40,7 @@ use Espo\Tools\InstanceManager\File\LockWriter;
 use Espo\Tools\InstanceManager\InstanceManager;
 use Espo\Tools\InstanceManager\LockRegistry;
 use Espo\Tools\InstanceManager\Repository\DropInDirectory\DropInDirectoryRepositoryFactory;
+use Espo\Tools\InstanceManager\Repository\MandatoryRepositoryMetaProvider;
 use Espo\Tools\InstanceManager\Repository\RepositoryTypeRegistry;
 use Espo\Tools\InstanceManager\RepositoryManager;
 use Espo\Tools\InstanceManager\RepositoryMeta;
@@ -82,6 +83,7 @@ class RepositoryUpdateTest extends TestCase
             lockReader: $this->createStub(LockReader::class),
             lockWriter: $this->createStub(LockWriter::class),
             repositoryTypeRegistry: new RepositoryTypeRegistry(),
+            mandatoryRepositoryMetaProvider: $this->createStub(MandatoryRepositoryMetaProvider::class),
         );
 
         $command = new RepositoryUpdate($manager, new RepositoryTypeRegistry());

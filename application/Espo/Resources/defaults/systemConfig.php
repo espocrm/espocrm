@@ -128,6 +128,7 @@ return [
         'oAuthServerCryptKey',
         'oAuthServer',
         'instanceRepositories',
+        'instanceMandatoryRepositoryList',
     ],
     'adminItems' => [
         'devMode',

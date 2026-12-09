@@ -176,4 +176,62 @@ class RepositoryRegistryTest extends TestCase
 
         $this->registry->replace(self::createMeta('repo-1'));
     }
+
+    public function testGetAllNonMandatory(): void
+    {
+        $this->registry->register(self::createMeta('mandatory-1'), mandatory: true);
+        $this->registry->register(self::createMeta('repo-1'));
+        $this->registry->register(self::createMeta('mandatory-2'), mandatory: true);
+        $this->registry->register(self::createMeta('repo-2', ['ext-a']));
+
+        $this->assertSame(['repo-1', 'repo-2'], self::names($this->registry->getAllNonMandatory()));
+
+        // Mandatory repositories take part in lookup as usual.
+        $this->assertSame(
+            ['mandatory-1', 'repo-1', 'mandatory-2', 'repo-2'],
+            self::names($this->registry->getAll())
+        );
+        $this->assertSame(['mandatory-1', 'repo-1', 'mandatory-2'], self::names($this->registry->getOpen()));
+    }
+
+    public function testMandatoryCannotBeUnregistered(): void
+    {
+        $this->registry->register(self::createMeta('mandatory'), mandatory: true);
+
+        try {
+            $this->registry->unregister('mandatory');
+
+            $this->fail('No exception.');
+        } catch (RuntimeException $e) {
+            $this->assertSame("Cannot unregister mandatory repository 'mandatory'.", $e->getMessage());
+        }
+
+        $this->assertNotNull($this->registry->get('mandatory'));
+    }
+
+    public function testMandatoryCannotBeReplaced(): void
+    {
+        $this->registry->register(self::createMeta('mandatory'), mandatory: true);
+
+        try {
+            $this->registry->replace(self::createMeta('mandatory', ['ext-a']));
+
+            $this->fail('No exception.');
+        } catch (RuntimeException $e) {
+            $this->assertSame("Cannot replace mandatory repository 'mandatory'.", $e->getMessage());
+        }
+
+        $this->assertNull($this->registry->getBound('ext-a'));
+        $this->assertSame(['mandatory'], self::names($this->registry->getOpen()));
+    }
+
+    public function testNonMandatoryWithMandatoryName(): void
+    {
+        $this->registry->register(self::createMeta('mandatory'), mandatory: true);
+
+        $this->expectException(RuntimeException::class);
+        $this->expectExceptionMessage("Repository with name 'mandatory' already exists.");
+
+        $this->registry->register(self::createMeta('mandatory'));
+    }
 }

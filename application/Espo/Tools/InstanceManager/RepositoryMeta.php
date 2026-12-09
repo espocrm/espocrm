@@ -39,8 +39,8 @@ readonly class RepositoryMeta
         public string $name,
         public string $type,
         public string $url,
-        public ?array $owns,
-        public array $params,
+        public ?array $owns = null,
+        public array $params = [],
     ) {}
 
     /**

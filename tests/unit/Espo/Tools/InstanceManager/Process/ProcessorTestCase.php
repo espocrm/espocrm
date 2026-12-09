@@ -44,6 +44,7 @@ use Espo\Tools\InstanceManager\InstanceManager;
 use Espo\Tools\InstanceManager\LockRegistry;
 use Espo\Tools\InstanceManager\Release;
 use Espo\Tools\InstanceManager\Repository\Espo\EspoRepositoryFactory;
+use Espo\Tools\InstanceManager\Repository\MandatoryRepositoryMetaProvider;
 use Espo\Tools\InstanceManager\Repository\RepositoryFactory;
 use Espo\Tools\InstanceManager\Repository\RepositoryTypeRegistry;
 use Espo\Tools\InstanceManager\RepositoryManager;
@@ -170,6 +171,7 @@ abstract class ProcessorTestCase extends TestCase
             lockReader: $lockReader,
             lockWriter: $this->lockWriter,
             repositoryTypeRegistry: new RepositoryTypeRegistry(),
+            mandatoryRepositoryMetaProvider: $this->createStub(MandatoryRepositoryMetaProvider::class),
         );
     }
 

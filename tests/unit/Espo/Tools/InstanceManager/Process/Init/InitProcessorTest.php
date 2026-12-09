@@ -38,6 +38,7 @@ use Espo\Tools\InstanceManager\File\LockWriter;
 use Espo\Tools\InstanceManager\InstanceManager;
 use Espo\Tools\InstanceManager\LockRegistry;
 use Espo\Tools\InstanceManager\Process\Init\InitProcessor;
+use Espo\Tools\InstanceManager\Repository\MandatoryRepositoryMetaProvider;
 use Espo\Tools\InstanceManager\Repository\RepositoryTypeRegistry;
 use Espo\Tools\InstanceManager\RepositoryManager;
 use Espo\Tools\InstanceManager\RepositoryRegistry;
@@ -81,6 +82,7 @@ class InitProcessorTest extends TestCase
             lockReader: $lockReader,
             lockWriter: $this->lockWriter,
             repositoryTypeRegistry: new RepositoryTypeRegistry(),
+            mandatoryRepositoryMetaProvider: $this->createStub(MandatoryRepositoryMetaProvider::class),
         );
 
         $io = $this->createStub(IO::class);

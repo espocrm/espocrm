@@ -105,6 +105,31 @@ class InstanceWriterTest extends TestCase
         );
     }
 
+    public function testMandatoryNotWritten(): void
+    {
+        $repositoryRegistry = new RepositoryRegistry();
+
+        $repositoryRegistry->register(
+            new RepositoryMeta('mandatory', 'espo', 'https://mandatory.example.com/'),
+            mandatory: true
+        );
+        $repositoryRegistry->register(new RepositoryMeta('main', 'espo', 'https://main.example.com/'));
+
+        new InstanceWriter($this->fileManager)->write(new RequirementRegistry(), $repositoryRegistry);
+
+        $this->assertJsonStringEqualsJsonString(
+            <<<'JSON'
+            {
+                "repositories": [
+                    {"name": "main", "url": "https://main.example.com/", "type": "espo"}
+                ],
+                "requirements": {}
+            }
+            JSON,
+            $this->fileManager->files[self::PATH] ?? ''
+        );
+    }
+
     public function testReadBack(): void
     {
         $this->write();

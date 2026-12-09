@@ -38,6 +38,7 @@ use Espo\Tools\InstanceManager\InstanceManager;
 use Espo\Tools\InstanceManager\LockRegistry;
 use Espo\Tools\InstanceManager\Release;
 use Espo\Tools\InstanceManager\Repository\Espo\EspoRepositoryFactory;
+use Espo\Tools\InstanceManager\Repository\MandatoryRepositoryMetaProvider;
 use Espo\Tools\InstanceManager\Repository\RepositoryFactory;
 use Espo\Tools\InstanceManager\Repository\RepositoryTypeRegistry;
 use Espo\Tools\InstanceManager\RepositoryManager;
@@ -79,8 +80,14 @@ class InstanceManagerTest extends TestCase
         return $this->repositories[$name] = new FakeRepository($packages);
     }
 
-    private function createManager(): InstanceManager
+    /**
+     * @param RepositoryMeta[] $mandatory Mandatory repositories.
+     */
+    private function createManager(array $mandatory = [], ?InstanceReader $instanceReader = null): InstanceManager
     {
+        $mandatoryProvider = $this->createStub(MandatoryRepositoryMetaProvider::class);
+        $mandatoryProvider->method('getAll')->willReturn($mandatory);
+
         $repositoryFactory = $this->createStub(RepositoryFactory::class);
 
         $repositoryFactory->method('create')->willReturnCallback(
@@ -95,11 +102,12 @@ class InstanceManagerTest extends TestCase
             lockRegistry: new LockRegistry(new RequirementRegistry()),
             repositoryRegistry: $this->repositoryRegistry,
             repositoryManager: new RepositoryManager($injectableFactory),
-            instanceReader: $this->createStub(InstanceReader::class),
+            instanceReader: $instanceReader ?? $this->createStub(InstanceReader::class),
             instanceWriter: $this->createStub(InstanceWriter::class),
             lockReader: $this->createStub(LockReader::class),
             lockWriter: $this->createStub(LockWriter::class),
             repositoryTypeRegistry: new RepositoryTypeRegistry(),
+            mandatoryRepositoryMetaProvider: $mandatoryProvider,
         );
     }
 
@@ -179,5 +187,34 @@ class InstanceManagerTest extends TestCase
         $manager->getAvailableReleases('my-ext');
 
         $this->assertSame(1, $repository->fetchCount);
+    }
+
+    public function testMandatoryRegisteredFirst(): void
+    {
+        $mandatory = new RepositoryMeta('mandatory', EspoRepositoryFactory::TYPE, 'https://mandatory.example.com/');
+        $fromFile = new RepositoryMeta('from-file', EspoRepositoryFactory::TYPE, 'https://from-file.example.com/');
+
+        $this->repositories['mandatory'] = new FakeRepository(['my-ext' => ['1.0.0']]);
+        $this->repositories['from-file'] = new FakeRepository(['my-ext' => ['2.0.0']]);
+
+        $instanceReader = $this->createStub(InstanceReader::class);
+        $instanceReader->method('read')->willReturnCallback(
+            fn (RepositoryRegistry $registry) => $registry->register($fromFile)
+        );
+
+        $manager = $this->createManager([$mandatory], $instanceReader);
+
+        $this->assertSame(
+            ['mandatory', 'from-file'],
+            array_map(fn ($it) => $it->name, $this->repositoryRegistry->getAll())
+        );
+        $this->assertSame([$fromFile], $this->repositoryRegistry->getAllNonMandatory());
+
+        // Mandatory repositories have priority over open repositories from the instance file.
+        $releases = iterator_to_array($manager->getAvailableReleases('my-ext'), false);
+
+        $this->assertSame(['1.0.0'], self::versions($releases));
+        $this->assertSame('mandatory', $releases[0]->repositoryName);
+        $this->assertSame(0, $this->repositories['from-file']->fetchCount);
     }
 }

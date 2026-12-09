@@ -48,7 +48,7 @@ class InstanceWriter
 
         $repositoriesRaw = [];
 
-        foreach ($repositoryRegistry->getAll() as $meta) {
+        foreach ($repositoryRegistry->getAllNonMandatory() as $meta) {
             $it = (object) [
                 'name' => $meta->name,
                 'url' => $meta->url,

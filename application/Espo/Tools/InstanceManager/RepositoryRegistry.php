@@ -48,7 +48,12 @@ class RepositoryRegistry
      */
     private array $openMap = [];
 
-    public function register(RepositoryMeta $meta): void
+    /**
+     * @var array<string, true>
+     */
+    private array $mandatoryMap = [];
+
+    public function register(RepositoryMeta $meta, bool $mandatory = false): void
     {
         $names = array_reduce($this->registry, function ($o, $it) {
             $o[$it->name] = true;
@@ -60,6 +65,10 @@ class RepositoryRegistry
             throw new RuntimeException("Repository with name '$meta->name' already exists.");
         }
 
+        if ($mandatory) {
+            $this->mandatoryMap[$meta->name] = true;
+        }
+
         $this->registry[] = $meta;
 
         $this->index($meta);
@@ -67,6 +76,10 @@ class RepositoryRegistry
 
     public function unregister(string $name): void
     {
+        if (array_key_exists($name, $this->mandatoryMap)) {
+            throw new RuntimeException("Cannot unregister mandatory repository '$name'.");
+        }
+
         $this->registry = array_values(array_filter($this->registry, fn ($it) => $it->name !== $name));
 
         $this->reindex();
@@ -77,6 +90,10 @@ class RepositoryRegistry
      */
     public function replace(RepositoryMeta $meta): void
     {
+        if (array_key_exists($meta->name, $this->mandatoryMap)) {
+            throw new RuntimeException("Cannot replace mandatory repository '$meta->name'.");
+        }
+
         $index = array_find_key($this->registry, fn ($it) => $it->name === $meta->name);
 
         if ($index === null) {
@@ -147,5 +164,15 @@ class RepositoryRegistry
     public function getAll(): array
     {
         return $this->registry;
+    }
+
+    /**
+     * @return RepositoryMeta[]
+     */
+    public function getAllNonMandatory(): array
+    {
+        $output = array_filter($this->registry, fn ($it) => !array_key_exists($it->name, $this->mandatoryMap));
+
+        return array_values($output);
     }
 }

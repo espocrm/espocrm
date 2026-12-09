@@ -34,6 +34,7 @@ use Espo\Tools\InstanceManager\File\InstanceWriter;
 use Espo\Tools\InstanceManager\File\LockReader;
 use Espo\Tools\InstanceManager\File\LockWriter;
 use Espo\Tools\InstanceManager\Repository\DownloadResult;
+use Espo\Tools\InstanceManager\Repository\MandatoryRepositoryMetaProvider;
 use Espo\Tools\InstanceManager\Repository\RepositoryTypeRegistry;
 use RuntimeException;
 
@@ -54,6 +55,7 @@ class InstanceManager
         private LockReader $lockReader,
         private LockWriter $lockWriter,
         private RepositoryTypeRegistry $repositoryTypeRegistry,
+        private MandatoryRepositoryMetaProvider $mandatoryRepositoryMetaProvider,
     ) {
         $this->repositoryManager->setRegistry($this->repositoryRegistry);
 
@@ -62,6 +64,9 @@ class InstanceManager
 
     private function init(): void
     {
+        foreach ($this->mandatoryRepositoryMetaProvider->getAll() as $repositoryMeta) {
+            $this->repositoryRegistry->register($repositoryMeta, mandatory: true);
+        }
 
         foreach ($this->repositoryTypeRegistry->getSupportedTypes() as $type) {
             $factoryClassName = $this->repositoryTypeRegistry->getFactoryClassName($type);
