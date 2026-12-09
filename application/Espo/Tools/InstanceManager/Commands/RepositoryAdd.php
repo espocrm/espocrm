@@ -98,6 +98,10 @@ class RepositoryAdd implements Command
             return;
         }
 
+        if ($existing) {
+            throw new RuntimeException("Repository with name '$meta->name' already exists.");
+        }
+
         $this->instanceManager->repositoryRegistry->register($meta);
         $this->instanceManager->writeInstance();
 
