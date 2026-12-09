@@ -170,7 +170,7 @@ class TokensProvider
             throw new TokenObtainingFailure($e->getMessage(), $e->getCode(), $e);
         }
 
-        $this->tokenSetter->set($account, $tokens);
+        $this->tokenSetter->set($account, $tokens, keepRefreshToken: true);
 
         $this->entityManager->saveEntity($account);
     }
