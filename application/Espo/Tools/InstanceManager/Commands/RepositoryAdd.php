@@ -36,6 +36,7 @@ use Espo\Tools\InstanceManager\InstanceManager;
 use Espo\Tools\InstanceManager\Repository\Espo\EspoRepositoryFactory;
 use Espo\Tools\InstanceManager\Repository\RepositoryTypeRegistry;
 use Espo\Tools\InstanceManager\RepositoryMeta;
+use Espo\Tools\InstanceManager\Util\RepositoryUtil;
 use RuntimeException;
 
 /**
@@ -56,6 +57,14 @@ class RepositoryAdd implements Command
 
         if (!$name) {
             throw new RuntimeException("No name and URL arguments. Specify the name and URL as arguments.");
+        }
+
+        if (!RepositoryUtil::isNameValid($name)) {
+            $message =
+                "Repository name is not allowed. " .
+                "It must start with a letter and contain only letters, digits, '_' and '-'.";
+
+            throw new RuntimeException($message);
         }
 
         if (!$url) {

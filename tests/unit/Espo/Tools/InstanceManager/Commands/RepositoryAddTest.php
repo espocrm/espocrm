@@ -173,4 +173,18 @@ class RepositoryAddTest extends TestCase
 
         $this->runCommand(['main', self::URL, '--type=unknown']);
     }
+
+    public function testInvalidName(): void
+    {
+        $this->instanceWriter->expects($this->never())->method('write');
+
+        $this->expectException(RuntimeException::class);
+        $this->expectExceptionMessage("Repository name is not allowed.");
+
+        try {
+            $this->runCommand(['my.repo', self::URL]);
+        } finally {
+            $this->assertSame([], $this->registry->getAll());
+        }
+    }
 }
