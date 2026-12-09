@@ -30,6 +30,7 @@
 namespace tests\integration\Espo\Tools\FieldManager;
 
 use Espo\Core\Binding\BindingContainerBuilder;
+use Espo\Core\Exceptions\BadRequest;
 use Espo\Core\Exceptions\Conflict;
 use Espo\Core\ORM\Type\FieldType;
 use Espo\Core\Utils\Language;
@@ -64,6 +65,56 @@ class FieldManagerTest extends BaseTestCase
             'type' => FieldType::VARCHAR,
             'maxLength' => 50,
         ]);
+    }
+
+    /**
+     * @noinspection PhpUnhandledExceptionInspection
+     */
+    public function testIntParamValidation(): void
+    {
+        $fieldManager = $this->createFieldManager();
+
+        $invalidDefault = 'test';
+
+        try {
+            $fieldManager->create(Account::ENTITY_TYPE, 'testIntInvalid', [
+                'type' => FieldType::INT,
+                'default' => $invalidDefault,
+            ]);
+
+            $this->fail('No BadRequest on create.');
+        } catch (BadRequest) {}
+
+        $this->assertNull($this->getMetadata()->get('entityDefs.Account.fields.cTestIntInvalid'));
+
+        $nameInt = $fieldManager->create(Account::ENTITY_TYPE, 'testInt', [
+            'type' => FieldType::INT,
+            'default' => 5,
+        ]);
+
+        $nameString = $fieldManager->create(Account::ENTITY_TYPE, 'testIntString', [
+            'type' => FieldType::INT,
+            'default' => '5',
+        ]);
+
+        $fieldManager->update(Account::ENTITY_TYPE, $nameInt, [
+            'default' => null,
+        ]);
+
+        try {
+            $fieldManager->update(Account::ENTITY_TYPE, $nameString, [
+                'default' => $invalidDefault,
+            ]);
+
+            $this->fail('No BadRequest on update.');
+        } catch (BadRequest) {}
+
+        $this->reCreateApplication(reuse: true);
+
+        $metadata = $this->getMetadata();
+
+        $this->assertNull($metadata->get("entityDefs.Account.fields.$nameInt.default"));
+        $this->assertEquals(5, $metadata->get("entityDefs.Account.fields.$nameString.default"));
     }
 
     /**

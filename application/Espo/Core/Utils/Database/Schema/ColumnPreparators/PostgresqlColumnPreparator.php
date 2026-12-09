@@ -104,7 +104,7 @@ class PostgresqlColumnPreparator implements ColumnPreparator
         }
 
         if ($default !== null) {
-            $column = $column->withDefault($default);
+            $column = $column->withDefault($this->prepareDefault($columnType, $default));
         }
 
         if ($notNull !== null) {
@@ -172,5 +172,23 @@ class PostgresqlColumnPreparator implements ColumnPreparator
         }
 
         return $column->withCharset('UTF8');*/
+    }
+
+    /**
+     * DBAL does not quote defaults of integer and boolean columns.
+     */
+    private function prepareDefault(string $columnType, mixed $default): mixed
+    {
+        $columnType = strtolower($columnType);
+
+        if (in_array($columnType, [Types::INTEGER, Types::BIGINT, Types::SMALLINT])) {
+            return is_scalar($default) ? (int) $default : null;
+        }
+
+        if ($columnType === Types::BOOLEAN) {
+            return (bool) $default;
+        }
+
+        return $default;
     }
 }

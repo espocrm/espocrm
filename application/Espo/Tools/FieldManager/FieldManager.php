@@ -258,6 +258,7 @@ class FieldManager
 
     /**
      * @param array<string, mixed> $fieldDefs
+     * @throws BadRequest
      * @throws Error
      */
     public function update(string $scope, string $name, array $fieldDefs): void
@@ -269,6 +270,7 @@ class FieldManager
 
     /**
      * @param array<string, mixed> $fieldDefs
+     * @throws BadRequest
      * @throws Error
      */
     private function write(string $scope, string $name, array $fieldDefs, bool $isNew = false): void
@@ -749,6 +751,7 @@ class FieldManager
     /**
      * @param array<string, mixed> $fieldDefs
      * @return array<string, mixed>
+     * @throws BadRequest
      */
     private function prepareFieldDefs(string $scope, string $name, array $fieldDefs): array
     {
@@ -774,6 +777,10 @@ class FieldManager
 
             if ($paramType === FieldType::BOOL) {
                 $defaultParamValue = false;
+            }
+
+            if ($paramType !== null) {
+                $this->validateParamValue($param, $paramType, $paramValue);
             }
 
             $actualValue = array_key_exists($param, $currentFieldDefs) ?
@@ -813,6 +820,7 @@ class FieldManager
 
     /**
      * @param array<string, mixed> $fieldDefs
+     * @throws BadRequest
      */
     private function normalizeDefs(string $scope, string $fieldName, array $fieldDefs): stdClass
     {
@@ -1075,5 +1083,19 @@ class FieldManager
         }
 
         $fieldDefs = array_intersect_key($fieldDefs, array_fill_keys($allowedList, true));
+    }
+
+    /**
+     * @throws BadRequest
+     */
+    private function validateParamValue(string $param, string $type, mixed $value): void
+    {
+        if ($value === null) {
+            return;
+        }
+
+        if ($type === FieldType::INT && filter_var($value, FILTER_VALIDATE_INT) === false) {
+            throw new BadRequest("Parameter '$param' must be an integer.");
+        }
     }
 }
