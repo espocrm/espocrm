@@ -51,6 +51,9 @@ class Auth
 {
     private const string SCHEME_BASIC = 'Basic';
 
+    /** @internal */
+    public const string HEADER_HTTP_ESPO_CGI_AUTH = 'Http-Espo-Cgi-Auth';
+
     public function __construct(
         private Log $log,
         private Authentication $authentication,
@@ -328,7 +331,7 @@ class Auth
      */
     private static function getCgiAuthString(Request $request): ?string
     {
-        $value = $request->getHeader('Http-Espo-Cgi-Auth') ??
+        $value = $request->getHeader(self::HEADER_HTTP_ESPO_CGI_AUTH) ??
             $request->getHeader('Redirect-Http-Espo-Cgi-Auth');
 
         if (!$value) {

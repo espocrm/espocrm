@@ -33,6 +33,7 @@ use Espo\Core\Api\Request;
 use Espo\Core\Api\Response;
 use Espo\Core\EntryPoint\EntryPoint;
 use Espo\Tools\OAuthServer\AuthorizationService;
+use Espo\Tools\OAuthServer\Utils\RequestUtil;
 
 class Token implements EntryPoint
 {
@@ -42,7 +43,9 @@ class Token implements EntryPoint
 
     public function run(Request $request, Response $response): void
     {
-        $psr7Response = $this->service->token($request->toPsr7(), $response->toPsr7());
+        $psr7Request = RequestUtil::prepare($request->toPsr7());
+
+        $psr7Response = $this->service->token($psr7Request, $response->toPsr7());
 
         $response->applyPsr7($psr7Response);
     }

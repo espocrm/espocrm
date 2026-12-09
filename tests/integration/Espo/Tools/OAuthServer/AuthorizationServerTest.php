@@ -518,6 +518,155 @@ class AuthorizationServerTest extends BaseTestCase
     /**
      * @noinspection PhpUnhandledExceptionInspection
      */
+    public function testTokenConfidentialBasicAuthSuccess(): void
+    {
+        $redirectUri = self::REDIRECT_URI;
+
+        $client = $this->createClient();
+        $secret = $this->createSecret($client);
+
+        $user = $this->createUserForTest();
+
+        $codeChallenge = PkceUtil::generateCodeVerifier();
+
+        $code = $this->processObtainCode(
+            client: $client,
+            redirectUri: $redirectUri,
+            codeChallenge: $codeChallenge,
+            user: $user,
+        );
+
+        $response = $this->tokenWithBasicAuth(
+            clientId: $client->getIdentifier(),
+            secret: $secret->getValue(),
+            redirectUri: $redirectUri,
+            code: $code,
+            codeChallenge: $codeChallenge,
+        );
+
+        $this->assertTokenResponseSuccess($response);
+    }
+
+    /**
+     * @noinspection PhpUnhandledExceptionInspection
+     */
+    public function testTokenPublicBasicAuthSuccess(): void
+    {
+        $redirectUri = self::REDIRECT_URI;
+
+        $client = $this->createClient(ClientType::Public);
+
+        $user = $this->createUserForTest();
+
+        $codeChallenge = PkceUtil::generateCodeVerifier();
+
+        $code = $this->processObtainCode(
+            client: $client,
+            redirectUri: $redirectUri,
+            codeChallenge: $codeChallenge,
+            user: $user,
+        );
+
+        $response = $this->tokenWithBasicAuth(
+            clientId: $client->getIdentifier(),
+            secret: '',
+            redirectUri: $redirectUri,
+            code: $code,
+            codeChallenge: $codeChallenge,
+        );
+
+        $this->assertTokenResponseSuccess($response);
+    }
+
+    /**
+     * @noinspection PhpUnhandledExceptionInspection
+     */
+    public function testTokenBasicAuthWrongSecret(): void
+    {
+        $redirectUri = self::REDIRECT_URI;
+
+        $client = $this->createClient();
+        $this->createSecret($client);
+
+        $user = $this->createUserForTest();
+
+        $codeChallenge = PkceUtil::generateCodeVerifier();
+
+        $code = $this->processObtainCode(
+            client: $client,
+            redirectUri: $redirectUri,
+            codeChallenge: $codeChallenge,
+            user: $user,
+        );
+
+        $response = $this->tokenWithBasicAuth(
+            clientId: $client->getIdentifier(),
+            secret: 'wrong',
+            redirectUri: $redirectUri,
+            code: $code,
+            codeChallenge: $codeChallenge,
+        );
+
+        $body = Json::decode((string) $response->getBody());
+
+        $this->assertEquals('invalid_client', $body->error);
+        $this->assertEquals(401, $response->getStatusCode());
+    }
+
+    /**
+     * Client credentials are passed only in the Authorization header, not in the body.
+     *
+     * @noinspection PhpUnhandledExceptionInspection
+     */
+    private function tokenWithBasicAuth(
+        string $clientId,
+        string $secret,
+        string $redirectUri,
+        string $code,
+        string $codeChallenge,
+    ): ResponseWrapper {
+
+        $this->reCreateApplication(reuse: true, noUser: true);
+
+        $request = $this->createRequest(
+            method: Method::POST,
+            headers: [
+                'Content-Type' => 'application/x-www-form-urlencoded',
+                'Authorization' => 'Basic ' . base64_encode($clientId . ':' . $secret),
+            ],
+            body: http_build_query([
+                'grant_type' => 'authorization_code',
+                'redirect_uri' => $redirectUri,
+                'code' => $code,
+                'code_verifier' => $codeChallenge,
+            ]),
+            resourcePath: '/oauth/token',
+        );
+
+        $response = $this->createResponseWrapper();
+
+        $tokenEntryPoint = $this->getInjectableFactory()->create(Token::class);
+
+        $tokenEntryPoint->run($request, $response);
+
+        return $response;
+    }
+
+    private function assertTokenResponseSuccess(ResponseWrapper $response): void
+    {
+        $this->assertEquals(200, $response->getStatusCode());
+
+        $body = Json::decode((string) $response->getBody());
+
+        $this->assertEquals('Bearer', $body->token_type);
+        $this->assertObjectHasProperty('access_token', $body);
+        $this->assertObjectHasProperty('refresh_token', $body);
+        $this->assertObjectHasProperty('expires_in', $body);
+    }
+
+    /**
+     * @noinspection PhpUnhandledExceptionInspection
+     */
     public function testAuthorizeWrongCodeChallenge(): void
     {
         $redirectUri = self::REDIRECT_URI;
