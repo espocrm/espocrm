@@ -126,7 +126,7 @@ class ProcessorTest extends BaseTestCase
         $emailData2 = $processor->process($template2, $params, $data->withParent($lead));
 
         $this->assertEquals(
-            'Lead Abc Test Hello ',
+            'Lead Abc Test Hello',
             $emailData2->getSubject(),
         );
 
