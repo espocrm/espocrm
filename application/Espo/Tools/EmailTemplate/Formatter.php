@@ -111,20 +111,39 @@ class Formatter
             return $this->dateTime->convertSystemDateTime($value);
         }
 
-        if ($attributeType === AttributeType::TEXT) {
+        if (
+            $attributeType === AttributeType::TEXT ||
+            $attributeType === AttributeType::VARCHAR
+        ) {
             if (!is_string($value)) {
                 return '';
-            }
-
-            if ($fieldType === FieldType::WYSIWYG) {
-                return $value;
             }
 
             if ($isPlainText) {
                 return $value;
             }
 
-            return nl2br($value);
+            if ($fieldType === FieldType::WYSIWYG) {
+                return $value;
+            }
+
+            if ($fieldType === FieldType::URL) {
+                return strtr($value, [
+                    '"' => '%22',
+                    "'" => '%27',
+                    '<' => '%3C',
+                    '>' => '%3E',
+                    ' ' => '%20',
+                ]);
+            }
+
+            $value = htmlspecialchars($value, ENT_QUOTES | ENT_SUBSTITUTE, 'UTF-8');
+
+            if ($attributeType === AttributeType::TEXT) {
+                $value = nl2br($value);
+            }
+
+            return $value;
         }
 
         if ($attributeType === AttributeType::FLOAT) {

@@ -134,13 +134,14 @@ class EmailBodyFieldView extends WysiwygFieldView {
 
             this.listenToOnce(view, 'insert', /** string */string => {
                 if (this.$summernote) {
+                    // The value is HTML-escaped by the server.
                     if (string.includes('\n')) {
                         string = string.replace(/\r\n|\r|\n/g, '<br>');
                         const html = '<p>' + string + '</p>';
 
                         this.$summernote.summernote('editor.pasteHTML', html);
                     } else {
-                        this.$summernote.summernote('editor.insertText', string);
+                        this.$summernote.summernote('editor.pasteHTML', string);
                     }
                 }
 

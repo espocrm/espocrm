@@ -104,17 +104,18 @@ class Processor
             }
         }
 
-        $pairs = [];
+        $subjectPairs = [];
+        $bodyPairs = [];
 
         foreach ($entityHash as $type => $entity) {
             $subject = $this->processText(
                 type: $type,
                 entity: $entity,
                 text: $subject,
-                pairs: $pairs,
+                pairs: $subjectPairs,
                 user: $user,
                 skipAcl: !$params->applyAcl(),
-                isHtml: $template->isHtml(),
+                isHtml: false,
             );
         }
 
@@ -123,18 +124,23 @@ class Processor
                 type: $type,
                 entity: $entity,
                 text: $body,
-                pairs: $pairs,
+                pairs: $bodyPairs,
                 user: $user,
                 skipAcl: !$params->applyAcl(),
                 isHtml: $template->isHtml(),
             );
         }
 
-        $this->processPlaceholders($pairs, $data);
-        $this->processCleanup($pairs);
+        $this->processPlaceholders($subjectPairs, $data);
+        $this->processCleanup($subjectPairs);
 
-        $subject = strtr($subject, $pairs);
-        $body = strtr($body, $pairs);
+        $this->processPlaceholders($bodyPairs, $data);
+        $this->processCleanup($bodyPairs);
+
+        $subject = strtr($subject, $subjectPairs);
+        $body = strtr($body, $bodyPairs);
+
+        $subject = trim(str_replace(["\r\n", "\n", "\r"], ' ', $subject));
 
         $attachmentList = $params->copyAttachments() ?
             $this->copyAttachments($template) : [];
