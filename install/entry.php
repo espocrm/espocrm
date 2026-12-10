@@ -117,12 +117,9 @@ if (!$systemHelper->initWritable()) {
     die($message . "\n");
 }
 
-require_once 'install/vendor/smarty/libs/Smarty.class.php';
-
 require_once 'install/core/Installer.php';
 require_once 'install/core/Utils.php';
 
-$smarty = new Smarty();
 $installer = new Installer();
 
 // check if app was installed
@@ -145,60 +142,40 @@ if ($installer->isInstalled() && !isset($_SESSION['install']['installProcess']))
 
 $_SESSION['install']['installProcess'] = true;
 
-$smarty->caching = false;
-$smarty->setTemplateDir('install/core/tpl');
+/** @var array<string, mixed> $data Template data. */
+$data = [];
 
-$smarty->assign("version", $installer->getVersion());
-$smarty->assign("langs", $sanitizedLangs);
-$smarty->assign("langsJs", json_encode($langs));
+$data['version'] = $installer->getVersion();
+$data['langs'] = $sanitizedLangs;
 
-// include actions and set tpl name
+/** @var array<string, mixed> $scriptOptions Options passed to the InstallScript. */
+$scriptOptions = [
+    'action' => $action,
+    'langs' => $langs,
+];
+
 switch ($action) {
-    case 'main':
-        $smarty->assign("languageList", $installer->getLanguageList());
-
-        break;
-
     case 'step3':
     case 'errors':
     case 'setupConfirmation':
-        $smarty->assign("apiPath", $systemHelper->getApiPath());
-        $modRewriteUrl = $systemHelper->getModRewriteUrl();
-        $smarty->assign("modRewriteUrl", $modRewriteUrl);
-        $serverType = $systemHelper->getServerType();
-        $smarty->assign("serverType", $serverType);
-        $os = $systemHelper->getOS();
-        $smarty->assign("OS", $os);
-
-        break;
-
-    case 'step4':
-        $defaultSettings = $installer->getDefaultSettings();
-        $smarty->assign("defaultSettings", $defaultSettings);
-
-        break;
-
-    case 'step5':
-        $defaultSettings = $installer->getDefaultSettings();
-        $smarty->assign("defaultSettings", $defaultSettings);
+        $scriptOptions['modRewriteUrl'] = $systemHelper->getModRewriteUrl();
+        $scriptOptions['apiPath'] = $systemHelper->getApiPath();
+        $scriptOptions['serverType'] = $systemHelper->getServerType();
+        $scriptOptions['OS'] = $systemHelper->getOS();
 
         break;
 }
 
 $actionFile = 'install/core/actions/' . $action . '.php';
 
-$tplName = $action . '.tpl';
+$tplName = $action . '.hbs';
 
-$smarty->assign('tplName', $tplName);
-$smarty->assign('action', ucfirst($action));
-
-$smarty->assign('config', $config);
-$smarty->assign('installerConfig', $installer->getInstallerConfigData());
+$data['pageTitle'] = $sanitizedLangs['labels'][ucfirst($action) . ' page title'] ?? '';
 
 $theme = $_SESSION['install']['theme'] ?? 'Espo';
 $stylesheet = $installer->getMetadata()->get(['themes', $theme, 'stylesheet']);
 
-$smarty->assign('stylesheet', $stylesheet);
+$data['stylesheet'] = $stylesheet;
 
 if (Utils::checkActionExists($action)) {
     include $actionFile;
@@ -206,30 +183,28 @@ if (Utils::checkActionExists($action)) {
 
 $theme = $_SESSION['install']['theme'] ?? $installer->getConfig()->get('theme');
 
-$smarty->assign('logoSrc', $installer->getLogoSrc($theme));
+$data['logoSrc'] = $installer->getLogoSrc($theme);
 
 $loaderParamsProvider = $installer->getInjectableFactory()->create(LoaderParamsProvider::class);
 
-if (!empty($actionFile) && file_exists('install/core/tpl/' . $tplName)) {
+if (!empty($actionFile) && file_exists(Utils::$templatePath . '/' . $tplName)) {
     /* check if EspoCRM is built */
     $isBuilt = file_exists('client/lib/espo.js');
 
-    $smarty->assign('isBuilt', $isBuilt);
+    $data['isBuilt'] = $isBuilt;
 
-    $libFileList = $isBuilt ?
+    $data['libFileList'] = $isBuilt ?
         $installer->getMetadata()->get(['app', 'client', 'scriptList']) ?? [] :
         (new DevModeJsFileListProvider(new FileManager()))->get();
 
-    $smarty->assign('libFileList', $libFileList);
-
-    $loaderParams = Json::encode([
+    $data['loaderParams'] = Json::encode([
         'basePath' => '../',
         'libsConfig' => $loaderParamsProvider->getLibsConfig(),
         'aliasMap' => $loaderParamsProvider->getAliasMap(),
     ]);
 
-    $smarty->assign('loaderParams', $loaderParams);
+    $data['scriptOptions'] = Json::encode($scriptOptions, \JSON_HEX_TAG | \JSON_HEX_AMP);
+    $data['content'] = Utils::renderTemplate($action, $data);
 
-    $smarty->display('index.tpl');
+    echo Utils::renderTemplate('index', $data);
 }
-

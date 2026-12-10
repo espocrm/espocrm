@@ -53,6 +53,6 @@ foreach ($installer->getThemeList() as $item) {
     $themes[$item] = $language->translate($item, 'themes', 'Global');
 }
 
-$smarty->assign('themeLabel', $language->translate('theme', 'fields', 'Settings'));
-$smarty->assign('fields', $fields);
-$smarty->assign("themes", $themes);
+$data['themeLabel'] = $language->translate('theme', 'fields', 'Settings');
+$data['languageOptions'] = Utils::prepareSelectOptions($installer->getLanguageList(), $fields['user-lang']['value']);
+$data['themeOptions'] = Utils::prepareSelectOptions($themes, $fields['theme']['value']);

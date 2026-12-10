@@ -26,463 +26,467 @@
  * these Appropriate Legal Notices must retain the display of the "EspoCRM" word.
  ************************************************************************/
 
-var InstallScript = function(opt) {
-	this.reChecking = false;
+const InstallScript = function(opt) {
+    this.reChecking = false;
 
-	if (typeof(opt.action) !== 'undefined') {
-		var action = opt.action;
-		this.action = action;
-		this[action]();
-	}
+    if (typeof(opt.action) !== 'undefined') {
+        this.action = opt.action;
 
-	if (typeof(opt.langs) !== 'undefined') {
-		this.langs = opt.langs;
-	}
+        this[this.action]();
+    }
 
-	if (typeof(opt.modRewriteUrl) !== 'undefined') {
-		this.modRewriteUrl = opt.modRewriteUrl;
-	}
+    if (typeof(opt.langs) !== 'undefined') {
+        this.langs = opt.langs;
+    }
 
-	if (typeof(opt.apiPath) !== 'undefined') {
-		this.apiPath = opt.apiPath.substr(1) + '/';
-	}
+    if (typeof(opt.modRewriteUrl) !== 'undefined') {
+        this.modRewriteUrl = opt.modRewriteUrl;
+    }
 
-	if (typeof(opt.serverType) !== 'undefined') {
-		this.serverType = opt.serverType;
-	}
+    if (typeof(opt.apiPath) !== 'undefined') {
+        this.apiPath = opt.apiPath.slice(1) + '/';
+    }
 
-	if (typeof(opt.OS) !== 'undefined') {
-		this.OS = opt.OS;
-	}
+    if (typeof(opt.serverType) !== 'undefined') {
+        this.serverType = opt.serverType;
+    }
 
-	this.connSett = {};
-	this.userSett = {};
-	this.systemSettings = {};
-	this.emailSettings = {};
-	this.checkActions = [
-		{
-			'action': 'checkPermission',
-			'break': true
-		},
-		{
-			'action': 'saveSettings',
-			'break': true
-		},
+    if (typeof(opt.OS) !== 'undefined') {
+        this.OS = opt.OS;
+    }
+
+    this.connectionSettings = {};
+    this.userSettings = {};
+    this.systemSettings = {};
+
+    this.checkActions = [
+        {
+            'action': 'checkPermission',
+            'break': true
+        },
+        {
+            'action': 'saveSettings',
+            'break': true
+        },
         {
             'action': 'checkModRewrite',
             'break': true
         },
-		{
-			'action': 'buildDatabase',
-			'break': true
-		}
+        {
+            'action': 'buildDatabase',
+            'break': true
+        },
+    ];
 
-	];
-	this.checkIndex = 0;
-	this.checkError = false;
+    this.checkIndex = 0;
 
     this.initSanitizeHtml();
 }
 
 InstallScript.prototype.main = function() {
-	var self = this;
-	var nextAction = 'step1';
+    const nextAction = 'step1';
 
-	$("#start").click(function(){
-		$(this).attr('disabled', 'disabled');
-		self.goTo(nextAction);
-	});
+    this.addListener('#start', 'click', e => {
+        e.currentTarget.setAttribute('disabled', 'disabled');
 
-	$('[name="user-lang"]').change(() => {
-		this.goTo(self.action);
-	});
+        this.goTo(nextAction);
+    });
 
-	$('[name="theme"]').change(() => {
-		this.goTo(self.action);
-	});
+    this.addListener('[name="user-lang"]', 'change', () => {
+        this.goTo(this.action);
+    });
+
+    this.addListener('[name="theme"]', 'change', () => {
+        this.goTo(this.action);
+    });
 }
 
 InstallScript.prototype.step1 = function() {
-	var self = this;
-	var backAction = 'main';
-	var nextAction = 'step2';
+    const backAction = 'main';
+    const nextAction = 'step2';
 
-	$('#back').click(function(){
-		$(this).attr('disabled', 'disabled');
-		self.goTo(backAction);
-	})
+    this.addListener('#back', 'click', e => {
+        e.currentTarget.setAttribute('disabled', 'disabled');
+        this.goTo(backAction);
+    });
 
-	$("#next").click(function(){
-		$(this).attr('disabled', 'disabled');
-		var licenseAgree = $('#license-agree');
+    this.addListener('#next', 'click', e => {
+        e.currentTarget.setAttribute('disabled', 'disabled');
 
-		if (licenseAgree.length > 0 && !licenseAgree.is(':checked')) {
-			$(this).removeAttr('disabled');
-			self.showMsg({msg: self.getLang('You must agree to the license agreement', 'messages'), error: true});
-		}
-		else {
-			self.goTo(nextAction);
-		}
-	})
+        const licenseAgree = document.getElementById('license-agree');
+
+        if (licenseAgree && !licenseAgree.checked) {
+            e.currentTarget.removeAttribute('disabled');
+
+            this.showMsg({msg: this.getLang('You must agree to the license agreement', 'messages'), error: true});
+        } else {
+            this.goTo(nextAction);
+        }
+    });
 }
 
 InstallScript.prototype.step2 = function() {
-	var self = this;
-	var backAction = 'step1';
-	var nextAction = 'setupConfirmation';
+    const backAction = 'step1';
+    const nextAction = 'setupConfirmation';
 
-	$('#back').click(function(){
-		$(this).attr('disabled', 'disabled');
-		self.goTo(backAction);
-	})
+    this.addListener('#back', 'click', e => {
+        e.currentTarget.setAttribute('disabled', 'disabled');
 
-	$('#test-connection, #next').click(function(){
-		$(this).attr('disabled', 'disabled');
-		self.setConnSett();
-		if (!self.validate()) {
-			$(this).removeAttr('disabled');
-			return;
-		}
-		self.showLoading();
+        this.goTo(backAction);
+    });
 
-		var btn = $(this);
-		self.checkSett({
-			success: function(data) {
-				if (data.success) {
-					if (btn.attr('id') == 'next') self.goTo(nextAction);
-					else self.showMsg({msg: self.getLang('All Settings correct', 'messages')});
-				}
-				else {
-					$('#next').removeAttr('disabled');
-				}
-				$('#test-connection').removeAttr('disabled');
-				self.hideLoading();
-			}, // success END
-			error: function() {
-				$('#next').removeAttr('disabled');
-				$('#test-connection').removeAttr('disabled');
-				self.hideLoading();
-			}, // error END
+    this.addListener('#test-connection, #next', 'click', e => {
+        e.currentTarget.setAttribute('disabled', 'disabled');
 
-		}) // checkSett END
+        this.setConnSettings();
 
-	})
+        if (!this.validate()) {
+            e.currentTarget.removeAttribute('disabled');
+
+            return;
+        }
+
+        this.showLoading();
+
+        const btn = e.currentTarget;
+
+        this.checkSettings({
+            success: data => {
+                if (data.success) {
+                    if (btn.id === 'next') {
+                        this.goTo(nextAction);
+                    } else {
+                        this.showMsg({msg: this.getLang('All Settings correct', 'messages')});
+                    }
+                } else {
+                    document.getElementById('next').removeAttribute('disabled');
+                }
+
+                document.getElementById('test-connection').removeAttribute('disabled');
+
+                this.hideLoading();
+            },
+            error: () => {
+                document.getElementById('next').removeAttribute('disabled');
+                document.getElementById('test-connection').removeAttribute('disabled');
+
+                this.hideLoading();
+            },
+        });
+    });
 }
 
 InstallScript.prototype.setupConfirmation = function() {
-    const self = this;
     const backAction = 'step2';
 
-    $('#back').click(function(){
+    this.addListener('#back', 'click', e => {
+        e.currentTarget.setAttribute('disabled', 'disabled');
 
-		$(this).attr('disabled', 'disabled');
-		self.goTo(backAction);
-	})
+        this.goTo(backAction);
+    })
 
-	$("#next").click(function(){
-		$(this).attr('disabled', 'disabled');
-		self.showLoading();
-		self.actionsChecking();
-	})
+    this.addListener('#next', 'click', e => {
+        e.currentTarget.setAttribute('disabled', 'disabled');
+
+        this.showLoading();
+        this.actionsChecking();
+    })
 }
 
 InstallScript.prototype.step3 = function() {
-    const self = this;
     const backAction = '';
     const nextAction = 'step4';
 
-    $('input[name="user-name"]').blur(function(){
-        let value = $(this).val();
-        value = value.replace(/[^a-z0-9_\s]/gi, '').replace(/[\s]/g, '_').toLowerCase();
-		$(this).val(value);
-	})
+    this.addListener('input[name="user-name"]', 'blur', e => {
+        const input = e.currentTarget;
 
-	$('#back').click(function(){
-		$(this).attr('disabled', 'disabled');
-		self.goTo(backAction);
-	})
+        input.value = input.value.replace(/[^a-z0-9_\s]/gi, '').replace(/\s/g, '_').toLowerCase();
+    });
 
-	$("#next").click(function(){
-		$(this).attr('disabled', 'disabled');
-		self.setUserSett();
-		if (!self.validate()) {
-			$(this).removeAttr('disabled');
-			return;
-		}
+    this.addListener('#back', 'click', e => {
+        e.currentTarget.setAttribute('disabled', 'disabled');
 
-		self.checkPass({
-			success: function(){
-                const data = self.userSett;
+        this.goTo(backAction);
+    });
 
-                data['user-name'] = self.userSett.name;
-				data['user-pass'] = self.userSett.pass;
+    this.addListener('#next', 'click', e => {
+        e.currentTarget.setAttribute('disabled', 'disabled');
 
-				data.action = 'createUser';
-				$.ajax({
-					url: "index.php",
-					type: "POST",
-					data: data,
-					dataType: 'json',
-				})
-				.done(function(ajaxData){
-					if (typeof(ajaxData) != 'undefined' && ajaxData.success) {
-						self.goTo(nextAction);
-					} else {
-						$("#next").removeAttr('disabled');
-						self.showMsg({msg: self.getLang(ajaxData.errorMsg, 'messages'), error: true});
-					}
-				})
-			},
-			error: function(msg) {
-				$("#next").removeAttr('disabled');
-				self.showMsg({msg: self.getLang(msg, 'messages'), error: true});
-			}
-		});
-	})
+        this.setUserSettings();
+
+        if (!this.validate()) {
+            e.currentTarget.removeAttribute('disabled');
+
+            return;
+        }
+
+        this.checkPassword({
+            success: async () => {
+                const data = this.userSettings;
+
+                data['user-name'] = this.userSettings.name;
+                data['user-pass'] = this.userSettings.pass;
+
+                data.action = 'createUser';
+
+                const ajaxData = await this.post(data);
+
+                if (typeof(ajaxData) !== 'undefined' && ajaxData.success) {
+                    this.goTo(nextAction);
+                } else {
+                    document.getElementById('next').removeAttribute('disabled');
+                    this.showMsg({msg: this.getLang(ajaxData.errorMsg, 'messages'), error: true});
+                }
+            },
+            error: msg => {
+                document.getElementById('next').removeAttribute('disabled');
+
+                this.showMsg({msg: this.getLang(msg, 'messages'), error: true});
+            },
+        });
+    })
 }
 
 InstallScript.prototype.step4 = function() {
-    const self = this;
     const backAction = 'step3';
     const nextAction = 'finish';
 
-    $('#back').click(function(){
-		$(this).attr('disabled', 'disabled');
-		self.goTo(backAction);
-	})
+    this.addListener('#back', 'click', e => {
+        e.currentTarget.setAttribute('disabled', 'disabled');
+        this.goTo(backAction);
+    })
 
-	$("#next").click(function(){
-		$(this).attr('disabled', 'disabled');
+    this.addListener('#next', 'click', async e => {
+        e.currentTarget.setAttribute('disabled', 'disabled');
 
-		self.setSystemSett();
-		if (!self.validate()) {
-			$(this).removeAttr('disabled');
-			return;
-		}
+        this.setSystemSettings();
 
-        const data = self.systemSettings;
+        if (!this.validate()) {
+            e.currentTarget.removeAttribute('disabled');
+
+            return;
+        }
+
+        const data = this.systemSettings;
 
         data.action = 'savePreferences';
 
-		$.ajax({
-			url: "index.php",
-			type: "POST",
-			data: data,
-			dataType: 'json',
-		})
-		.done(ajaxData => {
-			if (typeof(ajaxData) != 'undefined' && ajaxData.success) {
-				self.goTo(nextAction);
-			}
-		});
-	})
+        const ajaxData = await this.post(data);
+
+        if (typeof(ajaxData) !== 'undefined' && ajaxData.success) {
+            this.goTo(nextAction);
+        }
+    })
 }
 
 InstallScript.prototype.errors = function() {
-    const self = this;
-
     this.reChecking = true;
 
-	$("#re-check").click(function () {
-		$(this).attr('disabled', 'disabled');
+    this.addListener('#re-check', 'click', e => {
+        e.currentTarget.setAttribute('disabled', 'disabled');
 
-		self.showLoading();
-		self.actionsChecking();
-	})
+        this.showLoading();
+        this.actionsChecking();
+    })
 }
 
 InstallScript.prototype.finish = function() {
-    const self = this;
-
-    $("#start").click(() => {
-		self.goToEspo();
-	})
+    this.addListener('#start', 'click', () => {
+        this.goToEspo();
+    })
 }
 
-InstallScript.prototype.setConnSett = function() {
-    this.connSett.dbPlatform = $('[name="db-platform"]').val();
-	this.connSett.dbName = $('[name="db-name"]').val();
-	this.connSett.hostName = $('[name="host-name"]').val();
-	this.connSett.dbUserName = $('[name="db-user-name"]').val();
-	this.connSett.dbUserPass = $('[name="db-user-password"]').val();
-	this.connSett.dbDriver = $('[name="db-driver"]').val();
+InstallScript.prototype.setConnSettings = function() {
+    this.connectionSettings.dbPlatform = this.getFieldValue('db-platform');
+    this.connectionSettings.dbName = this.getFieldValue('db-name');
+    this.connectionSettings.hostName = this.getFieldValue('host-name');
+    this.connectionSettings.dbUserName = this.getFieldValue('db-user-name');
+    this.connectionSettings.dbUserPass = this.getFieldValue('db-user-password');
+    this.connectionSettings.dbDriver = this.getFieldValue('db-driver');
 }
 
-InstallScript.prototype.setUserSett = function() {
-	this.userSett.name = $('[name="user-name"]').val();
-	this.userSett.pass = $('[name="user-pass"]').val();
-	this.userSett.confPass = $('[name="user-confirm-pass"]').val();
+InstallScript.prototype.setUserSettings = function() {
+    this.userSettings.name = this.getFieldValue('user-name');
+    this.userSettings.pass = this.getFieldValue('user-pass');
+    this.userSettings.confPass = this.getFieldValue('user-confirm-pass');
 }
 
-InstallScript.prototype.setSystemSett = function() {
-	this.systemSettings.dateFormat = $('[name="dateFormat"]').val();
-	this.systemSettings.timeFormat = $('[name="timeFormat"]').val();
-	this.systemSettings.timeZone = $('[name="timeZone"]').val();
-	this.systemSettings.weekStart = $('[name="weekStart"]').val();
-	this.systemSettings.defaultCurrency = $('[name="defaultCurrency"]').val();
-	this.systemSettings.thousandSeparator = $('[name="thousandSeparator"]').val();
-	this.systemSettings.decimalMark = $('[name="decimalMark"]').val();
-	this.systemSettings.language = $('[name="language"]').val();
+InstallScript.prototype.setSystemSettings = function() {
+    this.systemSettings.dateFormat = this.getFieldValue('dateFormat');
+    this.systemSettings.timeFormat = this.getFieldValue('timeFormat');
+    this.systemSettings.timeZone = this.getFieldValue('timeZone');
+    this.systemSettings.weekStart = this.getFieldValue('weekStart');
+    this.systemSettings.defaultCurrency = this.getFieldValue('defaultCurrency');
+    this.systemSettings.thousandSeparator = this.getFieldValue('thousandSeparator');
+    this.systemSettings.decimalMark = this.getFieldValue('decimalMark');
+    this.systemSettings.language = this.getFieldValue('language');
 }
 
-InstallScript.prototype.checkSett = function(opt) {
-    const self = this;
+InstallScript.prototype.checkSettings = async function(opt) {
     this.hideMsg();
 
-    const data = this.connSett;
-    data.action = 'settingsTest';
+    const requestData = this.connectionSettings;
+    requestData.action = 'settingsTest';
 
-	$.ajax({
-		url: "index.php",
-		data: data,
-		type: "POST",
-		dataType: 'json',
-	})
-	.done(data => {
-		if (typeof(data.success) !== 'undefined' && data.success) {
-			data.success = true;
-		} else {
-            let msg = '';
-            const rowDelim = '<br>';
+    let data;
 
-            if (typeof(data.errors)) {
-                const errors = data.errors;
+    try {
+        data = await this.post(requestData);
+    } catch {
+        const msg = this.getLang('Ajax failed', 'messages');
 
-                Object.keys(errors).forEach(function (errorName) {
-                    const errorData = errors[errorName];
+        this.showMsg({msg: msg, error: true});
 
-                    switch(errorName) {
-					    case 'phpRequires':
-                            const len = errorData.length;
+        opt.error();
 
-                            for (let index = 0; index < len; index++) {
-								let temp = self.getLang('The PHP extension was not found...', 'messages');
+        return;
+    }
 
-								temp = temp.replace('{extName}', errorData[index]);
+    if (typeof(data.success) !== 'undefined' && data.success) {
+        data.success = true;
+    } else {
+        let msg = '';
+        const rowDelim = '<br>';
 
-								msg += temp + rowDelim;
-							}
+        if (typeof(data.errors)) {
+            const errors = data.errors;
 
-					        break;
+            Object.keys(errors).forEach(errorName => {
+                const errorData = errors[errorName];
 
-					    case 'modRewrite':
-					        msg += errorData + rowDelim;
+                switch(errorName) {
+                    case 'phpRequires':
+                        const len = errorData.length;
 
-					        break;
+                        for (let index = 0; index < len; index++) {
+                            let temp = this.getLang('The PHP extension was not found...', 'messages');
 
-					    case 'dbConnect':
-                            let temp;
+                            temp = temp.replace('{extName}', errorData[index]);
 
-					        if (typeof(errorData.errorCode) !== 'undefined') {
-								temp = self.getLang(errorData.errorCode, 'messages');
+                            msg += temp + rowDelim;
+                        }
 
-								if (temp == errorData.errorCode && typeof(errorData.errorMsg) !== 'undefined') {
-                                    temp = errorData.errorMsg;
-                                }
-							}
-							else if (typeof(errorData.errorMsg) !== 'undefined') {
-								temp = errorData.errorMsg;
-							}
+                        break;
 
-							msg += temp + rowDelim;
+                    case 'modRewrite':
+                        msg += errorData + rowDelim;
 
-					        break;
+                        break;
 
-					    default:
-					        msg += self.getLang(errorName, 'messages').replace('{minVersion}', errorData) + rowDelim;
-					}
+                    case 'dbConnect':
+                        let temp;
 
-				});
-			}
+                        if (typeof(errorData.errorCode) !== 'undefined') {
+                            temp = this.getLang(errorData.errorCode, 'messages');
 
-			if (msg == '') {
-				msg = self.getLang('Some errors occurred!', 'messages');
-			}
+                            if (temp === errorData.errorCode && typeof(errorData.errorMsg) !== 'undefined') {
+                                temp = errorData.errorMsg;
+                            }
+                        } else if (typeof(errorData.errorMsg) !== 'undefined') {
+                            temp = errorData.errorMsg;
+                        }
 
-			self.showMsg({msg: msg, error: true});
-		}
+                        msg += temp + rowDelim;
 
-		opt.success(data);
-	})
-	.fail(() => {
-        const msg = self.getLang('Ajax failed', 'messages');
-        self.showMsg({msg: msg, error: true});
-		opt.error();
-	})
+                        break;
+
+                    default:
+                        msg += this.getLang(errorName, 'messages').replace('{minVersion}', errorData) + rowDelim;
+                }
+            });
+        }
+
+        if (msg === '') {
+            msg = this.getLang('Some errors occurred!', 'messages');
+        }
+
+        this.showMsg({msg: msg, error: true});
+    }
+
+    opt.success(data);
 }
 
 InstallScript.prototype.validate = function() {
-	this.hideMsg();
+    this.hideMsg();
 
     let valid = true;
     let elem = null;
     let fieldRequired = [];
 
     switch (this.action) {
-		case 'step2':
-			fieldRequired = ['db-name', 'host-name', 'db-user-name', 'db-driver'];
-			break;
+        case 'step2':
+            fieldRequired = ['db-name', 'host-name', 'db-user-name', 'db-driver'];
+            break;
 
-		case 'step3':
-			fieldRequired = ['user-name', 'user-pass', 'user-confirm-pass'];
-			break;
+        case 'step3':
+            fieldRequired = ['user-name', 'user-pass', 'user-confirm-pass'];
+            break;
 
-		case 'step4':
-			fieldRequired = ['decimalMark'];
-			break;
-	}
+        case 'step4':
+            fieldRequired = ['decimalMark'];
+            break;
+    }
 
     const len = fieldRequired.length;
 
     for (let index = 0; index < len; index++) {
-		elem = $('[name="'+fieldRequired[index]+'"]').filter(':visible');
-		if (elem.length > 0) {
-			if (elem.val() == '') {
-				elem.parent().parent().addClass('has-error');
-				valid = false;
-			}
-			else {
-				elem.parent().parent().removeClass('has-error');
-			}
-		}
-	}
+        elem = document.querySelector('[name="' + fieldRequired[index] + '"]');
 
-	// decimal and group sep
-	$('[name="thousandSeparator"]').parent().parent().removeClass('has-error');
+        if (elem && elem.getClientRects().length > 0) {
+            if (elem.value === '') {
+                this.getFieldCell(fieldRequired[index]).classList.add('has-error');
+                valid = false;
+            } else {
+                this.getFieldCell(fieldRequired[index]).classList.remove('has-error');
+            }
+        }
+    }
 
-	if (typeof(this.systemSettings.thousandSeparator) !== 'undefined'
-		&& typeof(this.systemSettings.decimalMark) !== 'undefined'
-		&& this.systemSettings.thousandSeparator == this.systemSettings.decimalMark
-		&& valid) {
+    // decimal and group sep
+    this.getFieldCell('thousandSeparator')?.classList.remove('has-error');
 
-		$('[name="thousandSeparator"]').parent().parent().addClass('has-error');
-		$('[name="decimalMark"]').parent().parent().addClass('has-error');
+    if (
+        typeof(this.systemSettings.thousandSeparator) !== 'undefined' &&
+        typeof(this.systemSettings.decimalMark) !== 'undefined' &&
+        this.systemSettings.thousandSeparator === this.systemSettings.decimalMark &&
+        valid
+    ) {
+
+        this.getFieldCell('thousandSeparator')?.classList.add('has-error');
+        this.getFieldCell('decimalMark')?.classList.add('has-error');
 
         const msg = this.getLang('Thousand Separator and Decimal Mark equal', 'messages');
         this.showMsg({msg: msg, error: true});
-		valid = false;
-	}
+        valid = false;
+    }
 
-	return valid;
+    return valid;
 }
 
 InstallScript.prototype.setForm = function(opt) {
     const formId = opt.formId || 'nav';
     const action = opt.action || 'main';
 
-    const actionField = $('<input>', {'name': 'action', 'value': action, 'type': 'hidden'});
+    const actionField = document.createElement('input');
 
-    $('#'+formId).append(actionField);
-	$('#'+formId).attr('method', 'POST');
+    actionField.name = 'action';
+    actionField.value = action;
+    actionField.type = 'hidden';
+
+    const form = document.getElementById(formId);
+
+    form.append(actionField);
+    form.setAttribute('method', 'POST');
 }
 
 InstallScript.prototype.goTo = function(action) {
-	this.setForm({action: action});
-	$('#nav').submit();
+    this.setForm({action: action});
+
+    document.getElementById('nav').submit();
 }
 
 InstallScript.prototype.getLang = function(key, type) {
-	return (
+    return (
         typeof(this.langs) !== 'undefined' &&
         typeof(this.langs[type]) !== 'undefined' &&
         typeof(this.langs[type][key]) !== 'undefined'
@@ -490,24 +494,28 @@ InstallScript.prototype.getLang = function(key, type) {
 }
 
 InstallScript.prototype.showMsg = function(opt) {
-	this.hideMsg();
+    this.hideMsg();
 
     let message = opt.msg || '';
     const error = opt.error || false;
 
+    const msgBox = document.getElementById('msg-box');
+
+    if (!msgBox) {
+        return;
+    }
+
     if (message) {
         message = this.sanitizeHtml(message);
 
-        $('#msg-box').html(message);
-        $('#msg-box').removeClass('hide');
-        $('#msg-box').removeClass('alert-success');
-        $('#msg-box').removeClass('alert-danger');
+        msgBox.innerHTML = message;
+        msgBox.classList.remove('hide', 'alert-success', 'alert-danger');
     }
 
-	if (error) {
-        $('#msg-box').addClass('alert-danger');
+    if (error) {
+        msgBox.classList.add('alert-danger');
     } else {
-        $('#msg-box').addClass('alert-success');
+        msgBox.classList.add('alert-success');
     }
 }
 
@@ -520,12 +528,18 @@ InstallScript.prototype.initSanitizeHtml = function() {
 }
 
 InstallScript.prototype.sanitizeHtml = function(html) {
-	return DOMPurify.sanitize(html);
+    return DOMPurify.sanitize(html);
 }
 
 InstallScript.prototype.hideMsg = function() {
-	$('#msg-box').html('');
-	$('#msg-box').addClass('hide');
+    const msgBox = document.getElementById('msg-box');
+
+    if (!msgBox) {
+        return;
+    }
+
+    msgBox.innerHTML = '';
+    msgBox.classList.add('hide');
 }
 
 InstallScript.prototype.showLoading = function() {
@@ -536,194 +550,191 @@ InstallScript.prototype.hideLoading = function() {
     Espo.Ui.notify(false);
 }
 
-InstallScript.prototype.checkPass = function(opt) {
+InstallScript.prototype.checkPassword = function(opt) {
     const successHand = opt.success || (() => {});
     const errorHand = opt.error || (() => {});
 
-    if (this.userSett.pass !== this.userSett.confPass) {
-		errorHand('Passwords do not match');
+    if (this.userSettings.pass !== this.userSettings.confPass) {
+        errorHand('Passwords do not match');
 
-		return;
-	}
+        return;
+    }
 
-	successHand();
+    successHand();
 }
 
-InstallScript.prototype.actionsChecking = function() {
-	this.checkIndex = 0;
-	this.checkErrors = [];
+InstallScript.prototype.actionsChecking = async function() {
+    this.checkIndex = 0;
 
-	this.checkAction({
-		'success': true,
-	});
+    await this.checkAction({
+        'success': true,
+    });
 }
 
-InstallScript.prototype.checkAction = function(dataMain) {
-	var self = this;
-	var data = {};
+InstallScript.prototype.checkAction = async function(dataMain) {
+    const data = {};
 
-	if (this.checkIndex === this.checkActions.length) {
-		self.callbackChecking(dataMain);
-		return;
-	}
+    if (this.checkIndex === this.checkActions.length) {
+        this.callbackChecking(dataMain);
 
-	var currIndex = this.checkIndex;
-	var checkAction = this.checkActions[currIndex].action;
-	this.checkIndex++;
+        return;
+    }
 
-	if (checkAction === 'checkModRewrite') {
-		this.checkModRewrite();
-		return;
-	}
-	if (checkAction === 'saveSettings') {
-		data['user-name'] = this.userSett.name;
-		data['user-pass'] = this.userSett.pass;
-	}
+    const currIndex = this.checkIndex;
+    const checkAction = this.checkActions[currIndex].action;
 
-	data.action = checkAction;
+    this.checkIndex++;
 
-	$.ajax({
-		url: "index.php",
-		type: "POST",
-		data: data,
-		dataType: 'json',
-	})
-	.done(ajaxData => {
-		if (typeof(ajaxData) != 'undefined' && ajaxData.success) {
+    if (checkAction === 'checkModRewrite') {
+        await this.checkModRewrite();
 
-			self.checkAction(ajaxData);
-		} else {
-			if (typeof(self.checkActions[currIndex]) != 'undefined'
-				&& typeof(self.checkActions[currIndex].break) != 'undefined'
-				&& self.checkActions[currIndex].break) {
-				// break next checking
-				self.callbackChecking(ajaxData);
-			}
-		}
-	})
-	.fail(ajaxData => {
-		if (
-            typeof(self.checkActions[currIndex]) != 'undefined'
-			&& typeof(self.checkActions[currIndex].break) != 'undefined'
-			&& self.checkActions[currIndex].break) {
-			// break next checking
+        return;
+    }
 
-			ajaxData = {
-				'success': false,
-				'errorMsg': [self.getLang('Ajax failed', 'messages')]
-			}
-			self.callbackChecking(ajaxData);
-		}
-		else {
-			self.checkAction(ajaxData);
-		}
-	})
+    if (checkAction === 'saveSettings') {
+        data['user-name'] = this.userSettings.name;
+        data['user-pass'] = this.userSettings.pass;
+    }
+
+    data.action = checkAction;
+
+    let ajaxData;
+
+    try {
+        ajaxData = await this.post(data);
+    } catch {
+        if (
+            typeof(this.checkActions[currIndex]) !== 'undefined' &&
+            typeof(this.checkActions[currIndex].break) !== 'undefined' &&
+            this.checkActions[currIndex].break
+        ) {
+            // break next checking
+            this.callbackChecking({
+                'success': false,
+                'errorMsg': [this.getLang('Ajax failed', 'messages')],
+            });
+        } else {
+            await this.checkAction({});
+        }
+
+        return;
+    }
+
+    if (typeof(ajaxData) !== 'undefined' && ajaxData.success) {
+        await this.checkAction(ajaxData);
+    } else if (
+        typeof (this.checkActions[currIndex]) !== 'undefined' &&
+        typeof (this.checkActions[currIndex].break) !== 'undefined' &&
+        this.checkActions[currIndex].break
+    ) {
+        // break next checking
+        this.callbackChecking(ajaxData);
+    }
 }
 
-InstallScript.prototype.checkModRewrite = function() {
-	var self = this;
-	this.modRewriteUrl;
-
+InstallScript.prototype.checkModRewrite = async function() {
     const urlAjax = '..' + this.modRewriteUrl;
-    var realJqXHR = $.ajax({
-		url: urlAjax,
-		type: "GET",
-	})
-	.always(function(data, textStatus, jqXHR){
-        let status = jqXHR.status || realJqXHR.status || 404;
-        status += '';
 
-		var data = {'success': 0};
+    let status;
 
-		if (status == '200' || status == '401') {
-			var data = {'success': 1};
-		}
+    try {
+        status = (await fetch(urlAjax)).status || 404;
+    } catch {
+        status = 404;
+    }
 
-		self.callbackModRewrite(data);
-	})
+    let data = {'success': 0};
+
+    if (status === 200 || status === 401) {
+        data = {'success': 1};
+    }
+
+    await this.callbackModRewrite(data);
 }
 
-InstallScript.prototype.callbackModRewrite = function(data) {
-	var ajaxData = {
-		'success': true,
-	}
+InstallScript.prototype.callbackModRewrite = async function(data) {
+    const ajaxData = {
+        'success': true,
+    }
 
-	if (typeof(data.success) != 'undefined' && data.success) {
-		this.checkAction(ajaxData);
-		return;
-	}
+    if (typeof(data.success) !== 'undefined' && data.success) {
+        await this.checkAction(ajaxData);
+        return;
+    }
 
-	ajaxData.success = false;
-	ajaxData.errorMsg = this.getModRewriteErrorMessage();
+    ajaxData.success = false;
+    ajaxData.errorMsg = this.getModRewriteErrorMessage();
 
     const realCheckIndex = this.checkIndex - 1;
 
     if (
-        typeof(this.checkActions[realCheckIndex]) != 'undefined' &&
-        typeof(this.checkActions[realCheckIndex].break) != 'undefined'
+        typeof(this.checkActions[realCheckIndex]) !== 'undefined' &&
+        typeof(this.checkActions[realCheckIndex].break) !== 'undefined'
     ) {
-		if (this.checkActions[realCheckIndex].break) {
-			// break next checking
-			this.callbackChecking(ajaxData);
-		} else {
-			this.checkAction(ajaxData);
-		}
-	}
+        if (this.checkActions[realCheckIndex].break) {
+            // break next checking
+            this.callbackChecking(ajaxData);
+        } else {
+            await this.checkAction(ajaxData);
+        }
+    }
 }
 
 InstallScript.prototype.callbackChecking = function(data) {
-	this.hideLoading();
+    this.hideLoading();
 
-	if (typeof(data) != 'undefined' && data.success) {
-		this.goTo('step3');
-	} else {
+    if (typeof(data) !== 'undefined' && data.success) {
+        this.goTo('step3');
+    } else {
         let errorMsg = (typeof (data.errorMsg)) ? data.errorMsg : '';
 
-        errorMsg += (typeof(data.errorFixInstruction) != 'undefined')? data.errorFixInstruction : '';
+        errorMsg += (typeof(data.errorFixInstruction) !== 'undefined')? data.errorFixInstruction : '';
 
-		if (this.reChecking) {
-			this.showMsg({msg: errorMsg, error: true});
-			$("#re-check").removeAttr('disabled');
-		} else {
-			this.setForm({action: 'errors'});
-			$('#nav').submit();
-		}
-	}
+        if (this.reChecking) {
+            this.showMsg({msg: errorMsg, error: true});
+
+            document.getElementById('re-check').removeAttribute('disabled');
+        } else {
+            this.setForm({action: 'errors'});
+
+            document.getElementById('nav').submit();
+        }
+    }
 }
 
 InstallScript.prototype.getEspoPath = function(onlyPath) {
-	onlyPath = typeof onlyPath !== 'undefined' ? onlyPath : false;
+    onlyPath = typeof onlyPath !== 'undefined' ? onlyPath : false;
 
     let location = window.location.href;
 
     if (onlyPath) {
-		location = window.location.pathname;
-	}
+        location = window.location.pathname;
+    }
 
-	location = location.replace(/install\/?/, '');
+    location = location.replace(/install\/?/, '');
 
-	return location;
+    return location;
 }
 
 InstallScript.prototype.getModRewriteErrorMessage = function() {
     let message = '';
 
     if (typeof(this.langs) !== 'undefined') {
-		message = (typeof(this.langs['options']['modRewriteTitle'][this.serverType]) !== 'undefined') ?
+        message = (typeof(this.langs['options']['modRewriteTitle'][this.serverType]) !== 'undefined') ?
             this.langs['options']['modRewriteTitle'][this.serverType] :
             this.langs['options']['modRewriteTitle']['default'];
 
-		message += (
+        message += (
             typeof(this.langs['options']['modRewriteInstruction'][this.serverType]) !== 'undefined' &&
             typeof(this.langs['options']['modRewriteInstruction'][this.serverType][this.OS]) !== 'undefined'
         ) ? this.langs['options']['modRewriteInstruction'][this.serverType][this.OS] : '';
 
-		message = message
+        message = message
             .replace("{ESPO_PATH}", this.getEspoPath(true))
             .replace("{API_PATH}", this.apiPath).replace("{API_PATH}", this.apiPath);
-	}
+    }
 
-	return message;
+    return message;
 }
 
 InstallScript.prototype.goToEspo = function() {
@@ -732,4 +743,49 @@ InstallScript.prototype.goToEspo = function() {
     window.location.replace(location);
 }
 
-window.InstallScript = InstallScript;
+/**
+ * Add an event listener to all elements matching a selector. Missing elements are skipped.
+ *
+ * @param {string} selector
+ * @param {string} type
+ * @param {function(Event): void} handler
+ */
+InstallScript.prototype.addListener = function (selector, type, handler) {
+    document.querySelectorAll(selector).forEach(element => element.addEventListener(type, handler));
+}
+
+/**
+ * @param {string} name
+ * @return {string|undefined}
+ */
+InstallScript.prototype.getFieldValue = function (name) {
+    return document.querySelector(`[name="${name}"]`)?.value;
+}
+
+/**
+ * @param {string} name
+ * @return {HTMLElement|null}
+ */
+InstallScript.prototype.getFieldCell = function (name) {
+    return document.querySelector(`[name="${name}"]`)?.parentElement?.parentElement ?? null;
+}
+
+/**
+ * POST form data to the installer and parse a JSON response.
+ *
+ * @param {Object.<string, *>} data
+ * @return {Promise<Object>}
+ */
+InstallScript.prototype.post = async function (data) {
+    const body = new URLSearchParams();
+
+    Object.keys(data).forEach(key => body.append(key, data[key] ?? ''));
+
+    const response = await fetch('index.php', {method: 'POST', body: body});
+
+    if (!response.ok) {
+        throw new Error(`HTTP ${response.status}`);
+    }
+
+    return response.json();
+}

@@ -69,4 +69,25 @@ foreach ($fields as $fieldName => $field) {
     }
 }
 
-$smarty->assign('fields', $fields);
+$defaultSettings = $installer->getDefaultSettings();
+
+$data['fields'] = $fields;
+
+$data['dateFormatOptions'] = Utils::prepareSelectOptions(
+    $fields['dateFormat']['options'],
+    $fields['dateFormat']['value'],
+    false
+);
+
+$data['timeFormatOptions'] = Utils::prepareSelectOptions(
+    $fields['timeFormat']['options'],
+    $fields['timeFormat']['value'],
+    false
+);
+
+foreach (['timeZone', 'weekStart', 'defaultCurrency', 'language'] as $name) {
+    $data[$name . 'Options'] = Utils::prepareSelectOptions(
+        $defaultSettings[$name]['options'] ?? [],
+        $fields[$name]['value']
+    );
+}

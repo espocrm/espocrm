@@ -76,6 +76,5 @@ $platforms = [
     'Postgresql' => 'PostgreSQL',
 ];
 
-$smarty->assign('platforms', $platforms);
-
-$smarty->assign('fields', $fields);
+$data['platformOptions'] = Utils::prepareSelectOptions($platforms, $fields['db-platform']['value']);
+$data['fields'] = $fields;

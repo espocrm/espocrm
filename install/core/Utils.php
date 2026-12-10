@@ -27,9 +27,12 @@
  * these Appropriate Legal Notices must retain the display of the "EspoCRM" word.
  ************************************************************************/
 
+use DevTheorem\Handlebars\Handlebars;
+use DevTheorem\Handlebars\Options;
+
 class Utils
 {
-    static public $actionPath = 'install/core/actions';
+    static public $templatePath = 'install/core/tpl';
 
     static public function checkActionExists(string $actionName): bool
     {
@@ -41,7 +44,6 @@ class Utils
             'errors',
             'finish',
             'main',
-            'saveEmailSettings',
             'savePreferences',
             'settingsTest',
             'setupConfirmation',
@@ -49,7 +51,56 @@ class Utils
             'step2',
             'step3',
             'step4',
-            'step5',
         ]);
+    }
+
+    /**
+     * @param string $name A template name.
+     * @param array<string, mixed> $data
+     */
+    static public function renderTemplate(string $name, array $data): string
+    {
+        $options = new Options(
+            partialResolver: fn (string $partialName) => self::getTemplateContents($partialName),
+        );
+
+        $renderer = Handlebars::compile(self::getTemplateContents($name), $options);
+
+        return $renderer($data);
+    }
+
+    static private function getTemplateContents(string $name): string
+    {
+        $contents = file_get_contents(self::$templatePath . '/' . $name . '.hbs');
+
+        if ($contents === false) {
+            throw new RuntimeException("Template '$name' not found.");
+        }
+
+        return $contents;
+    }
+
+    /**
+     * Prepare select options for a template.
+     *
+     * @param array<int|string, mixed> $options
+     * @param bool $useKeys Use keys as values and items as labels. Otherwise, items are used as both.
+     * @return array{value: string, label: string, selected: bool}[]
+     */
+    static public function prepareSelectOptions(array $options, mixed $selectedValue, bool $useKeys = true): array
+    {
+        $list = [];
+
+        foreach ($options as $key => $item) {
+            $value = (string) ($useKeys ? $key : $item);
+
+            $list[] = [
+                'value' => $value,
+                'label' => (string) $item,
+                'selected' => $value === (string) $selectedValue,
+            ];
+        }
+
+        return $list;
     }
 }

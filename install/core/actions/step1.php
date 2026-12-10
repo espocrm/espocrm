@@ -41,9 +41,10 @@ foreach ($fields as $fieldName => $field) {
     }
 }
 
-$smarty->assign('fields', $fields);
+$data['fields'] = $fields;
+$data['isLicenseAgreed'] = !empty($fields['license-agree']['value']);
 
 if (file_exists("LICENSE.txt")) {
     $license = file_get_contents('LICENSE.txt');
-    $smarty->assign('license', $license);
+    $data['license'] = $license;
 }

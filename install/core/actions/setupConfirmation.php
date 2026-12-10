@@ -28,7 +28,6 @@
  ************************************************************************/
 
 $phpRequirementList = $installer->getSystemRequirementList('php');
-$smarty->assign('phpRequirementList', $phpRequirementList);
 
 $installData = $_SESSION['install'];
 $hostData = explode(':', $installData['host-name']);
@@ -43,7 +42,35 @@ $dbConfig = [
 ];
 
 $mysqlRequirementList = $installer->getSystemRequirementList('database', false, ['databaseParams' => $dbConfig]);
-$smarty->assign('mysqlRequirementList', $mysqlRequirementList);
 
 $permissionRequirementList = $installer->getSystemRequirementList('permission');
-$smarty->assign('permissionRequirementList', $permissionRequirementList);
+
+/**
+ * @param array<string, array<string, mixed>> $requirementList
+ * @return array<int, array<string, mixed>>
+ */
+$prepareRequirementRows = function (array $requirementList) use ($sanitizedLangs): array {
+    $rows = [];
+
+    foreach ($requirementList as $name => $item) {
+        $type = $item['type'] ?? null;
+
+        $rows[] = [
+            // Lang labels are already sanitized; the name is escaped as it's output raw.
+            'label' => $sanitizedLangs['systemRequirements'][$name] ??
+                htmlspecialchars((string) $name, \ENT_QUOTES | \ENT_HTML5, 'UTF-8'),
+            'actual' => $item['actual'] ?? null,
+            'required' => $item['required'] ?? null,
+            'isAcceptable' => !empty($item['acceptable']),
+            'isLib' => $type === 'lib',
+            'isParam' => $type === 'param',
+            'typeLabel' => $sanitizedLangs['systemRequirements'][$type] ?? '',
+        ];
+    }
+
+    return $rows;
+};
+
+$data['phpRequirementList'] = $prepareRequirementRows($phpRequirementList);
+$data['mysqlRequirementList'] = $prepareRequirementRows($mysqlRequirementList);
+$data['permissionRequirementList'] = $prepareRequirementRows($permissionRequirementList);

@@ -43,4 +43,4 @@ foreach ($fields as $fieldName => $field) {
     }
 }
 
-$smarty->assign('fields', $fields);
+$data['fields'] = $fields;

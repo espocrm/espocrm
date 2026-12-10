@@ -1,0 +1,27 @@
+<div class="panel-body body">
+    <div id="msg-box" class="alert alert-danger">{{errors}}</div>
+    <form id="nav">
+        <div class="row">
+            <div class=" col-md-13">
+                <div class="panel-body" style="text-align: center">
+                </div>
+            </div>
+        </div>
+    </form>
+</div>
+
+<footer class="modal-footer">
+    <button
+        class="btn btn-warning btn-s-wide"
+        type="button"
+        id="re-check"
+    >{{{langs.labels.[Re-check]}}}</button>
+</footer>
+
+<script>
+    document.addEventListener('DOMContentLoaded', () => {
+        const installScript = new InstallScript({{{scriptOptions}}});
+        installScript.showLoading();
+        installScript.actionsChecking();
+    });
+</script>

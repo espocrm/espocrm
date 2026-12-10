@@ -1,0 +1,135 @@
+<div class="setup-confirmation panel-body body">
+    <div id="msg-box" class="alert hide"></div>
+    <form id="nav">
+        <div class="row">
+
+            <table class="table table-striped">
+                <thead>
+                    <tr>
+                        <th colspan="3">{{{langs.labels.[PHP Configuration]}}}</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    {{#each phpRequirementList}}
+                        <tr class="list-row">
+                            <td class="cell col-md-5">
+                                {{{label}}}
+                            </td>
+                            <td class="cell col-md-3">{{actual}}</td>
+                            <td class="cell col-md-4">
+                                {{#if isAcceptable}}
+                                    <span class="text-success">
+                                        {{{@root.langs.labels.Success}}}
+                                    </span>
+                                {{else}}
+                                    <span class="text-danger">
+                                        {{{@root.langs.labels.Fail}}}
+                                        {{#if isLib}}
+                                            ({{{@root.langs.labels.[extension is missing]}}})
+                                        {{/if}}
+                                        {{#if isParam}}
+                                            ({{required}} {{{@root.langs.labels.[is recommended]}}})
+                                        {{/if}}
+                                    </span>
+                                {{/if}}
+                            </td>
+                        </tr>
+                    {{/each}}
+                </tbody>
+            </table>
+
+            <table class="table table-striped">
+                <thead>
+                    <tr>
+                        <th colspan="2">{{{langs.labels.[MySQL Configuration]}}}</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    {{#each mysqlRequirementList}}
+                        <tr class="list-row">
+                            <td class="cell col-md-5">
+                                {{{label}}}
+                            </td>
+                            <td class="cell col-md-3">{{actual}}</td>
+                            <td class="cell col-md-4">
+                                {{#if isAcceptable}}
+                                    <span class="text-success">
+                                        {{{@root.langs.labels.Success}}}
+                                    </span>
+                                {{else}}
+                                    <span class="text-danger">
+                                        {{{@root.langs.labels.Fail}}}
+                                        {{#if isParam}}
+                                            ({{required}} {{{@root.langs.labels.[is recommended]}}})
+                                        {{/if}}
+                                    </span>
+                                {{/if}}
+                            </td>
+                        </tr>
+                    {{/each}}
+                </tbody>
+            </table>
+
+            <table class="table table-striped">
+                <thead>
+                    <tr>
+                        <th colspan="2">{{{langs.labels.[Permission Requirements]}}}</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    {{#each permissionRequirementList}}
+                        <tr class="list-row">
+                            <td class="cell col-md-5">
+                                {{{label}}}
+                            </td>
+                            <td class="cell col-md-3">{{{typeLabel}}}</td>
+                            <td class="cell col-md-4">
+                                {{#if isAcceptable}}
+                                    <span class="text-success">
+                                        {{{@root.langs.labels.Success}}}
+                                    </span>
+                                {{else}}
+                                    <span class="text-danger">{{{@root.langs.labels.Fail}}}</span>
+                                {{/if}}
+                            </td>
+                        </tr>
+                    {{/each}}
+                </tbody>
+            </table>
+
+            <div class="cell cell-website pull-right margin-top" style="text-align: right">
+                <a
+                    target="_blank"
+                    href="https://www.espocrm.com/documentation/administration/server-configuration/"
+                    style="font-weight: 600;"
+                >{{{langs.labels.[Configuration Instructions]}}}</a>
+            </div>
+        </div>
+    </form>
+    <div class="space"></div>
+</div>
+<footer class="modal-footer">
+    <button
+        class="btn btn-default btn-s-wide pull-left"
+        type="button"
+        id="back"
+    >{{{langs.labels.Back}}}</button>
+    <button
+        class="btn btn-warning btn-s-wide"
+        type="button"
+        id="re-check"
+    >{{{langs.labels.[Re-check]}}}</button>
+    <button
+        class="btn btn-primary btn-s-wide"
+        type="button"
+        id="next"
+    >{{{langs.labels.Install}}}</button>
+</footer>
+<script>
+    document.addEventListener('DOMContentLoaded', () => {
+        const installScript = new InstallScript({{{scriptOptions}}});
+        document.getElementById('re-check').addEventListener('click', () => {
+            installScript.goTo('setupConfirmation');
+        });
+    });
+</script>

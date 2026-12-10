@@ -29,8 +29,18 @@
 
 $cronMessage = $installer->getCronMessage();
 
-$smarty->assign('cronTitle', $cronMessage['message']);
-$smarty->assign('cronHelp', $cronMessage['command']);
+$data['cronTitle'] = $cronMessage['message'];
+$data['cronHelp'] = $cronMessage['command'];
+
+$cronInstructionsLink =
+    '<a target="_blank" href="https://www.espocrm.com/documentation/administration/server-configuration/' .
+    '#user-content-setup-a-crontab">' . ($sanitizedLangs['labels']['Setup instructions'] ?? '') . '</a>';
+
+$data['cronInstructions'] = str_replace(
+    '{SETUP_INSTRUCTIONS}',
+    $cronInstructionsLink,
+    $sanitizedLangs['labels']['Crontab setup instructions'] ?? ''
+);
 
 $installer->setSuccess();
 

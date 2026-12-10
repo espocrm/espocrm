@@ -6,6 +6,7 @@
 *.less text eol=crlf
 *.css text eol=crlf
 *.tpl text eol=crlf
+*.hbs text eol=crlf
 *.html text eol=crlf
 
 bin/command text eol=lf
