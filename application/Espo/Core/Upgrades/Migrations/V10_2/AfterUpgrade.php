@@ -32,6 +32,7 @@ namespace Espo\Core\Upgrades\Migrations\V10_2;
 use Espo\Core\Name\Field;
 use Espo\Core\Upgrades\Migration\Script;
 use Espo\Core\Upgrades\Util\CanonicalNameUtil;
+use Espo\Core\Utils\File\Permission;
 use Espo\Core\Utils\SystemUser;
 use Espo\Entities\Email;
 use Espo\Entities\Extension;
@@ -47,12 +48,14 @@ class AfterUpgrade implements Script
     public function __construct(
         private EntityManager $entityManager,
         private SystemUser $systemUser,
+        private Permission $permission,
     ) {}
 
     public function run(): void
     {
         $this->updateExtensions();
         $this->updateEmails();
+        $this->setFilePermissions();
     }
 
     private function updateEmails(): void
@@ -85,5 +88,10 @@ class AfterUpgrade implements Script
 
             $this->entityManager->saveEntity($extension);
         }
+    }
+
+    private function setFilePermissions(): void
+    {
+        $this->permission->chmod('bin/instance', '0754');
     }
 }

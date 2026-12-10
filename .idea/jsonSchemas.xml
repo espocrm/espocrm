@@ -26,6 +26,12 @@
                     <option name="path" value="schema/autoload.json" />
                   </Item>
                   <Item>
+                    <option name="path" value="schema/instance.json" />
+                  </Item>
+                  <Item>
+                    <option name="path" value="schema/instance-lock.json" />
+                  </Item>
+                  <Item>
                     <option name="path" value="schema/module.json" />
                   </Item>
                   <Item>
@@ -65,6 +71,38 @@
                 <list>
                   <Item>
                     <option name="path" value="composer.json" />
+                  </Item>
+                </list>
+              </option>
+            </SchemaInfo>
+          </value>
+        </entry>
+        <entry key="instance">
+          <value>
+            <SchemaInfo>
+              <option name="name" value="instance" />
+              <option name="relativePathToSchema" value="schema/instance.json" />
+              <option name="schemaVersion" value="JSON Schema 7" />
+              <option name="patterns">
+                <list>
+                  <Item>
+                    <option name="path" value="data/instance.json" />
+                  </Item>
+                </list>
+              </option>
+            </SchemaInfo>
+          </value>
+        </entry>
+        <entry key="instance-lock">
+          <value>
+            <SchemaInfo>
+              <option name="name" value="instance-lock" />
+              <option name="relativePathToSchema" value="schema/instance-lock.json" />
+              <option name="schemaVersion" value="JSON Schema 7" />
+              <option name="patterns">
+                <list>
+                  <Item>
+                    <option name="path" value="data/instance-lock.json" />
                   </Item>
                 </list>
               </option>
@@ -749,6 +787,25 @@
                   <Item>
                     <option name="pattern" value="true" />
                     <option name="path" value="*/Resources/metadata/app/export.json" />
+                    <option name="mappingKind" value="Pattern" />
+                  </Item>
+                </list>
+              </option>
+            </SchemaInfo>
+          </value>
+        </entry>
+        <entry key="metadata/app/extensions">
+          <value>
+            <SchemaInfo>
+              <option name="generatedName" value="New Schema" />
+              <option name="name" value="metadata/app/extensions" />
+              <option name="relativePathToSchema" value="schema/metadata/app/extensions.json" />
+              <option name="schemaVersion" value="JSON Schema 7" />
+              <option name="patterns">
+                <list>
+                  <Item>
+                    <option name="pattern" value="true" />
+                    <option name="path" value="*/Resources/metadata/app/extensions.json" />
                     <option name="mappingKind" value="Pattern" />
                   </Item>
                 </list>

@@ -127,6 +127,8 @@ return [
         'apiExposeExceptions',
         'oAuthServerCryptKey',
         'oAuthServer',
+        'instanceRepositories',
+        'instanceMandatoryRepositoryList',
     ],
     'adminItems' => [
         'devMode',

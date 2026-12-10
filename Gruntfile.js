@@ -251,6 +251,7 @@ module.exports = grunt => {
                     'extension.php',
                     'websocket.php',
                     'command.php',
+                    'instance.php',
                     'index.php',
                     'LICENSE.txt',
                     '.htaccess',

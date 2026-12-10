@@ -1,0 +1,14 @@
+{
+    "advanced-pack": {
+        "conflict": "<3.13"
+    },
+    "sales-pack": {
+        "conflict": "<2.0"
+    },
+    "real-estate": {
+        "conflict": "<1.8.5"
+    },
+    "voip-integration": {
+        "conflict": "<2.8.0"
+    }
+}

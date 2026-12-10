@@ -31,6 +31,7 @@ namespace Espo\Core\Upgrades\Actions;
 
 use Espo\Core\Exceptions\Error;
 use Espo\Core\Upgrades\Util\CanonicalNameUtil;
+use Espo\Core\Upgrades\Util\ConflictUtil;
 use Espo\Entities\Extension;
 use Espo\ORM\EntityManager;
 use RuntimeException;
@@ -39,8 +40,10 @@ class Helper
 {
     private ?Base $actionObject = null;
 
-    public function __construct(private EntityManager $entityManager)
-    {}
+    public function __construct(
+        private EntityManager $entityManager,
+        private ConflictUtil $conflictUtil,
+    ) {}
 
     public function setActionObject(Base $actionObject): void
     {
@@ -96,5 +99,38 @@ class Helper
         }
 
         return true;
+    }
+
+    /**
+     * Check whether the package version is known to be incompatible with the current EspoCRM version.
+     *
+     * @throws Error
+     */
+    public function checkConflict(): bool
+    {
+        if (!$this->actionObject) {
+            throw new RuntimeException("No action passed.");
+        }
+
+        $manifest = $this->actionObject->getManifest();
+
+        $name = $manifest['name'] ?? null;
+        $version = $manifest['version'] ?? null;
+
+        if (!is_string($name) || !is_string($version)) {
+            return true;
+        }
+
+        $canonicalName = CanonicalNameUtil::toCanonicalName($name);
+
+        if (!$this->conflictUtil->conflicts($canonicalName, $version)) {
+            return true;
+        }
+
+        $message = "Extension '$name' $version is incompatible with the current EspoCRM version.";
+
+        $this->actionObject->throwErrorAndRemovePackage($message);
+
+        return false;
     }
 }

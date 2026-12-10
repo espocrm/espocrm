@@ -1,0 +1,110 @@
+{
+    "$schema": "https://json-schema.org/draft/2020-12/schema",
+    "$id": "https://www.espocrm.com/schema/instance.json",
+    "title": "instance",
+    "description": "Instance manager requirements and repositories. The file data/instance.json.",
+    "type": "object",
+    "properties": {
+        "repositories": {
+            "type": "array",
+            "description": "Repositories from which extension releases are obtained.",
+            "items": {
+                "$ref": "#/definitions/repository"
+            }
+        },
+        "requirements": {
+            "type": "object",
+            "description": "Required extensions. An extension name => a version constraint.",
+            "propertyNames": {
+                "$ref": "#/definitions/packageName"
+            },
+            "additionalProperties": {
+                "$ref": "#/definitions/constraint"
+            }
+        }
+    },
+    "additionalProperties": false,
+    "definitions": {
+        "packageName": {
+            "type": "string",
+            "description": "A canonical extension name: lowercase letters, digits and hyphens, starting with a letter.",
+            "pattern": "^[a-z][a-z0-9]*(-[a-z0-9]+)*$"
+        },
+        "constraint": {
+            "type": "string",
+            "description": "A version constraint in the Composer syntax. Examples: `^1.2`, `~1.2.3`, `>=1.0 <2.0`, `1.2.*`.",
+            "minLength": 1
+        },
+        "repository": {
+            "type": "object",
+            "description": "A repository.",
+            "properties": {
+                "name": {
+                    "type": "string",
+                    "description": "A unique repository name. Used to refer to the repository in commands and in the lock file.",
+                    "pattern": "^[a-zA-Z][a-zA-Z0-9_-]*$"
+                },
+                "type": {
+                    "type": "string",
+                    "description": "A repository type.",
+                    "enum": [
+                        "espo",
+                        "drop-in-directory",
+                        "github"
+                    ]
+                },
+                "url": {
+                    "type": "string",
+                    "description": "A repository URL. For `espo`, a repository base URL or a discovery document URL. For `drop-in-directory`, a directory path. For `github`, `https://github.com/{owner}/{repo}`.",
+                    "minLength": 1
+                },
+                "owns": {
+                    "type": "array",
+                    "description": "Extensions that are obtained only from this repository. Other repositories are not checked for them.",
+                    "items": {
+                        "$ref": "#/definitions/packageName"
+                    },
+                    "uniqueItems": true
+                },
+                "params": {
+                    "type": "object",
+                    "description": "Additional type-specific parameters."
+                }
+            },
+            "required": [
+                "name",
+                "type",
+                "url"
+            ],
+            "additionalProperties": false,
+            "allOf": [
+                {
+                    "if": {
+                        "properties": {
+                            "type": {
+                                "const": "github"
+                            }
+                        },
+                        "required": [
+                            "type"
+                        ]
+                    },
+                    "then": {
+                        "properties": {
+                            "url": {
+                                "pattern": "^https://github\\.com/[A-Za-z0-9_.-]+/(?!.*\\.git/?$)[A-Za-z0-9_.-]+/?$"
+                            },
+                            "owns": {
+                                "minItems": 1,
+                                "maxItems": 1
+                            }
+                        },
+                        "required": [
+                            "owns"
+                        ]
+                    }
+                }
+            ]
+        }
+    }
+}

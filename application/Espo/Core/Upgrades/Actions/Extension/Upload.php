@@ -43,4 +43,12 @@ class Upload extends \Espo\Core\Upgrades\Actions\Base\Upload
     {
         return $this->getHelper()->checkDependencies($dependencyList);
     }
+
+    /**
+     * @throws Error
+     */
+    protected function checkConflict(): bool
+    {
+        return $this->getHelper()->checkConflict();
+    }
 }
