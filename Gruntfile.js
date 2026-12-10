@@ -516,7 +516,38 @@ module.exports = grunt => {
         cp.execSync("npm ci", {stdio: ['ignore', 'ignore', 'pipe']});
     });
 
-    grunt.loadNpmTasks('grunt-contrib-clean');
+    grunt.registerMultiTask('clean', 'Clean files and folders.', function () { // Don't change to arrow-function.
+        const files = this.filesSrc;
+
+        for (const filepath of files) {
+            if (!grunt.file.exists(filepath)) {
+                continue;
+            }
+
+            if (grunt.file.isPathCwd(filepath)) {
+                grunt.fail.warn('Cannot delete the current working directory.');
+
+                continue;
+            }
+
+            if (!grunt.file.isPathInCwd(filepath)) {
+                grunt.fail.warn(`Cannot delete files outside the current working directory: ${filepath}.`);
+
+                continue;
+            }
+
+            grunt.verbose.writeln(`Cleaning ${filepath}...`);
+
+            try {
+                fs.rmSync(filepath, {recursive: true, force: true});
+            } catch (e) {
+                grunt.fail.warn(`Unable to delete "${filepath}" (${e.message}).`);
+            }
+        }
+
+        grunt.log.ok(`${files.length} ${grunt.util.pluralize(files.length, 'path/paths')} cleaned.`);
+    });
+
     grunt.loadNpmTasks('grunt-mkdir');
     grunt.loadNpmTasks('grunt-contrib-less');
     grunt.loadNpmTasks('grunt-contrib-cssmin');
