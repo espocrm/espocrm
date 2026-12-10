@@ -27,22 +27,44 @@
  * these Appropriate Legal Notices must retain the display of the "EspoCRM" word.
  ************************************************************************/
 
-$cronMessage = $installer->getCronMessage();
+/**
+ * @noinspection PhpUnused
+ */
+class CreateUser implements Action
+{
+    public function __construct(
+        private Installer $installer,
+    ) {}
 
-$data['cronTitle'] = $cronMessage['message'];
-$data['cronHelp'] = $cronMessage['command'];
+    public function run(): void
+    {
+        ob_start();
 
-$cronInstructionsLink =
-    '<a target="_blank" href="https://www.espocrm.com/documentation/administration/server-configuration/' .
-    '#user-content-setup-a-crontab">' . ($sanitizedLangs['labels']['Setup instructions'] ?? '') . '</a>';
+        $result = [
+            'errorMsg' => '',
+        ];
 
-$data['cronInstructions'] = str_replace(
-    '{SETUP_INSTRUCTIONS}',
-    $cronInstructionsLink,
-    $sanitizedLangs['labels']['Crontab setup instructions'] ?? ''
-);
+        if (
+            !empty($_SESSION['install']['user-name']) &&
+            !empty($_SESSION['install']['user-pass'])
+        ) {
+            $userId = $this->installer->createUser(
+                $_SESSION['install']['user-name'],
+                $_SESSION['install']['user-pass'],
+            );
 
-$installer->setSuccess();
+            if (!empty($userId)) {
+                $result['success'] = true;
+            } else {
+                $result['success'] = false;
+                $result['errorMsg'] = 'Cannot create user';
+            }
+        } else {
+            $result['success'] = false;
+            $result['errorMsg'] = 'Cannot create user';
+        }
 
-// clean session
-session_unset();
+        ob_clean();
+        echo json_encode($result);
+    }
+}

@@ -58,19 +58,24 @@ use Espo\Entities\User;
 use Espo\ORM\Query\SelectBuilder;
 use Espo\Tools\Installer\DatabaseConfigDataProvider;
 
+require_once('install/core/InstallerConfig.php');
+require_once('install/core/SystemHelper.php');
+
 class Installer
 {
     private SystemHelper $systemHelper;
     private DatabaseHelper $databaseHelper;
     private InstallerConfig $installerConfig;
     private DatabaseParamsFactory $databaseParamsFactory;
-    private ?Application $app = null;
+    private Application $app;
     private ?Language $language = null;
-    private ?PasswordHash $passwordHash;
+    private PasswordHash $passwordHash;
     private bool $isAuth = false;
+    /** @var ?array<string, array<string, mixed>> */
     private ?array $defaultSettings = null;
 
-    private $permittedSettingList = [
+    /** @var string[] */
+    private array $permittedSettingList = [
         'dateFormat',
         'timeFormat',
         'timeZone',
@@ -90,12 +95,8 @@ class Installer
     ) {
         $this->initialize();
 
-        require_once('install/core/InstallerConfig.php');
 
         $this->installerConfig = new InstallerConfig();
-
-        require_once('install/core/SystemHelper.php');
-
         $this->systemHelper = new SystemHelper();
 
         $this->databaseHelper = $this->getInjectableFactory()->create(DatabaseHelper::class);
@@ -115,11 +116,12 @@ class Installer
             $config->update();
         }
 
-        $defaultData = include('application/Espo/Resources/defaults/config.php');
+        /** @var array<string, mixed> $defaultConfigData */
+        $defaultConfigData = include('application/Espo/Resources/defaults/config.php');
 
         $configData = [];
 
-        foreach (array_keys($defaultData) as $key) {
+        foreach (array_keys($defaultConfigData) as $key) {
             if (!$config->has($key)) {
                 continue;
             }
@@ -128,11 +130,11 @@ class Installer
         }
 
         $configWriterFileManager = new ConfigWriterFileManager(
-            null,
-            $config->get('defaultPermissions') ?? null
+            config: null,
+            defaultPermissions: $config->get('defaultPermissions') ?? null,
         );
 
-        $injectableFactory = (new Application($this->applicationParams))
+        $injectableFactory = new Application($this->applicationParams)
             ->getContainer()
             ->getByClass(InjectableFactory::class);
 
@@ -145,10 +147,10 @@ class Installer
         );
 
         // Save default data if it does not exist.
-        if (!Util::arrayKeysExists(array_keys($defaultData), $configData)) {
-            $defaultData = array_replace_recursive($defaultData, $configData);
+        if (!Util::arrayKeysExists(array_keys($defaultConfigData), $configData)) {
+            $defaultConfigData = array_replace_recursive($defaultConfigData, $configData);
 
-            $configWriter->setMultiple($defaultData);
+            $configWriter->setMultiple($defaultConfigData);
             $configWriter->save();
         }
 
@@ -263,6 +265,9 @@ class Installer
         return $this->language;
     }
 
+    /**
+     * @return string[]
+     */
     public function getThemeList(): array
     {
         return [
@@ -276,27 +281,39 @@ class Installer
         ];
     }
 
-    public function getLanguageList($isTranslated = true): array
+    /**
+     * @return array<int|string, string> Codes or, if translated, code-label pairs.
+     */
+    public function getLanguageList(bool $isTranslated = true): array
     {
-        $languageList = $this->getMetadata()->get(['app', 'language', 'list']);
+        /** @var string[] $languageList */
+        $languageList = $this->getMetadata()->get(['app', 'language', 'list']) ?? [];
 
-        if ($isTranslated) {
-            return $this->getLanguage()->translate('language', 'options', 'Global', $languageList);
+        if (!$isTranslated) {
+            return $languageList;
         }
 
-        return $languageList;
+        $translated = $this->getLanguage()->translate('language', 'options', 'Global', $languageList);
+
+        if (!is_array($translated)) {
+            return array_combine($languageList, $languageList);
+        }
+
+        return $translated;
     }
 
+    /**
+     * @return string[]
+     */
     private function getCurrencyList(): array
     {
         return $this->getMetadata()->get('app.currency.list');
     }
 
-    public function getInstallerConfigData()
-    {
-        return $this->getInstallerConfig()->getAllData();
-    }
-
+    /**
+     * @param ?array<string, mixed> $additionalData
+     * @return array<string, array<string, mixed>>
+     */
     public function getSystemRequirementList(
         string $type,
         bool $requiredOnly = false,
@@ -321,7 +338,7 @@ class Installer
     }
 
     /**
-     * @throws DBALException
+     * @param array<string, mixed> $rawParams
      * @throws Exception
      */
     public function checkDatabaseConnection(array $rawParams, bool $createDatabase = false): void
@@ -342,7 +359,7 @@ class Installer
             }
 
             /** @noinspection RegExpRedundantEscape */
-            if ($dbname !== preg_replace('/[^A-Za-z0-9_\-@$#\(\)]+/', '', $dbname)) {
+            if ($dbname === null || $dbname !== preg_replace('/[^A-Za-z0-9_\-@$#\(\)]+/', '', $dbname)) {
                 throw new Exception("Bad database name.");
             }
 
@@ -353,15 +370,18 @@ class Installer
             $connectionFactoryFactory = $this->getInjectableFactory()->create(ConnectionFactoryFactory::class);
 
             $connection = $connectionFactoryFactory
-                ->create($params->getPlatform(), $pdo)
+                ->create($params->getPlatform() ?? Platform::MYSQL, $pdo)
                 ->create($params);
 
-            $schemaManager = $connection->createSchemaManager();
-            $platform = $connection->getDatabasePlatform();
+            try {
+                $schemaManager = $connection->createSchemaManager();
+                $platform = $connection->getDatabasePlatform();
+                $schemaManager->createDatabase($platform->quoteIdentifier($dbname));
+            } catch (DBALException $e) {
+                throw new Exception($e->getMessage(), previous: $e);
+            }
 
-            $schemaManager->createDatabase($platform->quoteIdentifier($dbname));
-
-             $this->checkDatabaseConnection($rawParams);
+            $this->checkDatabaseConnection($rawParams);
         }
     }
 
@@ -421,7 +441,10 @@ class Installer
         return $this->saveConfig(array_merge($data, $initData));
     }
 
-    public function saveConfig($data)
+    /**
+     * @param array<string, mixed> $data
+     */
+    public function saveConfig(array $data): bool
     {
         $configWriter = $this->createConfigWriter();
         $configWriter->setMultiple($data);
@@ -452,7 +475,10 @@ class Installer
         $this->app->getContainer()->getByClass(DataManager::class)->rebuild();
     }
 
-    public function savePreferences(array $rawPreferences)
+    /**
+     * @param array<string, mixed> $rawPreferences
+     */
+    public function savePreferences(array $rawPreferences): bool
     {
         $preferences = $this->normalizeSettingParams($rawPreferences);
 
@@ -483,6 +509,9 @@ class Installer
         $this->getInjectableFactory()->create(ScheduledJobUtil\Populator::class)->populate();
     }
 
+    /**
+     * @param array<string, mixed> $data
+     */
     private function createRecord(string $entityType, array $data): void
     {
         $id = $data['id'] ?? null;
@@ -534,7 +563,7 @@ class Installer
             }
         }
 
-        $entity->set($data);
+        $entity->setMultiple($data);
 
         $this->getEntityManager()->saveEntity($entity);
     }
@@ -587,7 +616,10 @@ class Installer
         return $this->getFileManager()->getPermissionUtils()->setMapPermission();
     }
 
-    public function getLastPermissionError()
+    /**
+     * @return ?array<string, array<string, string>>
+     */
+    public function getLastPermissionError(): ?array
     {
         return $this->getFileManager()->getPermissionUtils()->getLastErrorRules();
     }
@@ -648,7 +680,11 @@ class Installer
         return $this->defaultSettings;
     }
 
-    private function normalizeSettingParams(array $params)
+    /**
+     * @param array<string, mixed> $params
+     * @return array<string, mixed>
+     */
+    private function normalizeSettingParams(array $params): array
     {
         $defaultSettings = $this->getDefaultSettings();
 
@@ -702,7 +738,11 @@ class Installer
         return $normalizedParams;
     }
 
-    private function translateSetting($name, array $settingDefs)
+    /**
+     * @param array<string, mixed> $settingDefs
+     * @return array<string, mixed>
+     */
+    private function translateSetting(string $name, array $settingDefs): array
     {
         if (!isset($settingDefs['options'])) {
             return $settingDefs;
@@ -736,6 +776,9 @@ class Installer
         return $settingDefs;
     }
 
+    /**
+     * @return array{message: string, command: string}
+     */
     public function getCronMessage(): array
     {
         return $this->getInjectableFactory()

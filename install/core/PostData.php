@@ -29,21 +29,20 @@
 
 class PostData
 {
-    protected $data = [];
+    /**
+     * @var array<string, mixed>
+     */
+    private array $data = [];
 
     public function __construct()
     {
-        $this->init();
+        $this->data = $_POST;
     }
 
-    protected function init()
-    {
-        if (isset($_POST) && is_array($_POST)) {
-            $this->data = $_POST;
-        }
-    }
-
-    public function set($name, $value = null)
+    /**
+     * @param string|array<string, mixed> $name
+     */
+    public function set(string|array $name, mixed $value = null): void
     {
         if (!is_array($name)) {
             $name = [
@@ -56,16 +55,10 @@ class PostData
         }
     }
 
-    public function get($name, $default = null)
-    {
-        if (array_key_exists($name, $this->data)) {
-            return $this->data[$name];
-        }
-
-        return $default;
-    }
-
-    public function getAll()
+    /**
+     * @return array<string, mixed>
+     */
+    public function getAll(): array
     {
         return $this->data;
     }

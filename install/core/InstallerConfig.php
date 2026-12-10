@@ -27,33 +27,30 @@
  * these Appropriate Legal Notices must retain the display of the "EspoCRM" word.
  ************************************************************************/
 
+use Espo\Core\Utils\File\Manager as FileManager;
+
 class InstallerConfig
 {
-    private $data;
+    /** @var ?array<string, mixed> */
+    private ?array $data = null;
 
-    private $fileManager;
+    private FileManager $fileManager;
 
-    protected $configPath = 'install/config.php'; //full path: install/config.php
+    private string $configPath = 'install/config.php';
 
     public function __construct()
     {
-        $this->fileManager = new \Espo\Core\Utils\File\Manager();
+        $this->fileManager = new FileManager();
     }
 
-    protected function getFileManager()
-    {
-        return $this->fileManager;
-    }
-
-    protected function getContainer()
-    {
-        return $this->container;
-    }
-
-    protected function loadData()
+    /**
+     * @return array<string, mixed>
+     */
+    private function loadData(): array
     {
         if (file_exists($this->configPath)) {
             $data = include($this->configPath);
+
             if (is_array($data)) {
                 return $data;
             }
@@ -62,16 +59,7 @@ class InstallerConfig
         return [];
     }
 
-    public function getAllData()
-    {
-        if (!$this->data) {
-            $this->data = $this->loadData();
-        }
-
-        return $this->data;
-    }
-
-    public function get($name, $default = [])
+    public function get(string $name, mixed $default = []): mixed
     {
         if (!$this->data) {
             $this->data = $this->loadData();
@@ -84,10 +72,13 @@ class InstallerConfig
         return $default;
     }
 
-    public function set($name, $value = null)
+    /**
+     * @param string|array<string, mixed> $name
+     */
+    public function set(string|array $name, mixed $value = null): void
     {
         if (!is_array($name)) {
-            $name = array($name => $value);
+            $name = [$name => $value];
         }
 
         foreach ($name as $key => $value) {
@@ -95,7 +86,7 @@ class InstallerConfig
         }
     }
 
-    public function save()
+    public function save(): bool
     {
         $data = $this->loadData();
 
@@ -106,12 +97,12 @@ class InstallerConfig
         }
 
         try {
-            $result = $this->getFileManager()->putPhpContents($this->configPath, $data);
-        } catch (\Exception $e) {
+            $result = $this->fileManager->putPhpContents($this->configPath, $data);
+        } catch (Exception $e) {
             $GLOBALS['log']->warning($e->getMessage());
+
             $result = false;
         }
-
 
         if ($result) {
             $this->data = null;

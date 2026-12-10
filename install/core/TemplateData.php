@@ -27,50 +27,21 @@
  * these Appropriate Legal Notices must retain the display of the "EspoCRM" word.
  ************************************************************************/
 
-ob_start();
+class TemplateData
+{
+    /** @var array<string, mixed> */
+    private array $data = [];
 
-$result = ['success' => true, 'errorMsg' => ''];
-
-if (!$installer->checkPermission()) {
-    $result['success'] = false;
-    $error = $installer->getLastPermissionError();
-
-    $urls = array_keys($error);
-
-    $group = [];
-
-    foreach ($error as $folder => $permission) {
-        $group[implode('-', $permission)][] = $folder;
+    public function set(string $name, mixed $value): void
+    {
+        $this->data[$name] = $value;
     }
 
-    ksort($group);
-
-    $instruction = '';
-    $instructionSU = '';
-    $changeOwner = true;
-
-    foreach($group as $permission => $folders) {
-        if ($permission == '0644-0755') {
-            $folders = '';
-        }
-
-        $instruction .= $systemHelper
-            ->getPermissionCommands([$folders, ''], explode('-', $permission), false, null, $changeOwner) . "<br>";
-
-        $instructionSU .= $systemHelper
-            ->getPermissionCommands([$folders, ''], explode('-', $permission), true, null, $changeOwner) . "<br>";
-
-        if ($changeOwner) {
-            $changeOwner = false;
-        }
+    /**
+     * @return array<string, mixed>
+     */
+    public function getAll(): array
+    {
+        return $this->data;
     }
-
-    $result['errorMsg'] = $langs['messages']['Permission denied to'] . ':'.implode('<br>', $urls).'';
-
-    $result['errorFixInstruction'] =
-        str_replace( '"{C}"' , $instruction, $langs['messages']['permissionInstruction']) .
-        "<br>" . str_replace( '{CSU}' , $instructionSU, $langs['messages']['operationNotPermitted']);
 }
-
-ob_clean();
-echo json_encode($result);

@@ -27,14 +27,19 @@
  * these Appropriate Legal Notices must retain the display of the "EspoCRM" word.
  ************************************************************************/
 
-class Language{
-    private $defaultLanguage = 'en_US';
+require_once 'install/core/SystemHelper.php';
 
-    private $systemHelper;
+class Language
+{
+    private string $defaultLanguage = 'en_US';
 
-    private $data = array();
+    private SystemHelper $systemHelper;
 
-    protected $defaultLabels = [
+    /** @var array<string, array<string, mixed>> */
+    private $data = [];
+
+    /** @var array<string, mixed>  */
+    private $defaultLabels = [
         'nginx' => 'linux',
         'apache' => 'linux',
         'microsoft-iis' => 'windows',
@@ -42,16 +47,13 @@ class Language{
 
     public function __construct()
     {
-        require_once 'SystemHelper.php';
         $this->systemHelper = new SystemHelper();
     }
 
-    protected function getSystemHelper()
-    {
-        return $this->systemHelper;
-    }
-
-    public function get($language)
+    /**
+     * @return array<string, mixed>
+     */
+    public function get(string $language): array
     {
         if (isset($this->data[$language])) {
             return $this->data[$language];
@@ -80,12 +82,12 @@ class Language{
     }
 
     /**
-     * Merge current language with default one
+     * Merge current language with default one.
      *
-     * @param  array $data
-     * @return array
+     * @param array<string, mixed> $data
+     * @return array<string, mixed>
      */
-    protected function mergeWithDefaults($data)
+    private function mergeWithDefaults(array $data): array
     {
         $defaultLangFile = 'install/core/i18n/'.$this->defaultLanguage.'/install.json';
         $defaultData = $this->getLangData($defaultLangFile);
@@ -98,32 +100,41 @@ class Language{
             }
         }
 
-        $data = array_merge($defaultData, $data);
-
-        return $data;
+        return array_merge($defaultData, $data);
     }
 
-    protected function getLangData($filePath)
+    /**
+     * @return array<string, mixed>
+     */
+    private function getLangData(string $filePath): array
     {
-        $data = file_get_contents($filePath);
-        $data = json_decode($data, true);
+        $contents = file_get_contents($filePath);
+
+        if ($contents === false) {
+            throw new RuntimeException("Could not read '$filePath'.");
+        }
+
+        $data = json_decode($contents, true);
+
+        if (!is_array($data)) {
+            throw new RuntimeException("Bad JSON in '$filePath'.");
+        }
 
         return $data;
     }
 
     /**
-     * After retrieve actions
+     * After retrieve actions.
      *
-     * @param  array $i18n
-     * @return array $i18n
+     * @param array<string, mixed> $i18n
      */
-    protected function afterRetrieve(array &$i18n)
+    private function afterRetrieve(array &$i18n): void
     {
-        /** Get rewrite rules */
-        $serverType = $this->getSystemHelper()->getServerType();
-        $serverOs = $this->getSystemHelper()->getOs();
+        /** Get rewrite rules. */
+        $serverType = $this->systemHelper->getServerType();
+        $serverOs = $this->systemHelper->getOs();
 
-        $rewriteRules = $this->getSystemHelper()->getRewriteRules();
+        $rewriteRules = $this->systemHelper->getRewriteRules();
 
         $label = $i18n['options']['modRewriteInstruction'][$serverType][$serverOs] ?? null;
 
@@ -134,7 +145,8 @@ class Language{
                 $defaultLangFile = 'install/core/i18n/' . $this->defaultLanguage . '/install.json';
                 $defaultData = $this->getLangData($defaultLangFile);
 
-                $i18n['options']['modRewriteInstruction'][$serverType][$defaultLabel] = $defaultData['options']['modRewriteInstruction'][$serverType][$defaultLabel];
+                $i18n['options']['modRewriteInstruction'][$serverType][$defaultLabel] =
+                    $defaultData['options']['modRewriteInstruction'][$serverType][$defaultLabel];
             }
 
             $label = $i18n['options']['modRewriteInstruction'][$serverType][$defaultLabel];
@@ -144,12 +156,11 @@ class Language{
             return;
         }
 
-        preg_match_all('/\{(.*?)\}/', $label, $match);
-        if (isset($match[1])) {
-            foreach ($match[1] as $varName) {
-                if (isset($rewriteRules[$varName])) {
-                    $label = str_replace('{'.$varName.'}', $rewriteRules[$varName], $label);
-                }
+        preg_match_all('/\{(.*?)}/', $label, $match);
+
+        foreach ($match[1] as $varName) {
+            if (isset($rewriteRules[$varName])) {
+                $label = str_replace('{'.$varName.'}', $rewriteRules[$varName], $label);
             }
         }
 

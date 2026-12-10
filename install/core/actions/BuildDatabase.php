@@ -27,50 +27,35 @@
  * these Appropriate Legal Notices must retain the display of the "EspoCRM" word.
  ************************************************************************/
 
-ob_start();
+use Espo\Core\Exceptions\Error as ExceptionError;
 
-$result = [
-    'success' => true,
-    'errorMsg' => '',
-];
+/**
+ * @noinspection PhpUnused
+ */
+class BuildDatabase implements Action
+{
+    public function __construct(
+        private Installer $installer,
+    ) {}
 
-// save settings
-$database = [
-    'dbname' => $_SESSION['install']['db-name'],
-    'user' => $_SESSION['install']['db-user-name'],
-    'password' => $_SESSION['install']['db-user-password'],
-    'platform' => $_SESSION['install']['db-platform'] ?? 'Mysql',
-];
+    public function run(): void
+    {
+        ob_start();
 
-$host = $_SESSION['install']['host-name'];
+        $result = [
+            'success' => true,
+            'errorMsg' => '',
+        ];
 
-if (!str_contains($host, ':')) {
-    $host .= ":";
+        try {
+            $this->installer->rebuild();
+        } catch (ExceptionError $e) {
+            echo "Error while rebuilding database. ". $e->getMessage();
+
+            die;
+        }
+
+        ob_clean();
+        echo json_encode($result);
+    }
 }
-
-[$database['host'], $database['port']] = explode(':', $host);
-
-$saveData = [
-    'database' => $database,
-    'language' => !empty($_SESSION['install']['user-lang']) ? $_SESSION['install']['user-lang'] : 'en_US',
-    'siteUrl' => !empty($_SESSION['install']['site-url']) ? $_SESSION['install']['site-url'] : null,
-];
-
-if (!empty($_SESSION['install']['theme'])) {
-    $saveData['theme'] = $_SESSION['install']['theme'];
-}
-
-if (!empty($_SESSION['install']['default-permissions-user']) && !empty($_SESSION['install']['default-permissions-group'])) {
-    $saveData['defaultPermissions'] = [
-        'user' => $_SESSION['install']['default-permissions-user'],
-        'group' => $_SESSION['install']['default-permissions-group'],
-    ];
-}
-
-if (!$installer->saveData($saveData)) {
-    $result['success'] = false;
-    $result['errorMsg'] = $langs['messages']['Can not save settings'];
-}
-
-ob_clean();
-echo json_encode($result);

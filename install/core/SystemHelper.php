@@ -33,21 +33,18 @@ use Espo\Core\Utils\System;
 
 class SystemHelper extends System
 {
-    protected $config;
-    protected $mainConfig;
-    protected $apiPath;
-    protected $modRewriteUrl = '/';
-    protected $writableDir = 'data';
-    protected $combineOperator = '&&';
-    protected $writableMap;
+    /** @var array<string, mixed> */
+    private $config;
+    private string $apiPath;
+    private string $modRewriteUrl = '/';
+    private string $writableDir = 'data';
+    private string $combineOperator = '&&';
+    /** @var array<string, array<string, mixed>> */
+    private array $writableMap;
 
     public function __construct()
     {
         $this->config = include('config.php');
-
-        if (file_exists('data/config.php')) {
-            $this->mainConfig = include('data/config.php');
-        }
 
         $this->apiPath = $this->config['apiPath'];
 
@@ -55,7 +52,7 @@ class SystemHelper extends System
         $this->writableMap = $permission->getWritableMap();
     }
 
-    public function initWritable()
+    public function initWritable(): bool
     {
         if (is_writable($this->writableDir)) {
             return true;
@@ -64,13 +61,14 @@ class SystemHelper extends System
         return false;
     }
 
-    public function getWritableDir()
+    public function getWritableDir(): string
     {
         return $this->writableDir;
     }
 
-    public function getBaseUrl()
+    public function getBaseUrl(): string
     {
+        /** @noinspection HttpUrlsUsage */
         $pageUrl = 'http://';
 
         if (isset($_SERVER['REQUEST_SCHEME']) && $_SERVER['REQUEST_SCHEME'] == 'https') {
@@ -94,19 +92,23 @@ class SystemHelper extends System
         return str_ireplace('/install/index.php', '', $pageUrl);
     }
 
-    public function getApiPath()
+    public function getApiPath(): string
     {
         return $this->apiPath;
     }
 
-    public function getModRewriteUrl()
+    public function getModRewriteUrl(): string
     {
         return $this->apiPath . $this->modRewriteUrl;
     }
 
-    public function getChownCommand($path, $isSudo = false, $isCd = true)
+    /**
+     * @param string|string[] $path
+     */
+    public function getChownCommand($path, bool $isSudo = false, bool $isCd = true): ?string
     {
         $path = empty($path) ? '.' : $path;
+
         if (is_array($path)) {
             $path = implode(' ', $path);
         }
@@ -121,6 +123,7 @@ class SystemHelper extends System
         }
 
         $cd = '';
+
         if ($isCd) {
             $cd = $this->getCd(true);
         }
@@ -128,9 +131,20 @@ class SystemHelper extends System
         return $cd.$sudoStr.'chown -R '.$owner.':'.$group.' '.$path;
     }
 
-    public function getChmodCommand($path, $permissions = ['755'], $isRecursive = true, $isSudo = false, $isFile = null)
-    {
+    /**
+     * @param string|string[] $path
+     * @param string|string[] $permissions
+     */
+    public function getChmodCommand(
+        string|array $path,
+        string|array $permissions = ['755'],
+        bool $isRecursive = true,
+        bool $isSudo = false,
+        ?bool $isFile = null,
+    ): string {
+
         $path = empty($path) ? '.' : $path;
+
         if (is_array($path)) {
             $path = implode(' ', $path);
         }
@@ -143,23 +157,24 @@ class SystemHelper extends System
 
         if (!isset($isFile) && count($permissions) == 1) {
             if ($isRecursive) {
-                return $sudoStr . 'find '. $path .' -type d -exec ' . $sudoStr . 'chmod '. $permissions[0] .' {} +';
+                return $sudoStr . 'find '. $path .' -type d -exec ' . $sudoStr . 'chmod '. $permissions[0] . ' {} +';
             }
+
             return $sudoStr . 'chmod '. $permissions[0] .' '. $path;
         }
 
         $bufPerm = (count($permissions) == 1) ?  array_fill(0, 2, $permissions[0]) : $permissions;
 
-        $commands = array();
+        $commands = [];
 
         if ($isRecursive) {
-            $commands[] = $sudoStr. 'find '.$path.' -type f -exec ' .$sudoStr.'chmod '.$bufPerm[0].' {} +';
-            $commands[] = $sudoStr . 'find '.$path.' -type d -exec ' .$sudoStr. 'chmod '.$bufPerm[1].' {} +';
+            $commands[] = $sudoStr. 'find '.$path.' -type f -exec ' . $sudoStr .'chmod '. $bufPerm[0] .' {} +';
+            $commands[] = $sudoStr . 'find '.$path.' -type d -exec ' . $sudoStr . 'chmod '. $bufPerm[1] .' {} +';
         } else {
             if (file_exists($path) && is_file($path)) {
-                $commands[] = $sudoStr. 'chmod '. $bufPerm[0] .' '. $path;
+                $commands[] = $sudoStr . 'chmod '. $bufPerm[0] .' '. $path;
             } else {
-                $commands[] = $sudoStr. 'chmod '. $bufPerm[1] .' '. $path;
+                $commands[] = $sudoStr . 'chmod '. $bufPerm[1] .' '. $path;
             }
         }
 
@@ -167,52 +182,35 @@ class SystemHelper extends System
             return implode(' ' . $this->combineOperator . ' ', $commands);
         }
 
+        if (!$isRecursive) {
+            return $commands[0];
+        }
+
         return $isFile ? $commands[0] : $commands[1];
     }
 
-    private function getFullPath($path)
-    {
-        if (is_array($path)) {
-            $pathList = [];
-
-            foreach ($path as $pathItem) {
-                $pathList[] = $this->getFullPath($pathItem);
-            }
-
-            return $pathList;
-        }
-
-        if (!empty($path)) {
-            $path = DIRECTORY_SEPARATOR . $path;
-        }
-
-        return $this->getRootDir() . $path;
-    }
-
     /**
-     * Get permission commands
+     * Get permission commands.
      *
-     * @param string|array $path
-     * @param string|array $permissions
-     * @param boolean $isSudo
-     * @param bool $isFile
-     * @return string
+     * @param string|array{string|string[], string|string[]} $path A path or a chmod path and a chown path.
+     * @param string|string[] $permissions
      */
     public function getPermissionCommands(
         $path,
         $permissions = ['644', '755'],
-        $isSudo = false,
-        $isFile = null,
-        $changeOwner = true,
-        $isCd = true
-    ) {
+        bool $isSudo = false,
+        ?bool $isFile = null,
+        bool $changeOwner = true,
+        bool $isCd = true
+    ): string {
+
         if (is_string($path)) {
             $path = array_fill(0, 2, $path);
         }
 
         [$chmodPath, $chownPath] = $path;
 
-        $commands = array();
+        $commands = [];
 
         if ($isCd) {
             $commands[] = $this->getCd();
@@ -226,6 +224,7 @@ class SystemHelper extends System
         foreach ($chmodPath as $pathItem) {
             if (isset($this->writableMap[$pathItem]) && !$this->writableMap[$pathItem]['recursive']) {
                 $pathList[] = $pathItem;
+
                 continue;
             }
 
@@ -233,15 +232,31 @@ class SystemHelper extends System
         }
 
         if (!empty($pathList)) {
-            $commands[] = $this->getChmodCommand($pathList, $permissions, false, $isSudo, $isFile);
+            $commands[] = $this->getChmodCommand(
+                path: $pathList,
+                permissions: $permissions,
+                isRecursive: false,
+                isSudo: $isSudo,
+                isFile: $isFile,
+            );
         }
 
         if (!empty($recursivePathList)) {
-            $commands[] = $this->getChmodCommand($recursivePathList, $permissions, true, $isSudo, $isFile);
+            $commands[] = $this->getChmodCommand(
+                path: $recursivePathList,
+                permissions: $permissions,
+                isSudo: $isSudo,
+                isFile: $isFile,
+            );
         }
 
         if ($changeOwner) {
-            $chown = $this->getChownCommand($chownPath, $isSudo, false);
+            $chown = $this->getChownCommand(
+                path: $chownPath,
+                isSudo: $isSudo,
+                isCd: false,
+            );
+
             if (isset($chown)) {
                 $commands[] = $chown;
             }
@@ -250,7 +265,7 @@ class SystemHelper extends System
         return implode(' ' . $this->combineOperator . ' ', $commands).';';
     }
 
-    protected function getCd($isCombineOperator = false)
+    protected function getCd(bool $isCombineOperator = false): string
     {
         $cd = 'cd '.$this->getRootDir();
 
@@ -261,7 +276,10 @@ class SystemHelper extends System
         return $cd;
     }
 
-    public function getRewriteRules()
+    /**
+     * @return array<string, string>
+     */
+    public function getRewriteRules(): array
     {
         return $this->config['rewriteRules'];
     }

@@ -27,14 +27,14 @@
  * these Appropriate Legal Notices must retain the display of the "EspoCRM" word.
  ************************************************************************/
 
-if (substr(php_sapi_name(), 0, 3) != 'cli') {
+if (!str_starts_with(php_sapi_name(), 'cli')) {
     die('The file can be run only via CLI.');
 }
 
 $options = getopt("a:d:");
 
 if (empty($options['a'])) {
-    fwrite(\STDOUT, "Error: the option [-a] is required.\n");
+    fwrite(STDOUT, "Error: the option [-a] is required.\n");
 
     exit;
 }
@@ -42,10 +42,16 @@ if (empty($options['a'])) {
 $allPostData = [];
 
 if (!empty($options['d'])) {
+    if (!is_string($options['d'])) {
+        fwrite(STDOUT, "Error: Incorrect input data.\n");
+
+        exit;
+    }
+
     parse_str($options['d'], $allPostData);
 
-    if (empty($allPostData) || !is_array($allPostData)) {
-        fwrite(\STDOUT, "Error: Incorrect input data.\n");
+    if (empty($allPostData)) {
+        fwrite(STDOUT, "Error: Incorrect input data.\n");
 
         exit;
     }
@@ -59,24 +65,21 @@ set_include_path(dirname(__FILE__));
 
 require_once('../bootstrap.php');
 
+require_once 'install/core/EntryRunner.php';
+require_once 'install/core/PostData.php';
+require_once 'install/core/InstallerConfig.php';
+
 $_SERVER['SERVER_SOFTWARE'] = 'Cli';
-
-require_once('core/PostData.php');
-
-$postData = new PostData();
-$postData->set($allPostData);
-
-require_once('core/InstallerConfig.php');
 
 $installerConfig = new InstallerConfig();
 
 if ($installerConfig->get('isInstalled')) {
-    fwrite(\STDOUT, "Error: EspoCRM is already installed.\n");
+    fwrite(STDOUT, "Error: EspoCRM is already installed.\n");
 
     exit;
 }
 
-if (session_status() != \PHP_SESSION_ACTIVE) {
+if (session_status() != PHP_SESSION_ACTIVE) {
     if (!$installerConfig->get('cliSessionId')) {
         session_start();
 
@@ -89,32 +92,40 @@ if (session_status() != \PHP_SESSION_ACTIVE) {
 
 ob_start();
 
+$postData = new PostData();
+
+foreach ($allPostData as $key => $value) {
+    $postData->set((string) $key, $value);
+}
+
 try {
-    require('entry.php');
-} catch (\Throwable $e) {
-    fwrite(\STDOUT, "Error: ". $e->getMessage() .".\n");
+    new EntryRunner()->run($postData);
+} catch (Throwable $e) {
+    fwrite(STDOUT, "Error: ". $e->getMessage() .".\n");
 
     exit;
 }
 
-$result = ob_get_contents();
+$result = (string) ob_get_contents();
 ob_end_clean();
 
 if (preg_match('/"success":false/i', $result)) {
     $resultData = json_decode($result, true);
 
     if (empty($resultData)) {
-        fwrite(\STDOUT, "Error: Unexpected error occurred.\n");
+        fwrite(STDOUT, "Error: Unexpected error occurred.\n");
 
         exit;
     }
 
-    fwrite(
-        \STDOUT,
-        "Error: ". (!empty($resultData['errors']) ?
+    $message =
+        "Error: " .
+        (!empty($resultData['errors']) ?
             print_r($resultData['errors'], true) :
-            $resultData['errorMsg']) ."\n"
-    );
+            $resultData['errorMsg']
+        ) . "\n";
+
+    fwrite(STDOUT, $message);
 
     exit;
 }

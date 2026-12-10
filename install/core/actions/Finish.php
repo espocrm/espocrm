@@ -27,10 +27,43 @@
  * these Appropriate Legal Notices must retain the display of the "EspoCRM" word.
  ************************************************************************/
 
-ob_start();
-$result = array('success' => true, 'errorMsg' => '');
+/**
+ * @noinspection PhpUnused
+ */
+class Finish implements Action
+{
+    /**
+     * @param array<string, array<string, mixed>> $sanitizedLanguages
+     */
+    public function __construct(
+        private Installer $installer,
+        private TemplateData $templateData,
+        private array $sanitizedLanguages,
+    ) {}
 
-$installer->rebuild();
+    public function run(): void
+    {
+        $cronMessage = $this->installer->getCronMessage();
 
-ob_clean();
-echo json_encode($result);
+        $this->templateData->set('cronTitle', $cronMessage['message']);
+        $this->templateData->set('cronHelp', $cronMessage['command']);
+
+        $labels = $this->sanitizedLanguages['labels'] ?? [];
+
+        $cronInstructionsLink =
+            '<a target="_blank" href="https://www.espocrm.com/documentation/administration/server-configuration/' .
+            '#user-content-setup-a-crontab">' . ($labels['Setup instructions'] ?? '') . '</a>';
+
+        $this->templateData->set('cronInstructions',
+            str_replace(
+                '{SETUP_INSTRUCTIONS}',
+                $cronInstructionsLink,
+                $labels['Crontab setup instructions'] ?? ''
+            )
+        );
+
+        $this->installer->setSuccess();
+
+        session_unset();
+    }
+}

@@ -32,7 +32,7 @@ use DevTheorem\Handlebars\Options;
 
 class Utils
 {
-    static public $templatePath = 'install/core/tpl';
+    static public string $templatePath = 'install/core/tpl';
 
     static public function checkActionExists(string $actionName): bool
     {

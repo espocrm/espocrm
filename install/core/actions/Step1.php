@@ -27,20 +27,38 @@
  * these Appropriate Legal Notices must retain the display of the "EspoCRM" word.
  ************************************************************************/
 
-$fields = array(
-    'user-name' => array(
-        'default' => (isset($langs['labels']['admin']))? $langs['labels']['admin'] : 'admin',
-    ),
-    'user-pass' => array(),
-    'user-confirm-pass' => array(),
-);
+/**
+ * @noinspection PhpUnused
+ */
+class Step1 implements Action
+{
+    public function __construct(
+        private TemplateData $templateData,
+    ) {}
 
-foreach ($fields as $fieldName => $field) {
-    if (isset($_SESSION['install'][$fieldName])) {
-        $fields[$fieldName]['value'] = $_SESSION['install'][$fieldName];
-    } else {
-        $fields[$fieldName]['value'] = (isset($fields[$fieldName]['default']))? $fields[$fieldName]['default'] : '';
+    public function run(): void
+    {
+        $fields = [
+            'license-agree' => [
+                'default' => '0',
+            ],
+        ];
+
+        foreach ($fields as $fieldName => $field) {
+            if (isset($_SESSION['install'][$fieldName])) {
+                $fields[$fieldName]['value'] = $_SESSION['install'][$fieldName];
+            } else {
+                $fields[$fieldName]['value'] = $field['default'];
+            }
+        }
+
+        $this->templateData->set('fields', $fields);
+        $this->templateData->set('isLicenseAgreed', !empty($fields['license-agree']['value']));
+
+        if (file_exists("LICENSE.txt")) {
+            $license = file_get_contents('LICENSE.txt');
+
+            $this->templateData->set('license', $license);
+        }
     }
 }
-
-$data['fields'] = $fields;

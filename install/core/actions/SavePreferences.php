@@ -27,54 +27,55 @@
  * these Appropriate Legal Notices must retain the display of the "EspoCRM" word.
  ************************************************************************/
 
-$clearedCookieList = [
-    'auth-token-secret',
-    'auth-username',
-    'auth-token',
-];
+/**
+ * @noinspection PhpUnused
+ */
+class SavePreferences implements Action
+{
+    public function __construct(
+        private Installer $installer,
+    ) {}
 
-foreach ($clearedCookieList as $cookieName) {
-    if (!isset($_COOKIE[$cookieName])) {
-        continue;
+    public function run(): void
+    {
+        ob_start();
+
+        $result = ['errorMsg' => ''];
+
+        if (!empty($_SESSION['install'])) {
+            $paramList = [
+                'dateFormat',
+                'timeFormat',
+                'timeZone',
+                'weekStart',
+                'defaultCurrency',
+                'thousandSeparator',
+                'decimalMark',
+                'language',
+            ];
+
+            $preferences = [];
+
+            foreach ($paramList as $paramName) {
+                if (array_key_exists($paramName, $_SESSION['install'])) {
+                    $preferences[$paramName] = $_SESSION['install'][$paramName];
+                }
+            }
+
+            $res = $this->installer->savePreferences($preferences);
+
+            if (!empty($res)) {
+                $result['success'] = true;
+            } else {
+                $result['success'] = false;
+                $result['errorMsg'] = 'Cannot save preferences';
+            }
+        } else {
+            $result['success'] = false;
+            $result['errorMsg'] = 'Cannot save preferences';
+        }
+
+        ob_clean();
+        echo json_encode($result);
     }
-
-    setcookie($cookieName, null, -1, '/');
 }
-
-$config = $installer->getConfig();
-
-$fields = [
-    'db-platform' => [
-        'default' => $config->get('database.platform', 'Mysql'),
-    ],
-    'db-driver' => [
-        'default' => $config->get('database.driver', ''),
-    ],
-    'db-name' => [
-        'default' => $config->get('database.dbname', ''),
-    ],
-    'host-name' => [
-        'default' => $config->get('database.host', '') .
-            ($config->get('database.port') ? ':' . $config->get('database.port') : ''),
-    ],
-    'db-user-name' => [
-        'default' => $config->get('database.user', ''),
-    ],
-    'db-user-password' => [],
-];
-
-foreach ($fields as $fieldName => $field) {
-    if (isset($_SESSION['install'][$fieldName])) {
-        $fields[$fieldName]['value'] = $_SESSION['install'][$fieldName];
-    } else {
-        $fields[$fieldName]['value'] = $field['default'] ?? '';
-    }
-}
-
-$platforms = [
-    'Mysql' => 'MySQL / MariaDB',
-    'Postgresql' => 'PostgreSQL',
-];
-
-$data['platformOptions'] = Utils::prepareSelectOptions($platforms, $fields['db-platform']['value']);
-$data['fields'] = $fields;
