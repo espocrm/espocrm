@@ -4,6 +4,7 @@ parameters:
 	treatPhpDocTypesAsCertain: false
 	paths:
 		- application
+		- install
 	reportUnmatchedIgnoredErrors: false
 	excludePaths:
 		analyse:
