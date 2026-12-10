@@ -114,6 +114,15 @@
     },
     "selectize": {
       "csv-parse": "~7.0.2"
+    },
+    "archiver-utils": {
+      "glob": "$glob"
+    },
+    "jasmine-browser-runner": {
+      "glob": "$glob"
+    },
+    "espo-frontend-build-tools": {
+      "glob": "$glob"
     }
   }
 }
