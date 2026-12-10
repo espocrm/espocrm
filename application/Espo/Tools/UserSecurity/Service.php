@@ -77,7 +77,7 @@ class Service
         $allow =
             $user->isAdmin() ||
             $user->isRegular() ||
-            $user->isPortal() && $this->config->get('auth2FAInPortal');
+            $user->isPortal();
 
         if (!$allow) {
             throw new Forbidden();

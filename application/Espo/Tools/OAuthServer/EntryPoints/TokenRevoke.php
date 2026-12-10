@@ -124,11 +124,8 @@ class TokenRevoke implements EntryPoint
      */
     private function obtainAuthorizationFromHeader(Request $request): array
     {
-        $headerValue = $request->getHeader(self::HEADER_AUTHORIZATION);
-
-        if ($headerValue === null) {
-            $headerValue = $request->getHeader(Auth::HEADER_HTTP_ESPO_CGI_AUTH);
-        }
+        $headerValue = $request->getHeader(self::HEADER_AUTHORIZATION) ??
+            $request->getHeader(Auth::HEADER_HTTP_ESPO_CGI_AUTH);
 
         if (!$headerValue) {
             return [null, null];
