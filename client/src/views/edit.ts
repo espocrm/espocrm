@@ -87,7 +87,7 @@ class EditView<S extends EditViewSchema = EditViewSchema> extends MainView<S> {
     /**
      * A root URL.
      */
-    protected rootUrl: string
+    declare protected rootUrl: string
 
     private nameAttribute: string = 'name'
 

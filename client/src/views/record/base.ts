@@ -173,7 +173,7 @@ class BaseRecordView<S extends BaseRecordViewSchema = BaseRecordViewSchema> exte
      */
     protected forcePatchAttributeDependencyMap: Record<string, string[]>
 
-    options: S['options']
+    declare options: S['options']
 
     constructor(options: S['options'] & {model: S['model']}) {
         super(options);

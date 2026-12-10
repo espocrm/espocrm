@@ -115,7 +115,7 @@ export default class BaseFieldView<
     P extends BaseParams = BaseParams,
 > extends View<{model: S['model']}> {
 
-    options: O & {params: P}
+    declare options: O & {params: P}
 
     /**
      * @param options Options.

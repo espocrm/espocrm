@@ -1116,7 +1116,7 @@ class EditItemModalView extends ModalView<{model: Model, options: EditModalOptio
 
     private recordView: EditForModalRecordView
 
-    options: EditModalOptions
+    declare options: EditModalOptions
 
     constructor(options: EditModalOptions) {
         super(options);

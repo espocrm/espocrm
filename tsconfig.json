@@ -17,7 +17,8 @@
         "allowJs": true,
         "checkJs": false,
         "noEmit": true,
-        "strictPropertyInitialization": false
+        "strictPropertyInitialization": false,
+        "useDefineForClassFields": true
     },
     "include": [
         "client/src",

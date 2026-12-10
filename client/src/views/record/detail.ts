@@ -560,7 +560,7 @@ class DetailRecordView<S extends DetailRecordViewSchema = DetailRecordViewSchema
      *
      * @internal
      */
-    protected id: string
+    declare protected id: string
 
     /**
      * A return-URL. Can be overridden by an option parameter.

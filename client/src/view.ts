@@ -80,17 +80,17 @@ export default class View<S extends ViewSchema = ViewSchema> extends BullView<S[
     /**
      * A model.
      */
-    model: S['model']
+    declare model: S['model']
 
     /**
      * A collection.
      */
-    collection: S['collection']
+    declare collection: S['collection']
 
     /**
      * Options.
      */
-    options: Record<string, any> & S['options']
+    declare options: Record<string, any> & S['options']
 
     /**
      * @param options Options.

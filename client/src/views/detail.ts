@@ -90,7 +90,7 @@ class DetailView<S extends DetailViewSchema = DetailViewSchema> extends MainView
     /**
      * A root URL.
      */
-    protected rootUrl: string
+    declare protected rootUrl: string
 
     /**
      * Is return.

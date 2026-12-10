@@ -38,7 +38,7 @@
     "@types/underscore": "^1.13.0",
     "archiver": "^7",
     "chromedriver": ">=155.0.0",
-    "espo-frontend-build-tools": "github:espocrm/frontend-build-tools#0.3.2",
+    "espo-frontend-build-tools": "github:espocrm/frontend-build-tools#0.4.0",
     "glob": "^14.0.7",
     "grunt": "^1.6.3",
     "grunt-contrib-concat": "^2.0.0",
@@ -117,9 +117,6 @@
       "glob": "$glob"
     },
     "jasmine-browser-runner": {
-      "glob": "$glob"
-    },
-    "espo-frontend-build-tools": {
       "glob": "$glob"
     }
   }
