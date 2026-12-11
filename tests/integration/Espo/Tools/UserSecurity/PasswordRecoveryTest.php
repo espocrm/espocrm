@@ -31,6 +31,8 @@ namespace tests\integration\Espo\Tools\UserSecurity;
 
 use Espo\Core\Authentication\AuthToken\Data;
 use Espo\Core\Authentication\AuthToken\Manager;
+use Espo\Core\Exceptions\NotFound;
+use Espo\Core\Name\Field;
 use Espo\Core\Utils\Json;
 use Espo\Core\Utils\PasswordHash;
 use Espo\Entities\AuthToken;
@@ -41,9 +43,53 @@ use Espo\Tools\OAuthServer\Entities\RefreshToken;
 use Espo\Tools\UserSecurity\Api\PostChangePasswordByRequest;
 use Espo\Tools\UserSecurity\Password\RecoveryService;
 use tests\integration\Core\BaseTestCase;
+use Throwable;
 
 class PasswordRecoveryTest extends BaseTestCase
 {
+    /**
+     * @noinspection PhpUnhandledExceptionInspection
+     */
+    public function testRequestEmailAddressMatch(): void
+    {
+        $user = $this->createUser([
+            User::FIELD_USER_NAME => 'test-user',
+            Field::EMAIL_ADDRESS => 'test.user@example.com',
+        ]);
+
+        $service = $this->getInjectableFactory()->create(RecoveryService::class);
+
+        $notMatchingList = [
+            'test@example.com',
+            'test.user@example.org',
+            'test.user@exämple.com',
+            'test.user1@example.com',
+            'test.usér@example.com',
+            'test.user@sub.example.com',
+        ];
+
+        foreach ($notMatchingList as $address) {
+            try {
+                $service->request($address, 'test-user', null);
+
+                $this->fail("Address '$address' matched.");
+            } catch (NotFound) {}
+        }
+
+        $requestCount = $this->getEntityManager()
+            ->getRDBRepositoryByClass(PasswordChangeRequest::class)
+            ->where([PasswordChangeRequest::ATTR_USER_ID => $user->getId()])
+            ->count();
+
+        $this->assertEquals(0, $requestCount);
+
+        try {
+            $service->request('Test.User@example.com', 'test-user', null);
+        } catch (NotFound) {
+            $this->fail("Address not matched.");
+        } catch (Throwable) {}
+    }
+
     /**
      * @noinspection PhpUnhandledExceptionInspection
      */

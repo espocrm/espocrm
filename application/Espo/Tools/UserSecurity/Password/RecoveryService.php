@@ -144,7 +144,9 @@ class RecoveryService
             ])
             ->findOne();
 
-        if (!$user) {
+        $storedEmailAddress = $user ? $this->findStoredEmailAddress($user, $emailAddress) : null;
+
+        if (!$user || !$storedEmailAddress) {
             $this->fail("User $emailAddress not found.", 404);
 
             return false;
@@ -226,7 +228,7 @@ class RecoveryService
         $microtime = microtime(true);
 
         try {
-            $this->send($request->getRequestId(), $emailAddress, $user);
+            $this->send($request->getRequestId(), $storedEmailAddress, $user);
         } catch (SendingError $e) {
             $message = "Email sending error. " . $e->getMessage();
 
@@ -486,6 +488,19 @@ class RecoveryService
         }
 
         $this->delay();
+    }
+
+    private function findStoredEmailAddress(User $user, string $emailAddress): ?string
+    {
+        $emailAddress = mb_strtolower(trim($emailAddress));
+
+        foreach ($user->getEmailAddressGroup()->getAddressList() as $address) {
+            if (mb_strtolower($address) === $emailAddress) {
+                return $address;
+            }
+        }
+
+        return null;
     }
 
     private function getPortalRepository(): PortalRepository
