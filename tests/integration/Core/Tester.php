@@ -278,7 +278,7 @@ class Tester
         $latestEspoDir = Utils::getLatestBuiltPath($this->buildPath);
 
         if (empty($latestEspoDir)) {
-            throw new RuntimeException("Espo build is not found. Run `grunt test`.");
+            throw new RuntimeException("Espo build is not found. Run `npm run build-test`.");
         }
 
         if (!isset($configData['siteUrl']) && file_exists('data/config.php')) {

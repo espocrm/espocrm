@@ -256,7 +256,7 @@ class Diff
 
             if (!fs.existsSync(buildPath)) {
                 throw new Error(
-                    "EspoCRM is not built. You need to run 'grunt' before building an upgrade package."
+                    "EspoCRM is not built. You need to run 'npm run build' before building an upgrade package."
                 );
             }
 

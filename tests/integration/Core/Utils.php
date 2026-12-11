@@ -46,7 +46,7 @@ class Utils
         $buildDir = dir($path);
 
         if (!$buildDir) {
-            throw new RuntimeException("No test build. Run `grunt test`.");
+            throw new RuntimeException("No test build. Run `npm run build-test`.");
         }
 
         while ($folderName = $buildDir->read()) {

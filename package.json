@@ -12,6 +12,7 @@
     "build-dev": "grunt dev",
     "build-test": "grunt test",
     "build-frontend": "grunt internal",
+    "frontend-transpile": "grunt transpile",
     "sa": "php vendor/bin/phpstan",
     "unit-tests": "php vendor/bin/phpunit ./tests/unit",
     "integration-tests": "php vendor/bin/phpunit ./tests/integration"
