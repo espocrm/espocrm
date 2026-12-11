@@ -127,16 +127,34 @@ class LinkCheck
 
             $attribute = $name . 'Ids';
             $namesAttribute = $name . 'Names';
+            $columnsAttribute = $name . 'Columns';
 
-            if (
-                !$entityDefs->hasAttribute($attribute) ||
-                !$entity->isAttributeChanged($attribute)
-            ) {
+            if (!$entityDefs->hasAttribute($attribute)) {
                 continue;
             }
 
-            /** @var string[] $ids */
-            $ids = $entity->get($attribute) ?? [];
+            if ($entity->has($attribute)) {
+                if (!$entity->isAttributeChanged($attribute)) {
+                    continue;
+                }
+
+                /** @var string[] $ids */
+                $ids = $entity->get($attribute) ?? [];
+            } else if (
+                $entityDefs->hasAttribute($columnsAttribute) &&
+                $entity->has($columnsAttribute)
+            ) {
+                // The saver relates IDs from the columns map when the ID list is not set.
+                /** @var ?stdClass $columnsData */
+                $columnsData = $entity->get($columnsAttribute);
+
+                $ids = $columnsData instanceof stdClass ?
+                    array_map(fn ($it) => (string) $it, array_keys(get_object_vars($columnsData))) :
+                    [];
+            } else {
+                continue;
+            }
+
             /** @var string[] $oldIds */
             $oldIds = $entity->getFetched($attribute) ?? [];
 
