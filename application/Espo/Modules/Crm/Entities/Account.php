@@ -42,8 +42,12 @@ class Account extends Entity
 {
     public const ENTITY_TYPE = 'Account';
 
+    /** @since 10.1.7 */
+    public const string FIELD_TYPE = 'type';
+
     /**
-     * @since 10.0.7
+     * @deprecated
+     * @todo Remove in v10.2.0.
      */
     public const string FILED_TYPE = 'type';
 
@@ -159,7 +163,7 @@ class Account extends Entity
      */
     public function setType(?string $type): self
     {
-        return $this->set(self::FILED_TYPE, $type);
+        return $this->set(self::FIELD_TYPE, $type);
     }
 
     /**
@@ -167,6 +171,6 @@ class Account extends Entity
      */
     public function getType(): ?string
     {
-        return $this->get(self::FILED_TYPE);
+        return $this->get(self::FIELD_TYPE);
     }
 }
