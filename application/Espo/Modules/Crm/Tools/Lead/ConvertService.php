@@ -184,6 +184,10 @@ class ConvertService
                 $type = $this->metadata->get(['entityDefs', $entityType, 'fields', $field, 'type']);
 
                 if (in_array($type, [FieldType::FILE, FieldType::IMAGE])) {
+                    if (!$this->acl->checkField(Lead::ENTITY_TYPE, $leadField)) {
+                        continue;
+                    }
+
                     $attachment = $this->getRelatedOne($lead, $leadField);
 
                     if ($attachment instanceof Attachment) {
@@ -200,7 +204,7 @@ class ConvertService
                 }
 
                 if ($type === FieldType::ATTACHMENT_MULTIPLE) {
-                    if (!$this->acl->checkField(Lead::ENTITY_TYPE, $field)) {
+                    if (!$this->acl->checkField(Lead::ENTITY_TYPE, $leadField)) {
                         continue;
                     }
 
