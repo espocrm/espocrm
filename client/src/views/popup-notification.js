@@ -277,6 +277,20 @@ class PopupNotificationView extends View {
     getTitle() {
         return null;
     }
+
+    /**
+     * @internal
+     */
+    updateContainerSelector() {
+        this.setSelector(this.containerSelector);
+    }
+
+    /**
+     * @internal
+     */
+    makeNotToRender() {
+        this.notToRender = true;
+    }
 }
 
 export default PopupNotificationView;

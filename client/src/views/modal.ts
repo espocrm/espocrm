@@ -1179,6 +1179,20 @@ class ModalView<S extends ViewSchema = ViewSchema> extends View<S> {
      * @since 9.1.0
      */
     protected onMinimize() {}
+
+    /**
+     * @internal
+     */
+    updateContainerSelector() {
+        this.setSelector(this.containerSelector);
+    }
+
+    /**
+     * @internal
+     */
+    makeNotToRender() {
+        this.notToRender = true;
+    }
 }
 
 export default ModalView;
