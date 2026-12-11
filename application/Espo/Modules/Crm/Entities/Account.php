@@ -45,12 +45,6 @@ class Account extends Entity
     /** @since 10.1.7 */
     public const string FIELD_TYPE = 'type';
 
-    /**
-     * @deprecated
-     * @todo Remove in v10.2.0.
-     */
-    public const string FILED_TYPE = 'type';
-
     public const TYPE_CUSTOMER = 'Customer';
     public const TYPE_PARTNER = 'Partner';
     public const TYPE_RESELLER = 'Reseller';
