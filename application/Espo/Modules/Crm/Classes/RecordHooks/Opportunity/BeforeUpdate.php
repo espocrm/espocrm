@@ -54,6 +54,14 @@ class BeforeUpdate implements SaveHook
             return;
         }
 
+        if (
+            !$entity->isAttributeWritten('probability') &&
+            !$entity->isAttributeChanged('stage') &&
+            $entity->getProbability() !== null
+        ) {
+            return;
+        }
+
         $stage = $entity->getStage();
 
         $probability = $this->metadata->get("entityDefs.Opportunity.fields.stage.probabilityMap.$stage");
