@@ -33,7 +33,6 @@ use Espo\Core\Exceptions\Error\Body;
 use Espo\Core\Exceptions\Forbidden;
 use Espo\Core\Record\Hook\SaveHook;
 use Espo\Modules\Crm\Entities\Campaign;
-use Espo\Modules\Crm\Entities\CampaignTrackingUrl;
 use Espo\Modules\Crm\Entities\MassEmail;
 use Espo\ORM\Entity;
 use Espo\ORM\EntityManager;
