@@ -26,6 +26,26 @@
                     ]
                 }
             ]
+        },
+        "detail": {
+            "buttons": [
+                {
+                    "name": "pause",
+                    "labelTranslation": "MassEmail.labels.Pause",
+                    "acl": "edit",
+                    "handler": "modules/crm/handlers/mass-email/menu",
+                    "actionFunction": "pause",
+                    "checkVisibilityFunction": "pauseAvailable"
+                },
+                {
+                    "name": "resume",
+                    "labelTranslation": "MassEmail.labels.Resume",
+                    "acl": "edit",
+                    "handler": "modules/crm/handlers/mass-email/menu",
+                    "actionFunction": "resume",
+                    "checkVisibilityFunction": "resumeAvailable"
+                }
+            ]
         }
     },
     "filterList": [

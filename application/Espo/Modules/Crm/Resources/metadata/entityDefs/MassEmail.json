@@ -10,8 +10,9 @@
             "options": [
                 "Draft",
                 "Pending",
-                "Complete",
                 "In Process",
+                "Paused",
+                "Complete",
                 "Failed"
             ],
             "style": {

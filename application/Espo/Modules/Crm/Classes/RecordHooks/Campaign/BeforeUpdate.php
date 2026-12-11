@@ -67,6 +67,7 @@ class BeforeUpdate implements SaveHook
                 MassEmail::FIELD_STATUS => [
                     MassEmail::STATUS_COMPLETE,
                     MassEmail::STATUS_IN_PROCESS,
+                    MassEmail::STATUS_PAUSED,
                     MassEmail::STATUS_FAILED,
                 ],
             ])

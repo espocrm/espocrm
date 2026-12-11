@@ -30,6 +30,7 @@
             "Pending": "Pending",
             "In Process": "In Process",
             "Complete": "Complete",
+            "Paused": "Paused",
             "Canceled": "Canceled",
             "Failed": "Failed"
         }
@@ -39,7 +40,11 @@
         "Send Test": "Send Test",
         "System SMTP": "System SMTP",
         "system": "system",
-        "group": "group"
+        "group": "group",
+        "Pause": "Pause",
+        "Resume": "Resume",
+        "Paused": "Paused",
+        "Resumed": "Resumed"
     },
     "messages": {
         "selectAtLeastOneTarget": "Select at least one target.",

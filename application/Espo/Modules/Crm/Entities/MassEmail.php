@@ -48,6 +48,7 @@ class MassEmail extends Entity
     public const STATUS_IN_PROCESS = 'In Process';
     public const STATUS_PENDING = 'Pending';
     public const STATUS_DRAFT = 'Draft';
+    public const STATUS_PAUSED = 'Paused';
 
     public function getStatus(): ?string
     {

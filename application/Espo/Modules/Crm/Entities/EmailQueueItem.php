@@ -42,6 +42,15 @@ class EmailQueueItem extends Entity
     public const STATUS_SENT = 'Sent';
     public const STATUS_SENDING = 'Sending';
 
+    /** @since 10.2.0 */
+    public const string FIELD_STATUS = 'status';
+
+    /** @since 10.2.0 */
+    public const string FIELD_IS_TEST = 'isTest';
+
+    /** @since 10.2.0 */
+    public const string ATTR_MASS_EMAIL_ID = 'massEmailId';
+
     public function getStatus(): ?string
     {
         return $this->get('status');

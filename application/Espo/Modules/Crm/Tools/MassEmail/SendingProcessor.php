@@ -253,6 +253,11 @@ class SendingProcessor
             return;
         }
 
+        if (!$isTest && $this->toSkipAsNotInProcess($massEmail)) {
+            // Likely, paused.
+            return;
+        }
+
         $this->setItemSending($queueItem);
 
         $target = $this->entityManager->getEntityById($queueItem->getTargetType(), $queueItem->getTargetId());
@@ -706,5 +711,12 @@ class SendingProcessor
     private function isInformational(MassEmail $massEmail): bool
     {
         return $massEmail->getCampaign()?->getType() === Campaign::TYPE_INFORMATIONAL_EMAIL;
+    }
+
+    private function toSkipAsNotInProcess(MassEmail $massEmail): bool
+    {
+        $this->entityManager->refreshEntity($massEmail);
+
+        return $massEmail->getStatus() !== MassEmail::STATUS_IN_PROCESS;
     }
 }

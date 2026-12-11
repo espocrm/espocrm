@@ -1,7 +1,7 @@
 {
     "fields": {
         "status": {
-            "readOnly": {
+            "readOnlySaved": {
                 "conditionGroup": [
                     {
                         "type": "and",
@@ -13,11 +13,6 @@
                                         "type": "equals",
                                         "attribute": "status",
                                         "value": "Complete"
-                                    },
-                                    {
-                                        "type": "equals",
-                                        "attribute": "status",
-                                        "value": "In Process"
                                     },
                                     {
                                         "type": "equals",
@@ -50,6 +45,22 @@
                         "value": [
                             "Draft",
                             "Pending"
+                        ]
+                    }
+                ]
+            },
+            {
+                "optionList": [
+                    "In Process",
+                    "Paused"
+                ],
+                "conditionGroup": [
+                    {
+                        "type": "in",
+                        "attribute": "status",
+                        "value": [
+                            "In Process",
+                            "Paused"
                         ]
                     }
                 ]
