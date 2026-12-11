@@ -56,21 +56,59 @@ class BeforeUpdate implements SaveHook
      */
     private function checkType(Campaign $entity): void
     {
-        if (!$entity->isAttributeChanged('type')) {
+        if (!$entity->isAttributeChanged(Campaign::FIELD_TYPE)) {
             return;
         }
 
         $massEmail = $this->entityManager
             ->getRDBRepositoryByClass(MassEmail::class)
-            ->where(['campaignId' => $entity->getId()])
+            ->where([
+                MassEmail::ATTR_CAMPAIGN_ID => $entity->getId(),
+                MassEmail::FIELD_STATUS => [
+                    MassEmail::STATUS_COMPLETE,
+                    MassEmail::STATUS_IN_PROCESS,
+                    MassEmail::STATUS_FAILED,
+                ],
+            ])
             ->findOne();
 
-
         if ($massEmail) {
-            throw Forbidden::createWithBody(
-                'Cannot change type.',
-                Body::create()->withMessageTranslation('cannotChangeType', Campaign::ENTITY_TYPE)
-            );
+            $this->throwCannotChangeType();
         }
+
+        $massEmail = $this->entityManager
+            ->getRDBRepositoryByClass(MassEmail::class)
+            ->where([
+                MassEmail::ATTR_CAMPAIGN_ID => $entity->getId(),
+            ])
+            ->findOne();
+
+        if (!$massEmail) {
+            return;
+        }
+
+        $emailTypes = [
+            Campaign::TYPE_EMAIL,
+            Campaign::TYPE_NEWSLETTER,
+            Campaign::TYPE_INFORMATIONAL_EMAIL,
+        ];
+
+        if (
+            !in_array($entity->getType(), $emailTypes) &&
+            in_array($entity->getFetched(Campaign::FIELD_TYPE), $emailTypes)
+        ) {
+            $this->throwCannotChangeType();
+        }
+    }
+
+    /**
+     * @throws Forbidden
+     */
+    private function throwCannotChangeType(): never
+    {
+        throw Forbidden::createWithBody(
+            'Cannot change type.',
+            Body::create()->withMessageTranslation('cannotChangeType', Campaign::ENTITY_TYPE)
+        );
     }
 }

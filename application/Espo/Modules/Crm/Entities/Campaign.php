@@ -40,6 +40,9 @@ class Campaign extends Entity
 {
     public const ENTITY_TYPE = 'Campaign';
 
+    /** @since 10.1.7 */
+    public const string FIELD_TYPE = 'type';
+
     public const TYPE_EMAIL = 'Email';
     public const TYPE_NEWSLETTER = 'Newsletter';
     public const TYPE_INFORMATIONAL_EMAIL = 'Informational Email';

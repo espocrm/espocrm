@@ -37,6 +37,12 @@ class MassEmail extends Entity
 {
     public const ENTITY_TYPE = 'MassEmail';
 
+    /** @since 10.1.7 */
+    public const string FIELD_STATUS = 'status';
+
+    /** @since 10.1.7 */
+    public const string ATTR_CAMPAIGN_ID = 'campaignId';
+
     public const STATUS_COMPLETE = 'Complete';
     public const STATUS_FAILED = 'Failed';
     public const STATUS_IN_PROCESS = 'In Process';
@@ -45,7 +51,7 @@ class MassEmail extends Entity
 
     public function getStatus(): ?string
     {
-        return $this->get('status');
+        return $this->get(self::FIELD_STATUS);
     }
 
     public function getEmailTemplateId(): ?string
@@ -125,7 +131,7 @@ class MassEmail extends Entity
 
     public function setStatus(string $status): self
     {
-        $this->set('status', $status);
+        $this->set(self::FIELD_STATUS, $status);
 
         return $this;
     }
