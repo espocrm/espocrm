@@ -29,6 +29,7 @@
 
 namespace tests\unit\Espo\Modules\Crm\Classes\RecordHooks\Opportunity;
 
+use Espo\Core\Name\Field;
 use Espo\Core\Utils\Metadata;
 use Espo\Modules\Crm\Classes\RecordHooks\Opportunity\BeforeUpdate;
 use Espo\Modules\Crm\Entities\Opportunity;
@@ -76,7 +77,7 @@ class BeforeUpdateTest extends TestCase
             ],
         ]);
 
-        $entity->set([
+        $entity->setMultiple([
             'id' => 'test-id',
             'name' => 'Test',
             'stage' => $stage,
@@ -88,11 +89,14 @@ class BeforeUpdateTest extends TestCase
         return $entity;
     }
 
+    /**
+     * @noinspection PhpUnhandledExceptionInspection
+     */
     public function testUnrelatedFieldUpdateKeepsCustomProbability(): void
     {
         $entity = $this->createFetchedOpportunity('Prospecting', 35);
 
-        $entity->setMultiple(['name' => 'Renamed']);
+        $entity->setMultiple([Field::NAME => 'Renamed']);
 
         $this->hook->process($entity);
 
@@ -100,28 +104,37 @@ class BeforeUpdateTest extends TestCase
         $this->assertFalse($entity->isAttributeChanged('probability'));
     }
 
+    /**
+     * @noinspection PhpUnhandledExceptionInspection
+     */
     public function testStageChangeWithoutProbabilitySetsFromMap(): void
     {
         $entity = $this->createFetchedOpportunity('Prospecting', 35);
 
-        $entity->setMultiple(['stage' => 'Qualification']);
+        $entity->setMultiple([Opportunity::FIELD_STAGE => 'Qualification']);
 
         $this->hook->process($entity);
 
         $this->assertSame(20, $entity->getProbability());
     }
 
+    /**
+     * @noinspection PhpUnhandledExceptionInspection
+     */
     public function testStageChangeWithProbabilityKeepsProbability(): void
     {
         $entity = $this->createFetchedOpportunity('Prospecting', 35);
 
-        $entity->setMultiple(['stage' => 'Qualification', 'probability' => 45]);
+        $entity->setMultiple([Opportunity::FIELD_STAGE => 'Qualification', 'probability' => 45]);
 
         $this->hook->process($entity);
 
         $this->assertSame(45, $entity->getProbability());
     }
 
+    /**
+     * @noinspection PhpUnhandledExceptionInspection
+     */
     public function testEmptiedProbabilitySetsFromMap(): void
     {
         $entity = $this->createFetchedOpportunity('Prospecting', 35);
@@ -133,6 +146,9 @@ class BeforeUpdateTest extends TestCase
         $this->assertSame(10, $entity->getProbability());
     }
 
+    /**
+     * @noinspection PhpUnhandledExceptionInspection
+     */
     public function testEmptyStoredProbabilitySetsFromMap(): void
     {
         $entity = $this->createFetchedOpportunity('Prospecting', null);
