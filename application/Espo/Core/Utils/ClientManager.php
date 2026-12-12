@@ -34,13 +34,12 @@ use Espo\Core\Api\ResponseWrapper;
 use Espo\Core\Utils\Client\DevModeExtensionInitJsFileListProvider;
 use Espo\Core\Utils\Client\DevModeJsFileListProvider;
 use Espo\Core\Utils\Client\LoaderParamsProvider;
+use Espo\Core\Utils\Client\RendererProvider;
 use Espo\Core\Utils\Client\RenderParams;
 use Espo\Core\Utils\Client\Script;
 use Espo\Core\Utils\Client\SecurityParams;
 use Espo\Core\Utils\Config\ApplicationConfig;
 use Espo\Core\Utils\Config\SystemConfig;
-use Espo\Core\Utils\File\Manager as FileManager;
-
 use Espo\Core\Utils\Theme\Direction;
 use Espo\Core\Utils\Theme\MetadataProvider as ThemeMetadataProvider;
 use Slim\Psr7\Response as Psr7Response;
@@ -51,7 +50,6 @@ use Slim\ResponseEmitter;
  */
 class ClientManager
 {
-    private string $mainHtmlFilePath = 'html/main.html';
     private string $runScript = 'app.start();';
     private string $faviconAlternate = 'client/img/favicon.ico';
     private string $favicon = 'client/img/favicon.svg';
@@ -70,7 +68,6 @@ class ClientManager
         private Config $config,
         private ThemeManager $themeManager,
         private Metadata $metadata,
-        private FileManager $fileManager,
         private DevModeJsFileListProvider $devModeJsFileListProvider,
         private DevModeExtensionInitJsFileListProvider $devModeExtensionInitJsFileListProvider,
         private Module $module,
@@ -78,6 +75,7 @@ class ClientManager
         private SystemConfig $systemConfig,
         private ApplicationConfig $applicationConfig,
         private ThemeMetadataProvider $themeMetadataProvider,
+        private RendererProvider $rendererProvider,
     ) {
         $this->nonce = Util::generateCryptId();
     }
@@ -165,16 +163,19 @@ class ClientManager
     /**
      * @param array<string, mixed> $vars
      */
-    public function display(?string $runScript = null, ?string $htmlFilePath = null, array $vars = []): void
+    public function display(?string $runScript = null, array $vars = []): void
     {
-        $body = $this->renderInternal($runScript, $htmlFilePath, $vars);
+        $body = $this->renderInternal(
+            runScript: $runScript,
+            vars: $vars,
+        );
 
         $response = new ResponseWrapper(new Psr7Response());
 
         $this->writeHeaders($response);
         $response->writeBody($body);
 
-        (new ResponseEmitter())->emit($response->toPsr7());
+        new ResponseEmitter()->emit($response->toPsr7());
     }
 
     /**
@@ -201,7 +202,6 @@ class ClientManager
      */
     private function renderInternal(
         ?string $runScript = null,
-        ?string $htmlFilePath = null,
         array $vars = [],
         array $additionalScripts = [],
         ?string $pageTitle = null,
@@ -211,7 +211,6 @@ class ClientManager
     ): string {
 
         $runScript ??= $this->runScript;
-        $htmlFilePath ??= $this->mainHtmlFilePath;
 
         $cacheTimestamp = $this->getCacheTimestamp();
         $jsFileList = $this->getJsFileList();
@@ -302,11 +301,11 @@ class ClientManager
             ]),
         ];
 
-        $html = $this->fileManager->getContents($htmlFilePath);
+        $replaceData = $this->prepareTemplateData($vars, $data);
 
-        $replaceData = $this->prepareRelaceData($vars, $data);
+        $renderer = $this->rendererProvider->get();
 
-        return strtr($html, $replaceData);
+        return $renderer($replaceData);
     }
 
     /**
@@ -513,20 +512,16 @@ class ClientManager
      * @param array<string, mixed> $data
      * @return array<string, string>
      */
-    private function prepareRelaceData(array $vars, array $data): array
+    private function prepareTemplateData(array $vars, array $data): array
     {
-        $replaceData = [];
-
-        foreach ($vars as $key => $value) {
-            $replaceData['{{' . $key . '}}'] = (string) $value;
-        }
+        $replaceData = array_map(fn ($value) => (string) $value, $vars);
 
         foreach ($data as $key => $value) {
             if (array_key_exists($key, $vars)) {
                 continue;
             }
 
-            $replaceData['{{' . $key . '}}'] = (string) $value;
+            $replaceData[$key] = (string) $value;
         }
 
         return $replaceData;

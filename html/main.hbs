@@ -2,8 +2,8 @@
 <html dir="{{direction}}">
     <head>
         <title>{{applicationName}}</title>
-        <script type="application/json" data-name="loader-params">{{loaderParams}}</script>{{scriptsHtml}}
-        <link rel="stylesheet" href="{{basePath}}{{stylesheet}}?r={{cacheTimestamp}}" id='main-stylesheet'>{{additionalStyleSheetsHtml}}{{linksHtml}}
+        <script type="application/json" data-name="loader-params">{{{loaderParams}}}</script>{{{scriptsHtml}}}
+        <link rel="stylesheet" href="{{basePath}}{{stylesheet}}?r={{cacheTimestamp}}" id='main-stylesheet'>{{{additionalStyleSheetsHtml}}}{{{linksHtml}}}
         <meta charset="utf-8">
         <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
         <meta name="description" content="{{applicationDescription}}">
@@ -15,7 +15,7 @@
             let loadedApp;
 
             const run = app => {
-                {{runScript}}
+                {{{runScript}}}
             };
 
             const init = () => {
@@ -23,16 +23,16 @@
                     new App({
                         id: '{{applicationId}}',
                         useCache: {{useCache}},
-                    cacheTimestamp: {{cacheTimestamp}},
-                    appTimestamp: {{appTimestamp}},
-                    basePath: '{{basePath}}',
-                    apiUrl: '{{apiUrl}}',
-                    ajaxTimeout: {{ajaxTimeout}},
-                    internalModuleList: {{internalModuleList}},
-                    bundledModuleList: {{bundledModuleList}},
-                    theme: {{theme}},
-                    useRouter: {{useRouter}},
-                }, app => {
+                        cacheTimestamp: {{cacheTimestamp}},
+                        appTimestamp: {{appTimestamp}},
+                        basePath: '{{basePath}}',
+                        apiUrl: '{{apiUrl}}',
+                        ajaxTimeout: {{ajaxTimeout}},
+                        internalModuleList: {{{internalModuleList}}},
+                        bundledModuleList: {{{bundledModuleList}}},
+                        theme: {{{theme}}},
+                        useRouter: {{useRouter}},
+                    }, app => {
                         loadedApp = app;
 
                         run(app);
@@ -51,11 +51,22 @@
             });
         </script>
     </head>
-    <body data-id="{{applicationId}}" data-direction="{{direction}}">
+
+    <body
+        data-id="{{applicationId}}"
+        data-direction="{{direction}}"
+    >
         <div class="container content"></div>
         <footer>
             <p class="credit small">&copy; 2026
-            <a href="https://www.espocrm.com" title="Powered by EspoCRM" rel="noopener" target="_blank">EspoCRM, Inc.</a></p>
+                <a
+                    href="https://www.espocrm.com"
+                    title="Powered by EspoCRM"
+                    rel="noopener"
+                    target="_blank"
+                >EspoCRM, Inc.</a>
+                {{~null~}}
+            </p>
         </footer>
     </body>
 </html>

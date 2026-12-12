@@ -47,7 +47,7 @@ class Client implements Runner
     {
         $portalId = $this->applicationState->getPortal()->getId();
 
-        $this->clientManager->display(null, null, [
+        $this->clientManager->display(null, [
             'portalId' => $portalId,
             'applicationId' => $portalId,
             'apiUrl' => 'api/v1/portal-access/' . $portalId,

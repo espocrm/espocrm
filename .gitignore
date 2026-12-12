@@ -13,7 +13,7 @@
 /node_modules
 /npm-debug.log
 /test.php
-/main.html
+/main.hbs
 
 /tests/unit/testData/cache/*
 !/tests/unit/testData/cache/.data
