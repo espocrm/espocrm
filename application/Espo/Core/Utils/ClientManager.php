@@ -34,6 +34,7 @@ use Espo\Core\Api\ResponseWrapper;
 use Espo\Core\Utils\Client\DevModeExtensionInitJsFileListProvider;
 use Espo\Core\Utils\Client\DevModeJsFileListProvider;
 use Espo\Core\Utils\Client\LoaderParamsProvider;
+use Espo\Core\Utils\Client\ManifestUrlProvider;
 use Espo\Core\Utils\Client\RendererProvider;
 use Espo\Core\Utils\Client\RenderParams;
 use Espo\Core\Utils\Client\Script;
@@ -59,9 +60,6 @@ class ClientManager
 
     private string $nonce;
 
-    private const string APP_DESCRIPTION = "EspoCRM – Open Source CRM application.";
-    private const string APP_NAME = 'EspoCRM';
-
     private const int AJAX_TIMEOUT = 60000;
 
     public function __construct(
@@ -76,6 +74,7 @@ class ClientManager
         private ApplicationConfig $applicationConfig,
         private ThemeMetadataProvider $themeMetadataProvider,
         private RendererProvider $rendererProvider,
+        private ManifestUrlProvider $manifestUrlProvider,
     ) {
         $this->nonce = Util::generateCryptId();
     }
@@ -168,6 +167,7 @@ class ClientManager
         $body = $this->renderInternal(
             runScript: $runScript,
             vars: $vars,
+            manifestAllowed: true,
         );
 
         $response = new ResponseWrapper(new Psr7Response());
@@ -208,6 +208,7 @@ class ClientManager
         ?string $theme = null,
         ?Direction $direction = null,
         bool $useRouter = true,
+        bool $manifestAllowed = false,
     ): string {
 
         $runScript ??= $this->runScript;
@@ -291,6 +292,7 @@ class ClientManager
             'applicationDescription' => $this->getApplicationDescription(),
             'nonce' => $this->nonce,
             'useRouter' => self::boolToString($useRouter),
+            'manifestUrl' => $manifestAllowed ? $this->getManifestUrl() : null,
             'loaderParams' => Json::encode([
                 'basePath' => $this->basePath,
                 'cacheTimestamp' => $loaderCacheTimestamp,
@@ -529,18 +531,17 @@ class ClientManager
 
     private function getApplicationName(?string $pageTitle): string
     {
-        $value = $pageTitle ?? $this->config->get('applicationName', self::APP_NAME);
+        $value = $pageTitle ?? $this->applicationConfig->getApplicationName();
 
         return $this->escapeValue($value);
     }
 
     private function getApplicationDescription(): string
     {
-        $value = $this->config->get('applicationDescription') ?? self::APP_DESCRIPTION;
+        $value = $this->applicationConfig->getApplicationDescription();
 
         return $this->escapeValue($value);
     }
-
 
     private static function boolToString(bool $useCache): string
     {
@@ -550,5 +551,10 @@ class ClientManager
     private function getAjaxTimeout(): int
     {
         return (int) ($this->config->get('ajaxTimeout') ?? self::AJAX_TIMEOUT);
+    }
+
+    private function getManifestUrl(): ?string
+    {
+        return $this->manifestUrlProvider->get($this->basePath);
     }
 }

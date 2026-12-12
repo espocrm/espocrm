@@ -36,6 +36,9 @@ use Espo\Core\Utils\Config;
  */
 class ApplicationConfig
 {
+    private const string APP_NAME = 'EspoCRM';
+    private const string APP_DESCRIPTION = "EspoCRM – Open Source CRM application.";
+
     public function __construct(
         private Config $config,
     ) {}
@@ -78,6 +81,14 @@ class ApplicationConfig
      */
     public function getApplicationName(): string
     {
-        return $this->config->get('applicationName', 'EspoCRM');
+        return $this->config->get('applicationName') ?? self::APP_NAME;
+    }
+
+    /**
+     * @since 10.2.0
+     */
+    public function getApplicationDescription(): string
+    {
+        return $this->config->get('applicationDescription') ?? self::APP_DESCRIPTION;
     }
 }

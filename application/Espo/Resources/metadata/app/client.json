@@ -55,5 +55,17 @@
             "noTimestamp": true,
             "crossorigin": true
         }
+    ],
+    "manifestIconList": [
+        {
+            "src": "client/img/favicon.svg",
+            "sizes": "any",
+            "type": "image/svg+xml"
+        },
+        {
+            "src": "client/img/favicon-196.png",
+            "sizes": "196x196",
+            "type": "image/png"
+        }
     ]
 }

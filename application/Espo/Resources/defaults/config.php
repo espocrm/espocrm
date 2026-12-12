@@ -292,6 +292,7 @@ return [
     'passwordStrengthSpecialCharacterCount' => null,
     'massActionIdleCountThreshold' => 100,
     'exportIdleCountThreshold' => 1000,
+    'clientPwa' => true,
     'clientSecurityHeadersDisabled' => false,
     'clientCspDisabled' => false,
     'clientCspScriptSourceList' => [

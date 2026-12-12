@@ -28,6 +28,12 @@
         "actionClassName": "Espo\\Tools\\App\\Api\\GetAppParams"
     },
     {
+        "route": "/App/manifest",
+        "method": "get",
+        "actionClassName": "Espo\\Tools\\App\\Api\\GetManifest",
+        "noAuth": true
+    },
+    {
         "route": "/Metadata",
         "method": "get",
         "params": {

@@ -76,6 +76,37 @@
         "faviconAlternate": {
             "type": "string",
             "description": "An ico 16px favicon. The default value: client/img/favicon.ico."
+        },
+        "manifestIconList": {
+            "type": "array",
+            "description": "Icons for the web application manifest. Paths are relative to the application root. Use __APPEND__ to append custom values w/o removing existing.",
+            "items": {
+                "anyOf": [
+                    {
+                        "type": "object",
+                        "properties": {
+                            "src": {
+                                "type": "string",
+                                "description": "An icon path."
+                            },
+                            "sizes": {
+                                "type": "string",
+                                "description": "Sizes. E.g. 196x196, any."
+                            },
+                            "type": {
+                                "type": "string",
+                                "description": "A MIME type."
+                            },
+                            "purpose": {
+                                "type": "string",
+                                "description": "A purpose. E.g. any, maskable, monochrome."
+                            }
+                        },
+                        "required": ["src"]
+                    },
+                    {"enum": ["__APPEND__"]}
+                ]
+            }
         }
     }
 }

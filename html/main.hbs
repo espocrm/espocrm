@@ -11,6 +11,9 @@
         <meta name="apple-mobile-web-app-capable" content="yes">
         <link rel="alternate icon" href="{{basePath}}{{faviconAlternate}}" type="image/x-icon">
         <link rel="icon" href="{{basePath}}{{favicon}}" type="{{faviconType}}">
+        {{#if manifestUrl}}
+        <link rel="manifest" href="{{manifestUrl}}?r={{cacheTimestamp}}">
+        {{/if}}
         <script nonce="{{nonce}}">
             let loadedApp;
 
