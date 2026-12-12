@@ -199,10 +199,14 @@ class CollapsedModalBarView extends View {
                         return;
                     }
 
+                    // The bar's template has no slot for expanded modals. Prevent them from being
+                    // re-rendered (with an empty body) when the bar is re-rendered.
+                    modalView.makeNotToRender();
+
                     const key = `dialog-${number}`;
 
                     this.setView(key, modalView);
-                    modalView.setSelector(modalView.containerSelector);
+                    modalView.updateContainerSelector();
 
                     await this.getView(key).render();
 

@@ -36,5 +36,11 @@
     "beforeDeleteHookClassNameList": [
         "Espo\\Classes\\RecordHooks\\User\\BeforeDelete"
     ],
+    "afterLinkHookClassNameList": [
+        "Espo\\Classes\\RecordHooks\\User\\ClearCacheAfterLink"
+    ],
+    "afterUnlinkHookClassNameList": [
+        "Espo\\Classes\\RecordHooks\\User\\ClearCacheAfterUnlink"
+    ],
     "deletedRestorerClassName": "Espo\\Classes\\Record\\User\\DeletedRestorer"
 }

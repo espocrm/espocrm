@@ -58,22 +58,26 @@
         "roles": {
             "type": "hasMany",
             "entity": "Role",
-            "foreign": "teams"
+            "foreign": "teams",
+            "readOnly": true
         },
         "notes": {
             "type": "hasMany",
             "entity": "Note",
-            "foreign": "teams"
+            "foreign": "teams",
+            "readOnly": true
         },
         "inboundEmails": {
             "type": "hasMany",
             "entity": "InboundEmail",
-            "foreign": "teams"
+            "foreign": "teams",
+            "readOnly": true
         },
         "layoutSet": {
             "type": "belongsTo",
             "entity": "LayoutSet",
-            "foreign": "teams"
+            "foreign": "teams",
+            "readOnly": true
         },
         "workingTimeCalendar": {
             "type": "belongsTo",
@@ -83,7 +87,8 @@
         "groupEmailFolders": {
             "type": "hasMany",
             "entity": "GroupEmailFolder",
-            "foreign": "teams"
+            "foreign": "teams",
+            "readOnly": true
         }
     },
     "collection": {

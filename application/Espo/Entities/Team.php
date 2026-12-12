@@ -42,6 +42,9 @@ class Team extends Entity
 
     public const LINK_ROLES = 'roles';
 
+    /** @since 10.1.7 */
+    public const string LINK_USERS = 'users';
+
     public function getWorkingTimeCalendar(): ?Link
     {
         /** @var ?Link */

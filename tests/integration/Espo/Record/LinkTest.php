@@ -241,6 +241,45 @@ class LinkTest extends BaseTestCase
         ], CreateParams::create());
     }
 
+    public function testLinkCheckColumnsOnly(): void
+    {
+        $user = $this->createUser('test', [
+            'data' => [
+                'Account' => [
+                    'create' => 'no',
+                    'read' => 'own',
+                    'edit' => 'no',
+                    'delete' => 'no',
+                ],
+                'Contact' => [
+                    'create' => 'yes',
+                    'read' => 'own',
+                    'edit' => 'own',
+                    'delete' => 'no',
+                ],
+            ]
+        ]);
+
+        $account = $this->getEntityManager()->createEntity(Account::ENTITY_TYPE, ['name' => 'Foreign']);
+
+        $this->authenticate('test');
+
+        $contactService = $this->getContainer()
+            ->getByClass(ServiceContainer::class)
+            ->getByClass(Contact::class);
+
+        $this->expectException(Forbidden::class);
+
+        /** @noinspection PhpUnhandledExceptionInspection */
+        $contactService->create((object) [
+            'lastName' => 'Test',
+            'assignedUserId' => $user->getId(),
+            'accountsColumns' => (object) [
+                $account->getId() => (object) ['role' => 'Test'],
+            ],
+        ], CreateParams::create());
+    }
+
     public function testLinkCheckEmailToCase(): void
     {
         $user = $this->createUser('test', [

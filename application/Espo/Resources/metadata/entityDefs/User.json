@@ -609,7 +609,8 @@
             "columnAttributeMap": {
                 "role": "teamRole"
             },
-            "dynamicLogicVisibleDisabled": true
+            "dynamicLogicVisibleDisabled": true,
+            "readOnly": true
         },
         "createdBy": {
             "type": "belongsTo",
@@ -619,19 +620,22 @@
             "type": "hasMany",
             "entity": "Role",
             "foreign": "users",
-            "layoutRelationshipsDisabled": true
+            "layoutRelationshipsDisabled": true,
+            "readOnly": true
         },
         "portals": {
             "type": "hasMany",
             "entity": "Portal",
             "foreign": "users",
-            "layoutRelationshipsDisabled": true
+            "layoutRelationshipsDisabled": true,
+            "readOnly": true
         },
         "portalRoles": {
             "type": "hasMany",
             "entity": "PortalRole",
             "foreign": "users",
-            "layoutRelationshipsDisabled": true
+            "layoutRelationshipsDisabled": true,
+            "readOnly": true
         },
         "dashboardTemplate": {
             "type": "belongsTo",
@@ -645,7 +649,8 @@
         "workingTimeRanges": {
             "type": "hasMany",
             "foreign": "users",
-            "entity": "WorkingTimeRange"
+            "entity": "WorkingTimeRange",
+            "readOnly": true
         },
         "layoutSet": {
             "type": "belongsTo",
@@ -677,13 +682,15 @@
         "emails": {
             "type": "hasMany",
             "entity": "Email",
-            "foreign": "users"
+            "foreign": "users",
+            "readOnly": true
         },
         "notes": {
             "type": "hasMany",
             "entity": "Note",
             "foreign": "users",
-            "layoutRelationshipsDisabled": true
+            "layoutRelationshipsDisabled": true,
+            "readOnly": true
         },
         "contact": {
             "type": "belongsTo",
@@ -694,7 +701,8 @@
             "type": "hasMany",
             "entity": "Account",
             "foreign": "portalUsers",
-            "relationName": "AccountPortalUser"
+            "relationName": "AccountPortalUser",
+            "readOnly": true
         },
         "tasks": {
             "type": "hasMany",

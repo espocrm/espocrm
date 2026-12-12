@@ -156,12 +156,14 @@
         "portalRoles": {
             "type": "hasMany",
             "entity": "PortalRole",
-            "foreign": "portals"
+            "foreign": "portals",
+            "readOnly": true
         },
         "notes": {
             "type": "hasMany",
             "entity": "Note",
-            "foreign": "portals"
+            "foreign": "portals",
+            "readOnly": true
         },
         "layoutSet": {
             "type": "belongsTo",
