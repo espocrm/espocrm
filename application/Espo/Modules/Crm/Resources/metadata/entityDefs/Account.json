@@ -359,7 +359,8 @@
         "portalUsers": {
             "type": "hasMany",
             "entity": "User",
-            "foreign": "accounts"
+            "foreign": "accounts",
+            "readOnly": true
         },
         "originalLead": {
             "type": "hasOne",

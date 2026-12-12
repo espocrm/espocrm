@@ -151,12 +151,14 @@
         "users": {
             "type": "hasMany",
             "entity": "User",
-            "foreign": "roles"
+            "foreign": "roles",
+            "readOnly": true
         },
         "teams": {
             "type": "hasMany",
             "entity": "Team",
-            "foreign": "roles"
+            "foreign": "roles",
+            "readOnly": true
         }
     },
     "collection": {

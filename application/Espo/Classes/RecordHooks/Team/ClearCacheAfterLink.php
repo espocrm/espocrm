@@ -43,16 +43,21 @@ class ClearCacheAfterLink implements LinkHook
 {
     public function __construct(
         private Clearer $clearer,
-        private DataManager $dataManager
+        private DataManager $dataManager,
     ) {}
 
     public function process(Entity $entity, string $link, Entity $foreignEntity): void
     {
-        if ($link !== 'users' || !$foreignEntity instanceof User) {
+        if ($link === Team::LINK_USERS && $foreignEntity instanceof User) {
+            $this->clearer->clearForUser($foreignEntity);
+            $this->dataManager->updateCacheTimestamp();
+
             return;
         }
 
-        $this->clearer->clearForUser($foreignEntity);
-        $this->dataManager->updateCacheTimestamp();
+        if ($link === Team::LINK_ROLES) {
+            $this->clearer->clearForAllInternalUsers();
+            $this->dataManager->updateCacheTimestamp();
+        }
     }
 }

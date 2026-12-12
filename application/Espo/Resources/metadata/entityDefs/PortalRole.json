@@ -45,12 +45,14 @@
         "users": {
             "type": "hasMany",
             "entity": "User",
-            "foreign": "portalRoles"
+            "foreign": "portalRoles",
+            "readOnly": true
         },
         "portals": {
             "type": "hasMany",
             "entity": "Portal",
-            "foreign": "portalRoles"
+            "foreign": "portalRoles",
+            "readOnly": true
         }
     },
     "collection": {
