@@ -7,6 +7,8 @@
 /data/config-internal.php
 /data/config-override.php
 /data/config-internal-override.php
+/data/instance.json
+/data/instance-lock.json
 /data/state.php
 /data/tmp/*
 /build
