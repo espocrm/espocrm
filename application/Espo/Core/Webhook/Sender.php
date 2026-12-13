@@ -98,6 +98,8 @@ class Sender
             throw new Error("Connect error.", previous: $e);
         } catch (HttpClient\Exceptions\TooManyRedirectsException $e) {
             throw new Error("Too many redirects.", previous: $e);
+        } catch (HttpClient\Exceptions\SendException $e) {
+            throw new Error($e->getMessage(), previous: $e);
         }
 
         return $response->getStatusCode();
