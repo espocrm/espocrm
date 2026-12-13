@@ -29,6 +29,7 @@
 
 namespace Espo\Tools\InstanceManager\Console;
 
+use Espo\Tools\InstanceManager\Commands\PackageList;
 use Espo\Tools\InstanceManager\Commands\PackageRequire;
 use Espo\Tools\InstanceManager\Commands\Help;
 use Espo\Tools\InstanceManager\Commands\Init;
@@ -159,6 +160,12 @@ class CommandRegistry
                 flags: [
                     'dryRun' => self::DESC_FLAG_DRY_RUN,
                 ],
+            ),
+            new CommandDefinition(
+                name: 'list',
+                className: PackageList::class,
+                description: "Lists packages.",
+                arguments: [],
             ),
             new CommandDefinition(
                 name: 'repository:add',
