@@ -292,6 +292,13 @@ class SettingsService
             $data->passwordRecoveryEnabled = true;
         }
 
+        if (
+            !$this->applicationState->isPortal() &&
+            $this->config->get('passwordRecoveryForInternalUsersDisabled')
+        ) {
+            $data->passwordRecoveryEnabled = false;
+        }
+
         $data->logoSrc = $this->themeManager->getLogoSrc();
     }
 
