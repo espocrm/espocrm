@@ -38,7 +38,14 @@ class EmailAddress extends Entity
 {
     public const ENTITY_TYPE = 'EmailAddress';
 
-    public const RELATION_ENTITY_EMAIL_ADDRESS = 'EntityEmailAddress';
+    /**
+     * A lower-case value.
+     *
+     * @since 10.2.0
+     */
+    public const string FIELD_LOWER = 'lower';
+
+    public const string RELATION_ENTITY_EMAIL_ADDRESS = 'EntityEmailAddress';
 
     /**
      * @param string $value

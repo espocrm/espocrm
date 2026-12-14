@@ -40,14 +40,18 @@ use Espo\Core\Job\JobSchedulerFactory;
 use Espo\Core\Mail\Exceptions\NoSmtp;
 use Espo\Core\Mail\Exceptions\SendingError;
 use Espo\Core\Mail\SmtpParams;
-use Espo\Core\Name\Field;
 use Espo\Core\Utils\Config\ApplicationConfig;
 use Espo\Core\Utils\Util;
 use Espo\Entities\Email;
+use Espo\Entities\EmailAddress;
 use Espo\Entities\SystemData;
 use Espo\Entities\User;
 use Espo\Entities\PasswordChangeRequest;
 use Espo\Entities\Portal;
+use Espo\ORM\Name\Attribute;
+use Espo\ORM\Query\Part\Condition;
+use Espo\ORM\Query\Part\Expression;
+use Espo\ORM\Query\SelectBuilder;
 use Espo\Repositories\Portal as PortalRepository;
 use Espo\Core\Field\DateTime;
 use Espo\Core\Authentication\Logins\Espo as EspoLogin;
@@ -136,18 +140,12 @@ class RecoveryService
             $this->urlValidator->validate($url);
         }
 
-        $user = $this->entityManager
-            ->getRDBRepositoryByClass(User::class)
-            ->where([
-                User::FIELD_USER_NAME => $userName,
-                Field::EMAIL_ADDRESS => $emailAddress,
-            ])
-            ->findOne();
+        $user = $this->findUser($userName, $emailAddress);
 
         $storedEmailAddress = $user ? $this->findStoredEmailAddress($user, $emailAddress) : null;
 
         if (!$user || !$storedEmailAddress) {
-            $this->fail("User $emailAddress not found.", 404);
+            $this->fail("User '$userName' with email address '$emailAddress' not found.", 404);
 
             return false;
         }
@@ -490,14 +488,17 @@ class RecoveryService
         $this->delay();
     }
 
+    /**
+     * Important: Should return the stored email address, not the one from the request.
+     */
     private function findStoredEmailAddress(User $user, string $emailAddress): ?string
     {
-        $emailAddress = mb_strtolower(trim($emailAddress));
+        if ($user->getEmailAddress() === null) {
+            return null;
+        }
 
-        foreach ($user->getEmailAddressGroup()->getAddressList() as $address) {
-            if (mb_strtolower($address) === $emailAddress) {
-                return $address;
-            }
+        if (mb_strtolower($user->getEmailAddress()) === mb_strtolower($emailAddress)) {
+            return $user->getEmailAddress();
         }
 
         return null;
@@ -575,5 +576,33 @@ class RecoveryService
         if ($this->config->get('passwordRecoveryDisabled')) {
             throw new Forbidden("Password recovery: Disabled.");
         }
+    }
+
+    private function findUser(string $userName, string $emailAddress): ?User
+    {
+        return $this->entityManager
+            ->getRDBRepositoryByClass(User::class)
+            ->where([
+                User::FIELD_USER_NAME => $userName,
+            ])
+            ->where(
+                Condition::in(
+                    Expression::column(Attribute::ID),
+                    SelectBuilder::create()
+                        ->select('entityId')
+                        ->from(EmailAddress::RELATION_ENTITY_EMAIL_ADDRESS, 'r')
+                        ->join(EmailAddress::ENTITY_TYPE, 'ea', [
+                            'ea.' . Attribute::ID . ':' => 'r.emailAddressId',
+                            'ea.' . Attribute::DELETED => false,
+                            'r.entityType' => User::ENTITY_TYPE,
+                            'r.primary' => true,
+                        ])
+                        ->where([
+                            'ea.' . EmailAddress::FIELD_LOWER => mb_strtolower($emailAddress),
+                        ])
+                        ->build()
+                )
+            )
+            ->findOne();
     }
 }

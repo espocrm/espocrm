@@ -32,12 +32,16 @@ namespace tests\integration\Espo\Tools\UserSecurity;
 use Espo\Core\Authentication\AuthToken\Data;
 use Espo\Core\Authentication\AuthToken\Manager;
 use Espo\Core\Exceptions\NotFound;
-use Espo\Core\Name\Field;
+use Espo\Core\Field\EmailAddress;
+use Espo\Core\Field\EmailAddressGroup;
 use Espo\Core\Utils\Json;
 use Espo\Core\Utils\PasswordHash;
 use Espo\Entities\AuthToken;
+use Espo\Entities\EmailAddress as EmailAddressEntity;
 use Espo\Entities\PasswordChangeRequest;
 use Espo\Entities\User;
+use Espo\ORM\Name\Attribute;
+use Espo\ORM\Query\UpdateBuilder;
 use Espo\Tools\OAuthServer\Entities\AccessToken;
 use Espo\Tools\OAuthServer\Entities\RefreshToken;
 use Espo\Tools\UserSecurity\Api\PostChangePasswordByRequest;
@@ -52,14 +56,30 @@ class PasswordRecoveryTest extends BaseTestCase
      */
     public function testRequestEmailAddressMatch(): void
     {
-        $user = $this->createUser([
-            User::FIELD_USER_NAME => 'test-user',
-            Field::EMAIL_ADDRESS => 'test.user@example.com',
-        ]);
+        $em = $this->getEntityManager();
+
+        $user = $em->getRDBRepositoryByClass(User::class)
+            ->getNew()
+            ->setUserName('test-user')
+            ->setType(User::TYPE_REGULAR)
+            ->setEmailAddressGroup(
+                EmailAddressGroup::create([
+                    EmailAddress::create('test.user@example.com'),
+                    EmailAddress::create('test.user.secondary@example.com'),
+                ])
+            );
+
+        $em->saveEntity($user);
+        $em->refreshEntity($user);
+
+        $this->assertEquals('test.user@example.com', $user->getEmailAddress());
+        $this->assertContains('test.user.secondary@example.com', $user->getEmailAddressGroup()->getAddressList());
 
         $service = $this->getInjectableFactory()->create(RecoveryService::class);
 
         $notMatchingList = [
+            // A non-primary address.
+            'test.user.secondary@example.com',
             'test@example.com',
             'test.user@example.org',
             'test.user@exämple.com',
@@ -76,12 +96,13 @@ class PasswordRecoveryTest extends BaseTestCase
             } catch (NotFound) {}
         }
 
-        $requestCount = $this->getEntityManager()
-            ->getRDBRepositoryByClass(PasswordChangeRequest::class)
+        $requestCount = $em->getRDBRepositoryByClass(PasswordChangeRequest::class)
             ->where([PasswordChangeRequest::ATTR_USER_ID => $user->getId()])
             ->count();
 
         $this->assertEquals(0, $requestCount);
+
+        $this->processSoftDeleted($service);
 
         try {
             $service->request('Test.User@example.com', 'test-user', null);
@@ -101,13 +122,24 @@ class PasswordRecoveryTest extends BaseTestCase
         $oldPassword = 'old-password';
         $newPassword = 'new-password';
 
-        $user = $this->createUser([
-            User::FIELD_USER_NAME => 'test-user',
-            User::FIELD_PASSWORD => $oldPassword,
-        ]);
+        $passwordHash = $if->create(PasswordHash::class);
+
+        $user = $em->getRDBRepositoryByClass(User::class)
+            ->getNew()
+            ->setUserName('test-user')
+            ->setType(User::TYPE_REGULAR);
+
+        $user->set(User::FIELD_PASSWORD, $passwordHash->hash($oldPassword));
+
+        $em->saveEntity($user);
 
         // A control user whose tokens must not be affected.
-        $otherUser = $this->createUser('test-other');
+        $otherUser = $em->getRDBRepositoryByClass(User::class)
+            ->getNew()
+            ->setUserName('test-other')
+            ->setType(User::TYPE_REGULAR);
+
+        $em->saveEntity($otherUser);
 
         $authToken1 = $this->createAuthToken($user->getId());
         $authToken2 = $this->createAuthToken($user->getId());
@@ -142,8 +174,6 @@ class PasswordRecoveryTest extends BaseTestCase
         $response = $if->create(PostChangePasswordByRequest::class)->process($request);
 
         $this->assertEquals(200, $response->getStatusCode());
-
-        $passwordHash = $if->create(PasswordHash::class);
 
         $em->refreshEntity($user);
 
@@ -234,5 +264,51 @@ class PasswordRecoveryTest extends BaseTestCase
         $em->saveEntity($accessToken);
 
         return [$refreshToken, $accessToken];
+    }
+
+    /**
+     * @noinspection PhpUnhandledExceptionInspection
+     */
+    private function processSoftDeleted(RecoveryService $service): void
+    {
+        $em = $this->getEntityManager();
+
+        // A user whose email address relation is soft-deleted.
+        $user = $em->getRDBRepositoryByClass(User::class)
+            ->getNew()
+            ->setUserName('test-user-deleted')
+            ->setType(User::TYPE_REGULAR)
+            ->setEmailAddressGroup(
+                EmailAddressGroup::create([
+                    EmailAddress::create('test.user.deleted@example.com'),
+                ])
+            );
+
+        $em->saveEntity($user);
+
+        $updateQuery = UpdateBuilder::create()
+            ->in(EmailAddressEntity::RELATION_ENTITY_EMAIL_ADDRESS)
+            ->set([Attribute::DELETED => true])
+            ->where([
+                'entityId' => $user->getId(),
+                'entityType' => User::ENTITY_TYPE,
+            ])
+            ->build();
+
+        $affectedCount = $em->getQueryExecutor()->execute($updateQuery)->rowCount();
+
+        $this->assertEquals(1, $affectedCount);
+
+        try {
+            $service->request('test.user.deleted@example.com', 'test-user-deleted', null);
+
+            $this->fail("Address with a soft-deleted relation matched.");
+        } catch (NotFound) {}
+
+        $requestCount = $em->getRDBRepositoryByClass(PasswordChangeRequest::class)
+            ->where([PasswordChangeRequest::ATTR_USER_ID => $user->getId()])
+            ->count();
+
+        $this->assertEquals(0, $requestCount);
     }
 }
