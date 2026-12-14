@@ -47,6 +47,8 @@ use Exception;
 
 class MassDelete implements MassAction
 {
+    public const string NAME = 'delete';
+
     public function __construct(
         private QueryBuilder $queryBuilder,
         private Acl $acl,

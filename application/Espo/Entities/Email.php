@@ -80,6 +80,9 @@ class Email extends Entity
     /** @since 10.2.0 */
     public const string FIELD_IS_IMPORTED = 'isImported';
 
+     /** @since 10.2.0 */
+    public const string LINK_USERS = 'users';
+
     public const LINK_REPLIES = 'replies';
 
     public const ADDRESS_FROM = 'from';
