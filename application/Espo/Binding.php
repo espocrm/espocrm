@@ -239,6 +239,10 @@ class Binding implements BindingProcessor
             'globalRestriction'
         );
 
+        $binder->bindService(
+            'Espo\Core\Currency\InternalRatesProvider',
+            'internalRatesProvider'
+        );
 
         $binder->bindService(
             'Espo\\Entities\\Preferences',

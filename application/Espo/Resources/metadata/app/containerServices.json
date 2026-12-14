@@ -109,5 +109,8 @@
     },
     "instanceManager": {
         "className": "Espo\\Tools\\InstanceManager\\InstanceManager"
+    },
+    "internalRatesProvider": {
+        "className": "Espo\\Core\\Currency\\InternalRatesProvider"
     }
 }
