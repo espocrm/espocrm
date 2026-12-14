@@ -38,7 +38,7 @@ use Espo\Core\Upgrades\Util\CanonicalNameUtil;
 use Espo\Entities\Extension as ExtensionEntity;
 use Espo\ORM\EntityManager;
 use Espo\Core\Upgrades\ExtensionManager;
-use Espo\Core\Container;
+use Espo\Core\InjectableFactory;
 use Espo\Core\Utils\File\Manager as FileManager;
 
 use Espo\ORM\Name\Attribute;
@@ -51,7 +51,7 @@ use Throwable;
 class Extension implements Command
 {
     public function __construct(
-        private Container $container,
+        private InjectableFactory $injectableFactory,
         private EntityManager $entityManager,
         private FileManager $fileManager
     ) {}
@@ -291,6 +291,6 @@ class Extension implements Command
 
     private function createExtensionManager(): ExtensionManager
     {
-        return new ExtensionManager($this->container);
+        return $this->injectableFactory->create(ExtensionManager::class);
     }
 }

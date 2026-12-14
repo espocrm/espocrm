@@ -89,19 +89,22 @@ abstract class Base
     private ?DatabaseHelper $databaseHelper = null;
     private ?Helper $helper = null;
 
+    /**
+     * @param Container $container Only to be passed to package scripts.
+     */
     public function __construct(
-        private Container $container,
         private ActionManager $actionManager,
+        private Container $container,
+        private FileManager $fileManager,
+        private Log $log,
+        private Config $config,
+        private Config\SystemConfig $systemConfig,
+        private EntityManager $entityManager,
+        private InjectableFactory $injectableFactory,
+        private DataManager $dataManager,
     ) {
         $this->params = $actionManager->getParams();
-
-        $fileManager = $container->getByClass(FileManager::class);
         $this->zipUtil = new ZipArchive($fileManager);
-    }
-
-    private function getContainer(): Container
-    {
-        return $this->container;
     }
 
     private function getParam(string $name): mixed
@@ -121,10 +124,7 @@ abstract class Base
     private function getDatabaseHelper(): DatabaseHelper
     {
         if (!isset($this->databaseHelper)) {
-            /** @var InjectableFactory $injectableFactory */
-            $injectableFactory = $this->getContainer()->get('injectableFactory');
-
-            $this->databaseHelper = $injectableFactory->create(DatabaseHelper::class);
+            $this->databaseHelper = $this->injectableFactory->create(DatabaseHelper::class);
         }
 
         return $this->databaseHelper;
@@ -132,39 +132,37 @@ abstract class Base
 
     protected function getLog(): Log
     {
-        return $this->getContainer()->getByClass(Log::class);
+        return $this->log;
     }
 
     protected function getFileManager(): FileManager
     {
-        return $this->getContainer()->getByClass(FileManager::class);
+        return $this->fileManager;
     }
 
     protected function getConfig(): Config
     {
-        return $this->getContainer()->getByClass(Config::class);
+        return $this->config;
     }
 
     protected function getSystemConfig(): Config\SystemConfig
     {
-        return $this->getContainer()->getByClass(Config\SystemConfig::class);
+        return $this->systemConfig;
     }
 
     protected function getEntityManager(): EntityManager
     {
-        return $this->getContainer()->getByClass(EntityManager::class);
+        return $this->entityManager;
     }
 
     protected function getInjectableFactory(): InjectableFactory
     {
-        return $this->getContainer()->getByClass(InjectableFactory::class);
+        return $this->injectableFactory;
     }
 
     protected function createConfigWriter(): ConfigWriter
     {
-        $injectableFactory = $this->getContainer()->getByClass(InjectableFactory::class);
-
-        return $injectableFactory->create(ConfigWriter::class);
+        return $this->injectableFactory->create(ConfigWriter::class);
     }
 
     /**
@@ -419,7 +417,7 @@ abstract class Base
         try {
             assert(method_exists($script, 'run'));
 
-            $script->run($this->getContainer(), $this->scriptParams);
+            $script->run($this->container, $this->scriptParams);
         } catch (Throwable $e) {
             $this->throwErrorAndRemovePackage(exception: $e);
         }
@@ -895,10 +893,8 @@ abstract class Base
     protected function systemRebuild(): bool
     {
         try {
-            $dataManager = $this->getContainer()->getByClass(DataManager::class);
-
-            $dataManager->rebuild();
-            $dataManager->updateAppTimestamp();
+            $this->dataManager->rebuild();
+            $this->dataManager->updateAppTimestamp();
 
             return true;
         } catch (Throwable $e) {
@@ -944,9 +940,7 @@ abstract class Base
      */
     protected function clearCache(): void
     {
-        $dataManager = $this->getContainer()->getByClass(DataManager::class);
-
-        $dataManager->clearCache();
+        $this->dataManager->clearCache();
     }
 
     /**

@@ -63,7 +63,7 @@ $app->setupSystemUser();
 $config = $app->getContainer()->get('config');
 $entityManager = $app->getContainer()->get('entityManager');
 
-$upgradeManager = new ExtensionManager($app->getContainer());
+$upgradeManager = $app->getInjectableFactory()->create(ExtensionManager::class);
 
 echo "Starting installation process...\n";
 

@@ -32,8 +32,8 @@ namespace Espo\Controllers;
 use Espo\Core\Exceptions\BadRequest;
 use Espo\Core\Exceptions\Error;
 use Espo\Core\Exceptions\Forbidden;
-use Espo\Core\Container;
 use Espo\Core\DataManager;
+use Espo\Core\InjectableFactory;
 use Espo\Core\Api\Request;
 use Espo\Core\Utils\Config;
 use Espo\Tools\AdminNotifications\Manager;
@@ -48,7 +48,7 @@ class Admin
      * @throws Forbidden
      */
     public function __construct(
-        private Container $container,
+        private InjectableFactory $injectableFactory,
         private Config $config,
         private User $user,
         private Manager $adminNotificationManager,
@@ -109,7 +109,7 @@ class Admin
             throw new BadRequest();
         }
 
-        $upgradeManager = new UpgradeManager($this->container);
+        $upgradeManager = $this->injectableFactory->create(UpgradeManager::class);
 
         $upgradeId = $upgradeManager->upload($data);
         $manifest = $upgradeManager->getManifest();
@@ -130,7 +130,7 @@ class Admin
 
         $this->assertUpgradeAllowed();
 
-        $upgradeManager = new UpgradeManager($this->container);
+        $upgradeManager = $this->injectableFactory->create(UpgradeManager::class);
 
         $upgradeManager->install(get_object_vars($data));
 

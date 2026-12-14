@@ -45,7 +45,7 @@ class GeneralTest extends \tests\integration\Core\BaseTestCase
         $fileData = file_get_contents($this->normalizePath($this->packagePath));
         $fileData = 'data:application/zip;base64,' . base64_encode($fileData);
 
-        $upgradeManager = new UpgradeManager($this->getContainer());
+        $upgradeManager = $this->getInjectableFactory()->create(UpgradeManager::class);
         $upgradeId = $upgradeManager->upload($fileData);
 
         $this->assertStringMatchesFormat('%x', $upgradeId);
@@ -60,7 +60,7 @@ class GeneralTest extends \tests\integration\Core\BaseTestCase
     {
         $upgradeId = $this->testUpload();
 
-        $upgradeManager = new UpgradeManager($this->getContainer());
+        $upgradeManager = $this->getInjectableFactory()->create(UpgradeManager::class);
 
         $upgradeManager->install(['id' => $upgradeId]);
 
@@ -82,7 +82,7 @@ class GeneralTest extends \tests\integration\Core\BaseTestCase
 
         $upgradeId = $this->testInstall();
 
-        $upgradeManager = new UpgradeManager($this->getContainer());
+        $upgradeManager = $this->getInjectableFactory()->create(UpgradeManager::class);
         $upgradeManager->uninstall(array('id' => $upgradeId));
     }
 
@@ -92,7 +92,7 @@ class GeneralTest extends \tests\integration\Core\BaseTestCase
 
         $upgradeId = $this->testInstall();
 
-        $upgradeManager = new UpgradeManager($this->getContainer());
+        $upgradeManager = $this->getInjectableFactory()->create(UpgradeManager::class);
         $upgradeManager->delete(['id' => $upgradeId]);
     }
 }

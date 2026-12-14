@@ -77,7 +77,7 @@ class UpgradeStep implements Command
 
         $app->setupSystemUser();
 
-        $upgradeManager = new UpgradeManager($app->getContainer());
+        $upgradeManager = $app->getInjectableFactory()->create(UpgradeManager::class);
 
         try {
             $upgradeManager->runInstallStep($stepName, $params);

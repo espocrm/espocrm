@@ -29,13 +29,18 @@
 
 namespace tests\unit\Espo\Core\Upgrades;
 
+use Espo\Core\Binding\BindingContainer;
 use Espo\Core\Container;
+use Espo\Core\DataManager;
+use Espo\Core\InjectableFactory;
 use Espo\Core\Upgrades\ActionManager;
 use Espo\Core\Upgrades\Base;
+use Espo\Core\Utils\Config;
+use Espo\Core\Utils\File\Manager as FileManager;
+use Espo\Core\Utils\Log;
+use Espo\ORM\EntityManager;
 use PHPUnit\Framework\TestCase;
 use tests\unit\ReflectionHelper;
-
-use Espo\Core\Utils\File\Manager as FileManager;
 
 class ActionManagerTest extends TestCase
 {
@@ -60,22 +65,25 @@ class ActionManagerTest extends TestCase
 
     protected function setUp(): void
     {
-        $this->objects['container'] = $container = $this->createMock(Container::class);
+        $injectableFactory = $this->createMock(InjectableFactory::class);
 
-        $fileManager = $this->createMock(FileManager::class);
-
-        $container
-            ->expects($this->any())
-            ->method('getByClass')
-            ->willReturnMap(
-                [
-                    [FileManager::class, $fileManager],
-                ]
-            );
+        $injectableFactory
+            ->method('createWithBinding')
+            ->willReturnCallback(fn (string $className, BindingContainer $bindingContainer) => new $className(
+                actionManager: $bindingContainer->getByInterface(ActionManager::class)->getValue(),
+                container: $this->createMock(Container::class),
+                fileManager: $this->createMock(FileManager::class),
+                log: $this->createMock(Log::class),
+                config: $this->createMock(Config::class),
+                systemConfig: $this->createMock(Config\SystemConfig::class),
+                entityManager: $this->createMock(EntityManager::class),
+                injectableFactory: $injectableFactory,
+                dataManager: $this->createMock(DataManager::class),
+            ));
 
         $this->object = new ActionManager(
             $this->params['name'],
-            $container,
+            $injectableFactory,
             $this->params['params']
         );
 

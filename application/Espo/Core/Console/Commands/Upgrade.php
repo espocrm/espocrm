@@ -416,7 +416,7 @@ class Upgrade implements Command
 
             $app->setupSystemUser();
 
-            $this->upgradeManager = new UpgradeManager($app->getContainer());
+            $this->upgradeManager = $app->getInjectableFactory()->create(UpgradeManager::class);
         }
 
         return $this->upgradeManager;

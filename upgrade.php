@@ -70,7 +70,7 @@ $app->setupSystemUser();
 $config = $app->getContainer()->get('config');
 $entityManager = $app->getContainer()->get('entityManager');
 
-$upgradeManager = new UpgradeManager($app->getContainer());
+$upgradeManager = $app->getInjectableFactory()->create(UpgradeManager::class);
 
 echo "Current version is " . $config->get('version') . "\n";
 echo "Starting upgrade process...\n";

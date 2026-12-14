@@ -29,8 +29,9 @@
 
 namespace Espo\Core\Upgrades;
 
-use Espo\Core\Container;
+use Espo\Core\Binding\BindingContainerBuilder;
 use Espo\Core\Exceptions\Error;
+use Espo\Core\InjectableFactory;
 use Espo\Core\Upgrades\Actions\Base as ActionBase;
 
 /**
@@ -51,7 +52,7 @@ use Espo\Core\Upgrades\Actions\Base as ActionBase;
 class ActionManager
 {
     private string $managerName;
-    private Container $container;
+    private InjectableFactory $injectableFactory;
     /** @var array<string, array<string, ActionBase>> */
     private $objects;
     protected ?string $currentAction;
@@ -61,10 +62,10 @@ class ActionManager
     /**
      * @param array<string, mixed> $params
      */
-    public function __construct(string $managerName, Container $container, array $params)
+    public function __construct(string $managerName, InjectableFactory $injectableFactory, array $params)
     {
         $this->managerName = $managerName;
-        $this->container = $container;
+        $this->injectableFactory = $injectableFactory;
 
         $params['name'] = $managerName;
         $this->params = $params;
@@ -73,11 +74,6 @@ class ActionManager
     protected function getManagerName(): string
     {
         return $this->managerName;
-    }
-
-    protected function getContainer(): Container
-    {
-        return $this->container;
     }
 
     public function setAction(string $action): void
@@ -148,7 +144,12 @@ class ActionManager
 
             /** @var class-string<ActionBase> $class */
 
-            $this->objects[$managerName][$actionName] = new $class($this->container, $this);
+            $bindingContainer = BindingContainerBuilder::create()
+                ->bindInstance(ActionManager::class, $this)
+                ->build();
+
+            $this->objects[$managerName][$actionName] =
+                $this->injectableFactory->createWithBinding($class, $bindingContainer);
         }
 
         return $this->objects[$managerName][$actionName];

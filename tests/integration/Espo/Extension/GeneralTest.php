@@ -71,7 +71,7 @@ class GeneralTest extends BaseTestCase
 
         $extensionId = $this->testUninstall();
 
-        $extensionManager = new ExtensionManager($this->getContainer());
+        $extensionManager = $this->getInjectableFactory()->create(ExtensionManager::class);
         $extensionManager->delete(['id' => $extensionId]);
 
         $this->assertFileDoesNotExist('data/.backup/extensions/' . $extensionId);
@@ -94,7 +94,7 @@ class GeneralTest extends BaseTestCase
 
     private function upload(string $fileData): string
     {
-        $extensionManager = new ExtensionManager($this->getContainer());
+        $extensionManager = $this->getInjectableFactory()->create(ExtensionManager::class);
         $extensionId = $extensionManager->upload($fileData);
 
         $this->assertStringMatchesFormat('%x', $extensionId);
@@ -108,7 +108,7 @@ class GeneralTest extends BaseTestCase
     {
         $extensionId = $this->testUpload();
 
-        $extensionManager = new ExtensionManager($this->getContainer());
+        $extensionManager = $this->getInjectableFactory()->create(ExtensionManager::class);
         $extensionManager->install(['id' => $extensionId]);
 
         $this->assertFileExists('data/upload/extensions/' . $extensionId . 'z');
@@ -149,7 +149,7 @@ class GeneralTest extends BaseTestCase
             ])
         );
 
-        $extensionManager = new ExtensionManager($this->getContainer());
+        $extensionManager = $this->getInjectableFactory()->create(ExtensionManager::class);
         $extensionManager->install(['id' => $extensionId]);
 
         $this->assertNotSame($previousId, $extensionId);
@@ -225,7 +225,7 @@ class GeneralTest extends BaseTestCase
 
         $listBefore = $this->getUploadedPackageList();
 
-        $extensionManager = new ExtensionManager($this->getContainer());
+        $extensionManager = $this->getInjectableFactory()->create(ExtensionManager::class);
 
         try {
             $extensionManager->upload($fileData);
@@ -296,7 +296,7 @@ class GeneralTest extends BaseTestCase
     {
         $extensionId = $this->testUpgrade();
 
-        $extensionManager = new ExtensionManager($this->getContainer());
+        $extensionManager = $this->getInjectableFactory()->create(ExtensionManager::class);
         $extensionManager->uninstall(['id' => $extensionId]);
 
         $this->assertFileDoesNotExist('data/.backup/extensions/' . $extensionId);

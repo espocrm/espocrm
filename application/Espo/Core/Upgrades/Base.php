@@ -29,8 +29,8 @@
 
 namespace Espo\Core\Upgrades;
 
-use Espo\Core\Container;
 use Espo\Core\Exceptions\Error;
+use Espo\Core\InjectableFactory;
 
 /**
  * @phpstan-import-type Manifest from ActionManager
@@ -48,9 +48,13 @@ abstract class Base
     const UNINSTALL = 'uninstall';
     const DELETE = 'delete';
 
-    public function __construct(Container $container)
+    public function __construct(InjectableFactory $injectableFactory)
     {
-        $this->actionManager = new ActionManager($this->name ?? '', $container, $this->params);
+        $this->actionManager = new ActionManager(
+            managerName: $this->name ?? '',
+            injectableFactory: $injectableFactory,
+            params: $this->params,
+        );
     }
 
     /**

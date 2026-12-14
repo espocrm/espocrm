@@ -29,7 +29,9 @@
 
 namespace tests\unit\Espo\Core\Upgrades\Actions;
 
+use Espo\Core\DataManager;
 use Espo\Core\Utils\Id\RecordIdGenerator;
+use Espo\ORM\EntityManager;
 use PHPUnit\Framework\Attributes\DataProvider;
 use PHPUnit\Framework\TestCase;
 use tests\unit\ReflectionHelper;
@@ -89,14 +91,6 @@ class BaseTest extends TestCase
 
         $systemConfig = $this->createMock(Config\SystemConfig::class);
 
-        $map = [
-            [Config::class, $this->config],
-            [FileManager::class, $this->fileManager],
-            [InjectableFactory::class, $injectableFactory],
-            [Log::class, $log],
-            [Config\SystemConfig::class, $systemConfig]
-        ];
-
         $idGenerator = $this->createMock(RecordIdGenerator::class);
         $idGenerator
             ->expects($this->any())
@@ -116,18 +110,23 @@ class BaseTest extends TestCase
             ->with(ConfigWriter::class)
             ->willReturn($configWriter);
 
-        $container
-            ->expects($this->any())
-            ->method('getByClass')
-            ->willReturnMap($map);
-
         $actionManagerParams = $this->actionManagerParams;
         $actionManager
             ->expects($this->once())
             ->method('getParams')
             ->willReturn($actionManagerParams);
 
-        $this->object = new Base($container, $actionManager);
+        $this->object = new Base(
+            actionManager: $actionManager,
+            container: $container,
+            fileManager: $this->fileManager,
+            log: $log,
+            config: $this->config,
+            systemConfig: $systemConfig,
+            entityManager: $this->createMock(EntityManager::class),
+            injectableFactory: $injectableFactory,
+            dataManager: $this->createMock(DataManager::class),
+        );
 
         $this->reflection = new ReflectionHelper($this->object);
 
