@@ -49,9 +49,6 @@ class CountryDataProvider
     ) {
         $dataCacheAccess->init(
             key: self::CACHE_KEY,
-            loader: function () {
-                return $this->load();
-            },
         );
     }
 
@@ -60,7 +57,9 @@ class CountryDataProvider
      */
     public function get(): array
     {
-        return $this->dataCacheAccess->get();
+        return $this->dataCacheAccess->get(
+            loader: fn () => $this->load(),
+        );
     }
 
     /**

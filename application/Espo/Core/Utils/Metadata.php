@@ -70,12 +70,10 @@ class Metadata
 
         $this->objectData->init(
             key: $this->objCacheKey,
-            loader: fn () => $this->builder->build(),
         );
 
         $this->data->init(
             key: $this->cacheKey,
-            loader: fn () => $this->getObjectConvertedToAssoc(),
         );
     }
 
@@ -97,7 +95,7 @@ class Metadata
      */
     private function getData(): array
     {
-        return $this->data->get();
+        return $this->getDataInternal();
     }
 
     /**
@@ -109,7 +107,7 @@ class Metadata
     */
     public function get($key = null, $default = null)
     {
-        $data = $this->data->get();
+        $data = $this->getDataInternal();
 
         return Util::getValueByKey($data, $key, $default);
     }
@@ -131,7 +129,7 @@ class Metadata
      */
     public function getAll(): stdClass
     {
-        return $this->objectData->get();
+        return $this->getObjectDataInternal();
     }
 
     /**
@@ -437,8 +435,25 @@ class Metadata
      */
     private function getObjectConvertedToAssoc(): array
     {
-        $data = $this->objectData->get();
+        $data = $this->getObjectDataInternal();
 
         return Util::objectToArray($data);
+    }
+
+    /**
+     * @return array<string, mixed>
+     */
+    private function getDataInternal(): array
+    {
+        return $this->data->get(
+            loader: fn () => $this->getObjectConvertedToAssoc(),
+        );
+    }
+
+    private function getObjectDataInternal(): stdClass
+    {
+        return $this->objectData->get(
+            loader: fn () => $this->builder->build(),
+        );
     }
 }

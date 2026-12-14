@@ -46,13 +46,14 @@ class AuthorizationServerMetadataProvider
     ) {
         $this->dataCacheAccess->init(
             key: self::CACHE_KEY,
-            loader: fn () => $this->buildData(),
         );
     }
 
     public function get(): stdClass
     {
-        return $this->dataCacheAccess->get();
+        return $this->dataCacheAccess->get(
+            loader: fn () => $this->buildData(),
+        );
     }
 
     private function buildData(): stdClass

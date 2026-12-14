@@ -56,16 +56,13 @@ class Map
      * }> $dataCacheAccess
      */
     public function __construct(
-        Table $table,
+        private Table $table,
         private DataBuilder $dataBuilder,
         CacheKeyProvider $cacheKeyProvider,
         private DataCacheAccess $dataCacheAccess,
     ) {
-
         $this->dataCacheAccess->init(
             key: $cacheKeyProvider->get(),
-            loader: fn () => $this->dataBuilder->build($table),
-            validityChecker: fn ($data) => isset($data->hash),
         );
     }
 
@@ -74,7 +71,7 @@ class Map
      */
     public function getData(): stdClass
     {
-        $data = ObjectUtil::clone($this->dataCacheAccess->get());
+        $data = ObjectUtil::clone($this->getDataInternal());
 
         unset($data->hash);
 
@@ -88,7 +85,7 @@ class Map
      */
     public function getHash(): string
     {
-        return $this->dataCacheAccess->get()->hash;
+        return $this->getDataInternal()->hash;
     }
 
     /**
@@ -119,7 +116,7 @@ class Map
             return $this->forbiddenAttributesCache[$key];
         }
 
-        $data = $this->dataCacheAccess->get();
+        $data = $this->getDataInternal();
 
         $fieldTableQuickAccess = $data->fieldTableQuickAccess;
 
@@ -193,7 +190,7 @@ class Map
             return $this->forbiddenFieldsCache[$key];
         }
 
-        $data = $this->dataCacheAccess->get();
+        $data = $this->getDataInternal();
 
         $fieldTableQuickAccess = $data->fieldTableQuickAccess;
 
@@ -237,5 +234,13 @@ class Map
         $this->forbiddenFieldsCache[$key] = $fieldList;
 
         return $fieldList;
+    }
+
+    private function getDataInternal(): stdClass
+    {
+        return $this->dataCacheAccess->get(
+            loader: fn () => $this->dataBuilder->build($this->table),
+            validityChecker: fn ($data) => isset($data->hash),
+        );
     }
 }

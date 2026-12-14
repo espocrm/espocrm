@@ -77,7 +77,6 @@ class Manager
 
         $this->dataCacheAccess->init(
             key: $this->cacheKey,
-            loader: fn () => $this->buildData(),
         );
 
         $this->eventDispatcher->subscribe(UpdateGlobal::class, function (UpdateGlobal $event, Context $context) {
@@ -120,7 +119,7 @@ class Manager
      */
     public function addEvent(string $event): void
     {
-        $data = $this->dataCacheAccess->get();
+        $data = $this->getDataInternal();
 
         $data[$event] = true;
 
@@ -148,7 +147,7 @@ class Manager
             return;
         }
 
-        $data = $this->dataCacheAccess->get();
+        $data = $this->getDataInternal();
 
         unset($data[$event]);
 
@@ -160,7 +159,7 @@ class Manager
 
     private function eventExists(string $event): bool
     {
-        $data = $this->dataCacheAccess->get();
+        $data = $this->getDataInternal();
 
         return isset($data[$event]);
     }
@@ -327,5 +326,15 @@ class Manager
         $this->entityManager->saveEntity($item);
 
         $this->logDebugEvent($itemEvent, $entity);
+    }
+
+    /**
+     * @return array<string, mixed>
+     */
+    private function getDataInternal(): array
+    {
+        return $this->dataCacheAccess->get(
+            loader: fn () => $this->buildData(),
+        );
     }
 }

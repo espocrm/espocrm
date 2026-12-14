@@ -59,22 +59,6 @@ class InternalRatesProvider
     ) {
         $this->dataCacheAccess->init(
             key: $this->cacheKey,
-            loader: function () {
-                if (!$this->today || $this->base === null) {
-                    throw new LogicException();
-                }
-
-                return $this->buildData($this->today, $this->base);
-            },
-            validityChecker: function (stdClass $data): bool {
-                if (!$this->today) {
-                    throw new LogicException();
-                }
-
-                $date = $data->date ?? null;
-
-                return $date === $this->today->toString();
-            },
         );
 
         $this->eventDispatcher->subscribe(CurrencyRateUpdate::class, function () {
@@ -92,7 +76,24 @@ class InternalRatesProvider
         $this->today = $today;
         $this->base = $base;
 
-        $data = $this->dataCacheAccess->get();
+        $data = $this->dataCacheAccess->get(
+            loader: function () {
+                if (!$this->today || $this->base === null) {
+                    throw new LogicException();
+                }
+
+                return $this->buildData($this->today, $this->base);
+            },
+            validityChecker: function (stdClass $data): bool {
+                if (!$this->today) {
+                    throw new LogicException();
+                }
+
+                $date = $data->date ?? null;
+
+                return $date === $this->today->toString();
+            },
+        );
 
         if (!property_exists($data, 'rates')) {
             throw new RuntimeException("Corrupted cache data in '$this->cacheKey'.");

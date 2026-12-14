@@ -84,15 +84,16 @@ class GlobalRestriction
 
     private string $cacheKey = 'entityAcl';
 
+    /**
+     * @param DataCacheAccess<stdClass> $dataCacheAccess
+     */
     public function __construct(
         private Metadata $metadata,
         private FieldUtil $fieldUtil,
         private DataCacheAccess $dataCacheAccess,
     ) {
-
         $this->dataCacheAccess->init(
             key: $this->cacheKey,
-            loader: fn () => $this->buildData(),
         );
     }
 
@@ -195,7 +196,7 @@ class GlobalRestriction
      */
     public function getScopeRestrictedFieldList(string $scope, string $type): array
     {
-        $data = $this->dataCacheAccess->get();
+        $data = $this->getData();
 
         return $data->$scope->fields->$type ?? [];
     }
@@ -206,7 +207,7 @@ class GlobalRestriction
      */
     public function getScopeRestrictedAttributeList(string $scope, string $type): array
     {
-        $data = $this->dataCacheAccess->get();
+        $data = $this->getData();
 
         return $data->$scope->attributes->$type ?? [];
     }
@@ -217,8 +218,15 @@ class GlobalRestriction
      */
     public function getScopeRestrictedLinkList(string $scope, string $type): array
     {
-        $data = $this->dataCacheAccess->get();
+        $data = $this->getData();
 
         return $data->$scope->links->$type ?? [];
+    }
+
+    private function getData(): stdClass
+    {
+        return $this->dataCacheAccess->get(
+            loader: fn () => $this->buildData(),
+        );
     }
 }
