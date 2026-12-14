@@ -103,5 +103,8 @@
     },
     "pipelineDataProvider": {
         "className": "Espo\\Tools\\Pipeline\\PipelineDataProvider"
+    },
+    "globalRestriction": {
+        "className": "Espo\\Core\\Acl\\GlobalRestriction"
     }
 }
