@@ -32,17 +32,13 @@ namespace tests\integration\Espo\Actions;
 use Espo\Core\MassAction\Api\PostProcess;
 use Espo\Entities\User;
 use Espo\Modules\Crm\Entities\Account;
-
 use Espo\Core\MassAction\ServiceParams;
 use Espo\Core\MassAction\Service;
 use Espo\Core\MassAction\Params as MassActionParams;
 use Espo\Core\MassAction\Jobs\Process as JobProcess;
 use Espo\Core\Job\Job\Data as JobData;
-
 use Espo\Core\Select\SearchParams;
-
 use Espo\Core\Api\ResponseWrapper;
-use Espo\Core\Exceptions\Error;
 use Espo\Core\Exceptions\Forbidden;
 use Espo\ORM\EntityManager;
 use Espo\Modules\Crm\Entities\Contact;
