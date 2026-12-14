@@ -29,10 +29,12 @@
 
 namespace tests\integration\Espo\Extension;
 
+use Espo\Core\Exceptions\Error;
 use Espo\Core\Upgrades\ExtensionManager;
 use Espo\Entities\Extension;
 use Espo\Entities\User;
 use integration\Core\NoTransaction;
+use PHPUnit\Framework\Attributes\DataProvider;
 use tests\integration\Core\BaseTestCase;
 use ZipArchive;
 
@@ -80,10 +82,6 @@ class GeneralTest extends BaseTestCase
         $this->assertFileDoesNotExist('application/Espo/Modules/Test/Resources/metadata/scopes/TestEntity.json');
         $this->assertFileDoesNotExist('client/modules/test');
         $this->assertFileDoesNotExist('client/modules/test/src/views/test-entity/fields/custom-type.js');
-
-        $this->assertFileExists('vendor/symfony');
-        $this->assertFileExists('extension.php');
-        $this->assertFileExists('upgrade.php');
     }
 
     private function testUpload(): string
@@ -122,10 +120,6 @@ class GeneralTest extends BaseTestCase
         $this->assertFileExists('client/modules/test');
         $this->assertFileExists('client/modules/test/src/views/test-entity/fields/custom-type.js');
 
-        $this->assertFileDoesNotExist('vendor/symfony');
-        $this->assertFileDoesNotExist('extension.php');
-        $this->assertFileDoesNotExist('upgrade.php');
-
         $extension = $this->getEntityManager()
             ->getRDBRepositoryByClass(Extension::class)
             ->getById($extensionId);
@@ -152,13 +146,6 @@ class GeneralTest extends BaseTestCase
             $this->createPackageData([
                 'name' => 'Test-Extension',
                 'version' => '1.0.1',
-                // A directory deleted by the previous version must be backed up after the previous version
-                // is uninstalled, so it can be restored on uninstall.
-                'delete' => [
-                    'upgrade.php',
-                    'vendor/symfony',
-                    'extension.php',
-                ],
             ])
         );
 
@@ -197,19 +184,82 @@ class GeneralTest extends BaseTestCase
         $this->assertFileExists('application/Espo/Modules/Test/Resources/metadata/scopes/TestEntity.json');
         $this->assertFileExists('client/modules/test/src/views/test-entity/fields/custom-type.js');
 
-        $this->assertFileDoesNotExist('vendor/symfony');
-        $this->assertFileDoesNotExist('extension.php');
-        $this->assertFileDoesNotExist('upgrade.php');
-
         return $extensionId;
     }
 
     /**
-     * Creates a copy of the test package with manifest values overridden.
+     * @return array<string, array{array<string, mixed>, array<string, string>, string}>
+     */
+    public static function forbiddenPackageItemProvider(): array
+    {
+        return [
+            'delete' => [
+                ['delete' => ['upgrade.php']],
+                [],
+                "The manifest parameter 'delete' is not allowed in extensions.",
+            ],
+            'deleteBeforeCopy' => [
+                ['deleteBeforeCopy' => ['upgrade.php']],
+                [],
+                "The manifest parameter 'deleteBeforeCopy' is not allowed in extensions.",
+            ],
+            'vendorFiles' => [
+                [],
+                ['vendorFiles/test/test.php' => '<?php'],
+                "The 'vendorFiles' directory is not allowed in extensions.",
+            ],
+        ];
+    }
+
+    /**
+     * @param array<string, mixed> $manifestOverrides
+     * @param array<string, string> $files
+     */
+    #[NoTransaction]
+    #[DataProvider('forbiddenPackageItemProvider')]
+    public function testUploadForbiddenPackageItem(array $manifestOverrides, array $files, string $message): void
+    {
+        $this->authenticate('admin');
+
+        $fileData = $this->createPackageData($manifestOverrides, $files);
+
+        $listBefore = $this->getUploadedPackageList();
+
+        $extensionManager = new ExtensionManager($this->getContainer());
+
+        try {
+            $extensionManager->upload($fileData);
+
+            $this->fail('The upload is expected to be rejected.');
+        } catch (Error $e) {
+            $this->assertSame($message, $e->getMessage());
+        }
+
+        // The rejected package is removed.
+        $this->assertSame($listBefore, $this->getUploadedPackageList());
+    }
+
+    /**
+     * @return string[]
+     */
+    private function getUploadedPackageList(): array
+    {
+        $dir = 'data/upload/extensions';
+
+        if (!is_dir($dir)) {
+            return [];
+        }
+
+        return array_values(array_diff(scandir($dir), ['.', '..']));
+    }
+
+    /**
+     * Creates a copy of the test package with manifest values overridden and files added.
      *
      * @param array<string, mixed> $manifestOverrides
+     * @param array<string, string> $files File contents by path in the package.
      */
-    private function createPackageData(array $manifestOverrides): string
+    private function createPackageData(array $manifestOverrides, array $files = []): string
     {
         $path = tempnam(sys_get_temp_dir(), 'espo-extension-test-');
 
@@ -228,6 +278,11 @@ class GeneralTest extends BaseTestCase
         $manifest = array_merge($manifest, $manifestOverrides);
 
         $zip->addFromString('manifest.json', json_encode($manifest, JSON_PRETTY_PRINT | JSON_UNESCAPED_SLASHES));
+
+        foreach ($files as $filePath => $contents) {
+            $zip->addFromString($filePath, $contents);
+        }
+
         $zip->close();
 
         $fileData = file_get_contents($path);
@@ -252,10 +307,6 @@ class GeneralTest extends BaseTestCase
         $this->assertFileDoesNotExist('application/Espo/Modules/Test/Resources/metadata/scopes/TestEntity.json');
         $this->assertFileDoesNotExist('client/modules/test');
         $this->assertFileDoesNotExist('client/modules/test/src/views/test-entity/fields/custom-type.js');
-
-        $this->assertFileExists('vendor/symfony');
-        $this->assertFileExists('extension.php');
-        $this->assertFileExists('upgrade.php');
 
         return $extensionId;
     }

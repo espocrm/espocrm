@@ -73,6 +73,16 @@ class BaseTest extends TestCase
         $actionManager = $this->createMock(ActionManager::class);
         $this->config = $this->createMock(Config::class);
         $this->fileManager = $this->createMock(FileManager::class);
+
+        // The setUp creates a real package directory with a manifest file.
+        $this->fileManager
+            ->method('exists')
+            ->willReturnCallback(fn (string $path) => file_exists($path));
+
+        $this->fileManager
+            ->method('isDir')
+            ->willReturnCallback(fn (string $path) => is_dir($path));
+
         $injectableFactory = $this->createMock(InjectableFactory::class);
         $configWriter = $this->createMock(ConfigWriter::class);
         $log = $this->createMock(Log::class);
@@ -122,7 +132,6 @@ class BaseTest extends TestCase
         $this->reflection = new ReflectionHelper($this->object);
 
         /** @noinspection PhpArgumentWithoutNamedIdentifierInspection */
-        /** @noinspection SpellCheckingInspection */
         $this->reflection->setProperty('processId', 'ngkdf54n566n45');
 
         /* create a package directory with manifest.json file */
@@ -233,15 +242,13 @@ class BaseTest extends TestCase
     }
 
     #[DataProvider('acceptableVersions')]
-    public function testCheckVersions($versions, $currentVersion = null)
+    public function testAssertVersions($versions, $currentVersion = null)
     {
         if (!isset($currentVersion)) {
             $currentVersion = $this->currentVersion;
         }
 
-        $this->assertTrue(
-            $this->reflection->invokeMethod('checkVersions', [$versions, $currentVersion, 'error'])
-        );
+        $this->reflection->invokeMethod('assertVersions', [$versions, $currentVersion, 'error']);
     }
 
     static public function unacceptableVersions()
@@ -257,7 +264,7 @@ class BaseTest extends TestCase
     }
 
     #[DataProvider('unacceptableVersions')]
-    public function testCheckVersionsException($versions, $currentVersion = null)
+    public function testAssertVersionsException($versions, $currentVersion = null)
     {
         if (!isset($currentVersion)) {
             $currentVersion = $this->currentVersion;
@@ -270,15 +277,15 @@ class BaseTest extends TestCase
             ->method('has')
             ->willReturn(false);
 
-        $this->reflection->invokeMethod('checkVersions', [$versions, $currentVersion, 'error']);
+        $this->reflection->invokeMethod('assertVersions', [$versions, $currentVersion, 'error']);
     }
 
-    public function testIsAcceptableEmpty()
+    public function testAssertAcceptableEmpty()
     {
         $version = [];
 
         $this->reflection->setProperty('data', ['manifest' => ['acceptableVersions' => $version]]);
-        $this->assertTrue($this->reflection->invokeMethod('isAcceptable') );
+        $this->reflection->invokeMethod('assertAcceptable');
     }
 
     public function testGetPath(): void
@@ -297,16 +304,16 @@ class BaseTest extends TestCase
         $this->assertEquals( $backupPath, $this->reflection->invokeMethod('getPath', ['backupPath']) );
     }
 
-    public function testCheckPackageType()
+    public function testAssertPackageType()
     {
         $this->reflection->setProperty('data', ['manifest' => []]);
-        $this->assertTrue( $this->reflection->invokeMethod('checkPackageType') );
+        $this->reflection->invokeMethod('assertPackageType');
 
         $this->reflection->setProperty('data', ['manifest' => ['type' => 'extension']]);
-        $this->assertTrue( $this->reflection->invokeMethod('checkPackageType') );
+        $this->reflection->invokeMethod('assertPackageType');
     }
 
-    public function testCheckPackageTypeUpgrade()
+    public function testAssertPackageTypeUpgrade()
     {
         $this->expectException('Espo\Core\Exceptions\Error');
 
@@ -317,6 +324,6 @@ class BaseTest extends TestCase
 
         $this->reflection->setProperty('data', ['manifest' => ['type' => 'upgrade']]);
 
-        $this->assertTrue( $this->reflection->invokeMethod('checkPackageType') );
+        $this->reflection->invokeMethod('assertPackageType');
     }
 }

@@ -55,10 +55,15 @@ use Throwable;
  */
 abstract class Base
 {
-    /** Directory name of files in a package. */
-    protected const FILES = 'files';
-    /** Directory name of scripts in a package. */
-    protected const SCRIPTS = 'scripts';
+    /**
+     * Directory name of files in a package.
+     */
+    protected const string FILES = 'files';
+
+    /**
+     * Directory name of scripts in a package.
+     */
+    protected const string SCRIPTS = 'scripts';
 
     private string $defaultPackageType = 'extension';
     private string $vendorDirName = 'vendor';
@@ -169,8 +174,8 @@ abstract class Base
         string $errorMessage = '',
         bool $deletePackage = true,
         bool $systemRebuild = true,
-        ?Throwable $exception = null
-    ): void {
+        ?Throwable $exception = null,
+    ): never {
 
         if ($deletePackage) {
             $this->deletePackageFiles();
@@ -240,16 +245,18 @@ abstract class Base
      *
      * @throws Error
      */
-    protected function isAcceptable(): bool
+    protected function assertAcceptable(): void
     {
         $manifest = $this->getManifest();
 
-        $res = $this->checkPackageType();
+        $this->assertPackageType();
+        $this->assertRestrictions();
 
         if (isset($manifest['php'])) {
-            $res &= $this->checkVersions(
-                $manifest['php'], System::getPhpVersion(),
-                'Your PHP version ({version}) is not supported. Required version: {requiredVersion}.'
+            $this->assertVersions(
+                versionList: $manifest['php'],
+                currentVersion: System::getPhpVersion(),
+                errorMessage: 'Your PHP version ({version}) is not supported. Required version: {requiredVersion}.',
             );
         }
 
@@ -262,11 +269,11 @@ abstract class Base
                 $databaseVersion = $databaseHelper->getVersion();
 
                 if ($databaseVersion) {
-                    $res &= $this->checkVersions(
-                        $manifest['database'][$databaseTypeLc],
-                        $databaseVersion,
-                        'Your '. $databaseType .
-                        ' version ({version}) is not supported. Required version: {requiredVersion}.'
+                    $this->assertVersions(
+                        versionList: $manifest['database'][$databaseTypeLc],
+                        currentVersion: $databaseVersion,
+                        errorMessage: "Your $databaseType version ({version}) is not supported. " .
+                            "Required version: {requiredVersion}."
                     );
                 }
             }
@@ -276,34 +283,28 @@ abstract class Base
 
         // Skip @@version for extension development.
         if (isset($manifest['acceptableVersions']) && $version !== '@@version') {
-            $res &= $this->checkVersions(
-                $manifest['acceptableVersions'],
-                $version,
-                'Your EspoCRM version ({version}) is not supported. Required version: {requiredVersion}.'
+            $this->assertVersions(
+                versionList: $manifest['acceptableVersions'],
+                currentVersion: $version,
+                errorMessage: 'Your EspoCRM version ({version}) is not supported. Required version: {requiredVersion}.',
             );
         }
 
         if (!empty($manifest['dependencies'])) {
-            $res &= $this->checkDependencies($manifest['dependencies']);
+            $this->assertDependencies($manifest['dependencies']);
         }
 
-        $res &= $this->checkConflict();
-
-        return (bool) $res;
+        $this->assertConflict();
     }
 
     /**
      * @param string[]|string $versionList
      * @throws Error
      */
-    public function checkVersions($versionList, ?string $currentVersion, string $errorMessage = ''): bool
+    public function assertVersions($versionList, string $currentVersion, string $errorMessage = ''): void
     {
         if (empty($versionList)) {
-            return true;
-        }
-
-        if (!$currentVersion) {
-            return false;
+            return;
         }
 
         if (is_string($versionList)) {
@@ -322,7 +323,7 @@ abstract class Base
             }
 
             if ($isInRange) {
-                return true;
+                return;
             }
         }
 
@@ -342,18 +343,15 @@ abstract class Base
         }
 
         $this->throwErrorAndRemovePackage($errorMessage);
-
-        return false;
     }
 
     /**
      * @throws Error
      */
-    private function checkPackageType(): bool
+    private function assertPackageType(): void
     {
         $manifest = $this->getManifest();
 
-        /** check package type */
         $type = strtolower($this->getParam('name'));
 
         $manifestType = isset($manifest['type']) ? strtolower($manifest['type']) : $this->defaultPackageType;
@@ -362,33 +360,40 @@ abstract class Base
             $this->throwErrorAndRemovePackage('Unknown package type.');
         }
 
-        if ($type != $manifestType) {
+        if ($type !== $manifestType) {
             $uType = ucfirst($type);
 
-            $this->throwErrorAndRemovePackage(
-                "Wrong package type. You cannot install $manifestType package via $uType Manager.");
-        }
+            $message = "Wrong package type. You cannot install $manifestType package via $uType Manager.";
 
-        return true;
+            $this->throwErrorAndRemovePackage($message);
+        }
     }
 
     /**
      * @param array<string, string[]|string> $dependencyList
+     * @throws Error
+     * @noinspection PhpDocRedundantThrowsInspection
      */
-    protected function checkDependencies(array $dependencyList): bool
-    {
-        return true;
-    }
+    protected function assertDependencies(array $dependencyList): void
+    {}
 
     /**
      * Check whether the package version is known to be incompatible with the current EspoCRM version.
      *
      * @throws Error
+     * @noinspection PhpDocRedundantThrowsInspection
      */
-    protected function checkConflict(): bool
-    {
-        return true;
-    }
+    protected function assertConflict(): void
+    {}
+
+    /**
+     * Check that the package does not contain manifest parameters or directories not allowed for the package type.
+     *
+     * @throws Error
+     * @noinspection PhpDocRedundantThrowsInspection
+     */
+    protected function assertRestrictions(): void
+    {}
 
     /**
      * Run a script by a type.
@@ -436,7 +441,7 @@ abstract class Base
 
         $beforeInstallScript = Util::concatPath([$packagePath, self::SCRIPTS, $scriptName]) . '.php';
 
-        if (file_exists($beforeInstallScript)) {
+        if ($this->getFileManager()->exists($beforeInstallScript)) {
             return $beforeInstallScript;
         }
 
@@ -510,7 +515,7 @@ abstract class Base
             );
 
             foreach ($deleteList as $itemPath) {
-                if (is_dir($itemPath)) {
+                if ($this->getFileManager()->isDir($itemPath)) {
                     /** @var string[] $fileList */
                     $fileList = $this->getFileManager()->getFileList($itemPath, true, '', true, true);
 
@@ -617,7 +622,7 @@ abstract class Base
         $paths = $this->getFileDirs($dirPath);
 
         foreach ($paths as $filesPath) {
-            if (file_exists($filesPath)) {
+            if ($this->getFileManager()->exists($filesPath)) {
                 /** @var string[] $files */
                 $files = $this->getFileManager()->getFileList($filesPath, true, '', true, true);
 
@@ -656,8 +661,6 @@ abstract class Base
         } catch (Throwable $e) {
             $this->throwErrorAndRemovePackage(exception: $e);
         }
-
-        return false;
     }
 
     /**
@@ -718,7 +721,7 @@ abstract class Base
             $packagePath = $this->getPackagePath();
             $filesPath = Util::concatPath($packagePath, $dirPath);
 
-            if (file_exists($filesPath)) {
+            if ($this->getFileManager()->exists($filesPath)) {
                 return $filesPath;
             }
         }
@@ -743,7 +746,7 @@ abstract class Base
 
         $filesPath = Util::concatPath($packagePath, $dirNames['vendor']);
 
-        if (!file_exists($filesPath)) {
+        if (!$this->getFileManager()->exists($filesPath)) {
             return $list;
         }
 
@@ -779,7 +782,7 @@ abstract class Base
 
             $manifestPath = Util::concatPath($packagePath, $this->manifestName);
 
-            if (!file_exists($manifestPath)) {
+            if (!$this->getFileManager()->exists($manifestPath)) {
                 $this->throwErrorAndRemovePackage("It's not an Installation package.");
             }
 
@@ -809,13 +812,7 @@ abstract class Base
             'version',
         ];
 
-        foreach ($requiredFields as $fieldName) {
-            if (empty($manifest[$fieldName])) {
-                return false;
-            }
-        }
-
-        return true;
+        return array_all($requiredFields, fn ($fieldName) => !empty($manifest[$fieldName]));
     }
 
     /**
@@ -842,8 +839,12 @@ abstract class Base
         $packagePath = $packagePath ?? $this->getPackagePath();
         $packageArchivePath = $this->getPackagePath(true);
 
-        if (!file_exists($packageArchivePath)) {
-            $this->throwErrorAndRemovePackage('Package archive does not exist.', false, false);
+        if (!$this->getFileManager()->exists($packageArchivePath)) {
+            $this->throwErrorAndRemovePackage(
+                errorMessage: 'Package archive does not exist.',
+                deletePackage: false,
+                systemRebuild: false,
+            );
         }
 
         try {
@@ -851,13 +852,19 @@ abstract class Base
         } catch (Throwable $e) {
             $message = $e->getMessage();
 
-            $this->throwErrorAndRemovePackage("Unzip error. $packagePath. $message", false, false);
-
-            return;
+            $this->throwErrorAndRemovePackage(
+                errorMessage: "Unzip error. $packagePath. $message",
+                deletePackage: false,
+                systemRebuild: false,
+            );
         }
 
         if ($res === false) {
-            $this->throwErrorAndRemovePackage("Unable to unzip the file $packagePath.", false, false);
+            $this->throwErrorAndRemovePackage(
+                errorMessage: "Unable to unzip the file $packagePath.",
+                deletePackage: false,
+                systemRebuild: false,
+            );
         }
     }
 

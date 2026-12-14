@@ -103,9 +103,9 @@ class Install extends Base
         /** check if an archive is unzipped, if no then unzip */
         $packagePath = $this->getPackagePath();
 
-        if (!file_exists($packagePath)) {
+        if (!$this->getFileManager()->exists($packagePath)) {
             $this->unzipArchive();
-            $this->isAcceptable();
+            $this->assertAcceptable();
         }
     }
 
@@ -305,7 +305,7 @@ class Install extends Base
         $backupPath = $this->getPath('backupPath');
         $backupFilePath = Util::concatPath($backupPath, self::FILES);
 
-        if (!file_exists($backupFilePath)) {
+        if (!$this->getFileManager()->exists($backupFilePath)) {
             return true;
         }
 
@@ -333,8 +333,8 @@ class Install extends Base
         string $errorMessage = '',
         bool $deletePackage = true,
         bool $systemRebuild = true,
-        ?Throwable $exception = null
-    ): void {
+        ?Throwable $exception = null,
+    ): never {
 
         $this->restoreFiles();
 

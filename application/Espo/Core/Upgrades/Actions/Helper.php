@@ -32,17 +32,31 @@ namespace Espo\Core\Upgrades\Actions;
 use Espo\Core\Exceptions\Error;
 use Espo\Core\Upgrades\Util\CanonicalNameUtil;
 use Espo\Core\Upgrades\Util\ConflictUtil;
+use Espo\Core\Utils\File\Manager as FileManager;
+use Espo\Core\Utils\Util;
 use Espo\Entities\Extension;
 use Espo\ORM\EntityManager;
 use RuntimeException;
 
 class Helper
 {
+    /** @var string[]  */
+    private const array EXTENSION_FORBIDDEN_MANIFEST_PARAMS = [
+        'delete',
+        'deleteBeforeCopy',
+    ];
+
+    /** @var string[]  */
+    private const array EXTENSION_FORBIDDEN_DIRS = [
+        'vendorFiles',
+    ];
+
     private ?Base $actionObject = null;
 
     public function __construct(
         private EntityManager $entityManager,
         private ConflictUtil $conflictUtil,
+        private FileManager $fileManager,
     ) {}
 
     public function setActionObject(Base $actionObject): void
@@ -56,7 +70,7 @@ class Helper
      * @param array<string, string[]|string> $dependencyList
      * @throws Error
      */
-    public function checkDependencies(mixed $dependencyList): bool
+    public function assertDependencies(mixed $dependencyList): void
     {
         if (!$this->actionObject) {
             throw new RuntimeException("No action passed.");
@@ -84,21 +98,21 @@ class Helper
                 implode(', ', $extensionVersion) :
                 $extensionVersion;
 
-            $errorMessage = "Dependency error: Extension '$name' of version '$versionString' is missing.";
+            $errorMessage = "Extension '$name' of version '$versionString' is missing.";
 
             if (
                 !$entity ||
-                !$this->actionObject->checkVersions(
-                    $extensionVersion,
-                    $entity->getVersion(),
-                    $errorMessage
-                )
+                !$entity->getVersion()
             ) {
                 throw new Error($errorMessage);
             }
-        }
 
-        return true;
+            $this->actionObject->assertVersions(
+                versionList: $extensionVersion,
+                currentVersion: $entity->getVersion(),
+                errorMessage: $errorMessage,
+            );
+        }
     }
 
     /**
@@ -106,7 +120,7 @@ class Helper
      *
      * @throws Error
      */
-    public function checkConflict(): bool
+    public function assertConflict(): void
     {
         if (!$this->actionObject) {
             throw new RuntimeException("No action passed.");
@@ -118,19 +132,51 @@ class Helper
         $version = $manifest['version'] ?? null;
 
         if (!is_string($name) || !is_string($version)) {
-            return true;
+            return;
         }
 
         $canonicalName = CanonicalNameUtil::toCanonicalName($name);
 
         if (!$this->conflictUtil->conflicts($canonicalName, $version)) {
-            return true;
+            return;
         }
 
         $message = "Extension '$name' $version is incompatible with the current EspoCRM version.";
 
         $this->actionObject->throwErrorAndRemovePackage($message);
+    }
 
-        return false;
+    /**
+     * Check that an extension package does not contain manifest parameters or directories not allowed in extensions.
+     *
+     * @throws Error
+     */
+    public function assertExtensionRestrictions(string $packagePath): void
+    {
+        if (!$this->actionObject) {
+            throw new RuntimeException("No action passed.");
+        }
+
+        $manifest = $this->actionObject->getManifest();
+
+        foreach (self::EXTENSION_FORBIDDEN_MANIFEST_PARAMS as $param) {
+            if (!array_key_exists($param, $manifest)) {
+                continue;
+            }
+
+            $message = "The manifest parameter '$param' is not allowed in extensions.";
+
+            $this->actionObject->throwErrorAndRemovePackage($message);
+        }
+
+        foreach (self::EXTENSION_FORBIDDEN_DIRS as $dir) {
+            if (!$this->fileManager->isDir(Util::concatPath($packagePath, $dir))) {
+                continue;
+            }
+
+            $message = "The '$dir' directory is not allowed in extensions.";
+
+            $this->actionObject->throwErrorAndRemovePackage($message);
+        }
     }
 }

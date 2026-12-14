@@ -67,7 +67,7 @@ class Upload extends Base
         }
 
         $this->unzipArchive();
-        $this->isAcceptable();
+        $this->assertAcceptable();
         $this->afterRunAction();
         $this->finalize();
 

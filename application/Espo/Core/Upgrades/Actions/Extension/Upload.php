@@ -39,16 +39,24 @@ class Upload extends \Espo\Core\Upgrades\Actions\Base\Upload
      * @param array<string, string[]|string> $dependencyList
      * @throws Error
      */
-    protected function checkDependencies($dependencyList): bool
+    protected function assertDependencies($dependencyList): void
     {
-        return $this->getHelper()->checkDependencies($dependencyList);
+        $this->getHelper()->assertDependencies($dependencyList);
     }
 
     /**
      * @throws Error
      */
-    protected function checkConflict(): bool
+    protected function assertConflict(): void
     {
-        return $this->getHelper()->checkConflict();
+        $this->getHelper()->assertConflict();
+    }
+
+    /**
+     * @throws Error
+     */
+    protected function assertRestrictions(): void
+    {
+        $this->getHelper()->assertExtensionRestrictions($this->getPackagePath());
     }
 }

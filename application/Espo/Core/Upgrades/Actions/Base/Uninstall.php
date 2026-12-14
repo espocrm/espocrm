@@ -70,7 +70,7 @@ class Uninstall extends Base
         }
 
         $backupPath = $this->getPath('backupPath');
-        if (file_exists($backupPath)) {
+        if ($this->getFileManager()->exists($backupPath)) {
             /* copy core files */
             if (!$this->copyFiles()) {
                 $this->throwErrorAndRemovePackage('Cannot copy files.');
@@ -118,7 +118,7 @@ class Uninstall extends Base
 
         $manifestPath = Util::concatPath($packagePath, $this->manifestName);
 
-        if (!file_exists($manifestPath)) {
+        if (!$this->getFileManager()->exists($manifestPath)) {
             $this->unzipArchive($packagePath);
         }
 
@@ -127,7 +127,7 @@ class Uninstall extends Base
         $res = true;
 
         foreach ($fileDirs as $filesPath) {
-            if (file_exists($filesPath)) {
+            if ($this->getFileManager()->exists($filesPath)) {
                 $res = $this->copy($filesPath, '', true);
             }
         }
@@ -190,8 +190,8 @@ class Uninstall extends Base
         string $errorMessage = '',
         bool $deletePackage = true,
         bool $systemRebuild = true,
-        ?Throwable $exception = null
-    ): void {
+        ?Throwable $exception = null,
+    ): never {
 
         $this->restoreFiles();
 
@@ -223,7 +223,7 @@ class Uninstall extends Base
             $packagePath = $this->getPackagePath();
             $filesPath = Util::concatPath($packagePath, self::FILES);
 
-            if (!file_exists($filesPath)) {
+            if (!$this->getFileManager()->exists($filesPath)) {
                 $this->unzipArchive($packagePath);
             }
 

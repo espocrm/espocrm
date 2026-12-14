@@ -33,6 +33,7 @@ use Espo\Core\Exceptions\Error;
 use Espo\Core\Upgrades\Actions\Base;
 use Espo\Core\Upgrades\Actions\Helper;
 use Espo\Core\Upgrades\Util\ConflictUtil;
+use Espo\Core\Utils\File\Manager as FileManager;
 use Espo\Core\Utils\Log;
 use Espo\Core\Utils\Metadata;
 use Espo\ORM\EntityManager;
@@ -62,6 +63,7 @@ class HelperTest extends TestCase
         $helper = new Helper(
             $this->createStub(EntityManager::class),
             new ConflictUtil($metadata, $this->createStub(Log::class)),
+            $this->createStub(FileManager::class),
         );
 
         $helper->setActionObject($action);
@@ -88,7 +90,7 @@ class HelperTest extends TestCase
 
         $this->expectException(Error::class);
 
-        $helper->checkConflict();
+        $helper->assertConflict();
     }
 
     public function testNoConflict(): void
@@ -102,7 +104,7 @@ class HelperTest extends TestCase
             action: $action,
         );
 
-        $this->assertTrue($helper->checkConflict());
+        $helper->assertConflict();
     }
 
     public function testNoNameOrVersion(): void
@@ -116,6 +118,6 @@ class HelperTest extends TestCase
             action: $action,
         );
 
-        $this->assertTrue($helper->checkConflict());
+        $helper->assertConflict();
     }
 }
