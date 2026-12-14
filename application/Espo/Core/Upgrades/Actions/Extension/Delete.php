@@ -29,9 +29,10 @@
 
 namespace Espo\Core\Upgrades\Actions\Extension;
 use Espo\Core\Exceptions\Error;
+use Espo\Core\Upgrades\Actions\Base\AbstractDeleteAction;
 use Espo\Entities\Extension;
 
-class Delete extends \Espo\Core\Upgrades\Actions\Base\Delete
+class Delete extends AbstractDeleteAction
 {
     protected ?Extension $extensionEntity = null;
 

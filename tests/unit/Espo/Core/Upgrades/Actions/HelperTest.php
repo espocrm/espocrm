@@ -30,7 +30,7 @@
 namespace tests\unit\Espo\Core\Upgrades\Actions;
 
 use Espo\Core\Exceptions\Error;
-use Espo\Core\Upgrades\Actions\Base;
+use Espo\Core\Upgrades\Actions\AbstractAction;
 use Espo\Core\Upgrades\Actions\Helper;
 use Espo\Core\Upgrades\Util\ConflictUtil;
 use Espo\Core\Utils\File\Manager as FileManager;
@@ -46,7 +46,7 @@ class HelperTest extends TestCase
      * @param array<string, mixed> $manifest
      * @param array<string, string> $conflicts A name => a constraint.
      */
-    private function createHelper(array $manifest, array $conflicts, Base&MockObject $action): Helper
+    private function createHelper(array $manifest, array $conflicts, AbstractAction&MockObject $action): Helper
     {
         $metadata = $this->createStub(Metadata::class);
 
@@ -73,7 +73,7 @@ class HelperTest extends TestCase
 
     public function testConflictThrowsAndRemovesPackage(): void
     {
-        $action = $this->createMock(Base::class);
+        $action = $this->createMock(AbstractAction::class);
 
         $action
             ->expects($this->once())
@@ -95,7 +95,7 @@ class HelperTest extends TestCase
 
     public function testNoConflict(): void
     {
-        $action = $this->createMock(Base::class);
+        $action = $this->createMock(AbstractAction::class);
         $action->expects($this->never())->method('throwErrorAndRemovePackage');
 
         $helper = $this->createHelper(
@@ -109,7 +109,7 @@ class HelperTest extends TestCase
 
     public function testNoNameOrVersion(): void
     {
-        $action = $this->createMock(Base::class);
+        $action = $this->createMock(AbstractAction::class);
         $action->expects($this->never())->method('throwErrorAndRemovePackage');
 
         $helper = $this->createHelper(

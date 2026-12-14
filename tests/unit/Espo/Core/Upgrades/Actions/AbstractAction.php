@@ -27,52 +27,10 @@
  * these Appropriate Legal Notices must retain the display of the "EspoCRM" word.
  ************************************************************************/
 
-namespace Espo\Core\Upgrades\Actions\Base;
+namespace tests\unit\Espo\Core\Upgrades\Actions;
 
-use Espo\Core\Exceptions\Error;
-use Espo\Core\Upgrades\Actions\Base;
-
-class Delete extends Base
+class AbstractAction extends \Espo\Core\Upgrades\Actions\AbstractAction
 {
-    /**
-     * @param array<string, mixed> $data
-     * @throws Error
-     */
     public function run(mixed $data): mixed
-    {
-        $processId = $data['id'];
-
-        $this->getLog()->debug('Delete package process ['.$processId.']: start run.');
-
-        if (empty($processId)) {
-            throw new Error('Delete package package ID was not specified.');
-        }
-
-        $this->initialize();
-        $this->setProcessId($processId);
-
-        if (isset($data['parentProcessId'])) {
-            $this->setParentProcessId($data['parentProcessId']);
-        }
-
-        $this->beforeRunAction();
-        /* delete a package */
-        $this->deletePackage();
-        $this->afterRunAction();
-        $this->finalize();
-
-        $this->getLog()->debug('Delete package process ['.$processId.']: end run.');
-
-        return null;
-    }
-
-    /**
-     * @throws Error
-     */
-    protected function deletePackage(): bool
-    {
-        $packageArchivePath = $this->getPackagePath(true);
-
-        return $this->getFileManager()->removeFile($packageArchivePath);
-    }
+    {}
 }

@@ -30,8 +30,9 @@
 namespace Espo\Core\Upgrades\Actions\Extension;
 
 use Espo\Core\Exceptions\Error;
+use Espo\Core\Upgrades\Actions\Base\AbstractUploadAction;
 
-class Upload extends \Espo\Core\Upgrades\Actions\Base\Upload
+class Upload extends AbstractUploadAction
 {
     /**
      * Check dependencies.

@@ -30,8 +30,9 @@
 namespace Espo\Core\Upgrades\Actions\Upgrade;
 
 use Espo\Core\Exceptions\Error;
+use Espo\Core\Upgrades\Actions\Base\AbstractDeleteAction;
 
-class Delete extends \Espo\Core\Upgrades\Actions\Base\Delete
+class Delete extends AbstractDeleteAction
 {
     /**
      * @param array<string, mixed> $data

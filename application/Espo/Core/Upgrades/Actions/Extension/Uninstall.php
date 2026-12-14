@@ -30,11 +30,11 @@
 namespace Espo\Core\Upgrades\Actions\Extension;
 
 use Espo\Core\Exceptions\Error;
-
+use Espo\Core\Upgrades\Actions\Base\AbstractUninstallAction;
 use Espo\Entities\Extension;
 use Throwable;
 
-class Uninstall extends \Espo\Core\Upgrades\Actions\Base\Uninstall
+class Uninstall extends AbstractUninstallAction
 {
     protected ?Extension $extensionEntity = null;
 

@@ -34,7 +34,7 @@ use Espo\Core\Container;
 use Espo\Core\DataManager;
 use Espo\Core\InjectableFactory;
 use Espo\Core\Upgrades\ActionManager;
-use Espo\Core\Upgrades\Base;
+use Espo\Core\Upgrades\AbstractManager;
 use Espo\Core\Utils\Config;
 use Espo\Core\Utils\File\Manager as FileManager;
 use Espo\Core\Utils\Log;
@@ -97,33 +97,33 @@ class ActionManagerTest extends TestCase
 
     public function testGetObjectExtensionUpload()
     {
-        $this->object->setAction(Base::UPLOAD);
+        $this->object->setAction(AbstractManager::UPLOAD);
 
-        $class = $this->reflection->invokeMethod('getObject');
+        $class = $this->reflection->invokeMethod('getActionClassInternal');
         $this->assertInstanceOf('Espo\Core\Upgrades\Actions\Extension\Upload', $class);
     }
 
     public function testGetObjectExtensionInstall()
     {
-        $this->object->setAction(Base::INSTALL);
+        $this->object->setAction(AbstractManager::INSTALL);
 
-        $class = $this->reflection->invokeMethod('getObject');
+        $class = $this->reflection->invokeMethod('getActionClassInternal');
         $this->assertInstanceOf('Espo\Core\Upgrades\Actions\Extension\Install', $class);
     }
 
     public function testGetObjectExtensionUninstall()
     {
-        $this->object->setAction(Base::UNINSTALL);
+        $this->object->setAction(AbstractManager::UNINSTALL);
 
-        $class = $this->reflection->invokeMethod('getObject');
+        $class = $this->reflection->invokeMethod('getActionClassInternal');
         $this->assertInstanceOf('Espo\Core\Upgrades\Actions\Extension\Uninstall', $class);
     }
 
     public function testGetObjectExtensionDelete()
     {
-        $this->object->setAction(Base::DELETE);
+        $this->object->setAction(AbstractManager::DELETE);
 
-        $class = $this->reflection->invokeMethod('getObject');
+        $class = $this->reflection->invokeMethod('getActionClassInternal');
         $this->assertInstanceOf('Espo\Core\Upgrades\Actions\Extension\Delete', $class);
     }
 
@@ -132,24 +132,24 @@ class ActionManagerTest extends TestCase
         $this->expectException('Espo\Core\Exceptions\Error');
 
         $this->object->setAction('CustomClass');
-        $class = $this->reflection->invokeMethod('getObject');
+        $class = $this->reflection->invokeMethod('getActionClassInternal');
     }
 
     public function testGetObjectUpgradeUpload()
     {
         $this->reflection->setProperty('managerName', 'Upgrade');
-        $this->object->setAction(Base::UPLOAD);
+        $this->object->setAction(AbstractManager::UPLOAD);
 
-        $class = $this->reflection->invokeMethod('getObject');
+        $class = $this->reflection->invokeMethod('getActionClassInternal');
         $this->assertInstanceOf('Espo\Core\Upgrades\Actions\Upgrade\Upload', $class);
     }
 
     public function testGetObjectUpgradeInstall()
     {
         $this->reflection->setProperty('managerName', 'Upgrade');
-        $this->object->setAction(Base::INSTALL);
+        $this->object->setAction(AbstractManager::INSTALL);
 
-        $class = $this->reflection->invokeMethod('getObject');
+        $class = $this->reflection->invokeMethod('getActionClassInternal');
         $this->assertInstanceOf('Espo\Core\Upgrades\Actions\Upgrade\Install', $class);
     }
 
@@ -158,9 +158,9 @@ class ActionManagerTest extends TestCase
         $this->expectException('Espo\Core\Exceptions\Error');
 
         $this->reflection->setProperty('managerName', 'Upgrade');
-        $this->object->setAction(Base::UNINSTALL);
+        $this->object->setAction(AbstractManager::UNINSTALL);
 
-        $class = $this->reflection->invokeMethod('getObject');
+        $class = $this->reflection->invokeMethod('getActionClassInternal');
         $this->assertInstanceOf('Espo\Core\Upgrades\Actions\Upgrade\Uninstall', $class);
 
         $class->run([]);
@@ -171,9 +171,9 @@ class ActionManagerTest extends TestCase
         $this->expectException('Espo\Core\Exceptions\Error');
 
         $this->reflection->setProperty('managerName', 'Upgrade');
-        $this->object->setAction(Base::DELETE);
+        $this->object->setAction(AbstractManager::DELETE);
 
-        $class = $this->reflection->invokeMethod('getObject');
+        $class = $this->reflection->invokeMethod('getActionClassInternal');
         $this->assertInstanceOf('Espo\Core\Upgrades\Actions\Upgrade\Delete', $class);
 
         $class->run([]);

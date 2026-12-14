@@ -29,6 +29,8 @@
 
 namespace Espo\Core\Upgrades\Actions;
 
+use Composer\Semver\Semver;
+
 use Espo\Core\DataManager;
 use Espo\Core\Utils\Config;
 use Espo\Core\Utils\File\Manager as FileManager;
@@ -44,16 +46,13 @@ use Espo\Core\Utils\Config\ConfigWriter;
 use Espo\Core\Utils\Database\Helper as DatabaseHelper;
 use Espo\Core\Utils\File\ZipArchive;
 use Espo\Core\Utils\Log;
-
-use Composer\Semver\Semver;
-
 use Espo\ORM\EntityManager;
 use Throwable;
 
 /**
  * @phpstan-import-type Manifest from ActionManager
  */
-abstract class Base
+abstract class AbstractAction
 {
     /**
      * Directory name of files in a package.

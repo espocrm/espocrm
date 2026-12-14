@@ -29,6 +29,7 @@
 
 namespace Espo\Core\Upgrades\Actions\Upgrade;
 
-class Upload extends \Espo\Core\Upgrades\Actions\Base\Upload
-{
-}
+use Espo\Core\Upgrades\Actions\Base\AbstractUploadAction;
+
+class Upload extends AbstractUploadAction
+{}

@@ -30,12 +30,12 @@
 namespace Espo\Core\Upgrades\Actions\Base;
 
 use Espo\Core\Exceptions\Error;
-use Espo\Core\Upgrades\Actions\Base;
+use Espo\Core\Upgrades\Actions\AbstractAction;
 use Espo\Core\Utils\Util;
 use Espo\Core\Utils\Json;
 use Throwable;
 
-class Uninstall extends Base
+abstract class AbstractUninstallAction extends AbstractAction
 {
     /**
      * @param array<string, mixed> $data

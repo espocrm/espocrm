@@ -51,7 +51,7 @@ class Helper
         'vendorFiles',
     ];
 
-    private ?Base $actionObject = null;
+    private ?AbstractAction $actionObject = null;
 
     public function __construct(
         private EntityManager $entityManager,
@@ -59,7 +59,7 @@ class Helper
         private FileManager $fileManager,
     ) {}
 
-    public function setActionObject(Base $actionObject): void
+    public function setActionObject(AbstractAction $actionObject): void
     {
         $this->actionObject = $actionObject;
     }

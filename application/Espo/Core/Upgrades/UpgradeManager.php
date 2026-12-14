@@ -29,7 +29,10 @@
 
 namespace Espo\Core\Upgrades;
 
-class UpgradeManager extends Base
+/**
+ * @internal
+ */
+class UpgradeManager extends AbstractManager
 {
     protected ?string $name = 'Upgrade';
 

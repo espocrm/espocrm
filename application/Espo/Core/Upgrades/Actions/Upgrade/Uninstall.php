@@ -30,8 +30,9 @@
 namespace Espo\Core\Upgrades\Actions\Upgrade;
 
 use Espo\Core\Exceptions\Error;
+use Espo\Core\Upgrades\Actions\Base\AbstractUninstallAction;
 
-class Uninstall extends \Espo\Core\Upgrades\Actions\Base\Uninstall
+class Uninstall extends AbstractUninstallAction
 {
     /**
      * @param array<string, mixed> $data

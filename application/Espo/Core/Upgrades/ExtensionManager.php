@@ -29,7 +29,10 @@
 
 namespace Espo\Core\Upgrades;
 
-class ExtensionManager extends Base
+/**
+ * @internal
+ */
+class ExtensionManager extends AbstractManager
 {
     protected ?string $name = 'Extension';
 

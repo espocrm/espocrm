@@ -116,7 +116,7 @@ class BaseTest extends TestCase
             ->method('getParams')
             ->willReturn($actionManagerParams);
 
-        $this->object = new Base(
+        $this->object = new AbstractAction(
             actionManager: $actionManager,
             container: $container,
             fileManager: $this->fileManager,

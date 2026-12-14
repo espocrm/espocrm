@@ -30,11 +30,11 @@
 namespace Espo\Core\Upgrades\Actions\Base;
 
 use Espo\Core\Exceptions\Error;
-use Espo\Core\Upgrades\Actions\Base;
+use Espo\Core\Upgrades\Actions\AbstractAction;
 use Espo\Core\Utils\Util;
 use Throwable;
 
-class Install extends Base
+abstract class AbstractInstallAction extends AbstractAction
 {
     /**
      * Main installation process.

@@ -34,8 +34,9 @@ use Espo\Core\InjectableFactory;
 
 /**
  * @phpstan-import-type Manifest from ActionManager
+ * @internal
  */
-abstract class Base
+abstract class AbstractManager
 {
     protected ActionManager $actionManager;
 
@@ -43,10 +44,10 @@ abstract class Base
     /** @var array<string, mixed> */
     protected array $params = [];
 
-    const UPLOAD = 'upload';
-    const INSTALL = 'install';
-    const UNINSTALL = 'uninstall';
-    const DELETE = 'delete';
+    const string UPLOAD = 'upload';
+    const string INSTALL = 'install';
+    const string UNINSTALL = 'uninstall';
+    const string DELETE = 'delete';
 
     public function __construct(InjectableFactory $injectableFactory)
     {

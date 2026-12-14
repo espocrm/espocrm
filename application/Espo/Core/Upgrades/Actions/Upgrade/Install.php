@@ -30,11 +30,12 @@
 namespace Espo\Core\Upgrades\Actions\Upgrade;
 
 use Espo\Core\Exceptions\Error;
+use Espo\Core\Upgrades\Actions\Base\AbstractInstallAction;
 use Espo\Core\Upgrades\Migration\Script;
 use Espo\Core\Upgrades\Migration\VersionUtil;
 use RuntimeException;
 
-class Install extends \Espo\Core\Upgrades\Actions\Base\Install
+class Install extends AbstractInstallAction
 {
     /**
      * @param array<string, mixed> $data

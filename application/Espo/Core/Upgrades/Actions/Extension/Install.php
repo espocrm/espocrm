@@ -30,16 +30,16 @@
 namespace Espo\Core\Upgrades\Actions\Extension;
 
 use Espo\Core\Name\Field;
-use Espo\Core\Upgrades\Base;
+use Espo\Core\Upgrades\AbstractManager;
+use Espo\Core\Upgrades\Actions\Base\AbstractInstallAction;
 use Espo\Core\Upgrades\Util\CanonicalNameUtil;
 use Espo\Core\Utils\Util;
 use Espo\Core\Exceptions\Error;
-
 use Espo\Entities\Extension;
 use Espo\ORM\Name\Attribute;
 use Throwable;
 
-class Install extends \Espo\Core\Upgrades\Actions\Base\Install
+class Install extends AbstractInstallAction
 {
     private ?Extension $extensionEntity = null;
 
@@ -222,7 +222,7 @@ class Install extends \Espo\Core\Upgrades\Actions\Base\Install
             throw new Error("Can't uninstall not existing extension.");
         }
 
-        $this->executeAction(Base::UNINSTALL, [
+        $this->executeAction(AbstractManager::UNINSTALL, [
             'id' => $extensionEntity->get(Attribute::ID),
             'isUpgrade' => true,
             'skipSystemRebuild' => true,
@@ -244,7 +244,7 @@ class Install extends \Espo\Core\Upgrades\Actions\Base\Install
             throw new Error("Can't delete not existing extension.");
         }
 
-        $this->executeAction(Base::DELETE, [
+        $this->executeAction(AbstractManager::DELETE, [
             'id' => $extensionEntity->get(Attribute::ID),
             'parentProcessId' => $this->getProcessId(),
         ]);

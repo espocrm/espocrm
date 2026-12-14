@@ -32,7 +32,7 @@ namespace Espo\Core\Upgrades;
 use Espo\Core\Binding\BindingContainerBuilder;
 use Espo\Core\Exceptions\Error;
 use Espo\Core\InjectableFactory;
-use Espo\Core\Upgrades\Actions\Base as ActionBase;
+use Espo\Core\Upgrades\Actions\AbstractAction;
 
 /**
  * @phpstan-type Manifest array{
@@ -52,28 +52,30 @@ use Espo\Core\Upgrades\Actions\Base as ActionBase;
 class ActionManager
 {
     private string $managerName;
+
     private InjectableFactory $injectableFactory;
-    /** @var array<string, array<string, ActionBase>> */
+
+    /** @var array<string, array<string, AbstractAction>> */
     private $objects;
-    protected ?string $currentAction;
+
+    private ?string $currentAction = null;
+
     /** @var array<string, mixed> */
-    protected array $params;
+    private array $params;
 
     /**
      * @param array<string, mixed> $params
      */
-    public function __construct(string $managerName, InjectableFactory $injectableFactory, array $params)
-    {
+    public function __construct(
+        string $managerName,
+        InjectableFactory $injectableFactory,
+        array $params,
+    ) {
         $this->managerName = $managerName;
         $this->injectableFactory = $injectableFactory;
 
         $params['name'] = $managerName;
         $this->params = $params;
-    }
-
-    protected function getManagerName(): string
-    {
-        return $this->managerName;
     }
 
     public function setAction(string $action): void
@@ -101,7 +103,7 @@ class ActionManager
      */
     public function run(mixed $data): mixed
     {
-        $object = $this->getObject();
+        $object = $this->getActionClassInternal();
 
         return $object->run($data);
     }
@@ -109,9 +111,9 @@ class ActionManager
     /**
      * @throws Error
      */
-    public function getActionClass(string $actionName): ActionBase
+    public function getActionClass(string $actionName): AbstractAction
     {
-        return $this->getObject($actionName);
+        return $this->getActionClassInternal($actionName);
     }
 
     /**
@@ -120,16 +122,16 @@ class ActionManager
      */
     public function getManifest(): array
     {
-        return $this->getObject()->getManifest();
+        return $this->getActionClassInternal()->getManifest();
     }
 
     /**
      * @param ?string $actionName
      * @throws Error
      */
-    protected function getObject(?string $actionName = null): ActionBase
+    private function getActionClassInternal(?string $actionName = null): AbstractAction
     {
-        $managerName = $this->getManagerName();
+        $managerName = $this->managerName;
 
         if (!$actionName) {
             $actionName = $this->getAction();
@@ -142,7 +144,7 @@ class ActionManager
                 throw new Error('Could not find an action ['.ucfirst($actionName).'], class ['.$class.'].');
             }
 
-            /** @var class-string<ActionBase> $class */
+            /** @var class-string<AbstractAction> $class */
 
             $bindingContainer = BindingContainerBuilder::create()
                 ->bindInstance(ActionManager::class, $this)

@@ -30,9 +30,9 @@
 namespace Espo\Core\Upgrades\Actions\Base;
 
 use Espo\Core\Exceptions\Error;
-use Espo\Core\Upgrades\Actions\Base;
+use Espo\Core\Upgrades\Actions\AbstractAction;
 
-class Upload extends Base
+abstract class AbstractUploadAction extends AbstractAction
 {
     /**
      * Upload an upgrade/extension package.
