@@ -127,6 +127,8 @@ class Install extends Base
         $this->checkIsWritable();
         $this->enableMaintenanceMode();
         $this->beforeRunAction();
+        // The previous action may have changed files (e.g. an extension upgrade uninstalls the previous version).
+        $this->resetDeleteFileList();
         $this->backupExistingFiles();
 
         $this->getLog()->info("Installation process [{$this->getProcessId()}]: End \"init\" step.");

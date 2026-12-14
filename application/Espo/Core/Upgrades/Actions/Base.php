@@ -531,6 +531,14 @@ abstract class Base
     }
 
     /**
+     * Clear the cached delete file list, so it's rebuilt from the current state of files.
+     */
+    protected function resetDeleteFileList(): void
+    {
+        unset($this->data['deleteFileList']);
+    }
+
+    /**
      * Delete files defined in a manifest.
      *
      * @throws Error

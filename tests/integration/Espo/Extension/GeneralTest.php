@@ -152,12 +152,11 @@ class GeneralTest extends BaseTestCase
             $this->createPackageData([
                 'name' => 'Test-Extension',
                 'version' => '1.0.1',
-                // Directories are not deleted to bypass a known bug: when upgrading, the delete-file list
-                // is cached before the previous version is uninstalled, so a directory that the previous
-                // version deleted is not backed up and cannot be restored on uninstall.
-                // @todo Add 'vendor/symfony' once fixed.
+                // A directory deleted by the previous version must be backed up after the previous version
+                // is uninstalled, so it can be restored on uninstall.
                 'delete' => [
                     'upgrade.php',
+                    'vendor/symfony',
                     'extension.php',
                 ],
             ])
@@ -197,6 +196,10 @@ class GeneralTest extends BaseTestCase
 
         $this->assertFileExists('application/Espo/Modules/Test/Resources/metadata/scopes/TestEntity.json');
         $this->assertFileExists('client/modules/test/src/views/test-entity/fields/custom-type.js');
+
+        $this->assertFileDoesNotExist('vendor/symfony');
+        $this->assertFileDoesNotExist('extension.php');
+        $this->assertFileDoesNotExist('upgrade.php');
 
         return $extensionId;
     }
