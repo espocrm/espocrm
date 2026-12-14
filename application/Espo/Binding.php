@@ -235,6 +235,12 @@ class Binding implements BindingProcessor
         );
 
         $binder->bindService(
+            'Espo\\Core\\Acl\\GlobalRestriction',
+            'globalRestriction'
+        );
+
+
+        $binder->bindService(
             'Espo\\Entities\\Preferences',
             'preferences'
         );
