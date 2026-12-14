@@ -46,7 +46,7 @@ use Espo\ORM\Type\RelationType;
  */
 class Phone implements FieldConverter
 {
-    private const COLUMN_ENTITY_TYPE_LENGTH = 100;
+    private const int COLUMN_ENTITY_TYPE_LENGTH = 100;
 
     public function convert(FieldDefs $fieldDefs, string $entityType): EntityDefs
     {
