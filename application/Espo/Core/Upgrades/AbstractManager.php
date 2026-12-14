@@ -139,17 +139,19 @@ abstract class AbstractManager
     private function runActionStep(string $actionName, string $stepName, array $params = []): void
     {
         $actionClass = $this->actionManager->getActionClass($actionName);
-        $methodName = 'step' . ucfirst($stepName);
 
-        if (!method_exists($actionClass, $methodName)) {
+        // The upgrade command passes step names in camelCase or, to the upgrade-step command, in PascalCase.
+        $step = $actionClass->getStepMap()[lcfirst($stepName)] ?? null;
+
+        if (!$step) {
             if (!empty($params['id'])) {
                 $actionClass->setProcessId($params['id']);
                 $actionClass->throwErrorAndRemovePackage("Step \"$stepName\" is not found.");
             }
 
-            throw new Error('Step "'. $stepName .'" is not found.');
+            throw new Error("Step \"$stepName\" is not found.");
         }
 
-        $actionClass->$methodName($params); // throw an Exception on error
+        $step($params);
     }
 }

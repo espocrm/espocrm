@@ -31,6 +31,7 @@ namespace Espo\Core\Upgrades\Actions;
 
 use Composer\Semver\Semver;
 
+use Closure;
 use Espo\Core\DataManager;
 use Espo\Core\Utils\Config;
 use Espo\Core\Utils\File\Manager as FileManager;
@@ -193,6 +194,16 @@ abstract class AbstractAction
     }
 
     abstract public function run(mixed $data): mixed;
+
+    /**
+     * Steps that can be run separately, by a step name.
+     *
+     * @return array<string, Closure(array<string, mixed>): void>
+     */
+    public function getStepMap(): array
+    {
+        return [];
+    }
 
     /**
      * @throws Error

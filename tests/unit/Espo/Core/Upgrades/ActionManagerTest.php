@@ -39,7 +39,11 @@ use Espo\Core\Utils\Config;
 use Espo\Core\Utils\File\Manager as FileManager;
 use Espo\Core\Utils\Log;
 use Espo\ORM\EntityManager;
+use PHPUnit\Framework\Attributes\DataProvider;
 use PHPUnit\Framework\TestCase;
+use ReflectionClass;
+use ReflectionFunction;
+use ReflectionMethod;
 use tests\unit\ReflectionHelper;
 
 class ActionManagerTest extends TestCase
@@ -177,5 +181,53 @@ class ActionManagerTest extends TestCase
         $this->assertInstanceOf('Espo\Core\Upgrades\Actions\Upgrade\Delete', $class);
 
         $class->run([]);
+    }
+
+    /**
+     * @return array<string, array{string}>
+     */
+    public static function managerNameProvider(): array
+    {
+        return [
+            'Extension' => ['Extension'],
+            'Upgrade' => ['Upgrade'],
+        ];
+    }
+
+    /**
+     * Every public step method must be in the step map under its own name, so it can be run by a step name.
+     */
+    #[DataProvider('managerNameProvider')]
+    public function testInstallStepMapCoversAllStepMethods(string $managerName): void
+    {
+        $this->reflection->setProperty('managerName', $managerName);
+        $this->object->setAction(AbstractManager::INSTALL);
+
+        /** @var \Espo\Core\Upgrades\Actions\AbstractAction $action */
+        $action = $this->reflection->invokeMethod('getActionClassInternal');
+
+        $stepMethodNames = [];
+
+        foreach ((new ReflectionClass($action))->getMethods(ReflectionMethod::IS_PUBLIC) as $method) {
+            if (preg_match('/^step[A-Z]/', $method->getName())) {
+                $stepMethodNames[] = $method->getName();
+            }
+        }
+
+        $mappedMethodNames = [];
+
+        foreach ($action->getStepMap() as $stepName => $step) {
+            $methodName = (new ReflectionFunction($step))->getName();
+
+            $this->assertSame('step' . ucfirst($stepName), $methodName);
+
+            $mappedMethodNames[] = $methodName;
+        }
+
+        sort($stepMethodNames);
+        sort($mappedMethodNames);
+
+        $this->assertNotEmpty($stepMethodNames);
+        $this->assertSame($stepMethodNames, $mappedMethodNames);
     }
 }

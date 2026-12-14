@@ -29,6 +29,7 @@
 
 namespace Espo\Core\Upgrades\Actions\Base;
 
+use Closure;
 use Espo\Core\Exceptions\Error;
 use Espo\Core\Upgrades\Actions\AbstractAction;
 use Espo\Core\Utils\Util;
@@ -80,6 +81,24 @@ abstract class AbstractInstallAction extends AbstractAction
         $this->getLog()->debug("Installation process [$processId]: end run.");
 
         return null;
+    }
+
+    /**
+     * @return array<string, Closure(array<string, mixed>): void>
+     */
+    public function getStepMap(): array
+    {
+        return [
+            'init' => $this->stepInit(...),
+            'copyBefore' => $this->stepCopyBefore(...),
+            'beforeInstallScript' => $this->stepBeforeInstallScript(...),
+            'copy' => $this->stepCopy(...),
+            'rebuild' => $this->stepRebuild(...),
+            'copyAfter' => $this->stepCopyAfter(...),
+            'afterInstallScript' => $this->stepAfterInstallScript(...),
+            'finalize' => $this->stepFinalize(...),
+            'revert' => $this->stepRevert(...),
+        ];
     }
 
     /**
@@ -281,6 +300,8 @@ abstract class AbstractInstallAction extends AbstractAction
     }
 
     /**
+     * @todo Revise if needed.
+     *
      * @param array<string, mixed> $data
      * @throws Error
      */

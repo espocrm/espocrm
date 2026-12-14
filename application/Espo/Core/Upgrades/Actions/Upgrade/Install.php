@@ -29,6 +29,7 @@
 
 namespace Espo\Core\Upgrades\Actions\Upgrade;
 
+use Closure;
 use Espo\Core\Exceptions\Error;
 use Espo\Core\Upgrades\Actions\Base\AbstractInstallAction;
 use Espo\Core\Upgrades\Migration\Script;
@@ -37,6 +38,18 @@ use RuntimeException;
 
 class Install extends AbstractInstallAction
 {
+    /**
+     * @return array<string, Closure(array<string, mixed>): void>
+     */
+    public function getStepMap(): array
+    {
+        return [
+            ...parent::getStepMap(),
+            'beforeUpgradeScript' => $this->stepBeforeUpgradeScript(...),
+            'afterUpgradeScript' => $this->stepAfterUpgradeScript(...),
+        ];
+    }
+
     /**
      * @param array<string, mixed> $data
      * @throws Error
