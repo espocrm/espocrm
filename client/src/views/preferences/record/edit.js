@@ -200,7 +200,7 @@ class PreferencesEditRecordView extends EditRecordView {
 
     actionResetDashboard() {
         this.confirm(this.translate('confirmation', 'messages'), () => {
-            Espo.Ajax.postRequest('Preferences/action/resetDashboard', {id: this.model.id})
+            Espo.Ajax.postRequest(`Preferences/${this.model.id}/resetDashboard`)
                 .then(data =>  {
                     const isChanged = this.isChanged;
 

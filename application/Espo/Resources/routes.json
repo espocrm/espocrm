@@ -198,6 +198,11 @@
         "actionClassName": "Espo\\Tools\\Layout\\Api\\Delete"
     },
     {
+        "route": "/Preferences/:id/resetDashboard",
+        "method": "post",
+        "actionClassName": "Espo\\Tools\\Preferences\\Api\\PostResetDashboard"
+    },
+    {
         "route": "/Admin/rebuild",
         "method": "post",
         "params": {

@@ -34,7 +34,7 @@ use Espo\Core\Exceptions\BadRequest;
 
 use Espo\Core\Exceptions\Forbidden;
 use Espo\Core\Exceptions\NotFound;
-use Espo\Tools\App\PreferencesService as Service;
+use Espo\Tools\Preferences\Service as Service;
 
 use stdClass;
 
@@ -101,23 +101,5 @@ class Preferences
         return $this->service
             ->update($userId, $data)
             ->getValueMap();
-    }
-
-    /**
-     * @throws BadRequest
-     * @throws Forbidden
-     * @throws NotFound
-     */
-    public function postActionResetDashboard(Request $request): stdClass
-    {
-        $data = $request->getParsedBody();
-
-        $userId = $data->id ?? null;
-
-        if (!$userId) {
-            throw new BadRequest();
-        }
-
-        return $this->service->resetDashboard($userId);
     }
 }

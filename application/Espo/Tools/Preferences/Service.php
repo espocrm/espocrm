@@ -27,15 +27,13 @@
  * these Appropriate Legal Notices must retain the display of the "EspoCRM" word.
  ************************************************************************/
 
-namespace Espo\Tools\App;
+namespace Espo\Tools\Preferences;
 
 use Espo\Core\Name\Field;
 use Espo\ORM\EntityManager;
-
 use Espo\Repositories\Preferences as Repository;
 use Espo\Entities\Preferences;
 use Espo\Entities\User;
-
 use Espo\Core\Acl;
 use Espo\Core\Acl\Table;
 use Espo\Core\Exceptions\BadRequest;
@@ -47,42 +45,16 @@ use Espo\Core\Utils\Metadata;
 
 use stdClass;
 
-class PreferencesService
+class Service
 {
-    private EntityManager $entityManager;
-    private User $user;
-    private Acl $acl;
-    private Config $config;
-    private FieldValidationManager $fieldValidationManager;
-    private Metadata $metadata;
-
     public function __construct(
-        EntityManager $entityManager,
-        User $user,
-        Acl $acl,
-        Config $config,
-        FieldValidationManager $fieldValidationManager,
-        Metadata $metadata
-    ) {
-        $this->entityManager = $entityManager;
-        $this->user = $user;
-        $this->acl = $acl;
-        $this->config = $config;
-        $this->fieldValidationManager = $fieldValidationManager;
-        $this->metadata = $metadata;
-    }
-
-    /**
-     * @throws Forbidden
-     */
-    protected function processAccessCheck(string $userId): void
-    {
-        if (!$this->user->isEffectiveAdmin()) {
-            if ($this->user->getId() !== $userId) {
-                throw new Forbidden();
-            }
-        }
-    }
+        private EntityManager $entityManager,
+        private User $user,
+        private Acl $acl,
+        private Config $config,
+        private FieldValidationManager $fieldValidationManager,
+        private Metadata $metadata,
+    ) {}
 
     /**
      * @throws Forbidden
@@ -107,8 +79,7 @@ class PreferencesService
         // @todo Remove.
         $entity->clear('smtpPassword');
 
-        $forbiddenAttributeList = $this->acl
-            ->getScopeForbiddenAttributeList(Preferences::ENTITY_TYPE, Table::ACTION_READ);
+        $forbiddenAttributeList = $this->acl->getScopeForbiddenAttributeList(Preferences::ENTITY_TYPE);
 
         foreach ($forbiddenAttributeList as $attribute) {
             $entity->clear($attribute);
@@ -235,6 +206,18 @@ class PreferencesService
             'dashboardLayout' => $preferences->get('dashboardLayout'),
             'dashletsOptions' => $preferences->get('dashletsOptions'),
         ];
+    }
+
+    /**
+     * @throws Forbidden
+     */
+    private function processAccessCheck(string $userId): void
+    {
+        if (!$this->user->isEffectiveAdmin()) {
+            if ($this->user->getId() !== $userId) {
+                throw new Forbidden();
+            }
+        }
     }
 
     private function getRepository(): Repository
