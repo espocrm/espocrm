@@ -27,73 +27,42 @@
  * these Appropriate Legal Notices must retain the display of the "EspoCRM" word.
  ************************************************************************/
 
-namespace Espo\Controllers;
 
+namespace Espo\Tools\Formula\Api;
+
+use Espo\Core\Api\Action;
 use Espo\Core\Api\Request;
-use Espo\Core\Api\RequestWrapper;
-use Espo\Core\Api\Route\ContentType;
-use Espo\Core\Exceptions\NotFoundSilent;
-use Espo\Tools\Formula\Service;
+use Espo\Core\Api\Response;
+use Espo\Core\Api\ResponseComposer;
 use Espo\Core\Exceptions\BadRequest;
 use Espo\Core\Exceptions\ForbiddenSilent;
 use Espo\Entities\User;
-use Espo\Core\Field\LinkParent;
+use Espo\Tools\Formula\Service;
 
-use stdClass;
-
-class Formula
+/**
+ * Checks formula syntax.
+ *
+ * @noinspection PhpUnused
+ */
+class PostCheckSyntax implements Action
 {
-
-    /**
-     * @throws ForbiddenSilent
-     */
     public function __construct(
         private Service $service,
-        User $user,
-    ) {
-        if (!$user->isEffectiveAdmin()) {
+        private User $user,
+    ) {}
+
+    public function process(Request $request): Response
+    {
+        if (!$this->user->isEffectiveAdmin()) {
             throw new ForbiddenSilent();
         }
-    }
 
-    /**
-     * @throws BadRequest
-     */
-    public function postActionCheckSyntax(Request $request): stdClass
-    {
         $expression = $request->getParsedBody()->expression ?? null;
 
         if (!$expression || !is_string($expression)) {
             throw new BadRequest("No or non-string expression.");
         }
 
-        return $this->service->checkSyntax($expression)->toStdClass();
-    }
-
-    /**
-     * @throws BadRequest
-     * @throws NotFoundSilent
-     */
-    public function postActionRun(Request $request): stdClass
-    {
-        if ($request->getContentType() !== ContentType::APPLICATION_JSON) {
-            throw new BadRequest();
-        }
-
-        $expression = $request->getParsedBody()->expression ?? null;
-        $targetType = $request->getParsedBody()->targetType ?? null;
-        $targetId = $request->getParsedBody()->targetId ?? null;
-
-        if (!$expression || !is_string($expression)) {
-            throw new BadRequest("No or non-string expression.");
-        }
-
-        $targetLink = null;
-
-        if ($targetType && $targetId) {
-            $targetLink = LinkParent::create($targetType, $targetId);
-        }
-
-        return $this->service->run($expression, $targetLink)->toStdClass();
+        return ResponseComposer::json($this->service->checkSyntax($expression)->toStdClass());
     }
 }

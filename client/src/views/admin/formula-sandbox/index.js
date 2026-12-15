@@ -188,7 +188,7 @@ export default class extends View {
         let response;
 
         try {
-            response = await Espo.Ajax.postRequest('Formula/action/run', {
+            response = await Espo.Ajax.postRequest('Formula/run', {
                 expression: script,
                 targetId: this.model.get('targetId'),
                 targetType: this.model.get('targetType'),

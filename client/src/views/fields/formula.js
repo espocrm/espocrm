@@ -462,7 +462,7 @@ class FormulaFieldView extends TextFieldView {
         }
 
         Ajax
-            .postRequest('Formula/action/checkSyntax', {expression: expression})
+            .postRequest('Formula/checkSyntax', {expression: expression})
             .then(/** Record */response => {
                 if (response.isSuccess) {
                     Ui.success(this.translate('checkSyntaxSuccess', 'messages', 'Formula'));

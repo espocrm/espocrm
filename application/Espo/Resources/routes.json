@@ -203,6 +203,22 @@
         "actionClassName": "Espo\\Tools\\Preferences\\Api\\PostResetDashboard"
     },
     {
+        "route": "/Formula/checkSyntax",
+        "method": "post",
+        "consumes": [
+            "application/json"
+        ],
+        "actionClassName": "Espo\\Tools\\Formula\\Api\\PostCheckSyntax"
+    },
+    {
+        "route": "/Formula/run",
+        "method": "post",
+        "consumes": [
+            "application/json"
+        ],
+        "actionClassName": "Espo\\Tools\\Formula\\Api\\PostRun"
+    },
+    {
         "route": "/Admin/rebuild",
         "method": "post",
         "params": {
