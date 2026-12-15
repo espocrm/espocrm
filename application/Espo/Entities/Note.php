@@ -85,9 +85,9 @@ class Note extends Entity
     public const string FIELD_IS_INTERNAL = 'isInternal';
     public const string FIELD_IS_PINNED = 'isPinned';
 
-    /** @since 10.2.0 */
+    /** @since 11.0.0 */
     public const string DATA_ATTR_ATTRIBUTES_WAS = 'was';
-    /** @since 10.2.0 */
+    /** @since 11.0.0 */
     public const string DATA_ATTR_ATTRIBUTES_BECAME = 'became';
 
     /** @since 10.1.5 */

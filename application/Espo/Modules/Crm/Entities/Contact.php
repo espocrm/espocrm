@@ -47,7 +47,7 @@ class Contact extends Person
     /** @since 9.3.0. */
     public const string FIELD_ACCOUNT = 'account';
 
-    /** @since 10.2.0 */
+    /** @since 11.0.0 */
     public const string FIELD_PORTAL_USER = 'portalUser';
 
     /** @since 9.3.0. */

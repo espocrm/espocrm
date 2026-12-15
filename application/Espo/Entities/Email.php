@@ -77,10 +77,10 @@ class Email extends Entity
 
     private const ATTR_BODY_PLAIN = 'bodyPlain';
 
-    /** @since 10.2.0 */
+    /** @since 11.0.0 */
     public const string FIELD_IS_IMPORTED = 'isImported';
 
-     /** @since 10.2.0 */
+     /** @since 11.0.0 */
     public const string LINK_USERS = 'users';
 
     public const LINK_REPLIES = 'replies';
@@ -890,7 +890,7 @@ class Email extends Entity
     }
 
     /**
-     * @since 10.2.0
+     * @since 11.0.0
      */
     public function isImported(): bool
     {
@@ -898,7 +898,7 @@ class Email extends Entity
     }
 
     /**
-     * @since 10.2.0
+     * @since 11.0.0
      */
     public function setIsImported(bool $isImported): self
     {

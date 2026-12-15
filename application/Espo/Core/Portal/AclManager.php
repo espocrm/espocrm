@@ -137,7 +137,7 @@ class AclManager extends InternalAclManager
     /**
      * A snapshot hash.
      *
-     * @since 10.2.0
+     * @since 11.0.0
      */
     public function getHash(User $user): string
     {

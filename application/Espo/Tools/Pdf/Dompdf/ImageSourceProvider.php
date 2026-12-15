@@ -40,7 +40,7 @@ use Espo\Tools\Attachment\Checker;
 
 /**
  * @internal
- * @todo Move to `Espo\Tools\Pdf\Util` in v10.2.0. Make not internal.
+ * @todo Move to `Espo\Tools\Pdf\Util` in v11.0.0. Make not internal.
  */
 class ImageSourceProvider
 {

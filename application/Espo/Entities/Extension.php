@@ -36,15 +36,15 @@ class Extension extends Entity
 {
     public const ENTITY_TYPE = 'Extension';
 
-    /** @since 10.2.0 */
+    /** @since 11.0.0 */
     public const string FIELD_IS_INSTALLED = 'isInstalled';
-    /** @since 10.2.0 */
+    /** @since 11.0.0 */
     public const string FIELD_CANONICAL_NAME = 'canonicalName';
-    /** @since 10.2.0 */
+    /** @since 11.0.0 */
     public const string FIELD_VERSION = 'version';
-    /** @since 10.2.0 */
+    /** @since 11.0.0 */
     public const string FIELD_FILE_LIST = 'fileList';
-    /** @since 10.2.0 */
+    /** @since 11.0.0 */
     public const string FIELD_CHECK_VERSION_URL = 'checkVersionUrl';
 
     public const LICENSE_STATUS_VALID = 'Valid';

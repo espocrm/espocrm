@@ -43,16 +43,16 @@ class Attachment extends CoreEntity
     public const string ROLE_INLINE_ATTACHMENT = 'Inline Attachment';
     public const string ROLE_EXPORT_FILE = 'Export File';
 
-    /** @since 10.2.0 */
+    /** @since 11.0.0 */
     public const string FIELD_CONTENTS = 'contents';
 
-    /** @since 10.2.0 */
+    /** @since 11.0.0 */
     public const string FIELD_ROLE = 'role';
 
-    /** @since 10.2.0 */
+    /** @since 11.0.0 */
     public const string FIELD_RELATED = 'related';
 
-    /** @since 10.2.0 */
+    /** @since 11.0.0 */
     public const string FIELD_PARENT = 'parent';
 
     /**

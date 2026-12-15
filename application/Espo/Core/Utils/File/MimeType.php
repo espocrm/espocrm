@@ -69,7 +69,7 @@ class MimeType
     }
 
     /**
-     * @since 10.2.0
+     * @since 11.0.0
      */
     public function isImage(string $mimeType): bool
     {

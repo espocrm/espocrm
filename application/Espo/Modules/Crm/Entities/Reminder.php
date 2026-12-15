@@ -38,7 +38,7 @@ class Reminder extends Entity
     public const string TYPE_POPUP = 'Popup';
     public const string TYPE_EMAIL = 'Email';
 
-    /** @since 10.2.0 */
+    /** @since 11.0.0 */
     public const string ATTR_USER_ID = 'userId';
 
     public function getUserId(): string

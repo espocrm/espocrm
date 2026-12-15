@@ -911,7 +911,7 @@ class BaseEntity implements Entity
      * Set as not partially loaded. For internal use.
      *
      * @internal
-     * @since 10.2.0
+     * @since 11.0.0
      */
     public function setAsNotPartiallyLoaded(): void
     {
@@ -924,7 +924,7 @@ class BaseEntity implements Entity
      * Is partially loaded.
      *
      * @internal
-     * @since 10.2.0
+     * @since 11.0.0
      */
     public function isPartiallyLoaded(): bool
     {
@@ -935,7 +935,7 @@ class BaseEntity implements Entity
      * Ensure is fully loaded.
      *
      * @internal
-     * @since 10.2.0
+     * @since 11.0.0
      */
     public function ensureFullyLoaded(): void
     {

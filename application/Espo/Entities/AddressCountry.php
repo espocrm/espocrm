@@ -36,7 +36,7 @@ class AddressCountry extends Entity
 {
     public const ENTITY_TYPE = 'AddressCountry';
 
-    /** @since 10.2.0 */
+    /** @since 11.0.0 */
     public const string FIELD_IS_PREFERRED = 'isPreferred';
 
     public function getName(): string

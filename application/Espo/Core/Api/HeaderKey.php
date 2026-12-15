@@ -31,6 +31,6 @@ namespace Espo\Core\Api;
 
 class HeaderKey
 {
-    /** @since 10.2.0 */
+    /** @since 11.0.0 */
     public const string CONTENT_TYPE = 'Content-Type';
 }

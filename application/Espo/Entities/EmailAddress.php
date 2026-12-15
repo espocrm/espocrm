@@ -41,7 +41,7 @@ class EmailAddress extends Entity
     /**
      * A lower-case value.
      *
-     * @since 10.2.0
+     * @since 11.0.0
      */
     public const string FIELD_LOWER = 'lower';
 

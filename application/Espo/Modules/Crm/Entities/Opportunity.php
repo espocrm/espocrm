@@ -47,7 +47,7 @@ class Opportunity extends Entity
     public const string FIELD_STAGE = 'stage';
     /** @since 10.0.0 */
     public const string FIELD_AMOUNT = 'amount';
-    /** @since 10.2.0 */
+    /** @since 11.0.0 */
     public const string FIELD_ACCOUNT = 'account';
 
     public const STAGE_CLOSED_WON = 'Closed Won';

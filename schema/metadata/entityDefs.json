@@ -370,7 +370,7 @@
                             },
                             "hasPlain": {
                                 "type": "boolean",
-                                "description": "Has a body plain field. As of v10.2.0."
+                                "description": "Has a body plain field. As of v11.0.0."
                             }
                         }
                     }

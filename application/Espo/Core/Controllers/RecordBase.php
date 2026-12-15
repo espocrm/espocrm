@@ -298,7 +298,7 @@ class RecordBase
      * @throws Forbidden
      * @throws NotFound
      * @throws ForbiddenSilent
-     * @deprecated As of v10.2.0. Use `POST {EntityType}/{id}/duplicateAttributes`.
+     * @deprecated As of v11.0.0. Use `POST {EntityType}/{id}/duplicateAttributes`.
      * @noinspection PhpUnused
      * @todo Remove in v12.0.
      */
@@ -306,7 +306,7 @@ class RecordBase
         message:
             "Use `POST {EntityType}/{id}/duplicateAttributes`. " .
             "`{EntityType}/action/getDuplicateAttributes` will be removed in v12.0.",
-        since: "10.2.0",
+        since: "11.0.0",
     )]
     public function postActionGetDuplicateAttributes(Request $request): stdClass
     {

@@ -30,7 +30,7 @@
 namespace Espo\ORM\Query\Part\Lock;
 
 /**
- * @since 10.2.0
+ * @since 11.0.0
  */
 enum LockWait
 {

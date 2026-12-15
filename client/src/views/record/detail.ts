@@ -438,7 +438,7 @@ export interface DetailRecordViewOptions extends BaseRecordViewOptions {
     /**
      * Allow the top bar.
      *
-     * @since 10.2.0
+     * @since 11.0.0
      * @internal
      */
     allowTopBar?: boolean;

@@ -32,7 +32,7 @@ namespace Espo\Core\Console;
 /**
  * Provides console command metadata parameters.
  *
- * @since 10.2.0
+ * @since 11.0.0
  */
 interface MetadataProvider
 {

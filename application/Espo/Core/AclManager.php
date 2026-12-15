@@ -190,7 +190,7 @@ class AclManager
     /**
      * A snapshot hash. Can be used for other cache dependent on the user's ACL.
      *
-     * @since 10.2.0
+     * @since 11.0.0
      */
     public function getHash(User $user): string
     {

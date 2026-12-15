@@ -32,7 +32,7 @@ namespace Espo\Tools\InstanceManager;
 use Espo\Tools\InstanceManager\Repository\DownloadResult;
 
 /**
- * @since 10.2.0
+ * @since 11.0.0
  */
 interface Repository
 {

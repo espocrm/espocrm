@@ -428,7 +428,7 @@ class RDBRepository implements Repository
     /**
      * Lock selected rows. To be used within a transaction.
      *
-     * @param LockWait $wait Wait mode. As of v10.2.0.
+     * @param LockWait $wait Wait mode. As of v11.0.0.
      * @return RDBSelectBuilder<TEntity, SthCollection<TEntity>>
      */
     public function forUpdate(LockWait $wait = LockWait::Wait): RDBSelectBuilder
@@ -439,10 +439,10 @@ class RDBRepository implements Repository
     /**
      * Lock selected rows in share mode. To be used within a transaction.
      *
-     * @param LockWait $wait Wait mode. As of v10.2.0.
+     * @param LockWait $wait Wait mode. As of v11.0.0.
      * @return RDBSelectBuilder<TEntity, SthCollection<TEntity>>
      *
-     * @since 10.2.0
+     * @since 11.0.0
      */
     public function forShare(LockWait $wait = LockWait::Wait): RDBSelectBuilder
     {
@@ -567,7 +567,7 @@ class RDBRepository implements Repository
      * @param string[] $select Attributes to select.
      * @return RDBSelectBuilder<TEntity, EntityCollection<TEntity>>
      *
-     * @since 10.2.0
+     * @since 11.0.0
      */
     public function eager(string $relation, array $select): RDBSelectBuilder
     {
