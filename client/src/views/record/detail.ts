@@ -2374,7 +2374,10 @@ class DetailRecordView<S extends DetailRecordViewSchema = DetailRecordViewSchema
         this.setConfirmLeaveOut(true);
     }
 
-    protected setIsNotChanged() {
+    /**
+     * @internal
+     */
+    setIsNotChanged() {
         this.isChanged = false;
         this.recordHelper.setIsChanged(false);
 
