@@ -90,15 +90,6 @@ class Notification extends RecordBase
         return $this->getNotificationService()->getNotReadCount($this->user);
     }
 
-    public function postActionMarkAllRead(Request $request): bool
-    {
-        $userId = $this->user->getId();
-
-        $this->getNotificationService()->markAllRead($userId);
-
-        return true;
-    }
-
     private function getNotificationService(): Service
     {
         return $this->injectableFactory->create(Service::class);

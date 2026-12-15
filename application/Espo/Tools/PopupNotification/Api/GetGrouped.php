@@ -27,40 +27,42 @@
  * these Appropriate Legal Notices must retain the display of the "EspoCRM" word.
  ************************************************************************/
 
-namespace Espo\Controllers;
 
-use Espo\Tools\PopupNotification\Service as Service;
+namespace Espo\Tools\PopupNotification\Api;
 
-use stdClass;
+use Espo\Core\Api\Action;
+use Espo\Core\Api\Request;
+use Espo\Core\Api\Response;
+use Espo\Core\Api\ResponseComposer;
+use Espo\Tools\PopupNotification\Service;
 
-class PopupNotification
+/**
+ * Provides popup notifications of the current user, grouped by type.
+ *
+ * @noinspection PhpUnused
+ */
+class GetGrouped implements Action
 {
-    private Service $service;
+    public function __construct(
+        private Service $service,
+    ) {}
 
-    public function __construct(Service $service)
-    {
-        $this->service = $service;
-    }
-
-    public function getActionGrouped(): stdClass
+    public function process(Request $request): Response
     {
         $grouped = $this->service->getGrouped();
 
         $result = (object) [];
 
         foreach ($grouped as $type => $itemList) {
-            $rawList = array_map(
-                function ($item) {
-                    return (object) [
-                        'id' => $item->getId(),
-                        'data' => $item->getData(),
-                    ];
-                },
+            $result->$type = array_map(
+                fn ($item) => (object) [
+                    'id' => $item->getId(),
+                    'data' => $item->getData(),
+                ],
                 $itemList
             );
-            $result->$type = $rawList;
         }
 
-        return $result;
+        return ResponseComposer::json($result);
     }
 }

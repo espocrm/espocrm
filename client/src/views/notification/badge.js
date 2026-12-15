@@ -435,7 +435,7 @@ class NotificationBadgeView extends View {
      */
     checkGroupedPopupNotifications() {
         if (!this.checkBypass()) {
-            Espo.Ajax.getRequest('PopupNotification/action/grouped')
+            Espo.Ajax.getRequest('PopupNotification/grouped')
                 .then(result => {
                     for (const type in result) {
                         const list = result[type];

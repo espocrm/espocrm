@@ -124,7 +124,7 @@ class NotificationListView extends View {
         const $link = this.$el.find('[data-action="markAllNotificationsRead"]');
         $link.attr('disabled', 'disabled').addClass('disabled');
 
-        Ajax.postRequest('Notification/action/markAllRead')
+        Ajax.postRequest('Notification/markAllRead')
             .then(() => {
                 this.trigger('all-read');
                 Ui.notify(false);

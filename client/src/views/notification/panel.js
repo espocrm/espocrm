@@ -115,7 +115,7 @@ class NotificationPanelView extends View {
     async actionMarkAllRead() {
         this.collection.trigger('all-read');
 
-        await Espo.Ajax.postRequest('Notification/action/markAllRead');
+        await Espo.Ajax.postRequest('Notification/markAllRead');
 
         this.trigger('all-read')
 

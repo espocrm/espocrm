@@ -521,6 +521,16 @@
         "actionClassName": "Espo\\Tools\\Stream\\Api\\GetNoteReactors"
     },
     {
+        "route": "/Notification/markAllRead",
+        "method": "post",
+        "actionClassName": "Espo\\Tools\\Notification\\Api\\PostMarkAllRead"
+    },
+    {
+        "route": "/PopupNotification/grouped",
+        "method": "get",
+        "actionClassName": "Espo\\Tools\\PopupNotification\\Api\\GetGrouped"
+    },
+    {
         "route": "/Notification/:id/group",
         "method": "get",
         "actionClassName": "Espo\\Tools\\Notification\\Api\\GetGroup"
