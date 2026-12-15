@@ -34,9 +34,11 @@ use Espo\Core\DataManager;
 use Espo\Core\Exceptions\BadRequest;
 use Espo\Core\Exceptions\Error;
 use Espo\Core\Exceptions\Forbidden;
+use Espo\Core\Utils\Security\PathSegment;
 use Espo\Entities\User;
 use Espo\Tools\LabelManager\LabelManager as LabelManagerTool;
 
+use Espo\Tools\LabelManager\LanguageListProvider;
 use stdClass;
 
 /**
@@ -50,7 +52,8 @@ class LabelManager
     public function __construct(
         private User $user,
         private DataManager $dataManager,
-        private LabelManagerTool $labelManagerTool
+        private LabelManagerTool $labelManagerTool,
+        private LanguageListProvider $languageListProvider,
     ) {
         if (!$this->user->isEffectiveAdmin()) {
             throw new Forbidden();
@@ -83,7 +86,7 @@ class LabelManager
             throw new BadRequest();
         }
 
-        if (basename($scope) !== $scope || basename($language) !== $language) {
+        if (!PathSegment::isSafe($scope) || !$this->isLanguageValid($language)) {
             throw new BadRequest();
         }
 
@@ -109,7 +112,7 @@ class LabelManager
             throw new BadRequest();
         }
 
-        if (basename($scope) !== $scope || basename($language) !== $language) {
+        if (!PathSegment::isSafe($scope) || !$this->isLanguageValid($language)) {
             throw new BadRequest();
         }
 
@@ -120,5 +123,12 @@ class LabelManager
         $this->dataManager->clearCache();
 
         return $returnData;
+    }
+
+    private function isLanguageValid(string $language): bool
+    {
+        return
+            PathSegment::isSafe($language) &&
+            in_array($language, $this->languageListProvider->get());
     }
 }

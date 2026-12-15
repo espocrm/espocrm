@@ -34,7 +34,7 @@ namespace Espo\Core\Utils\Security;
  */
 class PathSegment
 {
-    public static function isFine(string $name): bool
+    public static function isSafe(string $name): bool
     {
         return
             basename($name) === $name &&
