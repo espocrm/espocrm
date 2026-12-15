@@ -100,8 +100,7 @@ class EntityManagerFormulaView extends View {
     }
 
     async loadFormula() {
-        await Espo.Ajax
-            .getRequest('Metadata/action/get', {key: 'formula.' + this.scope})
+        await Espo.Ajax.getRequest(`Admin/EntityType/${this.scope}/formula`)
             .then(formulaData => {
                 formulaData = formulaData || {};
 

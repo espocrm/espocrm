@@ -248,6 +248,11 @@
     },
     {
         "route": "/Admin/EntityType/:entityType/formula",
+        "method": "get",
+        "actionClassName": "Espo\\Tools\\EntityManager\\Api\\GetFormula"
+    },
+    {
+        "route": "/Admin/EntityType/:entityType/formula",
         "method": "put",
         "actionClassName": "Espo\\Tools\\EntityManager\\Api\\PutFormula"
     },

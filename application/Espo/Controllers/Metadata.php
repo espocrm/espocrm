@@ -29,31 +29,14 @@
 
 namespace Espo\Controllers;
 
-use Espo\Core\Api\Response;
-use Espo\Core\Exceptions\Forbidden;
 use Espo\Core\Api\Request;
-use Espo\Core\Utils\Json;
-use Espo\Core\Utils\Metadata as MetadataUtil;
-use Espo\Entities\User as UserEntity;
 use Espo\Tools\App\MetadataService as Service;
-
-use stdClass;
 
 class Metadata
 {
-    private Service $service;
-    private MetadataUtil $metadata;
-    private UserEntity $user;
-
     public function __construct(
-        Service $service,
-        MetadataUtil $metadata,
-        UserEntity $user
-    ) {
-        $this->service = $service;
-        $this->metadata = $metadata;
-        $this->user = $user;
-    }
+        private Service $service,
+    ) {}
 
     public function getActionRead(Request $request): mixed
     {
@@ -64,21 +47,5 @@ class Metadata
         }
 
         return $this->service->getDataForFrontend();
-    }
-
-    /**
-     * @throws Forbidden
-     */
-    public function getActionGet(Request $request, Response $response): void
-    {
-        if (!$this->user->isEffectiveAdmin()) {
-            throw new Forbidden();
-        }
-
-        $key = $request->getQueryParam('key');
-
-        $value = $this->metadata->get($key);
-
-        $response->writeBody(Json::encode($value));
     }
 }
