@@ -328,7 +328,7 @@ class NotificationBadgeView extends View {
         }
 
         /** @type {number} */
-        const count = await Espo.Ajax.getRequest('Notification/action/notReadCount');
+        const count = await Espo.Ajax.getRequest('Notification/notReadCount');
 
         if (!isFirstCheck && count > this.unreadCount) {
             const blockSound = localStorage.getItem('messageBlockPlayNotificationSound');

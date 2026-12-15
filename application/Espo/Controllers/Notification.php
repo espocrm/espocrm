@@ -81,15 +81,6 @@ class Notification extends RecordBase
         return $recordCollection->toApiOutput();
     }
 
-    /**
-     * @throws BadRequest
-     * @throws Forbidden
-     */
-    public function getActionNotReadCount(): int
-    {
-        return $this->getNotificationService()->getNotReadCount($this->user);
-    }
-
     private function getNotificationService(): Service
     {
         return $this->injectableFactory->create(Service::class);

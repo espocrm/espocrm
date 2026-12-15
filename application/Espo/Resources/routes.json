@@ -526,6 +526,11 @@
         "actionClassName": "Espo\\Tools\\Stream\\Api\\GetNoteReactors"
     },
     {
+        "route": "/Notification/notReadCount",
+        "method": "get",
+        "actionClassName": "Espo\\Tools\\Notification\\Api\\GetNotReadCount"
+    },
+    {
         "route": "/Notification/markAllRead",
         "method": "post",
         "actionClassName": "Espo\\Tools\\Notification\\Api\\PostMarkAllRead"
