@@ -39,58 +39,8 @@ use Espo\Core\Select\SearchParams;
 use Espo\Core\Utils\Json;
 use Espo\Modules\Crm\Tools\KnowledgeBase\Service as KBService;
 
-use Espo\Tools\Attachment\FieldData;
-use stdClass;
-
 class KnowledgeBaseArticle extends Record
 {
-    /**
-     * @throws BadRequest
-     * @throws Forbidden
-     * @throws NotFound
-     */
-    public function postActionGetCopiedAttachments(Request $request): stdClass
-    {
-        $data = $request->getParsedBody();
-
-        $id = $data->id ?? null;
-        $field = $data->field ?? null;
-        $parentType = $data->parentType ?? null;
-        $relatedType = $data->relatedType ?? null;
-
-        if (!$id || !$field) {
-            throw new BadRequest("No `id` or `field`.");
-        }
-
-        try {
-            $fieldData = new FieldData(
-                $field,
-                $parentType,
-                $relatedType
-            );
-        } catch (Error $e) {
-            throw new BadRequest($e->getMessage());
-        }
-
-        $list = $this->getArticleService()->copyAttachments($id, $fieldData);
-
-        $ids = array_map(
-            fn ($item) => $item->getId(),
-            $list
-        );
-
-        $names = (object) [];
-
-        foreach ($list as $item) {
-            $names->{$item->getId()} = $item->getName();
-        }
-
-        return (object) [
-            'ids' => $ids,
-            'names' => $names,
-        ];
-    }
-
     /**
      * @throws BadRequest
      * @throws Forbidden

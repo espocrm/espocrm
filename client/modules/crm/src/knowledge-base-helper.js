@@ -53,8 +53,7 @@ class KnowledgeBaseHelper {
         attributes.name += this.language.translate('KnowledgeBaseArticle', 'scopeNames') + ': ' +
             model.get('name');
 
-        Ajax.postRequest('KnowledgeBaseArticle/action/getCopiedAttachments', {
-            id: model.id,
+        Ajax.postRequest(`KnowledgeBaseArticle/${model.id}/attachments/copy`, {
             parentType: 'Email',
             field : 'attachments',
         }).then(data => {

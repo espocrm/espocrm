@@ -83,5 +83,10 @@
         "method": "delete",
         "actionClassName": "Espo\\Modules\\Crm\\Tools\\MassEmail\\Api\\DeleteUnsubscribe",
         "noAuth": true
+    },
+    {
+        "route": "/KnowledgeBaseArticle/:id/attachments/copy",
+        "method": "post",
+        "actionClassName": "Espo\\Modules\\Crm\\Tools\\KnowledgeBase\\Api\\PostAttachmentsCopy"
     }
 ]

@@ -47,32 +47,6 @@ class DashboardTemplate extends Record
 
     /**
      * @throws BadRequest
-     * @throws Forbidden
-     * @throws NotFound
-     */
-    public function postActionDeployToUsers(Request $request): bool
-    {
-        $data = $request->getParsedBody();
-
-        if (empty($data->id)) {
-            throw new BadRequest();
-        }
-
-        if (empty($data->userIdList)) {
-            throw new BadRequest();
-        }
-
-        $this->getDashboardTemplateService()->deployTemplateToUsers(
-            $data->id,
-            $data->userIdList,
-            !empty($data->append)
-        );
-
-        return true;
-    }
-
-    /**
-     * @throws BadRequest
      * @throws NotFound
      */
     public function postActionDeployToTeam(Request $request): bool

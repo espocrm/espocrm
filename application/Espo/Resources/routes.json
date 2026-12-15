@@ -380,6 +380,16 @@
         "actionClassName": "Espo\\Tools\\Import\\Api\\PostExportErrors"
     },
     {
+        "route": "/DataPrivacy/:entityType/:id/erase",
+        "method": "post",
+        "actionClassName": "Espo\\Tools\\DataPrivacy\\Api\\PostErase"
+    },
+    {
+        "route": "/DashboardTemplate/:id/deployToUsers",
+        "method": "post",
+        "actionClassName": "Espo\\Tools\\Dashboard\\Api\\PostDeployTemplateToUsers"
+    },
+    {
         "route": "/Kanban/order",
         "method": "put",
         "actionClassName": "Espo\\Tools\\Kanban\\Api\\PutOrder"

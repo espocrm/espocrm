@@ -27,50 +27,64 @@
  * these Appropriate Legal Notices must retain the display of the "EspoCRM" word.
  ************************************************************************/
 
-namespace Espo\Controllers;
 
-use Espo\Core\Exceptions\Forbidden;
-use Espo\Core\Exceptions\BadRequest;
+namespace Espo\Modules\Crm\Tools\KnowledgeBase\Api;
 
-use Espo\Core\Acl;
+use Espo\Core\Api\Action;
 use Espo\Core\Api\Request;
 use Espo\Core\Api\Response;
+use Espo\Core\Api\ResponseComposer;
+use Espo\Core\Exceptions\BadRequest;
+use Espo\Core\Exceptions\Error;
+use Espo\Modules\Crm\Tools\KnowledgeBase\Service;
+use Espo\Tools\Attachment\FieldData;
 
-use Espo\Core\Exceptions\NotFound;
-use Espo\Tools\DataPrivacy\Erasor;
-
-class DataPrivacy
+/**
+ * Copies knowledge base article attachments.
+ *
+ * @noinspection PhpUnused
+ */
+class PostAttachmentsCopy implements Action
 {
-    /**
-     * @throws Forbidden
-     */
-    public function __construct(private Erasor $erasor, private Acl $acl)
-    {
-        if ($this->acl->getPermissionLevel(Acl\Permission::DATA_PRIVACY) === Acl\Table::LEVEL_NO) {
-            throw new Forbidden();
-        }
-    }
+    public function __construct(private Service $service) {}
 
-    /**
-     * @throws BadRequest
-     * @throws Forbidden
-     * @throws NotFound
-     */
-    public function postActionErase(Request $request, Response $response): void
+    public function process(Request $request): Response
     {
-        $data = $request->getParsedBody();
+        $id = $request->getRouteParam('id');
 
-        if (
-            empty($data->entityType) ||
-            empty($data->id) ||
-            empty($data->fieldList) ||
-            !is_array($data->fieldList)
-        ) {
+        if (!$id) {
             throw new BadRequest();
         }
 
-        $this->erasor->erase($data->entityType, $data->id, $data->fieldList);
+        $data = $request->getParsedBody();
 
-        $response->writeBody('true');
+        $field = $data->field ?? null;
+        $parentType = $data->parentType ?? null;
+        $relatedType = $data->relatedType ?? null;
+
+        if (!$field) {
+            throw new BadRequest("No `field`.");
+        }
+
+        try {
+            $fieldData = new FieldData($field, $parentType, $relatedType);
+        } catch (Error $e) {
+            throw new BadRequest($e->getMessage());
+        }
+
+        $list = $this->service->copyAttachments($id, $fieldData);
+
+        $ids = array_map(fn ($item) => $item->getId(), $list);
+
+        $names = (object) [];
+
+        foreach ($list as $item) {
+            $names->{$item->getId()} = $item->getName();
+        }
+
+        return ResponseComposer::json([
+            'ids' => $ids,
+            'names' => $names,
+        ]);
     }
 }
