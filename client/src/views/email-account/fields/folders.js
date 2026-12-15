@@ -59,7 +59,7 @@ export default class EmailAccountFoldersFieldView extends ArrayFieldView {
      * @protected
      * @type {string}
      */
-    getFoldersUrl = 'EmailAccount/action/getFolders'
+    getFoldersUrl = 'EmailAccount/listFolders'
 
     /**
      * @private

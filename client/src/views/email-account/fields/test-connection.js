@@ -37,7 +37,7 @@ export default class extends BaseFieldView {
         >{{translate 'Test Connection' scope='EmailAccount'}}</button>
     `
 
-    url = 'EmailAccount/action/testConnection'
+    url = 'EmailAccount/testConnection'
 
     setup() {
         super.setup();

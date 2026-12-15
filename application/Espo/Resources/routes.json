@@ -655,6 +655,38 @@
         "actionClassName": "Espo\\Tools\\User\\Api\\PutTeamUserPosition"
     },
     {
+        "route": "/EmailAccount/testConnection",
+        "method": "post",
+        "actionClassName": "Espo\\Tools\\EmailAccount\\Api\\PostTestConnection",
+        "params": {
+            "entityType": "EmailAccount"
+        }
+    },
+    {
+        "route": "/EmailAccount/listFolders",
+        "method": "post",
+        "actionClassName": "Espo\\Tools\\EmailAccount\\Api\\PostListFolders",
+        "params": {
+            "entityType": "EmailAccount"
+        }
+    },
+    {
+        "route": "/InboundEmail/testConnection",
+        "method": "post",
+        "actionClassName": "Espo\\Tools\\EmailAccount\\Api\\PostTestConnection",
+        "params": {
+            "entityType": "InboundEmail"
+        }
+    },
+    {
+        "route": "/InboundEmail/listFolders",
+        "method": "post",
+        "actionClassName": "Espo\\Tools\\EmailAccount\\Api\\PostListFolders",
+        "params": {
+            "entityType": "InboundEmail"
+        }
+    },
+    {
         "route": "EmailAccount/:id/resetFetchData",
         "method": "post",
         "actionClassName": "Espo\\Tools\\EmailAccount\\Api\\PostResetFetchData",

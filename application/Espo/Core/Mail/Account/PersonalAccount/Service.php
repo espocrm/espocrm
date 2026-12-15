@@ -85,7 +85,6 @@ class Service
      * @return string[]
      * @throws Forbidden
      * @throws Error
-     * @throws ImapError
      */
     public function getFolderList(Params $params): array
     {

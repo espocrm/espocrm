@@ -30,6 +30,6 @@ import TestConnectionView from 'views/email-account/fields/test-connection';
 
 export default class extends TestConnectionView {
 
-    url = 'InboundEmail/action/testConnection'
+    url = 'InboundEmail/testConnection'
 }
 

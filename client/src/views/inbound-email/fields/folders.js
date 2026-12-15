@@ -31,7 +31,7 @@ import FoldersView from 'views/email-account/fields/folders';
 export default class InboundEmailGroupFolderFieldView extends FoldersView {
 
     // noinspection JSUnusedGlobalSymbols
-    getFoldersUrl = 'InboundEmail/action/getFolders'
+    getFoldersUrl = 'InboundEmail/listFolders'
 
     // noinspection JSUnusedGlobalSymbols
     noFolderMap = true

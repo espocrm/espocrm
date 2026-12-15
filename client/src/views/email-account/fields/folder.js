@@ -32,7 +32,7 @@ export default class extends BaseFieldView {
 
     editTemplate = 'email-account/fields/folder/edit'
 
-    getFoldersUrl = 'EmailAccount/action/getFolders'
+    getFoldersUrl = 'EmailAccount/listFolders'
 
     setup() {
         super.setup();
