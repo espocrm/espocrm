@@ -44,6 +44,7 @@ use Espo\Core\Utils\File\Manager as FileManager;
 use Espo\Core\Utils\Json;
 use Espo\Core\Utils\Language;
 use Espo\Core\Utils\Metadata;
+use Espo\Core\Utils\Security\PathSegment;
 use Espo\Core\Utils\Util;
 use Espo\Tools\EntityManager\Hook\UpdateHook;
 use Espo\Tools\LinkManager\LinkManager;
@@ -867,7 +868,7 @@ class EntityManager
 
     private function removeFiles(string $name): void
     {
-        if ($name !== basename($name)) {
+        if (!PathSegment::isSafe($name)) {
             throw new RuntimeException();
         }
 
@@ -935,7 +936,7 @@ class EntityManager
 
     private function assertSafeName(string $value): void
     {
-        if ($value !== basename($value)) {
+        if (!PathSegment::isSafe($value)) {
             throw new RuntimeException();
         }
     }
