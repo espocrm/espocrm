@@ -55,6 +55,16 @@
         "actionClassName": "Espo\\Modules\\Crm\\Tools\\Lead\\Api\\GetConvertAttributes"
     },
     {
+        "route": "/MassEmail/:id/sendTest",
+        "method": "post",
+        "actionClassName": "Espo\\Modules\\Crm\\Tools\\MassEmail\\Api\\PostSendTest"
+    },
+    {
+        "route": "/MassEmail/smtpAccountDataList",
+        "method": "get",
+        "actionClassName": "Espo\\Modules\\Crm\\Tools\\MassEmail\\Api\\GetSmtpAccountDataList"
+    },
+    {
         "route": "/Meeting/:id/attendees",
         "method": "get",
         "params": {

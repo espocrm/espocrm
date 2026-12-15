@@ -200,8 +200,7 @@ export default class MassEmailSendTestModalView extends ModalView {
 
         Espo.Ui.notifyWait();
 
-        Espo.Ajax.postRequest('MassEmail/action/sendTest', {
-            id: this.model.id,
+        Espo.Ajax.postRequest(`MassEmail/${this.model.id}/sendTest`, {
             targetList: list,
         })
         .then(() => {

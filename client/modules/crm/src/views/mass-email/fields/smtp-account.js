@@ -30,6 +30,6 @@ define('crm:views/mass-email/fields/smtp-account', ['views/lead-capture/fields/s
 
     return Dep.extend({
 
-        dataUrl: 'MassEmail/action/smtpAccountDataList',
+        dataUrl: 'MassEmail/smtpAccountDataList',
     });
 });
