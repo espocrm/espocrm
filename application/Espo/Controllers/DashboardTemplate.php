@@ -29,13 +29,6 @@
 
 namespace Espo\Controllers;
 
-use Espo\Core\Exceptions\BadRequest;
-
-use Espo\Core\Exceptions\Forbidden;
-use Espo\Core\Exceptions\NotFound;
-use Espo\Tools\Dashboard\Service;
-
-use Espo\Core\Api\Request;
 use Espo\Core\Controllers\Record;
 
 class DashboardTemplate extends Record
@@ -43,35 +36,5 @@ class DashboardTemplate extends Record
     protected function checkAccess(): bool
     {
         return $this->user->isEffectiveAdmin();
-    }
-
-    /**
-     * @throws BadRequest
-     * @throws NotFound
-     */
-    public function postActionDeployToTeam(Request $request): bool
-    {
-        $data = $request->getParsedBody();
-
-        if (empty($data->id)) {
-            throw new BadRequest();
-        }
-
-        if (empty($data->teamId)) {
-            throw new BadRequest();
-        }
-
-        $this->getDashboardTemplateService()->deployTemplateToTeam(
-            $data->id,
-            $data->teamId,
-            !empty($data->append)
-        );
-
-        return true;
-    }
-
-    private function getDashboardTemplateService(): Service
-    {
-        return $this->injectableFactory->create(Service::class);
     }
 }

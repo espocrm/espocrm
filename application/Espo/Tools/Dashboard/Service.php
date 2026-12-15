@@ -41,27 +41,24 @@ use Espo\ORM\EntityManager;
 
 class Service
 {
-    private EntityManager $entityManager;
-
-    public function __construct(EntityManager $entityManager)
-    {
-        $this->entityManager = $entityManager;
-    }
+    public function __construct(
+        private EntityManager $entityManager,
+    ) {}
 
     /**
-     * @param string[] $userIdList
+     * @param string[] $userIds
      * @throws NotFound
      * @throws Forbidden
      */
-    public function deployTemplateToUsers(string $id, array $userIdList, bool $append = false): void
+    public function deployTemplateToUsers(string $id, array $userIds, bool $append = false): void
     {
-        $template = $this->entityManager->getEntityById(DashboardTemplate::ENTITY_TYPE, $id);
+        $template = $this->entityManager->getRDBRepositoryByClass(DashboardTemplate::class)->getById($id);
 
         if (!$template) {
             throw new NotFound();
         }
 
-        foreach ($userIdList as $userId) {
+        foreach ($userIds as $userId) {
             /** @var ?User $user */
             $user = $this->entityManager->getEntityById(User::ENTITY_TYPE, $userId);
 
@@ -74,7 +71,7 @@ class Service
             }
         }
 
-        foreach ($userIdList as $userId) {
+        foreach ($userIds as $userId) {
             $preferences = $this->entityManager->getEntityById(Preferences::ENTITY_TYPE, $userId);
 
             if (!$preferences) {
@@ -92,8 +89,7 @@ class Service
      */
     public function deployTemplateToTeam(string $id, string $teamId, bool $append = false): void
     {
-        /** @var ?DashboardTemplate $template */
-        $template = $this->entityManager->getEntityById(DashboardTemplate::ENTITY_TYPE, $id);
+        $template = $this->entityManager->getRDBRepositoryByClass(DashboardTemplate::class)->getById($id);
 
         if (!$template) {
             throw new NotFound();
@@ -106,7 +102,7 @@ class Service
         }
 
         $userList = $this->entityManager
-            ->getRDBRepository(User::ENTITY_TYPE)
+            ->getRDBRepositoryByClass(User::class)
             ->join(Field::TEAMS)
             ->distinct()
             ->where([

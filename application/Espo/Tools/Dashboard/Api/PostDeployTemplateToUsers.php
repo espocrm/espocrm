@@ -57,26 +57,42 @@ class PostDeployTemplateToUsers implements Action
             throw new Forbidden();
         }
 
-        $id = $request->getRouteParam('id') ?? throw new BadRequest("No id.");
+        $id = $request->getRouteParam('id') ?? throw new BadRequest();
 
-        $data = $request->getParsedBody();
+        $userIds = $this->getUserIds($request);
+        $append = $request->getParsedBody()->append ?? false;
 
-        $userIdList = $data->userIdList ?? null;
-
-        if (!$userIdList || !is_array($userIdList)) {
-            throw new BadRequest("No userIdList.");
+        if (!is_bool($append)) {
+            throw new BadRequest("Bad 'append'.");
         }
 
-        foreach ($userIdList as $userId) {
-            if (!is_string($userId)) {
-                throw new BadRequest("Bad userIdList.");
+        $this->service->deployTemplateToUsers(
+            id: $id,
+            userIds: $userIds,
+            append: $append,
+        );
+
+        return ResponseComposer::json(true);
+    }
+
+    /**
+     * @return string[]
+     * @throws BadRequest
+     */
+    private function getUserIds(Request $request): array
+    {
+        $userIds = $request->getParsedBody()->userIds ?? null;
+
+        if (!$userIds || !is_array($userIds)) {
+            throw new BadRequest("No or bad 'userIds'.");
+        }
+
+        foreach ($userIds as $it) {
+            if (!is_string($it)) {
+                throw new BadRequest("Bad user ID.");
             }
         }
 
-        /** @var string[] $userIdList */
-
-        $this->service->deployTemplateToUsers($id, $userIdList, !empty($data->append));
-
-        return ResponseComposer::json(true);
+        return $userIds;
     }
 }

@@ -468,6 +468,11 @@
         "actionClassName": "Espo\\Tools\\Dashboard\\Api\\PostDeployTemplateToUsers"
     },
     {
+        "route": "/DashboardTemplate/:id/deployToTeam",
+        "method": "post",
+        "actionClassName": "Espo\\Tools\\Dashboard\\Api\\PostDeployTemplateToTeam"
+    },
+    {
         "route": "/Kanban/order",
         "method": "put",
         "actionClassName": "Espo\\Tools\\Kanban\\Api\\PutOrder"

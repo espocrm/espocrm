@@ -106,7 +106,7 @@ export default class extends ModalView {
         if (this.getRecordView().processFetch()) {
             Espo.Ajax
                 .postRequest(`DashboardTemplate/${this.model.id}/deployToUsers`, {
-                    userIdList: this.formModel.get('usersIds'),
+                    userIds: this.formModel.get('usersIds'),
                     append: this.formModel.get('append'),
                 })
                 .then(() => {
