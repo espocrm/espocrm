@@ -96,6 +96,21 @@
         "apiAuthForbidden": true
     },
     {
+        "route": "/LeadCapture/:id/generateNewApiKey",
+        "method": "post",
+        "actionClassName": "Espo\\Tools\\LeadCapture\\Api\\PostGenerateNewApiKey"
+    },
+    {
+        "route": "/LeadCapture/:id/generateNewFormId",
+        "method": "post",
+        "actionClassName": "Espo\\Tools\\LeadCapture\\Api\\PostGenerateNewFormId"
+    },
+    {
+        "route": "/LeadCapture/smtpAccountDataList",
+        "method": "get",
+        "actionClassName": "Espo\\Tools\\LeadCapture\\Api\\GetSmtpAccountDataList"
+    },
+    {
         "route": "/LeadCapture/form/:id",
         "method": "post",
         "actionClassName": "Espo\\Tools\\LeadCapture\\Api\\PostForm",
@@ -104,21 +119,13 @@
     {
         "route": "/LeadCapture/:apiKey",
         "method": "post",
-        "params": {
-            "controller": "LeadCapture",
-            "action": "leadCapture",
-            "apiKey": ":apiKey"
-        },
+        "actionClassName": "Espo\\Tools\\LeadCapture\\Api\\PostCapture",
         "noAuth": true
     },
     {
         "route": "/LeadCapture/:apiKey",
         "method": "options",
-        "params": {
-            "controller": "LeadCapture",
-            "action": "leadCapture",
-            "apiKey": ":apiKey"
-        },
+        "actionClassName": "Espo\\Tools\\LeadCapture\\Api\\OptionsCapture",
         "noAuth": true
     },
     {

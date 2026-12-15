@@ -1,6 +1,13 @@
 {
     "globalMiddlewareClassNameList": [],
-    "routeMiddlewareClassNameListMap": {},
+    "routeMiddlewareClassNameListMap": {
+        "post_/LeadCapture/:apiKey": [
+            "Espo\\Tools\\LeadCapture\\Api\\Middlewares\\CorsMiddleware"
+        ],
+        "options_/LeadCapture/:apiKey": [
+            "Espo\\Tools\\LeadCapture\\Api\\Middlewares\\CorsMiddleware"
+        ]
+    },
     "controllerMiddlewareClassNameListMap": {},
     "controllerActionMiddlewareClassNameListMap": {}
 }

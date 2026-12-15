@@ -48,7 +48,7 @@ export default class extends DetailRecordView {
 
     actionGenerateNewApiKey() {
         this.confirm(this.translate('confirmation', 'messages'), () => {
-            Espo.Ajax.postRequest('LeadCapture/action/generateNewApiKey', {id: this.model.id})
+            Espo.Ajax.postRequest(`LeadCapture/${this.model.id}/generateNewApiKey`)
                 .then(data => {
                     this.model.set(data);
 
@@ -60,7 +60,7 @@ export default class extends DetailRecordView {
     async actionGenerateNewFormId() {
         await this.confirm(this.translate('confirmation', 'messages'));
 
-        const data = await Espo.Ajax.postRequest('LeadCapture/action/generateNewFormId', {id: this.model.id});
+        const data = await Espo.Ajax.postRequest(`LeadCapture/${this.model.id}/generateNewFormId`);
 
         this.model.set(data);
 

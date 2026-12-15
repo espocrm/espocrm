@@ -34,7 +34,7 @@ export default class extends EnumFieldView {
      * @private
      * @type {string}
      */
-    dataUrl = 'LeadCapture/action/smtpAccountDataList'
+    dataUrl = 'LeadCapture/smtpAccountDataList'
 
     getAttributeList() {
         return [this.name, 'inboundEmailId'];
