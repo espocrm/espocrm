@@ -35,6 +35,7 @@ import CreateRelatedHelper from 'helpers/record/create-related';
 import SelectRelatedHelper from 'helpers/record/select-related';
 import {inject} from 'di';
 import WebSocketManager from 'web-socket-manager';
+import Ajax from 'ajax';
 
 /**
  * A relationship panel.
@@ -904,8 +905,9 @@ class RelationshipPanelView extends BottomPanelView {
         this.confirm(this.translate('unlinkAllConfirmation', 'messages'), () => {
             Espo.Ui.notifyWait();
 
-            Espo.Ajax
-                .postRequest(this.model.entityType + '/action/unlinkAll', {
+            // Not implemented.
+            Ajax
+                .postRequest(`${this.model.entityType}/${this.model.id}/${data.link}/unlinkAll`, {
                     link: data.link,
                     id: this.model.id,
                 })
