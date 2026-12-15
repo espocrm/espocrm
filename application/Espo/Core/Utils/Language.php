@@ -277,7 +277,7 @@ class Language
         foreach (get_object_vars($data) as $key => $item) {
             if (
                 $item instanceof stdClass &&
-                count(get_object_vars($data)) === 0
+                count(get_object_vars($item)) === 0
             ) {
                 unset($data->$key);
             }
