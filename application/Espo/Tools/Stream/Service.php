@@ -927,8 +927,8 @@ class Service
         $note->setData([
             Note::DATA_ATTR_FIELDS => $updatedFieldList,
             Note::DATA_ATTR_ATTRIBUTES => [
-                'was' => (object) $was,
-                'became' => (object) $became,
+                Note::DATA_ATTR_ATTRIBUTES_WAS => (object) $was,
+                Note::DATA_ATTR_ATTRIBUTES_BECAME => (object) $became,
             ],
             ...($statusData ?? []),
         ]);

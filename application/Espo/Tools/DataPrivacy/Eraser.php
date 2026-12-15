@@ -44,6 +44,7 @@ use Espo\Core\Utils\FieldUtil;
 use Espo\Core\Utils\Metadata;
 use Espo\Entities\Attachment;
 use Espo\Entities\EmailAddress;
+use Espo\Entities\Note;
 use Espo\Entities\PhoneNumber;
 use Espo\Entities\User;
 use Espo\ORM\Entity;
@@ -80,6 +81,8 @@ class Eraser
         $this->processInternal($entity, $fieldList);
 
         $this->entityManager->saveEntity($entity);
+
+        $this->eraseInStream($entity, $fieldList);
     }
 
     private function erasePhoneNumber(Entity $entity, string $field): void
@@ -248,5 +251,81 @@ class Eraser
                 throw new Forbidden("Field '$field' is not personal data.");
             }
         }
+    }
+
+    /**
+     * @param string[] $fieldList
+     */
+    private function eraseInStream(Entity $entity, array $fieldList): void
+    {
+        $entityType = $entity->getEntityType();
+
+        $attributes = $this->getAttributeList($fieldList, $entityType);
+
+        $notes = $this->getUpdateNotes($entity);
+
+        foreach ($notes as $note) {
+            $this->eraseInUpdateNote($note, $attributes);
+        }
+    }
+
+    /**
+     * @param string[] $fieldList
+     * @return string[]
+     */
+    private function getAttributeList(array $fieldList, string $entityType): array
+    {
+        $attributes = [];
+
+        foreach ($fieldList as $field) {
+            array_push($attributes, ...$this->fieldUtil->getAttributeList($entityType, $field));
+        }
+
+        return $attributes;
+    }
+
+    /**
+     * @return iterable<int, Note>
+     */
+    private function getUpdateNotes(Entity $entity): iterable
+    {
+        return $this->entityManager
+            ->getRDBRepositoryByClass(Note::class)
+            ->sth()
+            ->where([
+                Note::FIELD_TYPE => Note::TYPE_UPDATE,
+                Field::PARENT . 'Id' => $entity->getId(),
+                Field::PARENT . 'Type' => $entity->getEntityType(),
+            ])
+            ->find();
+    }
+
+    /**
+     * @param string[] $attributes
+     */
+    private function eraseInUpdateNote(Note $note, array $attributes): void
+    {
+        $data = $note->getData();
+
+        $was = $data->{Note::DATA_ATTR_ATTRIBUTES}->{Note::DATA_ATTR_ATTRIBUTES_WAS} ?? null;
+        $became = $data->{Note::DATA_ATTR_ATTRIBUTES}->{Note::DATA_ATTR_ATTRIBUTES_BECAME} ?? null;
+
+        foreach ($attributes as $attribute) {
+            if ($was) {
+                unset($was->$attribute);
+            }
+
+            if ($became) {
+                unset($became->$attribute);
+            }
+        }
+
+        $note->setData($data);
+
+        if (!$note->isAttributeChanged(Note::FIELD_DATA)) {
+            return;
+        }
+
+        $this->entityManager->saveEntity($note);
     }
 }
