@@ -1,4 +1,12 @@
 {
+    "massActions": {
+        "setHeld": {
+            "implementationClassName": "Espo\\Modules\\Crm\\Classes\\MassAction\\Meeting\\SetHeld"
+        },
+        "setNotHeld": {
+            "implementationClassName": "Espo\\Modules\\Crm\\Classes\\MassAction\\Meeting\\SetNotHeld"
+        }
+    },
     "listLoaderClassNameList": [
         "Espo\\Modules\\Crm\\Classes\\FieldProcessing\\Meeting\\AcceptanceStatusLoader"
     ],

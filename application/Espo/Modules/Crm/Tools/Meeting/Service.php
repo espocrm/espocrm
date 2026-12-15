@@ -147,60 +147,6 @@ class Service
     }
 
     /**
-     * @param string[] $ids
-     * @throws Forbidden
-     */
-    public function massSetHeld(string $entityType, array $ids): void
-    {
-        if (!$this->acl->checkScope($entityType, Acl\Table::ACTION_EDIT)) {
-            throw new Forbidden();
-        }
-
-        if (!$this->acl->checkField($entityType, Meeting::FIELD_STATUS, Acl\Table::ACTION_EDIT)) {
-            throw new Forbidden("No edit access to 'status' field.");
-        }
-
-        foreach ($ids as $id) {
-            $entity = $this->entityManager->getEntityById($entityType, $id);
-
-            if (!$entity || !$this->acl->checkEntityEdit($entity)) {
-                continue;
-            }
-
-            $entity->set(Meeting::FIELD_STATUS, Meeting::STATUS_HELD);
-
-            $this->entityManager->saveEntity($entity);
-        }
-    }
-
-    /**
-     * @param string[] $ids
-     * @throws Forbidden
-     */
-    public function massSetNotHeld(string $entityType, array $ids): void
-    {
-        if (!$this->acl->checkScope($entityType, Acl\Table::ACTION_EDIT)) {
-            throw new Forbidden();
-        }
-
-        if (!$this->acl->checkField($entityType, Meeting::FIELD_STATUS, Acl\Table::ACTION_EDIT)) {
-            throw new Forbidden("No edit access to 'status' field.");
-        }
-
-        foreach ($ids as $id) {
-            $entity = $this->entityManager->getEntityById($entityType, $id);
-
-            if (!$entity || !$this->acl->checkEntityEdit($entity)) {
-                continue;
-            }
-
-            $entity->set(Meeting::FIELD_STATUS, Meeting::STATUS_NOT_HELD);
-
-            $this->entityManager->saveEntity($entity);
-        }
-    }
-
-    /**
      * Get all attendees.
      *
      * @throws Forbidden

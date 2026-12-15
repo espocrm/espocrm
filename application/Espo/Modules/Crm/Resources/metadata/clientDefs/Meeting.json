@@ -131,5 +131,23 @@
             "type": "bottomPanelsEditSmall"
         }
     },
-    "iconClass": "fas fa-calendar-check"
+    "iconClass": "fas fa-calendar-check",
+    "massActionList": [
+        "setHeld",
+        "setNotHeld"
+    ],
+    "massActionDefs": {
+        "setHeld": {
+            "acl": "edit",
+            "handler": "modules/crm/handlers/meeting/set-held-mass-action",
+            "actionFunction": "actionSetHeld",
+            "initFunction": "initSetHeld"
+        },
+        "setNotHeld": {
+            "acl": "edit",
+            "handler": "modules/crm/handlers/meeting/set-held-mass-action",
+            "actionFunction": "actionSetNotHeld",
+            "initFunction": "initSetNotHeld"
+        }
+    }
 }

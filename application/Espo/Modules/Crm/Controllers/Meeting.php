@@ -137,44 +137,6 @@ class Meeting extends Record
 
     /**
      * @throws BadRequest
-     * @throws Forbidden
-     */
-    public function postActionMassSetHeld(Request $request): bool
-    {
-        $ids = $request->getParsedBody()->ids ?? null;
-
-        if (!is_array($ids)) {
-            throw new BadRequest("No `ids`.");
-        }
-
-        $this->injectableFactory
-            ->create(Service::class)
-            ->massSetHeld(MeetingEntity::ENTITY_TYPE, $ids);
-
-        return true;
-    }
-
-    /**
-     * @throws BadRequest
-     * @throws Forbidden
-     */
-    public function postActionMassSetNotHeld(Request $request): bool
-    {
-        $ids = $request->getParsedBody()->ids ?? null;
-
-        if (!is_array($ids)) {
-            throw new BadRequest("No `ids`.");
-        }
-
-        $this->injectableFactory
-            ->create(Service::class)
-            ->massSetNotHeld(MeetingEntity::ENTITY_TYPE, $ids);
-
-        return true;
-    }
-
-    /**
-     * @throws BadRequest
      * @throws NotFound
      * @throws Forbidden
      */
