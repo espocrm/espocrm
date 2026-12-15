@@ -27,68 +27,38 @@
  * these Appropriate Legal Notices must retain the display of the "EspoCRM" word.
  ************************************************************************/
 
-namespace Espo\Controllers;
 
-use Espo\Core\Exceptions\Error;
-use Espo\Core\Exceptions\Forbidden;
-use Espo\Core\Exceptions\BadRequest;
+namespace Espo\Tools\UserSecurity\Api;
 
+use Espo\Core\Api\Action;
 use Espo\Core\Api\Request;
+use Espo\Core\Api\Response;
+use Espo\Core\Api\ResponseComposer;
+use Espo\Core\Exceptions\BadRequest;
+use Espo\Tools\UserSecurity\Service;
+use Espo\Tools\UserSecurity\TwoFactor\AccessAsserter;
 
-use Espo\Core\Exceptions\NotFound;
-use Espo\Tools\UserSecurity\TwoFactor\SmsService as Service;
-
-use Espo\Entities\User;
-
-class TwoFactorSms
+/**
+ * Provides data for setting up two-factor authentication for a user. Requires the current user's password.
+ * With `reset`, the user's 2FA data is reset.
+ *
+ * @noinspection PhpUnused
+ */
+class PostTwoFactorSetupData implements Action
 {
-    private Service $service;
-    private User $user;
+    public function __construct(
+        private Service $service,
+        private AccessAsserter $accessAsserter,
+    ) {}
 
-    /**
-     * @throws Forbidden
-     */
-    public function __construct(Service $service, User $user)
+    public function process(Request $request): Response
     {
-        $this->service = $service;
-        $this->user = $user;
+        $id = $request->getRouteParam('id') ?? throw new BadRequest();
 
-        if (
-            !$this->user->isAdmin() &&
-            !$this->user->isRegular() &&
-            !$this->user->isPortal()
-        ) {
-            throw new Forbidden();
-        }
-    }
+        $this->accessAsserter->assertUser($id);
 
-    /**
-     * @throws BadRequest
-     * @throws Forbidden
-     * @throws Error
-     * @throws NotFound
-     */
-    public function postActionSendCode(Request $request): bool
-    {
-        $data = $request->getParsedBody();
+        $data = $this->service->getTwoFactorUserSetupData($id, $request->getParsedBody());
 
-        $id = $data->id ?? null;
-        $phoneNumber = $data->phoneNumber ?? null;
-
-        if (!$id) {
-            throw new BadRequest("No 'id'.");
-        }
-
-        if (!$phoneNumber) {
-            throw new BadRequest("No 'phoneNumber'.");
-        }
-
-        if (!$this->user->isEffectiveAdmin() && $id !== $this->user->getId()) {
-            throw new Forbidden();
-        }
-
-        $this->service->sendCode($id, $phoneNumber);
-
-        return true;
+        return ResponseComposer::json($data);
     }
 }

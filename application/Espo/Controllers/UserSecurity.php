@@ -29,7 +29,6 @@
 
 namespace Espo\Controllers;
 
-use Espo\Core\Exceptions\Error;
 use Espo\Core\Exceptions\Forbidden;
 use Espo\Core\Exceptions\BadRequest;
 use Espo\Core\Api\Request;
@@ -76,29 +75,6 @@ class UserSecurity
         }
 
         return $this->service->read($id);
-    }
-
-    /**
-     * @throws BadRequest
-     * @throws Forbidden
-     * @throws Error
-     * @throws NotFound
-     */
-    public function postActionGetTwoFactorUserSetupData(Request $request): stdClass
-    {
-        $data = $request->getParsedBody();
-
-        $id = $data->id ?? null;
-
-        if (!$id) {
-            throw new BadRequest("No 'id'.");
-        }
-
-        if (!$this->user->isEffectiveAdmin() && $id !== $this->user->getId()) {
-            throw new Forbidden();
-        }
-
-        return $this->service->getTwoFactorUserSetupData($id, $data);
     }
 
     /**

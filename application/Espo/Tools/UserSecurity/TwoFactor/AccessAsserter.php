@@ -27,32 +27,26 @@
  * these Appropriate Legal Notices must retain the display of the "EspoCRM" word.
  ************************************************************************/
 
-namespace Espo\Controllers;
 
-use Espo\Core\Exceptions\Error;
+namespace Espo\Tools\UserSecurity\TwoFactor;
+
 use Espo\Core\Exceptions\Forbidden;
-use Espo\Core\Exceptions\BadRequest;
-
-use Espo\Core\Api\Request;
-
-use Espo\Core\Exceptions\NotFound;
-use Espo\Tools\UserSecurity\TwoFactor\EmailService as Service;
-
 use Espo\Entities\User;
 
-class TwoFactorEmail
+/**
+ * @internal
+ */
+class AccessAsserter
 {
-    private Service $service;
-    private User $user;
+    public function __construct(
+        private User $user,
+    ) {}
 
     /**
      * @throws Forbidden
      */
-    public function __construct(Service $service, User $user)
+    public function assertUser(string $userId): void
     {
-        $this->service = $service;
-        $this->user = $user;
-
         if (
             !$this->user->isAdmin() &&
             !$this->user->isRegular() &&
@@ -60,35 +54,9 @@ class TwoFactorEmail
         ) {
             throw new Forbidden();
         }
-    }
 
-    /**
-     * @throws BadRequest
-     * @throws Forbidden
-     * @throws Error
-     * @throws NotFound
-     */
-    public function postActionSendCode(Request $request): bool
-    {
-        $data = $request->getParsedBody();
-
-        $id = $data->id ?? null;
-        $emailAddress = $data->emailAddress ?? null;
-
-        if (!$id) {
-            throw new BadRequest("No 'id'.");
-        }
-
-        if (!$emailAddress) {
-            throw new BadRequest("No 'emailAddress'.");
-        }
-
-        if (!$this->user->isEffectiveAdmin() && $id !== $this->user->getId()) {
+        if (!$this->user->isEffectiveAdmin() && $userId !== $this->user->getId()) {
             throw new Forbidden();
         }
-
-        $this->service->sendCode($id, $emailAddress);
-
-        return true;
     }
 }

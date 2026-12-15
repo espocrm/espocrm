@@ -61,8 +61,7 @@ export default class TotpModalView extends ModalView {
 
         this.wait(
             Espo.Ajax
-                .postRequest('UserSecurity/action/getTwoFactorUserSetupData', {
-                    id: this.model.id,
+                .postRequest(`User/${this.model.id}/twoFactor/setupData`, {
                     password: this.model.get('password'),
                     auth2FAMethod: this.model.get('auth2FAMethod'),
                     reset: this.options.reset,

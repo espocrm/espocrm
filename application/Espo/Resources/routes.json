@@ -649,6 +649,24 @@
         "apiAuthForbidden": true
     },
     {
+        "route": "/User/:id/twoFactor/setupData",
+        "method": "post",
+        "actionClassName": "Espo\\Tools\\UserSecurity\\Api\\PostTwoFactorSetupData",
+        "apiAuthForbidden": true
+    },
+    {
+        "route": "/User/:id/twoFactor/email/sendCode",
+        "method": "post",
+        "actionClassName": "Espo\\Tools\\UserSecurity\\Api\\PostTwoFactorEmailSendCode",
+        "apiAuthForbidden": true
+    },
+    {
+        "route": "/User/:id/twoFactor/sms/sendCode",
+        "method": "post",
+        "actionClassName": "Espo\\Tools\\UserSecurity\\Api\\PostTwoFactorSmsSendCode",
+        "apiAuthForbidden": true
+    },
+    {
         "route": "/UserSecurity/apiKey/generate",
         "method": "post",
         "actionClassName": "Espo\\Tools\\UserSecurity\\Api\\PostApiKeyGenerate"

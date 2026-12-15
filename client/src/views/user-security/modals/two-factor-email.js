@@ -84,8 +84,7 @@ export default class TwoFactorEmailModalView extends ModalView {
 
         this.wait(
             Espo.Ajax
-                .postRequest('UserSecurity/action/getTwoFactorUserSetupData', {
-                    id: this.model.id,
+                .postRequest(`User/${this.model.id}/twoFactor/setupData`, {
                     password: this.model.get('password'),
                     auth2FAMethod: this.model.get('auth2FAMethod'),
                     reset: this.options.reset,
@@ -142,8 +141,7 @@ export default class TwoFactorEmailModalView extends ModalView {
         this.$sendCode.attr('disabled', 'disabled').addClass('disabled');
 
         Espo.Ajax
-            .postRequest('TwoFactorEmail/action/sendCode', {
-                id: this.model.id,
+            .postRequest(`User/${this.model.id}/twoFactor/email/sendCode`, {
                 emailAddress: this.internalModel.get('emailAddress'),
             })
             .then(() => {
