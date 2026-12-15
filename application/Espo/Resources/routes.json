@@ -871,6 +871,15 @@
         }
     },
     {
+        "route": "/:controller/:id/duplicateAttributes",
+        "method": "post",
+        "params": {
+            "controller": ":controller",
+            "id": ":id",
+            "action": "duplicateAttributes"
+        }
+    },
+    {
         "route": "/:entityType/:id/streamAttachments",
         "method": "get",
         "actionClassName": "Espo\\Tools\\Stream\\Api\\GetStreamAttachments"

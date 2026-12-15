@@ -622,7 +622,7 @@ class DetailView<S extends DetailViewSchema = DetailViewSchema> extends MainView
         Ui.notifyWait();
 
         Ajax
-            .postRequest(`${this.scope}/action/getDuplicateAttributes`, {id: this.model.id})
+            .postRequest(`${this.scope}/${this.model.id}/duplicateAttributes`)
             .then(attributes => {
                 Ui.notify();
 

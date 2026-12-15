@@ -481,9 +481,7 @@ class EmailDetailView extends DetailView {
         Espo.Ui.notifyWait();
 
         Espo.Ajax
-            .postRequest('Email/action/getDuplicateAttributes', {
-                id: this.model.id,
-            })
+            .postRequest(`Email/${this.model.id}/duplicateAttributes`)
             .then(duplicateAttributes => {
                 const model = this.model.clone();
 

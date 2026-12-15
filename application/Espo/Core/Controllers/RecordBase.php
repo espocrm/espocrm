@@ -29,6 +29,7 @@
 
 namespace Espo\Core\Controllers;
 
+use Deprecated;
 use Espo\Core\Exceptions\Conflict;
 use Espo\Core\Exceptions\Error;
 use Espo\Core\Exceptions\Forbidden;
@@ -281,12 +282,38 @@ class RecordBase
      * @throws ForbiddenSilent
      * @noinspection PhpUnused
      */
+    public function postActionDuplicateAttributes(Request $request): stdClass
+    {
+        $id = $request->getRouteParam('id');
+
+        if (!$id) {
+            throw new BadRequest("No ID.");
+        }
+
+        return $this->getRecordService()->getDuplicateAttributes($id);
+    }
+
+    /**
+     * @throws BadRequest
+     * @throws Forbidden
+     * @throws NotFound
+     * @throws ForbiddenSilent
+     * @deprecated As of v10.2.0. Use `POST {EntityType}/{id}/duplicateAttributes`.
+     * @noinspection PhpUnused
+     * @todo Remove in v12.0.
+     */
+    #[Deprecated(
+        message:
+            "Use `POST {EntityType}/{id}/duplicateAttributes`. " .
+            "`{EntityType}/action/getDuplicateAttributes` will be removed in v12.0.",
+        since: "10.2.0",
+    )]
     public function postActionGetDuplicateAttributes(Request $request): stdClass
     {
         $id = $request->getParsedBody()->id ?? null;
 
-        if (!$id) {
-            throw new BadRequest();
+        if (!$id || !is_string($id)) {
+            throw new BadRequest("No ID.");
         }
 
         return $this->getRecordService()->getDuplicateAttributes($id);

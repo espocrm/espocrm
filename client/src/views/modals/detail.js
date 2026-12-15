@@ -774,7 +774,7 @@ class DetailModalView extends ModalView {
         Espo.Ui.notifyWait();
 
         Espo.Ajax
-            .postRequest(this.scope + '/action/getDuplicateAttributes', {id: this.model.id})
+            .postRequest(`${this.scope}/${this.model.id}/duplicateAttributes`)
             .then(attributes => {
                 Espo.Ui.notify(false);
 
