@@ -92,6 +92,8 @@ class DateRange
     }
 
     /**
+     * The end date is exclusive.
+     *
      * @return array{?Date, ?Date}
      */
     public function getRange(): array
@@ -101,7 +103,8 @@ class DateRange
         }
 
         if ($this->type === self::TYPE_BETWEEN) {
-            return [$this->from, $this->to];
+            // The end date entered by a user is inclusive.
+            return [$this->from, $this->to?->addDays(1)];
         }
 
         $fiscalYearShift = $this->fiscalYearShift;
