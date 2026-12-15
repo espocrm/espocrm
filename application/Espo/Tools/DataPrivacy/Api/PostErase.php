@@ -37,7 +37,7 @@ use Espo\Core\Api\Response;
 use Espo\Core\Api\ResponseComposer;
 use Espo\Core\Exceptions\BadRequest;
 use Espo\Core\Exceptions\Forbidden;
-use Espo\Tools\DataPrivacy\Erasor;
+use Espo\Tools\DataPrivacy\Eraser;
 
 /**
  * Erases personal data fields of a record.
@@ -47,18 +47,18 @@ use Espo\Tools\DataPrivacy\Erasor;
 class PostErase implements Action
 {
     public function __construct(
-        private Erasor $erasor,
+        private Eraser $eraser,
         private Acl $acl,
     ) {}
 
     public function process(Request $request): Response
     {
         if ($this->acl->getPermissionLevel(Acl\Permission::DATA_PRIVACY) === Acl\Table::LEVEL_NO) {
-            throw new Forbidden();
+            throw new Forbidden("No 'dataPrivacy' permission.");
         }
 
-        $entityType = $request->getRouteParam('entityType') ?? throw new BadRequest("No entityType.");
-        $id = $request->getRouteParam('id') ?? throw new BadRequest("No id.");
+        $entityType = $request->getRouteParam('entityType') ?? throw new BadRequest();
+        $id = $request->getRouteParam('id') ?? throw new BadRequest();
 
         $fieldList = $request->getParsedBody()->fieldList ?? null;
 
@@ -72,9 +72,7 @@ class PostErase implements Action
             }
         }
 
-        /** @var string[] $fieldList */
-
-        $this->erasor->erase($entityType, $id, $fieldList);
+        $this->eraser->erase($entityType, $id, $fieldList);
 
         return ResponseComposer::json(true);
     }
