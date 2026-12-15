@@ -26,174 +26,201 @@
  * these Appropriate Legal Notices must retain the display of the "EspoCRM" word.
  ************************************************************************/
 
-define('crm:views/meeting/modals/send-cancellation', ['views/modal', 'collection'], function (Dep, Collection) {
-    /**
-     * @module crm_views/meeting/modals/send-cancellation
-     */
+import Utils from 'utils';
+import ModalView from 'views/modal';
+import Collection from 'collection';
+import Ajax from 'ajax';
+import Ui from 'ui';
 
-    /**
-     * @class
-     * @name Class
-     * @extends module:views/modal
-     * @memberOf module:crm_views/meeting/modals/send-cancellation
-     */
-    return Dep.extend(/** @lends module:crm_views/meeting/modals/send-cancellation.Class# */{
+export default class SendCancellationModalView extends ModalView {
 
-        backdrop: true,
+    backdrop = true
 
-        templateContent: `
-            <div class="margin-bottom">
-                <p>{{message}}</p>
-            </div>
-            <div class="list-container">{{{list}}}</div>
-        `,
+    templateContent = `
+        <div class="margin-bottom">
+            <p>{{message}}</p>
+        </div>
+        <div class="list-container">{{{list}}}</div>
+    `
 
-        data: function () {
-            return {
-                message: this.translate('sendCancellationsToSelectedAttendees', 'messages', 'Meeting'),
-            };
-        },
+    data() {
+        return {
+            message: this.translate('sendCancellationsToSelectedAttendees', 'messages', 'Meeting'),
+        };
+    }
 
-        setup: function () {
-            Dep.prototype.setup.call(this);
+    setup() {
+        super.setup();
 
-            this.shortcutKeys = {};
-            this.shortcutKeys['Control+Enter'] = e => {
-                if (!this.hasAvailableActionItem('send')) {
-                    return;
-                }
+        this.shortcutKeys = {};
+        this.shortcutKeys['Control+Enter'] = e => {
+            if (!this.hasAvailableActionItem('send')) {
+                return;
+            }
 
-                e.preventDefault();
+            e.preventDefault();
 
-                this.actionSend();
-            };
+            this.actionSend();
+        };
 
-            this.$header = $('<span>').append(
-                $('<span>')
-                    .text(this.translate(this.model.entityType, 'scopeNames')),
-                ' <span class="chevron-right"></span> ',
-                $('<span>')
-                    .text(this.model.get('name')),
-                ' <span class="chevron-right"></span> ',
-                $('<span>')
-                    .text(this.translate('Send Cancellation', 'labels', 'Meeting'))
-            );
+        this.headerHtml = this.composeHeaderHtml();
 
-            this.addButton({
-                label: 'Send',
-                name: 'send',
-                style: 'danger',
-                disabled: true,
-            });
+        this.addButton({
+            label: 'Send',
+            name: 'send',
+            style: 'danger',
+            disabled: true,
+        });
 
-            this.addButton({
-                label: 'Cancel',
-                name: 'cancel',
-            });
+        this.addButton({
+            label: 'Cancel',
+            name: 'cancel',
+        });
 
-            this.collection = new Collection();
-            this.collection.url = this.model.entityType + `/${this.model.id}/attendees`;
+        this.collection = new Collection();
+        this.collection.url = this.model.entityType + `/${this.model.id}/attendees`;
 
-            this.wait(
-                this.collection.fetch()
-                    .then(() => {
-                        Espo.Utils.clone(this.collection.models).forEach(model => {
-                            model.entityType = model.get('_scope');
+        this.wait(
+            this.collection.fetch()
+                .then(() => {
+                    Utils.clone(this.collection.models).forEach(model => {
+                        model.entityType = model.get('_scope');
 
-                            if (!model.get('emailAddress')) {
-                                this.collection.remove(model.id);
+                        if (!model.get('emailAddress')) {
+                            this.collection.remove(model.id);
+                        }
+                    });
+
+                    return this.createView('list', 'views/record/list', {
+                        selector: '.list-container',
+                        collection: this.collection,
+                        rowActionsDisabled: true,
+                        massActionsDisabled: true,
+                        checkAllResultDisabled: true,
+                        selectable: true,
+                        buttonsDisabled: true,
+                        listLayout: [
+                            {
+                                name: 'name',
+                                customLabel: this.translate('name', 'fields'),
+                                notSortable: true,
+                            },
+                            {
+                                name: 'acceptanceStatus',
+                                width: 40,
+                                customLabel: this.translate('acceptanceStatus', 'fields', 'Meeting'),
+                                notSortable: true,
+                                view: 'views/fields/enum',
+                                params: {
+                                    options: this.model.getFieldParam('acceptanceStatus', 'options'),
+                                    style: this.model.getFieldParam('acceptanceStatus', 'style'),
+                                },
+                            },
+                        ],
+                    });
+                })
+                .then(view => {
+                    this.collection.models
+                        .filter(model => {
+                            if (model.id === this.getUser().id && model.entityType === 'User') {
+                                return false;
                             }
+
+                            return true;
+                        })
+                        .forEach(model => {
+                            this.getListView().checkRecord(model.id);
                         });
 
-                        return this.createView('list', 'views/record/list', {
-                            selector: '.list-container',
-                            collection: this.collection,
-                            rowActionsDisabled: true,
-                            massActionsDisabled: true,
-                            checkAllResultDisabled: true,
-                            selectable: true,
-                            buttonsDisabled: true,
-                            listLayout: [
-                                {
-                                    name: 'name',
-                                    customLabel: this.translate('name', 'fields'),
-                                    notSortable: true,
-                                },
-                                {
-                                    name: 'acceptanceStatus',
-                                    width: 40,
-                                    customLabel: this.translate('acceptanceStatus', 'fields', 'Meeting'),
-                                    notSortable: true,
-                                    view: 'views/fields/enum',
-                                    params: {
-                                        options: this.model.getFieldParam('acceptanceStatus', 'options'),
-                                        style: this.model.getFieldParam('acceptanceStatus', 'style'),
-                                    },
-                                },
-                            ],
-                        })
-                    })
-                    .then(view => {
-                        this.collection.models
-                            .filter(model => {
-                                if (model.id === this.getUser().id && model.entityType === 'User') {
-                                    return false;
-                                }
+                    this.listenTo(view, 'check', () => this.controlSendButton());
 
-                                return true;
-                            })
-                            .forEach(model => {
-                                this.getListView().checkRecord(model.id);
-                            });
+                    this.controlSendButton();
+                })
+        );
+    }
 
-                        this.listenTo(view, 'check', () => this.controlSendButton());
+    /**
+     * @private
+     * @return {string}
+     */
+    composeHeaderHtml() {
+        const wrapper = document.createElement('span');
 
-                        this.controlSendButton();
-                    })
-            );
-        },
+        const scope = document.createElement('span');
+        scope.textContent = this.translate(this.model.entityType, 'scopeNames');
 
-        controlSendButton: function () {
-            this.getListView().checkedList.length ?
-                this.enableButton('send') :
-                this.disableButton('send');
-        },
+        const name = document.createElement('span');
+        name.textContent = this.model.attributes.name;
 
-        /**
-         * @return {module:views/record/list}
-         */
-        getListView: function () {
-            return this.getView('list');
-        },
+        const title = document.createElement('span');
+        title.textContent = this.translate('Send Cancellation', 'labels', 'Meeting');
 
-        actionSend: function () {
+        const createSeparator = () => {
+            const separator = document.createElement('span');
+            separator.classList.add('chevron-right');
+
+            return separator;
+        };
+
+        wrapper.append(
+            scope,
+            ' ',
+            createSeparator(),
+            ' ',
+            name,
+            ' ',
+            createSeparator(),
+            ' ',
+            title
+        );
+
+        return wrapper.outerHTML;
+    }
+
+    controlSendButton() {
+        this.getListView().getCheckedIds().length ?
+            this.enableButton('send') :
             this.disableButton('send');
+    }
 
-            Espo.Ui.notifyWait();
+    /**
+     * @return {import('views/record/list').default}
+     */
+    getListView() {
+        return this.getView('list');
+    }
 
-            let targets = this.getListView().checkedList.map(id => {
-                return {
-                    entityType: this.collection.get(id).entityType,
-                    id: id,
-                };
+    async actionSend() {
+        await this.disableButton('send');
+
+        Ui.notifyWait();
+
+        const targets = this.getListView().getCheckedIds().map(id => {
+            return {
+                entityType: this.collection.get(id).entityType,
+                id: id,
+            };
+        });
+
+        /** @type {{ids: string[]}} */
+        let result;
+
+        try {
+            result = await Ajax.postRequest(`${this.model.entityType}/${this.model.id}/sendCancellation`, {
+                targets: targets,
             });
+        } catch (e) {
+            await this.enableButton('send');
 
-            Espo.Ajax
-                .postRequest(`${this.model.entityType}/${this.model.id}/sendCancellation`, {
-                    targets: targets,
-                })
-                .then(/** {ids: string[]} */result => {
-                    result.ids.length ?
-                        Espo.Ui.success(this.translate('Sent')) :
-                        Espo.Ui.warning(this.translate('nothingHasBeenSent', 'messages', 'Meeting'));
+            return;
+        }
 
-                    this.trigger('sent');
+        result.ids.length ?
+            Ui.success(this.translate('Sent')) :
+            Ui.warning(this.translate('nothingHasBeenSent', 'messages', 'Meeting'));
 
-                    this.close();
-                })
-                .catch(() => {
-                    this.enableButton('send');
-                });
-        },
-    });
-});
+        this.trigger('sent');
+
+        this.close();
+    }
+}

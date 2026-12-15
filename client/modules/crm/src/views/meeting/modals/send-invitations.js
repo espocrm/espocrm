@@ -61,16 +61,7 @@ export default class SendInvitationsModalView extends ModalView {
             this.actionSend();
         };
 
-        this.$header = $('<span>').append(
-            $('<span>')
-                .text(this.translate(this.model.entityType, 'scopeNames')),
-            ' <span class="chevron-right"></span> ',
-            $('<span>')
-                .text(this.model.get('name')),
-            ' <span class="chevron-right"></span> ',
-            $('<span>')
-                .text(this.translate('Send Invitations', 'labels', 'Meeting'))
-        );
+        this.headerHtml = this.composeHeaderHtml();
 
         this.addButton({
             label: 'Send',
@@ -148,6 +139,44 @@ export default class SendInvitationsModalView extends ModalView {
         this.listenTo(view, 'check', () => this.controlSendButton());
 
         this.controlSendButton();
+    }
+
+    /**
+     * @private
+     * @return {string}
+     */
+    composeHeaderHtml() {
+        const wrapper = document.createElement('span');
+
+        const scope = document.createElement('span');
+        scope.textContent = this.translate(this.model.entityType, 'scopeNames');
+
+        const name = document.createElement('span');
+        name.textContent = this.model.attributes.name;
+
+        const title = document.createElement('span');
+        title.textContent = this.translate('Send Invitations', 'labels', 'Meeting');
+
+        const createSeparator = () => {
+            const separator = document.createElement('span');
+            separator.classList.add('chevron-right');
+
+            return separator;
+        };
+
+        wrapper.append(
+            scope,
+            ' ',
+            createSeparator(),
+            ' ',
+            name,
+            ' ',
+            createSeparator(),
+            ' ',
+            title
+        );
+
+        return wrapper.outerHTML;
     }
 
     controlSendButton() {
