@@ -311,11 +311,11 @@ class Eraser
         $became = $data->{Note::DATA_ATTR_ATTRIBUTES}->{Note::DATA_ATTR_ATTRIBUTES_BECAME} ?? null;
 
         foreach ($attributes as $attribute) {
-            if ($was) {
+            if ($was && ($was->$attribute ?? null) !== null) {
                 unset($was->$attribute);
             }
 
-            if ($became) {
+            if ($became && ($became->$attribute ?? null) !== null) {
                 unset($became->$attribute);
             }
         }
