@@ -219,6 +219,11 @@
         "actionClassName": "Espo\\Tools\\Formula\\Api\\PostRun"
     },
     {
+        "route": "/Pdf/massPrint",
+        "method": "post",
+        "actionClassName": "Espo\\Tools\\Pdf\\Api\\PostMassPrint"
+    },
+    {
         "route": "/Admin/rebuild",
         "method": "post",
         "params": {

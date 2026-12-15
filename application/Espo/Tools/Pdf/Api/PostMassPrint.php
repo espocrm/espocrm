@@ -27,66 +27,61 @@
  * these Appropriate Legal Notices must retain the display of the "EspoCRM" word.
  ************************************************************************/
 
-namespace Espo\Controllers;
 
-use Espo\Core\Exceptions\BadRequest;
-use Espo\Core\Exceptions\Error;
-use Espo\Core\Exceptions\Forbidden;
+namespace Espo\Tools\Pdf\Api;
 
 use Espo\Core\Acl;
+use Espo\Core\Api\Action;
 use Espo\Core\Api\Request;
-
-use Espo\Core\Exceptions\NotFound;
-use Espo\Entities\Template as TemplateEntity;
+use Espo\Core\Api\Response;
+use Espo\Core\Api\ResponseComposer;
+use Espo\Core\Exceptions\BadRequest;
+use Espo\Core\Exceptions\Forbidden;
+use Espo\Entities\Template;
 use Espo\Tools\Pdf\MassService;
 
-use stdClass;
-
-class Pdf
+/**
+ * Prints multiple records to PDF with a template. Returns the ID of the generated file attachment.
+ *
+ * @noinspection PhpUnused
+ */
+class PostMassPrint implements Action
 {
-    private MassService $service;
-    private Acl $acl;
+    public function __construct(
+        private MassService $service,
+        private Acl $acl,
+    ) {}
 
-    public function __construct(MassService $service, Acl $acl)
-    {
-        $this->service = $service;
-        $this->acl = $acl;
-    }
-
-    /**
-     * @throws BadRequest
-     * @throws Forbidden
-     * @throws Error
-     * @throws NotFound
-     */
-    public function postActionMassPrint(Request $request): stdClass
+    public function process(Request $request): Response
     {
         $data = $request->getParsedBody();
 
-        if (empty($data->idList) || !is_array($data->idList)) {
-            throw new BadRequest();
+        $ids = $data->ids ?? null;
+        $entityType = $data->entityType ?? null;
+        $templateId = $data->templateId ?? null;
+
+        if (!$ids || !is_array($ids)) {
+            throw new BadRequest("No 'ids'.");
         }
 
-        if (empty($data->entityType)) {
-            throw new BadRequest();
+        if (!$entityType || !is_string($entityType)) {
+            throw new BadRequest("No 'entityType'.");
         }
 
-        if (empty($data->templateId)) {
-            throw new BadRequest();
+        if (!$templateId || !is_string($templateId)) {
+            throw new BadRequest("No 'templateId'.");
         }
 
-        if (!$this->acl->checkScope(TemplateEntity::ENTITY_TYPE)) {
+        if (!$this->acl->checkScope(Template::ENTITY_TYPE)) {
             throw new Forbidden();
         }
 
-        if (!$this->acl->checkScope($data->entityType)) {
+        if (!$this->acl->checkScope($entityType)) {
             throw new Forbidden();
         }
 
-        $id = $this->service->generate($data->entityType, $data->idList, $data->templateId);
+        $id = $this->service->generate($entityType, $ids, $templateId);
 
-        return (object) [
-            'id' => $id,
-        ];
+        return ResponseComposer::json(['id' => $id]);
     }
 }

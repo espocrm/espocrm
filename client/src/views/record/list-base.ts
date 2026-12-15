@@ -1409,8 +1409,8 @@ abstract class ListBaseRecordView<
 
             Ui.notifyWait();
 
-            const result = await Ajax.postRequest('Pdf/action/massPrint', {
-                idList: idList,
+            const result = await Ajax.postRequest('Pdf/massPrint', {
+                ids: idList,
                 entityType: this.entityType,
                 templateId: templateModel.id,
             }, {timeout: 0});
