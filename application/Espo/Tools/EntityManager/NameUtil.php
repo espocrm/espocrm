@@ -29,7 +29,6 @@
 
 namespace Espo\Tools\EntityManager;
 
-use Espo\Core\Exceptions\Error;
 use Espo\Core\Name\Field;
 use Espo\Core\Utils\Config;
 use Espo\Core\Utils\Metadata;
@@ -43,13 +42,13 @@ use Espo\ORM\Name\Attribute;
 
 class NameUtil
 {
-    public const MAX_ENTITY_NAME_LENGTH = 64;
-    public const MIN_ENTITY_NAME_LENGTH = 3;
+    public const int MAX_ENTITY_NAME_LENGTH = 64;
+    public const int MIN_ENTITY_NAME_LENGTH = 3;
 
     /**
      * @var string[]
      */
-    public const RESERVED_WORLD_LIST = [
+    public const array RESERVED_WORLD_LIST = [
         '__halt_compiler',
         'abstract',
         'and',
