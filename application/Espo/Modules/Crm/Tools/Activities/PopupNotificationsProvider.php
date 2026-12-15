@@ -45,20 +45,17 @@ use Espo\Tools\PopupNotification\Item;
 use Espo\Tools\PopupNotification\Provider;
 use Exception;
 
+/**
+ * @noinspection PhpUnused
+ */
 class PopupNotificationsProvider implements Provider
 {
-    private const REMINDER_PAST_HOURS = 24;
-
-    private Config $config;
-    private EntityManager $entityManager;
+    private const int REMINDER_PAST_HOURS = 24;
 
     public function __construct(
-        Config $config,
-        EntityManager $entityManager
-    ) {
-        $this->config = $config;
-        $this->entityManager = $entityManager;
-    }
+        private Config $config,
+        private EntityManager $entityManager,
+    ) {}
 
     /**
      * @return Item[]
