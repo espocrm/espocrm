@@ -45,6 +45,16 @@
         "actionClassName": "Espo\\Modules\\Crm\\Tools\\Opportunity\\Api\\GetEmailAddressList"
     },
     {
+        "route": "/Lead/:id/convert",
+        "method": "post",
+        "actionClassName": "Espo\\Modules\\Crm\\Tools\\Lead\\Api\\PostConvert"
+    },
+    {
+        "route": "/Lead/:id/convertAttributes",
+        "method": "get",
+        "actionClassName": "Espo\\Modules\\Crm\\Tools\\Lead\\Api\\GetConvertAttributes"
+    },
+    {
         "route": "/Meeting/:id/attendees",
         "method": "get",
         "params": {

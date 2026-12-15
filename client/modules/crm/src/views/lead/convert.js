@@ -116,7 +116,7 @@ class ConvertLeadView extends MainView {
         }
 
 
-        Espo.Ajax.postRequest('Lead/action/getConvertAttributes', {id: this.model.id}).then(data => {
+        Espo.Ajax.getRequest(`Lead/${this.model.id}/convertAttributes`).then(data => {
             scopeList.forEach(scope => {
                 this.getModelFactory().create(scope, model => {
                     model.populateDefaults();
@@ -188,7 +188,6 @@ class ConvertLeadView extends MainView {
         });
 
         const data = {
-            id: this.model.id,
             records: {},
         };
 
@@ -202,7 +201,7 @@ class ConvertLeadView extends MainView {
             Espo.Ui.notifyWait();
 
             Espo.Ajax
-            .postRequest('Lead/action/convert', data)
+            .postRequest(`Lead/${this.model.id}/convert`, data)
             .then(() => {
                 this.getRouter().confirmLeaveOut = false;
                 this.getRouter().navigate('#Lead/view/' + this.model.id, {trigger: true});
