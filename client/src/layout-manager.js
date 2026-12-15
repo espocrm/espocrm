@@ -111,7 +111,7 @@ class LayoutManager {
      * @returns {string}
      */
     getUrl(scope, type, setId) {
-        let url = `${scope}/layout/${type}`;
+        let url = `Layout/${scope}/${type}`;
 
         if (setId) {
             url += `/${setId}`;
@@ -193,13 +193,7 @@ class LayoutManager {
      * @param {module:layout-manager~getCallback} callback
      */
     getOriginal(scope, type, setId, callback) {
-        let url = 'Layout/action/getOriginal?scope='+scope+'&name='+type;
-
-        if (setId) {
-            url += '&setId=' + setId;
-        }
-
-        Espo.Ajax.getRequest(url)
+        Espo.Ajax.getRequest(this.getUrl(scope, type, setId) + '/original')
             .then(layout => {
                 if (typeof callback === 'function') {
                     callback(layout);
@@ -246,11 +240,7 @@ class LayoutManager {
      */
     resetToDefault(scope, type, callback, setId) {
         Espo.Ajax
-            .postRequest('Layout/action/resetToDefault', {
-                scope: scope,
-                name: type,
-                setId: setId,
-            })
+            .postRequest(this.getUrl(scope, type, setId) + '/resetToDefault')
             .then(() => {
                 const key = this.getKey(scope, type);
 

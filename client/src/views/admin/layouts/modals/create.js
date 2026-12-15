@@ -148,8 +148,7 @@ class LayoutCreateModalView extends ModalView {
         Espo.Ui.notifyWait();
 
         Espo.Ajax
-            .postRequest('Layout/action/create', {
-                scope: this.scope,
+            .postRequest(`Layout/${this.scope}`, {
                 type: this.model.get('type'),
                 name: this.model.get('name'),
                 label: this.model.get('label'),

@@ -146,28 +146,49 @@
         }
     },
     {
-        "route": "/:controller/layout/:name",
+        "route": "/Layout/:entityType/:name",
         "method": "get",
-        "params": {
-            "controller": "Layout",
-            "scope": ":controller"
-        }
+        "actionClassName": "Espo\\Tools\\Layout\\Api\\Get"
     },
     {
-        "route": "/:controller/layout/:name",
+        "route": "/Layout/:entityType/:name",
         "method": "put",
-        "params": {
-            "controller": "Layout",
-            "scope": ":controller"
-        }
+        "actionClassName": "Espo\\Tools\\Layout\\Api\\Put"
     },
     {
-        "route": "/:controller/layout/:name/:setId",
+        "route": "/Layout/:entityType/:name/:setId",
         "method": "put",
-        "params": {
-            "controller": "Layout",
-            "scope": ":controller"
-        }
+        "actionClassName": "Espo\\Tools\\Layout\\Api\\Put"
+    },
+    {
+        "route": "/Layout/:entityType/:name/original",
+        "method": "get",
+        "actionClassName": "Espo\\Tools\\Layout\\Api\\GetOriginal"
+    },
+    {
+        "route": "/Layout/:entityType/:name/:setId/original",
+        "method": "get",
+        "actionClassName": "Espo\\Tools\\Layout\\Api\\GetOriginal"
+    },
+    {
+        "route": "/Layout/:entityType/:name/resetToDefault",
+        "method": "post",
+        "actionClassName": "Espo\\Tools\\Layout\\Api\\PostResetToDefault"
+    },
+    {
+        "route": "/Layout/:entityType/:name/:setId/resetToDefault",
+        "method": "post",
+        "actionClassName": "Espo\\Tools\\Layout\\Api\\PostResetToDefault"
+    },
+    {
+        "route": "/Layout/:entityType",
+        "method": "post",
+        "actionClassName": "Espo\\Tools\\Layout\\Api\\Post"
+    },
+    {
+        "route": "/Layout/:entityType/:name",
+        "method": "delete",
+        "actionClassName": "Espo\\Tools\\Layout\\Api\\Delete"
     },
     {
         "route": "/Admin/rebuild",

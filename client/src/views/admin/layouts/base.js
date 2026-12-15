@@ -280,10 +280,7 @@ class LayoutBaseView extends View {
                 Espo.Ui.notifyWait();
 
                 Espo.Ajax
-                    .postRequest('Layout/action/delete', {
-                        scope: this.scope,
-                        name: this.type,
-                    })
+                    .deleteRequest(`Layout/${this.scope}/${this.type}`)
                     .then(() => {
                         Espo.Ui.success(this.translate('Removed'), {suppress: true});
 
