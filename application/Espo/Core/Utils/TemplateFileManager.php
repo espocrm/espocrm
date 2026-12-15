@@ -32,6 +32,8 @@ namespace Espo\Core\Utils;
 use Espo\Core\Utils\File\Manager as FileManager;
 use Espo\Core\Utils\Resource\FileReader;
 use Espo\Core\Utils\Resource\FileReader\Params as FileReaderParams;
+use Espo\Core\Utils\Security\PathSegment;
+use RuntimeException;
 
 class TemplateFileManager
 {
@@ -123,12 +125,10 @@ class TemplateFileManager
         ?string $entityType = null
     ): string {
 
-        $type = basename($type);
-        $language = basename($language);
-        $name = basename($name);
+        $this->assertSafe($type, $language, $name);
 
         if ($entityType) {
-            $entityType = basename($entityType);
+            $this->assertSafe($entityType);
 
             return "custom/Espo/Custom/Resources/templates/$type/$language/$entityType/$name.tpl";
         }
@@ -157,16 +157,23 @@ class TemplateFileManager
         ?string $entityType = null
     ): string {
 
-        $type = basename($type);
-        $language = basename($language);
-        $name = basename($name);
+        $this->assertSafe($type, $language, $name);
 
         if ($entityType) {
-            $entityType = basename($entityType);
+            $this->assertSafe($entityType);
 
             return "templates/$type/$language/$entityType/$name.tpl";
         }
 
         return "templates/$type/$language/$name.tpl";
+    }
+
+    private function assertSafe(string ...$parts): void
+    {
+        foreach ($parts as $part) {
+            if (!PathSegment::isSafe($part)) {
+                throw new RuntimeException("Bad template path part.");
+            }
+        }
     }
 }

@@ -33,6 +33,7 @@ use Espo\Core\Binding\Attributes\Qualify;
 use Espo\Core\Utils\File\Manager as FileManager;
 use Espo\Core\Utils\Resource\Reader as ResourceReader;
 use Espo\Core\Utils\Resource\Reader\Params as ResourceReaderParams;
+use Espo\Core\Utils\Security\PathSegment;
 use Espo\Entities\Preferences;
 
 use RuntimeException;
@@ -454,7 +455,7 @@ class Language
         $cacheKey = $this->getCacheKey($language);
 
         if (!$reload && $this->useCache && $this->dataCache->has($cacheKey)) {
-            if ($language !== basename($language)) {
+            if (!PathSegment::isSafe($language)) {
                 throw new RuntimeException("Bad language value.");
             }
 
