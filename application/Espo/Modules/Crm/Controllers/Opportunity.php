@@ -29,7 +29,6 @@
 
 namespace Espo\Modules\Crm\Controllers;
 
-use Espo\Core\Acl\Table;
 use Espo\Core\Controllers\Record;
 use Espo\Core\Exceptions\Forbidden;
 use Espo\Core\Exceptions\BadRequest;
@@ -41,7 +40,6 @@ use Espo\Modules\Crm\Tools\Opportunity\Report\ByStage;
 use Espo\Modules\Crm\Tools\Opportunity\Report\DateRange;
 use Espo\Modules\Crm\Tools\Opportunity\Report\SalesByMonth;
 use Espo\Modules\Crm\Tools\Opportunity\Report\SalesPipeline;
-use Espo\Modules\Crm\Tools\Opportunity\Service;
 use stdClass;
 
 class Opportunity extends Record
@@ -162,32 +160,5 @@ class Opportunity extends Record
         return $this->injectableFactory
             ->create(SalesPipeline::class)
             ->run($range, $useLastStage, $teamId);
-    }
-
-    /**
-     * @return stdClass[]
-     * @throws Forbidden
-     * @throws BadRequest
-     */
-    public function getActionEmailAddressList(Request $request): array
-    {
-        $id = $request->getQueryParam('id');
-
-        if (!$id) {
-            throw new BadRequest();
-        }
-
-        if (!$this->acl->checkScope(OpportunityEntity::ENTITY_TYPE, Table::ACTION_READ)) {
-            throw new Forbidden();
-        }
-
-        $result = $this->injectableFactory
-            ->create(Service::class)
-            ->getEmailAddressList($id);
-
-        return array_map(
-            fn ($item) => $item->getValueMap(),
-            $result
-        );
     }
 }
