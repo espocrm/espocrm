@@ -302,7 +302,7 @@ class AdminController extends Controller {
     }
 
     // noinspection JSUnusedGlobalSymbols
-    actionTemplateManager(options) {
+    actionMessageTemplates(options) {
         const name = options.name || null;
 
         this.main('views/admin/template-manager/index', {name: name});

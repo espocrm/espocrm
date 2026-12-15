@@ -57,7 +57,7 @@
     "Lead Capture": "Captura de Lead",
     "Attachments": "Anexos",
     "API Users": "Usuários da API",
-    "Template Manager": "Gerenciador de Modelos",
+    "Message Templates": "Gerenciador de Modelos",
     "System Requirements": "Requisitos de sistema",
     "PHP Settings": "Configurações do PHP",
     "Database Settings": "Configurações do banco de dados",
@@ -255,7 +255,7 @@
     "labelManager": "Personalizar os rótulos da aplicação.",
     "authLog": "Histórico de Login.",
     "attachments": "Todos os anexos de arquivo armazenados no sistema.",
-    "templateManager": "Personalizar os modelos de mensagens.",
+    "messageTemplates": "Personalizar os modelos de mensagens.",
     "systemRequirements": "Requisitos de sistema para EspoCRM",
     "apiUsers": "Separe os usuários para fins de integração.",
     "jobs": "Trabalhos executam tarefas em segundo plano.",
@@ -319,7 +319,7 @@
     "authLog": "log,histórico",
     "authTokens": "histórico,acesso,log",
     "entityManager": "campos,relações,relacionamentos",
-    "templateManager": "notificações",
+    "messageTemplates": "notificações",
     "authentication": "senha,segurança,ldap",
     "labelManager": "idioma, tradução"
   }

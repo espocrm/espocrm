@@ -61,7 +61,7 @@
     "Lead Capture": "القبض على الرصاص",
     "Attachments": "المرفقات",
     "API Users": "مستخدمي API",
-    "Template Manager": "مدير القالب",
+    "Message Templates": "مدير القالب",
     "System Requirements": "متطلبات النظام",
     "PHP Settings": "إعدادات PHP",
     "Database Settings": "إعدادات قاعدة البيانات",
@@ -266,7 +266,7 @@
     "labelManager": "تخصيص تسميات التطبيق.",
     "authLog": "سجل تسجيل الدخول.",
     "attachments": "جميع مرفقات الملفات المخزنة في النظام.",
-    "templateManager": "تخصيص قوالب الرسائل.",
+    "messageTemplates": "تخصيص قوالب الرسائل.",
     "systemRequirements": "متطلبات النظام لـ EspoCRM.",
     "apiUsers": "مستخدمون منفصلون لأغراض التكامل.",
     "jobs": "يقوم الوظائف بتنفيذ المهام في الخلفية.",
@@ -327,7 +327,7 @@
     "authLog": "السجل والتاريخ",
     "authTokens": "التاريخ والوصول والسجل",
     "entityManager": "المجالات والعلاقات والعلاقات",
-    "templateManager": "إشعارات",
+    "messageTemplates": "إشعارات",
     "jobs": "كرون",
     "authentication": "كلمة المرور ، الأمن ، ldap"
   }

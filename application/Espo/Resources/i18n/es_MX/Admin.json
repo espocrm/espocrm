@@ -59,7 +59,7 @@
     "Lead Capture": "Capturar Referencia",
     "Attachments": "Adjuntos ",
     "API Users": "Usuarios de la API",
-    "Template Manager": "Administrador de Plantillas",
+    "Message Templates": "Administrador de Plantillas",
     "System Requirements": "Requerimientos del Sistema",
     "PHP Settings": "Configuración PHP",
     "Database Settings": "Configuración de la Base de Datos",
@@ -226,7 +226,7 @@
     "authLog": "Historial de Ingresos",
     "leadCapture": "Puntos de entrada de la API para Web-a-Ref",
     "attachments": "Todos los archivos adjuntos fueron guardados en el sistema. ",
-    "templateManager": "Personalizar plantillas de mensajes.",
+    "messageTemplates": "Personalizar plantillas de mensajes.",
     "systemRequirements": "Requerimientos del Sistema para EspoCRM.",
     "apiUsers": "Separar usuarios para integración de grupos."
   },

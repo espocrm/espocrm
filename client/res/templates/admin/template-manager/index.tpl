@@ -1,6 +1,6 @@
 <div class="page-header"><h3><a href="#Admin">{{translate 'Administration'}}</a>
 <span class="breadcrumb-separator"><span></span></span>
-{{translate 'Template Manager' scope='Admin'}}</h3></div>
+{{translate 'Message Templates' scope='Admin'}}</h3></div>
 
 <div class="row">
     <div class="col-sm-3">

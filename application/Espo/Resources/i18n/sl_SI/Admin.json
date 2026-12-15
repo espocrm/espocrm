@@ -58,7 +58,7 @@
     "Auth Log": "Dnevnik avtorizacije",
     "Attachments": "priloge",
     "API Users": "Uporabniki API-ja",
-    "Template Manager": "Upravitelj predlog",
+    "Message Templates": "Upravitelj predlog",
     "System Requirements": "Sistemske zahteve",
     "PHP Settings": "Nastavitve PHP",
     "Database Settings": "Nastavitve zbirke podatkov",
@@ -253,7 +253,7 @@
     "authLog": "Zgodovina prijav.",
     "leadCapture": "Vstopne točke API za Web-to-Lead.",
     "attachments": "Vse datotečne priloge, shranjene v sistemu.",
-    "templateManager": "Prilagodite predloge sporočil.",
+    "messageTemplates": "Prilagodite predloge sporočil.",
     "systemRequirements": "Sistemske zahteve za EspoCRM.",
     "apiUsers": "Ločite uporabnike za namene integracije.",
     "jobs": "Opravila izvajajo naloge v ozadju.",
@@ -314,7 +314,7 @@
     "authLog": "dnevnik, zgodovina",
     "authTokens": "zgodovina, dostop, dnevnik",
     "entityManager": "polja, odnosi, odnosi",
-    "templateManager": "obvestila",
+    "messageTemplates": "obvestila",
     "jobs": "kron",
     "authentication": "geslo, varnost, ldap"
   }

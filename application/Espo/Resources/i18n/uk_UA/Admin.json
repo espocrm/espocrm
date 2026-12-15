@@ -61,7 +61,7 @@
     "Lead Capture": "Захоплення ліда",
     "Attachments": "Вкладення",
     "API Users": "API користувачі",
-    "Template Manager": "Менеджер шаблонів",
+    "Message Templates": "Менеджер шаблонів",
     "System Requirements": "Системні вимоги",
     "PHP Settings": "Кофігурація PHP",
     "Database Settings": "Кофігурація БД",
@@ -285,7 +285,7 @@
     "labelManager": "Налаштування міток програми.",
     "authLog": "Історія входу.",
     "attachments": "Всі файли вкладень зберігаються в системі.",
-    "templateManager": "Налаштуйте макет повідомлення.",
+    "messageTemplates": "Налаштуйте макет повідомлення.",
     "systemRequirements": "Системні вимоги EspoCRM.",
     "apiUsers": "Окремі користувачі для цілей інтеграції.",
     "jobs": "Завдання виконуються у фоновому режимі.",
@@ -351,7 +351,7 @@
     "authLog": "журнал, історія",
     "authTokens": "історія, доступ, журнал",
     "entityManager": "поля,зв'язки",
-    "templateManager": "сповіщення",
+    "messageTemplates": "сповіщення",
     "authentication": "пароль,безпека,ldap",
     "labelManager": "мова, переклад"
   }

@@ -50,7 +50,7 @@
     "Auth Log": "Auth log",
     "Attachments": "Vedhæftede filer",
     "API Users": "API brugere",
-    "Template Manager": "Skabelon manager",
+    "Message Templates": "Skabelon manager",
     "System Requirements": "Systemkrav",
     "PHP Settings": "PHP indstillinger",
     "Database Settings": "Database indstillinger",
@@ -203,7 +203,7 @@
     "authLog": "Login historie",
     "leadCapture": "API indgang for Web-to-lead",
     "attachments": "Alle vedhæftede filer er gemt i systemet",
-    "templateManager": "Tilpas besked skabeloner",
+    "messageTemplates": "Tilpas besked skabeloner",
     "systemRequirements": "Systemkrav for EspoCRM",
     "apiUsers": "Adskilte brugere til integration"
   },

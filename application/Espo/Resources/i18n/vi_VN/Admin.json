@@ -207,6 +207,6 @@
   "keywords": {
     "authentication": "mật khẩu",
     "authLog": "nhật ký,lịch sử",
-    "templateManager": "thông báo"
+    "messageTemplates": "thông báo"
   }
 }

@@ -165,10 +165,10 @@
                 "description": "labelManager"
             },
             {
-                "url": "#Admin/templateManager",
-                "label": "Template Manager",
+                "url": "#Admin/messageTemplates",
+                "label": "Message Templates",
                 "iconClass": "fas fa-envelope-open-text",
-                "description": "templateManager"
+                "description": "messageTemplates"
             }
         ],
         "order": 10

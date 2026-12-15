@@ -61,7 +61,7 @@
     "Email Filters": "ตัวกรองอีเมล",
     "Action History": "ประวัติการดำเนินการ",
     "Label Manager": "ตัวจัดการฉลาก",
-    "Template Manager": "ตัวจัดการเทมเพลต",
+    "Message Templates": "ตัวจัดการเทมเพลต",
     "Lead Capture": "การจับว่าที่ลูกค้า",
     "Attachments": "ไฟล์แนบ",
     "System Requirements": "ความต้องการของระบบ",
@@ -256,7 +256,7 @@
     "emailFilters": "ข้อความอีเมลที่ตรงกับตัวกรองที่ระบุจะไม่ถูกนำเข้า",
     "actionHistory": "บันทึกการกระทำของผู้ใช้",
     "labelManager": "ปรับแต่งป้ายกำกับแอปพลิเคชัน",
-    "templateManager": "ปรับแต่งเทมเพลตข้อความ",
+    "messageTemplates": "ปรับแต่งเทมเพลตข้อความ",
     "authLog": "ประวัติการเข้าสู่ระบบ",
     "leadCapture": "จุดเข้า API สำหรับ Web-to-Lead",
     "attachments": "ไฟล์แนบทั้งหมดที่จัดเก็บในระบบ",
@@ -278,7 +278,7 @@
     "authLog": "บันทึกประวัติศาสตร์",
     "authTokens": "ประวัติเข้าถึงบันทึก",
     "entityManager": "เขตข้อมูลความสัมพันธ์ความสัมพันธ์",
-    "templateManager": "การแจ้งเตือน"
+    "messageTemplates": "การแจ้งเตือน"
   },
   "options": {
     "previewSize": {

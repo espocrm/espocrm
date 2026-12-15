@@ -105,7 +105,7 @@ export default class TemplateManagerIndexView extends View {
     selectTemplate(name) {
         this.selectedTemplate = name;
 
-        this.getRouter().navigate('#Admin/templateManager/name=' + this.selectedTemplate, {trigger: false});
+        this.getRouter().navigate('#Admin/messageTemplates/name=' + this.selectedTemplate, {trigger: false});
 
         this.createRecordView();
 
@@ -133,6 +133,6 @@ export default class TemplateManagerIndexView extends View {
     }
 
     updatePageTitle() {
-        this.setPageTitle(this.getLanguage().translate('Template Manager', 'labels', 'Admin'));
+        this.setPageTitle(this.getLanguage().translate('Message Templates', 'labels', 'Admin'));
     }
 }

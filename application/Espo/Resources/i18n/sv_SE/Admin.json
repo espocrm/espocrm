@@ -57,7 +57,7 @@
     "Lead Capture": "Lead capture",
     "Attachments": "Bilagor",
     "API Users": "API-användare",
-    "Template Manager": "Mallhanterare",
+    "Message Templates": "Mallhanterare",
     "System Requirements": "Systemkrav",
     "PHP Settings": "PHP inställningar",
     "Database Settings": "Databas inställningar",
@@ -241,7 +241,7 @@
     "authLog": "Inloggningshistorik.",
     "leadCapture": "API-ingångspunkter för Webb-till-Lead.",
     "attachments": "Alla filbilagor lagrade i systemet.",
-    "templateManager": "Anpassa meddelandemallar.",
+    "messageTemplates": "Anpassa meddelandemallar.",
     "systemRequirements": "Systemkrav för EspoCRM",
     "apiUsers": "Separera användare för integrationsändamål.",
     "jobs": "Jobb utför uppgifter i bakgrunden.",
@@ -291,6 +291,6 @@
     "authLog": "logg,historik",
     "authTokens": "historik,access,logg",
     "entityManager": "fält, relationer",
-    "templateManager": "aviseringar"
+    "messageTemplates": "aviseringar"
   }
 }
