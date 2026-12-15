@@ -28,7 +28,8 @@
 
 import DetailRecordView from 'views/record/detail';
 
-class DeletedDetailRecordView extends DetailRecordView {
+// noinspection JSUnusedGlobalSymbols
+export default class DeletedDetailRecordView extends DetailRecordView {
 
     bottomView = null
 
@@ -51,7 +52,7 @@ class DeletedDetailRecordView extends DetailRecordView {
         Espo.Ui.notifyWait();
 
         Espo.Ajax
-            .postRequest(this.model.entityType + '/action/restoreDeleted', {id: this.model.id})
+            .postRequest(`${this.model.entityType}/${this.model.id}/restoreDeleted`)
             .then(() => {
                 Espo.Ui.notify(false);
 
@@ -60,5 +61,3 @@ class DeletedDetailRecordView extends DetailRecordView {
             });
     }
 }
-
-export default DeletedDetailRecordView;

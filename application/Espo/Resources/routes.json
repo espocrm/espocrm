@@ -880,6 +880,15 @@
         }
     },
     {
+        "route": "/:controller/:id/restoreDeleted",
+        "method": "post",
+        "params": {
+            "controller": ":controller",
+            "id": ":id",
+            "action": "restoreDeleted"
+        }
+    },
+    {
         "route": "/:entityType/:id/streamAttachments",
         "method": "get",
         "actionClassName": "Espo\\Tools\\Stream\\Api\\GetStreamAttachments"

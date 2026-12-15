@@ -332,10 +332,10 @@ class RecordBase
             throw new Forbidden();
         }
 
-        $id = $request->getParsedBody()->id ?? null;
+        $id = $request->getRouteParam('id');
 
         if (!$id) {
-            throw new BadRequest();
+            throw new BadRequest("No ID.");
         }
 
         $this->getRecordService()->restoreDeleted($id);
