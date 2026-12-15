@@ -179,12 +179,11 @@ define('crm:views/meeting/modals/send-cancellation', ['views/modal', 'collection
             });
 
             Espo.Ajax
-                .postRequest(this.model.entityType + '/action/sendCancellation', {
-                    id: this.model.id,
+                .postRequest(`${this.model.entityType}/${this.model.id}/sendCancellation`, {
                     targets: targets,
                 })
-                .then(result => {
-                    result ?
+                .then(/** {ids: string[]} */result => {
+                    result.ids.length ?
                         Espo.Ui.success(this.translate('Sent')) :
                         Espo.Ui.warning(this.translate('nothingHasBeenSent', 'messages', 'Meeting'));
 

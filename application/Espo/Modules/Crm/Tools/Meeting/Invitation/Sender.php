@@ -71,7 +71,6 @@ class Sender
      * @param Meeting|Call $entity
      * @param ?Invitee[] $targets
      * @return Entity[] Entities an invitation was sent to.
-     * @throws SendingError
      * @throws Forbidden
      */
     public function sendInvitation(Meeting|Call $entity, ?array $targets = null): array
@@ -83,7 +82,6 @@ class Sender
      * @param Meeting|Call $entity
      * @param ?Invitee[] $targets
      * @return Entity[] Entities an invitation was sent to.
-     * @throws SendingError
      * @throws Forbidden
      */
     public function sendCancellation(Meeting|Call $entity, ?array $targets = null): array
@@ -144,7 +142,6 @@ class Sender
     /**
      * @param ?Invitee[] $targets
      * @return Entity[]
-     * @throws SendingError
      * @throws Forbidden
      */
     private function sendInternal(Meeting|Call $entity, string $type, ?array $targets): array
@@ -213,16 +210,11 @@ class Sender
      */
     private static function findTarget(Entity $entity, array $targets): ?Invitee
     {
-        foreach ($targets as $target) {
-            if (
+        return array_find($targets, function ($target) use ($entity) {
+            return
                 $entity->getEntityType() === $target->getEntityType() &&
-                $entity->getId() === $target->getId()
-            ) {
-                return $target;
-            }
-        }
-
-        return null;
+                $entity->getId() === $target->getId();
+        });
     }
 
     private function getSender(): Invitations

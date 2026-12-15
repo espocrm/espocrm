@@ -281,8 +281,7 @@ class MeetingDetailView extends DetailView {
                 Espo.Ui.notifyWait();
 
                 Espo.Ajax
-                    .postRequest(this.model.entityType + '/action/setAcceptanceStatus', {
-                        id: this.model.id,
+                    .putRequest(`${this.model.entityType}/${this.model.id}/acceptanceStatus`, {
                         status: status,
                     })
                     .then(() => {

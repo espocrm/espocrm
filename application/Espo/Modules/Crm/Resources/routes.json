@@ -65,6 +65,54 @@
         "actionClassName": "Espo\\Modules\\Crm\\Tools\\MassEmail\\Api\\GetSmtpAccountDataList"
     },
     {
+        "route": "/Meeting/:id/sendInvitations",
+        "method": "post",
+        "actionClassName": "Espo\\Modules\\Crm\\Tools\\Meeting\\Api\\PostSendInvitations",
+        "params": {
+            "entityType": "Meeting"
+        }
+    },
+    {
+        "route": "/Meeting/:id/sendCancellation",
+        "method": "post",
+        "actionClassName": "Espo\\Modules\\Crm\\Tools\\Meeting\\Api\\PostSendCancellation",
+        "params": {
+            "entityType": "Meeting"
+        }
+    },
+    {
+        "route": "/Meeting/:id/acceptanceStatus",
+        "method": "put",
+        "actionClassName": "Espo\\Modules\\Crm\\Tools\\Meeting\\Api\\PutAcceptanceStatus",
+        "params": {
+            "entityType": "Meeting"
+        }
+    },
+    {
+        "route": "/Call/:id/sendInvitations",
+        "method": "post",
+        "actionClassName": "Espo\\Modules\\Crm\\Tools\\Meeting\\Api\\PostSendInvitations",
+        "params": {
+            "entityType": "Call"
+        }
+    },
+    {
+        "route": "/Call/:id/sendCancellation",
+        "method": "post",
+        "actionClassName": "Espo\\Modules\\Crm\\Tools\\Meeting\\Api\\PostSendCancellation",
+        "params": {
+            "entityType": "Call"
+        }
+    },
+    {
+        "route": "/Call/:id/acceptanceStatus",
+        "method": "put",
+        "actionClassName": "Espo\\Modules\\Crm\\Tools\\Meeting\\Api\\PutAcceptanceStatus",
+        "params": {
+            "entityType": "Call"
+        }
+    },
+    {
         "route": "/Meeting/:id/attendees",
         "method": "get",
         "params": {

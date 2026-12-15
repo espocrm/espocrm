@@ -172,8 +172,7 @@ export default class SendInvitationsModalView extends ModalView {
             .map(id => this.collection.get(id));
 
         Ajax
-            .postRequest(`${this.model.entityType}/action/sendInvitations`, {
-                id: this.model.id,
+            .postRequest(`${this.model.entityType}/${this.model.id}/sendInvitations`, {
                 targets: targets.map(m => {
                     return {
                         entityType: m.entityType,
@@ -181,19 +180,19 @@ export default class SendInvitationsModalView extends ModalView {
                     }
                 }),
             })
-            .then(/** {idList: string[]} */result => {
-                if (result.idList.length === 0) {
+            .then(/** {ids: string[]} */result => {
+                if (result.ids.length === 0) {
                     Ui.warning(this.translate('nothingHasBeenSent', 'messages', 'Meeting'));
-                } else if (result.idList.length === targets.length) {
+                } else if (result.ids.length === targets.length) {
                     Ui.success(this.translate('Sent'));
                 } else {
                     const recipientsString = targets
-                        .filter(m => result.idList.includes(m.id))
+                        .filter(m => result.ids.includes(m.id))
                         .map(m => m.attributes.name ?? m.attributes.id)
                         .join(', ');
 
                     const failedRecipientsString = targets
-                        .filter(m => !result.idList.includes(m.id))
+                        .filter(m => !result.ids.includes(m.id))
                         .map(m => m.attributes.name ?? m.attributes.id)
                         .join(', ');
 

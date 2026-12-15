@@ -33,7 +33,6 @@ use Espo\Core\Acl;
 use Espo\Core\Exceptions\Error;
 use Espo\Core\Exceptions\Forbidden;
 use Espo\Core\Exceptions\NotFound;
-use Espo\Core\Mail\Exceptions\SendingError;
 use Espo\Core\Record\ServiceContainer as RecordServiceContainer;
 use Espo\Modules\Crm\Entities\Call;
 use Espo\Modules\Crm\Entities\Meeting;
@@ -60,7 +59,6 @@ class InvitationService
      * @throws NotFound
      * @throws Forbidden
      * @throws Error
-     * @throws SendingError
      */
     public function send(string $entityType, string $id, ?array $targets = null): array
     {
@@ -75,7 +73,6 @@ class InvitationService
      * @throws NotFound
      * @throws Forbidden
      * @throws Error
-     * @throws SendingError
      */
     public function sendCancellation(string $entityType, string $id, ?array $targets = null): array
     {
@@ -88,7 +85,6 @@ class InvitationService
      * @throws NotFound
      * @throws Forbidden
      * @throws Error
-     * @throws SendingError
      */
     private function sendInternal(
         string $entityType,
