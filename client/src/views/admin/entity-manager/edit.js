@@ -670,12 +670,6 @@ class EntityManagerEditView extends View {
 
         this.disableButtons();
 
-        let url = 'EntityManager/action/createEntity';
-
-        if (this.scope) {
-            url = 'EntityManager/action/updateEntity';
-        }
-
         const name = this.model.get('name');
 
         const data = {
@@ -728,7 +722,11 @@ class EntityManagerEditView extends View {
 
         Espo.Ui.notify(this.translate('pleaseWait', 'messages'));
 
-        Espo.Ajax.postRequest(url, data).then(/** Record */response => {
+        const promise = this.scope ?
+            Espo.Ajax.putRequest(`Admin/EntityType/${this.scope}`, data) :
+            Espo.Ajax.postRequest('Admin/EntityType', data);
+
+        promise.then(/** Record */response => {
             this.model.fetchedAttributes = this.model.getClonedAttributes();
 
             this.scope ?
@@ -799,7 +797,7 @@ class EntityManagerEditView extends View {
 
             this.disableButtons();
 
-            Espo.Ajax.postRequest('EntityManager/action/resetToDefault', {scope: this.scope})
+            Espo.Ajax.postRequest(`Admin/EntityType/${this.scope}/resetToDefault`)
                 .then(() => {
                     this.getMetadata()
                         .loadSkipCache()

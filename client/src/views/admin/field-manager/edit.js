@@ -140,7 +140,7 @@ class FieldManagerEditView extends View {
 
         this.model = new Model();
         this.model.name = 'Admin';
-        this.model.urlRoot = 'Admin/fieldManager/' + this.scope;
+        this.model.urlRoot = `Admin/EntityType/${this.scope}/fields`;
 
         this.model.defs = {
             fields: {
@@ -220,7 +220,7 @@ class FieldManagerEditView extends View {
                     return;
                 }
 
-                Espo.Ajax.getRequest('Admin/fieldManager/' + this.scope + '/' + this.field)
+                Espo.Ajax.getRequest(`Admin/EntityType/${this.scope}/fields/${this.field}`)
                     .then(data => {
                         this.defs = data;
 
@@ -850,10 +850,9 @@ class FieldManagerEditView extends View {
         this.confirm(this.translate('confirmation', 'messages'), () => {
             Espo.Ui.notify(this.translate('pleaseWait', 'messages'));
 
-            Espo.Ajax.postRequest('FieldManager/action/resetToDefault', {
-                scope: this.scope,
-                name: this.field,
-            }).then(() => {
+            Espo.Ajax.postRequest(
+                `Admin/EntityType/${this.scope}/fields/${this.field}/resetToDefault`
+            ).then(() => {
                 Promise
                 .all([
                     this.getMetadata().loadSkipCache(),

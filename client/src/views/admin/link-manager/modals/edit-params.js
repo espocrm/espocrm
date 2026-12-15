@@ -257,11 +257,10 @@ export default class LinkManagerEditParamsModalView extends ModalView {
         }
 
         try {
-            await Espo.Ajax.postRequest('EntityManager/action/updateLinkParams', {
-                entityType: this.props.entityType,
-                link: this.props.link,
-                params: params,
-            });
+            await Espo.Ajax.putRequest(
+                `Admin/EntityType/${this.props.entityType}/links/${this.props.link}/params`,
+                params
+            );
         } catch (e) {
             this.enableAllActionItems();
 
@@ -288,10 +287,9 @@ export default class LinkManagerEditParamsModalView extends ModalView {
         Ui.notifyWait();
 
         try {
-            await Ajax.postRequest('EntityManager/action/resetLinkParamsToDefault', {
-                entityType: this.props.entityType,
-                link: this.props.link,
-            });
+            await Ajax.postRequest(
+                `Admin/EntityType/${this.props.entityType}/links/${this.props.link}/params/resetToDefault`
+            );
         } catch (e) {
             this.enableAllActionItems();
 

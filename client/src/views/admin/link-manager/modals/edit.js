@@ -1107,12 +1107,6 @@ class LinkManagerEditModalView extends ModalView {
 
         this.disableActions();
 
-        let url = 'EntityManager/action/createLink';
-
-        if (!this.isNew) {
-            url = 'EntityManager/action/updateLink';
-        }
-
         const entity = this.scope;
         const entityForeign = this.model.get('entityForeign');
         const link = this.model.get('link');
@@ -1181,8 +1175,11 @@ class LinkManagerEditModalView extends ModalView {
             delete attributes.selectFilterForeign;
         }
 
-        Ajax
-            .postRequest(url, attributes)
+        const promise = this.isNew ?
+            Ajax.postRequest(`Admin/EntityType/${entity}/links`, attributes) :
+            Ajax.putRequest(`Admin/EntityType/${entity}/links/${link}`, attributes);
+
+        promise
             .then(() => {
                 if (!this.isNew) {
                     Ui.success(this.translate('Saved'));

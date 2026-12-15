@@ -226,7 +226,7 @@ class EntityManagerScopeView extends View {
 
             this.disableButtons();
 
-            Espo.Ajax.postRequest('EntityManager/action/removeEntity', {name: scope})
+            Espo.Ajax.deleteRequest(`Admin/EntityType/${scope}`)
                 .then(() => {
                     this.getMetadata()
                         .loadSkipCache()

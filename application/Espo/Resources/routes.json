@@ -194,53 +194,94 @@
         }
     },
     {
-        "route": "/Admin/fieldManager/:scope/:name",
-        "method": "get",
-        "params": {
-            "controller": "FieldManager",
-            "action": "read",
-            "scope": ":scope",
-            "name": ":name"
-        }
-    },
-    {
-        "route": "/Admin/fieldManager/:scope",
+        "route": "/Admin/EntityType",
         "method": "post",
-        "params": {
-            "controller": "FieldManager",
-            "action": "create",
-            "scope": ":scope"
-        }
+        "actionClassName": "Espo\\Tools\\EntityManager\\Api\\Post"
     },
     {
-        "route": "/Admin/fieldManager/:scope/:name",
+        "route": "/Admin/EntityType/exportCustom",
+        "method": "post",
+        "actionClassName": "Espo\\Tools\\EntityManager\\Api\\PostExportCustom"
+    },
+    {
+        "route": "/Admin/EntityType/:entityType",
         "method": "put",
-        "params": {
-            "controller": "FieldManager",
-            "action": "update",
-            "scope": ":scope",
-            "name": ":name"
-        }
+        "actionClassName": "Espo\\Tools\\EntityManager\\Api\\Put"
     },
     {
-        "route": "/Admin/fieldManager/:scope/:name",
-        "method": "patch",
-        "params": {
-            "controller": "FieldManager",
-            "action": "update",
-            "scope": ":scope",
-            "name": ":name"
-        }
-    },
-    {
-        "route": "/Admin/fieldManager/:scope/:name",
+        "route": "/Admin/EntityType/:entityType",
         "method": "delete",
-        "params": {
-            "controller": "FieldManager",
-            "action": "delete",
-            "scope": ":scope",
-            "name": ":name"
-        }
+        "actionClassName": "Espo\\Tools\\EntityManager\\Api\\Delete"
+    },
+    {
+        "route": "/Admin/EntityType/:entityType/resetToDefault",
+        "method": "post",
+        "actionClassName": "Espo\\Tools\\EntityManager\\Api\\PostResetToDefault"
+    },
+    {
+        "route": "/Admin/EntityType/:entityType/formula",
+        "method": "put",
+        "actionClassName": "Espo\\Tools\\EntityManager\\Api\\PutFormula"
+    },
+    {
+        "route": "/Admin/EntityType/:entityType/formula/:type/resetToDefault",
+        "method": "post",
+        "actionClassName": "Espo\\Tools\\EntityManager\\Api\\PostFormulaResetToDefault"
+    },
+    {
+        "route": "/Admin/EntityType/:entityType/fields/:field",
+        "method": "get",
+        "actionClassName": "Espo\\Tools\\FieldManager\\Api\\Get"
+    },
+    {
+        "route": "/Admin/EntityType/:entityType/fields",
+        "method": "post",
+        "actionClassName": "Espo\\Tools\\FieldManager\\Api\\Post"
+    },
+    {
+        "route": "/Admin/EntityType/:entityType/fields/:field",
+        "method": "put",
+        "actionClassName": "Espo\\Tools\\FieldManager\\Api\\Put"
+    },
+    {
+        "route": "/Admin/EntityType/:entityType/fields/:field",
+        "method": "patch",
+        "actionClassName": "Espo\\Tools\\FieldManager\\Api\\Put"
+    },
+    {
+        "route": "/Admin/EntityType/:entityType/fields/:field",
+        "method": "delete",
+        "actionClassName": "Espo\\Tools\\FieldManager\\Api\\Delete"
+    },
+    {
+        "route": "/Admin/EntityType/:entityType/fields/:field/resetToDefault",
+        "method": "post",
+        "actionClassName": "Espo\\Tools\\FieldManager\\Api\\PostResetToDefault"
+    },
+    {
+        "route": "/Admin/EntityType/:entityType/links",
+        "method": "post",
+        "actionClassName": "Espo\\Tools\\LinkManager\\Api\\Post"
+    },
+    {
+        "route": "/Admin/EntityType/:entityType/links/:link",
+        "method": "put",
+        "actionClassName": "Espo\\Tools\\LinkManager\\Api\\Put"
+    },
+    {
+        "route": "/Admin/EntityType/:entityType/links/:link",
+        "method": "delete",
+        "actionClassName": "Espo\\Tools\\LinkManager\\Api\\Delete"
+    },
+    {
+        "route": "/Admin/EntityType/:entityType/links/:link/params",
+        "method": "put",
+        "actionClassName": "Espo\\Tools\\LinkManager\\Api\\PutParams"
+    },
+    {
+        "route": "/Admin/EntityType/:entityType/links/:link/params/resetToDefault",
+        "method": "post",
+        "actionClassName": "Espo\\Tools\\LinkManager\\Api\\PostParamsResetToDefault"
     },
     {
         "route": "/CurrencyRate",

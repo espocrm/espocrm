@@ -137,7 +137,7 @@ class FieldManagerListView extends View {
         this.confirm(msg, () => {
             Ui.notifyWait();
 
-            Ajax.deleteRequest('Admin/fieldManager/' + this.scope + '/' + field).then(() => {
+            Ajax.deleteRequest(`Admin/EntityType/${this.scope}/fields/${field}`).then(() => {
                 Ui.success(this.translate('Removed'));
 
                 this.$el.find(`tr[data-name="${field}"]`).remove();

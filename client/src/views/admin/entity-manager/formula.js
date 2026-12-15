@@ -145,10 +145,7 @@ class EntityManagerFormulaView extends View {
         Espo.Ui.notifyWait();
 
         Espo.Ajax
-            .postRequest('EntityManager/action/formula', {
-                data: data,
-                scope: this.scope,
-            })
+            .putRequest(`Admin/EntityType/${this.scope}/formula`, data)
             .then(() => {
                 Espo.Ui.success(this.translate('Saved'));
 
@@ -172,10 +169,9 @@ class EntityManagerFormulaView extends View {
         Espo.Ui.notifyWait();
 
         try {
-            await Espo.Ajax.postRequest('EntityManager/action/resetFormulaToDefault', {
-                scope: this.scope,
-                type: this.type,
-            });
+            await Espo.Ajax.postRequest(
+                `Admin/EntityType/${this.scope}/formula/${this.type}/resetToDefault`
+            );
         }
         catch (e) {
             this.enableButtons();

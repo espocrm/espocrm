@@ -282,10 +282,7 @@ class LinkManagerIndexView extends View {
 
     removeLink(link) {
         Ajax
-            .postRequest('EntityManager/action/removeLink', {
-                entity: this.scope,
-                link: link,
-            })
+            .deleteRequest(`Admin/EntityType/${this.scope}/links/${link}`)
             .then(() => {
                 this.$el.find(`table tr[data-link="${link}"]`).remove();
 

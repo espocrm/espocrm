@@ -146,7 +146,7 @@ class EntityManagerExportModalView extends ModalView {
         Espo.Ui.notifyWait();
 
         Espo.Ajax
-            .postRequest('EntityManager/action/exportCustom', data)
+            .postRequest('Admin/EntityType/exportCustom', data)
             .then(response => {
                 this.close();
 
