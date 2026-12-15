@@ -80,7 +80,11 @@ class PostMassPrint implements Action
             throw new Forbidden();
         }
 
-        $id = $this->service->generate($entityType, $ids, $templateId);
+        $id = $this->service->generate(
+            entityType: $entityType,
+            ids: $ids,
+            templateId: $templateId,
+        );
 
         return ResponseComposer::json(['id' => $id]);
     }

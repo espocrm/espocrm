@@ -77,7 +77,7 @@ class MassService
     /**
      * Generate a PDF for multiple records.
      *
-     * @param string[] $idList
+     * @param string[] $ids
      * @throws Error
      * @throws NotFound
      * @throws Forbidden
@@ -85,7 +85,7 @@ class MassService
      */
     public function generate(
         string $entityType,
-        array $idList,
+        array $ids,
         string $templateId,
         bool $withAcl = true
     ): string {
@@ -94,7 +94,7 @@ class MassService
 
         $maxCount = $this->config->get('massPrintPdfMaxCount');
 
-        if ($maxCount && count($idList) > $maxCount) {
+        if ($maxCount && count($ids) > $maxCount) {
             throw new Error("Mass print to PDF max count exceeded.");
         }
 
@@ -131,7 +131,7 @@ class MassService
             ->getRDBRepository($entityType)
             ->clone($selectBuilder->build())
             ->where([
-                Attribute::ID => $idList,
+                Attribute::ID => $ids,
             ])
             ->find();
 
