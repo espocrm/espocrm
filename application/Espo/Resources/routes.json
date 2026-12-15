@@ -222,6 +222,21 @@
         }
     },
     {
+        "route": "/Admin/Labels",
+        "method": "get",
+        "actionClassName": "Espo\\Tools\\LabelManager\\Api\\Get"
+    },
+    {
+        "route": "/Admin/Labels/:language/:scope",
+        "method": "get",
+        "actionClassName": "Espo\\Tools\\LabelManager\\Api\\GetLabels"
+    },
+    {
+        "route": "/Admin/Labels/:language/:scope",
+        "method": "put",
+        "actionClassName": "Espo\\Tools\\LabelManager\\Api\\PutLabels"
+    },
+    {
         "route": "/Admin/MessageTemplate/:name",
         "method": "get",
         "actionClassName": "Espo\\Tools\\MessageTemplate\\Api\\Get"

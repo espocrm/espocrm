@@ -84,6 +84,14 @@ class LabelManagerEditView extends View {
         };
     }
 
+    /**
+     * @private
+     * @return {string}
+     */
+    getUrl() {
+        return `Admin/Labels/${this.language}/${this.scope}`;
+    }
+
     setup() {
         this.scope = this.options.scope;
         this.language = this.options.language;
@@ -92,10 +100,7 @@ class LabelManagerEditView extends View {
         this.dirtyLabelList = [];
 
         this.wait(
-            Espo.Ajax.postRequest('LabelManager/action/getScopeData', {
-                scope: this.scope,
-                language: this.language,
-            }).then(data => {
+            Espo.Ajax.getRequest(this.getUrl()).then(data => {
                 this.scopeData = data;
 
                 this.scopeDataInitial = Espo.Utils.cloneDeep(this.scopeData);
@@ -170,11 +175,7 @@ class LabelManagerEditView extends View {
 
         Espo.Ui.notify(this.translate('saving', 'messages'));
 
-        Espo.Ajax.postRequest('LabelManager/action/saveLabels', {
-            scope: this.scope,
-            language: this.language,
-            labels: data,
-        })
+        Espo.Ajax.putRequest(this.getUrl(), data)
         .then(/** Record.<string, Record<string, string>>*/returnData => {
             this.scopeData = returnData;
             this.scopeDataInitial = Espo.Utils.cloneDeep(this.scopeData);

@@ -28,6 +28,7 @@
 
 import View from 'view';
 import Select from 'ui/select';
+import Ajax from 'ajax';
 
 class LabelManagerView extends  View {
 
@@ -67,41 +68,41 @@ class LabelManagerView extends  View {
     }
 
     setup() {
-        this.languageList = this.getMetadata().get(['app', 'language', 'list']) || ['en_US'];
+        this.wait(
+            (async () => {
+                /** @type {{scopeList: string[], languageList: string[]}} */
+                const data = await Ajax.getRequest('Admin/Labels');
 
-        this.languageList.sort((v1, v2) => {
-            return this.getLanguage().translateOption(v1, 'language')
-                .localeCompare(this.getLanguage().translateOption(v2, 'language'));
-        });
+                this.languageList = data.languageList;
+                this.scopeList = data.scopeList;
 
-        this.wait(true);
+                this.languageList.sort((v1, v2) => {
+                    return this.getLanguage().translateOption(v1, 'language')
+                        .localeCompare(this.getLanguage().translateOption(v2, 'language'));
+                });
 
-        Espo.Ajax.postRequest('LabelManager/action/getScopeList').then(scopeList => {
-            this.scopeList = scopeList;
+                this.scopeList.sort((v1, v2) => {
+                    return this.translate(v1, 'scopeNamesPlural')
+                        .localeCompare(this.translate(v2, 'scopeNamesPlural'));
+                });
 
-            this.scopeList.sort((v1, v2) => {
-                return this.translate(v1, 'scopeNamesPlural')
-                    .localeCompare(this.translate(v2, 'scopeNamesPlural'));
-            });
-
-            this.scopeList = this.scopeList.filter(scope => {
-                if (scope === 'Global') {
-                    return;
-                }
-
-                if (this.getMetadata().get(['scopes', scope])) {
-                    if (this.getMetadata().get(['scopes', scope, 'disabled'])) {
+                this.scopeList = this.scopeList.filter(scope => {
+                    if (scope === 'Global') {
                         return;
                     }
-                }
 
-                return true;
-            });
+                    if (this.getMetadata().get(['scopes', scope])) {
+                        if (this.getMetadata().get(['scopes', scope, 'disabled'])) {
+                            return;
+                        }
+                    }
 
-            this.scopeList.unshift('Global');
+                    return true;
+                });
 
-            this.wait(false);
-        });
+                this.scopeList.unshift('Global');
+            })()
+        );
 
         this.scope = this.options.scope || 'Global';
         this.language = this.options.language || this.getConfig().get('language');
