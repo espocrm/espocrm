@@ -33,14 +33,17 @@ use Espo\Core\ORM\Entity;
 
 class Reminder extends Entity
 {
-    public const ENTITY_TYPE = 'Reminder';
+    public const string ENTITY_TYPE = 'Reminder';
 
-    public const TYPE_POPUP = 'Popup';
-    public const TYPE_EMAIL = 'Email';
+    public const string TYPE_POPUP = 'Popup';
+    public const string TYPE_EMAIL = 'Email';
+
+    /** @since 10.2.0 */
+    public const string ATTR_USER_ID = 'userId';
 
     public function getUserId(): string
     {
-        return $this->get('userId');
+        return $this->get(self::ATTR_USER_ID);
     }
 
     public function getTargetEntityId(): string

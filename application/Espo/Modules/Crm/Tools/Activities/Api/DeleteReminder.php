@@ -27,33 +27,33 @@
  * these Appropriate Legal Notices must retain the display of the "EspoCRM" word.
  ************************************************************************/
 
-namespace Espo\Modules\Crm\Controllers;
 
-use Espo\Core\Exceptions\BadRequest;
+namespace Espo\Modules\Crm\Tools\Activities\Api;
+
+use Espo\Core\Api\Action;
 use Espo\Core\Api\Request;
-use Espo\Modules\Crm\Tools\Activities\Service as Service;
+use Espo\Core\Api\Response;
+use Espo\Core\Api\ResponseComposer;
+use Espo\Core\Exceptions\BadRequest;
+use Espo\Modules\Crm\Tools\Activities\Service;
 
-class Activities
+/**
+ * Removes a reminder (shown as a popup notification). Non-admins can remove only their own.
+ *
+ * @noinspection PhpUnused
+ */
+class DeleteReminder implements Action
 {
     public function __construct(
-        private Service $service
+        private Service $service,
     ) {}
 
-    /**
-     * @throws BadRequest
-     */
-    public function postActionRemovePopupNotification(Request $request): bool
+    public function process(Request $request): Response
     {
-        $data = $request->getParsedBody();
-
-        if (empty($data->id)) {
-            throw new BadRequest();
-        }
-
-        $id = $data->id;
+        $id = $request->getRouteParam('id') ?? throw new BadRequest();
 
         $this->service->removeReminder($id);
 
-        return true;
+        return ResponseComposer::json(true);
     }
 }

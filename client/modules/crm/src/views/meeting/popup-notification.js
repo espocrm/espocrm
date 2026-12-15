@@ -70,7 +70,7 @@ class MeetingPopupNotificationView extends PopupNotificationView {
     }
 
     onCancel() {
-        Espo.Ajax.postRequest('Activities/action/removePopupNotification', {id: this.notificationId});
+        Espo.Ajax.deleteRequest(`Activities/reminders/${this.notificationId}`);
     }
 
     getTitle() {

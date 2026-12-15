@@ -52,6 +52,7 @@ use Espo\Modules\Crm\Entities\Meeting;
 use Espo\Modules\Crm\Entities\Reminder;
 use Espo\ORM\EntityCollection;
 use Espo\ORM\EntityManager;
+use Espo\ORM\Name\Attribute;
 use Espo\ORM\Query\Part\Condition as Cond;
 use Espo\ORM\Query\Part\Expression as Expr;
 use Espo\ORM\Query\Part\Where\OrGroup;
@@ -1143,12 +1144,12 @@ class Service
             ->delete()
             ->from(Reminder::ENTITY_TYPE)
             ->where([
-                'id' => $id,
+                Attribute::ID => $id,
             ]);
 
         if (!$this->user->isEffectiveAdmin()) {
             $builder->where([
-                'userId' => $this->user->getId(),
+                Reminder::ATTR_USER_ID => $this->user->getId(),
             ]);
         }
 

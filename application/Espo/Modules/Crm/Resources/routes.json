@@ -15,6 +15,11 @@
         "actionClassName": "Espo\\Modules\\Crm\\Tools\\Activities\\Api\\GetListTyped"
     },
     {
+        "route": "/Activities/reminders/:id",
+        "method": "delete",
+        "actionClassName": "Espo\\Modules\\Crm\\Tools\\Activities\\Api\\DeleteReminder"
+    },
+    {
         "route": "/Activities/upcoming",
         "method": "get",
         "actionClassName": "Espo\\Modules\\Crm\\Tools\\Activities\\Api\\GetUpcoming"
