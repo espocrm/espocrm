@@ -222,6 +222,36 @@
         }
     },
     {
+        "route": "/Admin/MessageTemplate/:name",
+        "method": "get",
+        "actionClassName": "Espo\\Tools\\MessageTemplate\\Api\\Get"
+    },
+    {
+        "route": "/Admin/MessageTemplate/:name/:scope",
+        "method": "get",
+        "actionClassName": "Espo\\Tools\\MessageTemplate\\Api\\Get"
+    },
+    {
+        "route": "/Admin/MessageTemplate/:name",
+        "method": "put",
+        "actionClassName": "Espo\\Tools\\MessageTemplate\\Api\\Put"
+    },
+    {
+        "route": "/Admin/MessageTemplate/:name/:scope",
+        "method": "put",
+        "actionClassName": "Espo\\Tools\\MessageTemplate\\Api\\Put"
+    },
+    {
+        "route": "/Admin/MessageTemplate/:name/resetToDefault",
+        "method": "post",
+        "actionClassName": "Espo\\Tools\\MessageTemplate\\Api\\PostResetToDefault"
+    },
+    {
+        "route": "/Admin/MessageTemplate/:name/:scope/resetToDefault",
+        "method": "post",
+        "actionClassName": "Espo\\Tools\\MessageTemplate\\Api\\PostResetToDefault"
+    },
+    {
         "route": "/Admin/EntityType",
         "method": "post",
         "actionClassName": "Espo\\Tools\\EntityManager\\Api\\Post"

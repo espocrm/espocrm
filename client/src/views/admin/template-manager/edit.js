@@ -90,10 +90,7 @@ export default class TemplateManagerEditView extends View {
 
         this.attributes = {};
 
-        Espo.Ajax.getRequest('TemplateManager/action/getTemplate', {
-            name: this.name,
-            scope: this.scope
-        }).then(data => {
+        Espo.Ajax.getRequest(this.getUrl()).then(data => {
             const model = this.model = new Model();
 
             model.name = 'TemplateManager';
@@ -133,6 +130,20 @@ export default class TemplateManagerEditView extends View {
         this.getRouter().confirmLeaveOut = value;
     }
 
+    /**
+     * @private
+     * @return {string}
+     */
+    getUrl() {
+        let url = `Admin/MessageTemplate/${this.name}`;
+
+        if (this.scope) {
+            url += `/${this.scope}`;
+        }
+
+        return url;
+    }
+
     afterRender() {
         this.$save = this.$el.find('button[data-action="save"]');
         this.$cancel = this.$el.find('button[data-action="cancel"]');
@@ -150,13 +161,8 @@ export default class TemplateManagerEditView extends View {
         bodyFieldView.fetchToModel();
 
         const data = {
-            name: this.name,
             body: this.model.get('body'),
         };
-
-        if (this.scope) {
-            data.scope = this.scope;
-        }
 
         if (this.hasSubject) {
             const subjectFieldView = /** @type {import('views/fields/base').default} */
@@ -169,7 +175,7 @@ export default class TemplateManagerEditView extends View {
 
         Espo.Ui.notify(this.translate('saving', 'messages'));
 
-        Espo.Ajax.postRequest('TemplateManager/action/saveTemplate', data)
+        Espo.Ajax.putRequest(this.getUrl(), data)
             .then(() => {
                 this.setConfirmLeaveOut(false);
 
@@ -202,18 +208,9 @@ export default class TemplateManagerEditView extends View {
             this.$cancel.addClass('disabled').attr('disabled');
             this.$resetToDefault.addClass('disabled').attr('disabled');
 
-            const data = {
-                name: this.name,
-                body: this.model.get('body'),
-            };
-
-            if (this.scope) {
-                data.scope = this.scope;
-            }
-
             Espo.Ui.notifyWait();
 
-            Espo.Ajax.postRequest('TemplateManager/action/resetTemplate', data)
+            Espo.Ajax.postRequest(this.getUrl() + '/resetToDefault')
                 .then(returnData => {
                     this.$save.removeClass('disabled').removeAttr('disabled');
                     this.$cancel.removeClass('disabled').removeAttr('disabled');
