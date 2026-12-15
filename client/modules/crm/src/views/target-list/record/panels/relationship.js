@@ -35,11 +35,7 @@ define('crm:views/target-list/record/panels/relationship', ['views/record/panels
         actionOptOut: function (data) {
             this.confirm(this.translate('confirmation', 'messages'), () => {
                 Espo.Ajax
-                    .postRequest('TargetList/action/optOut', {
-                        id: this.model.id,
-                        targetId: data.id,
-                        targetType: data.type,
-                    })
+                    .putRequest(`TargetList/${this.model.id}/optedOut/${data.type}/${data.id}`)
                     .then(() => {
                         this.collection.fetch();
                         Espo.Ui.success(this.translate('Done'));
@@ -51,17 +47,32 @@ define('crm:views/target-list/record/panels/relationship', ['views/record/panels
         actionCancelOptOut: function (data) {
             this.confirm(this.translate('confirmation', 'messages'), () => {
                 Espo.Ajax
-                    .postRequest('TargetList/action/cancelOptOut', {
-                        id: this.model.id,
-                        targetId: data.id,
-                        targetType: data.type,
-                    })
+                    .deleteRequest(`TargetList/${this.model.id}/optedOut/${data.type}/${data.id}`)
                     .then(() => {
                         this.collection.fetch();
                         Espo.Ui.success(this.translate('Done'));
 
                         this.collection.fetch();
                         this.model.trigger('cancel-opt-out');
+                    });
+            });
+        },
+
+        actionUnlinkAllRelated: function (data) {
+            this.confirm(this.translate('unlinkAllConfirmation', 'messages'), () => {
+                Espo.Ui.notifyWait();
+
+                Espo.Ajax
+                    .postRequest(`TargetList/${this.model.id}/${data.link}/unlinkAll`)
+                    .then(() => {
+                        Espo.Ui.success(this.translate('Unlinked'));
+
+                        this.collection.fetch();
+
+                        this.model.trigger('after:unrelate');
+                        this.model.trigger('after:unrelate:' + this.link);
+
+                        this.processSyncBack();
                     });
             });
         },

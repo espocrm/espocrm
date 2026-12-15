@@ -137,11 +137,7 @@ function (Dep, MultiCollection) {
 
         actionCancelOptOut: function (data) {
             this.confirm(this.translate('confirmation', 'messages'), () => {
-                Espo.Ajax.postRequest('TargetList/action/cancelOptOut', {
-                    id: this.model.id,
-                    targetId: data.id,
-                    targetType: data.type,
-                }).then(() => {
+                Espo.Ajax.deleteRequest(`TargetList/${this.model.id}/optedOut/${data.type}/${data.id}`).then(() => {
                     this.collection.fetch();
                 });
             });
