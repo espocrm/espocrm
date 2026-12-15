@@ -184,13 +184,6 @@ return (object) [
                 'order' => 25
             ]
         ],
-        'popupNotifications' => (object) [
-            'event' => (object) [
-                'url' => 'Activities/action/popupNotifications',
-                'interval' => 15,
-                'view' => 'crm:views/meeting/popup-notification'
-            ]
-        ]
     ],
     'entityDefs' => (object) [
         'ActionHistoryRecord' => (object) [
