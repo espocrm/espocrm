@@ -71,6 +71,7 @@ class Eraser
     public function erase(string $entityType, string $id, array $fieldList): void
     {
         $this->assertAccess();
+        $this->assertPersonalData($entityType, $fieldList);
 
         $entity = $this->getEntity($entityType, $id);
 
@@ -228,6 +229,23 @@ class Eraser
 
             foreach ($attributeList as $attribute) {
                 $entity->set($attribute, null);
+            }
+        }
+    }
+
+    /**
+     * @param string[] $fieldList
+     * @throws Forbidden
+     */
+    private function assertPersonalData(string $entityType, array $fieldList): void
+    {
+        if (!$this->metadata->get("scopes.$entityType.hasPersonalData")) {
+            throw new Forbidden("Personal data is not enabled for '$entityType'.");
+        }
+
+        foreach ($fieldList as $field) {
+            if (!$this->metadata->get("entityDefs.$entityType.fields.$field.isPersonalData")) {
+                throw new Forbidden("Field '$field' is not personal data.");
             }
         }
     }
