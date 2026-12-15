@@ -591,6 +591,11 @@
         "actionClassName": "Espo\\Tools\\Email\\Api\\DeleteInboxInTrash"
     },
     {
+        "route": "/Email/inbox/folders",
+        "method": "get",
+        "actionClassName": "Espo\\Tools\\Email\\Api\\GetInboxFolders"
+    },
+    {
         "route": "/Email/inbox/folders/:folderId",
         "method": "post",
         "actionClassName": "Espo\\Tools\\Email\\Api\\PostFolder"

@@ -475,7 +475,7 @@ class EmailListView extends ListView {
      */
     getFolderCollection(callback) {
         this.getCollectionFactory().create(this.folderScope, (collection) => {
-            collection.url = 'EmailFolder/action/listAll';
+            collection.url = 'Email/inbox/folders';
             collection.maxSize = 200;
 
             this.listenToOnce(collection, 'sync', () =>{

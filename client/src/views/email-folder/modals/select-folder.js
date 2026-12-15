@@ -86,7 +86,7 @@ export default class extends ModalView {
         Espo.Ui.notifyWait();
 
         this.wait(
-            Espo.Ajax.getRequest('EmailFolder/action/listAll')
+            Espo.Ajax.getRequest('Email/inbox/folders')
                 .then(/** {list: {id: string, name: string}[]} */data => {
                     Espo.Ui.notify(false);
 

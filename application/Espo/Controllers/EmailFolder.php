@@ -36,7 +36,6 @@ use Espo\Core\Exceptions\Error;
 use Espo\Core\Exceptions\Forbidden;
 use Espo\Core\Exceptions\NotFound;
 use Espo\Tools\EmailFolder\Service;
-use stdClass;
 
 class EmailFolder extends RecordBase
 {
@@ -76,19 +75,6 @@ class EmailFolder extends RecordBase
         $this->getEmailFolderService()->moveDown($data->id);
 
         return true;
-    }
-
-    /**
-     * @throws Forbidden
-     * @throws NotFound
-     */
-    public function getActionListAll(Request $request): stdClass
-    {
-        $userId = $request->getQueryParam('userId');
-
-        $list = $this->getEmailFolderService()->listAll($userId);
-
-        return (object) ['list' => $list];
     }
 
     private function getEmailFolderService(): Service

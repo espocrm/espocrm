@@ -39,7 +39,7 @@ class EmailFolderDashletFieldView extends EnumFieldView {
         let userId = this.dataObject.userId ?? this.getUser().id;
 
         this.wait(
-            Espo.Ajax.getRequest('EmailFolder/action/listAll', {userId: userId})
+            Espo.Ajax.getRequest('Email/inbox/folders', {userId: userId})
                 .then(data => this.folderDataList = data.list)
                 .then(() => this.setupOptions())
         );
