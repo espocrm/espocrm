@@ -72,6 +72,12 @@ class EntityTypeManager
         'aclDefs',
     ];
 
+    /** @var string[] */
+    private const array FORMULA_TYPES = [
+        'beforeSaveCustomScript',
+        'beforeSaveApiScript',
+    ];
+
     public function __construct(
         private Metadata $metadata,
         #[Qualify(Language::QUALIFIER_USER)]
@@ -631,11 +637,18 @@ class EntityTypeManager
     /**
      * @param array<string, string> $data
      * @throws Error
+     * @throws BadRequest
      */
     public function setFormulaData(string $scope, array $data): void
     {
         if (!$this->isScopeCustomizableFormula($scope)) {
             throw new Error("Entity type $scope is not customizable.");
+        }
+
+        foreach (array_keys($data) as $type) {
+            if (!in_array($type, self::FORMULA_TYPES, true)) {
+                throw new BadRequest("Formula type '$type' is not supported.");
+            }
         }
 
         $this->metadata->set('formula', $scope, $data);
