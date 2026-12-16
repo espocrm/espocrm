@@ -374,7 +374,8 @@ class EntityTypeManager
      *     iconClass?: ?string,
      *     optimisticConcurrencyControl?: bool,
      *     progressBar?: bool,
-     * }|array<string, mixed> $params
+     *     ...<string, mixed>,
+     * } $params
      * @throws Error
      */
     public function update(string $name, array $params): void
