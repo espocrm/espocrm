@@ -44,7 +44,7 @@ use Espo\ORM\Defs;
 use Espo\ORM\Defs\Params\FieldParam;
 use Espo\ORM\Name\Attribute;
 use Espo\ORM\Type\RelationType;
-use Espo\Tools\EntityManager\EntityManager;
+use Espo\Tools\EntityManager\EntityTypeManager;
 use Espo\Tools\OpenApi\Provider\Params;
 use ReflectionClass;
 use RuntimeException;
@@ -226,7 +226,7 @@ class Provider
                 continue;
             }
 
-            if ($params->skipCustom && $module === EntityManager::MODULE_CUSTOM) {
+            if ($params->skipCustom && $module === EntityTypeManager::MODULE_CUSTOM) {
                 continue;
             }
 

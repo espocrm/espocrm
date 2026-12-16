@@ -37,7 +37,7 @@ use Espo\Core\Api\ResponseComposer;
 use Espo\Core\Exceptions\BadRequest;
 use Espo\Core\Exceptions\Forbidden;
 use Espo\Entities\User;
-use Espo\Tools\EntityManager\EntityManager;
+use Espo\Tools\EntityManager\EntityTypeManager;
 
 /**
  * Removes an entity type.
@@ -48,7 +48,7 @@ class Delete implements Action
 {
     public function __construct(
         private User $user,
-        private EntityManager $entityManager,
+        private EntityTypeManager $entityManager,
     ) {}
 
     public function process(Request $request): Response

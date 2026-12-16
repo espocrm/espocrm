@@ -34,7 +34,7 @@ use Espo\Core\Record\CreateParams;
 use Espo\Core\Record\ServiceContainer;
 use Espo\Modules\Crm\Entities\Account;
 use Espo\Modules\Crm\Entities\Contact;
-use Espo\Tools\EntityManager\EntityManager;
+use Espo\Tools\EntityManager\EntityTypeManager;
 use Espo\Tools\FieldManager\FieldManager;
 use Espo\Tools\LinkManager\LinkManager;
 use tests\integration\Core\BaseTestCase;
@@ -46,7 +46,7 @@ class CascadingFieldsTest extends BaseTestCase
      */
     public function testLinkMultiple(): void
     {
-        $emTool = $this->getInjectableFactory()->create(EntityManager::class);
+        $emTool = $this->getInjectableFactory()->create(EntityTypeManager::class);
         $lmTool = $this->getInjectableFactory()->create(LinkManager::class);
         $fmTool = $this->getInjectableFactory()->create(FieldManager::class);
 
@@ -147,7 +147,7 @@ class CascadingFieldsTest extends BaseTestCase
      */
     public function testLink(): void
     {
-        $emTool = $this->getInjectableFactory()->create(EntityManager::class);
+        $emTool = $this->getInjectableFactory()->create(EntityTypeManager::class);
         $lmTool = $this->getInjectableFactory()->create(LinkManager::class);
         $fmTool = $this->getInjectableFactory()->create(FieldManager::class);
 

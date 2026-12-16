@@ -57,7 +57,7 @@ use Espo\Modules\Crm\Entities\Lead;
 use Espo\Modules\Crm\Entities\Meeting;
 use Espo\Modules\Crm\Entities\Opportunity;
 use Espo\Modules\Crm\Entities\Task;
-use Espo\Tools\EntityManager\EntityManager as EntityManagerTool;
+use Espo\Tools\EntityManager\EntityTypeManager;
 use Exception;
 use tests\integration\Core\BaseTestCase;
 
@@ -717,7 +717,7 @@ class AclTest extends BaseTestCase
     /** @noinspection PhpUnhandledExceptionInspection */
     public function testShared(): void
     {
-        $entityManagerTool = $this->getInjectableFactory()->create(EntityManagerTool::class);
+        $entityManagerTool = $this->getInjectableFactory()->create(EntityTypeManager::class);
         $dataManager = $this->getContainer()->getByClass(DataManager::class);
 
         /** @noinspection PhpArrayKeyDoesNotMatchArrayShapeInspection */

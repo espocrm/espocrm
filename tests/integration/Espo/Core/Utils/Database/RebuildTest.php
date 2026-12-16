@@ -38,7 +38,7 @@ use Espo\Core\Utils\Database\Platform;
 use Espo\Core\Utils\Database\Schema\RebuildMode;
 use Espo\ORM\Defs\Params\FieldParam;
 use Espo\ORM\Entity;
-use Espo\Tools\EntityManager\EntityManager as EntityTypeManager;
+use Espo\Tools\EntityManager\EntityTypeManager as EntityTypeManager;
 use Espo\Tools\FieldManager\FieldManager;
 use integration\Core\NoTransaction;
 use tests\integration\Core\BaseTestCase;

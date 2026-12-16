@@ -44,7 +44,7 @@ use Espo\Entities\PipelineStage;
 use Espo\Entities\Role;
 use Espo\Entities\Team;
 use Espo\Modules\Crm\Entities\Opportunity;
-use Espo\Tools\EntityManager\EntityManager as EntityManagerTool;
+use Espo\Tools\EntityManager\EntityTypeManager;
 use integration\Core\NoTransaction;
 use tests\integration\Core\BaseTestCase;
 
@@ -228,7 +228,7 @@ class PipelineTest extends BaseTestCase
      */
     private function initPipeline(string $entityType): void
     {
-        $entityManager = $this->getInjectableFactory()->create(EntityManagerTool::class);
+        $entityManager = $this->getInjectableFactory()->create(EntityTypeManager::class);
 
         $entityManager->update($entityType, [
             'pipelines' => true

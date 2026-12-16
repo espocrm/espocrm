@@ -48,7 +48,7 @@ use Espo\ORM\Defs\Params\RelationParam;
 use Espo\ORM\Type\RelationType;
 use Espo\Tools\EntityManager\CreateParams;
 use Espo\Tools\EntityManager\DeleteParams;
-use Espo\Tools\EntityManager\EntityManager;
+use Espo\Tools\EntityManager\EntityTypeManager;
 use Espo\Tools\EntityManager\Hook\UpdateHook;
 use Espo\Tools\EntityManager\Params;
 use Espo\Tools\LayoutManager\LayoutCustomizer;
@@ -195,9 +195,9 @@ class CategoriesUpdateHook implements UpdateHook
         $this->layoutCustomizer->removeInDetail($name, self::FIELD, LayoutName::DETAIL_SMALL);
     }
 
-    private function getEntityManagerTool(): EntityManager
+    private function getEntityManagerTool(): EntityTypeManager
     {
-        return $this->injectableFactory->create(EntityManager::class);
+        return $this->injectableFactory->create(EntityTypeManager::class);
     }
 
     private function composeEntityType(string $name): string

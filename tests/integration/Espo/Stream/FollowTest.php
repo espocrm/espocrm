@@ -35,7 +35,7 @@ use Espo\Core\Name\Field;
 use Espo\Modules\Crm\Entities\Account;
 use Espo\Modules\Crm\Entities\Contact;
 use Espo\Modules\Crm\Entities\Meeting;
-use Espo\Tools\EntityManager\EntityManager;
+use Espo\Tools\EntityManager\EntityTypeManager;
 use Espo\Tools\Stream\Service;
 use tests\integration\Core\BaseTestCase;
 
@@ -76,7 +76,7 @@ class FollowTest extends BaseTestCase
             'data' => $roleData,
         ]);
 
-        $tool = $this->getInjectableFactory()->create(EntityManager::class);
+        $tool = $this->getInjectableFactory()->create(EntityTypeManager::class);
 
         /** @noinspection PhpArrayKeyDoesNotMatchArrayShapeInspection */
         $tool->update(Contact::ENTITY_TYPE, ['assignedUsers' => true]);

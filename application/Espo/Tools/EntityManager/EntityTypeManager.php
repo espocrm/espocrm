@@ -53,10 +53,8 @@ use RuntimeException;
 
 /**
  * Administration > Entity Manager.
- *
- * @todo Rename to EntityTypeManager.
  */
-class EntityManager
+class EntityTypeManager
 {
     private const string DEFAULT_PARAM_LOCATION = 'scopes';
 
