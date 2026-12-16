@@ -141,10 +141,6 @@ class EntityTypeManager
         $this->assertEntityTypeNameValid($name);
         $this->assertSafeName($name);
 
-        $normalizedName = Util::normalizeClassName($name);
-
-        $templateNamespace = "\Espo\Core\Templates";
-
         $templateModuleName = $templateDefs['module'];
 
         $templatePath = "application/Espo/Core/Templates";
@@ -154,17 +150,8 @@ class EntityTypeManager
 
             $normalizedTemplateModuleName = Util::normalizeClassName($templateModuleName);
 
-            $templateNamespace = "\Espo\Modules\\$normalizedTemplateModuleName\Core\Templates";
             $templatePath = "custom/Espo/Modules/$normalizedTemplateModuleName/Core/Templates";
         }
-
-        $contents = "<" . "?" . "php\n\n".
-            "namespace Espo\Custom\Controllers;\n\n".
-            "class $normalizedName extends $templateNamespace\Controllers\\$type\n".
-            "{\n".
-            "}\n";
-
-        $this->fileManager->putContents("custom/Espo/Custom/Controllers/$normalizedName.php", $contents);
 
         $stream = false;
 

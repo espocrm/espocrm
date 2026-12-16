@@ -34,6 +34,7 @@ use Espo\Core\Api\RequestWrapper;
 use Espo\Core\Api\ResponseWrapper;
 use Espo\Core\InjectableFactory;
 use Espo\Core\Utils\ClassFinder;
+use Espo\Core\Utils\Metadata;
 use PHPUnit\Framework\TestCase;
 use tests\unit\testClasses\Controllers\TestController;
 
@@ -50,7 +51,11 @@ class ActionProcessorTest extends TestCase
         $request = $this->createMock(RequestWrapper::class);
         $response = $this->createMock(ResponseWrapper::class);
 
-        $actionProcessor = new ControllerActionProcessor($injectableFactory, $classFinder);
+        $actionProcessor = new ControllerActionProcessor(
+            $injectableFactory,
+            $classFinder,
+            $this->createMock(Metadata::class),
+        );
 
         $controller = $this->getMockBuilder(TestController::class)->disableOriginalConstructor()->getMock();
 

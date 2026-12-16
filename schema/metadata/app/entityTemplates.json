@@ -15,6 +15,10 @@
             "repositoryClassName": {
                 "type": "string",
                 "description": "An repository class name. Should implement Espo\\ORM\\Repository\\Repository."
+            },
+            "controllerClassName": {
+                "type": "string",
+                "description": "A controller class name. Should extend `Espo\\Core\\Controllers\\RecordBase`. As of v11.0."
             }
         }
     }

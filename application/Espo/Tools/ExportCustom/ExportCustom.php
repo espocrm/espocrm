@@ -47,7 +47,7 @@ use ZipArchive;
 
 class ExportCustom
 {
-    private string $minVersion = '9.3.0';
+    private string $minVersion = '11.0.0';
 
     /** @var string[] */
     private array $metadataFolderList = [
@@ -80,7 +80,6 @@ class ExportCustom
         $this->copy($data);
         $this->fixMetadata($params, $data);
         $this->filterLayouts($data);
-        $this->createControllers($params, $data);
         $this->createModuleJson($data);
         $this->createManifest($params, $data);
         $attachmentId = $this->createAttachment($data);
@@ -196,13 +195,6 @@ class ExportCustom
         }
     }
 
-    private function createControllers(Params $params, Data $data): void
-    {
-        foreach ($data->customEntityTypeList as $scope) {
-            $this->createController($params, $data, $scope);
-        }
-    }
-
     private function createModuleJson(Data $data): void
     {
         $file = $data->getDestDir() . '/Resources/module.json';
@@ -210,22 +202,6 @@ class ExportCustom
         $defs = (object) ['order' => 30];
 
         $this->fileManager->putJsonContents($file, $defs);
-    }
-
-    private function createController(Params $params, Data $data, string $scope): void
-    {
-        $shortClassName = Util::normalizeClassName($scope);
-
-        $module = $params->getModule();
-
-        $contents = "<" . "?" . "php\n\n".
-            "namespace Espo\\Modules\\$module\\Controllers;\n\n".
-            "class $shortClassName extends \\Espo\\Core\\Templates\\Controllers\\Base\n".
-            "{}\n";
-
-        $file = "{$data->getDestDir()}/Controllers/$shortClassName.php";
-
-        $this->fileManager->putContents($file, $contents);
     }
 
     private function createManifest(Params $params, Data $data): void

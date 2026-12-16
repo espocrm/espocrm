@@ -285,6 +285,10 @@
         "deletedRestorerClassName": {
             "type": "string",
             "description": "A deleted record restorer. Should implement `Espo\\Core\\Record\\Deleted\\Restorer`. As of v9.2."
+        },
+        "controllerClassName": {
+            "type": "string",
+            "description": "A controller class name. Should extend `Espo\\Core\\Controllers\\RecordBase`. Has priority over a controller class in the Controllers namespace. Applicable only to entity scopes. As of v11.0."
         }
     }
 }

@@ -35,7 +35,7 @@ use Espo\Core\Exceptions\NotFoundSilent;
 use Espo\Core\InjectableFactory;
 use Espo\Core\Utils\ClassFinder;
 use Espo\Core\Utils\Json;
-
+use Espo\Core\Utils\Metadata;
 use ReflectionClass;
 use ReflectionNamedType;
 use stdClass;
@@ -47,7 +47,8 @@ class ControllerActionProcessor
 {
     public function __construct(
         private InjectableFactory $injectableFactory,
-        private ClassFinder $classFinder
+        private ClassFinder $classFinder,
+        private Metadata $metadata,
     ) {}
 
     /**
@@ -184,7 +185,7 @@ class ControllerActionProcessor
      */
     private function getControllerClassName(string $name): string
     {
-        $className = $this->classFinder->find('Controllers', $name);
+        $className = $this->findControllerClassName($name);
 
         if (!$className) {
             throw new NotFound("Controller '$name' does not exist.");
@@ -214,5 +215,48 @@ class ControllerActionProcessor
         }
 
         return null;
+    }
+
+    /**
+     * @return ?class-string<object>
+     */
+    private function findControllerClassName(string $name): ?string
+    {
+        $isEntity = $this->isEntity($name);
+
+        if ($isEntity) {
+            $className = $this->metadata->get("recordDefs.$name.controllerClassName");
+
+            if ($className) {
+                return $className;
+            }
+        }
+
+        $className = $this->classFinder->find('Controllers', $name);
+
+        if ($className) {
+            return $className;
+        }
+
+        if (!$isEntity) {
+            return null;
+        }
+
+        $type = $this->metadata->get("scopes.$name.type");
+
+        if (!$type) {
+            return null;
+        }
+
+        return $this->metadata->get("app.entityTemplates.$type.controllerClassName");
+    }
+
+    private function isEntity(string $name): bool
+    {
+        if (str_contains($name, '.')) {
+            return false;
+        }
+
+        return (bool) $this->metadata->get("scopes.$name.entity");
     }
 }

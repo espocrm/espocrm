@@ -80,7 +80,12 @@ class RecordBase
         protected User $user,
         protected Acl $acl,
         protected InjectableFactory $injectableFactory,
+        ?string $name = null,
     ) {
+
+        if (empty($this->name) && $name) {
+            $this->name = $name;
+        }
 
         if (empty($this->name)) {
             $name = get_class($this);

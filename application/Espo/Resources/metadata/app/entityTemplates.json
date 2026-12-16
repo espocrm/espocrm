@@ -1,27 +1,33 @@
 {
     "Base": {
         "entityClassName": "Espo\\Core\\Templates\\Entities\\Base",
-        "repositoryClassName": "Espo\\Core\\Templates\\Repositories\\Base"
+        "repositoryClassName": "Espo\\Core\\Templates\\Repositories\\Base",
+        "controllerClassName": "Espo\\Core\\Templates\\Controllers\\Base"
     },
     "BasePlus": {
         "entityClassName": "Espo\\Core\\Templates\\Entities\\BasePlus",
-        "repositoryClassName": "Espo\\Core\\Templates\\Repositories\\BasePlus"
+        "repositoryClassName": "Espo\\Core\\Templates\\Repositories\\BasePlus",
+        "controllerClassName": "Espo\\Core\\Templates\\Controllers\\BasePlus"
     },
     "Event": {
         "entityClassName": "Espo\\Core\\Templates\\Entities\\Event",
-        "repositoryClassName": "Espo\\Core\\Templates\\Repositories\\Event"
+        "repositoryClassName": "Espo\\Core\\Templates\\Repositories\\Event",
+        "controllerClassName": "Espo\\Core\\Templates\\Controllers\\Event"
     },
     "Company": {
         "entityClassName": "Espo\\Core\\Templates\\Entities\\Company",
-        "repositoryClassName": "Espo\\Core\\Templates\\Repositories\\Company"
+        "repositoryClassName": "Espo\\Core\\Templates\\Repositories\\Company",
+        "controllerClassName": "Espo\\Core\\Templates\\Controllers\\Company"
     },
     "Person": {
         "entityClassName": "Espo\\Core\\Templates\\Entities\\Person",
-        "repositoryClassName": "Espo\\Core\\Templates\\Repositories\\Person"
+        "repositoryClassName": "Espo\\Core\\Templates\\Repositories\\Person",
+        "controllerClassName": "Espo\\Core\\Templates\\Controllers\\Person"
     },
     "CategoryTree": {
         "entityClassName": "Espo\\Core\\Templates\\Entities\\CategoryTree",
         "repositoryClassName": "Espo\\Core\\Templates\\Repositories\\CategoryTree",
+        "controllerClassName": "Espo\\Core\\Templates\\Controllers\\CategoryTree",
         "isNotCreatable": true
     }
 }
