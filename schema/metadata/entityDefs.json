@@ -1282,6 +1282,10 @@
                     "type": "boolean",
                     "description": "Do not print the field in the API specification. As of v9.3."
                 },
+                "apiSpecSchemaBuilderClassName": {
+                    "type": "string",
+                    "description": "A schema builder for the field in the API specification. Overrides the one defined for the field type. Should implement `Espo\\Tools\\OpenApi\\FieldSchemaBuilder`. As of v11.0."
+                },
                 "isPersonalData": {
                     "type": "boolean",
                     "description": "Whether the field may contain personal data."

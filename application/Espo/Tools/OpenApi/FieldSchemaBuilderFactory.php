@@ -118,6 +118,13 @@ class FieldSchemaBuilderFactory
             ->getEntity($entityType)
             ->getField($field);
 
+        /** @var ?class-string<FieldSchemaBuilder> $overriddenClassName */
+        $overriddenClassName = $fieldDefs->getParam('apiSpecSchemaBuilderClassName');
+
+        if ($overriddenClassName) {
+            return $overriddenClassName;
+        }
+
         $type = $fieldDefs->getType();
 
         return $this->map[$type] ?? NoSupport::class;
