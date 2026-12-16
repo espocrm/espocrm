@@ -179,6 +179,8 @@ class NameUtil
         'true',
         'layout',
         'system',
+        'duplicateAttributes',
+        'restoreDeleted',
         Field::FOLLOWERS,
         Field::TEAMS,
         Field::ASSIGNED_USER,
