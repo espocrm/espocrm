@@ -377,6 +377,7 @@ class EntityTypeManager
      *     ...<string, mixed>,
      * } $params
      * @throws Error
+     * @throws Conflict
      */
     public function update(string $name, array $params): void
     {
@@ -643,6 +644,10 @@ class EntityTypeManager
         $this->dataManager->clearCache();
     }
 
+    /**
+     * @throws Conflict
+     * @throws Error
+     */
     private function processBeforeUpdateHook(Params $params, Params $previousParams): void
     {
         /** @var class-string<UpdateHook>[] $classNameList */
@@ -655,6 +660,10 @@ class EntityTypeManager
         }
     }
 
+    /**
+     * @throws Conflict
+     * @throws Error
+     */
     private function processUpdateHook(Params $params, Params $previousParams): void
     {
         /** @var class-string<UpdateHook>[] $classNameList */
@@ -667,6 +676,9 @@ class EntityTypeManager
         }
     }
 
+    /**
+     * @throws Error
+     */
     private function processDeleteHook(Params $params): void
     {
         /** @var class-string<DeleteHook>[] $classNameList */
@@ -679,6 +691,9 @@ class EntityTypeManager
         }
     }
 
+    /**
+     * @throws Error
+     */
     private function processCreateHook(Params $params): void
     {
         /** @var class-string<CreateHook>[] $classNameList */
@@ -693,6 +708,7 @@ class EntityTypeManager
 
     /**
      * @throws Error
+     * @throws Conflict
      */
     public function resetToDefaults(string $name): void
     {
