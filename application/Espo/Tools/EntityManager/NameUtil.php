@@ -134,7 +134,7 @@ class NameUtil
     /**
      * @var string[]
      */
-    public const FIELD_FORBIDDEN_NAME_LIST = [
+    public const array FIELD_FORBIDDEN_NAME_LIST = [
         Attribute::ID,
         Attribute::DELETED,
         'deleteId',
@@ -158,7 +158,6 @@ class NameUtil
         Field::IS_LOCKED,
         Field::PIPELINE,
         Field::PIPELINE_STAGE,
-
         'emailAddressList',
         'userEmailAddressList',
         'excludeFromReplyEmailAddressList',
@@ -167,7 +166,7 @@ class NameUtil
     /**
      * @var string[]
      */
-    public const LINK_FORBIDDEN_NAME_LIST = [
+    public const array LINK_FORBIDDEN_NAME_LIST = [
         'posts',
         'stream',
         'streamAttachments',
@@ -193,7 +192,7 @@ class NameUtil
     /**
      * @var string[]
      */
-    public const ENTITY_TYPE_FORBIDDEN_NAME_LIST = [
+    public const array ENTITY_TYPE_FORBIDDEN_NAME_LIST = [
         'Common',
         'PortalUser',
         'ApiUser',
