@@ -1,6 +1,6 @@
 {
-  "labels": {
-    "Create DocumentFolder": "Créer un dossier",
-    "Manage Categories": "Gérer les dossiers"
-  }
+    "labels": {
+        "Create DocumentFolder": "Créer un dossier",
+        "Manage Categories": "Gérer les dossiers"
+    }
 }

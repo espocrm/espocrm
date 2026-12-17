@@ -1,44 +1,44 @@
 {
-  "fields": {
-    "notSortable": "Não Classificável",
-    "align": "Alinhar",
-    "panelName": "Nome do Painel",
-    "style": "Estilo",
-    "isLarge": "Tamanho de fonte grande",
-    "dynamicLogicVisible": "Condições que tornam o painel visível",
-    "hidden": "Oculto",
-    "dynamicLogicStyled": "Condições que fazem o estilo aplicado",
-    "noLabel": "Sem Rótulo",
-    "width": "Comprimento"
-  },
-  "options": {
-    "align": {
-      "left": "Esquerda",
-      "right": "Direita"
+    "fields": {
+        "width": "Comprimento",
+        "notSortable": "Não Classificável",
+        "align": "Alinhar",
+        "panelName": "Nome do Painel",
+        "style": "Estilo",
+        "isLarge": "Tamanho de fonte grande",
+        "hidden": "Oculto",
+        "noLabel": "Sem Rótulo",
+        "dynamicLogicVisible": "Condições que tornam o painel visível",
+        "dynamicLogicStyled": "Condições que fazem o estilo aplicado"
     },
-    "style": {
-      "default": "Padrão",
-      "success": "Sucesso",
-      "danger": "Perigo",
-      "warning": "Aviso",
-      "primary": "Primário"
+    "options": {
+        "align": {
+            "left": "Esquerda",
+            "right": "Direita"
+        },
+        "style": {
+            "default": "Padrão",
+            "success": "Sucesso",
+            "danger": "Perigo",
+            "warning": "Aviso",
+            "primary": "Primário"
+        }
+    },
+    "labels": {
+        "New panel": "Novo Painel"
+    },
+    "messages": {
+        "cantBeEmpty": "O layout não pode estar vazio.",
+        "fieldsIncompatible": "Os campos não podem estar juntos no layout: {fields}."
+    },
+    "tooltips": {
+        "noLabel": "Não exiba um rótulo de coluna no cabeçalho.",
+        "notSortable": "Desativa a capacidade de classificar pela coluna.",
+        "sticked": "O painel será colado no painel acima. Sem folga entre os painéis.",
+        "hiddenPanel": "Precisa clicar em 'mostrar mais' para ver o painel.",
+        "panelStyle": "Uma cor do painel.",
+        "dynamicLogicVisible": "Se definido, o painel ficará oculto, a menos que a condição seja atendida.",
+        "dynamicLogicStyled": "Uma cor será aplicada se uma condição específica for atendida. A cor é definida pelo parâmetro *Estilo*.",
+        "link": "Se marcado, um valor de campo será exibido como um link apontando para a visualização de detalhes do registro. Normalmente é usado para campos *Nome*."
     }
-  },
-  "labels": {
-    "New panel": "Novo Painel"
-  },
-  "tooltips": {
-    "link": "Se marcado, um valor de campo será exibido como um link apontando para a visualização de detalhes do registro. Normalmente é usado para campos *Nome*.",
-    "hiddenPanel": "Precisa clicar em 'mostrar mais' para ver o painel.",
-    "sticked": "O painel será colado no painel acima. Sem folga entre os painéis.",
-    "panelStyle": "Uma cor do painel.",
-    "dynamicLogicVisible": "Se definido, o painel ficará oculto, a menos que a condição seja atendida.",
-    "dynamicLogicStyled": "Uma cor será aplicada se uma condição específica for atendida. A cor é definida pelo parâmetro *Estilo*.",
-    "noLabel": "Não exiba um rótulo de coluna no cabeçalho.",
-    "notSortable": "Desativa a capacidade de classificar pela coluna."
-  },
-  "messages": {
-    "cantBeEmpty": "O layout não pode estar vazio.",
-    "fieldsIncompatible": "Os campos não podem estar juntos no layout: {fields}."
-  }
 }

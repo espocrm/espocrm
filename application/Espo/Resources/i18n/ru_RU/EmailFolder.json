@@ -1,10 +1,10 @@
 {
-  "fields": {
-    "skipNotifications": "Пропустить оповещения"
-  },
-  "labels": {
-    "Create EmailFolder": "Создать папку",
-    "Manage Folders": "Управление папками",
-    "Emails": "Эл. письма"
-  }
+    "fields": {
+        "skipNotifications": "Пропустить оповещения"
+    },
+    "labels": {
+        "Create EmailFolder": "Создать папку",
+        "Manage Folders": "Управление папками",
+        "Emails": "Эл. письма"
+    }
 }

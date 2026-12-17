@@ -1,10 +1,10 @@
 {
-  "fields": {
-    "append": "Aggiungi (non rimuovere le schede dell'utente)"
-  },
-  "labels": {
-    "Create DashboardTemplate": "Crea modello",
-    "Deploy to Users": "Distribuisci agli utenti",
-    "Deploy to Team": "Distribuisci al team"
-  }
+    "fields": {
+        "append": "Aggiungi (non rimuovere le schede dell'utente)"
+    },
+    "labels": {
+        "Create DashboardTemplate": "Crea modello",
+        "Deploy to Users": "Distribuisci agli utenti",
+        "Deploy to Team": "Distribuisci al team"
+    }
 }

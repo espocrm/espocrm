@@ -1,7 +1,7 @@
 {
-  "options": {
-    "job": {
-      "ProcessMassEmail": "Envoyer emails groupés"
+    "options": {
+        "job": {
+            "ProcessMassEmail": "Envoyer emails groupés"
+        }
     }
-  }
 }

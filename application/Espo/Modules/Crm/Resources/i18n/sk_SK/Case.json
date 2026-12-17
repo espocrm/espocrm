@@ -1,60 +1,60 @@
 {
-  "fields": {
-    "name": "Názov",
-    "number": "Číslo",
-    "status": "Stav",
-    "account": "Organizácia",
-    "contact": "Kontakt",
-    "contacts": "Kontakty",
-    "priority": "Priorita",
-    "type": "Typ",
-    "description": "Popis",
-    "lead": "Prvý kontakt",
-    "attachments": "Prílohy",
-    "inboundEmail": "Skupinový emailový účet"
-  },
-  "links": {
-    "account": "Organizácia",
-    "contact": "Kontakt (Primárny)",
-    "Contacts": "Kontakty",
-    "meetings": "Stretnutia",
-    "calls": "Hovory",
-    "tasks": "Úlohy",
-    "emails": "Emaily",
-    "articles": "Článok znalostnej základne",
-    "lead": "Prvý kontakt",
-    "attachments": "Prílohy",
-    "inboundEmail": "Skupinový emailový účet"
-  },
-  "options": {
-    "status": {
-      "New": "Nový",
-      "Assigned": "Priradený",
-      "Pending": "Nevybavený",
-      "Closed": "Uzavretý",
-      "Rejected": "Odmietnutý",
-      "Duplicate": "Duplikát"
+    "fields": {
+        "name": "Názov",
+        "number": "Číslo",
+        "status": "Stav",
+        "account": "Organizácia",
+        "contact": "Kontakt",
+        "contacts": "Kontakty",
+        "priority": "Priorita",
+        "type": "Typ",
+        "description": "Popis",
+        "inboundEmail": "Skupinový emailový účet",
+        "lead": "Prvý kontakt",
+        "attachments": "Prílohy"
     },
-    "priority": {
-      "Low": "Nízka",
-      "Normal": "Normálna",
-      "High": "Vysoká",
-      "Urgent": "Urgentná"
+    "links": {
+        "inboundEmail": "Skupinový emailový účet",
+        "account": "Organizácia",
+        "contact": "Kontakt (Primárny)",
+        "Contacts": "Kontakty",
+        "meetings": "Stretnutia",
+        "calls": "Hovory",
+        "tasks": "Úlohy",
+        "emails": "Emaily",
+        "articles": "Článok znalostnej základne",
+        "lead": "Prvý kontakt",
+        "attachments": "Prílohy"
     },
-    "type": {
-      "Question": "Otázka",
-      "Problem": "Problém"
+    "options": {
+        "status": {
+            "New": "Nový",
+            "Assigned": "Priradený",
+            "Pending": "Nevybavený",
+            "Closed": "Uzavretý",
+            "Rejected": "Odmietnutý",
+            "Duplicate": "Duplikát"
+        },
+        "priority": {
+            "Low": "Nízka",
+            "Normal": "Normálna",
+            "High": "Vysoká",
+            "Urgent": "Urgentná"
+        },
+        "type": {
+            "Question": "Otázka",
+            "Problem": "Problém"
+        }
+    },
+    "labels": {
+        "Create Case": "Vytvoriť prípad",
+        "Close": "Zavrieť",
+        "Reject": "Odmietnuť",
+        "Closed": "Uzavretý",
+        "Rejected": "Odmietnutý"
+    },
+    "presetFilters": {
+        "open": "Otvoriť",
+        "closed": "Uzavretý"
     }
-  },
-  "labels": {
-    "Create Case": "Vytvoriť prípad",
-    "Close": "Zavrieť",
-    "Reject": "Odmietnuť",
-    "Closed": "Uzavretý",
-    "Rejected": "Odmietnutý"
-  },
-  "presetFilters": {
-    "open": "Otvoriť",
-    "closed": "Uzavretý"
-  }
 }

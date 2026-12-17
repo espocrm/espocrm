@@ -1,64 +1,64 @@
 {
-  "fields": {
-    "name": "Nazwa",
-    "parent": "Rodzic",
-    "status": "Status",
-    "dateStart": "Data rozpoczęcia",
-    "dateEnd": "Data zakończenia",
-    "duration": "Czas",
-    "description": "Opis",
-    "users": "Użytkownik",
-    "contacts": "Kontakty",
-    "leads": "Potencjalne Kontakty",
-    "reminders": "Przypomnienia",
-    "account": "Klient",
-    "acceptanceStatus": "Status akceptacji",
-    "dateStartDate": "Data rozpoczęcia (cały dzień)",
-    "dateEndDate": "Data zakończenia (cały dzień)",
-    "isAllDay": "Cały dzień",
-    "sourceEmail": "E-mail źródłowy",
-    "uid": "UID",
-    "joinUrl": "Link do dołączenia",
-    "externalService": "Lokalizacja online"
-  },
-  "options": {
-    "status": {
-      "Planned": "Planowane",
-      "Held": "Odbyło się",
-      "Not Held": "Nie odbyło się"
+    "fields": {
+        "name": "Nazwa",
+        "parent": "Rodzic",
+        "status": "Status",
+        "dateStart": "Data rozpoczęcia",
+        "dateEnd": "Data zakończenia",
+        "duration": "Czas",
+        "description": "Opis",
+        "users": "Użytkownik",
+        "contacts": "Kontakty",
+        "leads": "Potencjalne Kontakty",
+        "reminders": "Przypomnienia",
+        "account": "Klient",
+        "acceptanceStatus": "Status akceptacji",
+        "dateStartDate": "Data rozpoczęcia (cały dzień)",
+        "dateEndDate": "Data zakończenia (cały dzień)",
+        "isAllDay": "Cały dzień",
+        "sourceEmail": "E-mail źródłowy",
+        "uid": "UID",
+        "joinUrl": "Link do dołączenia",
+        "externalService": "Lokalizacja online"
     },
-    "acceptanceStatus": {
-      "None": "Brak",
-      "Accepted": "Zaakceptowany",
-      "Declined": "Odrzucony",
-      "Tentative": "Niepewny"
+    "options": {
+        "status": {
+            "Planned": "Planowane",
+            "Held": "Odbyło się",
+            "Not Held": "Nie odbyło się"
+        },
+        "acceptanceStatus": {
+            "None": "Brak",
+            "Accepted": "Zaakceptowany",
+            "Declined": "Odrzucony",
+            "Tentative": "Niepewny"
+        }
+    },
+    "massActions": {
+        "setHeld": "Odbyło się",
+        "setNotHeld": "Nie odbyło się"
+    },
+    "labels": {
+        "Create Meeting": "Utwórz Spotkanie",
+        "Set Held": "Odbyło się",
+        "Set Not Held": "Nie odbyło się",
+        "Send Invitations": "Wyślij Powiadomienie",
+        "Send Cancellation": "Wyślij odwołanie",
+        "on time": "na czas",
+        "before": "przed",
+        "All-Day": "Cały dzień",
+        "Acceptance": "Akceptacja"
+    },
+    "presetFilters": {
+        "planned": "Planowane",
+        "held": "Odbyło się",
+        "todays": "Dzisiaj"
+    },
+    "messages": {
+        "sendInvitationsToSelectedAttendees": "Zaproszenia e-mail zostaną wysłane do wybranych uczestników.",
+        "sendCancellationsToSelectedAttendees": "Wiadomości e-mail o odwołaniu zostaną wysłane do wybranych uczestników.",
+        "selectAcceptanceStatus": "Ustaw swój status akceptacji.",
+        "nothingHasBeenSent": "Nic nie zostało wysłane",
+        "invitationsSentTo": "Zaproszenia zostały wysłane do: {recipients}.\n\nNie udało się wysłać do: {failedRecipients}."
     }
-  },
-  "massActions": {
-    "setHeld": "Odbyło się",
-    "setNotHeld": "Nie odbyło się"
-  },
-  "labels": {
-    "Create Meeting": "Utwórz Spotkanie",
-    "Set Held": "Odbyło się",
-    "Set Not Held": "Nie odbyło się",
-    "Send Invitations": "Wyślij Powiadomienie",
-    "on time": "na czas",
-    "before": "przed",
-    "All-Day": "Cały dzień",
-    "Send Cancellation": "Wyślij odwołanie",
-    "Acceptance": "Akceptacja"
-  },
-  "presetFilters": {
-    "planned": "Planowane",
-    "held": "Odbyło się",
-    "todays": "Dzisiaj"
-  },
-  "messages": {
-    "nothingHasBeenSent": "Nic nie zostało wysłane",
-    "selectAcceptanceStatus": "Ustaw swój status akceptacji.",
-    "sendInvitationsToSelectedAttendees": "Zaproszenia e-mail zostaną wysłane do wybranych uczestników.",
-    "sendCancellationsToSelectedAttendees": "Wiadomości e-mail o odwołaniu zostaną wysłane do wybranych uczestników.",
-    "invitationsSentTo": "Zaproszenia zostały wysłane do: {recipients}.\n\nNie udało się wysłać do: {failedRecipients}."
-  }
 }

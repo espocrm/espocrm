@@ -1,0 +1,22 @@
+{
+    "labels": {
+        "Create Pipeline": "Crear pipeline"
+    },
+    "fields": {
+        "order": "Orden",
+        "status": "Estado",
+        "entityType": "Tipo de entidad",
+        "field": "Campo",
+        "isAvailableForAll": "Disponible para todos",
+        "color": "Color"
+    },
+    "links": {
+        "stages": "Etapas"
+    },
+    "options": {
+        "status": {
+            "Active": "Activo",
+            "Inactive": "Inactivo"
+        }
+    }
+}

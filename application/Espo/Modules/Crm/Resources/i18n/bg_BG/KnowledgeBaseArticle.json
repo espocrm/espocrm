@@ -1,48 +1,48 @@
 {
-  "labels": {
-    "Create KnowledgeBaseArticle": "Създаване на статия",
-    "Any": "Всички",
-    "Send in Email": "Изпрати по имейл",
-    "Move Up": "Премести нагоре",
-    "Move Down": "Премести надолу",
-    "Move to Top": "Преместване най-отгоре",
-    "Move to Bottom": "Преместване най-долу"
-  },
-  "fields": {
-    "name": "Име",
-    "status": "Статус",
-    "type": "Тип",
-    "attachments": "Прикачени",
-    "publishDate": "Дата на публикуване",
-    "expirationDate": "Срок на годност",
-    "description": "Описание",
-    "body": "Съдържание",
-    "categories": "Категории",
-    "language": "Език",
-    "portals": "Портали",
-    "bodyPlain": "Съдържание само с текст"
-  },
-  "links": {
-    "cases": "Тикети",
-    "opportunities": "Сделки",
-    "categories": "Категории",
-    "portals": "Портали"
-  },
-  "options": {
-    "status": {
-      "In Review": "Чернова",
-      "Draft": "Чернова",
-      "Archived": "Архив",
-      "Published": "Публикувана"
+    "labels": {
+        "Create KnowledgeBaseArticle": "Създаване на статия",
+        "Any": "Всички",
+        "Send in Email": "Изпрати по имейл",
+        "Move Up": "Премести нагоре",
+        "Move Down": "Премести надолу",
+        "Move to Top": "Преместване най-отгоре",
+        "Move to Bottom": "Преместване най-долу"
     },
-    "type": {
-      "Article": "Статия"
+    "fields": {
+        "name": "Име",
+        "status": "Статус",
+        "type": "Тип",
+        "attachments": "Прикачени",
+        "publishDate": "Дата на публикуване",
+        "expirationDate": "Срок на годност",
+        "description": "Описание",
+        "body": "Съдържание",
+        "categories": "Категории",
+        "language": "Език",
+        "portals": "Портали",
+        "bodyPlain": "Съдържание само с текст"
+    },
+    "links": {
+        "cases": "Тикети",
+        "opportunities": "Сделки",
+        "categories": "Категории",
+        "portals": "Портали"
+    },
+    "options": {
+        "status": {
+            "In Review": "Чернова",
+            "Draft": "Чернова",
+            "Archived": "Архив",
+            "Published": "Публикувана"
+        },
+        "type": {
+            "Article": "Статия"
+        }
+    },
+    "tooltips": {
+        "portals": "Статията ще бъде достъпна само в избраните портали."
+    },
+    "presetFilters": {
+        "published": "Публикуван"
     }
-  },
-  "presetFilters": {
-    "published": "Публикуван"
-  },
-  "tooltips": {
-    "portals": "Статията ще бъде достъпна само в избраните портали."
-  }
 }

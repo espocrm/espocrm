@@ -1,14 +1,14 @@
 {
-  "links": {
-    "users": "Používatelia"
-  },
-  "labels": {
-    "Access": "Prístup",
-    "Create PortalRole": "Vytvoriť portálovú rolu",
-    "Scope Level": "Úroveň rozsahu",
-    "Field Level": "Úroveň poľa"
-  },
-  "fields": {
-    "exportPermission": "Exportovať oprávnenie"
-  }
+    "fields": {
+        "exportPermission": "Exportovať oprávnenie"
+    },
+    "links": {
+        "users": "Používatelia"
+    },
+    "labels": {
+        "Access": "Prístup",
+        "Create PortalRole": "Vytvoriť portálovú rolu",
+        "Scope Level": "Úroveň rozsahu",
+        "Field Level": "Úroveň poľa"
+    }
 }

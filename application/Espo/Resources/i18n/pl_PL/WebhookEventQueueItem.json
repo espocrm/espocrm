@@ -1,13 +1,13 @@
 {
-  "fields": {
-    "event": "Wydarzenie",
-    "target": "Cel",
-    "data": "Dane",
-    "isProcessed": "Przetworzony",
-    "user": "Użytkownik"
-  },
-  "links": {
-    "target": "Cel",
-    "user": "Użytkownik"
-  }
+    "fields": {
+        "event": "Wydarzenie",
+        "target": "Cel",
+        "data": "Dane",
+        "isProcessed": "Przetworzony",
+        "user": "Użytkownik"
+    },
+    "links": {
+        "target": "Cel",
+        "user": "Użytkownik"
+    }
 }

@@ -1,7 +1,7 @@
 {
-  "fields": {
-    "fieldList": "Mező lista",
-    "exportAllFields": "Minden mező exportálása",
-    "format": "Formátum"
-  }
+    "fields": {
+        "exportAllFields": "Minden mező exportálása",
+        "fieldList": "Mező lista",
+        "format": "Formátum"
+    }
 }

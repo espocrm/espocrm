@@ -1,55 +1,55 @@
 {
-  "fields": {
-    "dateFormat": "Формат дати",
-    "timeFormat": "Формат часу",
-    "timeZone": "Часовий пояс",
-    "weekStart": "Перший день тижня",
-    "thousandSeparator": "Роздільник тисяч",
-    "decimalMark": "Розділювач десяткових",
-    "defaultCurrency": "Валюта за замовчуванням",
-    "currencyList": "Список валют",
-    "language": "Мова",
-    "exportDelimiter": "Розділювач при експорті даних",
-    "signature": "Підпис у електронному листі",
-    "dashboardTabList": "Список вкладок",
-    "tabList": "Список вкладок",
-    "defaultReminders": "Нагадування за замовчуванням",
-    "theme": "Тема",
-    "useCustomTabList": "Власний список вкладок",
-    "receiveAssignmentEmailNotifications": "Отримувати електронні сповіщення при призначенні",
-    "receiveMentionEmailNotifications": "Сповіщення по електронній пошті про згадку в повідомленнях",
-    "receiveStreamEmailNotifications": "Сповіщення по електронній пошті про повідомлення та оновлення статусу",
-    "dashboardLayout": "Макет панелі дашлетів",
-    "emailReplyForceHtml": "Відправити відповідь в HTML",
-    "autoFollowEntityTypeList": "Авто-підписка",
-    "emailReplyToAllByDefault": "Відправити відповідь всім за замовчуванням",
-    "doNotFillAssignedUserIfNotRequired": "Не заповнювати відповідального користувача при створенні запису",
-    "followEntityOnStreamPost": "Автоматично підписатись після публікації в потоці",
-    "followCreatedEntities": "Автоматично підписатись на всі створені записи",
-    "followCreatedEntityTypeList": "Автоматично підписатись на всі створені записи певного типу сутності",
-    "emailUseExternalClient": "Використовуйте зовнішній поштовий клієнт",
-    "assignmentNotificationsIgnoreEntityTypeList": "Сповіщення про призначення через додаток",
-    "assignmentEmailNotificationsIgnoreEntityTypeList": "Сповіщення про призначення по електронній пошті",
-    "dashboardLocked": "Блокування панелі дашлетів",
-    "textSearchStoringDisabled": "Вимкнути зберігання текстових фільтрів"
-  },
-  "options": {
-    "weekStart": {
-      "0": "Неділя",
-      "1": "Понеділок"
+    "fields": {
+        "dateFormat": "Формат дати",
+        "timeFormat": "Формат часу",
+        "timeZone": "Часовий пояс",
+        "weekStart": "Перший день тижня",
+        "thousandSeparator": "Роздільник тисяч",
+        "decimalMark": "Розділювач десяткових",
+        "defaultCurrency": "Валюта за замовчуванням",
+        "currencyList": "Список валют",
+        "language": "Мова",
+        "exportDelimiter": "Розділювач при експорті даних",
+        "receiveAssignmentEmailNotifications": "Отримувати електронні сповіщення при призначенні",
+        "receiveMentionEmailNotifications": "Сповіщення по електронній пошті про згадку в повідомленнях",
+        "receiveStreamEmailNotifications": "Сповіщення по електронній пошті про повідомлення та оновлення статусу",
+        "assignmentNotificationsIgnoreEntityTypeList": "Сповіщення про призначення через додаток",
+        "assignmentEmailNotificationsIgnoreEntityTypeList": "Сповіщення про призначення по електронній пошті",
+        "autoFollowEntityTypeList": "Авто-підписка",
+        "signature": "Підпис у електронному листі",
+        "dashboardTabList": "Список вкладок",
+        "tabList": "Список вкладок",
+        "defaultReminders": "Нагадування за замовчуванням",
+        "theme": "Тема",
+        "useCustomTabList": "Власний список вкладок",
+        "emailReplyToAllByDefault": "Відправити відповідь всім за замовчуванням",
+        "dashboardLayout": "Макет панелі дашлетів",
+        "dashboardLocked": "Блокування панелі дашлетів",
+        "emailReplyForceHtml": "Відправити відповідь в HTML",
+        "doNotFillAssignedUserIfNotRequired": "Не заповнювати відповідального користувача при створенні запису",
+        "followEntityOnStreamPost": "Автоматично підписатись після публікації в потоці",
+        "followCreatedEntities": "Автоматично підписатись на всі створені записи",
+        "followCreatedEntityTypeList": "Автоматично підписатись на всі створені записи певного типу сутності",
+        "emailUseExternalClient": "Використовуйте зовнішній поштовий клієнт",
+        "textSearchStoringDisabled": "Вимкнути зберігання текстових фільтрів"
+    },
+    "options": {
+        "weekStart": {
+            "0": "Неділя",
+            "1": "Понеділок"
+        }
+    },
+    "labels": {
+        "Notifications": "Сповіщення",
+        "User Interface": "Інтерфейс користувача",
+        "Misc": "Різне",
+        "Locale": "Місце дії",
+        "Reset Dashboard to Default": "Скинути налаштування панелі дашлетів за замовчуванням"
+    },
+    "tooltips": {
+        "autoFollowEntityTypeList": "Користувач буде автоматично підписаний на всі нові записи із вибраних типів сутностей, бачитиме інформацію у потоці й отримувати сповіщення."
+    },
+    "tabFields": {
+        "color": "Колір"
     }
-  },
-  "labels": {
-    "Notifications": "Сповіщення",
-    "User Interface": "Інтерфейс користувача",
-    "Misc": "Різне",
-    "Locale": "Місце дії",
-    "Reset Dashboard to Default": "Скинути налаштування панелі дашлетів за замовчуванням"
-  },
-  "tooltips": {
-    "autoFollowEntityTypeList": "Користувач буде автоматично підписаний на всі нові записи із вибраних типів сутностей, бачитиме інформацію у потоці й отримувати сповіщення."
-  },
-  "tabFields": {
-    "color": "Колір"
-  }
 }

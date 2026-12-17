@@ -1,10 +1,10 @@
 {
-  "links": {
-    "meetings": "Möten",
-    "calls": "Samtal",
-    "tasks": "Uppgifter"
-  },
-  "labels": {
-    "Create {entityType}": "Skapa {entityTypeTranslated}"
-  }
+    "links": {
+        "meetings": "Möten",
+        "calls": "Samtal",
+        "tasks": "Uppgifter"
+    },
+    "labels": {
+        "Create {entityType}": "Skapa {entityTypeTranslated}"
+    }
 }

@@ -1,13 +1,13 @@
 {
-  "fields": {
-    "address": "Адрес"
-  },
-  "links": {
-    "meetings": "Срещи",
-    "calls": "Разговори",
-    "tasks": "Задачи"
-  },
-  "labels": {
-    "Create {entityType}": "Създаване на {entityTypeTranslated}"
-  }
+    "fields": {
+        "address": "Адрес"
+    },
+    "links": {
+        "meetings": "Срещи",
+        "calls": "Разговори",
+        "tasks": "Задачи"
+    },
+    "labels": {
+        "Create {entityType}": "Създаване на {entityTypeTranslated}"
+    }
 }

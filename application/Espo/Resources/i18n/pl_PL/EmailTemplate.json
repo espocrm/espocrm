@@ -1,40 +1,40 @@
 {
-  "fields": {
-    "name": "Nazwa",
-    "status": "Status",
-    "body": "Treść",
-    "subject": "Temat",
-    "attachments": "Załączniki",
-    "oneOff": "Jednorazowy",
-    "category": "Kategoria",
-    "insertField": "Symbole zastępcze",
-    "isHtml": "HTML"
-  },
-  "labels": {
-    "Create EmailTemplate": "Utwórz Szkic wiadomości",
-    "Info": "Informacje",
-    "Available placeholders": "Dostępne symbole zastępcze"
-  },
-  "tooltips": {
-    "oneOff": "Sprawdź czy będziesz używać tego szablonu tylko raz. N.p. w poczcie masowej."
-  },
-  "placeholderTexts": {
-    "optOutLink": "link do rezygnacji z subskrypcji",
-    "today": "Dzisiejsza data",
-    "now": "Obecna data i czas",
-    "currentYear": "Aktualny rok",
-    "optOutUrl": "URL linku do rezygnacji z subskrypcji"
-  },
-  "messages": {
-    "infoText": "Dostępne symbole zastępcze:\n\n{optOutUrl} &#8211; URL linku do rezygnacji z subskrypcji;\n\n{optOutLink} &#8211; link do rezygnacji z subskrypcji."
-  },
-  "options": {
-    "status": {
-      "Active": "Aktywny",
-      "Inactive": "Nieaktywny"
+    "fields": {
+        "name": "Nazwa",
+        "status": "Status",
+        "isHtml": "HTML",
+        "body": "Treść",
+        "subject": "Temat",
+        "attachments": "Załączniki",
+        "oneOff": "Jednorazowy",
+        "category": "Kategoria",
+        "insertField": "Symbole zastępcze"
+    },
+    "labels": {
+        "Create EmailTemplate": "Utwórz Szkic wiadomości",
+        "Info": "Informacje",
+        "Available placeholders": "Dostępne symbole zastępcze"
+    },
+    "options": {
+        "status": {
+            "Active": "Aktywny",
+            "Inactive": "Nieaktywny"
+        }
+    },
+    "messages": {
+        "infoText": "Dostępne symbole zastępcze:\n\n{optOutUrl} &#8211; URL linku do rezygnacji z subskrypcji;\n\n{optOutLink} &#8211; link do rezygnacji z subskrypcji."
+    },
+    "tooltips": {
+        "oneOff": "Sprawdź czy będziesz używać tego szablonu tylko raz. N.p. w poczcie masowej."
+    },
+    "presetFilters": {
+        "actual": "Aktywne"
+    },
+    "placeholderTexts": {
+        "today": "Dzisiejsza data",
+        "now": "Obecna data i czas",
+        "currentYear": "Aktualny rok",
+        "optOutUrl": "URL linku do rezygnacji z subskrypcji",
+        "optOutLink": "link do rezygnacji z subskrypcji"
     }
-  },
-  "presetFilters": {
-    "actual": "Aktywne"
-  }
 }

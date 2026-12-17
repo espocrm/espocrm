@@ -1,16 +1,16 @@
 {
-  "messages": {
-    "infoMention": "Napisz **@nazwaużytkownika** żeby o nim wspomnieć we wpisie.",
-    "infoSyntax": "Dostępna składnia markdown",
-    "couldNotAddFollowerUserHasNoAccessToStream": "Nie można dodać użytkownika '{userName}' do obserwatorów. Użytkownik nie ma dostępu do Komunikatora tego rekordu."
-  },
-  "syntaxItems": {
-    "code": "kod",
-    "multilineCode": "kod wielowierszowy",
-    "strongText": "wytłuszczony tekst",
-    "emphasizedText": "wyróżniony tekst",
-    "deletedText": "przekreślony tekst",
-    "blockquote": "cytat",
-    "link": "tekst linku"
-  }
+    "messages": {
+        "infoMention": "Napisz **@nazwaużytkownika** żeby o nim wspomnieć we wpisie.",
+        "infoSyntax": "Dostępna składnia markdown",
+        "couldNotAddFollowerUserHasNoAccessToStream": "Nie można dodać użytkownika '{userName}' do obserwatorów. Użytkownik nie ma dostępu do Komunikatora tego rekordu."
+    },
+    "syntaxItems": {
+        "code": "kod",
+        "multilineCode": "kod wielowierszowy",
+        "strongText": "wytłuszczony tekst",
+        "emphasizedText": "wyróżniony tekst",
+        "deletedText": "przekreślony tekst",
+        "blockquote": "cytat",
+        "link": "tekst linku"
+    }
 }

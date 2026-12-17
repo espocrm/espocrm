@@ -1,40 +1,40 @@
 {
-  "fields": {
-    "from": "No",
-    "to": "Līdz",
-    "subject": "Tēma",
-    "bodyContains": "Pamatteksts satur",
-    "action": "Darbība",
-    "isGlobal": "Ir globāls",
-    "emailFolder": "Mape",
-    "groupEmailFolder": "Grupas e-pasta mape",
-    "markAsRead": "Atzīmēt kā izlasītu",
-    "bodyContainsAll": "Ķermenis satur visu",
-    "skipNotification": "Izlaist paziņojumu"
-  },
-  "labels": {
-    "Create EmailFilter": "Izveidot e-pasta filtru",
-    "Emails": "E-pasti"
-  },
-  "options": {
-    "action": {
-      "Skip": "Ignorēt",
-      "Move to Folder": "Ielikt mapē",
-      "None": "Nav",
-      "Move to Group Folder": "Ielieciet grupas mapē"
+    "fields": {
+        "from": "No",
+        "to": "Līdz",
+        "subject": "Tēma",
+        "bodyContains": "Pamatteksts satur",
+        "bodyContainsAll": "Ķermenis satur visu",
+        "action": "Darbība",
+        "isGlobal": "Ir globāls",
+        "emailFolder": "Mape",
+        "groupEmailFolder": "Grupas e-pasta mape",
+        "markAsRead": "Atzīmēt kā izlasītu",
+        "skipNotification": "Izlaist paziņojumu"
+    },
+    "links": {
+        "emailFolder": "Mapes",
+        "groupEmailFolder": "Grupas e-pasta mape"
+    },
+    "labels": {
+        "Create EmailFilter": "Izveidot e-pasta filtru",
+        "Emails": "E-pasti"
+    },
+    "options": {
+        "action": {
+            "None": "Nav",
+            "Skip": "Ignorēt",
+            "Move to Folder": "Ielikt mapē",
+            "Move to Group Folder": "Ielieciet grupas mapē"
+        }
+    },
+    "tooltips": {
+        "name": "Dot filtriem aprakstošo nosaukumu.",
+        "subject": "Izmantojiet aizstājējzīmi *:\n\n * `teksts*` - sākas ar tekstu,\n * `*text*` - satur tekstu,\n * `*text` - beidzas ar tekstu.",
+        "bodyContains": "E-pasta pamatteksts satur jebkuru no norādītajiem vārdiem vai frāzēm",
+        "bodyContainsAll": "E-pasta ķermenī ir iekļauti visi norādītie vārdi vai frāzes.",
+        "from": "E-pasti tiek sūtīti no norādītās adreses. Ja nav nepieciešams, atstājiet neaizpildītu. Varat izmantot aizstājējzīmi *.",
+        "to": "E-pasti tiek sūtīti uz norādīto adresi. Ja nav nepieciešams, atstājiet neaizpildītu. Varat izmantot aizstājējzīmi *.",
+        "isGlobal": "Attiecina šo filtru uz visiem sistēmā ienākošajiem e-pastiem."
     }
-  },
-  "tooltips": {
-    "name": "Dot filtriem aprakstošo nosaukumu.",
-    "bodyContains": "E-pasta pamatteksts satur jebkuru no norādītajiem vārdiem vai frāzēm",
-    "isGlobal": "Attiecina šo filtru uz visiem sistēmā ienākošajiem e-pastiem.",
-    "bodyContainsAll": "E-pasta ķermenī ir iekļauti visi norādītie vārdi vai frāzes.",
-    "subject": "Izmantojiet aizstājējzīmi *:\n\n * `teksts*` - sākas ar tekstu,\n * `*text*` - satur tekstu,\n * `*text` - beidzas ar tekstu.",
-    "from": "E-pasti tiek sūtīti no norādītās adreses. Ja nav nepieciešams, atstājiet neaizpildītu. Varat izmantot aizstājējzīmi *.",
-    "to": "E-pasti tiek sūtīti uz norādīto adresi. Ja nav nepieciešams, atstājiet neaizpildītu. Varat izmantot aizstājējzīmi *."
-  },
-  "links": {
-    "emailFolder": "Mapes",
-    "groupEmailFolder": "Grupas e-pasta mape"
-  }
 }

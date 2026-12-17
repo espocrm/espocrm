@@ -1,9 +1,9 @@
 {
-  "fields": {
-    "layoutList": "Lay-outs"
-  },
-  "labels": {
-    "Create LayoutSet": "Creëer Lay-out set",
-    "Edit Layouts": "Bewerk lay-out"
-  }
+    "fields": {
+        "layoutList": "Lay-outs"
+    },
+    "labels": {
+        "Create LayoutSet": "Creëer Lay-out set",
+        "Edit Layouts": "Bewerk lay-out"
+    }
 }

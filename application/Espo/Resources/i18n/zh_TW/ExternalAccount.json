@@ -1,6 +1,6 @@
 {
-  "labels": {
-    "Connect": "連線",
-    "Connected": "己連線"
-  }
+    "labels": {
+        "Connect": "連線",
+        "Connected": "己連線"
+    }
 }

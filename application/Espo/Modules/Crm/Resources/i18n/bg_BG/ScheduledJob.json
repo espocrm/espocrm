@@ -1,8 +1,8 @@
 {
-  "options": {
-    "job": {
-      "ProcessMassEmail": "Изпращане на масови имейли",
-      "ControlKnowledgeBaseArticleStatus": "Управление на статуса на статиите от документацията"
+    "options": {
+        "job": {
+            "ProcessMassEmail": "Изпращане на масови имейли",
+            "ControlKnowledgeBaseArticleStatus": "Управление на статуса на статиите от документацията"
+        }
     }
-  }
 }

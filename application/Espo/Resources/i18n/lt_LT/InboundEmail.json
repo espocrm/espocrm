@@ -1,93 +1,93 @@
 {
-  "fields": {
-    "name": "Vardas",
-    "emailAddress": "El. pašto adresas",
-    "status": "Statusas",
-    "assignToUser": "Priskirti darbuotojui",
-    "host": "Hostas",
-    "username": "Vartotojo vardas",
-    "password": "Slaptažodis",
-    "port": "Prievadas",
-    "monitoredFolders": "Stebimi aplankai",
-    "trashFolder": "Šiukliadėžės aplankas",
-    "createCase": "Sukurti atvejį",
-    "reply": "Auto-atsakymas",
-    "replyEmailTemplate": "Atsakymo el. pašto šablonas",
-    "replyFromAddress": "Atsakyti nuo adreso",
-    "replyToAddress": "Atsakyti adresatui",
-    "replyFromName": "Atsakyti nuo vardo",
-    "targetUserPosition": "Adresato pozicija",
-    "fetchSince": "Atsisiųsti nuo",
-    "addAllTeamUsers": "Visiems komandos nariams",
-    "team": "Adresatų komanda",
-    "teams": "Komandos",
-    "sentFolder": "Išsiųstų laiškų aplankas",
-    "storeSentEmails": "Išsaugoti išsiųstus el. laiškus",
-    "useSmtp": "Naudoti SMTP",
-    "smtpHost": "SMTP priegloba",
-    "smtpPort": "SMTP prievadas",
-    "smtpAuth": "SMTP autentikavimas",
-    "smtpSecurity": "SMTP sauga",
-    "smtpUsername": "SMTP vartotojo vardas",
-    "smtpPassword": "SMTP slaptažodis",
-    "fromName": "Nuo vardo",
-    "smtpIsShared": "SMTP yra bendrai naudojamas",
-    "smtpIsForMassEmail": "SMTP yra masinio el. pašto adresas",
-    "useImap": "Paimkite el. Laiškus",
-    "keepFetchedEmailsUnread": "Laikykite gautus laiškus neperskaitytus",
-    "smtpAuthMechanism": "SMTP autentifikavimo mechanizmas",
-    "security": "Apsauga",
-    "groupEmailFolder": "Grupės el. pašto aplankas",
-    "connectedAt": "Prijungtas prie",
-    "excludeFromReply": "Neįtraukti į atsakymą",
-    "isSystem": "Ar sistema"
-  },
-  "tooltips": {
-    "reply": "Pranešti siuntėjams, kad jų el. Laiškai buvo gauti.\n\n  Tam tikram gavėjui per tam tikrą laikotarpį bus išsiųstas tik vienas el. laiškas, kad būtų išvengta kartojimų.",
-    "caseDistribution": "Kaip bus priskirtas aptarnavimas. Priskirtas tiesiogiai vartotojui arba tarp komandos narių.",
-    "assignToUser": "Vartotojo darbai bus priskirti.",
-    "team": "Komandos darbai bus priskirti.",
-    "teams": "Komandos el. laiškai bus priskirti.",
-    "addAllTeamUsers": "El. Laiškai bus rodomi visų žinomų komandų naudotojų gautuosiuose.",
-    "targetUserPosition": "Vartotojai su nurodyta pozicija bus platinami su atvejais.",
-    "monitoredFolders": "Keli aplankai turėtų būti atskirti kableliais.",
-    "storeSentEmails": "Išsiųsti el. laiškai bus saugomi IMAP serveryje.",
-    "useSmtp": "Galimybė siųsti el. laiškus.",
-    "groupEmailFolder": "Gautus el. laiškus sudėkite į grupinį aplanką.",
-    "excludeFromReply": "Atsakant į el. laiškus, siunčiamus šios paskyros el. pašto adresu, jos el. pašto adresas nebus įtrauktas į CC.\n\nAtkreipkite dėmesį, kad įjungus šį parametrą, šios paskyros el. pašto adresas bus matomas naudotojams, turintiems teisę siųsti el. laiškus.",
-    "isSystem": "yra sistemos el. pašto paskyra.",
-    "createCase": "Automatiškai sukurkite atvejį iš gaunamų el. laiškų.",
-    "replyToAddress": "Patikslinkite pašto dėžutės el. pašto adresą, kad  jam galima būtų priskirti gaunamus laiškus",
-    "smtpIsShared": "Jei pažymėsite, vartotojai galės siųsti el. laiškus naudodami šį SMTP. Prieinamumą kontroliuoja Rolės, per leidimą grupės el. Pašto paskyrai.",
-    "smtpIsForMassEmail": "Jei pažymėta, SMTP bus prieinamas masiniams el.laiškams."
-  },
-  "links": {
-    "filters": "Filtrai",
-    "emails": "El. laiška",
-    "assignToUser": "Priskirti vartotoją",
-    "groupEmailFolder": "Grupės el. pašto aplankas"
-  },
-  "options": {
-    "status": {
-      "Active": "Aktyvus",
-      "Inactive": "Neaktyvus"
+    "fields": {
+        "name": "Vardas",
+        "emailAddress": "El. pašto adresas",
+        "team": "Adresatų komanda",
+        "status": "Statusas",
+        "assignToUser": "Priskirti darbuotojui",
+        "host": "Hostas",
+        "username": "Vartotojo vardas",
+        "password": "Slaptažodis",
+        "port": "Prievadas",
+        "monitoredFolders": "Stebimi aplankai",
+        "trashFolder": "Šiukliadėžės aplankas",
+        "security": "Apsauga",
+        "createCase": "Sukurti atvejį",
+        "reply": "Auto-atsakymas",
+        "replyEmailTemplate": "Atsakymo el. pašto šablonas",
+        "replyFromAddress": "Atsakyti nuo adreso",
+        "replyToAddress": "Atsakyti adresatui",
+        "replyFromName": "Atsakyti nuo vardo",
+        "targetUserPosition": "Adresato pozicija",
+        "fetchSince": "Atsisiųsti nuo",
+        "addAllTeamUsers": "Visiems komandos nariams",
+        "teams": "Komandos",
+        "sentFolder": "Išsiųstų laiškų aplankas",
+        "storeSentEmails": "Išsaugoti išsiųstus el. laiškus",
+        "keepFetchedEmailsUnread": "Laikykite gautus laiškus neperskaitytus",
+        "connectedAt": "Prijungtas prie",
+        "excludeFromReply": "Neįtraukti į atsakymą",
+        "useImap": "Paimkite el. Laiškus",
+        "useSmtp": "Naudoti SMTP",
+        "smtpHost": "SMTP priegloba",
+        "smtpPort": "SMTP prievadas",
+        "smtpAuth": "SMTP autentikavimas",
+        "smtpSecurity": "SMTP sauga",
+        "smtpAuthMechanism": "SMTP autentifikavimo mechanizmas",
+        "smtpUsername": "SMTP vartotojo vardas",
+        "smtpPassword": "SMTP slaptažodis",
+        "fromName": "Nuo vardo",
+        "smtpIsShared": "SMTP yra bendrai naudojamas",
+        "smtpIsForMassEmail": "SMTP yra masinio el. pašto adresas",
+        "groupEmailFolder": "Grupės el. pašto aplankas",
+        "isSystem": "Ar sistema"
     },
-    "caseDistribution": {
-      "": "Joks",
-      "Direct-Assignment": "Tiesioginis priskyrimas",
-      "Least-Busy": "mažiausiai-užimta"
+    "tooltips": {
+        "isSystem": "yra sistemos el. pašto paskyra.",
+        "useSmtp": "Galimybė siųsti el. laiškus.",
+        "reply": "Pranešti siuntėjams, kad jų el. Laiškai buvo gauti.\n\n  Tam tikram gavėjui per tam tikrą laikotarpį bus išsiųstas tik vienas el. laiškas, kad būtų išvengta kartojimų.",
+        "createCase": "Automatiškai sukurkite atvejį iš gaunamų el. laiškų.",
+        "replyToAddress": "Patikslinkite pašto dėžutės el. pašto adresą, kad  jam galima būtų priskirti gaunamus laiškus",
+        "caseDistribution": "Kaip bus priskirtas aptarnavimas. Priskirtas tiesiogiai vartotojui arba tarp komandos narių.",
+        "assignToUser": "Vartotojo darbai bus priskirti.",
+        "team": "Komandos darbai bus priskirti.",
+        "teams": "Komandos el. laiškai bus priskirti.",
+        "targetUserPosition": "Vartotojai su nurodyta pozicija bus platinami su atvejais.",
+        "addAllTeamUsers": "El. Laiškai bus rodomi visų žinomų komandų naudotojų gautuosiuose.",
+        "monitoredFolders": "Keli aplankai turėtų būti atskirti kableliais.",
+        "smtpIsShared": "Jei pažymėsite, vartotojai galės siųsti el. laiškus naudodami šį SMTP. Prieinamumą kontroliuoja Rolės, per leidimą grupės el. Pašto paskyrai.",
+        "smtpIsForMassEmail": "Jei pažymėta, SMTP bus prieinamas masiniams el.laiškams.",
+        "storeSentEmails": "Išsiųsti el. laiškai bus saugomi IMAP serveryje.",
+        "groupEmailFolder": "Gautus el. laiškus sudėkite į grupinį aplanką.",
+        "excludeFromReply": "Atsakant į el. laiškus, siunčiamus šios paskyros el. pašto adresu, jos el. pašto adresas nebus įtrauktas į CC.\n\nAtkreipkite dėmesį, kad įjungus šį parametrą, šios paskyros el. pašto adresas bus matomas naudotojams, turintiems teisę siųsti el. laiškus."
     },
-    "smtpAuthMechanism": {
-      "login": "PRISIJUNGIMAS"
+    "links": {
+        "filters": "Filtrai",
+        "emails": "El. laiška",
+        "assignToUser": "Priskirti vartotoją",
+        "groupEmailFolder": "Grupės el. pašto aplankas"
+    },
+    "options": {
+        "status": {
+            "Active": "Aktyvus",
+            "Inactive": "Neaktyvus"
+        },
+        "caseDistribution": {
+            "": "Joks",
+            "Direct-Assignment": "Tiesioginis priskyrimas",
+            "Least-Busy": "mažiausiai-užimta"
+        },
+        "smtpAuthMechanism": {
+            "login": "PRISIJUNGIMAS"
+        }
+    },
+    "labels": {
+        "Create InboundEmail": "Sukurti el. Pašto paskyrą",
+        "Actions": "Veiksmai",
+        "Main": "Pagrindinis"
+    },
+    "messages": {
+        "couldNotConnectToImap": "Nepavyko prisijungti prie IMAP serverio",
+        "imapNotConnected": "Nepavyko prisijungti prie grupės [IMAP paskyra](#InboundEmail/view/{id})."
     }
-  },
-  "labels": {
-    "Create InboundEmail": "Sukurti el. Pašto paskyrą",
-    "Actions": "Veiksmai",
-    "Main": "Pagrindinis"
-  },
-  "messages": {
-    "couldNotConnectToImap": "Nepavyko prisijungti prie IMAP serverio",
-    "imapNotConnected": "Nepavyko prisijungti prie grupės [IMAP paskyra](#InboundEmail/view/{id})."
-  }
 }

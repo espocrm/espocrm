@@ -1,36 +1,36 @@
 {
-  "options": {
-    "operators": {
-      "equals": "Równa się",
-      "notEquals": "Nie równa się",
-      "greaterThan": "Większy niż",
-      "lessThan": "Mniejszy niż",
-      "greaterThanOrEquals": "Większy lub równy",
-      "lessThanOrEquals": "Mniejszy lub równy",
-      "in": "W",
-      "notIn": "Nie w",
-      "inPast": "W przeszłości",
-      "inFuture": "Przyszłościowe",
-      "isToday": "Dziś",
-      "isTrue": "Prawda",
-      "isFalse": "Fałsz",
-      "isEmpty": "Pusty",
-      "isNotEmpty": "Nie jest pusty",
-      "contains": "Zawiera",
-      "has": "Zawiera",
-      "notContains": "Nie zawiera",
-      "notHas": "Nie zawiera",
-      "startsWith": "Zaczyna się od",
-      "endsWith": "Kończy się na",
-      "matches": "Pasuje (wyrażenie regularne)"
+    "labels": {
+        "Field": "Pole"
+    },
+    "options": {
+        "operators": {
+            "equals": "Równa się",
+            "notEquals": "Nie równa się",
+            "greaterThan": "Większy niż",
+            "lessThan": "Mniejszy niż",
+            "greaterThanOrEquals": "Większy lub równy",
+            "lessThanOrEquals": "Mniejszy lub równy",
+            "in": "W",
+            "notIn": "Nie w",
+            "inPast": "W przeszłości",
+            "inFuture": "Przyszłościowe",
+            "isToday": "Dziś",
+            "isTrue": "Prawda",
+            "isFalse": "Fałsz",
+            "isEmpty": "Pusty",
+            "isNotEmpty": "Nie jest pusty",
+            "contains": "Zawiera",
+            "has": "Zawiera",
+            "notContains": "Nie zawiera",
+            "notHas": "Nie zawiera",
+            "startsWith": "Zaczyna się od",
+            "endsWith": "Kończy się na",
+            "matches": "Pasuje (wyrażenie regularne)"
+        }
+    },
+    "fields": {
+        "localField": "Pole lokalne",
+        "foreignField": "Pole obce",
+        "matchRequired": "Wymagane dopasowanie"
     }
-  },
-  "labels": {
-    "Field": "Pole"
-  },
-  "fields": {
-    "localField": "Pole lokalne",
-    "foreignField": "Pole obce",
-    "matchRequired": "Wymagane dopasowanie"
-  }
 }

@@ -1,34 +1,34 @@
 {
-  "fields": {
-    "post": "Publicar",
-    "attachments": "Anexos",
-    "targetType": "Alvo",
-    "teams": "Equipas",
-    "users": "Utilizadores",
-    "portals": "Portais",
-    "type": "Tipo",
-    "isGlobal": "Global",
-    "isInternal": "Interno (para utilizadores internos)",
-    "related": "Relacionado",
-    "createdByGender": "Criado por género",
-    "data": "Dados",
-    "number": "Número"
-  },
-  "filters": {
-    "all": "Todos",
-    "posts": "Publicações",
-    "updates": "Atualizações"
-  },
-  "messages": {
-    "writeMessage": "Escreve a sua mensagem aqui"
-  },
-  "options": {
-    "type": {
-      "Post": "Publicar"
+    "fields": {
+        "post": "Publicar",
+        "attachments": "Anexos",
+        "targetType": "Alvo",
+        "teams": "Equipas",
+        "users": "Utilizadores",
+        "portals": "Portais",
+        "type": "Tipo",
+        "isGlobal": "Global",
+        "isInternal": "Interno (para utilizadores internos)",
+        "related": "Relacionado",
+        "createdByGender": "Criado por género",
+        "data": "Dados",
+        "number": "Número"
+    },
+    "filters": {
+        "all": "Todos",
+        "posts": "Publicações",
+        "updates": "Atualizações"
+    },
+    "options": {
+        "type": {
+            "Post": "Publicar"
+        }
+    },
+    "messages": {
+        "writeMessage": "Escreve a sua mensagem aqui"
+    },
+    "links": {
+        "superParent": "Super parent",
+        "related": "Relacionado"
     }
-  },
-  "links": {
-    "superParent": "Super parent",
-    "related": "Relacionado"
-  }
 }

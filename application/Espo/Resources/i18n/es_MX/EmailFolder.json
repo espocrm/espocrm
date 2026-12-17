@@ -1,10 +1,10 @@
 {
-  "fields": {
-    "skipNotifications": "Saltar Notificaciones"
-  },
-  "labels": {
-    "Create EmailFolder": "Crear Carpeta",
-    "Manage Folders": "Carpetas",
-    "Emails": "Correos"
-  }
+    "fields": {
+        "skipNotifications": "Saltar Notificaciones"
+    },
+    "labels": {
+        "Create EmailFolder": "Crear Carpeta",
+        "Manage Folders": "Carpetas",
+        "Emails": "Correos"
+    }
 }

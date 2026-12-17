@@ -1,50 +1,50 @@
 {
-  "fields": {
-    "name": "Nom",
-    "accountRole": "Titre",
-    "account": "Compte",
-    "accounts": "Comptes",
-    "phoneNumber": "Téléphone",
-    "accountType": "Type de compte",
-    "doNotCall": "Ne pas appeler",
-    "address": "Adresse",
-    "opportunityRole": "Rôle d'opportunité",
-    "campaign": "Campagne",
-    "targetLists": "Listes de diffusion",
-    "targetList": "Liste de diffusion",
-    "portalUser": "Utilisateur Portail",
-    "acceptanceStatus": "Statut d'acceptation",
-    "acceptanceStatusMeetings": "Statut d'acceptation (Rendez-vous)",
-    "acceptanceStatusCalls": "Statut d'acceptation (Appels)",
-    "title": "Titre du Compte",
-    "hasPortalUser": "Dispose d'un utilisateur de Portail",
-    "originalEmail": "Email original"
-  },
-  "links": {
-    "opportunities": "Opportunités",
-    "cases": "Tickets",
-    "targetLists": "Listes de diffusion",
-    "campaignLogRecords": "Rapporter une campagne",
-    "campaign": "Campagne",
-    "account": "Compte (principal)",
-    "accounts": "Comptes",
-    "casesPrimary": "Tickets (principal)",
-    "portalUser": "Utilisateur Portail",
-    "tasksPrimary": "Tâches (développées)",
-    "opportunitiesPrimary": "Opportunités (Parentes)"
-  },
-  "labels": {
-    "Create Contact": "Créer un Contact"
-  },
-  "options": {
-    "opportunityRole": {
-      "Decision Maker": "Décisionnaire",
-      "Evaluator": "Évaluateur",
-      "Influencer": "Influenceur"
+    "fields": {
+        "name": "Nom",
+        "title": "Titre du Compte",
+        "account": "Compte",
+        "accounts": "Comptes",
+        "phoneNumber": "Téléphone",
+        "accountType": "Type de compte",
+        "doNotCall": "Ne pas appeler",
+        "address": "Adresse",
+        "opportunityRole": "Rôle d'opportunité",
+        "accountRole": "Titre",
+        "campaign": "Campagne",
+        "targetLists": "Listes de diffusion",
+        "targetList": "Liste de diffusion",
+        "portalUser": "Utilisateur Portail",
+        "hasPortalUser": "Dispose d'un utilisateur de Portail",
+        "acceptanceStatus": "Statut d'acceptation",
+        "acceptanceStatusMeetings": "Statut d'acceptation (Rendez-vous)",
+        "acceptanceStatusCalls": "Statut d'acceptation (Appels)",
+        "originalEmail": "Email original"
+    },
+    "links": {
+        "opportunities": "Opportunités",
+        "cases": "Tickets",
+        "targetLists": "Listes de diffusion",
+        "campaignLogRecords": "Rapporter une campagne",
+        "campaign": "Campagne",
+        "account": "Compte (principal)",
+        "accounts": "Comptes",
+        "casesPrimary": "Tickets (principal)",
+        "tasksPrimary": "Tâches (développées)",
+        "opportunitiesPrimary": "Opportunités (Parentes)",
+        "portalUser": "Utilisateur Portail"
+    },
+    "labels": {
+        "Create Contact": "Créer un Contact"
+    },
+    "options": {
+        "opportunityRole": {
+            "Decision Maker": "Décisionnaire",
+            "Evaluator": "Évaluateur",
+            "Influencer": "Influenceur"
+        }
+    },
+    "presetFilters": {
+        "portalUsers": "Utilisateurs Portail",
+        "notPortalUsers": "N'est pas un utilisateur Portail"
     }
-  },
-  "presetFilters": {
-    "portalUsers": "Utilisateurs Portail",
-    "notPortalUsers": "N'est pas un utilisateur Portail"
-  }
 }

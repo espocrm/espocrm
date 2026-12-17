@@ -1,23 +1,23 @@
 {
-  "modes": {
-    "month": "Месяц",
-    "week": "Неделя",
-    "agendaWeek": "Неделя",
-    "day": "День",
-    "agendaDay": "День",
-    "timeline": "Расписание"
-  },
-  "labels": {
-    "Today": "Сегодня",
-    "Create": "Создать",
-    "Shared": "Общий",
-    "Add User": "Добавить пользователя",
-    "current": "текущий",
-    "time": "время",
-    "User List": "Список пользователей",
-    "View Calendar": "Просмотреть календарь",
-    "Create Shared View": "Создать общий просмотр",
-    "Edit Shared View": "Редактирование общего вида",
-    "Shared Mode Options": "Параметры общего режима"
-  }
+    "modes": {
+        "month": "Месяц",
+        "week": "Неделя",
+        "agendaWeek": "Неделя",
+        "day": "День",
+        "agendaDay": "День",
+        "timeline": "Расписание"
+    },
+    "labels": {
+        "Today": "Сегодня",
+        "Create": "Создать",
+        "Shared": "Общий",
+        "Add User": "Добавить пользователя",
+        "current": "текущий",
+        "time": "время",
+        "User List": "Список пользователей",
+        "View Calendar": "Просмотреть календарь",
+        "Create Shared View": "Создать общий просмотр",
+        "Edit Shared View": "Редактирование общего вида",
+        "Shared Mode Options": "Параметры общего режима"
+    }
 }

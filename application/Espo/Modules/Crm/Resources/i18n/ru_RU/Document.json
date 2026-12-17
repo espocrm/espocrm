@@ -1,43 +1,42 @@
 {
-  "labels": {
-    "Create Document": "Создать документ",
-    "Details": "Описание"
-  },
-  "fields": {
-    "name": "Название",
-    "status": "Статус",
-    "file": "Файл",
-    "type": "Тип",
-    "publishDate": "Опубликован",
-    "expirationDate": "Актуален до",
-    "description": "Описание",
-    "accounts": "Контрагенты",
-    "folder": "Папка"
-  },
-  "links": {
-    "accounts": "Контрагенты",
-    "opportunities": "Сделки",
-    "folder": "Папка",
-    "leads": "Лиды",
-    "contacts": "Контакты"
-  },
-  "options": {
-    "status": {
-      "Active": "Действующий",
-      "Draft": "Черновик",
-      "Expired": "Просрочен",
-      "Canceled": "Отменен"
+    "labels": {
+        "Create Document": "Создать документ",
+        "Details": "Описание"
     },
-    "type": {
-      "": "Нет",
-      "Contract": "Контракт",
-      "NDA": "NDA соглашение о неразглашении",
-      "EULA": "EULA лицензионное соглашение с конечным пользователем",
-      "License Agreement": "Лицензионное соглашение"
+    "fields": {
+        "name": "Название",
+        "status": "Статус",
+        "file": "Файл",
+        "type": "Тип",
+        "publishDate": "Опубликован",
+        "expirationDate": "Актуален до",
+        "description": "Описание",
+        "accounts": "Контрагенты",
+        "folder": "Папка"
+    },
+    "links": {
+        "accounts": "Контрагенты",
+        "opportunities": "Сделки",
+        "folder": "Папка",
+        "leads": "Лиды",
+        "contacts": "Контакты"
+    },
+    "options": {
+        "status": {
+            "Active": "Действующий",
+            "Draft": "Черновик",
+            "Expired": "Просрочен",
+            "Canceled": "Отменен"
+        },
+        "type": {
+            "Contract": "Контракт",
+            "NDA": "NDA соглашение о неразглашении",
+            "EULA": "EULA лицензионное соглашение с конечным пользователем",
+            "License Agreement": "Лицензионное соглашение"
+        }
+    },
+    "presetFilters": {
+        "active": "Действующий",
+        "draft": "Черновик"
     }
-  },
-  "presetFilters": {
-    "active": "Действующий",
-    "draft": "Черновик"
-  }
 }

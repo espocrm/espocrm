@@ -1,28 +1,28 @@
 {
-  "fields": {
-    "fieldList": "Lauku saraksts",
-    "exportAllFields": "Eksportēt visus laukus",
-    "format": "Formāts",
-    "status": "Statuss",
-    "xlsxRecordLinks": "Ierakstu saites",
-    "xlsxTitle": "Nosaukums"
-  },
-  "options": {
-    "status": {
-      "Pending": "Gaida",
-      "Success": "Panākumi",
-      "Failed": "Neveiksmīgs"
+    "fields": {
+        "exportAllFields": "Eksportēt visus laukus",
+        "fieldList": "Lauku saraksts",
+        "format": "Formāts",
+        "status": "Statuss",
+        "xlsxRecordLinks": "Ierakstu saites",
+        "xlsxTitle": "Nosaukums"
     },
-    "format": {
-      "xlsx": "XLSX · Izklājlapa"
+    "options": {
+        "format": {
+            "xlsx": "XLSX · Izklājlapa"
+        },
+        "status": {
+            "Pending": "Gaida",
+            "Success": "Panākumi",
+            "Failed": "Neveiksmīgs"
+        }
+    },
+    "tooltips": {
+        "xlsxLite": "Patērē daudz mazāk atmiņas. Ieteicams, ja tiek eksportēts liels ierakstu skaits.",
+        "xlsxTitle": "Ierakstiet virsrakstā virsrakstu un pašreizējo datumu."
+    },
+    "messages": {
+        "exportProcessed": "Eksports ir apstrādāts. Lejupielādēt [failu]({url}).",
+        "infoText": "Eksports tiek apstrādāts dīkstāves režīmā cron. Tas var aizņemt kādu laiku. Šī modālā dialoglodziņa aizvēršana neietekmēs izpildes procesu."
     }
-  },
-  "messages": {
-    "exportProcessed": "Eksports ir apstrādāts. Lejupielādēt [failu]({url}).",
-    "infoText": "Eksports tiek apstrādāts dīkstāves režīmā cron. Tas var aizņemt kādu laiku. Šī modālā dialoglodziņa aizvēršana neietekmēs izpildes procesu."
-  },
-  "tooltips": {
-    "xlsxLite": "Patērē daudz mazāk atmiņas. Ieteicams, ja tiek eksportēts liels ierakstu skaits.",
-    "xlsxTitle": "Ierakstiet virsrakstā virsrakstu un pašreizējo datumu."
-  }
 }

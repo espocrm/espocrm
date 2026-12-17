@@ -1,8 +1,8 @@
 {
-  "links": {
-    "emails": "ای میلز"
-  },
-  "labels": {
-    "Create GroupEmailFolder": "فولڈر بنائیں"
-  }
+    "links": {
+        "emails": "ای میلز"
+    },
+    "labels": {
+        "Create GroupEmailFolder": "فولڈر بنائیں"
+    }
 }

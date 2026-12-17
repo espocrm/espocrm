@@ -1,57 +1,57 @@
 {
-  "fields": {
-    "name": "Nome",
-    "number": "Número",
-    "account": "Conta",
-    "contact": "Contato",
-    "contacts": "Contatos",
-    "priority": "Prioridade",
-    "type": "Tipo",
-    "description": "Descrição",
-    "attachments": "Anexos",
-    "inboundEmail": "Conta de email do grupo",
-    "originalEmail": "Email Original"
-  },
-  "links": {
-    "account": "Conta",
-    "contact": "Contato (Primário)",
-    "Contacts": "Contatos",
-    "meetings": "Reuniões",
-    "calls": "Ligações",
-    "tasks": "Tarefas",
-    "articles": "Artigos da Base de Conhecimento",
-    "attachments": "Anexos",
-    "inboundEmail": "Conta de email do grupo"
-  },
-  "options": {
-    "status": {
-      "New": "Novo",
-      "Assigned": "Designado",
-      "Pending": "Pendente",
-      "Closed": "Fechado",
-      "Rejected": "Rejeitado",
-      "Duplicate": "Duplicado"
+    "fields": {
+        "name": "Nome",
+        "number": "Número",
+        "account": "Conta",
+        "contact": "Contato",
+        "contacts": "Contatos",
+        "priority": "Prioridade",
+        "type": "Tipo",
+        "description": "Descrição",
+        "inboundEmail": "Conta de email do grupo",
+        "attachments": "Anexos",
+        "originalEmail": "Email Original"
     },
-    "priority": {
-      "Low": "Baixa",
-      "High": "Alta",
-      "Urgent": "Urgente"
+    "links": {
+        "inboundEmail": "Conta de email do grupo",
+        "account": "Conta",
+        "contact": "Contato (Primário)",
+        "Contacts": "Contatos",
+        "meetings": "Reuniões",
+        "calls": "Ligações",
+        "tasks": "Tarefas",
+        "articles": "Artigos da Base de Conhecimento",
+        "attachments": "Anexos"
     },
-    "type": {
-      "Question": "Questão",
-      "Incident": "Incidente",
-      "Problem": "Problema"
+    "options": {
+        "status": {
+            "New": "Novo",
+            "Assigned": "Designado",
+            "Pending": "Pendente",
+            "Closed": "Fechado",
+            "Rejected": "Rejeitado",
+            "Duplicate": "Duplicado"
+        },
+        "priority": {
+            "Low": "Baixa",
+            "High": "Alta",
+            "Urgent": "Urgente"
+        },
+        "type": {
+            "Question": "Questão",
+            "Incident": "Incidente",
+            "Problem": "Problema"
+        }
+    },
+    "labels": {
+        "Create Case": "Criar Atendimento",
+        "Close": "Fechar",
+        "Reject": "Rejeitar",
+        "Closed": "Fechado",
+        "Rejected": "Rejeitado"
+    },
+    "presetFilters": {
+        "open": "Aberto",
+        "closed": "Fechado"
     }
-  },
-  "labels": {
-    "Create Case": "Criar Atendimento",
-    "Close": "Fechar",
-    "Reject": "Rejeitar",
-    "Closed": "Fechado",
-    "Rejected": "Rejeitado"
-  },
-  "presetFilters": {
-    "open": "Aberto",
-    "closed": "Fechado"
-  }
 }

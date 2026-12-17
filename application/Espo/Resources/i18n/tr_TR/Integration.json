@@ -1,16 +1,16 @@
 {
-  "fields": {
-    "enabled": "Etkinleştirildi",
-    "clientId": "Alıcı ID",
-    "clientSecret": "Müşteri Özel Anahtarı",
-    "redirectUri": "Yönlendirme URI",
-    "apiKey": "API Anahtarı"
-  },
-  "messages": {
-    "selectIntegration": "Menüden bir entegrasyon seçin.",
-    "noIntegrations": "Geçerli entegrasyon yok"
-  },
-  "titles": {
-    "GoogleMaps": "Google Haritalar"
-  }
+    "fields": {
+        "enabled": "Etkinleştirildi",
+        "clientId": "Alıcı ID",
+        "clientSecret": "Müşteri Özel Anahtarı",
+        "redirectUri": "Yönlendirme URI",
+        "apiKey": "API Anahtarı"
+    },
+    "titles": {
+        "GoogleMaps": "Google Haritalar"
+    },
+    "messages": {
+        "selectIntegration": "Menüden bir entegrasyon seçin.",
+        "noIntegrations": "Geçerli entegrasyon yok"
+    }
 }

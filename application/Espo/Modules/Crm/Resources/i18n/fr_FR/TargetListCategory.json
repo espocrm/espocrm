@@ -1,8 +1,8 @@
 {
-  "labels": {
-    "Create TargetListCategory": "Créer une catégorie"
-  },
-  "links": {
-    "targetLists": "Listes diffusion"
-  }
+    "labels": {
+        "Create TargetListCategory": "Créer une catégorie"
+    },
+    "links": {
+        "targetLists": "Listes diffusion"
+    }
 }

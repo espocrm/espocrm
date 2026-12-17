@@ -1,56 +1,56 @@
 {
-  "fields": {
-    "name": "Ime",
-    "number": "Broj",
-    "account": "Pravno lice",
-    "contact": "Kontakt",
-    "contacts": "Kontakti",
-    "priority": "Prioritet",
-    "type": "Tip",
-    "description": "Opis",
-    "lead": "Izvor",
-    "attachments": "Prilozi"
-  },
-  "links": {
-    "account": "Pravno lice",
-    "contact": "Kontakt (osnovni)",
-    "Contacts": "Kontakti",
-    "meetings": "Ročišta",
-    "calls": "Pozivi",
-    "tasks": "Zadaci",
-    "emails": "E-poruke",
-    "articles": "Baza znanja",
-    "lead": "Izvor",
-    "attachments": "Prilozi"
-  },
-  "options": {
-    "status": {
-      "New": "Novi",
-      "Assigned": "Dodeljen",
-      "Pending": "Nerešen",
-      "Closed": "Zatvoren",
-      "Rejected": "Odbijen",
-      "Duplicate": "Duplikat"
+    "fields": {
+        "name": "Ime",
+        "number": "Broj",
+        "account": "Pravno lice",
+        "contact": "Kontakt",
+        "contacts": "Kontakti",
+        "priority": "Prioritet",
+        "type": "Tip",
+        "description": "Opis",
+        "lead": "Izvor",
+        "attachments": "Prilozi"
     },
-    "priority": {
-      "Low": "Nizak",
-      "Normal": "Normalan",
-      "High": "Visok",
-      "Urgent": "Hitan"
+    "links": {
+        "account": "Pravno lice",
+        "contact": "Kontakt (osnovni)",
+        "Contacts": "Kontakti",
+        "meetings": "Ročišta",
+        "calls": "Pozivi",
+        "tasks": "Zadaci",
+        "emails": "E-poruke",
+        "articles": "Baza znanja",
+        "lead": "Izvor",
+        "attachments": "Prilozi"
     },
-    "type": {
-      "Question": "Pitanje"
+    "options": {
+        "status": {
+            "New": "Novi",
+            "Assigned": "Dodeljen",
+            "Pending": "Nerešen",
+            "Closed": "Zatvoren",
+            "Rejected": "Odbijen",
+            "Duplicate": "Duplikat"
+        },
+        "priority": {
+            "Low": "Nizak",
+            "Normal": "Normalan",
+            "High": "Visok",
+            "Urgent": "Hitan"
+        },
+        "type": {
+            "Question": "Pitanje"
+        }
+    },
+    "labels": {
+        "Create Case": "Napravi predmet",
+        "Close": "Zatvori",
+        "Reject": "Odbijen",
+        "Closed": "Zatvoren",
+        "Rejected": "Odbijen"
+    },
+    "presetFilters": {
+        "open": "Otvoren",
+        "closed": "Zatvoren"
     }
-  },
-  "labels": {
-    "Create Case": "Napravi predmet",
-    "Close": "Zatvori",
-    "Reject": "Odbijen",
-    "Closed": "Zatvoren",
-    "Rejected": "Odbijen"
-  },
-  "presetFilters": {
-    "open": "Otvoren",
-    "closed": "Zatvoren"
-  }
 }

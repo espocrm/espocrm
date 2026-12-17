@@ -1,59 +1,59 @@
 {
-  "fields": {
-    "name": "Név",
-    "number": "Szám",
-    "status": "Állapot",
-    "account": "számla",
-    "contact": "Kapcsolatba lépni",
-    "contacts": "Kapcsolatok",
-    "priority": "Kiemelten fontos",
-    "type": "típus",
-    "description": "Leírás",
-    "attachments": "Mellékletek",
-    "inboundEmail": "Csoportos e-mail fiók"
-  },
-  "links": {
-    "account": "számla",
-    "contact": "Kapcsolat (elsődleges)",
-    "Contacts": "Kapcsolatok",
-    "meetings": "találkozók",
-    "calls": "felhívja",
-    "tasks": "Feladatok",
-    "emails": "e-mailek",
-    "articles": "Tudásbázis-cikkek",
-    "attachments": "Mellékletek",
-    "inboundEmail": "Csoportos e-mail fiók"
-  },
-  "options": {
-    "status": {
-      "New": "Új",
-      "Assigned": "Kijelölt",
-      "Pending": "Függőben levő",
-      "Closed": "Zárva",
-      "Rejected": "Elutasítva",
-      "Duplicate": "Másolat"
+    "fields": {
+        "name": "Név",
+        "number": "Szám",
+        "status": "Állapot",
+        "account": "számla",
+        "contact": "Kapcsolatba lépni",
+        "contacts": "Kapcsolatok",
+        "priority": "Kiemelten fontos",
+        "type": "típus",
+        "description": "Leírás",
+        "inboundEmail": "Csoportos e-mail fiók",
+        "attachments": "Mellékletek"
     },
-    "priority": {
-      "Low": "Alacsony",
-      "Normal": "Normál",
-      "High": "Magas",
-      "Urgent": "Sürgős"
+    "links": {
+        "inboundEmail": "Csoportos e-mail fiók",
+        "account": "számla",
+        "contact": "Kapcsolat (elsődleges)",
+        "Contacts": "Kapcsolatok",
+        "meetings": "találkozók",
+        "calls": "felhívja",
+        "tasks": "Feladatok",
+        "emails": "e-mailek",
+        "articles": "Tudásbázis-cikkek",
+        "attachments": "Mellékletek"
     },
-    "type": {
-      "Question": "Kérdés",
-      "Incident": "Incidens",
-      "Problem": "Probléma"
+    "options": {
+        "status": {
+            "New": "Új",
+            "Assigned": "Kijelölt",
+            "Pending": "Függőben levő",
+            "Closed": "Zárva",
+            "Rejected": "Elutasítva",
+            "Duplicate": "Másolat"
+        },
+        "priority": {
+            "Low": "Alacsony",
+            "Normal": "Normál",
+            "High": "Magas",
+            "Urgent": "Sürgős"
+        },
+        "type": {
+            "Question": "Kérdés",
+            "Incident": "Incidens",
+            "Problem": "Probléma"
+        }
+    },
+    "labels": {
+        "Create Case": "Létrehozás",
+        "Close": "Bezárás",
+        "Reject": "Elutasít",
+        "Closed": "Zárva",
+        "Rejected": "Elutasítva"
+    },
+    "presetFilters": {
+        "open": "Nyisd ki",
+        "closed": "Zárva"
     }
-  },
-  "labels": {
-    "Create Case": "Létrehozás",
-    "Close": "Bezárás",
-    "Reject": "Elutasít",
-    "Closed": "Zárva",
-    "Rejected": "Elutasítva"
-  },
-  "presetFilters": {
-    "open": "Nyisd ki",
-    "closed": "Zárva"
-  }
 }

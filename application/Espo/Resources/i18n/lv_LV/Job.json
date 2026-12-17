@@ -1,29 +1,29 @@
 {
-  "fields": {
-    "status": "statuss",
-    "executeTime": "Izpildīt",
-    "attempts": "Palikušie mēģinājumi",
-    "failedAttempts": "Neizdevušies mēģinājumi",
-    "scheduledJob": "Ieplānotais darbs",
-    "data": "Dati",
-    "scheduledJobJob": "Ieplānotā darba nosaukums",
-    "executedAt": "Izpildīts",
-    "startedAt": "Sākās",
-    "targetType": "Mērķa tips",
-    "targetId": "Mērķa ID",
-    "number": "Numurs",
-    "queue": "Rinda",
-    "job": "Darbs",
-    "group": "Grupa",
-    "className": "Klases nosaukums",
-    "targetGroup": "Mērķa grupa"
-  },
-  "options": {
-    "status": {
-      "Pending": "Tiek gaidīts",
-      "Success": "Veiksmīgi izpildīts",
-      "Running": "Tiek izpildīts",
-      "Failed": "Neizdevās"
+    "fields": {
+        "status": "statuss",
+        "executeTime": "Izpildīt",
+        "executedAt": "Izpildīts",
+        "startedAt": "Sākās",
+        "attempts": "Palikušie mēģinājumi",
+        "failedAttempts": "Neizdevušies mēģinājumi",
+        "scheduledJob": "Ieplānotais darbs",
+        "scheduledJobJob": "Ieplānotā darba nosaukums",
+        "data": "Dati",
+        "targetType": "Mērķa tips",
+        "targetId": "Mērķa ID",
+        "number": "Numurs",
+        "queue": "Rinda",
+        "group": "Grupa",
+        "className": "Klases nosaukums",
+        "targetGroup": "Mērķa grupa",
+        "job": "Darbs"
+    },
+    "options": {
+        "status": {
+            "Pending": "Tiek gaidīts",
+            "Success": "Veiksmīgi izpildīts",
+            "Running": "Tiek izpildīts",
+            "Failed": "Neizdevās"
+        }
     }
-  }
 }

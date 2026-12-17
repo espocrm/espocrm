@@ -1,8 +1,8 @@
 {
-  "labels": {
-    "Connect": "Ansluter",
-    "Connected": "Ansluten",
-    "Disconnect": "Koppla ned",
-    "Disconnected": "Nedkopplad"
-  }
+    "labels": {
+        "Connect": "Ansluter",
+        "Disconnect": "Koppla ned",
+        "Disconnected": "Nedkopplad",
+        "Connected": "Ansluten"
+    }
 }

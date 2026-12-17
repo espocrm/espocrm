@@ -1,51 +1,51 @@
 {
-  "fields": {
-    "name": "Nom",
-    "status": "Statut",
-    "dateStart": "Date de début",
-    "dateEnd": "Date d'échéance",
-    "dateStartDate": "Date de début (toute la journée)",
-    "dateEndDate": "Date de fin (toute la journée)",
-    "priority": "Priorité",
-    "isOverdue": "En retard",
-    "account": "Compte",
-    "dateCompleted": "Date de Clôture",
-    "attachments": "Pièces jointes",
-    "reminders": "Rappels",
-    "originalEmail": "E-mail Original"
-  },
-  "links": {
-    "attachments": "Pièces jointes",
-    "account": "Compte",
-    "email": "eMail"
-  },
-  "options": {
-    "status": {
-      "Not Started": "N'a pas démarré",
-      "Started": "Démarré",
-      "Completed": "Terminé",
-      "Canceled": "Annulé",
-      "Deferred": "Reporté"
+    "fields": {
+        "name": "Nom",
+        "status": "Statut",
+        "dateStart": "Date de début",
+        "dateEnd": "Date d'échéance",
+        "dateStartDate": "Date de début (toute la journée)",
+        "dateEndDate": "Date de fin (toute la journée)",
+        "priority": "Priorité",
+        "isOverdue": "En retard",
+        "account": "Compte",
+        "dateCompleted": "Date de Clôture",
+        "attachments": "Pièces jointes",
+        "reminders": "Rappels",
+        "originalEmail": "E-mail Original"
     },
-    "priority": {
-      "Low": "Basse",
-      "Normal": "Normale",
-      "High": "Haute",
-      "Urgent": "Urgente"
+    "links": {
+        "attachments": "Pièces jointes",
+        "account": "Compte",
+        "email": "eMail"
+    },
+    "options": {
+        "status": {
+            "Not Started": "N'a pas démarré",
+            "Started": "Démarré",
+            "Completed": "Terminé",
+            "Canceled": "Annulé",
+            "Deferred": "Reporté"
+        },
+        "priority": {
+            "Low": "Basse",
+            "Normal": "Normale",
+            "High": "Haute",
+            "Urgent": "Urgente"
+        }
+    },
+    "labels": {
+        "Create Task": "Créer une tâche",
+        "Complete": "Clôturer",
+        "overdue": "dépassé"
+    },
+    "presetFilters": {
+        "actual": "Ouvert",
+        "completed": "Terminés",
+        "todays": "Aujourd'hui",
+        "overdue": "En retard"
+    },
+    "nameOptions": {
+        "replyToEmail": "Répondre à l'e-mail"
     }
-  },
-  "labels": {
-    "Create Task": "Créer une tâche",
-    "Complete": "Clôturer",
-    "overdue": "dépassé"
-  },
-  "presetFilters": {
-    "completed": "Terminés",
-    "todays": "Aujourd'hui",
-    "overdue": "En retard",
-    "actual": "Ouvert"
-  },
-  "nameOptions": {
-    "replyToEmail": "Répondre à l'e-mail"
-  }
 }

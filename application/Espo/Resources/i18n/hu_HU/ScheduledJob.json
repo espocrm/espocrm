@@ -1,34 +1,34 @@
 {
-  "fields": {
-    "name": "Név",
-    "status": "Állapot",
-    "job": "Munka",
-    "scheduling": "ütemezése"
-  },
-  "links": {
-    "log": "Bejelentkezés"
-  },
-  "labels": {
-    "Create ScheduledJob": "Ütemezett feladat létrehozása"
-  },
-  "options": {
-    "job": {
-      "Cleanup": "Nagytakarítás",
-      "CheckInboundEmails": "Ellenőrizze a csoportos e-mail fiókokat",
-      "CheckEmailAccounts": "Ellenőrizze a személyes e-mail fiókokat",
-      "SendEmailReminders": "Küldjön e-mailes emlékeztetőket",
-      "SendEmailNotifications": "Küldjön e-mail értesítéseket",
-      "CheckNewVersion": "Ellenőrizze az új verziót"
+    "fields": {
+        "name": "Név",
+        "status": "Állapot",
+        "job": "Munka",
+        "scheduling": "ütemezése"
     },
-    "cronSetup": {
-      "linux": "Megjegyzés: Adja hozzá ezt a sort a crontab fájlhoz az Espo Scheduled Jobs futtatásához:",
-      "mac": "Megjegyzés: Adja hozzá ezt a sort a crontab fájlhoz az Espo Scheduled Jobs futtatásához:",
-      "windows": "Megjegyzés: Hozzon létre egy kötegelt fájlt a következő parancsokkal, hogy futtassa az Espo Scheduled Jobs programot az ütemezett feladatokkal:",
-      "default": "Megjegyzés: Adja hozzá ezt a parancsot a Cron feladathoz (Ütemezett feladat):"
+    "links": {
+        "log": "Bejelentkezés"
     },
-    "status": {
-      "Active": "Aktív",
-      "Inactive": "tétlen"
+    "labels": {
+        "Create ScheduledJob": "Ütemezett feladat létrehozása"
+    },
+    "options": {
+        "job": {
+            "Cleanup": "Nagytakarítás",
+            "CheckInboundEmails": "Ellenőrizze a csoportos e-mail fiókokat",
+            "CheckEmailAccounts": "Ellenőrizze a személyes e-mail fiókokat",
+            "SendEmailReminders": "Küldjön e-mailes emlékeztetőket",
+            "SendEmailNotifications": "Küldjön e-mail értesítéseket",
+            "CheckNewVersion": "Ellenőrizze az új verziót"
+        },
+        "cronSetup": {
+            "linux": "Megjegyzés: Adja hozzá ezt a sort a crontab fájlhoz az Espo Scheduled Jobs futtatásához:",
+            "mac": "Megjegyzés: Adja hozzá ezt a sort a crontab fájlhoz az Espo Scheduled Jobs futtatásához:",
+            "windows": "Megjegyzés: Hozzon létre egy kötegelt fájlt a következő parancsokkal, hogy futtassa az Espo Scheduled Jobs programot az ütemezett feladatokkal:",
+            "default": "Megjegyzés: Adja hozzá ezt a parancsot a Cron feladathoz (Ütemezett feladat):"
+        },
+        "status": {
+            "Active": "Aktív",
+            "Inactive": "tétlen"
+        }
     }
-  }
 }

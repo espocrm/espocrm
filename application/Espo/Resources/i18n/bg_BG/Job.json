@@ -1,28 +1,28 @@
 {
-  "fields": {
-    "status": "Статус",
-    "executeTime": "Изпълнение в",
-    "attempts": "Налични опити",
-    "failedAttempts": "Неуспешни опити",
-    "scheduledJob": "Планирана задача",
-    "data": "Данни",
-    "scheduledJobJob": "Име на планирана задача",
-    "executedAt": "Изпълнена на",
-    "startedAt": "Започната на",
-    "targetType": "Целеви тип",
-    "number": "Номер",
-    "queue": "Опашка",
-    "job": "Задача",
-    "group": "Група",
-    "className": "Име на клас",
-    "targetGroup": "Целева група"
-  },
-  "options": {
-    "status": {
-      "Pending": "Предстоящо",
-      "Success": "Успешно",
-      "Running": "В действие",
-      "Failed": "Провалено"
+    "fields": {
+        "status": "Статус",
+        "executeTime": "Изпълнение в",
+        "executedAt": "Изпълнена на",
+        "startedAt": "Започната на",
+        "attempts": "Налични опити",
+        "failedAttempts": "Неуспешни опити",
+        "scheduledJob": "Планирана задача",
+        "scheduledJobJob": "Име на планирана задача",
+        "data": "Данни",
+        "targetType": "Целеви тип",
+        "number": "Номер",
+        "queue": "Опашка",
+        "group": "Група",
+        "className": "Име на клас",
+        "targetGroup": "Целева група",
+        "job": "Задача"
+    },
+    "options": {
+        "status": {
+            "Pending": "Предстоящо",
+            "Success": "Успешно",
+            "Running": "В действие",
+            "Failed": "Провалено"
+        }
     }
-  }
 }

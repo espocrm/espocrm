@@ -1,53 +1,53 @@
 {
-  "fields": {
-    "name": "Nome",
-    "account": "Conta",
-    "stage": "Estágio",
-    "amount": "Valor",
-    "probability": "Probabilidade, %",
-    "leadSource": "Origem do Lead",
-    "doNotCall": "Não ligar",
-    "closeDate": "Data de Fechamento",
-    "contacts": "Contatos",
-    "description": "Descrição",
-    "amountConverted": "Valor (convertido)",
-    "amountWeightedConverted": "Valor Quantificado",
-    "campaign": "Campanha",
-    "originalLead": "Lead Original",
-    "amountCurrency": "Valor em Moeda",
-    "contactRole": "Regra Contato",
-    "lastStage": "Último Estágio",
-    "contact": "Contato (Primário)"
-  },
-  "links": {
-    "contacts": "Contatos",
-    "documents": "Documentos",
-    "campaign": "Campanha",
-    "originalLead": "Lead Original",
-    "contact": "Contato (Primário)"
-  },
-  "options": {
-    "stage": {
-      "Prospecting": "Prospectando",
-      "Qualification": "Qualificação",
-      "Needs Analysis": "Necessita de Análise",
-      "Value Proposition": "Proposta de Valor",
-      "Id. Decision Makers": "Identificação dos Decisores",
-      "Perception Analysis": "Análise da Percepção",
-      "Proposal/Price Quote": "Proposta/Cotação",
-      "Negotiation/Review": "Negociação/Revisão",
-      "Closed Won": "Ganha",
-      "Closed Lost": "Perdida",
-      "Proposal": "Proposta",
-      "Negotiation": "Negociação"
+    "fields": {
+        "name": "Nome",
+        "account": "Conta",
+        "stage": "Estágio",
+        "amount": "Valor",
+        "probability": "Probabilidade, %",
+        "leadSource": "Origem do Lead",
+        "doNotCall": "Não ligar",
+        "closeDate": "Data de Fechamento",
+        "contacts": "Contatos",
+        "contact": "Contato (Primário)",
+        "description": "Descrição",
+        "amountConverted": "Valor (convertido)",
+        "amountWeightedConverted": "Valor Quantificado",
+        "campaign": "Campanha",
+        "originalLead": "Lead Original",
+        "amountCurrency": "Valor em Moeda",
+        "contactRole": "Regra Contato",
+        "lastStage": "Último Estágio"
+    },
+    "links": {
+        "contacts": "Contatos",
+        "contact": "Contato (Primário)",
+        "documents": "Documentos",
+        "campaign": "Campanha",
+        "originalLead": "Lead Original"
+    },
+    "options": {
+        "stage": {
+            "Prospecting": "Prospectando",
+            "Qualification": "Qualificação",
+            "Proposal": "Proposta",
+            "Negotiation": "Negociação",
+            "Needs Analysis": "Necessita de Análise",
+            "Value Proposition": "Proposta de Valor",
+            "Id. Decision Makers": "Identificação dos Decisores",
+            "Perception Analysis": "Análise da Percepção",
+            "Proposal/Price Quote": "Proposta/Cotação",
+            "Negotiation/Review": "Negociação/Revisão",
+            "Closed Won": "Ganha",
+            "Closed Lost": "Perdida"
+        }
+    },
+    "labels": {
+        "Create Opportunity": "Criar Oportunidade"
+    },
+    "presetFilters": {
+        "open": "Aberta",
+        "won": "Ganha",
+        "lost": "Perdida"
     }
-  },
-  "labels": {
-    "Create Opportunity": "Criar Oportunidade"
-  },
-  "presetFilters": {
-    "open": "Aberta",
-    "won": "Ganha",
-    "lost": "Perdida"
-  }
 }

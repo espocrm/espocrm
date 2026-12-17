@@ -1,73 +1,73 @@
 {
-  "fields": {
-    "dateFormat": "Formato Data",
-    "timeFormat": "Formato Ora",
-    "timeZone": "Fuso Orario",
-    "weekStart": "Primo Giorno della Settimana",
-    "thousandSeparator": "Separatore delle migliaia",
-    "decimalMark": "Marcatore dei decimali",
-    "defaultCurrency": "Valuta Predefinita",
-    "currencyList": "Elenco Valute",
-    "language": "Lingua",
-    "exportDelimiter": "Delimitatore esportazione",
-    "signature": "Firma email",
-    "dashboardTabList": "Elenco Schede",
-    "tabList": "Elenco Schede",
-    "defaultReminders": "Promemoria Predefiniti",
-    "theme": "Tema",
-    "useCustomTabList": "Elenco Schede Personalizzato",
-    "receiveAssignmentEmailNotifications": "Notifiche via email al momento dell'assegnazione",
-    "receiveMentionEmailNotifications": "Notifiche via email in caso di menzioni nei post",
-    "receiveStreamEmailNotifications": "Notifiche email per i messaggi e gli aggiornamenti di stato",
-    "dashboardLayout": "Layout Dashboard",
-    "emailReplyForceHtml": "Email di Risposta in HTML",
-    "autoFollowEntityTypeList": "Auto-follow globale",
-    "emailReplyToAllByDefault": "Rispondi a Tutti di default per le email",
-    "doNotFillAssignedUserIfNotRequired": "Non precompilare l'utente assegnato alla creazione del record",
-    "followEntityOnStreamPost": "Segui automaticamente dopo la pubblicazione nel Flusso Attività",
-    "followCreatedEntities": "Segui automaticamente i record creati",
-    "followCreatedEntityTypeList": "Segui automaticamente i record creati di tipi di entità specifici\n",
-    "emailUseExternalClient": "Utilizza un client di posta elettronica esterno",
-    "assignmentNotificationsIgnoreEntityTypeList": "Notifiche di assegnazione in-app",
-    "assignmentEmailNotificationsIgnoreEntityTypeList": "Notifiche di assegnazione e-mail",
-    "dashboardLocked": "Blocca Dashboard",
-    "textSearchStoringDisabled": "Disabilita la memorizzazione dei filtri di testo",
-    "calendarSlotDuration": "Durata Slot Calendario",
-    "calendarScrollHour": "Orario Predefinito Scorrimento Calendario",
-    "defaultRemindersTask": "Promemoria Predefiniti per i Compiti",
-    "addCustomTabs": "Aggiungi Schede Personalizzate",
-    "reactionNotifications": "Notifiche in-app per le reazioni",
-    "pageContentWidth": "Larghezza contenuto",
-    "reactionNotificationsNotFollowed": "Notifiche relative alle reazioni per i record non seguiti",
-    "followAsCollaborator": "Segui automaticamente quando aggiunto come collaboratore"
-  },
-  "options": {
-    "weekStart": {
-      "0": "Domenica",
-      "1": "Lunedì"
+    "fields": {
+        "dateFormat": "Formato Data",
+        "timeFormat": "Formato Ora",
+        "timeZone": "Fuso Orario",
+        "weekStart": "Primo Giorno della Settimana",
+        "thousandSeparator": "Separatore delle migliaia",
+        "decimalMark": "Marcatore dei decimali",
+        "defaultCurrency": "Valuta Predefinita",
+        "currencyList": "Elenco Valute",
+        "language": "Lingua",
+        "exportDelimiter": "Delimitatore esportazione",
+        "receiveAssignmentEmailNotifications": "Notifiche via email al momento dell'assegnazione",
+        "receiveMentionEmailNotifications": "Notifiche via email in caso di menzioni nei post",
+        "receiveStreamEmailNotifications": "Notifiche email per i messaggi e gli aggiornamenti di stato",
+        "assignmentNotificationsIgnoreEntityTypeList": "Notifiche di assegnazione in-app",
+        "assignmentEmailNotificationsIgnoreEntityTypeList": "Notifiche di assegnazione e-mail",
+        "reactionNotifications": "Notifiche in-app per le reazioni",
+        "reactionNotificationsNotFollowed": "Notifiche relative alle reazioni per i record non seguiti",
+        "autoFollowEntityTypeList": "Auto-follow globale",
+        "signature": "Firma email",
+        "dashboardTabList": "Elenco Schede",
+        "tabList": "Elenco Schede",
+        "defaultReminders": "Promemoria Predefiniti",
+        "defaultRemindersTask": "Promemoria Predefiniti per i Compiti",
+        "theme": "Tema",
+        "pageContentWidth": "Larghezza contenuto",
+        "useCustomTabList": "Elenco Schede Personalizzato",
+        "addCustomTabs": "Aggiungi Schede Personalizzate",
+        "emailReplyToAllByDefault": "Rispondi a Tutti di default per le email",
+        "dashboardLayout": "Layout Dashboard",
+        "dashboardLocked": "Blocca Dashboard",
+        "emailReplyForceHtml": "Email di Risposta in HTML",
+        "doNotFillAssignedUserIfNotRequired": "Non precompilare l'utente assegnato alla creazione del record",
+        "followEntityOnStreamPost": "Segui automaticamente dopo la pubblicazione nel Flusso Attività",
+        "followCreatedEntities": "Segui automaticamente i record creati",
+        "followCreatedEntityTypeList": "Segui automaticamente i record creati di tipi di entità specifici\n",
+        "followAsCollaborator": "Segui automaticamente quando aggiunto come collaboratore",
+        "emailUseExternalClient": "Utilizza un client di posta elettronica esterno",
+        "textSearchStoringDisabled": "Disabilita la memorizzazione dei filtri di testo",
+        "calendarSlotDuration": "Durata Slot Calendario",
+        "calendarScrollHour": "Orario Predefinito Scorrimento Calendario"
     },
-    "pageContentWidth": {
-      "": "Normale",
-      "Wide": "Largo"
+    "options": {
+        "weekStart": {
+            "0": "Domenica",
+            "1": "Lunedì"
+        },
+        "pageContentWidth": {
+            "": "Normale",
+            "Wide": "Largo"
+        }
+    },
+    "labels": {
+        "Notifications": "Notifiche",
+        "User Interface": "Interfaccia Utente",
+        "Misc": "Varie",
+        "Locale": "Formato Dati",
+        "Reset Dashboard to Default": "Reimposta dashboard su predefinito"
+    },
+    "tooltips": {
+        "addCustomTabs": "Se selezionato, le schede personalizzate verranno aggiunte alle schede predefinite. Altrimenti, le schede personalizzate verranno utilizzate al posto delle schede predefinite.",
+        "autoFollowEntityTypeList": "Segui automaticamente TUTTI i nuovi record (creati da qualsiasi utente) dei tipi di entità selezionati. Per essere in grado di vedere le informazioni nel flusso e ricevere notifiche su tutti i record nel sistema.",
+        "doNotFillAssignedUserIfNotRequired": "Quando si crea un record, l'utente assegnato non verrà riempito con il proprio utente a meno che il campo non sia obbligatorio.",
+        "followCreatedEntities": "Quando si creano nuovi record, verranno automaticamente seguiti anche se assegnati a un altro utente.",
+        "followCreatedEntityTypeList": "Quando si creano nuovi record di tipi di entità selezionati, questi verranno seguiti automaticamente anche se assegnati a un altro utente."
+    },
+    "tabFields": {
+        "label": "Etichetta",
+        "iconClass": "Icona",
+        "color": "Colore"
     }
-  },
-  "labels": {
-    "Notifications": "Notifiche",
-    "User Interface": "Interfaccia Utente",
-    "Misc": "Varie",
-    "Locale": "Formato Dati",
-    "Reset Dashboard to Default": "Reimposta dashboard su predefinito"
-  },
-  "tooltips": {
-    "autoFollowEntityTypeList": "Segui automaticamente TUTTI i nuovi record (creati da qualsiasi utente) dei tipi di entità selezionati. Per essere in grado di vedere le informazioni nel flusso e ricevere notifiche su tutti i record nel sistema.",
-    "addCustomTabs": "Se selezionato, le schede personalizzate verranno aggiunte alle schede predefinite. Altrimenti, le schede personalizzate verranno utilizzate al posto delle schede predefinite.",
-    "doNotFillAssignedUserIfNotRequired": "Quando si crea un record, l'utente assegnato non verrà riempito con il proprio utente a meno che il campo non sia obbligatorio.",
-    "followCreatedEntities": "Quando si creano nuovi record, verranno automaticamente seguiti anche se assegnati a un altro utente.",
-    "followCreatedEntityTypeList": "Quando si creano nuovi record di tipi di entità selezionati, questi verranno seguiti automaticamente anche se assegnati a un altro utente."
-  },
-  "tabFields": {
-    "label": "Etichetta",
-    "iconClass": "Icona",
-    "color": "Colore"
-  }
 }

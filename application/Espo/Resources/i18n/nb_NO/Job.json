@@ -1,30 +1,27 @@
 {
-  "fields": {
-    "executeTime": "Utfør på",
-    "attempts": "Forsøk igjen",
-    "failedAttempts": "Mislykkede forsøk",
-    "serviceName": "Tjeneste",
-    "methodName": "Metode",
-    "scheduledJob": "Planlagte oppgaver",
-    "method": "Metode (Ikke i bruk)",
-    "scheduledJobJob": "Planlagt jobbnåvn",
-    "executedAt": "Utført kl.",
-    "startedAt": "Startet kl.",
-    "targetType": "Måltype",
-    "targetId": "Mål-ID",
-    "number": "Nummer",
-    "queue": "Kø",
-    "job": "Oppgave",
-    "group": "Gruppe",
-    "className": "Klassenavn",
-    "targetGroup": "Målgruppe"
-  },
-  "options": {
-    "status": {
-      "Pending": "Ventende",
-      "Success": "Suksess",
-      "Running": "Kjører",
-      "Failed": "Feilet"
+    "fields": {
+        "executeTime": "Utfør på",
+        "executedAt": "Utført kl.",
+        "startedAt": "Startet kl.",
+        "attempts": "Forsøk igjen",
+        "failedAttempts": "Mislykkede forsøk",
+        "scheduledJob": "Planlagte oppgaver",
+        "scheduledJobJob": "Planlagt jobbnåvn",
+        "targetType": "Måltype",
+        "targetId": "Mål-ID",
+        "number": "Nummer",
+        "queue": "Kø",
+        "group": "Gruppe",
+        "className": "Klassenavn",
+        "targetGroup": "Målgruppe",
+        "job": "Oppgave"
+    },
+    "options": {
+        "status": {
+            "Pending": "Ventende",
+            "Success": "Suksess",
+            "Running": "Kjører",
+            "Failed": "Feilet"
+        }
     }
-  }
 }

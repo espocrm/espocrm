@@ -1,111 +1,112 @@
 {
-  "labels": {
-    "Revert Import": "Revertir Importación",
-    "Return to Import": "Regreso a Importar",
-    "Run Import": "Ejecutar importación",
-    "Back": "Anterior",
-    "Field Mapping": "Mapeo de Campos",
-    "Default Values": "Valores por defecto",
-    "Add Field": "Añadir Campo",
-    "Created": "Creado",
-    "Updated": "Actualizado",
-    "Result": "Resultado",
-    "Show records": "Mostrar registros",
-    "Remove Duplicates": "Eliminar Duplicados",
-    "importedCount": "Importado (recuento)",
-    "duplicateCount": "Duplicados (recuento)",
-    "updatedCount": "Actualizado (recuento)",
-    "Create Only": "Solo crear",
-    "Create and Update": "Crear y actualizar",
-    "Update Only": "Solo actualizar",
-    "Update by": "Actualizado por",
-    "Set as Not Duplicate": "Establecer como No Duplicado",
-    "File (CSV)": "Archivo (CSV)",
-    "First Row Value": "Valor de la primera fila",
-    "Skip": "Omitir",
-    "Header Row Value": "Campo del sistema",
-    "Field": "Columnas del archivo",
-    "What to Import?": "¿Qué va a importar?",
-    "Entity Type": "Tipo de entidad",
-    "What to do?": "¿Qué hacer?",
-    "Header Row": "¿Tiene una fila de Encabezado?",
-    "Person Name Format": "Formato del nombre de la persona",
-    "John Smith": "Juan Pérez",
-    "Smith John": "Pérez Juan",
-    "Smith, John": "Pérez, Juan",
-    "Field Delimiter": "Delimitador de campo",
-    "Date Format": "Formato de fecha",
-    "Decimal Mark": "Símbolo Decimal",
-    "Text Qualifier": "Delimitador de texto",
-    "Time Format": "Formato de hora",
-    "Currency": "Moneda",
-    "Preview": "Vista previa",
-    "Next": "Siguiente",
-    "Step 1": "Paso 1",
-    "Step 2": "Paso 2",
-    "Double Quote": "Comillas dobles",
-    "Single Quote": "Comillas simples",
-    "Imported": "Importado",
-    "Duplicates": "Duplicados",
-    "Skip searching for duplicates": "Omitir la búsqueda de duplicados",
-    "Timezone": "Zona horaria",
-    "Remove Import Log": "Eliminar registro de importación",
-    "New Import": "Nueva importación",
-    "Import Results": "Importar resultados",
-    "Silent Mode": "Modo silencioso",
-    "New import with same params": "Nueva importación con los mismos parámetros",
-    "Run Manually": "Ejecutar manualmente",
-    "Export": "Exportar"
-  },
-  "messages": {
-    "utf8": "Debe ser codificado en UTF-8",
-    "duplicatesRemoved": "Duplicados eliminados",
-    "inIdle": "Ejecutar en segundo plano (para gran cantidad de datos, vía cron)",
-    "revert": "Esto eliminará todos los registros importados de forma permanente.",
-    "removeDuplicates": "Esto eliminará permanentemente todos los registros importados que fueron reconocidos como duplicados.",
-    "confirmRevert": "Esto eliminará todos los registros importados de forma permanente. ¿Estás seguro?",
-    "confirmRemoveDuplicates": "Esto eliminará permanentemente todos los registros importados que fueron reconocidos como duplicados. ¿Estás seguro?",
-    "removeImportLog": "Esto eliminará el registro de importación. Todos los registros importados se mantendrán. Úselo si está seguro de que la importación está bien.",
-    "confirmRemoveImportLog": "Esto eliminará el registro de importación. Se conservarán todos los registros importados. No podrá revertir los resultados de la importación. ¿Está seguro?",
-    "importRunning": "Importación en ejecución...",
-    "noErrors": "Sin errores"
-  },
-  "fields": {
-    "file": "Archivo",
-    "entityType": "Tipo de entidad",
-    "imported": "Registros Importados",
-    "duplicates": "registros Duplicados",
-    "updated": "registros Actualizados",
-    "status": "Estado"
-  },
-  "options": {
-    "status": {
-      "Failed": "Falló",
-      "In Process": "En proceso",
-      "Complete": "Completo",
-      "Standby": "Apoyar",
-      "Pending": "Pendiente"
+    "labels": {
+        "New import with same params": "Nueva importación con los mismos parámetros",
+        "Revert Import": "Revertir Importación",
+        "Return to Import": "Regreso a Importar",
+        "Run Import": "Ejecutar importación",
+        "Back": "Anterior",
+        "Field Mapping": "Mapeo de Campos",
+        "Default Values": "Valores por defecto",
+        "Add Field": "Añadir Campo",
+        "Created": "Creado",
+        "Updated": "Actualizado",
+        "Result": "Resultado",
+        "Show records": "Mostrar registros",
+        "Remove Duplicates": "Eliminar Duplicados",
+        "importedCount": "Importado (recuento)",
+        "duplicateCount": "Duplicados (recuento)",
+        "updatedCount": "Actualizado (recuento)",
+        "Create Only": "Solo crear",
+        "Create and Update": "Crear y actualizar",
+        "Update Only": "Solo actualizar",
+        "Update by": "Actualizado por",
+        "Set as Not Duplicate": "Establecer como No Duplicado",
+        "File (CSV)": "Archivo (CSV)",
+        "First Row Value": "Valor de la primera fila",
+        "Skip": "Omitir",
+        "Header Row Value": "Campo del sistema",
+        "Field": "Columnas del archivo",
+        "What to Import?": "¿Qué va a importar?",
+        "Entity Type": "Tipo de entidad",
+        "What to do?": "¿Qué hacer?",
+        "Parameters": "Parámetros",
+        "Header Row": "¿Tiene una fila de Encabezado?",
+        "Person Name Format": "Formato del nombre de la persona",
+        "John Smith": "Juan Pérez",
+        "Smith John": "Pérez Juan",
+        "Smith, John": "Pérez, Juan",
+        "Field Delimiter": "Delimitador de campo",
+        "Date Format": "Formato de fecha",
+        "Decimal Mark": "Símbolo Decimal",
+        "Text Qualifier": "Delimitador de texto",
+        "Time Format": "Formato de hora",
+        "Currency": "Moneda",
+        "Preview": "Vista previa",
+        "Next": "Siguiente",
+        "Step 1": "Paso 1",
+        "Step 2": "Paso 2",
+        "Double Quote": "Comillas dobles",
+        "Single Quote": "Comillas simples",
+        "Imported": "Importado",
+        "Duplicates": "Duplicados",
+        "Skip searching for duplicates": "Omitir la búsqueda de duplicados",
+        "Timezone": "Zona horaria",
+        "Remove Import Log": "Eliminar registro de importación",
+        "New Import": "Nueva importación",
+        "Import Results": "Importar resultados",
+        "Run Manually": "Ejecutar manualmente",
+        "Silent Mode": "Modo silencioso",
+        "Export": "Exportar"
     },
-    "personNameFormat": {
-      "f l": "Primero último",
-      "l f": "Último primero",
-      "f m l": "Primero Segundo Nombre Apellido",
-      "l f m": "Último primero medio",
-      "l, f": "Último primero"
+    "messages": {
+        "importRunning": "Importación en ejecución...",
+        "noErrors": "Sin errores",
+        "utf8": "Debe ser codificado en UTF-8",
+        "duplicatesRemoved": "Duplicados eliminados",
+        "inIdle": "Ejecutar en segundo plano (para gran cantidad de datos, vía cron)",
+        "revert": "Esto eliminará todos los registros importados de forma permanente.",
+        "removeDuplicates": "Esto eliminará permanentemente todos los registros importados que fueron reconocidos como duplicados.",
+        "confirmRevert": "Esto eliminará todos los registros importados de forma permanente. ¿Estás seguro?",
+        "confirmRemoveDuplicates": "Esto eliminará permanentemente todos los registros importados que fueron reconocidos como duplicados. ¿Estás seguro?",
+        "confirmRemoveImportLog": "Esto eliminará el registro de importación. Se conservarán todos los registros importados. No podrá revertir los resultados de la importación. ¿Está seguro?",
+        "removeImportLog": "Esto eliminará el registro de importación. Todos los registros importados se mantendrán. Úselo si está seguro de que la importación está bien."
+    },
+    "params": {
+        "phoneNumberCountry": "Código telefónico del país"
+    },
+    "fields": {
+        "file": "Archivo",
+        "entityType": "Tipo de entidad",
+        "imported": "Registros Importados",
+        "duplicates": "registros Duplicados",
+        "updated": "registros Actualizados",
+        "status": "Estado"
+    },
+    "links": {
+        "errors": "Errores"
+    },
+    "options": {
+        "status": {
+            "Failed": "Falló",
+            "Standby": "Apoyar",
+            "Pending": "Pendiente",
+            "In Process": "En proceso",
+            "Complete": "Completo"
+        },
+        "personNameFormat": {
+            "f l": "Primero último",
+            "l f": "Último primero",
+            "f m l": "Primero Segundo Nombre Apellido",
+            "l f m": "Último primero medio",
+            "l, f": "Último primero"
+        }
+    },
+    "strings": {
+        "commandToRun": "Comando para ejecutar (desde CLI)",
+        "saveAsDefault": "Guardar por defecto"
+    },
+    "tooltips": {
+        "manualMode": "Si está marcado, deberá ejecutar la importación manualmente desde CLI. El comando se mostrará después de configurar la importación.",
+        "silentMode": "Se omitirá la mayoría de los scripts posteriores a guardar, no se crearán notas de transmisión. La importación se ejecutará más rápido."
     }
-  },
-  "strings": {
-    "commandToRun": "Comando para ejecutar (desde CLI)",
-    "saveAsDefault": "Guardar por defecto"
-  },
-  "tooltips": {
-    "manualMode": "Si está marcado, deberá ejecutar la importación manualmente desde CLI. El comando se mostrará después de configurar la importación.",
-    "silentMode": "Se omitirá la mayoría de los scripts posteriores a guardar, no se crearán notas de transmisión. La importación se ejecutará más rápido."
-  },
-  "links": {
-    "errors": "Errores"
-  },
-  "params": {
-    "phoneNumberCountry": "Código telefónico del país"
-  }
 }

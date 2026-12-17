@@ -1,8 +1,8 @@
 {
-  "labels": {
-    "Create TargetListCategory": "Създай категория"
-  },
-  "links": {
-    "targetLists": "Целеви списъци"
-  }
+    "labels": {
+        "Create TargetListCategory": "Създай категория"
+    },
+    "links": {
+        "targetLists": "Целеви списъци"
+    }
 }

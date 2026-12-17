@@ -1,7 +1,7 @@
 {
-  "fields": {
-    "status": "สถานะ",
-    "executionTime": "เวลาดำเนินการ",
-    "target": "เป้าหมาย"
-  }
+    "fields": {
+        "status": "สถานะ",
+        "executionTime": "เวลาดำเนินการ",
+        "target": "เป้าหมาย"
+    }
 }

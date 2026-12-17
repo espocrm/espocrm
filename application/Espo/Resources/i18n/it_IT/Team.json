@@ -1,28 +1,28 @@
 {
-  "fields": {
-    "name": "Nome",
-    "roles": "Ruoli",
-    "positionList": "Elenco Posizioni",
-    "layoutSet": "Layout",
-    "workingTimeCalendar": "Calendario Lavorativo",
-    "userRole": "Ruolo Utente"
-  },
-  "links": {
-    "users": "Utenti",
-    "notes": "Note",
-    "roles": "Ruoli",
-    "inboundEmails": "Account Email di Gruppo",
-    "layoutSet": "Layout",
-    "workingTimeCalendar": "Calendario Lavorativo",
-    "groupEmailFolders": "Cartelle Email di Gruppo"
-  },
-  "labels": {
-    "Create Team": "Crea Team"
-  },
-  "tooltips": {
-    "workingTimeCalendar": "Un calendario verrà applicato agli utenti che hanno impostato questo team come team predefinito.",
-    "layoutSet": "Fornisce la possibilità di avere layout diversi da quelli standard. Il set di layout verrà applicato agli utenti che hanno impostato questo team come Team Predefinito.",
-    "roles": "Ruoli di accesso. Gli utenti di questo team hanno ottenuto il livello di controllo per i ruoli selezionati.",
-    "positionList": "Posizioni disponibili in questo team. E.s. Venditore, Manager."
-  }
+    "fields": {
+        "name": "Nome",
+        "roles": "Ruoli",
+        "layoutSet": "Layout",
+        "workingTimeCalendar": "Calendario Lavorativo",
+        "positionList": "Elenco Posizioni",
+        "userRole": "Ruolo Utente"
+    },
+    "links": {
+        "users": "Utenti",
+        "notes": "Note",
+        "roles": "Ruoli",
+        "layoutSet": "Layout",
+        "workingTimeCalendar": "Calendario Lavorativo",
+        "inboundEmails": "Account Email di Gruppo",
+        "groupEmailFolders": "Cartelle Email di Gruppo"
+    },
+    "tooltips": {
+        "workingTimeCalendar": "Un calendario verrà applicato agli utenti che hanno impostato questo team come team predefinito.",
+        "layoutSet": "Fornisce la possibilità di avere layout diversi da quelli standard. Il set di layout verrà applicato agli utenti che hanno impostato questo team come Team Predefinito.",
+        "roles": "Ruoli di accesso. Gli utenti di questo team hanno ottenuto il livello di controllo per i ruoli selezionati.",
+        "positionList": "Posizioni disponibili in questo team. E.s. Venditore, Manager."
+    },
+    "labels": {
+        "Create Team": "Crea Team"
+    }
 }

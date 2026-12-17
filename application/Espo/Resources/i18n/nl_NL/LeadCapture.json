@@ -1,65 +1,65 @@
 {
-  "fields": {
-    "name": "Naam",
-    "campaign": "Campagne",
-    "isActive": "Is actief",
-    "subscribeToTargetList": "Abonneer je op de doellijst",
-    "subscribeContactToTargetList": "Abonneren Contactpersoon als die bestaat",
-    "targetList": "Doellijst",
-    "fieldList": "Payload velden",
-    "optInConfirmation": "Dubbele inschrijving",
-    "optInConfirmationEmailTemplate": "Inschrijving bevestiging e-mailsjabloon",
-    "optInConfirmationLifetime": "Inschrijving bevestiging levensduur (uren)",
-    "optInConfirmationSuccessMessage": "Tekst die moet worden weergegeven na bevestiging van de inschrijving",
-    "leadSource": "Lead bron",
-    "apiKey": "API sleutel",
-    "targetTeam": "Doel groep",
-    "exampleRequestMethod": "Methode",
-    "exampleRequestUrl": "URL",
-    "exampleRequestPayload": "Payload",
-    "createLeadBeforeOptInConfirmation": "Creëer Lead voor bevestiging",
-    "duplicateCheck": "Dubbele controle",
-    "skipOptInConfirmationIfSubscribed": "Bevestiging overslaan als het lood al in de doellijst is opgenomen",
-    "smtpAccount": "SMTP-account",
-    "inboundEmail": "Groep e-mailaccount",
-    "exampleRequestHeaders": "Koppen",
-    "phoneNumberCountry": "Telefoon landcode ",
-    "fieldParams": "Veldparameters",
-    "formId": "Formulier ID",
-    "formEnabled": "Webformulier",
-    "formUrl": "Formulier URL",
-    "formSuccessText": "Tekst die moet worden weergegeven na verzenden van formulier",
-    "formText": "Weer te geven tekst op formulier",
-    "formSuccessRedirectUrl": "URL om naar door te verwijzen na verzenden van formulier",
-    "formLanguage": "Gebruikte taal op formulier",
-    "formFrameAncestors": "Toegestane hosts voor formulierinsluiting",
-    "formCaptcha": "Captcha gebruiken",
-    "formTitle": "Titel formulier",
-    "formTheme": "Formulier Thema"
-  },
-  "links": {
-    "targetList": "Doellijst",
-    "campaign": "Campagne",
-    "optInConfirmationEmailTemplate": "Inschrijving bevestiging e-mailsjabloon",
-    "targetTeam": "Doel groep",
-    "logRecords": "Log",
-    "inboundEmail": "Groep e-mailaccount"
-  },
-  "labels": {
-    "Create LeadCapture": "Creëer Startpunt",
-    "Generate New API Key": "Genereer nieuwe API-sleutel",
-    "Request": "Verzoek",
-    "Confirm Opt-In": "Inschrijving bevestigen",
-    "Generate New Form ID": "Nieuw formulier-ID genereren",
-    "Web Form": "Webformulier"
-  },
-  "messages": {
-    "generateApiKey": "Creëer nieuwe API-sleutel",
-    "optInConfirmationExpired": "Inschrijving bevestigingslink is verlopen.",
-    "optInIsConfirmed": "Inschrijving is bevestigd."
-  },
-  "tooltips": {
-    "optInConfirmationSuccessMessage": "Markdown wordt ondersteund.",
-    "formCaptcha": "Om Captcha te kunnen gebruiken, moet je dit configureren onder **Beheer** > **Integraties**."
-  }
+    "fields": {
+        "name": "Naam",
+        "campaign": "Campagne",
+        "isActive": "Is actief",
+        "subscribeToTargetList": "Abonneer je op de doellijst",
+        "subscribeContactToTargetList": "Abonneren Contactpersoon als die bestaat",
+        "targetList": "Doellijst",
+        "fieldList": "Payload velden",
+        "optInConfirmation": "Dubbele inschrijving",
+        "optInConfirmationEmailTemplate": "Inschrijving bevestiging e-mailsjabloon",
+        "optInConfirmationLifetime": "Inschrijving bevestiging levensduur (uren)",
+        "optInConfirmationSuccessMessage": "Tekst die moet worden weergegeven na bevestiging van de inschrijving",
+        "leadSource": "Lead bron",
+        "apiKey": "API sleutel",
+        "targetTeam": "Doel groep",
+        "exampleRequestMethod": "Methode",
+        "exampleRequestUrl": "URL",
+        "exampleRequestPayload": "Payload",
+        "exampleRequestHeaders": "Koppen",
+        "createLeadBeforeOptInConfirmation": "Creëer Lead voor bevestiging",
+        "skipOptInConfirmationIfSubscribed": "Bevestiging overslaan als het lood al in de doellijst is opgenomen",
+        "smtpAccount": "SMTP-account",
+        "inboundEmail": "Groep e-mailaccount",
+        "duplicateCheck": "Dubbele controle",
+        "phoneNumberCountry": "Telefoon landcode ",
+        "fieldParams": "Veldparameters",
+        "formId": "Formulier ID",
+        "formEnabled": "Webformulier",
+        "formUrl": "Formulier URL",
+        "formTitle": "Titel formulier",
+        "formTheme": "Formulier Thema",
+        "formSuccessText": "Tekst die moet worden weergegeven na verzenden van formulier",
+        "formText": "Weer te geven tekst op formulier",
+        "formSuccessRedirectUrl": "URL om naar door te verwijzen na verzenden van formulier",
+        "formLanguage": "Gebruikte taal op formulier",
+        "formFrameAncestors": "Toegestane hosts voor formulierinsluiting",
+        "formCaptcha": "Captcha gebruiken"
+    },
+    "links": {
+        "targetList": "Doellijst",
+        "campaign": "Campagne",
+        "optInConfirmationEmailTemplate": "Inschrijving bevestiging e-mailsjabloon",
+        "targetTeam": "Doel groep",
+        "inboundEmail": "Groep e-mailaccount",
+        "logRecords": "Log"
+    },
+    "labels": {
+        "Create LeadCapture": "Creëer Startpunt",
+        "Generate New API Key": "Genereer nieuwe API-sleutel",
+        "Request": "Verzoek",
+        "Confirm Opt-In": "Inschrijving bevestigen",
+        "Generate New Form ID": "Nieuw formulier-ID genereren",
+        "Web Form": "Webformulier"
+    },
+    "messages": {
+        "generateApiKey": "Creëer nieuwe API-sleutel",
+        "optInConfirmationExpired": "Inschrijving bevestigingslink is verlopen.",
+        "optInIsConfirmed": "Inschrijving is bevestigd."
+    },
+    "tooltips": {
+        "formCaptcha": "Om Captcha te kunnen gebruiken, moet je dit configureren onder **Beheer** > **Integraties**.",
+        "optInConfirmationSuccessMessage": "Markdown wordt ondersteund."
+    }
 }

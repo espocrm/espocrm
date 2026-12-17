@@ -1,29 +1,29 @@
 {
-  "insertFromSourceLabels": {
-    "Document": "Voeg document in"
-  },
-  "fields": {
-    "role": "Rol",
-    "related": "Verwant",
-    "file": "Bestand",
-    "type": "Type",
-    "field": "Veld",
-    "sourceId": "Bron ID",
-    "storage": "Opslagruimte",
-    "size": "Grootte (bytes)",
-    "isBeingUploaded": "Wordt geüpload"
-  },
-  "options": {
-    "role": {
-      "Attachment": "Bijlage",
-      "Inline Attachment": "Inline bijlage",
-      "Import File": "Importeer bestand",
-      "Export File": "Export bestand",
-      "Mail Merge": "Mailmerge",
-      "Mass Pdf": "Mass Pdf"
+    "fields": {
+        "role": "Rol",
+        "related": "Verwant",
+        "file": "Bestand",
+        "type": "Type",
+        "field": "Veld",
+        "sourceId": "Bron ID",
+        "storage": "Opslagruimte",
+        "size": "Grootte (bytes)",
+        "isBeingUploaded": "Wordt geüpload"
+    },
+    "options": {
+        "role": {
+            "Attachment": "Bijlage",
+            "Inline Attachment": "Inline bijlage",
+            "Import File": "Importeer bestand",
+            "Export File": "Export bestand",
+            "Mail Merge": "Mailmerge",
+            "Mass Pdf": "Mass Pdf"
+        }
+    },
+    "insertFromSourceLabels": {
+        "Document": "Voeg document in"
+    },
+    "presetFilters": {
+        "orphan": "Wees"
     }
-  },
-  "presetFilters": {
-    "orphan": "Wees"
-  }
 }

@@ -1,34 +1,34 @@
 {
-  "fields": {
-    "name": "Nombre",
-    "status": "Estado",
-    "isHtml": "Es HTML",
-    "body": "Cuerpo",
-    "subject": "Asunto",
-    "attachments": "Adjuntos",
-    "insertField": "Insertar Campo",
-    "oneOff": "Único",
-    "category": "Categoría"
-  },
-  "labels": {
-    "Create EmailTemplate": "Crear Plantilla de Correo",
-    "Info": "Información",
-    "Available placeholders": "Marcadores disponibles"
-  },
-  "tooltips": {
-    "oneOff": "Compruebe si usted va a utilizar esta plantilla sólo una vez. Por ejemplo: para Correo Masivo."
-  },
-  "presetFilters": {
-    "actual": "Actuales"
-  },
-  "messages": {
-    "infoText": "Marcadores disponibles:\n\n{optOutUrl} &#8211; Dirección URL para deslistarse;\n\n{optOutLink} &#8211; una liga para deslistarse."
-  },
-  "placeholderTexts": {
-    "optOutUrl": "Dirección URL para deslistarse",
-    "optOutLink": "una liga para deslistarse",
-    "today": "Fecha de hoy",
-    "now": "Fecha y hora actual",
-    "currentYear": "Año actual"
-  }
+    "fields": {
+        "name": "Nombre",
+        "status": "Estado",
+        "isHtml": "Es HTML",
+        "body": "Cuerpo",
+        "subject": "Asunto",
+        "attachments": "Adjuntos",
+        "oneOff": "Único",
+        "category": "Categoría",
+        "insertField": "Insertar Campo"
+    },
+    "labels": {
+        "Create EmailTemplate": "Crear Plantilla de Correo",
+        "Info": "Información",
+        "Available placeholders": "Marcadores disponibles"
+    },
+    "messages": {
+        "infoText": "Marcadores disponibles:\n\n{optOutUrl} &#8211; Dirección URL para deslistarse;\n\n{optOutLink} &#8211; una liga para deslistarse."
+    },
+    "tooltips": {
+        "oneOff": "Compruebe si usted va a utilizar esta plantilla sólo una vez. Por ejemplo: para Correo Masivo."
+    },
+    "presetFilters": {
+        "actual": "Actuales"
+    },
+    "placeholderTexts": {
+        "today": "Fecha de hoy",
+        "now": "Fecha y hora actual",
+        "currentYear": "Año actual",
+        "optOutUrl": "Dirección URL para deslistarse",
+        "optOutLink": "una liga para deslistarse"
+    }
 }

@@ -1,63 +1,63 @@
 {
-  "fields": {
-    "name": "Vardas",
-    "number": "Numeris",
-    "status": "Statusas",
-    "account": "Įmonė",
-    "contact": "Kontaktas",
-    "contacts": "Kontaktai",
-    "priority": "Prioritetas",
-    "type": "Tipas",
-    "description": "Aprašymas",
-    "lead": "Potencialus klientas",
-    "attachments": "Prisegtukai",
-    "inboundEmail": "Grupės el. Pašto sąskaita",
-    "originalEmail": "Originalus el. paštas",
-    "isInternal": "Paslėpta nuo portalo"
-  },
-  "links": {
-    "account": "Įmonė",
-    "contact": "Kontaktas (pirminis)",
-    "Contacts": "Kontaktai",
-    "meetings": "Susitikimai",
-    "calls": "Skambučiai",
-    "tasks": "Užduotys",
-    "emails": "El. laiška",
-    "articles": "Žinių bazės straipsniai",
-    "lead": "Potencialus klientas",
-    "attachments": "Prisegtukai",
-    "inboundEmail": "Grupės el. Pašto sąskaita"
-  },
-  "options": {
-    "status": {
-      "New": "Naujas",
-      "Assigned": "Priskirta",
-      "Pending": "Vykdoma",
-      "Closed": "Uždaryta",
-      "Rejected": "Atmesta",
-      "Duplicate": "Dublikatas"
+    "fields": {
+        "name": "Vardas",
+        "number": "Numeris",
+        "status": "Statusas",
+        "account": "Įmonė",
+        "contact": "Kontaktas",
+        "contacts": "Kontaktai",
+        "priority": "Prioritetas",
+        "type": "Tipas",
+        "description": "Aprašymas",
+        "inboundEmail": "Grupės el. Pašto sąskaita",
+        "lead": "Potencialus klientas",
+        "attachments": "Prisegtukai",
+        "originalEmail": "Originalus el. paštas",
+        "isInternal": "Paslėpta nuo portalo"
     },
-    "priority": {
-      "Low": "Žemas",
-      "Normal": "Normalus",
-      "High": "Aukštas",
-      "Urgent": "Skubu"
+    "links": {
+        "inboundEmail": "Grupės el. Pašto sąskaita",
+        "account": "Įmonė",
+        "contact": "Kontaktas (pirminis)",
+        "Contacts": "Kontaktai",
+        "meetings": "Susitikimai",
+        "calls": "Skambučiai",
+        "tasks": "Užduotys",
+        "emails": "El. laiška",
+        "articles": "Žinių bazės straipsniai",
+        "lead": "Potencialus klientas",
+        "attachments": "Prisegtukai"
     },
-    "type": {
-      "Question": "Klausimas",
-      "Incident": "Incidentas",
-      "Problem": "Problema"
+    "options": {
+        "status": {
+            "New": "Naujas",
+            "Assigned": "Priskirta",
+            "Pending": "Vykdoma",
+            "Closed": "Uždaryta",
+            "Rejected": "Atmesta",
+            "Duplicate": "Dublikatas"
+        },
+        "priority": {
+            "Low": "Žemas",
+            "Normal": "Normalus",
+            "High": "Aukštas",
+            "Urgent": "Skubu"
+        },
+        "type": {
+            "Question": "Klausimas",
+            "Incident": "Incidentas",
+            "Problem": "Problema"
+        }
+    },
+    "labels": {
+        "Create Case": "Sukurti atvejį",
+        "Close": "Uždaryti",
+        "Reject": "Atmesti",
+        "Closed": "Uždaryta",
+        "Rejected": "Atmesta"
+    },
+    "presetFilters": {
+        "open": "Atidaryti",
+        "closed": "Uždaryta"
     }
-  },
-  "labels": {
-    "Create Case": "Sukurti atvejį",
-    "Close": "Uždaryti",
-    "Reject": "Atmesti",
-    "Closed": "Uždaryta",
-    "Rejected": "Atmesta"
-  },
-  "presetFilters": {
-    "open": "Atidaryti",
-    "closed": "Uždaryta"
-  }
 }

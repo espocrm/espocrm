@@ -1,24 +1,24 @@
 {
-  "fields": {
-    "type": "Tipas",
-    "validationFailures": "Patvirtinimo nesėkmės",
-    "import": "Importas",
-    "rowIndex": "Eilutės indeksas",
-    "exportRowIndex": "Eksporto eilučių indeksas",
-    "lineNumber": "Linijos numeris",
-    "exportLineNumber": "Eksporto eilutės numeris",
-    "row": "Eilutė",
-    "entityType": "Subjekto tipas"
-  },
-  "options": {
-    "type": {
-      "Validation": "Patvirtinimas",
-      "Access": "Prieiga",
-      "Not-Found": "Nerastas"
+    "fields": {
+        "type": "Tipas",
+        "validationFailures": "Patvirtinimo nesėkmės",
+        "import": "Importas",
+        "rowIndex": "Eilutės indeksas",
+        "exportRowIndex": "Eksporto eilučių indeksas",
+        "lineNumber": "Linijos numeris",
+        "exportLineNumber": "Eksporto eilutės numeris",
+        "row": "Eilutė",
+        "entityType": "Subjekto tipas"
+    },
+    "options": {
+        "type": {
+            "Validation": "Patvirtinimas",
+            "Access": "Prieiga",
+            "Not-Found": "Nerastas"
+        }
+    },
+    "tooltips": {
+        "lineNumber": "Pradinio CSV eilutės numeris.",
+        "exportLineNumber": "Eksporto CSV eilutės numeris."
     }
-  },
-  "tooltips": {
-    "lineNumber": "Pradinio CSV eilutės numeris.",
-    "exportLineNumber": "Eksporto CSV eilutės numeris."
-  }
 }

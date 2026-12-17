@@ -1,10 +1,10 @@
 {
-  "labels": {
-    "Create KnowledgeBaseCategory": "Създаване на Категория",
-    "Manage Categories": "Управление на категории",
-    "Articles": "Статии"
-  },
-  "links": {
-    "articles": "Статии"
-  }
+    "labels": {
+        "Create KnowledgeBaseCategory": "Създаване на Категория",
+        "Manage Categories": "Управление на категории",
+        "Articles": "Статии"
+    },
+    "links": {
+        "articles": "Статии"
+    }
 }

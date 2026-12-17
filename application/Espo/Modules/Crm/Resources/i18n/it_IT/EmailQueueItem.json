@@ -1,27 +1,27 @@
 {
-  "fields": {
-    "name": "Nome",
-    "status": "Stato",
-    "sentAt": "Data invio",
-    "attemptCount": "Prove",
-    "emailAddress": "Indirizzo email",
-    "massEmail": "Email Massiva",
-    "isTest": "È un test"
-  },
-  "links": {
-    "massEmail": "Email Massiva"
-  },
-  "options": {
-    "status": {
-      "Pending": "In Attesa",
-      "Sent": "Inviata",
-      "Failed": "Fallito",
-      "Sending": "Invio"
+    "fields": {
+        "name": "Nome",
+        "status": "Stato",
+        "sentAt": "Data invio",
+        "attemptCount": "Prove",
+        "emailAddress": "Indirizzo email",
+        "massEmail": "Email Massiva",
+        "isTest": "È un test"
+    },
+    "links": {
+        "massEmail": "Email Massiva"
+    },
+    "options": {
+        "status": {
+            "Pending": "In Attesa",
+            "Sent": "Inviata",
+            "Failed": "Fallito",
+            "Sending": "Invio"
+        }
+    },
+    "presetFilters": {
+        "pending": "In Attesa",
+        "sent": "Inviata",
+        "failed": "Fallito"
     }
-  },
-  "presetFilters": {
-    "pending": "In Attesa",
-    "sent": "Inviata",
-    "failed": "Fallito"
-  }
 }

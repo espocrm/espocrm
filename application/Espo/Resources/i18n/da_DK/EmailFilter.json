@@ -1,28 +1,28 @@
 {
-  "fields": {
-    "from": "Fra",
-    "to": "Til",
-    "subject": "Emne",
-    "bodyContains": "Mail indeholder",
-    "action": "Handling",
-    "isGlobal": "Er Global",
-    "emailFolder": "Mappe"
-  },
-  "labels": {
-    "Create EmailFilter": "Opret Emailfilter"
-  },
-  "tooltips": {
-    "from": "Emails sendt fra den angivne adresse. Efterlad tom hvis unødvendig. Du kan benytte wildcard*.",
-    "to": "Emails sendt fra den angivne adresse. Efterlad tom hvis unødvendig. Du kan benytte wildcard*.",
-    "name": "Giv filtret et beskrivende navn",
-    "subject": "Brug et wildcard *\n\ntekst* - begynder med tekst\n*tekst* - indeholder tekst\n*tekst - slutter med tekst",
-    "bodyContains": "Emailens brødtekst indeholder et eller flere af de angivne ord eller sætninger.",
-    "isGlobal": "Bruger dette filter på alle emails, der kommer ind i systemet."
-  },
-  "options": {
-    "action": {
-      "Skip": "Ignorer",
-      "Move to Folder": "Læg i Mappe"
+    "fields": {
+        "from": "Fra",
+        "to": "Til",
+        "subject": "Emne",
+        "bodyContains": "Mail indeholder",
+        "action": "Handling",
+        "isGlobal": "Er Global",
+        "emailFolder": "Mappe"
+    },
+    "labels": {
+        "Create EmailFilter": "Opret Emailfilter"
+    },
+    "options": {
+        "action": {
+            "Skip": "Ignorer",
+            "Move to Folder": "Læg i Mappe"
+        }
+    },
+    "tooltips": {
+        "name": "Giv filtret et beskrivende navn",
+        "subject": "Brug et wildcard *\n\ntekst* - begynder med tekst\n*tekst* - indeholder tekst\n*tekst - slutter med tekst",
+        "bodyContains": "Emailens brødtekst indeholder et eller flere af de angivne ord eller sætninger.",
+        "from": "Emails sendt fra den angivne adresse. Efterlad tom hvis unødvendig. Du kan benytte wildcard*.",
+        "to": "Emails sendt fra den angivne adresse. Efterlad tom hvis unødvendig. Du kan benytte wildcard*.",
+        "isGlobal": "Bruger dette filter på alle emails, der kommer ind i systemet."
     }
-  }
 }

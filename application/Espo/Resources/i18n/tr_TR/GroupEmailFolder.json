@@ -1,8 +1,8 @@
 {
-  "links": {
-    "emails": "Epostalar"
-  },
-  "labels": {
-    "Create GroupEmailFolder": "Klasör Oluştır"
-  }
+    "links": {
+        "emails": "Epostalar"
+    },
+    "labels": {
+        "Create GroupEmailFolder": "Klasör Oluştır"
+    }
 }

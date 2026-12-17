@@ -1,41 +1,42 @@
 {
-  "labels": {
-    "Create Document": "Crear documento",
-    "Details": "Detalles"
-  },
-  "fields": {
-    "name": "Nombre",
-    "status": "Estado",
-    "file": "Archivo",
-    "type": "Tipo",
-    "publishDate": "Fecha de publicación",
-    "expirationDate": "Fecha de caducidad",
-    "description": "Descripción",
-    "accounts": "Cuentas",
-    "folder": "Carpeta"
-  },
-  "links": {
-    "accounts": "Cuentas",
-    "opportunities": "Oportunidades",
-    "folder": "Carpeta",
-    "leads": "Posibles clientes",
-    "contacts": "Contactos"
-  },
-  "options": {
-    "status": {
-      "Active": "Activo",
-      "Draft": "Borrador",
-      "Expired": "Expirado",
-      "Canceled": "Cancelado"
+    "labels": {
+        "Create Document": "Crear documento",
+        "Details": "Detalles"
     },
-    "type": {
-      "": "Ninguno",
-      "Contract": "Contrato",
-      "License Agreement": "Contrato de licencia"
+    "fields": {
+        "name": "Nombre",
+        "status": "Estado",
+        "file": "Archivo",
+        "type": "Tipo",
+        "publishDate": "Fecha de publicación",
+        "expirationDate": "Fecha de caducidad",
+        "description": "Descripción",
+        "accounts": "Cuentas",
+        "folder": "Carpeta"
+    },
+    "links": {
+        "accounts": "Cuentas",
+        "opportunities": "Oportunidades",
+        "folder": "Carpeta",
+        "leads": "Posibles clientes",
+        "contacts": "Contactos"
+    },
+    "options": {
+        "status": {
+            "Active": "Activo",
+            "Draft": "Borrador",
+            "Expired": "Expirado",
+            "Canceled": "Cancelado"
+        },
+        "type": {
+            "Contract": "Contrato",
+            "NDA": "NDA",
+            "EULA": "EULA",
+            "License Agreement": "Contrato de licencia"
+        }
+    },
+    "presetFilters": {
+        "active": "Activo",
+        "draft": "Borrador"
     }
-  },
-  "presetFilters": {
-    "active": "Activo",
-    "draft": "Borrador"
-  }
 }

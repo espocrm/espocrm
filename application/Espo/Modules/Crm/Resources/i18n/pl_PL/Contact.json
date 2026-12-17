@@ -1,57 +1,57 @@
 {
-  "fields": {
-    "name": "Nazwa",
-    "emailAddress": "E-mail",
-    "accountRole": "Tytuł",
-    "account": "Klient",
-    "accounts": "Klienci",
-    "phoneNumber": "Telefon",
-    "accountType": "Typ Klienta",
-    "doNotCall": "Nie Dzwoń",
-    "address": "Adres",
-    "opportunityRole": "Rola szansy sprzedaży",
-    "description": "Opis",
-    "campaign": "Kampania",
-    "targetLists": "Listy docelowe",
-    "targetList": "Lista docelowa",
-    "portalUser": "Użytkownik portalu",
-    "originalLead": "Źródłowy lead",
-    "acceptanceStatus": "Status akceptacji",
-    "accountIsInactive": "Konto nieaktywne",
-    "acceptanceStatusMeetings": "Status akceptacji (Spotkania)",
-    "acceptanceStatusCalls": "Stan akceptacji (Połączenia)",
-    "title": "Tytuł konta",
-    "hasPortalUser": "Ma użytkowników portalu",
-    "originalEmail": "Oryginalny e-mail"
-  },
-  "links": {
-    "opportunities": "Szanse sprzedaży",
-    "cases": "Sprawy",
-    "targetLists": "Listy docelowe",
-    "campaignLogRecords": "Log kampanii",
-    "campaign": "Kampania",
-    "account": "Konto (podstawowe)",
-    "accounts": "Klienci",
-    "casesPrimary": "Sprawy (główne)",
-    "portalUser": "Użytkownik portalu",
-    "originalLead": "Źródłowy lead",
-    "documents": "Dokumenty",
-    "tasksPrimary": "Zadania (rozwinięte)",
-    "opportunitiesPrimary": "Okazje (podstawowe)"
-  },
-  "labels": {
-    "Create Contact": "Utwórz Kontakt"
-  },
-  "options": {
-    "opportunityRole": {
-      "Decision Maker": "Osoba Decyzyjna",
-      "Evaluator": "Oceniający",
-      "Influencer": "Wpływający"
+    "fields": {
+        "name": "Nazwa",
+        "emailAddress": "E-mail",
+        "title": "Tytuł konta",
+        "account": "Klient",
+        "accounts": "Klienci",
+        "phoneNumber": "Telefon",
+        "accountType": "Typ Klienta",
+        "doNotCall": "Nie Dzwoń",
+        "address": "Adres",
+        "opportunityRole": "Rola szansy sprzedaży",
+        "accountRole": "Tytuł",
+        "description": "Opis",
+        "campaign": "Kampania",
+        "targetLists": "Listy docelowe",
+        "targetList": "Lista docelowa",
+        "portalUser": "Użytkownik portalu",
+        "hasPortalUser": "Ma użytkowników portalu",
+        "originalLead": "Źródłowy lead",
+        "acceptanceStatus": "Status akceptacji",
+        "accountIsInactive": "Konto nieaktywne",
+        "acceptanceStatusMeetings": "Status akceptacji (Spotkania)",
+        "acceptanceStatusCalls": "Stan akceptacji (Połączenia)",
+        "originalEmail": "Oryginalny e-mail"
+    },
+    "links": {
+        "opportunities": "Szanse sprzedaży",
+        "cases": "Sprawy",
+        "targetLists": "Listy docelowe",
+        "campaignLogRecords": "Log kampanii",
+        "campaign": "Kampania",
+        "account": "Konto (podstawowe)",
+        "accounts": "Klienci",
+        "casesPrimary": "Sprawy (główne)",
+        "tasksPrimary": "Zadania (rozwinięte)",
+        "opportunitiesPrimary": "Okazje (podstawowe)",
+        "portalUser": "Użytkownik portalu",
+        "originalLead": "Źródłowy lead",
+        "documents": "Dokumenty"
+    },
+    "labels": {
+        "Create Contact": "Utwórz Kontakt"
+    },
+    "options": {
+        "opportunityRole": {
+            "Decision Maker": "Osoba Decyzyjna",
+            "Evaluator": "Oceniający",
+            "Influencer": "Wpływający"
+        }
+    },
+    "presetFilters": {
+        "portalUsers": "Użytkownicy portalu",
+        "notPortalUsers": "Niebędący użytkownikami portalu",
+        "accountActive": "Aktywna relacja"
     }
-  },
-  "presetFilters": {
-    "portalUsers": "Użytkownicy portalu",
-    "notPortalUsers": "Niebędący użytkownikami portalu",
-    "accountActive": "Aktywna relacja"
-  }
 }

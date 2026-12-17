@@ -1,73 +1,73 @@
 {
-  "labels": {
-    "Converted To": "Zamienione na",
-    "Create Lead": "Utwórz potencjalny kontakt",
-    "Convert": "Przekształć",
-    "convert": "przekształć"
-  },
-  "fields": {
-    "name": "Nazwa",
-    "emailAddress": "E-mail",
-    "title": "Tytuł",
-    "website": "Strona Internetowa",
-    "phoneNumber": "Telefon",
-    "accountName": "Nazwa Konta",
-    "doNotCall": "Nie Dzwoń",
-    "address": "Adres",
-    "status": "Status",
-    "source": "Źródło",
-    "opportunityAmount": "Wartość szansy sprzedaży",
-    "opportunityAmountConverted": "Wartość szansy sprzedaży (konwertowana)",
-    "description": "Opis",
-    "createdAccount": "Klient",
-    "createdContact": "Kontakty",
-    "createdOpportunity": "Szansa sprzedaży",
-    "campaign": "Kampania",
-    "targetLists": "Listy docelowe",
-    "targetList": "Lista docelowa",
-    "industry": "Branża",
-    "acceptanceStatus": "Status akceptacji",
-    "opportunityAmountCurrency": "Waluta kwoty Okazji",
-    "acceptanceStatusMeetings": "Status akceptacji (Spotkania)",
-    "acceptanceStatusCalls": "Stan akceptacji (połączenia)",
-    "convertedAt": "Przekonwertowano na",
-    "originalEmail": "Oryginalny e-mail",
-    "pipeline": "Lejek"
-  },
-  "links": {
-    "targetLists": "Listy docelowe",
-    "campaignLogRecords": "Log kampanii",
-    "campaign": "Kampania",
-    "createdAccount": "Klient",
-    "createdContact": "Kontakt",
-    "createdOpportunity": "Szansa sprzedaży",
-    "cases": "Zadania",
-    "documents": "Dokumenty",
-    "pipeline": "Lejek"
-  },
-  "options": {
-    "status": {
-      "New": "Nowy",
-      "Assigned": "Przypisany",
-      "In Process": "W trakcie",
-      "Converted": "Przekształcony",
-      "Recycled": "Usunięty",
-      "Dead": "Martwy"
+    "labels": {
+        "Converted To": "Zamienione na",
+        "Create Lead": "Utwórz potencjalny kontakt",
+        "Convert": "Przekształć",
+        "convert": "przekształć"
     },
-    "source": {
-      "Call": "Rozmowa",
-      "Email": "E-mail",
-      "Existing Customer": "Istniejący klient",
-      "Partner": "Partner",
-      "Public Relations": "Relacje",
-      "Web Site": "Strona Internetowa",
-      "Campaign": "Kampania",
-      "Other": "Inny"
+    "fields": {
+        "name": "Nazwa",
+        "emailAddress": "E-mail",
+        "title": "Tytuł",
+        "website": "Strona Internetowa",
+        "phoneNumber": "Telefon",
+        "accountName": "Nazwa Konta",
+        "doNotCall": "Nie Dzwoń",
+        "address": "Adres",
+        "status": "Status",
+        "source": "Źródło",
+        "opportunityAmount": "Wartość szansy sprzedaży",
+        "opportunityAmountConverted": "Wartość szansy sprzedaży (konwertowana)",
+        "description": "Opis",
+        "createdAccount": "Klient",
+        "createdContact": "Kontakty",
+        "createdOpportunity": "Szansa sprzedaży",
+        "convertedAt": "Przekonwertowano na",
+        "campaign": "Kampania",
+        "targetLists": "Listy docelowe",
+        "targetList": "Lista docelowa",
+        "industry": "Branża",
+        "acceptanceStatus": "Status akceptacji",
+        "opportunityAmountCurrency": "Waluta kwoty Okazji",
+        "acceptanceStatusMeetings": "Status akceptacji (Spotkania)",
+        "acceptanceStatusCalls": "Stan akceptacji (połączenia)",
+        "originalEmail": "Oryginalny e-mail",
+        "pipeline": "Lejek"
+    },
+    "links": {
+        "targetLists": "Listy docelowe",
+        "campaignLogRecords": "Log kampanii",
+        "campaign": "Kampania",
+        "createdAccount": "Klient",
+        "createdContact": "Kontakt",
+        "createdOpportunity": "Szansa sprzedaży",
+        "cases": "Zadania",
+        "documents": "Dokumenty",
+        "pipeline": "Lejek"
+    },
+    "options": {
+        "status": {
+            "New": "Nowy",
+            "Assigned": "Przypisany",
+            "In Process": "W trakcie",
+            "Converted": "Przekształcony",
+            "Recycled": "Usunięty",
+            "Dead": "Martwy"
+        },
+        "source": {
+            "Call": "Rozmowa",
+            "Email": "E-mail",
+            "Existing Customer": "Istniejący klient",
+            "Partner": "Partner",
+            "Public Relations": "Relacje",
+            "Web Site": "Strona Internetowa",
+            "Campaign": "Kampania",
+            "Other": "Inny"
+        }
+    },
+    "presetFilters": {
+        "active": "Aktywny",
+        "actual": "Otwarty",
+        "converted": "Przekształcony"
     }
-  },
-  "presetFilters": {
-    "active": "Aktywny",
-    "converted": "Przekształcony",
-    "actual": "Otwarty"
-  }
 }

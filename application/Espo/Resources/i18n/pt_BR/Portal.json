@@ -1,38 +1,38 @@
 {
-  "fields": {
-    "name": "Nome",
-    "portalRoles": "Regras",
-    "isActive": "Está Ativo",
-    "isDefault": "É padrão",
-    "tabList": "Lista de Aba",
-    "quickCreateList": "Criar Lista Rápida",
-    "theme": "Tema",
-    "language": "Linguagem",
-    "dashboardLayout": "Layout do Dashboard",
-    "dateFormat": "Formato de data",
-    "timeFormat": "Formato de hora",
-    "timeZone": "Fuso Horário",
-    "weekStart": "Primeiro Dia da Semana",
-    "defaultCurrency": "Moeda Padrão",
-    "customUrl": "URL Personalizada",
-    "customId": "ID Personalizada",
-    "layoutSet": "Conjunto de Layout",
-    "authenticationProvider": "Provedor de Autenticação"
-  },
-  "links": {
-    "users": "Usuários",
-    "portalRoles": "Regras",
-    "notes": "Notas",
-    "layoutSet": "Conjunto de Layout",
-    "authenticationProvider": "Provedor de Autenticação"
-  },
-  "tooltips": {
-    "portalRoles": "As Regras de Portal especificadas serão aplicadas a todos os usuários deste portal."
-  },
-  "labels": {
-    "Create Portal": "Criar portal",
-    "User Interface": "Interface do Usuário",
-    "General": "Geral",
-    "Settings": "Configurações"
-  }
+    "fields": {
+        "name": "Nome",
+        "portalRoles": "Regras",
+        "isActive": "Está Ativo",
+        "isDefault": "É padrão",
+        "tabList": "Lista de Aba",
+        "quickCreateList": "Criar Lista Rápida",
+        "theme": "Tema",
+        "language": "Linguagem",
+        "dashboardLayout": "Layout do Dashboard",
+        "dateFormat": "Formato de data",
+        "timeFormat": "Formato de hora",
+        "timeZone": "Fuso Horário",
+        "weekStart": "Primeiro Dia da Semana",
+        "defaultCurrency": "Moeda Padrão",
+        "layoutSet": "Conjunto de Layout",
+        "authenticationProvider": "Provedor de Autenticação",
+        "customUrl": "URL Personalizada",
+        "customId": "ID Personalizada"
+    },
+    "links": {
+        "users": "Usuários",
+        "portalRoles": "Regras",
+        "layoutSet": "Conjunto de Layout",
+        "authenticationProvider": "Provedor de Autenticação",
+        "notes": "Notas"
+    },
+    "tooltips": {
+        "portalRoles": "As Regras de Portal especificadas serão aplicadas a todos os usuários deste portal."
+    },
+    "labels": {
+        "Create Portal": "Criar portal",
+        "User Interface": "Interface do Usuário",
+        "General": "Geral",
+        "Settings": "Configurações"
+    }
 }

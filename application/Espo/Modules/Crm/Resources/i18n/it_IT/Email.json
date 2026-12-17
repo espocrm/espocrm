@@ -1,13 +1,13 @@
 {
-  "labels": {
-    "Create Lead": "Crea Lead",
-    "Create Contact": "Crea Contatto",
-    "Create Task": "Crea Compito",
-    "Create Case": "Crea Caso",
-    "Add to Contact": "Aggiungi a Contatto",
-    "Add to Lead": "Aggiungi a Lead"
-  },
-  "fields": {
-    "tasks": "Compiti"
-  }
+    "labels": {
+        "Create Lead": "Crea Lead",
+        "Create Contact": "Crea Contatto",
+        "Add to Contact": "Aggiungi a Contatto",
+        "Add to Lead": "Aggiungi a Lead",
+        "Create Task": "Crea Compito",
+        "Create Case": "Crea Caso"
+    },
+    "fields": {
+        "tasks": "Compiti"
+    }
 }

@@ -1,8 +1,8 @@
 {
-  "labels": {
-    "Connect": "Conectar",
-    "Connected": "Conectado",
-    "Disconnect": "Desconectar",
-    "Disconnected": "Desconectado"
-  }
+    "labels": {
+        "Connect": "Conectar",
+        "Disconnect": "Desconectar",
+        "Disconnected": "Desconectado",
+        "Connected": "Conectado"
+    }
 }

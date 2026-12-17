@@ -1,57 +1,57 @@
 {
-  "fields": {
-    "name": "Nombre",
-    "status": "Estado",
-    "storeSentEmails": "Almacenar Correos Enviados",
-    "startAt": "Fecha de Comienzo",
-    "fromAddress": "De (Dirección)",
-    "fromName": "De (Nombre)",
-    "replyToAddress": "Responder a la dirección",
-    "replyToName": "Responder al Nombre",
-    "campaign": "Campaña",
-    "emailTemplate": "Plantilla de Correo",
-    "inboundEmail": "Cuenta de correo",
-    "targetLists": "Lista de Intereses",
-    "excludingTargetLists": "Listas de Intereses Excluídos",
-    "optOutEntirely": "Confirmación Completada",
-    "smtpAccount": "Cuenta SMTP"
-  },
-  "links": {
-    "targetLists": "Listas de Intereses",
-    "excludingTargetLists": "Listas de Intereses Excluídos",
-    "queueItems": "Items en cola",
-    "campaign": "Campaña",
-    "emailTemplate": "Plantilla de Correo",
-    "inboundEmail": "Cuenta de correo"
-  },
-  "options": {
-    "status": {
-      "Draft": "Borrador",
-      "Pending": "Pendiente",
-      "In Process": "En Proceso",
-      "Complete": "Completado",
-      "Canceled": "Cancelado",
-      "Failed": "Falló"
+    "fields": {
+        "name": "Nombre",
+        "status": "Estado",
+        "storeSentEmails": "Almacenar Correos Enviados",
+        "startAt": "Fecha de Comienzo",
+        "fromAddress": "De (Dirección)",
+        "fromName": "De (Nombre)",
+        "replyToAddress": "Responder a la dirección",
+        "replyToName": "Responder al Nombre",
+        "campaign": "Campaña",
+        "emailTemplate": "Plantilla de Correo",
+        "inboundEmail": "Cuenta de correo",
+        "targetLists": "Lista de Intereses",
+        "excludingTargetLists": "Listas de Intereses Excluídos",
+        "optOutEntirely": "Confirmación Completada",
+        "smtpAccount": "Cuenta SMTP"
+    },
+    "links": {
+        "targetLists": "Listas de Intereses",
+        "excludingTargetLists": "Listas de Intereses Excluídos",
+        "queueItems": "Items en cola",
+        "campaign": "Campaña",
+        "emailTemplate": "Plantilla de Correo",
+        "inboundEmail": "Cuenta de correo"
+    },
+    "options": {
+        "status": {
+            "Draft": "Borrador",
+            "Pending": "Pendiente",
+            "In Process": "En Proceso",
+            "Complete": "Completado",
+            "Canceled": "Cancelado",
+            "Failed": "Falló"
+        }
+    },
+    "labels": {
+        "Create MassEmail": "Crear correo masivo",
+        "Send Test": "Enviar prueba",
+        "System SMTP": "Sistema SMTP",
+        "system": "sistema",
+        "group": "grupo"
+    },
+    "messages": {
+        "selectAtLeastOneTarget": "Seleccione al menos un interés",
+        "testSent": "Correo(s) de prueba que se enviarán"
+    },
+    "tooltips": {
+        "optOutEntirely": "Los correos de destinatarios que cancelaron su suscripción serán marcados como rechazados y ya no recibirán correos masivos.",
+        "targetLists": "Los intereses que deben recibir los mensajes.",
+        "excludingTargetLists": "Los intereses que no deben recibir mensajes.",
+        "storeSentEmails": "Los correos se guardarán en el CRM."
+    },
+    "presetFilters": {
+        "complete": "Completo"
     }
-  },
-  "labels": {
-    "Create MassEmail": "Crear correo masivo",
-    "Send Test": "Enviar prueba",
-    "System SMTP": "Sistema SMTP",
-    "system": "sistema",
-    "group": "grupo"
-  },
-  "messages": {
-    "selectAtLeastOneTarget": "Seleccione al menos un interés",
-    "testSent": "Correo(s) de prueba que se enviarán"
-  },
-  "tooltips": {
-    "optOutEntirely": "Los correos de destinatarios que cancelaron su suscripción serán marcados como rechazados y ya no recibirán correos masivos.",
-    "targetLists": "Los intereses que deben recibir los mensajes.",
-    "excludingTargetLists": "Los intereses que no deben recibir mensajes.",
-    "storeSentEmails": "Los correos se guardarán en el CRM."
-  },
-  "presetFilters": {
-    "complete": "Completo"
-  }
 }

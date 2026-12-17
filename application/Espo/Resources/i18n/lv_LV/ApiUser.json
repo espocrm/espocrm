@@ -1,6 +1,6 @@
 {
-  "labels": {
-    "Create ApiUser": "Izveidot API lietotāju",
-    "OpenAPI spec": "OpenAPI specifikācija"
-  }
+    "labels": {
+        "Create ApiUser": "Izveidot API lietotāju",
+        "OpenAPI spec": "OpenAPI specifikācija"
+    }
 }

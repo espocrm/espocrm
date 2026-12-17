@@ -1,8 +1,8 @@
 {
-  "fields": {
-    "method": "Méthode"
-  },
-  "labels": {
-    "Create AuthenticationProvider": "Créer un prestataire"
-  }
+    "fields": {
+        "method": "Méthode"
+    },
+    "labels": {
+        "Create AuthenticationProvider": "Créer un prestataire"
+    }
 }

@@ -1,5 +1,5 @@
 {
-  "labels": {
-    "Create {entityType}": "Opret {entityTypeTranslated} "
-  }
+    "labels": {
+        "Create {entityType}": "Opret {entityTypeTranslated} "
+    }
 }

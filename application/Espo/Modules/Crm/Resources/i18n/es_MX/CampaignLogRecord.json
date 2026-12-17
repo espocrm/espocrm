@@ -1,44 +1,44 @@
 {
-  "fields": {
-    "action": "Acción",
-    "actionDate": "Fecha",
-    "data": "Datos",
-    "campaign": "Campaña",
-    "parent": "Interés",
-    "object": "Objeto",
-    "application": "Aplicacion",
-    "queueItem": "Item de la Lista",
-    "stringData": "Datos Alfanuméricos",
-    "stringAdditionalData": "Datos Alfanuméricos Adicionales",
-    "isTest": "Es una prueba"
-  },
-  "links": {
-    "queueItem": "Elemento de la Cola",
-    "parent": "Padre",
-    "object": "Objeto",
-    "campaign": "Campaña"
-  },
-  "options": {
-    "action": {
-      "Sent": "Enviado",
-      "Opened": "Abierto",
-      "Opted Out": "Rechazado",
-      "Bounced": "Rebotados",
-      "Clicked": "Leído",
-      "Lead Created": "Referencias Creadas",
-      "Opted In": "Opt-In aceptado"
+    "fields": {
+        "action": "Acción",
+        "actionDate": "Fecha",
+        "data": "Datos",
+        "campaign": "Campaña",
+        "parent": "Interés",
+        "object": "Objeto",
+        "application": "Aplicacion",
+        "queueItem": "Item de la Lista",
+        "stringData": "Datos Alfanuméricos",
+        "stringAdditionalData": "Datos Alfanuméricos Adicionales",
+        "isTest": "Es una prueba"
+    },
+    "links": {
+        "queueItem": "Elemento de la Cola",
+        "parent": "Padre",
+        "object": "Objeto",
+        "campaign": "Campaña"
+    },
+    "options": {
+        "action": {
+            "Sent": "Enviado",
+            "Opened": "Abierto",
+            "Opted Out": "Rechazado",
+            "Bounced": "Rebotados",
+            "Clicked": "Leído",
+            "Lead Created": "Referencias Creadas",
+            "Opted In": "Opt-In aceptado"
+        }
+    },
+    "labels": {
+        "All": "Todos"
+    },
+    "presetFilters": {
+        "sent": "Enviado",
+        "opened": "Abierto",
+        "optedOut": "Rechazado",
+        "optedIn": "Opt-In aceptado",
+        "bounced": "Rebotados",
+        "clicked": "Leído",
+        "leadCreated": "Referencia Creada"
     }
-  },
-  "labels": {
-    "All": "Todos"
-  },
-  "presetFilters": {
-    "sent": "Enviado",
-    "opened": "Abierto",
-    "optedOut": "Rechazado",
-    "bounced": "Rebotados",
-    "clicked": "Leído",
-    "leadCreated": "Referencia Creada",
-    "optedIn": "Opt-In aceptado"
-  }
 }

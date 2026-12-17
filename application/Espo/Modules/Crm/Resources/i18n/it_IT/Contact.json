@@ -1,52 +1,52 @@
 {
-  "fields": {
-    "name": "Nome",
-    "accountRole": "Titolo",
-    "accounts": "Account",
-    "phoneNumber": "Telefono",
-    "accountType": "Tipo di Account",
-    "doNotCall": "Non chiamare",
-    "address": "Indirizzo",
-    "opportunityRole": "Ruolo Opportunità",
-    "description": "Descrizione",
-    "targetLists": "Liste di Destinazione",
-    "targetList": "Lista di Destinazione",
-    "originalLead": "Lead originale",
-    "acceptanceStatus": "Stato Accettazione",
-    "accountIsInactive": "Account inattivo",
-    "acceptanceStatusMeetings": "Stato Accettazione (Riunioni)",
-    "acceptanceStatusCalls": "Stato Accettazione (Chiamate)",
-    "title": "Titolo Account",
-    "hasPortalUser": "Ha un Utente Portale",
-    "originalEmail": "Email Originale"
-  },
-  "links": {
-    "opportunities": "Opportunità",
-    "cases": "Casi",
-    "targetLists": "Liste di Destinazione",
-    "campaignLogRecords": "Log campagna",
-    "campaign": "Campagna",
-    "account": "Account (Primario)",
-    "accounts": "Account",
-    "casesPrimary": "Casi (Primario)",
-    "portalUser": "Utente Portale",
-    "originalLead": "Lead originale",
-    "documents": "Documenti",
-    "tasksPrimary": "Attività (espanso)",
-    "opportunitiesPrimary": "Opportunità (Primaria)"
-  },
-  "labels": {
-    "Create Contact": "Crea Contatto"
-  },
-  "options": {
-    "opportunityRole": {
-      "Decision Maker": "Responsabile",
-      "Evaluator": "Valutatore"
+    "fields": {
+        "name": "Nome",
+        "title": "Titolo Account",
+        "accounts": "Account",
+        "phoneNumber": "Telefono",
+        "accountType": "Tipo di Account",
+        "doNotCall": "Non chiamare",
+        "address": "Indirizzo",
+        "opportunityRole": "Ruolo Opportunità",
+        "accountRole": "Titolo",
+        "description": "Descrizione",
+        "targetLists": "Liste di Destinazione",
+        "targetList": "Lista di Destinazione",
+        "hasPortalUser": "Ha un Utente Portale",
+        "originalLead": "Lead originale",
+        "acceptanceStatus": "Stato Accettazione",
+        "accountIsInactive": "Account inattivo",
+        "acceptanceStatusMeetings": "Stato Accettazione (Riunioni)",
+        "acceptanceStatusCalls": "Stato Accettazione (Chiamate)",
+        "originalEmail": "Email Originale"
+    },
+    "links": {
+        "opportunities": "Opportunità",
+        "cases": "Casi",
+        "targetLists": "Liste di Destinazione",
+        "campaignLogRecords": "Log campagna",
+        "campaign": "Campagna",
+        "account": "Account (Primario)",
+        "accounts": "Account",
+        "casesPrimary": "Casi (Primario)",
+        "tasksPrimary": "Attività (espanso)",
+        "opportunitiesPrimary": "Opportunità (Primaria)",
+        "portalUser": "Utente Portale",
+        "originalLead": "Lead originale",
+        "documents": "Documenti"
+    },
+    "labels": {
+        "Create Contact": "Crea Contatto"
+    },
+    "options": {
+        "opportunityRole": {
+            "Decision Maker": "Responsabile",
+            "Evaluator": "Valutatore"
+        }
+    },
+    "presetFilters": {
+        "portalUsers": "Utenti Portale",
+        "notPortalUsers": "Utenti Non Portale",
+        "accountActive": "Attivo"
     }
-  },
-  "presetFilters": {
-    "portalUsers": "Utenti Portale",
-    "notPortalUsers": "Utenti Non Portale",
-    "accountActive": "Attivo"
-  }
 }

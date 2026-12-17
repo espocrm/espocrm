@@ -1,63 +1,63 @@
 {
-  "fields": {
-    "name": "Naam",
-    "number": "Nummer",
-    "status": "Status",
-    "account": "Relatie",
-    "contact": "Contact",
-    "contacts": "Contacten",
-    "priority": "Prioriteit",
-    "type": "Type",
-    "description": "Beschrijving",
-    "lead": "Lead",
-    "attachments": "Bijlagen",
-    "inboundEmail": "Groep e-mailaccount",
-    "originalEmail": "Originele e-mail",
-    "isInternal": "Verborgen voor portaal"
-  },
-  "links": {
-    "account": "Relatie",
-    "contact": "Contact (Primair)",
-    "Contacts": "Contacten",
-    "meetings": "Vergaderingen",
-    "calls": "Gesprekken",
-    "tasks": "Taken",
-    "emails": "E-mails",
-    "articles": "Kennisbank artikelen",
-    "lead": "Lead",
-    "attachments": "Bijlagen",
-    "inboundEmail": "Groep e-mailaccount"
-  },
-  "options": {
-    "status": {
-      "New": "Nieuw",
-      "Assigned": "Toegewezen",
-      "Pending": "In behandeling",
-      "Closed": "Gesloten",
-      "Rejected": "Afgewezen",
-      "Duplicate": "Dupliceer"
+    "fields": {
+        "name": "Naam",
+        "number": "Nummer",
+        "status": "Status",
+        "account": "Relatie",
+        "contact": "Contact",
+        "contacts": "Contacten",
+        "priority": "Prioriteit",
+        "type": "Type",
+        "description": "Beschrijving",
+        "inboundEmail": "Groep e-mailaccount",
+        "lead": "Lead",
+        "attachments": "Bijlagen",
+        "originalEmail": "Originele e-mail",
+        "isInternal": "Verborgen voor portaal"
     },
-    "priority": {
-      "Low": "Laag",
-      "Normal": "Normaal",
-      "High": "Hoog",
-      "Urgent": "Urgent"
+    "links": {
+        "inboundEmail": "Groep e-mailaccount",
+        "account": "Relatie",
+        "contact": "Contact (Primair)",
+        "Contacts": "Contacten",
+        "meetings": "Vergaderingen",
+        "calls": "Gesprekken",
+        "tasks": "Taken",
+        "emails": "E-mails",
+        "articles": "Kennisbank artikelen",
+        "lead": "Lead",
+        "attachments": "Bijlagen"
     },
-    "type": {
-      "Question": "Vraag",
-      "Incident": "Incident",
-      "Problem": "Probleem"
+    "options": {
+        "status": {
+            "New": "Nieuw",
+            "Assigned": "Toegewezen",
+            "Pending": "In behandeling",
+            "Closed": "Gesloten",
+            "Rejected": "Afgewezen",
+            "Duplicate": "Dupliceer"
+        },
+        "priority": {
+            "Low": "Laag",
+            "Normal": "Normaal",
+            "High": "Hoog",
+            "Urgent": "Urgent"
+        },
+        "type": {
+            "Question": "Vraag",
+            "Incident": "Incident",
+            "Problem": "Probleem"
+        }
+    },
+    "labels": {
+        "Create Case": "Creëer Ticket",
+        "Close": "Afsluiten",
+        "Reject": "Afwijzen",
+        "Closed": "Gesloten",
+        "Rejected": "Afgewezen"
+    },
+    "presetFilters": {
+        "open": "Open",
+        "closed": "Gesloten"
     }
-  },
-  "labels": {
-    "Create Case": "Creëer Ticket",
-    "Close": "Afsluiten",
-    "Reject": "Afwijzen",
-    "Closed": "Gesloten",
-    "Rejected": "Afgewezen"
-  },
-  "presetFilters": {
-    "open": "Open",
-    "closed": "Gesloten"
-  }
 }

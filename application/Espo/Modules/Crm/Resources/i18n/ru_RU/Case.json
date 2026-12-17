@@ -1,63 +1,63 @@
 {
-  "fields": {
-    "name": "Название",
-    "number": "Номер",
-    "status": "Статус",
-    "account": "Контрагент",
-    "contact": "Контакт",
-    "contacts": "Контакты",
-    "priority": "Приоритет",
-    "type": "Тип",
-    "description": "Описание",
-    "lead": "Лид",
-    "attachments": "Вложения",
-    "inboundEmail": "Учетная запись эл. почты группы",
-    "originalEmail": "Оригинальное электронное письмо",
-    "isInternal": "Скрыто от портала"
-  },
-  "links": {
-    "account": "Контрагент",
-    "contact": "Контакт (основной)",
-    "Contacts": "Контакты",
-    "meetings": "Встречи",
-    "calls": "Звонки",
-    "tasks": "Задачи",
-    "emails": "Эл. письма",
-    "articles": "Статьи базы знаний",
-    "lead": "Лид",
-    "attachments": "Вложения",
-    "inboundEmail": "Учетная запись эл. почты группы"
-  },
-  "options": {
-    "status": {
-      "New": "Новое",
-      "Assigned": "Назначено",
-      "Pending": "В ожидании",
-      "Closed": "Закрыто",
-      "Rejected": "Отклонено",
-      "Duplicate": "Дубликат"
+    "fields": {
+        "name": "Название",
+        "number": "Номер",
+        "status": "Статус",
+        "account": "Контрагент",
+        "contact": "Контакт",
+        "contacts": "Контакты",
+        "priority": "Приоритет",
+        "type": "Тип",
+        "description": "Описание",
+        "inboundEmail": "Учетная запись эл. почты группы",
+        "lead": "Лид",
+        "attachments": "Вложения",
+        "originalEmail": "Оригинальное электронное письмо",
+        "isInternal": "Скрыто от портала"
     },
-    "priority": {
-      "Low": "Низкий",
-      "Normal": "Обычный",
-      "High": "Высокий",
-      "Urgent": "Срочно"
+    "links": {
+        "inboundEmail": "Учетная запись эл. почты группы",
+        "account": "Контрагент",
+        "contact": "Контакт (основной)",
+        "Contacts": "Контакты",
+        "meetings": "Встречи",
+        "calls": "Звонки",
+        "tasks": "Задачи",
+        "emails": "Эл. письма",
+        "articles": "Статьи базы знаний",
+        "lead": "Лид",
+        "attachments": "Вложения"
     },
-    "type": {
-      "Question": "Вопрос",
-      "Incident": "Происшествие",
-      "Problem": "Проблема"
+    "options": {
+        "status": {
+            "New": "Новое",
+            "Assigned": "Назначено",
+            "Pending": "В ожидании",
+            "Closed": "Закрыто",
+            "Rejected": "Отклонено",
+            "Duplicate": "Дубликат"
+        },
+        "priority": {
+            "Low": "Низкий",
+            "Normal": "Обычный",
+            "High": "Высокий",
+            "Urgent": "Срочно"
+        },
+        "type": {
+            "Question": "Вопрос",
+            "Incident": "Происшествие",
+            "Problem": "Проблема"
+        }
+    },
+    "labels": {
+        "Create Case": "Создать обращение",
+        "Close": "Закрыть",
+        "Reject": "Отклонить",
+        "Closed": "Закрыто",
+        "Rejected": "Отклонено"
+    },
+    "presetFilters": {
+        "open": "Открытые",
+        "closed": "Закрытые"
     }
-  },
-  "labels": {
-    "Create Case": "Создать обращение",
-    "Close": "Закрыть",
-    "Reject": "Отклонить",
-    "Closed": "Закрыто",
-    "Rejected": "Отклонено"
-  },
-  "presetFilters": {
-    "open": "Открытые",
-    "closed": "Закрытые"
-  }
 }

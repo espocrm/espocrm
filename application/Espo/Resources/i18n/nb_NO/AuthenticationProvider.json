@@ -1,8 +1,8 @@
 {
-  "fields": {
-    "method": "Metode"
-  },
-  "labels": {
-    "Create AuthenticationProvider": "Opprett leverandør"
-  }
+    "fields": {
+        "method": "Metode"
+    },
+    "labels": {
+        "Create AuthenticationProvider": "Opprett leverandør"
+    }
 }

@@ -1,26 +1,26 @@
 {
-  "fields": {
-    "name": "Tên",
-    "status": "Trạng thái",
-    "job": "Công việc",
-    "scheduling": "Scheduling (crontab notation)"
-  },
-  "links": {
-    "log": "Nhật ký"
-  },
-  "labels": {
-    "Create ScheduledJob": "Lên lịch công việc"
-  },
-  "options": {
-    "job": {
-      "Cleanup": "Dọn dẹp",
-      "CheckInboundEmails": "Kiểm tra hộp thư đến",
-      "SendEmailReminders": "Gửi email nhắc hẹn",
-      "CheckNewVersion": "Kiểm tra phiên bản mới"
+    "fields": {
+        "name": "Tên",
+        "status": "Trạng thái",
+        "job": "Công việc",
+        "scheduling": "Scheduling (crontab notation)"
     },
-    "status": {
-      "Active": "Đang hoạt động",
-      "Inactive": "Chưa hoạt động"
+    "links": {
+        "log": "Nhật ký"
+    },
+    "labels": {
+        "Create ScheduledJob": "Lên lịch công việc"
+    },
+    "options": {
+        "job": {
+            "Cleanup": "Dọn dẹp",
+            "CheckInboundEmails": "Kiểm tra hộp thư đến",
+            "SendEmailReminders": "Gửi email nhắc hẹn",
+            "CheckNewVersion": "Kiểm tra phiên bản mới"
+        },
+        "status": {
+            "Active": "Đang hoạt động",
+            "Inactive": "Chưa hoạt động"
+        }
     }
-  }
 }

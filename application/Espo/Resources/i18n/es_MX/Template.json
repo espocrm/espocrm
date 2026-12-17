@@ -1,40 +1,36 @@
 {
-  "fields": {
-    "name": "Nombre",
-    "body": "Cuerpo",
-    "entityType": "Tipo de Entidad",
-    "header": "Encabezado",
-    "footer": "Pié",
-    "leftMargin": "Margen Izquierdo",
-    "topMargin": "Margen Superior",
-    "rightMargin": "Margen Derecho",
-    "bottomMargin": "Margen Inferior",
-    "printFooter": "Imprimir Pié",
-    "footerPosition": "Posición del Pié",
-    "variables": "Marcadores Disponibles",
-    "pageOrientation": "Orientación de la Página",
-    "pageFormat": "Formato de Papel",
-    "fontFace": "Fuente"
-  },
-  "labels": {
-    "Create Template": "Crear Plantilla"
-  },
-  "tooltips": {
-    "footer": "Use {pageNumber} para imprimir el número de página.",
-    "variables": "Copiar/Pegar necesita un marcador para el Encabezado, Cuerpo o Pie."
-  },
-  "options": {
-    "pageOrientation": {
-      "Portrait": "Vertical",
-      "Landscape": "Horizontal"
+    "fields": {
+        "name": "Nombre",
+        "body": "Cuerpo",
+        "entityType": "Tipo de Entidad",
+        "header": "Encabezado",
+        "footer": "Pié",
+        "leftMargin": "Margen Izquierdo",
+        "topMargin": "Margen Superior",
+        "rightMargin": "Margen Derecho",
+        "bottomMargin": "Margen Inferior",
+        "printFooter": "Imprimir Pié",
+        "footerPosition": "Posición del Pié",
+        "variables": "Marcadores Disponibles",
+        "pageOrientation": "Orientación de la Página",
+        "pageFormat": "Formato de Papel",
+        "fontFace": "Fuente"
     },
-    "placeholders": {
-      "today": "Hoy (fecha)",
-      "now": "Ahora (fecha-hr)"
+    "labels": {
+        "Create Template": "Crear Plantilla"
     },
-    "fontFace": {
-      "dejavusans": "DejaVuSans",
-      "dejavusansextralight": "DejaVu Sans Condensed"
+    "options": {
+        "pageOrientation": {
+            "Portrait": "Vertical",
+            "Landscape": "Horizontal"
+        },
+        "placeholders": {
+            "today": "Hoy (fecha)",
+            "now": "Ahora (fecha-hr)"
+        }
+    },
+    "tooltips": {
+        "footer": "Use {pageNumber} para imprimir el número de página.",
+        "variables": "Copiar/Pegar necesita un marcador para el Encabezado, Cuerpo o Pie."
     }
-  }
 }

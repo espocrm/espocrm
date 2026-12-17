@@ -1,7 +1,7 @@
 {
-  "fields": {
-    "futureDays": "Следващите X Дни",
-    "useLastStage": "Групиране по последната фаза",
-    "team": "Екип"
-  }
+    "fields": {
+        "team": "Екип",
+        "futureDays": "Следващите X Дни",
+        "useLastStage": "Групиране по последната фаза"
+    }
 }

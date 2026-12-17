@@ -1,23 +1,23 @@
 {
-  "modes": {
-    "month": "Месец",
-    "week": "Седмица",
-    "agendaWeek": "Седмица",
-    "day": "Ден",
-    "agendaDay": "Ден",
-    "timeline": "Хронология"
-  },
-  "labels": {
-    "Today": "Днес",
-    "Create": "Създаване",
-    "Shared": "Споделено с други потребители",
-    "Add User": "Добавяне на потребител",
-    "current": "Текущ",
-    "time": "време",
-    "User List": "Списък с потребители",
-    "View Calendar": "Вижте календара",
-    "Create Shared View": "Създаване на споделен изглед",
-    "Edit Shared View": "Редактиране на споделения изглед",
-    "Shared Mode Options": "Опции за споделен режим"
-  }
+    "modes": {
+        "month": "Месец",
+        "week": "Седмица",
+        "agendaWeek": "Седмица",
+        "day": "Ден",
+        "agendaDay": "Ден",
+        "timeline": "Хронология"
+    },
+    "labels": {
+        "Today": "Днес",
+        "Create": "Създаване",
+        "Shared": "Споделено с други потребители",
+        "Add User": "Добавяне на потребител",
+        "current": "Текущ",
+        "time": "време",
+        "User List": "Списък с потребители",
+        "View Calendar": "Вижте календара",
+        "Create Shared View": "Създаване на споделен изглед",
+        "Edit Shared View": "Редактиране на споделения изглед",
+        "Shared Mode Options": "Опции за споделен режим"
+    }
 }

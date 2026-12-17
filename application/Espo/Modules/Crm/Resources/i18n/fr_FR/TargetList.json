@@ -1,35 +1,35 @@
 {
-  "fields": {
-    "name": "Nom",
-    "entryCount": "Compteur d'entrées",
-    "campaigns": "Campagnes",
-    "endDate": "Date de fin",
-    "targetLists": "Listes de diffusion",
-    "optedOutCount": "Décompté",
-    "targetStatus": "Statut cible",
-    "isOptedOut": "Est exclu",
-    "sourceCampaign": "Campagne Source",
-    "category": "Catégorie"
-  },
-  "links": {
-    "accounts": "Comptes",
-    "leads": "Prospects",
-    "campaigns": "Campagnes",
-    "massEmails": "Emails groupés",
-    "category": "Catégorie"
-  },
-  "options": {
-    "type": {
-      "Television": "Télévision"
+    "fields": {
+        "name": "Nom",
+        "entryCount": "Compteur d'entrées",
+        "optedOutCount": "Décompté",
+        "campaigns": "Campagnes",
+        "endDate": "Date de fin",
+        "targetLists": "Listes de diffusion",
+        "targetStatus": "Statut cible",
+        "isOptedOut": "Est exclu",
+        "sourceCampaign": "Campagne Source",
+        "category": "Catégorie"
     },
-    "targetStatus": {
-      "Opted Out": "Choisi de se retirer",
-      "Listed": "Listé"
+    "links": {
+        "accounts": "Comptes",
+        "leads": "Prospects",
+        "campaigns": "Campagnes",
+        "massEmails": "Emails groupés",
+        "category": "Catégorie"
+    },
+    "options": {
+        "type": {
+            "Television": "Télévision"
+        },
+        "targetStatus": {
+            "Opted Out": "Choisi de se retirer",
+            "Listed": "Listé"
+        }
+    },
+    "labels": {
+        "Create TargetList": "Créer une liste de diffusion",
+        "Opted Out": "Désinscrit",
+        "Cancel Opt-Out": "Annuler Opt-Out"
     }
-  },
-  "labels": {
-    "Create TargetList": "Créer une liste de diffusion",
-    "Opted Out": "Désinscrit",
-    "Cancel Opt-Out": "Annuler Opt-Out"
-  }
 }

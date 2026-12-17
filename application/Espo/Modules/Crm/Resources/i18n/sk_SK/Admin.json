@@ -1,7 +1,7 @@
 {
-  "layouts": {
-    "detailConvert": "Konvertovať prvý kontakt",
-    "listForAccount": "Zoznam (pre účet)",
-    "listForContact": "Zoznam (pre kontakt)"
-  }
+    "layouts": {
+        "detailConvert": "Konvertovať prvý kontakt",
+        "listForAccount": "Zoznam (pre účet)",
+        "listForContact": "Zoznam (pre kontakt)"
+    }
 }

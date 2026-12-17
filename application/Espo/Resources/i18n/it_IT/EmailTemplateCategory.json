@@ -1,14 +1,14 @@
 {
-  "labels": {
-    "Create EmailTemplateCategory": "Crea categoria",
-    "Manage Categories": "Gestisci categoria",
-    "EmailTemplates": "Modelli email"
-  },
-  "fields": {
-    "order": "Ordina",
-    "childList": "Lista Figli"
-  },
-  "links": {
-    "emailTemplates": "Modelli Email"
-  }
+    "labels": {
+        "Create EmailTemplateCategory": "Crea categoria",
+        "Manage Categories": "Gestisci categoria",
+        "EmailTemplates": "Modelli email"
+    },
+    "fields": {
+        "order": "Ordina",
+        "childList": "Lista Figli"
+    },
+    "links": {
+        "emailTemplates": "Modelli Email"
+    }
 }

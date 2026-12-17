@@ -1,10 +1,10 @@
 {
-  "links": {
-    "meetings": "Riunioni",
-    "calls": "Chiamate",
-    "tasks": "Compiti"
-  },
-  "labels": {
-    "Create {entityType}": "Crea {entityTypeTranslated}"
-  }
+    "links": {
+        "meetings": "Riunioni",
+        "calls": "Chiamate",
+        "tasks": "Compiti"
+    },
+    "labels": {
+        "Create {entityType}": "Crea {entityTypeTranslated}"
+    }
 }

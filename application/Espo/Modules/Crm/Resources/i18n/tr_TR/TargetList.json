@@ -1,40 +1,40 @@
 {
-  "fields": {
-    "name": "Ad",
-    "description": "Açıklama",
-    "entryCount": "Giriş sayısı",
-    "campaigns": "Kampanyalar",
-    "endDate": "Bitiş tarihi",
-    "targetLists": "Hedef Listeler",
-    "includingActionList": "Dahil",
-    "excludingActionList": "Dışlanıyor...",
-    "optedOutCount": "Devre Dışı Bırakma Sayısı",
-    "targetStatus": "Hedef Durumu",
-    "isOptedOut": "Devre Dışı Bırakıldı"
-  },
-  "links": {
-    "accounts": "Hesaplar",
-    "contacts": "Kişiler",
-    "leads": "Potansiyeller",
-    "campaigns": "Kampanyalar",
-    "massEmails": "Toplu Epostalar"
-  },
-  "options": {
-    "type": {
-      "Email": "Eposta",
-      "Television": "Televizyon!",
-      "Radio": "radyo",
-      "Newsletter": "Newsletter (Bülten)"
+    "fields": {
+        "name": "Ad",
+        "description": "Açıklama",
+        "entryCount": "Giriş sayısı",
+        "optedOutCount": "Devre Dışı Bırakma Sayısı",
+        "campaigns": "Kampanyalar",
+        "endDate": "Bitiş tarihi",
+        "targetLists": "Hedef Listeler",
+        "includingActionList": "Dahil",
+        "excludingActionList": "Dışlanıyor...",
+        "targetStatus": "Hedef Durumu",
+        "isOptedOut": "Devre Dışı Bırakıldı"
     },
-    "targetStatus": {
-      "Opted Out": "Devre Dışı Bırakıldı",
-      "Listed": "Listelenmiş"
+    "links": {
+        "accounts": "Hesaplar",
+        "contacts": "Kişiler",
+        "leads": "Potansiyeller",
+        "campaigns": "Kampanyalar",
+        "massEmails": "Toplu Epostalar"
+    },
+    "options": {
+        "type": {
+            "Email": "Eposta",
+            "Television": "Televizyon!",
+            "Radio": "radyo",
+            "Newsletter": "Newsletter (Bülten)"
+        },
+        "targetStatus": {
+            "Opted Out": "Devre Dışı Bırakıldı",
+            "Listed": "Listelenmiş"
+        }
+    },
+    "labels": {
+        "Create TargetList": "Hedef Liste Yarat",
+        "Opted Out": "Devre dışı bırakıldı",
+        "Cancel Opt-Out": "Devre dışı bırakmayı İptal Et",
+        "Opt-Out": "Devre Dışı"
     }
-  },
-  "labels": {
-    "Create TargetList": "Hedef Liste Yarat",
-    "Opted Out": "Devre dışı bırakıldı",
-    "Cancel Opt-Out": "Devre dışı bırakmayı İptal Et",
-    "Opt-Out": "Devre Dışı"
-  }
 }

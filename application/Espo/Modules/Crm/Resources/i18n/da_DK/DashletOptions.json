@@ -1,6 +1,6 @@
 {
-  "fields": {
-    "futureDays": "Næste X dage",
-    "useLastStage": "Gruppe med sidste opnået stadie"
-  }
+    "fields": {
+        "futureDays": "Næste X dage",
+        "useLastStage": "Gruppe med sidste opnået stadie"
+    }
 }

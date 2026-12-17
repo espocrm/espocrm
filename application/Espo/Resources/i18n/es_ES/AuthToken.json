@@ -1,22 +1,23 @@
 {
-  "fields": {
-    "user": "Usuario",
-    "ipAddress": "Dirección IP",
-    "lastAccess": "Fecha del último acceso",
-    "createdAt": "Fecha de acceso",
-    "isActive": "Está activo"
-  },
-  "links": {
-    "actionHistoryRecords": "Histórico"
-  },
-  "presetFilters": {
-    "active": "Activo",
-    "inactive": "Inactivo"
-  },
-  "labels": {
-    "Set Inactive": "Establecer Inactivo"
-  },
-  "massActions": {
-    "setInactive": "Establecer Inactivo"
-  }
+    "fields": {
+        "user": "Usuario",
+        "ipAddress": "Dirección IP",
+        "lastAccess": "Fecha del último acceso",
+        "createdAt": "Fecha de acceso",
+        "isActive": "Está activo",
+        "portal": "Portal"
+    },
+    "links": {
+        "actionHistoryRecords": "Histórico"
+    },
+    "presetFilters": {
+        "active": "Activo",
+        "inactive": "Inactivo"
+    },
+    "labels": {
+        "Set Inactive": "Establecer Inactivo"
+    },
+    "massActions": {
+        "setInactive": "Establecer Inactivo"
+    }
 }

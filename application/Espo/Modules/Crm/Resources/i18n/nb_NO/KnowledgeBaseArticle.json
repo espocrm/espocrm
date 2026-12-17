@@ -1,46 +1,46 @@
 {
-  "labels": {
-    "Create KnowledgeBaseArticle": "Opprett artikkel",
-    "Any": "Hva som helst",
-    "Send in Email": "Send i epost",
-    "Move Up": "Flytt opp",
-    "Move Down": "Flytt ned",
-    "Move to Top": "Flytt til toppen",
-    "Move to Bottom": "Flytt til bunnen"
-  },
-  "fields": {
-    "name": "Navn",
-    "attachments": "Vedlegg",
-    "publishDate": "Publiseringsdato",
-    "expirationDate": "Utløpsdato",
-    "description": "Beskrivelse",
-    "body": "Brødtekst",
-    "categories": "Kategorier",
-    "language": "Språk",
-    "portals": "Portaler",
-    "bodyPlain": "Brødtekst (ren tekst)"
-  },
-  "links": {
-    "cases": "Saker",
-    "opportunities": "Muligheter",
-    "categories": "Kategorier",
-    "portals": "Portaler"
-  },
-  "options": {
-    "status": {
-      "In Review": "Venter på godkjenning",
-      "Draft": "Utkast",
-      "Archived": "Arkivert",
-      "Published": "Publisert"
+    "labels": {
+        "Create KnowledgeBaseArticle": "Opprett artikkel",
+        "Any": "Hva som helst",
+        "Send in Email": "Send i epost",
+        "Move Up": "Flytt opp",
+        "Move Down": "Flytt ned",
+        "Move to Top": "Flytt til toppen",
+        "Move to Bottom": "Flytt til bunnen"
     },
-    "type": {
-      "Article": "Artikkel"
+    "fields": {
+        "name": "Navn",
+        "attachments": "Vedlegg",
+        "publishDate": "Publiseringsdato",
+        "expirationDate": "Utløpsdato",
+        "description": "Beskrivelse",
+        "body": "Brødtekst",
+        "categories": "Kategorier",
+        "language": "Språk",
+        "portals": "Portaler",
+        "bodyPlain": "Brødtekst (ren tekst)"
+    },
+    "links": {
+        "cases": "Saker",
+        "opportunities": "Muligheter",
+        "categories": "Kategorier",
+        "portals": "Portaler"
+    },
+    "options": {
+        "status": {
+            "In Review": "Venter på godkjenning",
+            "Draft": "Utkast",
+            "Archived": "Arkivert",
+            "Published": "Publisert"
+        },
+        "type": {
+            "Article": "Artikkel"
+        }
+    },
+    "tooltips": {
+        "portals": "Artikkelen vil kun være tilgjengelig i angitte portaler."
+    },
+    "presetFilters": {
+        "published": "Publisert"
     }
-  },
-  "presetFilters": {
-    "published": "Publisert"
-  },
-  "tooltips": {
-    "portals": "Artikkelen vil kun være tilgjengelig i angitte portaler."
-  }
 }

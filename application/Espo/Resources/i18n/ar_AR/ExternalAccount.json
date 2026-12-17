@@ -1,8 +1,8 @@
 {
-  "labels": {
-    "Connect": "إتصال",
-    "Connected": "متصل",
-    "Disconnect": "قطع الاتصال",
-    "Disconnected": "انقطع الاتصال"
-  }
+    "labels": {
+        "Connect": "إتصال",
+        "Disconnect": "قطع الاتصال",
+        "Disconnected": "انقطع الاتصال",
+        "Connected": "متصل"
+    }
 }

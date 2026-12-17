@@ -1,8 +1,8 @@
 {
-  "options": {
-    "job": {
-      "ProcessMassEmail": "Send Masse-Emails",
-      "ControlKnowledgeBaseArticleStatus": "Kontroller Videnbase Artikels Status"
+    "options": {
+        "job": {
+            "ProcessMassEmail": "Send Masse-Emails",
+            "ControlKnowledgeBaseArticleStatus": "Kontroller Videnbase Artikels Status"
+        }
     }
-  }
 }

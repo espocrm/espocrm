@@ -1,63 +1,63 @@
 {
-  "fields": {
-    "name": "Име",
-    "parent": "Родител",
-    "status": "Статус",
-    "dateStart": "Начална дата",
-    "dateEnd": "Крайна дата",
-    "duration": "Продължителност",
-    "description": "Описание",
-    "users": "Потребители",
-    "contacts": "Контакти",
-    "leads": "Потенциални продажби",
-    "reminders": "Напомняния",
-    "account": "Клиент",
-    "acceptanceStatus": "Статус за приемане",
-    "dateStartDate": "Начална дата (цял ден)",
-    "dateEndDate": "Крайна дата (цял ден)",
-    "isAllDay": "Цял ден",
-    "sourceEmail": "Източник на имейла",
-    "joinUrl": "URL адрес за присъединяване",
-    "externalService": "Онлайн местоположение"
-  },
-  "options": {
-    "status": {
-      "Planned": "Планирана",
-      "Held": "Състояла се",
-      "Not Held": "Несъстояла се"
+    "fields": {
+        "name": "Име",
+        "parent": "Родител",
+        "status": "Статус",
+        "dateStart": "Начална дата",
+        "dateEnd": "Крайна дата",
+        "duration": "Продължителност",
+        "description": "Описание",
+        "users": "Потребители",
+        "contacts": "Контакти",
+        "leads": "Потенциални продажби",
+        "reminders": "Напомняния",
+        "account": "Клиент",
+        "acceptanceStatus": "Статус за приемане",
+        "dateStartDate": "Начална дата (цял ден)",
+        "dateEndDate": "Крайна дата (цял ден)",
+        "isAllDay": "Цял ден",
+        "sourceEmail": "Източник на имейла",
+        "joinUrl": "URL адрес за присъединяване",
+        "externalService": "Онлайн местоположение"
     },
-    "acceptanceStatus": {
-      "None": "Нито един",
-      "Accepted": "Приета",
-      "Declined": "Отхвърлена",
-      "Tentative": "Несигурна"
+    "options": {
+        "status": {
+            "Planned": "Планирана",
+            "Held": "Състояла се",
+            "Not Held": "Несъстояла се"
+        },
+        "acceptanceStatus": {
+            "None": "Нито един",
+            "Accepted": "Приета",
+            "Declined": "Отхвърлена",
+            "Tentative": "Несигурна"
+        }
+    },
+    "massActions": {
+        "setHeld": "Задай като състояла се",
+        "setNotHeld": "Задай като несъстояла се"
+    },
+    "labels": {
+        "Create Meeting": "Създаване на среща",
+        "Set Held": "Задай като състояла се",
+        "Set Not Held": "Задай като състояла се",
+        "Send Invitations": "Изпращането на покани",
+        "Send Cancellation": "Изпрати Отказ",
+        "on time": "на време",
+        "before": "преди",
+        "All-Day": "Цял ден",
+        "Acceptance": "Приемане"
+    },
+    "presetFilters": {
+        "planned": "Планирани",
+        "held": "Състояли се",
+        "todays": "Днешните"
+    },
+    "messages": {
+        "sendInvitationsToSelectedAttendees": "Имейли с покани ще бъдат изпратени до избраните участници.",
+        "sendCancellationsToSelectedAttendees": "Имейли за анулиране ще бъдат изпратени до избраните участници.",
+        "selectAcceptanceStatus": "Задайте състоянието на приемане.",
+        "nothingHasBeenSent": "Нищо не беше изпратено",
+        "invitationsSentTo": "Изпратени са покани по имейл до: {recipients}.\n\nНе можаха да бъдат изпратени до: {failedRecipients}."
     }
-  },
-  "massActions": {
-    "setHeld": "Задай като състояла се",
-    "setNotHeld": "Задай като несъстояла се"
-  },
-  "labels": {
-    "Create Meeting": "Създаване на среща",
-    "Set Held": "Задай като състояла се",
-    "Set Not Held": "Задай като състояла се",
-    "Send Invitations": "Изпращането на покани",
-    "on time": "на време",
-    "before": "преди",
-    "All-Day": "Цял ден",
-    "Send Cancellation": "Изпрати Отказ",
-    "Acceptance": "Приемане"
-  },
-  "presetFilters": {
-    "planned": "Планирани",
-    "held": "Състояли се",
-    "todays": "Днешните"
-  },
-  "messages": {
-    "nothingHasBeenSent": "Нищо не беше изпратено",
-    "selectAcceptanceStatus": "Задайте състоянието на приемане.",
-    "sendInvitationsToSelectedAttendees": "Имейли с покани ще бъдат изпратени до избраните участници.",
-    "sendCancellationsToSelectedAttendees": "Имейли за анулиране ще бъдат изпратени до избраните участници.",
-    "invitationsSentTo": "Изпратени са покани по имейл до: {recipients}.\n\nНе можаха да бъдат изпратени до: {failedRecipients}."
-  }
 }

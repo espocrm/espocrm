@@ -1,20 +1,20 @@
 {
-  "fields": {
-    "code": "Code",
-    "status": "Status",
-    "label": "Etiket",
-    "symbol": "Symbool",
-    "isBase": "Is Base",
-    "rate": "Tarief",
-    "rateDate": "Rentevoet Datum"
-  },
-  "links": {
-    "rates": "Tarieven"
-  },
-  "options": {
-    "status": {
-      "Active": "Actief",
-      "Inactive": "Inactief"
+    "fields": {
+        "code": "Code",
+        "status": "Status",
+        "label": "Etiket",
+        "symbol": "Symbool",
+        "isBase": "Is Base",
+        "rate": "Tarief",
+        "rateDate": "Rentevoet Datum"
+    },
+    "links": {
+        "rates": "Tarieven"
+    },
+    "options": {
+        "status": {
+            "Active": "Actief",
+            "Inactive": "Inactief"
+        }
     }
-  }
 }

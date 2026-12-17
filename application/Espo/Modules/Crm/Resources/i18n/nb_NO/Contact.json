@@ -1,56 +1,56 @@
 {
-  "fields": {
-    "name": "Navn",
-    "emailAddress": "Epost",
-    "accountRole": "Tittel",
-    "account": "Konto",
-    "accounts": "Kontoer",
-    "phoneNumber": "Telefon",
-    "accountType": "Kontotype",
-    "doNotCall": "Ikke forstyrr!",
-    "address": "Adresse",
-    "opportunityRole": "Mulighetsrolle",
-    "description": "Beskrivelse",
-    "campaign": "Kampanje",
-    "targetLists": "Målgrupper",
-    "targetList": "Målgruppe",
-    "portalUser": "Portalbruker",
-    "originalLead": "Original ledetråd",
-    "acceptanceStatus": "Akseptstatus",
-    "accountIsInactive": "Konto inaktiv",
-    "acceptanceStatusMeetings": "Akseptstatus(Møter)",
-    "acceptanceStatusCalls": "Akseptstatus (Telefon Samtaler)",
-    "title": "Konto Tittel",
-    "hasPortalUser": "Har Portal Bruker",
-    "originalEmail": "Opprinnelig e-post"
-  },
-  "links": {
-    "opportunities": "Muligheter",
-    "cases": "Saker",
-    "targetLists": "Målgrupper",
-    "campaignLogRecords": "Kampanjelogg",
-    "campaign": "Kampanje",
-    "account": "Konto (primær)",
-    "accounts": "Kontoer",
-    "casesPrimary": "Saker (primær)",
-    "portalUser": "Portalbruker",
-    "originalLead": "Original ledetråd",
-    "documents": "Dokumenter",
-    "tasksPrimary": "Gjøremål (utvidet)",
-    "opportunitiesPrimary": "Salgsmuligheter (primær)"
-  },
-  "labels": {
-    "Create Contact": "Opprett kontakt"
-  },
-  "options": {
-    "opportunityRole": {
-      "Decision Maker": "Beslutningstager",
-      "Influencer": "Påvirker"
+    "fields": {
+        "name": "Navn",
+        "emailAddress": "Epost",
+        "title": "Konto Tittel",
+        "account": "Konto",
+        "accounts": "Kontoer",
+        "phoneNumber": "Telefon",
+        "accountType": "Kontotype",
+        "doNotCall": "Ikke forstyrr!",
+        "address": "Adresse",
+        "opportunityRole": "Mulighetsrolle",
+        "accountRole": "Tittel",
+        "description": "Beskrivelse",
+        "campaign": "Kampanje",
+        "targetLists": "Målgrupper",
+        "targetList": "Målgruppe",
+        "portalUser": "Portalbruker",
+        "hasPortalUser": "Har Portal Bruker",
+        "originalLead": "Original ledetråd",
+        "acceptanceStatus": "Akseptstatus",
+        "accountIsInactive": "Konto inaktiv",
+        "acceptanceStatusMeetings": "Akseptstatus(Møter)",
+        "acceptanceStatusCalls": "Akseptstatus (Telefon Samtaler)",
+        "originalEmail": "Opprinnelig e-post"
+    },
+    "links": {
+        "opportunities": "Muligheter",
+        "cases": "Saker",
+        "targetLists": "Målgrupper",
+        "campaignLogRecords": "Kampanjelogg",
+        "campaign": "Kampanje",
+        "account": "Konto (primær)",
+        "accounts": "Kontoer",
+        "casesPrimary": "Saker (primær)",
+        "tasksPrimary": "Gjøremål (utvidet)",
+        "opportunitiesPrimary": "Salgsmuligheter (primær)",
+        "portalUser": "Portalbruker",
+        "originalLead": "Original ledetråd",
+        "documents": "Dokumenter"
+    },
+    "labels": {
+        "Create Contact": "Opprett kontakt"
+    },
+    "options": {
+        "opportunityRole": {
+            "Decision Maker": "Beslutningstager",
+            "Influencer": "Påvirker"
+        }
+    },
+    "presetFilters": {
+        "portalUsers": "Portalbrukere",
+        "notPortalUsers": "Ikke portalbrukere",
+        "accountActive": "Aktive"
     }
-  },
-  "presetFilters": {
-    "portalUsers": "Portalbrukere",
-    "notPortalUsers": "Ikke portalbrukere",
-    "accountActive": "Aktive"
-  }
 }

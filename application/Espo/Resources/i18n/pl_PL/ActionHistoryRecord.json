@@ -1,30 +1,30 @@
 {
-  "fields": {
-    "user": "Użytkownik",
-    "action": "Czynność",
-    "createdAt": "Data",
-    "target": "Element",
-    "targetType": "Moduł",
-    "authToken": "Token Autoryzacyjny",
-    "ipAddress": "Adres IP",
-    "authLogRecord": "Rekord dziennika autoryzacji",
-    "userType": "Typ użytkownika"
-  },
-  "links": {
-    "authToken": "Token Autoryzacyjny",
-    "user": "Użytkownik",
-    "target": "Element",
-    "authLogRecord": "Rekord dziennika autoryzacji"
-  },
-  "presetFilters": {
-    "onlyMy": "Tylko ja"
-  },
-  "options": {
-    "action": {
-      "read": "Przeczytano",
-      "update": "Zaktualizowano",
-      "delete": "Usunięto",
-      "create": "Utworzono"
+    "fields": {
+        "user": "Użytkownik",
+        "action": "Czynność",
+        "createdAt": "Data",
+        "userType": "Typ użytkownika",
+        "target": "Element",
+        "targetType": "Moduł",
+        "authToken": "Token Autoryzacyjny",
+        "ipAddress": "Adres IP",
+        "authLogRecord": "Rekord dziennika autoryzacji"
+    },
+    "links": {
+        "authToken": "Token Autoryzacyjny",
+        "authLogRecord": "Rekord dziennika autoryzacji",
+        "user": "Użytkownik",
+        "target": "Element"
+    },
+    "presetFilters": {
+        "onlyMy": "Tylko ja"
+    },
+    "options": {
+        "action": {
+            "read": "Przeczytano",
+            "update": "Zaktualizowano",
+            "delete": "Usunięto",
+            "create": "Utworzono"
+        }
     }
-  }
 }

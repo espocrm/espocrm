@@ -1,35 +1,35 @@
 {
-  "fields": {
-    "name": "Názov",
-    "status": "Stav",
-    "job": "Beh",
-    "scheduling": "Plánovanie"
-  },
-  "links": {
-    "log": "Protokol"
-  },
-  "labels": {
-    "Create ScheduledJob": "Vytvoriť plánovaný beh"
-  },
-  "options": {
-    "job": {
-      "Cleanup": "Vyčistiť",
-      "CheckInboundEmails": "Skontrolovať skupinové emailové účty",
-      "CheckEmailAccounts": "Skontrolovať osobné emailové účty",
-      "SendEmailReminders": "Poslať emailovú pripomienku",
-      "AuthTokenControl": "Ovládanie Auth Tokenu",
-      "SendEmailNotifications": "Poslať emailové upozornenia",
-      "CheckNewVersion": "Skontroluj novú verziu"
+    "fields": {
+        "name": "Názov",
+        "status": "Stav",
+        "job": "Beh",
+        "scheduling": "Plánovanie"
     },
-    "cronSetup": {
-      "linux": "Poznámka: Pridajte tento riadok do súbru crontab-u, aby fungovali plánované behy Espo",
-      "mac": "Poznámka: Pridajte tento riadok do súbru crontab-u, aby fungovali plánované behy Espo",
-      "windows": "Poznámka: Vytvorte dávkový súbor s nasledujúcimi príkazmi, aby fungovali plánované behy Espo v Plánovaných úlohách Windows",
-      "default": "Poznámka: Pridajte tento príkaz do Cron Job (Scheduled Task)"
+    "links": {
+        "log": "Protokol"
     },
-    "status": {
-      "Active": "Aktívny",
-      "Inactive": "Neaktívny"
+    "labels": {
+        "Create ScheduledJob": "Vytvoriť plánovaný beh"
+    },
+    "options": {
+        "job": {
+            "Cleanup": "Vyčistiť",
+            "CheckInboundEmails": "Skontrolovať skupinové emailové účty",
+            "CheckEmailAccounts": "Skontrolovať osobné emailové účty",
+            "SendEmailReminders": "Poslať emailovú pripomienku",
+            "AuthTokenControl": "Ovládanie Auth Tokenu",
+            "SendEmailNotifications": "Poslať emailové upozornenia",
+            "CheckNewVersion": "Skontroluj novú verziu"
+        },
+        "cronSetup": {
+            "linux": "Poznámka: Pridajte tento riadok do súbru crontab-u, aby fungovali plánované behy Espo",
+            "mac": "Poznámka: Pridajte tento riadok do súbru crontab-u, aby fungovali plánované behy Espo",
+            "windows": "Poznámka: Vytvorte dávkový súbor s nasledujúcimi príkazmi, aby fungovali plánované behy Espo v Plánovaných úlohách Windows",
+            "default": "Poznámka: Pridajte tento príkaz do Cron Job (Scheduled Task)"
+        },
+        "status": {
+            "Active": "Aktívny",
+            "Inactive": "Neaktívny"
+        }
     }
-  }
 }

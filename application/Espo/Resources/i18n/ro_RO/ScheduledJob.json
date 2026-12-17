@@ -1,35 +1,35 @@
 {
-  "fields": {
-    "name": "Nume",
-    "status": "Stare",
-    "job": "Activitate",
-    "scheduling": "Planificare"
-  },
-  "links": {
-    "log": "Jurnal"
-  },
-  "labels": {
-    "Create ScheduledJob": "Creați activiate planificată"
-  },
-  "options": {
-    "job": {
-      "Cleanup": "Curățare",
-      "CheckInboundEmails": "Verificare Grup Conturi Email",
-      "CheckEmailAccounts": "Verificare Conturi Personale de Email",
-      "SendEmailReminders": "Trimite Mementouri Email",
-      "AuthTokenControl": "Control Autentificare Token",
-      "SendEmailNotifications": "Trimite Notificări Email",
-      "CheckNewVersion": "Verificați dacă există versiuni mai noi"
+    "fields": {
+        "name": "Nume",
+        "status": "Stare",
+        "job": "Activitate",
+        "scheduling": "Planificare"
     },
-    "cronSetup": {
-      "linux": "Notă: Adaugă acestă linie în fișierul crontab pentru a rula Activitățile Espo planificate:",
-      "mac": "Notă: Adaugă acestă linie în fișierul crontab pentru a rula Activitățile Espo planificate:",
-      "windows": "Notă: Crează un fișier batch care să conțina următoarele comenzi pentru a rula Activitățile Espo planificate, folosind Windows Scheduled Tasks:",
-      "default": "Notă: Adaugă această comandă în Cron Job (Sacini planificate):"
+    "links": {
+        "log": "Jurnal"
     },
-    "status": {
-      "Active": "Activ",
-      "Inactive": "Inactiv"
+    "labels": {
+        "Create ScheduledJob": "Creați activiate planificată"
+    },
+    "options": {
+        "job": {
+            "Cleanup": "Curățare",
+            "CheckInboundEmails": "Verificare Grup Conturi Email",
+            "CheckEmailAccounts": "Verificare Conturi Personale de Email",
+            "SendEmailReminders": "Trimite Mementouri Email",
+            "AuthTokenControl": "Control Autentificare Token",
+            "SendEmailNotifications": "Trimite Notificări Email",
+            "CheckNewVersion": "Verificați dacă există versiuni mai noi"
+        },
+        "cronSetup": {
+            "linux": "Notă: Adaugă acestă linie în fișierul crontab pentru a rula Activitățile Espo planificate:",
+            "mac": "Notă: Adaugă acestă linie în fișierul crontab pentru a rula Activitățile Espo planificate:",
+            "windows": "Notă: Crează un fișier batch care să conțina următoarele comenzi pentru a rula Activitățile Espo planificate, folosind Windows Scheduled Tasks:",
+            "default": "Notă: Adaugă această comandă în Cron Job (Sacini planificate):"
+        },
+        "status": {
+            "Active": "Activ",
+            "Inactive": "Inactiv"
+        }
     }
-  }
 }

@@ -1,11 +1,11 @@
 {
-  "fields": {
-    "type": "Typ",
-    "optOut": "Zrezygnowano",
-    "invalid": "Nieważny",
-    "numeric": "Wartość liczbowa"
-  },
-  "presetFilters": {
-    "orphan": "Sierota"
-  }
+    "fields": {
+        "type": "Typ",
+        "optOut": "Zrezygnowano",
+        "invalid": "Nieważny",
+        "numeric": "Wartość liczbowa"
+    },
+    "presetFilters": {
+        "orphan": "Sierota"
+    }
 }

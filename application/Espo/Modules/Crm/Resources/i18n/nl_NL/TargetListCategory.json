@@ -1,8 +1,8 @@
 {
-  "labels": {
-    "Create TargetListCategory": "Creëer categorie"
-  },
-  "links": {
-    "targetLists": "Doellijsten"
-  }
+    "labels": {
+        "Create TargetListCategory": "Creëer categorie"
+    },
+    "links": {
+        "targetLists": "Doellijsten"
+    }
 }

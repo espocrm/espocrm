@@ -1,13 +1,13 @@
 {
-  "fields": {
-    "event": "Event",
-    "target": "Doel",
-    "data": "Data",
-    "isProcessed": "Wordt verwerkt",
-    "user": "Gebruiker"
-  },
-  "links": {
-    "target": "Doel",
-    "user": "Gebruiker"
-  }
+    "fields": {
+        "event": "Event",
+        "target": "Doel",
+        "data": "Data",
+        "isProcessed": "Wordt verwerkt",
+        "user": "Gebruiker"
+    },
+    "links": {
+        "target": "Doel",
+        "user": "Gebruiker"
+    }
 }

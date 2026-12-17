@@ -1,48 +1,48 @@
 {
-  "fields": {
-    "title": "Tittel",
-    "dateFrom": "Fra dato",
-    "dateTo": "Til dato",
-    "autorefreshInterval": "Intervall for automatisk oppdatering",
-    "displayRecords": "Antall oppføringer",
-    "isDoubleHeight": "Dobbel høyde",
-    "mode": "Visning",
-    "enabledScopeList": "Hva som skal vises",
-    "users": "Brukere",
-    "entityType": "Enhetstype",
-    "primaryFilter": "Hovedfilter",
-    "boolFilterList": "Andre Filtre",
-    "expandedLayout": "Oppsett",
-    "dateFilter": "Dato Filter",
-    "skipOwn": "Ikke vis egne poster",
-    "text": "Tekst",
-    "folder": "Mappe",
-    "includeShared": "Inkluder delte",
-    "sortBy": "Sorter etter",
-    "sortDirection": "Sorteringsretning"
-  },
-  "options": {
-    "mode": {
-      "agendaWeek": "Uke (agenda)",
-      "basicWeek": "Uke",
-      "month": "Måned",
-      "basicDay": "Dag",
-      "agendaDay": "Dag (agenda)",
-      "timeline": "Tidslinje"
+    "fields": {
+        "title": "Tittel",
+        "dateFrom": "Fra dato",
+        "dateTo": "Til dato",
+        "autorefreshInterval": "Intervall for automatisk oppdatering",
+        "displayRecords": "Antall oppføringer",
+        "isDoubleHeight": "Dobbel høyde",
+        "mode": "Visning",
+        "enabledScopeList": "Hva som skal vises",
+        "users": "Brukere",
+        "entityType": "Enhetstype",
+        "primaryFilter": "Hovedfilter",
+        "boolFilterList": "Andre Filtre",
+        "sortBy": "Sorter etter",
+        "sortDirection": "Sorteringsretning",
+        "expandedLayout": "Oppsett",
+        "skipOwn": "Ikke vis egne poster",
+        "dateFilter": "Dato Filter",
+        "text": "Tekst",
+        "folder": "Mappe",
+        "includeShared": "Inkluder delte"
     },
-    "sortDirection": {
-      "asc": "Stigende",
-      "desc": "Synkende"
+    "options": {
+        "mode": {
+            "agendaWeek": "Uke (agenda)",
+            "basicWeek": "Uke",
+            "month": "Måned",
+            "basicDay": "Dag",
+            "agendaDay": "Dag (agenda)",
+            "timeline": "Tidslinje"
+        },
+        "sortDirection": {
+            "asc": "Stigende",
+            "desc": "Synkende"
+        }
+    },
+    "messages": {
+        "selectEntityType": "Velg enhetstype i dashlet-alternativer."
+    },
+    "tooltips": {
+        "skipOwn": "Handlinger utført av brukerkontoen din vil ikke bli vist."
+    },
+    "otherFields": {
+        "soft": "Myk farge",
+        "small": "Liten skrift"
     }
-  },
-  "messages": {
-    "selectEntityType": "Velg enhetstype i dashlet-alternativer."
-  },
-  "tooltips": {
-    "skipOwn": "Handlinger utført av brukerkontoen din vil ikke bli vist."
-  },
-  "otherFields": {
-    "soft": "Myk farge",
-    "small": "Liten skrift"
-  }
 }

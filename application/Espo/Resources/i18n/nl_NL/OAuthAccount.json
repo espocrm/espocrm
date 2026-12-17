@@ -1,16 +1,16 @@
 {
-  "labels": {
-    "Create OAuthAccount": "Creëer OAuth-account",
-    "Connection": "Connectie"
-  },
-  "fields": {
-    "provider": "Aanbieder",
-    "hasAccessToken": "Heeft toegangstoken",
-    "user": "Gebruiker",
-    "providerIsActive": "Aanbieder is actief",
-    "data": "Data"
-  },
-  "links": {
-    "provider": "Aanbieder"
-  }
+    "labels": {
+        "Create OAuthAccount": "Creëer OAuth-account",
+        "Connection": "Connectie"
+    },
+    "fields": {
+        "provider": "Aanbieder",
+        "hasAccessToken": "Heeft toegangstoken",
+        "user": "Gebruiker",
+        "providerIsActive": "Aanbieder is actief",
+        "data": "Data"
+    },
+    "links": {
+        "provider": "Aanbieder"
+    }
 }

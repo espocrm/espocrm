@@ -1,67 +1,67 @@
 {
-  "fields": {
-    "post": "Opublikuj",
-    "attachments": "Załącznik",
-    "targetType": "Cel",
-    "teams": "Zespoły",
-    "users": "Użytkownicy",
-    "portals": "Portale",
-    "type": "Typ",
-    "isGlobal": "Jest Globalny",
-    "isInternal": "Prywatny (dla użytkowników wewnętrznych)",
-    "related": "Powiązany",
-    "createdByGender": "Stworzony przez płeć",
-    "data": "Dane",
-    "number": "Numer",
-    "isPinned": "Przypięta"
-  },
-  "filters": {
-    "all": "Wszystko",
-    "posts": "Posty",
-    "updates": "Aktualizacje",
-    "activity": "Aktywność"
-  },
-  "messages": {
-    "writeMessage": "Tutaj wpisz swoją wiadomość",
-    "pinnedMaxCountExceeded": "Nie można przypiąć więcej notatek. Maksymalna dozwolona liczba to {count}."
-  },
-  "options": {
-    "type": {
-      "Post": "Post",
-      "Create": "Utworzenie",
-      "CreateRelated": "Utworzenie powiązanego rekordu",
-      "Update": "Aktualizacja",
-      "Status": "Status",
-      "Assign": "Przypisanie",
-      "Relate": "Powiązanie",
-      "Unrelate": "Odłączenie",
-      "EmailReceived": "Otrzymanie e-maila",
-      "EmailSent": "Wysłanie e-maila"
+    "fields": {
+        "post": "Opublikuj",
+        "attachments": "Załącznik",
+        "targetType": "Cel",
+        "teams": "Zespoły",
+        "users": "Użytkownicy",
+        "portals": "Portale",
+        "type": "Typ",
+        "isGlobal": "Jest Globalny",
+        "isInternal": "Prywatny (dla użytkowników wewnętrznych)",
+        "isPinned": "Przypięta",
+        "related": "Powiązany",
+        "createdByGender": "Stworzony przez płeć",
+        "data": "Dane",
+        "number": "Numer"
     },
-    "targetType": {
-      "self": "Siebie",
-      "users": "Użytkownicy",
-      "teams": "Zespoły",
-      "all": "Wszyscy użytkownicy wewnętrzni",
-      "portals": "Użytkownicy portalu"
+    "filters": {
+        "all": "Wszystko",
+        "posts": "Posty",
+        "updates": "Aktualizacje",
+        "activity": "Aktywność"
+    },
+    "options": {
+        "targetType": {
+            "self": "Siebie",
+            "users": "Użytkownicy",
+            "teams": "Zespoły",
+            "all": "Wszyscy użytkownicy wewnętrzni",
+            "portals": "Użytkownicy portalu"
+        },
+        "type": {
+            "Post": "Post",
+            "Create": "Utworzenie",
+            "CreateRelated": "Utworzenie powiązanego rekordu",
+            "Update": "Aktualizacja",
+            "Status": "Status",
+            "Assign": "Przypisanie",
+            "Relate": "Powiązanie",
+            "Unrelate": "Odłączenie",
+            "EmailReceived": "Otrzymanie e-maila",
+            "EmailSent": "Wysłanie e-maila"
+        }
+    },
+    "labels": {
+        "View Posts": "Pokaż posty",
+        "View Attachments": "Pokaż załączniki",
+        "View Activity": "Pokaż aktywność",
+        "Pin": "Przypnij",
+        "Unpin": "Odepnij",
+        "Pinned": "Przypięte",
+        "Quote Reply": "Odpowiedz z cytatem"
+    },
+    "messages": {
+        "writeMessage": "Tutaj wpisz swoją wiadomość",
+        "pinnedMaxCountExceeded": "Nie można przypiąć więcej notatek. Maksymalna dozwolona liczba to {count}."
+    },
+    "links": {
+        "portals": "Portale",
+        "attachments": "Załączniki",
+        "superParent": "Super Rodzic",
+        "related": "Powiązane"
+    },
+    "otherFields": {
+        "to": "Do"
     }
-  },
-  "links": {
-    "superParent": "Super Rodzic",
-    "related": "Powiązane",
-    "portals": "Portale",
-    "attachments": "Załączniki"
-  },
-  "labels": {
-    "View Posts": "Pokaż posty",
-    "View Activity": "Pokaż aktywność",
-    "Pin": "Przypnij",
-    "Unpin": "Odepnij",
-    "Pinned": "Przypięte",
-    "Quote Reply": "Odpowiedz z cytatem",
-    "View Attachments": "Pokaż załączniki"
-  },
-  "otherFields": {
-    "to": "Do"
-  }
 }

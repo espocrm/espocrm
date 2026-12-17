@@ -1,40 +1,40 @@
 {
-  "fields": {
-    "from": "Nuo",
-    "to": "Kam",
-    "subject": "Tema",
-    "bodyContains": "Tekste yra",
-    "action": "Veiksmas",
-    "isGlobal": "yra globalus",
-    "emailFolder": "Aplankas",
-    "groupEmailFolder": "Grupės el. pašto aplankas",
-    "markAsRead": "Pažymėti kaip perskaitytą",
-    "bodyContainsAll": "Kūnas apima viską",
-    "skipNotification": "Praleisti pranešimą"
-  },
-  "labels": {
-    "Create EmailFilter": "Sukurti el.pašto filtrą",
-    "Emails": "El. laiška"
-  },
-  "options": {
-    "action": {
-      "Skip": "Ignoruoti",
-      "Move to Folder": "Įkelti į aplanką",
-      "None": "Nėra",
-      "Move to Group Folder": "Įdėkite į grupės aplanką"
+    "fields": {
+        "from": "Nuo",
+        "to": "Kam",
+        "subject": "Tema",
+        "bodyContains": "Tekste yra",
+        "bodyContainsAll": "Kūnas apima viską",
+        "action": "Veiksmas",
+        "isGlobal": "yra globalus",
+        "emailFolder": "Aplankas",
+        "groupEmailFolder": "Grupės el. pašto aplankas",
+        "markAsRead": "Pažymėti kaip perskaitytą",
+        "skipNotification": "Praleisti pranešimą"
+    },
+    "links": {
+        "emailFolder": "Aplankas",
+        "groupEmailFolder": "Grupės el. pašto aplankas"
+    },
+    "labels": {
+        "Create EmailFilter": "Sukurti el.pašto filtrą",
+        "Emails": "El. laiška"
+    },
+    "options": {
+        "action": {
+            "None": "Nėra",
+            "Skip": "Ignoruoti",
+            "Move to Folder": "Įkelti į aplanką",
+            "Move to Group Folder": "Įdėkite į grupės aplanką"
+        }
+    },
+    "tooltips": {
+        "name": "Pavadinkite filtrą apibūdinančiu pavadinimu",
+        "subject": "Naudokite pakaitinį simbolį *:\n\n * `tekstas*` - prasideda nuo teksto,\n * `*text*` - jame yra tekstas,\n * `*text` - baigiasi tekstu.",
+        "bodyContains": "El. laiške yra bet kuris iš nurodytų žodžių ar frazių.",
+        "bodyContainsAll": "Į el. laiško turinį įtraukiami visi nurodyti žodžiai arba frazės.",
+        "from": "El. Laiškai siunčiami iš nurodyto adreso. Palikite tuščią, jei nereikia. Galite naudoti pakaitos simbolį *.",
+        "to": "El. Laiškai siunčiami į nurodytą adresą. Palikite tuščią, jei nereikia. Galite naudoti pakaitos simbolį *.",
+        "isGlobal": "Šis filtras taikomas visiems sistemoje gaunamiems el. laiškams."
     }
-  },
-  "tooltips": {
-    "name": "Pavadinkite filtrą apibūdinančiu pavadinimu",
-    "bodyContains": "El. laiške yra bet kuris iš nurodytų žodžių ar frazių.",
-    "isGlobal": "Šis filtras taikomas visiems sistemoje gaunamiems el. laiškams.",
-    "bodyContainsAll": "Į el. laiško turinį įtraukiami visi nurodyti žodžiai arba frazės.",
-    "subject": "Naudokite pakaitinį simbolį *:\n\n * `tekstas*` - prasideda nuo teksto,\n * `*text*` - jame yra tekstas,\n * `*text` - baigiasi tekstu.",
-    "from": "El. Laiškai siunčiami iš nurodyto adreso. Palikite tuščią, jei nereikia. Galite naudoti pakaitos simbolį *.",
-    "to": "El. Laiškai siunčiami į nurodytą adresą. Palikite tuščią, jei nereikia. Galite naudoti pakaitos simbolį *."
-  },
-  "links": {
-    "emailFolder": "Aplankas",
-    "groupEmailFolder": "Grupės el. pašto aplankas"
-  }
 }

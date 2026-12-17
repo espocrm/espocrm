@@ -1,44 +1,44 @@
 {
-  "fields": {
-    "action": "Akcja",
-    "actionDate": "Data",
-    "data": "Dane",
-    "campaign": "Kampania",
-    "parent": "Cel",
-    "object": "Obiekt",
-    "application": "Aplikacja",
-    "queueItem": "Element kolejki",
-    "stringData": "Dane tekstowe",
-    "stringAdditionalData": "Dodatkowe dane tekstowe",
-    "isTest": "Czy Test"
-  },
-  "links": {
-    "queueItem": "Element kolejki",
-    "parent": "Rodzic",
-    "object": "Obiekt",
-    "campaign": "Kampania"
-  },
-  "options": {
-    "action": {
-      "Sent": "Wysłano",
-      "Opened": "Otwarty",
-      "Opted Out": "Wypisany",
-      "Bounced": "Odrzucone",
-      "Clicked": "Kliknięte",
-      "Lead Created": "Utworzono potencjalny kontakt",
-      "Opted In": "Włączono"
+    "fields": {
+        "action": "Akcja",
+        "actionDate": "Data",
+        "data": "Dane",
+        "campaign": "Kampania",
+        "parent": "Cel",
+        "object": "Obiekt",
+        "application": "Aplikacja",
+        "queueItem": "Element kolejki",
+        "stringData": "Dane tekstowe",
+        "stringAdditionalData": "Dodatkowe dane tekstowe",
+        "isTest": "Czy Test"
+    },
+    "links": {
+        "queueItem": "Element kolejki",
+        "parent": "Rodzic",
+        "object": "Obiekt",
+        "campaign": "Kampania"
+    },
+    "options": {
+        "action": {
+            "Sent": "Wysłano",
+            "Opened": "Otwarty",
+            "Opted Out": "Wypisany",
+            "Bounced": "Odrzucone",
+            "Clicked": "Kliknięte",
+            "Lead Created": "Utworzono potencjalny kontakt",
+            "Opted In": "Włączono"
+        }
+    },
+    "labels": {
+        "All": "Wszystko"
+    },
+    "presetFilters": {
+        "sent": "Wysłano",
+        "opened": "Otwarty",
+        "optedOut": "Wypisany",
+        "optedIn": "Włączono",
+        "bounced": "Odrzucone",
+        "clicked": "Kliknięte",
+        "leadCreated": "Utworzono potencjalny kontakt"
     }
-  },
-  "labels": {
-    "All": "Wszystko"
-  },
-  "presetFilters": {
-    "sent": "Wysłano",
-    "opened": "Otwarty",
-    "optedOut": "Wypisany",
-    "bounced": "Odrzucone",
-    "clicked": "Kliknięte",
-    "leadCreated": "Utworzono potencjalny kontakt",
-    "optedIn": "Włączono"
-  }
 }

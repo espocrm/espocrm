@@ -1,54 +1,54 @@
 {
-  "fields": {
-    "post": "Yayınla",
-    "attachments": "Ekler",
-    "targetType": "Hedef",
-    "teams": "Takımlar",
-    "users": "Kullanıcılar",
-    "portals": "Portaller",
-    "type": "Tip",
-    "related": "İlgili",
-    "createdByGender": "Cinsiyete Göre Oluşturuldu",
-    "data": "Veri",
-    "number": "Numara"
-  },
-  "filters": {
-    "all": "Hepsi",
-    "posts": "Yazılar",
-    "updates": "Güncellemeler",
-    "activity": "Aktivite"
-  },
-  "messages": {
-    "writeMessage": "Mesajınızı buraya yazınız"
-  },
-  "options": {
-    "targetType": {
-      "self": "kendime",
-      "users": "Belirli kullanıcılara",
-      "teams": "Belirli takımlara",
-      "all": "Tüm dahili kullanıcılara",
-      "portals": "Portal kullanıcılarına"
+    "fields": {
+        "post": "Yayınla",
+        "attachments": "Ekler",
+        "targetType": "Hedef",
+        "teams": "Takımlar",
+        "users": "Kullanıcılar",
+        "portals": "Portaller",
+        "type": "Tip",
+        "related": "İlgili",
+        "createdByGender": "Cinsiyete Göre Oluşturuldu",
+        "data": "Veri",
+        "number": "Numara"
     },
-    "type": {
-      "Post": "İleti",
-      "Create": "Oluştur",
-      "CreateRelated": "İlgili Oluştur",
-      "Update": "Güncelleme",
-      "Status": "Durum",
-      "Assign": "Atanmış",
-      "Relate": "İlgili",
-      "Unrelate": "İlgiliyi Kaldır",
-      "EmailReceived": "Eposta Alındı",
-      "EmailSent": "Eposta Gönderildi"
+    "filters": {
+        "all": "Hepsi",
+        "posts": "Yazılar",
+        "updates": "Güncellemeler",
+        "activity": "Aktivite"
+    },
+    "options": {
+        "targetType": {
+            "self": "kendime",
+            "users": "Belirli kullanıcılara",
+            "teams": "Belirli takımlara",
+            "all": "Tüm dahili kullanıcılara",
+            "portals": "Portal kullanıcılarına"
+        },
+        "type": {
+            "Post": "İleti",
+            "Create": "Oluştur",
+            "CreateRelated": "İlgili Oluştur",
+            "Update": "Güncelleme",
+            "Status": "Durum",
+            "Assign": "Atanmış",
+            "Relate": "İlgili",
+            "Unrelate": "İlgiliyi Kaldır",
+            "EmailReceived": "Eposta Alındı",
+            "EmailSent": "Eposta Gönderildi"
+        }
+    },
+    "labels": {
+        "View Posts": "Eposta Görüntüleme",
+        "View Activity": "Aktivite Görüntüleme"
+    },
+    "messages": {
+        "writeMessage": "Mesajınızı buraya yazınız"
+    },
+    "links": {
+        "portals": "Portaller",
+        "attachments": "Ekler",
+        "related": "İlgili"
     }
-  },
-  "links": {
-    "related": "İlgili",
-    "portals": "Portaller",
-    "attachments": "Ekler"
-  },
-  "labels": {
-    "View Posts": "Eposta Görüntüleme",
-    "View Activity": "Aktivite Görüntüleme"
-  }
 }

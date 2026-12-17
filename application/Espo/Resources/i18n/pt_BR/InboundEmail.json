@@ -1,81 +1,81 @@
 {
-  "fields": {
-    "name": "Nome",
-    "emailAddress": "Endereço de Email",
-    "status": "Estado",
-    "assignToUser": "Atribuir para Usuário",
-    "host": "Servidor",
-    "username": "Nome de Usuário",
-    "password": "Senha",
-    "port": "Porta",
-    "monitoredFolders": "Pastas Monitoradas",
-    "trashFolder": "Pasta de Lixeira",
-    "createCase": "Criar Atendimento",
-    "reply": "Auto-Resposta",
-    "caseDistribution": "Distribuição do Atendimento",
-    "replyEmailTemplate": "Template do E-mail de Resposta",
-    "replyFromAddress": "E-mail de Resposta (From)",
-    "replyToAddress": "Responder para o Endereço",
-    "replyFromName": "Nome de Resposta (FromName)",
-    "targetUserPosition": "Posição do usuário alvo",
-    "fetchSince": "Buscados Desde",
-    "addAllTeamUsers": "Para todos os usuários do time",
-    "team": "Time",
-    "teams": "Times",
-    "sentFolder": "Pasta Enviados",
-    "storeSentEmails": "Guardar Emails Enviados",
-    "useSmtp": "Usar SMTP",
-    "smtpHost": "Servidor SMTP",
-    "smtpPort": "Porta SMTP",
-    "smtpAuth": "Auth SMTP",
-    "smtpSecurity": "Segurança SMTP",
-    "smtpUsername": "Nome de Usuário SMTP",
-    "smtpPassword": "Senha SMTP",
-    "fromName": "De Nome",
-    "smtpIsShared": "SMTP é Compartilhado",
-    "smtpIsForMassEmail": "SMTP é para email em massa",
-    "useImap": "Buscar emails",
-    "keepFetchedEmailsUnread": "Manter Emails Buscados Não Lidos",
-    "smtpAuthMechanism": "Mecanismo de autenticação SMTP",
-    "security": "Segurança",
-    "groupEmailFolder": "Pasta de Email do Grupo"
-  },
-  "tooltips": {
-    "reply": "Notificar rementente que seus e-mails foram recebidos.",
-    "caseDistribution": "Como os atendimentos serão distribuídos. Assinados diretamente ao usuário ou entregues ao time.",
-    "assignToUser": "Usuário responsável pelos e-mails/atendimentos.",
-    "team": "Time que será relacionado aos e-mails/atendimentos.",
-    "teams": "Os emails do Time serão atribuídos.",
-    "addAllTeamUsers": "Os emails aparecerão na caixa de entrada de todos os usuários dos times especificados.",
-    "targetUserPosition": "Define a posição dos usuários para quem serão distribuídos os atendimentos.",
-    "monitoredFolders": "Várias pastas devem ser separadas por vírgula.",
-    "storeSentEmails": "Os emails enviados serão armazenados no servidor IMAP.",
-    "useSmtp": "A capacidade de enviar e-mails.",
-    "groupEmailFolder": "Coloque os e-mails recebidos em uma pasta de grupo."
-  },
-  "links": {
-    "filters": "Filtros",
-    "assignToUser": "Atribuir ao Usuário",
-    "groupEmailFolder": "Pasta de Email do Grupo"
-  },
-  "options": {
-    "status": {
-      "Active": "Ativo",
-      "Inactive": "Inativo"
+    "fields": {
+        "name": "Nome",
+        "emailAddress": "Endereço de Email",
+        "team": "Time",
+        "status": "Estado",
+        "assignToUser": "Atribuir para Usuário",
+        "host": "Servidor",
+        "username": "Nome de Usuário",
+        "password": "Senha",
+        "port": "Porta",
+        "monitoredFolders": "Pastas Monitoradas",
+        "trashFolder": "Pasta de Lixeira",
+        "security": "Segurança",
+        "createCase": "Criar Atendimento",
+        "reply": "Auto-Resposta",
+        "caseDistribution": "Distribuição do Atendimento",
+        "replyEmailTemplate": "Template do E-mail de Resposta",
+        "replyFromAddress": "E-mail de Resposta (From)",
+        "replyToAddress": "Responder para o Endereço",
+        "replyFromName": "Nome de Resposta (FromName)",
+        "targetUserPosition": "Posição do usuário alvo",
+        "fetchSince": "Buscados Desde",
+        "addAllTeamUsers": "Para todos os usuários do time",
+        "teams": "Times",
+        "sentFolder": "Pasta Enviados",
+        "storeSentEmails": "Guardar Emails Enviados",
+        "keepFetchedEmailsUnread": "Manter Emails Buscados Não Lidos",
+        "useImap": "Buscar emails",
+        "useSmtp": "Usar SMTP",
+        "smtpHost": "Servidor SMTP",
+        "smtpPort": "Porta SMTP",
+        "smtpAuth": "Auth SMTP",
+        "smtpSecurity": "Segurança SMTP",
+        "smtpAuthMechanism": "Mecanismo de autenticação SMTP",
+        "smtpUsername": "Nome de Usuário SMTP",
+        "smtpPassword": "Senha SMTP",
+        "fromName": "De Nome",
+        "smtpIsShared": "SMTP é Compartilhado",
+        "smtpIsForMassEmail": "SMTP é para email em massa",
+        "groupEmailFolder": "Pasta de Email do Grupo"
     },
-    "caseDistribution": {
-      "": "Nenhum",
-      "Direct-Assignment": "Atribuição Direta",
-      "Round-Robin": "Rodízio",
-      "Least-Busy": "Menos Ocupado"
+    "tooltips": {
+        "useSmtp": "A capacidade de enviar e-mails.",
+        "reply": "Notificar rementente que seus e-mails foram recebidos.",
+        "caseDistribution": "Como os atendimentos serão distribuídos. Assinados diretamente ao usuário ou entregues ao time.",
+        "assignToUser": "Usuário responsável pelos e-mails/atendimentos.",
+        "team": "Time que será relacionado aos e-mails/atendimentos.",
+        "teams": "Os emails do Time serão atribuídos.",
+        "targetUserPosition": "Define a posição dos usuários para quem serão distribuídos os atendimentos.",
+        "addAllTeamUsers": "Os emails aparecerão na caixa de entrada de todos os usuários dos times especificados.",
+        "monitoredFolders": "Várias pastas devem ser separadas por vírgula.",
+        "storeSentEmails": "Os emails enviados serão armazenados no servidor IMAP.",
+        "groupEmailFolder": "Coloque os e-mails recebidos em uma pasta de grupo."
+    },
+    "links": {
+        "filters": "Filtros",
+        "assignToUser": "Atribuir ao Usuário",
+        "groupEmailFolder": "Pasta de Email do Grupo"
+    },
+    "options": {
+        "status": {
+            "Active": "Ativo",
+            "Inactive": "Inativo"
+        },
+        "caseDistribution": {
+            "": "Nenhum",
+            "Direct-Assignment": "Atribuição Direta",
+            "Round-Robin": "Rodízio",
+            "Least-Busy": "Menos Ocupado"
+        }
+    },
+    "labels": {
+        "Create InboundEmail": "Criar E-mail de Entrada",
+        "Actions": "Ações",
+        "Main": "Principal"
+    },
+    "messages": {
+        "couldNotConnectToImap": "Não foi possível conectar ao servidor IMAP"
     }
-  },
-  "labels": {
-    "Create InboundEmail": "Criar E-mail de Entrada",
-    "Actions": "Ações",
-    "Main": "Principal"
-  },
-  "messages": {
-    "couldNotConnectToImap": "Não foi possível conectar ao servidor IMAP"
-  }
 }

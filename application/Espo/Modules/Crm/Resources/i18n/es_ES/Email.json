@@ -1,13 +1,13 @@
 {
-  "labels": {
-    "Create Lead": "Crear posible cliente",
-    "Create Contact": "Crear contacto",
-    "Create Task": "Crear tarea",
-    "Create Case": "Crear ticket",
-    "Add to Contact": "Agregar a contacto",
-    "Add to Lead": "Agregar a posible cliente"
-  },
-  "fields": {
-    "tasks": "Tareas"
-  }
+    "labels": {
+        "Create Lead": "Crear posible cliente",
+        "Create Contact": "Crear contacto",
+        "Add to Contact": "Agregar a contacto",
+        "Add to Lead": "Agregar a posible cliente",
+        "Create Task": "Crear tarea",
+        "Create Case": "Crear ticket"
+    },
+    "fields": {
+        "tasks": "Tareas"
+    }
 }

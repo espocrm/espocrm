@@ -1,17 +1,17 @@
 {
-  "links": {
-    "users": "Utenti"
-  },
-  "labels": {
-    "Access": "Accesso",
-    "Create PortalRole": "Crea Ruolo Portale",
-    "Scope Level": "Livello ambito",
-    "Field Level": "Livello del campo"
-  },
-  "fields": {
-    "exportPermission": "Permessi Esportazione",
-    "massUpdatePermission": "Permessi Aggiornamento di Massa",
-    "data": "Dati",
-    "fieldData": "Dati Campo"
-  }
+    "fields": {
+        "exportPermission": "Permessi Esportazione",
+        "massUpdatePermission": "Permessi Aggiornamento di Massa",
+        "data": "Dati",
+        "fieldData": "Dati Campo"
+    },
+    "links": {
+        "users": "Utenti"
+    },
+    "labels": {
+        "Access": "Accesso",
+        "Create PortalRole": "Crea Ruolo Portale",
+        "Scope Level": "Livello ambito",
+        "Field Level": "Livello del campo"
+    }
 }

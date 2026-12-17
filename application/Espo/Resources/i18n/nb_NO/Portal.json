@@ -1,42 +1,42 @@
 {
-  "fields": {
-    "name": "Navn",
-    "portalRoles": "Roller",
-    "isActive": "Er Aktiv",
-    "isDefault": "Er forvalg",
-    "tabList": "Liste over dashlet-samlinger",
-    "quickCreateList": "Opprett liste raskt",
-    "theme": "Stiltema",
-    "language": "Språk",
-    "dashboardLayout": "Kontrollpanel Utforming",
-    "dateFormat": "Datoformat",
-    "timeFormat": "Tidsformat",
-    "timeZone": "Tidssone",
-    "weekStart": "Første dag i uken",
-    "defaultCurrency": "Forvalgt valuta",
-    "customUrl": "Egendefinert URL",
-    "customId": "Egendefinert ID",
-    "layoutSet": "Oppsettsett",
-    "authenticationProvider": "Autentiseringsleverandør",
-    "authTokenLifetime": "Levetid for autentiseringstoken (timer)",
-    "authTokenMaxIdleTime": "Maks inaktiv tid for autentiseringstoken (timer)",
-    "applicationName": "Applikasjonsnavn"
-  },
-  "links": {
-    "users": "Brukere",
-    "portalRoles": "Roller",
-    "notes": "Notater",
-    "layoutSet": "Oppsettsett",
-    "authenticationProvider": "Autentiseringsleverandør"
-  },
-  "tooltips": {
-    "portalRoles": "Spesifiserte portalroller vil gjelde for alle brukere i denne portalen.",
-    "layoutSet": "Gir muligheten til å ha oppsett som avviker fra standardoppsettene."
-  },
-  "labels": {
-    "Create Portal": "Opprett portal",
-    "User Interface": "Brukergrensesnitt",
-    "General": "Generelt",
-    "Settings": "Innstillinger"
-  }
+    "fields": {
+        "name": "Navn",
+        "portalRoles": "Roller",
+        "isActive": "Er Aktiv",
+        "isDefault": "Er forvalg",
+        "tabList": "Liste over dashlet-samlinger",
+        "applicationName": "Applikasjonsnavn",
+        "quickCreateList": "Opprett liste raskt",
+        "theme": "Stiltema",
+        "language": "Språk",
+        "dashboardLayout": "Kontrollpanel Utforming",
+        "dateFormat": "Datoformat",
+        "timeFormat": "Tidsformat",
+        "timeZone": "Tidssone",
+        "weekStart": "Første dag i uken",
+        "defaultCurrency": "Forvalgt valuta",
+        "layoutSet": "Oppsettsett",
+        "authenticationProvider": "Autentiseringsleverandør",
+        "customUrl": "Egendefinert URL",
+        "customId": "Egendefinert ID",
+        "authTokenLifetime": "Levetid for autentiseringstoken (timer)",
+        "authTokenMaxIdleTime": "Maks inaktiv tid for autentiseringstoken (timer)"
+    },
+    "links": {
+        "users": "Brukere",
+        "portalRoles": "Roller",
+        "layoutSet": "Oppsettsett",
+        "authenticationProvider": "Autentiseringsleverandør",
+        "notes": "Notater"
+    },
+    "tooltips": {
+        "layoutSet": "Gir muligheten til å ha oppsett som avviker fra standardoppsettene.",
+        "portalRoles": "Spesifiserte portalroller vil gjelde for alle brukere i denne portalen."
+    },
+    "labels": {
+        "Create Portal": "Opprett portal",
+        "User Interface": "Brukergrensesnitt",
+        "General": "Generelt",
+        "Settings": "Innstillinger"
+    }
 }

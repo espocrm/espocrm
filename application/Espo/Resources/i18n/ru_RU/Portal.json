@@ -1,45 +1,45 @@
 {
-  "fields": {
-    "name": "Название",
-    "logo": "Логотип",
-    "companyLogo": "Логотип",
-    "url": "URL - адрес ресурса",
-    "portalRoles": "Роли",
-    "isActive": "Активный",
-    "isDefault": "Портал по умолчанию",
-    "tabList": "Список вкладок",
-    "quickCreateList": "Список для быстрого создания",
-    "theme": "Тема",
-    "language": "Язык",
-    "dashboardLayout": "Планировка панели виджетов",
-    "dateFormat": "Формат даты",
-    "timeFormat": "Формат времени",
-    "timeZone": "Часовой пояс",
-    "weekStart": "Первый день недели",
-    "defaultCurrency": "Валюта по умолчанию",
-    "customUrl": "Пользовательский адрес ресурса URL",
-    "customId": "Пользовательский ID",
-    "layoutSet": "Набор макетов",
-    "authenticationProvider": "Поставщик аутентификации",
-    "authTokenLifetime": "Время жизни токена аутентификации (часы)",
-    "authTokenMaxIdleTime": "Auth Token Максимальное время простоя (часы)",
-    "applicationName": "Имя приложения"
-  },
-  "links": {
-    "users": "Пользователи",
-    "portalRoles": "Роли",
-    "notes": "Заметки",
-    "layoutSet": "Набор макетов",
-    "authenticationProvider": "Поставщик аутентификации"
-  },
-  "tooltips": {
-    "portalRoles": "Указанные роли портала будут применены ко всем пользователям портала.",
-    "layoutSet": "Обеспечивает возможность создания макетов, отличающихся от стандартных."
-  },
-  "labels": {
-    "Create Portal": "Создать портал",
-    "User Interface": "Интерфейс пльзователя",
-    "General": "Основное",
-    "Settings": "Настройки"
-  }
+    "fields": {
+        "name": "Название",
+        "logo": "Логотип",
+        "companyLogo": "Логотип",
+        "url": "URL - адрес ресурса",
+        "portalRoles": "Роли",
+        "isActive": "Активный",
+        "isDefault": "Портал по умолчанию",
+        "tabList": "Список вкладок",
+        "applicationName": "Имя приложения",
+        "quickCreateList": "Список для быстрого создания",
+        "theme": "Тема",
+        "language": "Язык",
+        "dashboardLayout": "Планировка панели виджетов",
+        "dateFormat": "Формат даты",
+        "timeFormat": "Формат времени",
+        "timeZone": "Часовой пояс",
+        "weekStart": "Первый день недели",
+        "defaultCurrency": "Валюта по умолчанию",
+        "layoutSet": "Набор макетов",
+        "authenticationProvider": "Поставщик аутентификации",
+        "customUrl": "Пользовательский адрес ресурса URL",
+        "customId": "Пользовательский ID",
+        "authTokenLifetime": "Время жизни токена аутентификации (часы)",
+        "authTokenMaxIdleTime": "Auth Token Максимальное время простоя (часы)"
+    },
+    "links": {
+        "users": "Пользователи",
+        "portalRoles": "Роли",
+        "layoutSet": "Набор макетов",
+        "authenticationProvider": "Поставщик аутентификации",
+        "notes": "Заметки"
+    },
+    "tooltips": {
+        "layoutSet": "Обеспечивает возможность создания макетов, отличающихся от стандартных.",
+        "portalRoles": "Указанные роли портала будут применены ко всем пользователям портала."
+    },
+    "labels": {
+        "Create Portal": "Создать портал",
+        "User Interface": "Интерфейс пльзователя",
+        "General": "Основное",
+        "Settings": "Настройки"
+    }
 }

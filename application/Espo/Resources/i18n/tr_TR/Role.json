@@ -1,58 +1,58 @@
 {
-  "fields": {
-    "name": "Ad",
-    "roles": "Görevler",
-    "assignmentPermission": "Görevlendirme Yetkisi",
-    "userPermission": "Kullanıcı Yetkisi",
-    "portalPermission": "Portal Yetkisi",
-    "groupEmailAccountPermission": "Grup Eposta Erişim İzni",
-    "exportPermission": "Yetkileri Dışa Aktar",
-    "dataPrivacyPermission": "Veri Gizliliği İzni",
-    "massUpdatePermission": "Toplu Güncelleme Yetkisi",
-    "data": "Veri",
-    "fieldData": "Alan Verileri",
-    "messagePermission": "Mesaj İzni"
-  },
-  "links": {
-    "users": "Kullanıcılar",
-    "teams": "Takımlar"
-  },
-  "labels": {
-    "Access": "Giriş",
-    "Create Role": "Görev Oluştur",
-    "Scope Level": "Kapsam Düzeyi",
-    "Field Level": "Alan Düzeyi"
-  },
-  "options": {
-    "accessList": {
-      "not-set": "ayarlanmadı",
-      "enabled": "etkinleştirildi",
-      "disabled": "devre dışı bırakıldı"
+    "fields": {
+        "name": "Ad",
+        "roles": "Görevler",
+        "assignmentPermission": "Görevlendirme Yetkisi",
+        "userPermission": "Kullanıcı Yetkisi",
+        "messagePermission": "Mesaj İzni",
+        "portalPermission": "Portal Yetkisi",
+        "groupEmailAccountPermission": "Grup Eposta Erişim İzni",
+        "exportPermission": "Yetkileri Dışa Aktar",
+        "massUpdatePermission": "Toplu Güncelleme Yetkisi",
+        "dataPrivacyPermission": "Veri Gizliliği İzni",
+        "data": "Veri",
+        "fieldData": "Alan Verileri"
     },
-    "levelList": {
-      "all": "tümü",
-      "team": "takım",
-      "account": "Hesap",
-      "contact": "Kişi",
-      "own": "kendi",
-      "no": "yok",
-      "yes": "evet",
-      "not-set": "ayarlanmamış"
+    "links": {
+        "users": "Kullanıcılar",
+        "teams": "Takımlar"
+    },
+    "tooltips": {
+        "exportPermission": "Kayıtların dışa aktarılmasına izin ver.",
+        "massUpdatePermission": "Kayıtlar toplu olarak güncellenir",
+        "dataPrivacyPermission": "Kişisel verileri görüntülemeye ve silmeye izin verir."
+    },
+    "labels": {
+        "Access": "Giriş",
+        "Create Role": "Görev Oluştur",
+        "Scope Level": "Kapsam Düzeyi",
+        "Field Level": "Alan Düzeyi"
+    },
+    "options": {
+        "accessList": {
+            "not-set": "ayarlanmadı",
+            "enabled": "etkinleştirildi",
+            "disabled": "devre dışı bırakıldı"
+        },
+        "levelList": {
+            "all": "tümü",
+            "team": "takım",
+            "account": "Hesap",
+            "contact": "Kişi",
+            "own": "kendi",
+            "no": "yok",
+            "yes": "evet",
+            "not-set": "ayarlanmamış"
+        }
+    },
+    "actions": {
+        "read": "Oku",
+        "edit": "Düzenle",
+        "delete": "Sil",
+        "stream": "Akış",
+        "create": "Oluştur"
+    },
+    "messages": {
+        "changesAfterClearCache": "Erişim kontrolündeki tüm değişiklikler, önbellek silindikten sonra uygulanır."
     }
-  },
-  "actions": {
-    "read": "Oku",
-    "edit": "Düzenle",
-    "delete": "Sil",
-    "stream": "Akış",
-    "create": "Oluştur"
-  },
-  "messages": {
-    "changesAfterClearCache": "Erişim kontrolündeki tüm değişiklikler, önbellek silindikten sonra uygulanır."
-  },
-  "tooltips": {
-    "dataPrivacyPermission": "Kişisel verileri görüntülemeye ve silmeye izin verir.",
-    "exportPermission": "Kayıtların dışa aktarılmasına izin ver.",
-    "massUpdatePermission": "Kayıtlar toplu olarak güncellenir"
-  }
 }

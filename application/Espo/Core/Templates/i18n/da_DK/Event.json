@@ -1,37 +1,37 @@
 {
-  "fields": {
-    "parent": "Henviser til",
-    "dateStart": "Startdato",
-    "dateEnd": "Slutdato",
-    "duration": "Varighed",
-    "reminders": "Underretninger",
-    "dateStartDate": "Start dato (hele dagen)",
-    "dateEndDate": "Slut dato (hele dagen)",
-    "isAllDay": "Hele dagen"
-  },
-  "links": {
-    "parent": "Henviser til"
-  },
-  "options": {
-    "status": {
-      "Planned": "Planlagt",
-      "Held": "Gennemført",
-      "Not Held": "Ikke Gennemført"
+    "fields": {
+        "parent": "Henviser til",
+        "dateStart": "Startdato",
+        "dateEnd": "Slutdato",
+        "duration": "Varighed",
+        "reminders": "Underretninger",
+        "dateStartDate": "Start dato (hele dagen)",
+        "dateEndDate": "Slut dato (hele dagen)",
+        "isAllDay": "Hele dagen"
+    },
+    "links": {
+        "parent": "Henviser til"
+    },
+    "options": {
+        "status": {
+            "Planned": "Planlagt",
+            "Held": "Gennemført",
+            "Not Held": "Ikke Gennemført"
+        }
+    },
+    "labels": {
+        "Create {entityType}": "Opret {entityTypeTranslated}",
+        "Schedule {entityType}": "Planlæg {entityTypeTranslated}",
+        "Set Held": "Marker som Gennemført",
+        "Set Not Held": "Marker som Ikke Gennemført"
+    },
+    "massActions": {
+        "setHeld": "Marker som Gennemført",
+        "setNotHeld": "Marker som Ikke Gennemført"
+    },
+    "presetFilters": {
+        "planned": "Planlagt",
+        "held": "Gennemført",
+        "todays": "Dagens"
     }
-  },
-  "labels": {
-    "Create {entityType}": "Opret {entityTypeTranslated}",
-    "Schedule {entityType}": "Planlæg {entityTypeTranslated}",
-    "Set Held": "Marker som Gennemført",
-    "Set Not Held": "Marker som Ikke Gennemført"
-  },
-  "massActions": {
-    "setHeld": "Marker som Gennemført",
-    "setNotHeld": "Marker som Ikke Gennemført"
-  },
-  "presetFilters": {
-    "planned": "Planlagt",
-    "held": "Gennemført",
-    "todays": "Dagens"
-  }
 }

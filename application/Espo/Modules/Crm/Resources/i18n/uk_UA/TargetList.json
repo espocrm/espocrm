@@ -1,41 +1,41 @@
 {
-  "fields": {
-    "name": "Ім'я",
-    "description": "Опис",
-    "entryCount": "Кількість записів",
-    "campaigns": "Кампанії",
-    "endDate": "Дата закінчення",
-    "targetLists": "Цільові списки",
-    "includingActionList": "Включаючи",
-    "excludingActionList": "Виключаючи",
-    "optedOutCount": "Кількість користувачів, що зняли підписку",
-    "targetStatus": "Цільовий статус",
-    "isOptedOut": "Відмовлено"
-  },
-  "links": {
-    "accounts": "Контрагенти",
-    "contacts": "Контакти",
-    "leads": "Ліди",
-    "campaigns": "Кампанії",
-    "massEmails": "Масові розсилки"
-  },
-  "options": {
-    "type": {
-      "Email": "Електронна пошта",
-      "Web": "Веб",
-      "Television": "Телебачення",
-      "Radio": "Радіо",
-      "Newsletter": "Розсилка"
+    "fields": {
+        "name": "Ім'я",
+        "description": "Опис",
+        "entryCount": "Кількість записів",
+        "optedOutCount": "Кількість користувачів, що зняли підписку",
+        "campaigns": "Кампанії",
+        "endDate": "Дата закінчення",
+        "targetLists": "Цільові списки",
+        "includingActionList": "Включаючи",
+        "excludingActionList": "Виключаючи",
+        "targetStatus": "Цільовий статус",
+        "isOptedOut": "Відмовлено"
     },
-    "targetStatus": {
-      "Opted Out": "Відмовлено",
-      "Listed": "В списку"
+    "links": {
+        "accounts": "Контрагенти",
+        "contacts": "Контакти",
+        "leads": "Ліди",
+        "campaigns": "Кампанії",
+        "massEmails": "Масові розсилки"
+    },
+    "options": {
+        "type": {
+            "Email": "Електронна пошта",
+            "Web": "Веб",
+            "Television": "Телебачення",
+            "Radio": "Радіо",
+            "Newsletter": "Розсилка"
+        },
+        "targetStatus": {
+            "Opted Out": "Відмовлено",
+            "Listed": "В списку"
+        }
+    },
+    "labels": {
+        "Create TargetList": "Створити цільовий список",
+        "Opted Out": "Відмовлено",
+        "Cancel Opt-Out": "Скасувати відмову",
+        "Opt-Out": "Відписати"
     }
-  },
-  "labels": {
-    "Create TargetList": "Створити цільовий список",
-    "Opted Out": "Відмовлено",
-    "Cancel Opt-Out": "Скасувати відмову",
-    "Opt-Out": "Відписати"
-  }
 }

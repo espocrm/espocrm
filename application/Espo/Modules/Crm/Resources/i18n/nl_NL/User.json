@@ -1,10 +1,10 @@
 {
-  "links": {
-    "targetLists": "Doellijsten"
-  },
-  "fields": {
-    "acceptanceStatus": "Acceptatiestatus",
-    "acceptanceStatusMeetings": "Acceptatiestatus (vergaderingen)",
-    "acceptanceStatusCalls": "Acceptatiestatus (oproepen)"
-  }
+    "fields": {
+        "acceptanceStatus": "Acceptatiestatus",
+        "acceptanceStatusMeetings": "Acceptatiestatus (vergaderingen)",
+        "acceptanceStatusCalls": "Acceptatiestatus (oproepen)"
+    },
+    "links": {
+        "targetLists": "Doellijsten"
+    }
 }

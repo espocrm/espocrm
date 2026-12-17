@@ -1,11 +1,11 @@
 {
-  "fields": {
-    "layout": "Oppsett",
-    "append": "Legg til (ikke fjern brukerens faner)"
-  },
-  "labels": {
-    "Create DashboardTemplate": "Opprett mal",
-    "Deploy to Users": "Distribuer til brukere",
-    "Deploy to Team": "Distribuer til team"
-  }
+    "fields": {
+        "layout": "Oppsett",
+        "append": "Legg til (ikke fjern brukerens faner)"
+    },
+    "labels": {
+        "Create DashboardTemplate": "Opprett mal",
+        "Deploy to Users": "Distribuer til brukere",
+        "Deploy to Team": "Distribuer til team"
+    }
 }

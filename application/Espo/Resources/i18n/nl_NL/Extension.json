@@ -1,17 +1,17 @@
 {
-  "fields": {
-    "name": "Naam",
-    "version": "Versie",
-    "description": "Beschrijving",
-    "isInstalled": "Geïnstalleerd",
-    "checkVersionUrl": "Een URL voor het controleren van nieuwe versies"
-  },
-  "labels": {
-    "Uninstall": "Deinstalleren",
-    "Install": "Installeren"
-  },
-  "messages": {
-    "uninstalled": "Extensie {name} is gedeïnstalleerd",
-    "fileExceedsMaxUploadSize": "Het bestands overschrijdt de maximale upload {maxSize}. Overweeg om `post_max_size` te verhogen of installeer de via CLI."
-  }
+    "fields": {
+        "name": "Naam",
+        "version": "Versie",
+        "description": "Beschrijving",
+        "isInstalled": "Geïnstalleerd",
+        "checkVersionUrl": "Een URL voor het controleren van nieuwe versies"
+    },
+    "labels": {
+        "Uninstall": "Deinstalleren",
+        "Install": "Installeren"
+    },
+    "messages": {
+        "uninstalled": "Extensie {name} is gedeïnstalleerd",
+        "fileExceedsMaxUploadSize": "Het bestands overschrijdt de maximale upload {maxSize}. Overweeg om `post_max_size` te verhogen of installeer de via CLI."
+    }
 }

@@ -1,45 +1,45 @@
 {
-  "fields": {
-    "title": "Titre",
-    "dateFrom": "Début",
-    "dateTo": "Fin",
-    "autorefreshInterval": "Intervalle de rafraîchissement automatique",
-    "displayRecords": "Afficher les enregistrements",
-    "isDoubleHeight": "Hauteur 2x",
-    "enabledScopeList": "Afficher",
-    "users": "Utilisateurs",
-    "entityType": "Type de Fonctionnalités",
-    "expandedLayout": "Thème",
-    "dateFilter": "Filtre de date",
-    "skipOwn": "Ne pas montrer ses propres dossiers",
-    "text": "Texte",
-    "folder": "Dossier",
-    "includeShared": "Inclure Partagés",
-    "sortBy": "Trier par",
-    "sortDirection": "Direction de l'ordre"
-  },
-  "options": {
-    "mode": {
-      "agendaWeek": "Semaine (agenda)",
-      "basicWeek": "Semaine",
-      "month": "Mois",
-      "basicDay": "Jour",
-      "agendaDay": "Jour (calendrier)",
-      "timeline": "Plage de temps"
+    "fields": {
+        "title": "Titre",
+        "dateFrom": "Début",
+        "dateTo": "Fin",
+        "autorefreshInterval": "Intervalle de rafraîchissement automatique",
+        "displayRecords": "Afficher les enregistrements",
+        "isDoubleHeight": "Hauteur 2x",
+        "enabledScopeList": "Afficher",
+        "users": "Utilisateurs",
+        "entityType": "Type de Fonctionnalités",
+        "sortBy": "Trier par",
+        "sortDirection": "Direction de l'ordre",
+        "expandedLayout": "Thème",
+        "skipOwn": "Ne pas montrer ses propres dossiers",
+        "dateFilter": "Filtre de date",
+        "text": "Texte",
+        "folder": "Dossier",
+        "includeShared": "Inclure Partagés"
     },
-    "sortDirection": {
-      "asc": "Ascendant",
-      "desc": "Descendant"
+    "options": {
+        "mode": {
+            "agendaWeek": "Semaine (agenda)",
+            "basicWeek": "Semaine",
+            "month": "Mois",
+            "basicDay": "Jour",
+            "agendaDay": "Jour (calendrier)",
+            "timeline": "Plage de temps"
+        },
+        "sortDirection": {
+            "asc": "Ascendant",
+            "desc": "Descendant"
+        }
+    },
+    "messages": {
+        "selectEntityType": "Sélectionnez un Type de Fonctionnalité parmi les options."
+    },
+    "tooltips": {
+        "skipOwn": "Les actions effectuées par votre compte d'utilisateur ne seront pas affichées."
+    },
+    "otherFields": {
+        "soft": "Couleur Douce",
+        "small": "Petite Police"
     }
-  },
-  "messages": {
-    "selectEntityType": "Sélectionnez un Type de Fonctionnalité parmi les options."
-  },
-  "tooltips": {
-    "skipOwn": "Les actions effectuées par votre compte d'utilisateur ne seront pas affichées."
-  },
-  "otherFields": {
-    "soft": "Couleur Douce",
-    "small": "Petite Police"
-  }
 }

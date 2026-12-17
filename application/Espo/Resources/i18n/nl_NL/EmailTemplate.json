@@ -1,40 +1,40 @@
 {
-  "fields": {
-    "name": "Naam",
-    "status": "Status",
-    "body": "Inhoud",
-    "subject": "Onderwerp",
-    "attachments": "Bijlagen",
-    "oneOff": "Eenmalig",
-    "category": "Categorie",
-    "insertField": "Positiehouders",
-    "isHtml": "HTML"
-  },
-  "labels": {
-    "Create EmailTemplate": "Creëer E-mail Template",
-    "Info": "Info",
-    "Available placeholders": "Beschikbare aanduidingen"
-  },
-  "tooltips": {
-    "oneOff": "Controleer of u deze sjabloon maar één keer gaat gebruiken. Bijv. voor verzamel e-mail."
-  },
-  "placeholderTexts": {
-    "optOutLink": "een afmeldlink",
-    "today": "Datum van vandaag",
-    "now": "Huidige datum en tijd",
-    "currentYear": "Huidig jaar",
-    "optOutUrl": "URL voor een afmeldlink"
-  },
-  "messages": {
-    "infoText": "Beschikbare plaatshouders:\n\n{optOutUrl} &#8211; URL voor een afmeldlink;\n\n{optOutLink} &#8211; een afmeldlink."
-  },
-  "options": {
-    "status": {
-      "Active": "Actief",
-      "Inactive": "Inactief"
+    "fields": {
+        "name": "Naam",
+        "status": "Status",
+        "isHtml": "HTML",
+        "body": "Inhoud",
+        "subject": "Onderwerp",
+        "attachments": "Bijlagen",
+        "oneOff": "Eenmalig",
+        "category": "Categorie",
+        "insertField": "Positiehouders"
+    },
+    "labels": {
+        "Create EmailTemplate": "Creëer E-mail Template",
+        "Info": "Info",
+        "Available placeholders": "Beschikbare aanduidingen"
+    },
+    "options": {
+        "status": {
+            "Active": "Actief",
+            "Inactive": "Inactief"
+        }
+    },
+    "messages": {
+        "infoText": "Beschikbare plaatshouders:\n\n{optOutUrl} &#8211; URL voor een afmeldlink;\n\n{optOutLink} &#8211; een afmeldlink."
+    },
+    "tooltips": {
+        "oneOff": "Controleer of u deze sjabloon maar één keer gaat gebruiken. Bijv. voor verzamel e-mail."
+    },
+    "presetFilters": {
+        "actual": "Actief"
+    },
+    "placeholderTexts": {
+        "today": "Datum van vandaag",
+        "now": "Huidige datum en tijd",
+        "currentYear": "Huidig jaar",
+        "optOutUrl": "URL voor een afmeldlink",
+        "optOutLink": "een afmeldlink"
     }
-  },
-  "presetFilters": {
-    "actual": "Actief"
-  }
 }

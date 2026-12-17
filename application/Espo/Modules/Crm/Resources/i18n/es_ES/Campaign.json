@@ -1,88 +1,90 @@
 {
-  "fields": {
-    "name": "Nombre",
-    "description": "Descripción",
-    "status": "Estado",
-    "type": "Tipo",
-    "startDate": "Fecha de inicio",
-    "endDate": "Fecha de finalización",
-    "targetLists": "Lista de objetivos",
-    "excludingTargetLists": "Lista de objetivos excluídos",
-    "sentCount": "Enviado",
-    "openedCount": "Abierto",
-    "clickedCount": "Cliqueados",
-    "optedOutCount": "Se dieron de baja",
-    "bouncedCount": "Rebotados",
-    "hardBouncedCount": "Rebotados Duro",
-    "softBouncedCount": "Rebotado Suave",
-    "leadCreatedCount": "Posibles clientes creados",
-    "revenue": "Ingresos",
-    "revenueConverted": "ingresos (convertido)",
-    "budget": "Presupuesto",
-    "budgetConverted": "Presupuesto (convertido)",
-    "contactsTemplate": "Plantilla de contactos",
-    "leadsTemplate": "Plantilla de posible cliente",
-    "accountsTemplate": "Plantilla de cuentas",
-    "usersTemplate": "Plantillas de usuarios",
-    "mailMergeOnlyWithAddress": "Saltar registros sin dirección completa",
-    "optedInCount": "Se dieron de alta",
-    "budgetCurrency": "Moneda de presupuesto"
-  },
-  "links": {
-    "targetLists": "Lista de objetivos",
-    "excludingTargetLists": "Lista de objetivos excluídos",
-    "accounts": "Cuentas",
-    "contacts": "Contactos",
-    "leads": "Posibles clientes",
-    "opportunities": "Oportunidades",
-    "campaignLogRecords": "Registros",
-    "massEmails": "Correos masivos",
-    "trackingUrls": "URLs de seguimiento",
-    "contactsTemplate": "Plantilla de contactos",
-    "leadsTemplate": "Plantilla de posible cliente",
-    "accountsTemplate": "Plantilla de cuentas",
-    "usersTemplate": "Plantillas de usuarios"
-  },
-  "options": {
-    "type": {
-      "Email": "Correo",
-      "Television": "Televisión",
-      "Newsletter": "Boletín de noticias",
-      "Mail": "Correo",
-      "Informational Email": "Correo informativo"
+    "fields": {
+        "name": "Nombre",
+        "description": "Descripción",
+        "status": "Estado",
+        "type": "Tipo",
+        "startDate": "Fecha de inicio",
+        "endDate": "Fecha de finalización",
+        "targetLists": "Lista de objetivos",
+        "excludingTargetLists": "Lista de objetivos excluídos",
+        "sentCount": "Enviado",
+        "openedCount": "Abierto",
+        "clickedCount": "Cliqueados",
+        "optedOutCount": "Se dieron de baja",
+        "bouncedCount": "Rebotados",
+        "optedInCount": "Se dieron de alta",
+        "hardBouncedCount": "Rebotados Duro",
+        "softBouncedCount": "Rebotado Suave",
+        "leadCreatedCount": "Posibles clientes creados",
+        "revenue": "Ingresos",
+        "revenueConverted": "ingresos (convertido)",
+        "budget": "Presupuesto",
+        "budgetConverted": "Presupuesto (convertido)",
+        "budgetCurrency": "Moneda de presupuesto",
+        "contactsTemplate": "Plantilla de contactos",
+        "leadsTemplate": "Plantilla de posible cliente",
+        "accountsTemplate": "Plantilla de cuentas",
+        "usersTemplate": "Plantillas de usuarios",
+        "mailMergeOnlyWithAddress": "Saltar registros sin dirección completa"
     },
-    "status": {
-      "Planning": "Planificación",
-      "Active": "Activo",
-      "Inactive": "Inactivo",
-      "Complete": "Completada"
+    "links": {
+        "targetLists": "Lista de objetivos",
+        "excludingTargetLists": "Lista de objetivos excluídos",
+        "accounts": "Cuentas",
+        "contacts": "Contactos",
+        "leads": "Posibles clientes",
+        "opportunities": "Oportunidades",
+        "campaignLogRecords": "Registros",
+        "massEmails": "Correos masivos",
+        "trackingUrls": "URLs de seguimiento",
+        "contactsTemplate": "Plantilla de contactos",
+        "leadsTemplate": "Plantilla de posible cliente",
+        "accountsTemplate": "Plantilla de cuentas",
+        "usersTemplate": "Plantillas de usuarios"
+    },
+    "options": {
+        "type": {
+            "Email": "Correo",
+            "Informational Email": "Correo informativo",
+            "Web": "Web",
+            "Television": "Televisión",
+            "Radio": "Radio",
+            "Newsletter": "Boletín de noticias",
+            "Mail": "Correo"
+        },
+        "status": {
+            "Planning": "Planificación",
+            "Active": "Activo",
+            "Inactive": "Inactivo",
+            "Complete": "Completada"
+        }
+    },
+    "labels": {
+        "Create Campaign": "Crear campaña",
+        "Target Lists": "Lista de objetivos",
+        "Statistics": "Estadísticas",
+        "hard": "duro",
+        "soft": "suave",
+        "Unsubscribe": "Desuscribirse",
+        "Mass Emails": "Correos masivos",
+        "Email Templates": "Plantillas de correos",
+        "Unsubscribe again": "Cancelar otra vez la suscripción",
+        "Subscribe again": "Suscribirse nuevamente",
+        "Create Target List": "Crear lista de obejtivos",
+        "Mail Merge": "Combinar correspondencia",
+        "Generate Mail Merge PDF": "Generar PDF de combinación de correspondencia"
+    },
+    "presetFilters": {
+        "active": "Activo"
+    },
+    "messages": {
+        "cannotChangeType": "No se puede cambiar el tipo.",
+        "unsubscribed": "Usted ha cancelado la suscripción a nuestra lista de correo.",
+        "subscribedAgain": "Se ha vuelto a suscribir."
+    },
+    "tooltips": {
+        "targetLists": "Los objetivos que deben recibir los mensajes.",
+        "excludingTargetLists": "Los objetivos que no deben recibir mensajes."
     }
-  },
-  "labels": {
-    "Create Campaign": "Crear campaña",
-    "Target Lists": "Lista de objetivos",
-    "Statistics": "Estadísticas",
-    "hard": "duro",
-    "soft": "suave",
-    "Unsubscribe": "Desuscribirse",
-    "Mass Emails": "Correos masivos",
-    "Email Templates": "Plantillas de correos",
-    "Unsubscribe again": "Cancelar otra vez la suscripción",
-    "Subscribe again": "Suscribirse nuevamente",
-    "Create Target List": "Crear lista de obejtivos",
-    "Mail Merge": "Combinar correspondencia",
-    "Generate Mail Merge PDF": "Generar PDF de combinación de correspondencia"
-  },
-  "presetFilters": {
-    "active": "Activo"
-  },
-  "messages": {
-    "unsubscribed": "Usted ha cancelado la suscripción a nuestra lista de correo.",
-    "subscribedAgain": "Se ha vuelto a suscribir.",
-    "cannotChangeType": "No se puede cambiar el tipo."
-  },
-  "tooltips": {
-    "targetLists": "Los objetivos que deben recibir los mensajes.",
-    "excludingTargetLists": "Los objetivos que no deben recibir mensajes."
-  }
 }

@@ -1,11 +1,11 @@
 {
-  "fields": {
-    "type": "Тип",
-    "optOut": "Не звонить",
-    "invalid": "Неверный номер",
-    "numeric": "Числовое значение"
-  },
-  "presetFilters": {
-    "orphan": "Сирота"
-  }
+    "fields": {
+        "type": "Тип",
+        "optOut": "Не звонить",
+        "invalid": "Неверный номер",
+        "numeric": "Числовое значение"
+    },
+    "presetFilters": {
+        "orphan": "Сирота"
+    }
 }

@@ -1,8 +1,8 @@
 {
-  "options": {
-    "job": {
-      "ProcessMassEmail": "ส่งอีเมลจำนวนมาก",
-      "ControlKnowledgeBaseArticleStatus": "ควบคุมสถานะบทความฐานความรู้"
+    "options": {
+        "job": {
+            "ProcessMassEmail": "ส่งอีเมลจำนวนมาก",
+            "ControlKnowledgeBaseArticleStatus": "ควบคุมสถานะบทความฐานความรู้"
+        }
     }
-  }
 }

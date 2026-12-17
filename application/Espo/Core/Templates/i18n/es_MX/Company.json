@@ -1,15 +1,15 @@
 {
-  "fields": {
-    "billingAddress": "Dirección de Facturación",
-    "shippingAddress": "Dirección de Entrega",
-    "website": "Sitio Web"
-  },
-  "links": {
-    "meetings": "Presentaciones",
-    "calls": "Llamadas",
-    "tasks": "Tareas"
-  },
-  "labels": {
-    "Create {entityType}": "Crear {entityTypeTranslated}"
-  }
+    "fields": {
+        "billingAddress": "Dirección de Facturación",
+        "shippingAddress": "Dirección de Entrega",
+        "website": "Sitio Web"
+    },
+    "links": {
+        "meetings": "Presentaciones",
+        "calls": "Llamadas",
+        "tasks": "Tareas"
+    },
+    "labels": {
+        "Create {entityType}": "Crear {entityTypeTranslated}"
+    }
 }

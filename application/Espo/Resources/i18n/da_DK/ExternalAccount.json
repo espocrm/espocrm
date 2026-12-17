@@ -1,6 +1,6 @@
 {
-  "labels": {
-    "Connect": "Forbind",
-    "Connected": "Forbundet"
-  }
+    "labels": {
+        "Connect": "Forbind",
+        "Connected": "Forbundet"
+    }
 }

@@ -1,16 +1,16 @@
 {
-  "labels": {
-    "Create Webhook": "Créer un crochet Web"
-  },
-  "fields": {
-    "event": "un événement",
-    "isActive": "Actif",
-    "user": "API utilisateur",
-    "entityType": "Type de Fonctionnalité",
-    "field": "Champ",
-    "secretKey": "Clef secrète"
-  },
-  "links": {
-    "user": "Utilisateur"
-  }
+    "labels": {
+        "Create Webhook": "Créer un crochet Web"
+    },
+    "fields": {
+        "event": "un événement",
+        "isActive": "Actif",
+        "user": "API utilisateur",
+        "entityType": "Type de Fonctionnalité",
+        "field": "Champ",
+        "secretKey": "Clef secrète"
+    },
+    "links": {
+        "user": "Utilisateur"
+    }
 }

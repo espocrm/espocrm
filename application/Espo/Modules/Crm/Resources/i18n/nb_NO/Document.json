@@ -1,41 +1,40 @@
 {
-  "labels": {
-    "Create Document": "Opprett dokument",
-    "Details": "Detaljer"
-  },
-  "fields": {
-    "name": "Navn",
-    "file": "Fil",
-    "publishDate": "Publiseringsdato",
-    "expirationDate": "Utløpsdato",
-    "description": "Beskrivelse",
-    "accounts": "Kontoer",
-    "folder": "Mappe"
-  },
-  "links": {
-    "accounts": "Kontoer",
-    "opportunities": "Muligheter",
-    "folder": "Mappe",
-    "leads": "Ledetråder",
-    "contacts": "Kontakter"
-  },
-  "options": {
-    "status": {
-      "Active": "Aktiv",
-      "Draft": "Utkast",
-      "Expired": "Utgått",
-      "Canceled": "Kansellert"
+    "labels": {
+        "Create Document": "Opprett dokument",
+        "Details": "Detaljer"
     },
-    "type": {
-      "": "Ingen",
-      "Contract": "Kontrakt",
-      "NDA": "Hemmeligholdsavtale (NDA)",
-      "EULA": "Sluttbrukeravtale (EULA)",
-      "License Agreement": "Lisensavtale"
+    "fields": {
+        "name": "Navn",
+        "file": "Fil",
+        "publishDate": "Publiseringsdato",
+        "expirationDate": "Utløpsdato",
+        "description": "Beskrivelse",
+        "accounts": "Kontoer",
+        "folder": "Mappe"
+    },
+    "links": {
+        "accounts": "Kontoer",
+        "opportunities": "Muligheter",
+        "folder": "Mappe",
+        "leads": "Ledetråder",
+        "contacts": "Kontakter"
+    },
+    "options": {
+        "status": {
+            "Active": "Aktiv",
+            "Draft": "Utkast",
+            "Expired": "Utgått",
+            "Canceled": "Kansellert"
+        },
+        "type": {
+            "Contract": "Kontrakt",
+            "NDA": "Hemmeligholdsavtale (NDA)",
+            "EULA": "Sluttbrukeravtale (EULA)",
+            "License Agreement": "Lisensavtale"
+        }
+    },
+    "presetFilters": {
+        "active": "Aktiv",
+        "draft": "Utkast"
     }
-  },
-  "presetFilters": {
-    "active": "Aktiv",
-    "draft": "Utkast"
-  }
 }

@@ -1,7 +1,7 @@
 {
-  "fields": {
-    "futureDays": "次のX日",
-    "useLastStage": "最後に到達したステージでグループ化",
-    "team": "チーム"
-  }
+    "fields": {
+        "team": "チーム",
+        "futureDays": "次のX日",
+        "useLastStage": "最後に到達したステージでグループ化"
+    }
 }

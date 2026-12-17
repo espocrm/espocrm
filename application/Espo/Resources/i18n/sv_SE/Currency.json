@@ -1,9 +1,9 @@
 {
-  "names": {
-    "ARS": " Argentine Peso",
-    "ETB": "Ethiopian Bir",
-    "PEN": "Peruvian So",
-    "SEK": "Svenska kronor",
-    "SYP": "Syriska Pund"
-  }
+    "names": {
+        "ARS": " Argentine Peso",
+        "ETB": "Ethiopian Bir",
+        "PEN": "Peruvian So",
+        "SEK": "Svenska kronor",
+        "SYP": "Syriska Pund"
+    }
 }

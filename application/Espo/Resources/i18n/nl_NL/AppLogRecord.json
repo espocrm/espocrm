@@ -1,15 +1,15 @@
 {
-  "fields": {
-    "message": "Bericht",
-    "code": "Code",
-    "level": "Niveau",
-    "exceptionClass": "Uitzonderings klasse",
-    "file": "Bestand",
-    "line": "Regel",
-    "requestMethod": "Aanvraag Methode",
-    "requestResourcePath": "Bron Pad aanvragen"
-  },
-  "presetFilters": {
-    "errors": "Fouten"
-  }
+    "fields": {
+        "message": "Bericht",
+        "code": "Code",
+        "level": "Niveau",
+        "exceptionClass": "Uitzonderings klasse",
+        "file": "Bestand",
+        "line": "Regel",
+        "requestMethod": "Aanvraag Methode",
+        "requestResourcePath": "Bron Pad aanvragen"
+    },
+    "presetFilters": {
+        "errors": "Fouten"
+    }
 }

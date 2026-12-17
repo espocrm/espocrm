@@ -1,12 +1,12 @@
 {
-  "layouts": {
-    "detailConvert": "Конвертировать кандидата",
-    "listForAccount": "Список (для контрагента)",
-    "listForContact": "Список (для контакта)"
-  },
-  "templates": {
-    "invitation": "Приглашение",
-    "reminder": "Напоминание",
-    "cancellation": "Аннулирование"
-  }
+    "layouts": {
+        "detailConvert": "Конвертировать кандидата",
+        "listForAccount": "Список (для контрагента)",
+        "listForContact": "Список (для контакта)"
+    },
+    "templates": {
+        "invitation": "Приглашение",
+        "cancellation": "Аннулирование",
+        "reminder": "Напоминание"
+    }
 }

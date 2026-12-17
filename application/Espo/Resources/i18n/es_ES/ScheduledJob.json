@@ -1,41 +1,41 @@
 {
-  "fields": {
-    "name": "Nombre",
-    "status": "Estado",
-    "job": "Trabajo",
-    "scheduling": "Programación (notación CRONTab)"
-  },
-  "links": {
-    "log": "Registro"
-  },
-  "labels": {
-    "Create ScheduledJob": "Crear tarea programada",
-    "As often as possible": "Tan seguido como sea posible"
-  },
-  "options": {
-    "job": {
-      "Cleanup": "Limpiar",
-      "CheckInboundEmails": "Comprobar cuentas de correo grupales",
-      "CheckEmailAccounts": "Comprobar cuentas de correo personales",
-      "SendEmailReminders": "Enviar Recordatorios por Email",
-      "AuthTokenControl": "Control del Token de Autenticación",
-      "SendEmailNotifications": "Enviar notificaciones por correo",
-      "CheckNewVersion": "Verificar nueva versión",
-      "ProcessWebhookQueue": "Procesar cola de webhook",
-      "SendScheduledEmails": "Enviar correos programados"
+    "fields": {
+        "name": "Nombre",
+        "status": "Estado",
+        "job": "Trabajo",
+        "scheduling": "Programación (notación CRONTab)"
     },
-    "cronSetup": {
-      "linux": "Nota: añada esta línea al archivo crontab para que EspoCRM pueda ejecutar las tareas programadas:",
-      "mac": "Nota: añada esta línea al archivo crontab para que EspoCRM pueda ejecutar las tareas programadas:",
-      "windows": "Nota: Crear un archivo por lotes con los siguientes comandos para ejecutar tareas programadas de EspoCRM usando tareas programadas de Windows:",
-      "default": "Nota: Agregar este comando a Cron Job (Tarea Programada):"
+    "links": {
+        "log": "Registro"
     },
-    "status": {
-      "Active": "Activo",
-      "Inactive": "Inactivo"
+    "labels": {
+        "As often as possible": "Tan seguido como sea posible",
+        "Create ScheduledJob": "Crear tarea programada"
+    },
+    "options": {
+        "job": {
+            "Cleanup": "Limpiar",
+            "CheckInboundEmails": "Comprobar cuentas de correo grupales",
+            "CheckEmailAccounts": "Comprobar cuentas de correo personales",
+            "SendEmailReminders": "Enviar Recordatorios por Email",
+            "AuthTokenControl": "Control del Token de Autenticación",
+            "SendEmailNotifications": "Enviar notificaciones por correo",
+            "CheckNewVersion": "Verificar nueva versión",
+            "ProcessWebhookQueue": "Procesar cola de webhook",
+            "SendScheduledEmails": "Enviar correos programados"
+        },
+        "cronSetup": {
+            "linux": "Nota: añada esta línea al archivo crontab para que EspoCRM pueda ejecutar las tareas programadas:",
+            "mac": "Nota: añada esta línea al archivo crontab para que EspoCRM pueda ejecutar las tareas programadas:",
+            "windows": "Nota: Crear un archivo por lotes con los siguientes comandos para ejecutar tareas programadas de EspoCRM usando tareas programadas de Windows:",
+            "default": "Nota: Agregar este comando a Cron Job (Tarea Programada):"
+        },
+        "status": {
+            "Active": "Activo",
+            "Inactive": "Inactivo"
+        }
+    },
+    "tooltips": {
+        "scheduling": "Notación crontab. Define la frecuencia de ejecución de trabajos.\n\n`* / 5 * * * *` - cada 5 minutos\n\n`0 * / 2 * * *` - cada 2 horas\n\n`30 1 * * *` - a las 01:30 una vez al día\n\n`0 0 1 * *` - el primer día del mes"
     }
-  },
-  "tooltips": {
-    "scheduling": "Notación crontab. Define la frecuencia de ejecución de trabajos.\n\n`* / 5 * * * *` - cada 5 minutos\n\n`0 * / 2 * * *` - cada 2 horas\n\n`30 1 * * *` - a las 01:30 una vez al día\n\n`0 0 1 * *` - el primer día del mes"
-  }
 }

@@ -1,7 +1,7 @@
 {
-  "fields": {
-    "status": "Estátus",
-    "executionTime": "Tiempo de Ejecución",
-    "target": "Interés"
-  }
+    "fields": {
+        "status": "Estátus",
+        "executionTime": "Tiempo de Ejecución",
+        "target": "Interés"
+    }
 }

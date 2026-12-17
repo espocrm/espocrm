@@ -1,40 +1,40 @@
 {
-  "fields": {
-    "from": "Da",
-    "to": "A",
-    "subject": "Oggetto",
-    "bodyContains": "Contenuto del Corpo",
-    "action": "Azione",
-    "isGlobal": "Globale",
-    "emailFolder": "Cartella",
-    "groupEmailFolder": "Cartella Email di Gruppo",
-    "markAsRead": "Segna come Letto",
-    "bodyContainsAll": "Corpo Contiene Tutto",
-    "skipNotification": "Salta notifica"
-  },
-  "labels": {
-    "Create EmailFilter": "Crea Filtro Email",
-    "Emails": "Email"
-  },
-  "options": {
-    "action": {
-      "Skip": "Ignora",
-      "Move to Folder": "Sposta nella Cartella",
-      "None": "Nessuno",
-      "Move to Group Folder": "Metti nella Cartella di Gruppo"
+    "fields": {
+        "from": "Da",
+        "to": "A",
+        "subject": "Oggetto",
+        "bodyContains": "Contenuto del Corpo",
+        "bodyContainsAll": "Corpo Contiene Tutto",
+        "action": "Azione",
+        "isGlobal": "Globale",
+        "emailFolder": "Cartella",
+        "groupEmailFolder": "Cartella Email di Gruppo",
+        "markAsRead": "Segna come Letto",
+        "skipNotification": "Salta notifica"
+    },
+    "links": {
+        "emailFolder": "Cartella",
+        "groupEmailFolder": "Cartella Email di Gruppo"
+    },
+    "labels": {
+        "Create EmailFilter": "Crea Filtro Email",
+        "Emails": "Email"
+    },
+    "options": {
+        "action": {
+            "None": "Nessuno",
+            "Skip": "Ignora",
+            "Move to Folder": "Sposta nella Cartella",
+            "Move to Group Folder": "Metti nella Cartella di Gruppo"
+        }
+    },
+    "tooltips": {
+        "name": "Dai al filtro un nome descrittivo.",
+        "subject": "Usa un wildcard *: \n\n * `testo*` – inizia con testo,\n * `*testo*` – contiene testo,\n * `*testo` – finisce con testo.",
+        "bodyContains": "Il corpo del messaggio contiene una delle parole, o frasi, specificate",
+        "bodyContainsAll": "Il corpo di un'email contiene tutte le parole o le frasi specificate.",
+        "from": "Messaggi di posta elettronica inviati dall'indirizzo specificato. Lascia vuoto se non necessario. È possibile utilizzare caratteri jolly *.",
+        "to": "Messaggi di posta elettronica inviati all'indirizzo specificato. Lascia vuoto se non necessario . È possibile utilizzare caratteri jolly *.",
+        "isGlobal": "Applica questo filtro a tutte le email in arrivo al sistema."
     }
-  },
-  "tooltips": {
-    "name": "Dai al filtro un nome descrittivo.",
-    "bodyContains": "Il corpo del messaggio contiene una delle parole, o frasi, specificate",
-    "isGlobal": "Applica questo filtro a tutte le email in arrivo al sistema.",
-    "bodyContainsAll": "Il corpo di un'email contiene tutte le parole o le frasi specificate.",
-    "subject": "Usa un wildcard *: \n\n * `testo*` – inizia con testo,\n * `*testo*` – contiene testo,\n * `*testo` – finisce con testo.",
-    "from": "Messaggi di posta elettronica inviati dall'indirizzo specificato. Lascia vuoto se non necessario. È possibile utilizzare caratteri jolly *.",
-    "to": "Messaggi di posta elettronica inviati all'indirizzo specificato. Lascia vuoto se non necessario . È possibile utilizzare caratteri jolly *."
-  },
-  "links": {
-    "emailFolder": "Cartella",
-    "groupEmailFolder": "Cartella Email di Gruppo"
-  }
 }

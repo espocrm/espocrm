@@ -1,61 +1,64 @@
 {
-  "fields": {
-    "name": "Nombre",
-    "parent": "Padre",
-    "status": "Estado",
-    "dateStart": "Fecha de comienzo",
-    "dateEnd": "Fecha de finalización",
-    "duration": "Duración",
-    "description": "Descripción",
-    "users": "Usuarios",
-    "contacts": "Contactos",
-    "leads": "Posibles clientes",
-    "reminders": "Recordatorios",
-    "account": "Cuenta",
-    "acceptanceStatus": "Estado de aceptación",
-    "dateStartDate": "Fecha de inicio (todo el día)",
-    "dateEndDate": "Fecha de finalización (todo el día)",
-    "isAllDay": "Es todo el día",
-    "sourceEmail": "Correo de origen",
-    "joinUrl": "URL para unirse"
-  },
-  "options": {
-    "status": {
-      "Planned": "Planeadas",
-      "Held": "Celebradas",
-      "Not Held": "Sin celebrar"
+    "fields": {
+        "name": "Nombre",
+        "parent": "Padre",
+        "status": "Estado",
+        "dateStart": "Fecha de comienzo",
+        "dateEnd": "Fecha de finalización",
+        "duration": "Duración",
+        "description": "Descripción",
+        "users": "Usuarios",
+        "contacts": "Contactos",
+        "leads": "Posibles clientes",
+        "reminders": "Recordatorios",
+        "account": "Cuenta",
+        "acceptanceStatus": "Estado de aceptación",
+        "dateStartDate": "Fecha de inicio (todo el día)",
+        "dateEndDate": "Fecha de finalización (todo el día)",
+        "isAllDay": "Es todo el día",
+        "sourceEmail": "Correo de origen",
+        "uid": "UID",
+        "joinUrl": "URL para unirse",
+        "externalService": "Ubicación en línea"
     },
-    "acceptanceStatus": {
-      "None": "Ninguno",
-      "Accepted": "Aceptado",
-      "Declined": "Rechazado",
-      "Tentative": "Tentativa"
+    "options": {
+        "status": {
+            "Planned": "Planeadas",
+            "Held": "Celebradas",
+            "Not Held": "Sin celebrar"
+        },
+        "acceptanceStatus": {
+            "None": "Ninguno",
+            "Accepted": "Aceptado",
+            "Declined": "Rechazado",
+            "Tentative": "Tentativa"
+        }
+    },
+    "massActions": {
+        "setHeld": "Marcar como celebrada",
+        "setNotHeld": "Marcar como No celebrada"
+    },
+    "labels": {
+        "Create Meeting": "Crear reunión",
+        "Set Held": "Marcar como celebrada",
+        "Set Not Held": "Marcar como No celebrada",
+        "Send Invitations": "Enviar Invitaciones",
+        "Send Cancellation": "Enviar cancelación",
+        "on time": "a tiempo",
+        "before": "antes",
+        "All-Day": "Todo el día",
+        "Acceptance": "Aceptación"
+    },
+    "presetFilters": {
+        "planned": "Planeadas",
+        "held": "Celebradas",
+        "todays": "De hoy"
+    },
+    "messages": {
+        "sendInvitationsToSelectedAttendees": "Se enviarán correos de invitación a los asistentes seleccionados.",
+        "sendCancellationsToSelectedAttendees": "Se enviarán correos de cancelación a los asistentes seleccionados.",
+        "selectAcceptanceStatus": "Establece tu estado de aceptación.",
+        "nothingHasBeenSent": "No se ha enviado nada",
+        "invitationsSentTo": "Se han enviado correos de invitación a: {recipients}.\n\nNo se pudieron enviar a: {failedRecipients}."
     }
-  },
-  "massActions": {
-    "setHeld": "Marcar como celebrada",
-    "setNotHeld": "Marcar como No celebrada"
-  },
-  "labels": {
-    "Create Meeting": "Crear reunión",
-    "Set Held": "Marcar como celebrada",
-    "Set Not Held": "Marcar como No celebrada",
-    "Send Invitations": "Enviar Invitaciones",
-    "on time": "a tiempo",
-    "before": "antes",
-    "All-Day": "Todo el día",
-    "Send Cancellation": "Enviar cancelación",
-    "Acceptance": "Aceptación"
-  },
-  "presetFilters": {
-    "planned": "Planeadas",
-    "held": "Celebradas",
-    "todays": "De hoy"
-  },
-  "messages": {
-    "nothingHasBeenSent": "No se ha enviado nada",
-    "selectAcceptanceStatus": "Establece tu estado de aceptación.",
-    "sendInvitationsToSelectedAttendees": "Se enviarán correos de invitación a los asistentes seleccionados.",
-    "sendCancellationsToSelectedAttendees": "Se enviarán correos de cancelación a los asistentes seleccionados."
-  }
 }

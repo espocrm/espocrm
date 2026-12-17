@@ -1,17 +1,17 @@
 {
-  "fields": {
-    "url": "Địa chỉ",
-    "campaign": "Chiến dịch",
-    "action": "Hành động",
-    "message": "Tin nhắn"
-  },
-  "links": {
-    "campaign": "Chiến dịch"
-  },
-  "options": {
-    "action": {
-      "Redirect": "Chuyển hướng",
-      "Show Message": "Hiển thị tin nhắn"
+    "fields": {
+        "url": "Địa chỉ",
+        "action": "Hành động",
+        "message": "Tin nhắn",
+        "campaign": "Chiến dịch"
+    },
+    "links": {
+        "campaign": "Chiến dịch"
+    },
+    "options": {
+        "action": {
+            "Redirect": "Chuyển hướng",
+            "Show Message": "Hiển thị tin nhắn"
+        }
     }
-  }
 }

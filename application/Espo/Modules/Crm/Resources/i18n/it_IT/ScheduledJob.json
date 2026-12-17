@@ -1,8 +1,8 @@
 {
-  "options": {
-    "job": {
-      "ProcessMassEmail": "Invio Email di Massa",
-      "ControlKnowledgeBaseArticleStatus": "Controllo Stato Articoli Base di Conoscenza"
+    "options": {
+        "job": {
+            "ProcessMassEmail": "Invio Email di Massa",
+            "ControlKnowledgeBaseArticleStatus": "Controllo Stato Articoli Base di Conoscenza"
+        }
     }
-  }
 }

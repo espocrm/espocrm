@@ -1,28 +1,28 @@
 {
-  "fields": {
-    "name": "名前",
-    "roles": "役割",
-    "positionList": "ポジションリスト",
-    "layoutSet": "レイアウトセット",
-    "workingTimeCalendar": "勤務時間カレンダー",
-    "userRole": "ユーザーロール"
-  },
-  "links": {
-    "users": "ユーザー",
-    "notes": "注記",
-    "roles": "役割",
-    "inboundEmails": "グループメールアカウント",
-    "layoutSet": "レイアウトセット",
-    "workingTimeCalendar": "勤務時間カレンダー",
-    "groupEmailFolders": "グループメールフォルダ"
-  },
-  "labels": {
-    "Create Team": "チームを作成"
-  },
-  "tooltips": {
-    "workingTimeCalendar": "このチームをデフォルト チームとして設定したユーザーにはカレンダーが適用されます",
-    "layoutSet": "標準レイアウトとは異なるレイアウトを設定できますレイアウトセットは、このチームをデフォルトチームとして設定しているユーザーに適用されます",
-    "roles": "アクセス ロールこのチームのユーザーは、選択したロールからアクセス制御レベルを取得します",
-    "positionList": "このチームで利用可能なポジション例：営業担当者、マネージャー"
-  }
+    "fields": {
+        "name": "名前",
+        "roles": "役割",
+        "layoutSet": "レイアウトセット",
+        "workingTimeCalendar": "勤務時間カレンダー",
+        "positionList": "ポジションリスト",
+        "userRole": "ユーザーロール"
+    },
+    "links": {
+        "users": "ユーザー",
+        "notes": "注記",
+        "roles": "役割",
+        "layoutSet": "レイアウトセット",
+        "workingTimeCalendar": "勤務時間カレンダー",
+        "inboundEmails": "グループメールアカウント",
+        "groupEmailFolders": "グループメールフォルダ"
+    },
+    "tooltips": {
+        "workingTimeCalendar": "このチームをデフォルト チームとして設定したユーザーにはカレンダーが適用されます",
+        "layoutSet": "標準レイアウトとは異なるレイアウトを設定できますレイアウトセットは、このチームをデフォルトチームとして設定しているユーザーに適用されます",
+        "roles": "アクセス ロールこのチームのユーザーは、選択したロールからアクセス制御レベルを取得します",
+        "positionList": "このチームで利用可能なポジション例：営業担当者、マネージャー"
+    },
+    "labels": {
+        "Create Team": "チームを作成"
+    }
 }

@@ -1,7 +1,7 @@
 {
-  "fields": {
-    "fieldList": "Lista de Campos",
-    "exportAllFields": "Exportar todos los campos",
-    "format": "Formato"
-  }
+    "fields": {
+        "exportAllFields": "Exportar todos los campos",
+        "fieldList": "Lista de Campos",
+        "format": "Formato"
+    }
 }

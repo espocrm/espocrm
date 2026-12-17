@@ -1,8 +1,8 @@
 {
-  "labels": {
-    "Create TargetListCategory": "Crea Categoria"
-  },
-  "links": {
-    "targetLists": "Liste di destinazione"
-  }
+    "labels": {
+        "Create TargetListCategory": "Crea Categoria"
+    },
+    "links": {
+        "targetLists": "Liste di destinazione"
+    }
 }

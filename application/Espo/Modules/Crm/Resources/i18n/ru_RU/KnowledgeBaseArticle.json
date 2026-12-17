@@ -1,48 +1,48 @@
 {
-  "labels": {
-    "Create KnowledgeBaseArticle": "Создать статью",
-    "Any": "Любой",
-    "Send in Email": "Отправить на эл.почту",
-    "Move Up": "Переместить вверх",
-    "Move Down": "Переместить вниз",
-    "Move to Top": "Переместить в начало",
-    "Move to Bottom": "Переместить в нижнюю часть"
-  },
-  "fields": {
-    "name": "Название",
-    "status": "Статус",
-    "type": "Тип",
-    "attachments": "Вложения",
-    "publishDate": "Опубликована",
-    "expirationDate": "Актуальна до",
-    "description": "Описание",
-    "body": "Тело",
-    "categories": "Категории",
-    "language": "Язык",
-    "portals": "Порталы",
-    "bodyPlain": "Тело простое"
-  },
-  "links": {
-    "cases": "Обращения",
-    "opportunities": "Сделки",
-    "categories": "Категории",
-    "portals": "Порталы"
-  },
-  "options": {
-    "status": {
-      "In Review": "На рассмотрении",
-      "Draft": "Черновик",
-      "Archived": "В архиве",
-      "Published": "Опубликована"
+    "labels": {
+        "Create KnowledgeBaseArticle": "Создать статью",
+        "Any": "Любой",
+        "Send in Email": "Отправить на эл.почту",
+        "Move Up": "Переместить вверх",
+        "Move Down": "Переместить вниз",
+        "Move to Top": "Переместить в начало",
+        "Move to Bottom": "Переместить в нижнюю часть"
     },
-    "type": {
-      "Article": "Статья"
+    "fields": {
+        "name": "Название",
+        "status": "Статус",
+        "type": "Тип",
+        "attachments": "Вложения",
+        "publishDate": "Опубликована",
+        "expirationDate": "Актуальна до",
+        "description": "Описание",
+        "body": "Тело",
+        "categories": "Категории",
+        "language": "Язык",
+        "portals": "Порталы",
+        "bodyPlain": "Тело простое"
+    },
+    "links": {
+        "cases": "Обращения",
+        "opportunities": "Сделки",
+        "categories": "Категории",
+        "portals": "Порталы"
+    },
+    "options": {
+        "status": {
+            "In Review": "На рассмотрении",
+            "Draft": "Черновик",
+            "Archived": "В архиве",
+            "Published": "Опубликована"
+        },
+        "type": {
+            "Article": "Статья"
+        }
+    },
+    "tooltips": {
+        "portals": "Статья будет доступна только на определенных порталах."
+    },
+    "presetFilters": {
+        "published": "Опубликована"
     }
-  },
-  "presetFilters": {
-    "published": "Опубликована"
-  },
-  "tooltips": {
-    "portals": "Статья будет доступна только на определенных порталах."
-  }
 }

@@ -1,40 +1,40 @@
 {
-  "fields": {
-    "from": "Van",
-    "to": "Naar",
-    "subject": "Onderwerp",
-    "bodyContains": "Bericht bevat",
-    "action": "Actie",
-    "isGlobal": "Is globaal",
-    "emailFolder": "Map",
-    "groupEmailFolder": "Groep e-mail map",
-    "markAsRead": "Markeer als gelezen",
-    "bodyContainsAll": "Inhoud bevat alles",
-    "skipNotification": "Melding overslaan"
-  },
-  "labels": {
-    "Create EmailFilter": "Creëer E-mail Filter",
-    "Emails": "E-mails"
-  },
-  "options": {
-    "action": {
-      "Skip": "Negeren",
-      "Move to Folder": "Zet in map",
-      "None": "Geen",
-      "Move to Group Folder": "Zet in de groepsmap"
+    "fields": {
+        "from": "Van",
+        "to": "Naar",
+        "subject": "Onderwerp",
+        "bodyContains": "Bericht bevat",
+        "bodyContainsAll": "Inhoud bevat alles",
+        "action": "Actie",
+        "isGlobal": "Is globaal",
+        "emailFolder": "Map",
+        "groupEmailFolder": "Groep e-mail map",
+        "markAsRead": "Markeer als gelezen",
+        "skipNotification": "Melding overslaan"
+    },
+    "links": {
+        "emailFolder": "Map",
+        "groupEmailFolder": "Groep e-mail map"
+    },
+    "labels": {
+        "Create EmailFilter": "Creëer E-mail Filter",
+        "Emails": "E-mails"
+    },
+    "options": {
+        "action": {
+            "None": "Geen",
+            "Skip": "Negeren",
+            "Move to Folder": "Zet in map",
+            "Move to Group Folder": "Zet in de groepsmap"
+        }
+    },
+    "tooltips": {
+        "name": "Geef het filter een beschrijvende naam.",
+        "subject": "Gebruik een wildcard *: \n\n * `tekst*` - begint met tekst,\n * `*tekst*` - bevat tekst,\n * `*tekst` - eindigt met tekst.",
+        "bodyContains": "De inhoud van de e-mail bevat een van de opgegeven woorden of zinnen.",
+        "bodyContainsAll": "De inhoud van een e-mail bevat alle opgegeven woorden of zinsdelen.",
+        "from": "E-mails worden van het opgegeven adres gestuurd. Leeg laten indien niet nodig. Je kan een wildcard * gebruiken.",
+        "to": "E-mails worden naar het opgegeven adres gestuurd. Leeg laten indien niet nodig. Je kan een wildcard * gebruiken.",
+        "isGlobal": "Past dit filter toe op alle e-mails die binnenkomen op het systeem."
     }
-  },
-  "tooltips": {
-    "name": "Geef het filter een beschrijvende naam.",
-    "bodyContains": "De inhoud van de e-mail bevat een van de opgegeven woorden of zinnen.",
-    "isGlobal": "Past dit filter toe op alle e-mails die binnenkomen op het systeem.",
-    "bodyContainsAll": "De inhoud van een e-mail bevat alle opgegeven woorden of zinsdelen.",
-    "subject": "Gebruik een wildcard *: \n\n * `tekst*` - begint met tekst,\n * `*tekst*` - bevat tekst,\n * `*tekst` - eindigt met tekst.",
-    "from": "E-mails worden van het opgegeven adres gestuurd. Leeg laten indien niet nodig. Je kan een wildcard * gebruiken.",
-    "to": "E-mails worden naar het opgegeven adres gestuurd. Leeg laten indien niet nodig. Je kan een wildcard * gebruiken."
-  },
-  "links": {
-    "emailFolder": "Map",
-    "groupEmailFolder": "Groep e-mail map"
-  }
 }

@@ -1,34 +1,34 @@
 {
-  "fields": {
-    "name": "Ime",
-    "job": "Posao",
-    "scheduling": "Zakazivanje"
-  },
-  "links": {
-    "log": "Upisnik"
-  },
-  "labels": {
-    "Create ScheduledJob": "Napravi zakazan posao"
-  },
-  "options": {
-    "job": {
-      "Cleanup": "Pospremanje",
-      "CheckInboundEmails": "Proverite grupne naloge e-pošte",
-      "CheckEmailAccounts": "Proverite lične naloge e-pošte",
-      "SendEmailReminders": "Pošalji podsetnike e-poštom",
-      "AuthTokenControl": "Kontrola autorizacionih tokena",
-      "SendEmailNotifications": "Pošalji E-mail obaveštenja",
-      "CheckNewVersion": "Proveri novu verziju"
+    "fields": {
+        "name": "Ime",
+        "job": "Posao",
+        "scheduling": "Zakazivanje"
     },
-    "cronSetup": {
-      "linux": "Napomena: Dodajte ovu liniju u crontab datoteku za pokretanje ESPO zakazanih poslova:",
-      "mac": "Napomena: Dodajte ovu liniju u crontab datoteku za pokretanje ESPO zakazanih poslova:",
-      "windows": "Beleška: Napravi datoteku sa sledećim komandama kako bi pokretao Espo Zakazane poslove koristeći Windows zakazane zadatke:",
-      "default": "Napomena: Dodaj ovu komandu da Cron Job (Planirano Zadatak):"
+    "links": {
+        "log": "Upisnik"
     },
-    "status": {
-      "Active": "Aktivan",
-      "Inactive": "Neaktivan"
+    "labels": {
+        "Create ScheduledJob": "Napravi zakazan posao"
+    },
+    "options": {
+        "job": {
+            "Cleanup": "Pospremanje",
+            "CheckInboundEmails": "Proverite grupne naloge e-pošte",
+            "CheckEmailAccounts": "Proverite lične naloge e-pošte",
+            "SendEmailReminders": "Pošalji podsetnike e-poštom",
+            "AuthTokenControl": "Kontrola autorizacionih tokena",
+            "SendEmailNotifications": "Pošalji E-mail obaveštenja",
+            "CheckNewVersion": "Proveri novu verziju"
+        },
+        "cronSetup": {
+            "linux": "Napomena: Dodajte ovu liniju u crontab datoteku za pokretanje ESPO zakazanih poslova:",
+            "mac": "Napomena: Dodajte ovu liniju u crontab datoteku za pokretanje ESPO zakazanih poslova:",
+            "windows": "Beleška: Napravi datoteku sa sledećim komandama kako bi pokretao Espo Zakazane poslove koristeći Windows zakazane zadatke:",
+            "default": "Napomena: Dodaj ovu komandu da Cron Job (Planirano Zadatak):"
+        },
+        "status": {
+            "Active": "Aktivan",
+            "Inactive": "Neaktivan"
+        }
     }
-  }
 }

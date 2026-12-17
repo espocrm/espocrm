@@ -1,66 +1,66 @@
 {
-  "labels": {
-    "Converted To": "Convertito in",
-    "Create Lead": "Crea Lead",
-    "Convert": "Converti",
-    "convert": "Converti"
-  },
-  "fields": {
-    "name": "Nome",
-    "title": "Titolo",
-    "website": "Sito Web",
-    "phoneNumber": "Telefono",
-    "accountName": "Azienda",
-    "doNotCall": "Non Chiamare",
-    "address": "Indirizzo",
-    "status": "Stato",
-    "source": "Provenienza",
-    "opportunityAmount": "Importo Opportunità",
-    "opportunityAmountConverted": "Importo Opportunità (convertito)",
-    "description": "Descrizione",
-    "createdContact": "Contatto",
-    "createdOpportunity": "Opportunità",
-    "campaign": "Campagna",
-    "targetLists": "Liste di Destinazione",
-    "targetList": "Lista di Destinazione",
-    "industry": "Settore",
-    "acceptanceStatus": "Stato Accettazione",
-    "opportunityAmountCurrency": "Valuta dell'importo della proposta",
-    "acceptanceStatusMeetings": "Stato Accettazione (Riunioni)",
-    "acceptanceStatusCalls": "Stato Accettazione (Chiamate)",
-    "convertedAt": "Convertito",
-    "originalEmail": "Email Originale"
-  },
-  "links": {
-    "targetLists": "Liste di Destinazione",
-    "campaignLogRecords": "Log campagna",
-    "campaign": "Campagna",
-    "createdContact": "Contatto",
-    "createdOpportunity": "Opportunità",
-    "cases": "Casi",
-    "documents": "Documenti"
-  },
-  "options": {
-    "status": {
-      "New": "Nuovo",
-      "Assigned": "Assegnato",
-      "In Process": "In corso",
-      "Converted": "Convertito",
-      "Recycled": "Recuperato",
-      "Dead": "Archiviato"
+    "labels": {
+        "Converted To": "Convertito in",
+        "Create Lead": "Crea Lead",
+        "Convert": "Converti",
+        "convert": "Converti"
     },
-    "source": {
-      "Call": "Chiamata",
-      "Existing Customer": "Cliente esistente",
-      "Public Relations": "Pubbliche relazioni",
-      "Web Site": "Sito Web",
-      "Campaign": "Campagna",
-      "Other": "Altro"
+    "fields": {
+        "name": "Nome",
+        "title": "Titolo",
+        "website": "Sito Web",
+        "phoneNumber": "Telefono",
+        "accountName": "Azienda",
+        "doNotCall": "Non Chiamare",
+        "address": "Indirizzo",
+        "status": "Stato",
+        "source": "Provenienza",
+        "opportunityAmount": "Importo Opportunità",
+        "opportunityAmountConverted": "Importo Opportunità (convertito)",
+        "description": "Descrizione",
+        "createdContact": "Contatto",
+        "createdOpportunity": "Opportunità",
+        "convertedAt": "Convertito",
+        "campaign": "Campagna",
+        "targetLists": "Liste di Destinazione",
+        "targetList": "Lista di Destinazione",
+        "industry": "Settore",
+        "acceptanceStatus": "Stato Accettazione",
+        "opportunityAmountCurrency": "Valuta dell'importo della proposta",
+        "acceptanceStatusMeetings": "Stato Accettazione (Riunioni)",
+        "acceptanceStatusCalls": "Stato Accettazione (Chiamate)",
+        "originalEmail": "Email Originale"
+    },
+    "links": {
+        "targetLists": "Liste di Destinazione",
+        "campaignLogRecords": "Log campagna",
+        "campaign": "Campagna",
+        "createdContact": "Contatto",
+        "createdOpportunity": "Opportunità",
+        "cases": "Casi",
+        "documents": "Documenti"
+    },
+    "options": {
+        "status": {
+            "New": "Nuovo",
+            "Assigned": "Assegnato",
+            "In Process": "In corso",
+            "Converted": "Convertito",
+            "Recycled": "Recuperato",
+            "Dead": "Archiviato"
+        },
+        "source": {
+            "Call": "Chiamata",
+            "Existing Customer": "Cliente esistente",
+            "Public Relations": "Pubbliche relazioni",
+            "Web Site": "Sito Web",
+            "Campaign": "Campagna",
+            "Other": "Altro"
+        }
+    },
+    "presetFilters": {
+        "active": "Attivo",
+        "actual": "Aperto",
+        "converted": "Convertito"
     }
-  },
-  "presetFilters": {
-    "active": "Attivo",
-    "converted": "Convertito",
-    "actual": "Aperto"
-  }
 }

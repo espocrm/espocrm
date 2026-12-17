@@ -1,54 +1,54 @@
 {
-  "fields": {
-    "name": "اسم",
-    "parent": "الأبوين",
-    "status": "الحاله",
-    "dateStart": "تاريخ البدايه",
-    "dateEnd": "تاريخ الاستحقاق",
-    "dateStartDate": "تاريخ البدايه (لكل الايام)",
-    "dateEndDate": "تاريخ النهايه (لكل الايام)",
-    "priority": "الاولويات",
-    "description": "الوصف",
-    "isOverdue": "متأخر",
-    "account": "حساب",
-    "dateCompleted": "تاريخ الإنهاء",
-    "attachments": "المرفقات",
-    "reminders": "تذكير",
-    "contact": "اتصال"
-  },
-  "links": {
-    "attachments": "المرفقات",
-    "account": "الحساب",
-    "contact": "جهة إتصال",
-    "email": "بريد"
-  },
-  "options": {
-    "status": {
-      "Not Started": "لم تبدأ",
-      "Started": "بدأت",
-      "Completed": "انتهت",
-      "Canceled": "تم إلغاءها",
-      "Deferred": "تم تأجيلها"
+    "fields": {
+        "name": "اسم",
+        "parent": "الأبوين",
+        "status": "الحاله",
+        "dateStart": "تاريخ البدايه",
+        "dateEnd": "تاريخ الاستحقاق",
+        "dateStartDate": "تاريخ البدايه (لكل الايام)",
+        "dateEndDate": "تاريخ النهايه (لكل الايام)",
+        "priority": "الاولويات",
+        "description": "الوصف",
+        "isOverdue": "متأخر",
+        "account": "حساب",
+        "dateCompleted": "تاريخ الإنهاء",
+        "attachments": "المرفقات",
+        "reminders": "تذكير",
+        "contact": "اتصال"
     },
-    "priority": {
-      "Low": "مُنخفض",
-      "Normal": "عادي",
-      "High": "مُرتفع",
-      "Urgent": "عاجل"
+    "links": {
+        "attachments": "المرفقات",
+        "account": "الحساب",
+        "contact": "جهة إتصال",
+        "email": "بريد"
+    },
+    "options": {
+        "status": {
+            "Not Started": "لم تبدأ",
+            "Started": "بدأت",
+            "Completed": "انتهت",
+            "Canceled": "تم إلغاءها",
+            "Deferred": "تم تأجيلها"
+        },
+        "priority": {
+            "Low": "مُنخفض",
+            "Normal": "عادي",
+            "High": "مُرتفع",
+            "Urgent": "عاجل"
+        }
+    },
+    "labels": {
+        "Create Task": "إنشاء مُهمّة",
+        "Complete": "إنهاء",
+        "overdue": "متأخر"
+    },
+    "presetFilters": {
+        "completed": "تم إنهاءها",
+        "deferred": "مؤجل",
+        "todays": "اليوم",
+        "overdue": "مُتأخّر"
+    },
+    "nameOptions": {
+        "replyToEmail": "الرد ع البريد"
     }
-  },
-  "labels": {
-    "Create Task": "إنشاء مُهمّة",
-    "Complete": "إنهاء",
-    "overdue": "متأخر"
-  },
-  "presetFilters": {
-    "completed": "تم إنهاءها",
-    "todays": "اليوم",
-    "overdue": "مُتأخّر",
-    "deferred": "مؤجل"
-  },
-  "nameOptions": {
-    "replyToEmail": "الرد ع البريد"
-  }
 }

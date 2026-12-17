@@ -1,7 +1,7 @@
 {
-  "labels": {
-    "Primary": "Primarna",
-    "Opted Out": "Ne želi",
-    "Invalid": "Netočno"
-  }
+    "labels": {
+        "Primary": "Primarna",
+        "Opted Out": "Ne želi",
+        "Invalid": "Netočno"
+    }
 }

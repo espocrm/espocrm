@@ -1,6 +1,6 @@
 {
-  "layouts": {
-    "detailConvert": "Pretvori izvor",
-    "listForAccount": "Lista (za pravna lica)"
-  }
+    "layouts": {
+        "detailConvert": "Pretvori izvor",
+        "listForAccount": "Lista (za pravna lica)"
+    }
 }

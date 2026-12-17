@@ -1,41 +1,40 @@
 {
-  "labels": {
-    "Create Document": "创建文档",
-    "Details": "细节"
-  },
-  "fields": {
-    "name": "名称",
-    "status": "状态",
-    "file": "文件",
-    "type": "类型",
-    "publishDate": "发布日期",
-    "expirationDate": "结束日期",
-    "description": "描述",
-    "accounts": "账户",
-    "folder": "文件夹"
-  },
-  "links": {
-    "accounts": "账户",
-    "opportunities": "商机",
-    "folder": "文件夹",
-    "leads": "潜在客户",
-    "contacts": "联系人"
-  },
-  "options": {
-    "status": {
-      "Active": "启用",
-      "Draft": "草案",
-      "Expired": "已过期",
-      "Canceled": "取消"
+    "labels": {
+        "Create Document": "创建文档",
+        "Details": "细节"
     },
-    "type": {
-      "": "没有",
-      "Contract": "合同",
-      "License Agreement": "许可协议"
+    "fields": {
+        "name": "名称",
+        "status": "状态",
+        "file": "文件",
+        "type": "类型",
+        "publishDate": "发布日期",
+        "expirationDate": "结束日期",
+        "description": "描述",
+        "accounts": "账户",
+        "folder": "文件夹"
+    },
+    "links": {
+        "accounts": "账户",
+        "opportunities": "商机",
+        "folder": "文件夹",
+        "leads": "潜在客户",
+        "contacts": "联系人"
+    },
+    "options": {
+        "status": {
+            "Active": "启用",
+            "Draft": "草案",
+            "Expired": "已过期",
+            "Canceled": "取消"
+        },
+        "type": {
+            "Contract": "合同",
+            "License Agreement": "许可协议"
+        }
+    },
+    "presetFilters": {
+        "active": "启用",
+        "draft": "草案"
     }
-  },
-  "presetFilters": {
-    "active": "启用",
-    "draft": "草案"
-  }
 }

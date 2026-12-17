@@ -1,56 +1,56 @@
 {
-  "fields": {
-    "name": "Nome",
-    "status": "Stato",
-    "storeSentEmails": "Archivia Email Inviate",
-    "startAt": "Data Inizio",
-    "fromAddress": "Indirizzo mittente",
-    "fromName": "Dal Nome",
-    "replyToAddress": "Rispondi A (indirizzo)",
-    "replyToName": "Rispondi A (Nome)",
-    "campaign": "Campagna",
-    "emailTemplate": "Modello Email",
-    "targetLists": "Liste di Destinazione",
-    "excludingTargetLists": "Liste di Destinazione Escluse",
-    "optOutEntirely": "Esclusione Totale",
-    "smtpAccount": "Account SMTP"
-  },
-  "links": {
-    "targetLists": "Liste di Destinazione",
-    "excludingTargetLists": "Liste di Destinazione Escluse",
-    "queueItems": "Articoli in coda",
-    "campaign": "Campagna",
-    "emailTemplate": "Modello Email"
-  },
-  "options": {
-    "status": {
-      "Draft": "Bozza",
-      "Pending": "In Attesa",
-      "In Process": "In corso",
-      "Complete": "Completo",
-      "Canceled": "Cancellato",
-      "Failed": "Fallito"
+    "fields": {
+        "name": "Nome",
+        "status": "Stato",
+        "storeSentEmails": "Archivia Email Inviate",
+        "startAt": "Data Inizio",
+        "fromAddress": "Indirizzo mittente",
+        "fromName": "Dal Nome",
+        "replyToAddress": "Rispondi A (indirizzo)",
+        "replyToName": "Rispondi A (Nome)",
+        "campaign": "Campagna",
+        "emailTemplate": "Modello Email",
+        "targetLists": "Liste di Destinazione",
+        "excludingTargetLists": "Liste di Destinazione Escluse",
+        "optOutEntirely": "Esclusione Totale",
+        "smtpAccount": "Account SMTP"
+    },
+    "links": {
+        "targetLists": "Liste di Destinazione",
+        "excludingTargetLists": "Liste di Destinazione Escluse",
+        "queueItems": "Articoli in coda",
+        "campaign": "Campagna",
+        "emailTemplate": "Modello Email"
+    },
+    "options": {
+        "status": {
+            "Draft": "Bozza",
+            "Pending": "In Attesa",
+            "In Process": "In corso",
+            "Complete": "Completo",
+            "Canceled": "Cancellato",
+            "Failed": "Fallito"
+        }
+    },
+    "labels": {
+        "Create MassEmail": "Crea Email Massive",
+        "Send Test": "Invia test",
+        "System SMTP": "Sistema SMTP",
+        "system": "Sistema",
+        "group": "Gruppo"
+    },
+    "messages": {
+        "selectAtLeastOneTarget": "Seleziona almeno un destinatario.",
+        "testSent": "L'Email di prova dovrebbe essere stata inviata"
+    },
+    "tooltips": {
+        "optOutEntirely": "Gli indirizzi email dei destinatari che hanno cancellato l'iscrizione verranno contrassegnati come disabilitati e non riceveranno più alcuna email.",
+        "targetLists": "Destinatari che devono ricevere i messaggi.",
+        "excludingTargetLists": "Destinatari che non devono ricevere i messaggi.",
+        "storeSentEmails": "Le email verranno salvate nel CRM"
+    },
+    "presetFilters": {
+        "actual": "Attivo",
+        "complete": "Completo"
     }
-  },
-  "labels": {
-    "Create MassEmail": "Crea Email Massive",
-    "Send Test": "Invia test",
-    "System SMTP": "Sistema SMTP",
-    "system": "Sistema",
-    "group": "Gruppo"
-  },
-  "messages": {
-    "selectAtLeastOneTarget": "Seleziona almeno un destinatario.",
-    "testSent": "L'Email di prova dovrebbe essere stata inviata"
-  },
-  "tooltips": {
-    "optOutEntirely": "Gli indirizzi email dei destinatari che hanno cancellato l'iscrizione verranno contrassegnati come disabilitati e non riceveranno più alcuna email.",
-    "targetLists": "Destinatari che devono ricevere i messaggi.",
-    "excludingTargetLists": "Destinatari che non devono ricevere i messaggi.",
-    "storeSentEmails": "Le email verranno salvate nel CRM"
-  },
-  "presetFilters": {
-    "complete": "Completo",
-    "actual": "Attivo"
-  }
 }

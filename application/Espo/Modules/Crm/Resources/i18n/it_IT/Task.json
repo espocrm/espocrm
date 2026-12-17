@@ -1,53 +1,53 @@
 {
-  "fields": {
-    "name": "Nome",
-    "parent": "Genitore",
-    "status": "Stato",
-    "dateStart": "Data Inizio",
-    "dateEnd": "Data di Scadenza",
-    "dateStartDate": "Data Inizio (tutto il giorno)",
-    "dateEndDate": "Data Fine (tutto il giorno)",
-    "priority": "Priorità",
-    "description": "Descrizione",
-    "isOverdue": "In Ritardo",
-    "dateCompleted": "Completato in data",
-    "attachments": "Allegati",
-    "reminders": "Promemoria",
-    "contact": "Contatto",
-    "originalEmail": "Email originale"
-  },
-  "links": {
-    "attachments": "Allegati",
-    "contact": "Contatto"
-  },
-  "options": {
-    "status": {
-      "Not Started": "Non iniziato",
-      "Started": "Iniziato",
-      "Completed": "Completato",
-      "Canceled": "Annullato",
-      "Deferred": "Prorogare"
+    "fields": {
+        "name": "Nome",
+        "parent": "Genitore",
+        "status": "Stato",
+        "dateStart": "Data Inizio",
+        "dateEnd": "Data di Scadenza",
+        "dateStartDate": "Data Inizio (tutto il giorno)",
+        "dateEndDate": "Data Fine (tutto il giorno)",
+        "priority": "Priorità",
+        "description": "Descrizione",
+        "isOverdue": "In Ritardo",
+        "dateCompleted": "Completato in data",
+        "attachments": "Allegati",
+        "reminders": "Promemoria",
+        "contact": "Contatto",
+        "originalEmail": "Email originale"
     },
-    "priority": {
-      "Low": "Basso",
-      "Normal": "Normale",
-      "High": "Alto",
-      "Urgent": "Urgente"
+    "links": {
+        "attachments": "Allegati",
+        "contact": "Contatto"
+    },
+    "options": {
+        "status": {
+            "Not Started": "Non iniziato",
+            "Started": "Iniziato",
+            "Completed": "Completato",
+            "Canceled": "Annullato",
+            "Deferred": "Prorogare"
+        },
+        "priority": {
+            "Low": "Basso",
+            "Normal": "Normale",
+            "High": "Alto",
+            "Urgent": "Urgente"
+        }
+    },
+    "labels": {
+        "Create Task": "Crea Compito",
+        "Complete": "Completato",
+        "overdue": "In Ritardo"
+    },
+    "presetFilters": {
+        "actual": "Aperto",
+        "completed": "Completato",
+        "deferred": "Prorogato",
+        "todays": "Di Oggi",
+        "overdue": "In Ritardo"
+    },
+    "nameOptions": {
+        "replyToEmail": "Rispondi all'email"
     }
-  },
-  "labels": {
-    "Create Task": "Crea Compito",
-    "Complete": "Completato",
-    "overdue": "In Ritardo"
-  },
-  "presetFilters": {
-    "completed": "Completato",
-    "todays": "Di Oggi",
-    "overdue": "In Ritardo",
-    "deferred": "Prorogato",
-    "actual": "Aperto"
-  },
-  "nameOptions": {
-    "replyToEmail": "Rispondi all'email"
-  }
 }

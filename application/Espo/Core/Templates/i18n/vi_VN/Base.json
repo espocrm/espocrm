@@ -1,5 +1,5 @@
 {
-  "labels": {
-    "Create {entityType}": "Tạo {entityTypeTranslated}"
-  }
+    "labels": {
+        "Create {entityType}": "Tạo {entityTypeTranslated}"
+    }
 }

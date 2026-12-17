@@ -1,6 +1,6 @@
 {
-  "fields": {
-    "enabled": "Đã bật",
-    "clientId": "ID khách"
-  }
+    "fields": {
+        "enabled": "Đã bật",
+        "clientId": "ID khách"
+    }
 }

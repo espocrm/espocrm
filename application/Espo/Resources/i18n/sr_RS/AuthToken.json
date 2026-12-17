@@ -1,22 +1,22 @@
 {
-  "fields": {
-    "user": "Korisnik",
-    "ipAddress": "IP adresa",
-    "lastAccess": "Poslednji pristup",
-    "createdAt": "Prijava",
-    "isActive": "je aktivan"
-  },
-  "links": {
-    "actionHistoryRecords": "Istorija akcija"
-  },
-  "presetFilters": {
-    "active": "je aktivan",
-    "inactive": "je neaktivan"
-  },
-  "labels": {
-    "Set Inactive": "Podesi kao neaktivan"
-  },
-  "massActions": {
-    "setInactive": "Podesi kao neaktivan"
-  }
+    "fields": {
+        "user": "Korisnik",
+        "ipAddress": "IP adresa",
+        "lastAccess": "Poslednji pristup",
+        "createdAt": "Prijava",
+        "isActive": "je aktivan"
+    },
+    "links": {
+        "actionHistoryRecords": "Istorija akcija"
+    },
+    "presetFilters": {
+        "active": "je aktivan",
+        "inactive": "je neaktivan"
+    },
+    "labels": {
+        "Set Inactive": "Podesi kao neaktivan"
+    },
+    "massActions": {
+        "setInactive": "Podesi kao neaktivan"
+    }
 }

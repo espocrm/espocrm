@@ -1,72 +1,72 @@
 {
-  "fields": {
-    "dateFormat": "Datoformat",
-    "timeFormat": "Tidsformat",
-    "timeZone": "Tidssone",
-    "weekStart": "Første dagen i uken",
-    "thousandSeparator": "Tusentallsdeler",
-    "decimalMark": "Desimaltegn",
-    "defaultCurrency": "Forvalgt valuta",
-    "currencyList": "Valutaliste",
-    "language": "Språk",
-    "exportDelimiter": "Skilletegn for eksport",
-    "signature": "Epostsignatur",
-    "dashboardTabList": "Menyliste",
-    "tabList": "Menyliste",
-    "defaultReminders": "Forvalgte påminnelser",
-    "theme": "Stiltema",
-    "useCustomTabList": "Egendefinert menyliste",
-    "receiveAssignmentEmailNotifications": "Epostvarsel når du blir tildelt noe",
-    "receiveMentionEmailNotifications": "Epostvarsel når du nevnes i poster",
-    "receiveStreamEmailNotifications": "Epostvarsel om post- og statusoppdateringer",
-    "dashboardLayout": "Kontrollpanel Utforming",
-    "emailReplyForceHtml": "Send epost med HTML-formatering",
-    "autoFollowEntityTypeList": "Følg automatisk",
-    "emailReplyToAllByDefault": "Epostsvar sendes til alle som forvalg",
-    "doNotFillAssignedUserIfNotRequired": "Ikke fyll ut 'tildelt bruker' hvis det ikke er påkrevd",
-    "followEntityOnStreamPost": "Følg enhet automatisk etter posting i strøm.",
-    "followCreatedEntities": "Auto-følg opprettede oppføringer",
-    "followCreatedEntityTypeList": "Auto-følg opprettede oppføringer for spesifikke enhetstyper",
-    "emailUseExternalClient": "Bruk en ekstern e-postklient",
-    "assignmentNotificationsIgnoreEntityTypeList": "Varsler om tildeling i appen",
-    "assignmentEmailNotificationsIgnoreEntityTypeList": "E-postvarsler om tildeling",
-    "dashboardLocked": "Lås instrumentbord",
-    "textSearchStoringDisabled": "Deaktiver lagring av tekstfilter",
-    "calendarSlotDuration": "Varighet på kalenderspor",
-    "calendarScrollHour": "Kalender rull til time",
-    "defaultRemindersTask": "Standardpåminnelser for oppgaver",
-    "addCustomTabs": "Legg til egendefinerte faner",
-    "reactionNotifications": "Varsler i appen om reaksjoner",
-    "pageContentWidth": "Innholdsbredde",
-    "reactionNotificationsNotFollowed": "Varsler om reaksjoner for poster som ikke følges",
-    "followAsCollaborator": "Følg automatisk når lagt til som samarbeidspartner"
-  },
-  "options": {
-    "weekStart": {
-      "0": "Søndag",
-      "1": "Mandag"
+    "fields": {
+        "dateFormat": "Datoformat",
+        "timeFormat": "Tidsformat",
+        "timeZone": "Tidssone",
+        "weekStart": "Første dagen i uken",
+        "thousandSeparator": "Tusentallsdeler",
+        "decimalMark": "Desimaltegn",
+        "defaultCurrency": "Forvalgt valuta",
+        "currencyList": "Valutaliste",
+        "language": "Språk",
+        "exportDelimiter": "Skilletegn for eksport",
+        "receiveAssignmentEmailNotifications": "Epostvarsel når du blir tildelt noe",
+        "receiveMentionEmailNotifications": "Epostvarsel når du nevnes i poster",
+        "receiveStreamEmailNotifications": "Epostvarsel om post- og statusoppdateringer",
+        "assignmentNotificationsIgnoreEntityTypeList": "Varsler om tildeling i appen",
+        "assignmentEmailNotificationsIgnoreEntityTypeList": "E-postvarsler om tildeling",
+        "reactionNotifications": "Varsler i appen om reaksjoner",
+        "reactionNotificationsNotFollowed": "Varsler om reaksjoner for poster som ikke følges",
+        "autoFollowEntityTypeList": "Følg automatisk",
+        "signature": "Epostsignatur",
+        "dashboardTabList": "Menyliste",
+        "tabList": "Menyliste",
+        "defaultReminders": "Forvalgte påminnelser",
+        "defaultRemindersTask": "Standardpåminnelser for oppgaver",
+        "theme": "Stiltema",
+        "pageContentWidth": "Innholdsbredde",
+        "useCustomTabList": "Egendefinert menyliste",
+        "addCustomTabs": "Legg til egendefinerte faner",
+        "emailReplyToAllByDefault": "Epostsvar sendes til alle som forvalg",
+        "dashboardLayout": "Kontrollpanel Utforming",
+        "dashboardLocked": "Lås instrumentbord",
+        "emailReplyForceHtml": "Send epost med HTML-formatering",
+        "doNotFillAssignedUserIfNotRequired": "Ikke fyll ut 'tildelt bruker' hvis det ikke er påkrevd",
+        "followEntityOnStreamPost": "Følg enhet automatisk etter posting i strøm.",
+        "followCreatedEntities": "Auto-følg opprettede oppføringer",
+        "followCreatedEntityTypeList": "Auto-følg opprettede oppføringer for spesifikke enhetstyper",
+        "followAsCollaborator": "Følg automatisk når lagt til som samarbeidspartner",
+        "emailUseExternalClient": "Bruk en ekstern e-postklient",
+        "textSearchStoringDisabled": "Deaktiver lagring av tekstfilter",
+        "calendarSlotDuration": "Varighet på kalenderspor",
+        "calendarScrollHour": "Kalender rull til time"
     },
-    "pageContentWidth": {
-      "Wide": "Bred"
+    "options": {
+        "weekStart": {
+            "0": "Søndag",
+            "1": "Mandag"
+        },
+        "pageContentWidth": {
+            "Wide": "Bred"
+        }
+    },
+    "labels": {
+        "Notifications": "Varsler",
+        "User Interface": "Brukergrensesnitt",
+        "Misc": "Diverse",
+        "Locale": "Språk og nasjonalitet",
+        "Reset Dashboard to Default": "Tilbakestill dashbord til standard"
+    },
+    "tooltips": {
+        "addCustomTabs": "Hvis avkrysset, blir egendefinerte faner lagt til standardfanene. Ellers brukes egendefinerte faner i stedet for standardfanene.",
+        "autoFollowEntityTypeList": "Brukeren vil automatisk følge alle nye oppføringer til de valgte enhetstypene, motta varsler og se informasjonen i strømmen.",
+        "doNotFillAssignedUserIfNotRequired": "Når du oppretter en ny post, vil ikke tildelt bruker forhåndsutfylles med egen bruker. Hvis feltet tildelt bruker er påkrevd, har denne parameteren ingen effekt.",
+        "followCreatedEntities": "Opprettede poster vil bli fulgt automatisk, uavhengig av hvem de er tildelt.",
+        "followCreatedEntityTypeList": "Poster av de valgte enhetstypene vil bli fulgt automatisk, uavhengig av hvem de er tildelt. Bruk denne parameteren for å følge kun bestemte enhetstyper."
+    },
+    "tabFields": {
+        "label": "Etikett",
+        "iconClass": "Ikon",
+        "color": "Farge"
     }
-  },
-  "labels": {
-    "Notifications": "Varsler",
-    "User Interface": "Brukergrensesnitt",
-    "Misc": "Diverse",
-    "Locale": "Språk og nasjonalitet",
-    "Reset Dashboard to Default": "Tilbakestill dashbord til standard"
-  },
-  "tooltips": {
-    "autoFollowEntityTypeList": "Brukeren vil automatisk følge alle nye oppføringer til de valgte enhetstypene, motta varsler og se informasjonen i strømmen.",
-    "addCustomTabs": "Hvis avkrysset, blir egendefinerte faner lagt til standardfanene. Ellers brukes egendefinerte faner i stedet for standardfanene.",
-    "doNotFillAssignedUserIfNotRequired": "Når du oppretter en ny post, vil ikke tildelt bruker forhåndsutfylles med egen bruker. Hvis feltet tildelt bruker er påkrevd, har denne parameteren ingen effekt.",
-    "followCreatedEntities": "Opprettede poster vil bli fulgt automatisk, uavhengig av hvem de er tildelt.",
-    "followCreatedEntityTypeList": "Poster av de valgte enhetstypene vil bli fulgt automatisk, uavhengig av hvem de er tildelt. Bruk denne parameteren for å følge kun bestemte enhetstyper."
-  },
-  "tabFields": {
-    "label": "Etikett",
-    "iconClass": "Ikon",
-    "color": "Farge"
-  }
 }

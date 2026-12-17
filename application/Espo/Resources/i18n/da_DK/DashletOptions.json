@@ -1,23 +1,23 @@
 {
-  "fields": {
-    "title": "Titel",
-    "dateFrom": "Dato fra.",
-    "dateTo": "Dato til.",
-    "autorefreshInterval": "Genindlæsningsinterval",
-    "displayRecords": "Antal viste linier.",
-    "isDoubleHeight": "Dobbelt højde.",
-    "enabledScopeList": "Hvad skal vises.",
-    "users": "Brugere",
-    "dateFilter": "Dato filter"
-  },
-  "options": {
-    "mode": {
-      "agendaWeek": "Uge (agenda)",
-      "basicWeek": "Uge",
-      "month": "Måned",
-      "basicDay": "Dag",
-      "agendaDay": "Dag (agenda)",
-      "timeline": "Tidslinie"
+    "fields": {
+        "title": "Titel",
+        "dateFrom": "Dato fra.",
+        "dateTo": "Dato til.",
+        "autorefreshInterval": "Genindlæsningsinterval",
+        "displayRecords": "Antal viste linier.",
+        "isDoubleHeight": "Dobbelt højde.",
+        "enabledScopeList": "Hvad skal vises.",
+        "users": "Brugere",
+        "dateFilter": "Dato filter"
+    },
+    "options": {
+        "mode": {
+            "agendaWeek": "Uge (agenda)",
+            "basicWeek": "Uge",
+            "month": "Måned",
+            "basicDay": "Dag",
+            "agendaDay": "Dag (agenda)",
+            "timeline": "Tidslinie"
+        }
     }
-  }
 }

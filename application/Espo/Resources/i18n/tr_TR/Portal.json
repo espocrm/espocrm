@@ -1,36 +1,36 @@
 {
-  "fields": {
-    "name": "Ad",
-    "portalRoles": "Roller",
-    "isActive": "Etkin mi?",
-    "isDefault": "Ön Tanımlı",
-    "tabList": "Sekme Listesi",
-    "quickCreateList": "Çabuk liste oluştur",
-    "theme": "Tema",
-    "language": "Dil",
-    "dashboardLayout": "Gösterge Paneli Düzeni",
-    "dateFormat": "Tarih Formatı",
-    "timeFormat": "Zaman Formatı",
-    "timeZone": "Saat Dilimi",
-    "weekStart": "Haftanın ilk günü",
-    "defaultCurrency": "Varsayılan Döviz",
-    "customUrl": "Özel URL",
-    "customId": "Özel kimlik",
-    "authenticationProvider": "Kimlik Doğrulama Sağlayıcı"
-  },
-  "links": {
-    "users": "Kullanıcılar",
-    "portalRoles": "Roller",
-    "notes": "Notlar",
-    "authenticationProvider": "Kimlik Doğrulama Sağlayıcı"
-  },
-  "tooltips": {
-    "portalRoles": "Belirtilen Portal Rolleri, bu portalın tüm kullanıcılarına uygulanacaktır."
-  },
-  "labels": {
-    "Create Portal": "Portal Oluştur",
-    "User Interface": "Kullanıcı Arayüzü",
-    "General": "Genel",
-    "Settings": "Ayarlar"
-  }
+    "fields": {
+        "name": "Ad",
+        "portalRoles": "Roller",
+        "isActive": "Etkin mi?",
+        "isDefault": "Ön Tanımlı",
+        "tabList": "Sekme Listesi",
+        "quickCreateList": "Çabuk liste oluştur",
+        "theme": "Tema",
+        "language": "Dil",
+        "dashboardLayout": "Gösterge Paneli Düzeni",
+        "dateFormat": "Tarih Formatı",
+        "timeFormat": "Zaman Formatı",
+        "timeZone": "Saat Dilimi",
+        "weekStart": "Haftanın ilk günü",
+        "defaultCurrency": "Varsayılan Döviz",
+        "authenticationProvider": "Kimlik Doğrulama Sağlayıcı",
+        "customUrl": "Özel URL",
+        "customId": "Özel kimlik"
+    },
+    "links": {
+        "users": "Kullanıcılar",
+        "portalRoles": "Roller",
+        "authenticationProvider": "Kimlik Doğrulama Sağlayıcı",
+        "notes": "Notlar"
+    },
+    "tooltips": {
+        "portalRoles": "Belirtilen Portal Rolleri, bu portalın tüm kullanıcılarına uygulanacaktır."
+    },
+    "labels": {
+        "Create Portal": "Portal Oluştur",
+        "User Interface": "Kullanıcı Arayüzü",
+        "General": "Genel",
+        "Settings": "Ayarlar"
+    }
 }

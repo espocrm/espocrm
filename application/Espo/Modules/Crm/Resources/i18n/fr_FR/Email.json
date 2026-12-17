@@ -1,13 +1,13 @@
 {
-  "labels": {
-    "Create Lead": "Créer un Prospect",
-    "Create Contact": "Créer un Contact",
-    "Create Task": "Créer une tâche",
-    "Create Case": "Créer un Ticket",
-    "Add to Contact": "Ajouter aux contacts",
-    "Add to Lead": "Ajouter aux prospects"
-  },
-  "fields": {
-    "tasks": "Tâche"
-  }
+    "labels": {
+        "Create Lead": "Créer un Prospect",
+        "Create Contact": "Créer un Contact",
+        "Add to Contact": "Ajouter aux contacts",
+        "Add to Lead": "Ajouter aux prospects",
+        "Create Task": "Créer une tâche",
+        "Create Case": "Créer un Ticket"
+    },
+    "fields": {
+        "tasks": "Tâche"
+    }
 }

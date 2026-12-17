@@ -1,13 +1,13 @@
 {
-  "labels": {
-    "Create Lead": "Vytvořit akvizici",
-    "Create Contact": "Vytvořit kontakt",
-    "Create Task": "Vytvořit úkol",
-    "Create Case": "Vytvořit servisní požadavek",
-    "Add to Contact": "Přidat ke kontaktu",
-    "Add to Lead": "Přidat k akvizici"
-  },
-  "fields": {
-    "tasks": "Úkoly"
-  }
+    "labels": {
+        "Create Lead": "Vytvořit akvizici",
+        "Create Contact": "Vytvořit kontakt",
+        "Add to Contact": "Přidat ke kontaktu",
+        "Add to Lead": "Přidat k akvizici",
+        "Create Task": "Vytvořit úkol",
+        "Create Case": "Vytvořit servisní požadavek"
+    },
+    "fields": {
+        "tasks": "Úkoly"
+    }
 }

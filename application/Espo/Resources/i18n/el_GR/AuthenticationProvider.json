@@ -1,8 +1,8 @@
 {
-  "fields": {
-    "method": "Μέθοδος"
-  },
-  "labels": {
-    "Create AuthenticationProvider": "Δημιουργία Παρόχου"
-  }
+    "fields": {
+        "method": "Μέθοδος"
+    },
+    "labels": {
+        "Create AuthenticationProvider": "Δημιουργία Παρόχου"
+    }
 }

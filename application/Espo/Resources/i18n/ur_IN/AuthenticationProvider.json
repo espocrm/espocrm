@@ -1,8 +1,8 @@
 {
-  "fields": {
-    "method": "طریقہ"
-  },
-  "labels": {
-    "Create AuthenticationProvider": "فراہم کنندہ بنائیں"
-  }
+    "fields": {
+        "method": "طریقہ"
+    },
+    "labels": {
+        "Create AuthenticationProvider": "فراہم کنندہ بنائیں"
+    }
 }

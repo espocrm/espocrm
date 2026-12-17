@@ -1,45 +1,45 @@
 {
-  "fields": {
-    "name": "Nazwa",
-    "logo": "Logo",
-    "companyLogo": "Logo",
-    "url": "URL",
-    "portalRoles": "Role",
-    "isActive": "Jest aktywny",
-    "isDefault": "Jest domyślny",
-    "tabList": "Lista zakładek",
-    "quickCreateList": "Szybkie tworzenie listy",
-    "theme": "Motyw",
-    "language": "Język",
-    "dashboardLayout": "Układ pulpitu",
-    "dateFormat": "Format daty",
-    "timeFormat": "Format czasu",
-    "timeZone": "Strefa czasowa",
-    "weekStart": "Pierwszy dzień tygodnia",
-    "defaultCurrency": "Domyślna waluta",
-    "customUrl": "Inny URL",
-    "customId": "Własny ID",
-    "layoutSet": "Zestaw układu",
-    "authenticationProvider": "Dostawca uwierzytelniania",
-    "authTokenLifetime": "Czas ważności tokenu uwierzytelniającego (w godzinach)",
-    "authTokenMaxIdleTime": "Maks. czas bezczynności tokenu uwierzytelniającego (w godzinach)",
-    "applicationName": "Nazwa aplikacji"
-  },
-  "links": {
-    "users": "Użytkownicy",
-    "portalRoles": "Role",
-    "notes": "Notatki",
-    "layoutSet": "Zestaw układu",
-    "authenticationProvider": "Dostawca uwierzytelniania"
-  },
-  "tooltips": {
-    "portalRoles": "Wskazane role portalu zostaną zastosowane do wszystkich użytkowników tego portalu.",
-    "layoutSet": "Zapewnia możliwość posiadania układów różniących się od standardowych."
-  },
-  "labels": {
-    "Create Portal": "Utwórz portal",
-    "User Interface": "Interfejs użytkownika",
-    "General": "Ogólne",
-    "Settings": "Ustawienia"
-  }
+    "fields": {
+        "name": "Nazwa",
+        "logo": "Logo",
+        "companyLogo": "Logo",
+        "url": "URL",
+        "portalRoles": "Role",
+        "isActive": "Jest aktywny",
+        "isDefault": "Jest domyślny",
+        "tabList": "Lista zakładek",
+        "applicationName": "Nazwa aplikacji",
+        "quickCreateList": "Szybkie tworzenie listy",
+        "theme": "Motyw",
+        "language": "Język",
+        "dashboardLayout": "Układ pulpitu",
+        "dateFormat": "Format daty",
+        "timeFormat": "Format czasu",
+        "timeZone": "Strefa czasowa",
+        "weekStart": "Pierwszy dzień tygodnia",
+        "defaultCurrency": "Domyślna waluta",
+        "layoutSet": "Zestaw układu",
+        "authenticationProvider": "Dostawca uwierzytelniania",
+        "customUrl": "Inny URL",
+        "customId": "Własny ID",
+        "authTokenLifetime": "Czas ważności tokenu uwierzytelniającego (w godzinach)",
+        "authTokenMaxIdleTime": "Maks. czas bezczynności tokenu uwierzytelniającego (w godzinach)"
+    },
+    "links": {
+        "users": "Użytkownicy",
+        "portalRoles": "Role",
+        "layoutSet": "Zestaw układu",
+        "authenticationProvider": "Dostawca uwierzytelniania",
+        "notes": "Notatki"
+    },
+    "tooltips": {
+        "layoutSet": "Zapewnia możliwość posiadania układów różniących się od standardowych.",
+        "portalRoles": "Wskazane role portalu zostaną zastosowane do wszystkich użytkowników tego portalu."
+    },
+    "labels": {
+        "Create Portal": "Utwórz portal",
+        "User Interface": "Interfejs użytkownika",
+        "General": "Ogólne",
+        "Settings": "Ustawienia"
+    }
 }

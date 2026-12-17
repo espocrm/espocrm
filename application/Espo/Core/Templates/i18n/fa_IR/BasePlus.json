@@ -1,10 +1,10 @@
 {
-  "links": {
-    "meetings": "جلسات",
-    "calls": "تماس ها",
-    "tasks": "وظایف"
-  },
-  "labels": {
-    "Create {entityType}": "ایجاد {entityTypeTranslated}"
-  }
+    "links": {
+        "meetings": "جلسات",
+        "calls": "تماس ها",
+        "tasks": "وظایف"
+    },
+    "labels": {
+        "Create {entityType}": "ایجاد {entityTypeTranslated}"
+    }
 }

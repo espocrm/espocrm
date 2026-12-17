@@ -1,40 +1,40 @@
 {
-  "fields": {
-    "from": "Od",
-    "to": "Do",
-    "subject": "Temat",
-    "bodyContains": "Treść zawiera",
-    "action": "Akcja",
-    "isGlobal": "Globalny",
-    "emailFolder": "Folder",
-    "groupEmailFolder": "Grupowy folder e-mail",
-    "markAsRead": "Oznacz jako przeczytane",
-    "bodyContainsAll": "Treść zawiera wszystkie",
-    "skipNotification": "Pomiń powiadomienie"
-  },
-  "labels": {
-    "Create EmailFilter": "Utwórz filtr poczty",
-    "Emails": "Wiadomości"
-  },
-  "options": {
-    "action": {
-      "Skip": "Ignoruj",
-      "Move to Folder": "Upuść w folderze",
-      "None": "Brak",
-      "Move to Group Folder": "Umieść w folderze grupowym"
+    "fields": {
+        "from": "Od",
+        "to": "Do",
+        "subject": "Temat",
+        "bodyContains": "Treść zawiera",
+        "bodyContainsAll": "Treść zawiera wszystkie",
+        "action": "Akcja",
+        "isGlobal": "Globalny",
+        "emailFolder": "Folder",
+        "groupEmailFolder": "Grupowy folder e-mail",
+        "markAsRead": "Oznacz jako przeczytane",
+        "skipNotification": "Pomiń powiadomienie"
+    },
+    "links": {
+        "emailFolder": "Folder",
+        "groupEmailFolder": "Grupowy folder e-mail"
+    },
+    "labels": {
+        "Create EmailFilter": "Utwórz filtr poczty",
+        "Emails": "Wiadomości"
+    },
+    "options": {
+        "action": {
+            "None": "Brak",
+            "Skip": "Ignoruj",
+            "Move to Folder": "Upuść w folderze",
+            "Move to Group Folder": "Umieść w folderze grupowym"
+        }
+    },
+    "tooltips": {
+        "name": "Nazwa tego filtra.",
+        "subject": "Użyj symbolu wieloznacznego (`*`): \n\n * `text*` – zaczyna się od „text”\n * `*text*` – zawiera „text”\n * `*text` – kończy się na „text”",
+        "bodyContains": "Treść wiadomości zawiera dowolne z podanych słów lub zwrotów.",
+        "bodyContainsAll": "Treść wiadomości e-mail zawiera wszystkie podane słowa lub frazy.",
+        "from": "Filtrowane będą wiadomości wysłane z podanego adresu. Pozostaw puste, jeśli nie jest potrzebne. Można użyć symbolu wieloznacznego (`*`).",
+        "to": "Filtrowane będą wiadomości wysłane na podany adres. Pozostaw puste, jeśli nie jest potrzebne. Można użyć symbolu wieloznacznego (`*`).",
+        "isGlobal": "Stosuje ten filtr do wszystkich e-maili przychodzących do systemu."
     }
-  },
-  "tooltips": {
-    "name": "Nazwa tego filtra.",
-    "bodyContains": "Treść wiadomości zawiera dowolne z podanych słów lub zwrotów.",
-    "isGlobal": "Stosuje ten filtr do wszystkich e-maili przychodzących do systemu.",
-    "bodyContainsAll": "Treść wiadomości e-mail zawiera wszystkie podane słowa lub frazy.",
-    "subject": "Użyj symbolu wieloznacznego (`*`): \n\n * `text*` – zaczyna się od „text”\n * `*text*` – zawiera „text”\n * `*text` – kończy się na „text”",
-    "from": "Filtrowane będą wiadomości wysłane z podanego adresu. Pozostaw puste, jeśli nie jest potrzebne. Można użyć symbolu wieloznacznego (`*`).",
-    "to": "Filtrowane będą wiadomości wysłane na podany adres. Pozostaw puste, jeśli nie jest potrzebne. Można użyć symbolu wieloznacznego (`*`)."
-  },
-  "links": {
-    "emailFolder": "Folder",
-    "groupEmailFolder": "Grupowy folder e-mail"
-  }
 }

@@ -1,33 +1,33 @@
 {
-  "fields": {
-    "from": "De",
-    "to": "A",
-    "subject": "Objet",
-    "bodyContains": "Corps de texte contient",
-    "groupEmailFolder": "Dossier email du groupe",
-    "markAsRead": "Marquer comme lu",
-    "bodyContainsAll": "Corps contient tout",
-    "skipNotification": "Ignorer la notification"
-  },
-  "labels": {
-    "Create EmailFilter": "Créer un filtre email"
-  },
-  "tooltips": {
-    "name": "Donnez au filtre une description.",
-    "bodyContains": "Le corps de l'email contient l'un des mots ou phrases",
-    "bodyContainsAll": "Le corps du mail contient tous les mots ou phrases spécifiés.",
-    "subject": "Utilisez un caractère `étoile`  :\n\n* `texte*` – commence par le texte,\n* `*texte*` – contient le texte,\n* `*texte` – finit par le texte.",
-    "from": "Emails envoyés de cette adresse. Laisser vide si inutile. Vous pouvez utiliser des caractères de substitution: *.",
-    "to": "Emails envoyés de cette adresse. Laisser vide si inutile. Vous pouvez utiliser des caractères de substitution: *."
-  },
-  "links": {
-    "emailFolder": "Dossier",
-    "groupEmailFolder": "Dossier email du groupe"
-  },
-  "options": {
-    "action": {
-      "None": "Aucun",
-      "Move to Group Folder": "Mettre dans le dossier du groupe"
+    "fields": {
+        "from": "De",
+        "to": "A",
+        "subject": "Objet",
+        "bodyContains": "Corps de texte contient",
+        "bodyContainsAll": "Corps contient tout",
+        "groupEmailFolder": "Dossier email du groupe",
+        "markAsRead": "Marquer comme lu",
+        "skipNotification": "Ignorer la notification"
+    },
+    "links": {
+        "emailFolder": "Dossier",
+        "groupEmailFolder": "Dossier email du groupe"
+    },
+    "labels": {
+        "Create EmailFilter": "Créer un filtre email"
+    },
+    "options": {
+        "action": {
+            "None": "Aucun",
+            "Move to Group Folder": "Mettre dans le dossier du groupe"
+        }
+    },
+    "tooltips": {
+        "name": "Donnez au filtre une description.",
+        "subject": "Utilisez un caractère `étoile`  :\n\n* `texte*` – commence par le texte,\n* `*texte*` – contient le texte,\n* `*texte` – finit par le texte.",
+        "bodyContains": "Le corps de l'email contient l'un des mots ou phrases",
+        "bodyContainsAll": "Le corps du mail contient tous les mots ou phrases spécifiés.",
+        "from": "Emails envoyés de cette adresse. Laisser vide si inutile. Vous pouvez utiliser des caractères de substitution: *.",
+        "to": "Emails envoyés de cette adresse. Laisser vide si inutile. Vous pouvez utiliser des caractères de substitution: *."
     }
-  }
 }

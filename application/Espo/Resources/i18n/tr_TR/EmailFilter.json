@@ -1,34 +1,34 @@
 {
-  "fields": {
-    "from": "Kimden",
-    "to": "Kime",
-    "subject": "Konu",
-    "bodyContains": "Mesaj İçeriği",
-    "action": "Eylem",
-    "isGlobal": "Küresel mi",
-    "emailFolder": "Klasör",
-    "groupEmailFolder": "Grup Eposta Klasörü",
-    "markAsRead": "Okundu olarak işaretle"
-  },
-  "labels": {
-    "Create EmailFilter": "Eposta Filtresi Oluştur",
-    "Emails": "Epostalar"
-  },
-  "tooltips": {
-    "from": "Belirtilen adreslere eposta gönderilir. İhtiyaç yok ise boş bırakın. Joker karakter de kullanabilirsiniz *.",
-    "to": "Belirtilen adrese gönderilen epostalar. Gerekirse boş bırakın. Joker karakteri * kullanabilirsiniz.",
-    "name": "Filtreye açıklayıcı bir ad verin.",
-    "bodyContains": "E-postanın gövdesi belirtilen kelimeleri veya cümleleri içerir.",
-    "isGlobal": "Bu filtre, sisteme gelen tüm e-postalara uygulanır."
-  },
-  "options": {
-    "action": {
-      "Skip": "Yoksay",
-      "Move to Folder": "Klasöre Yaz"
+    "fields": {
+        "from": "Kimden",
+        "to": "Kime",
+        "subject": "Konu",
+        "bodyContains": "Mesaj İçeriği",
+        "action": "Eylem",
+        "isGlobal": "Küresel mi",
+        "emailFolder": "Klasör",
+        "groupEmailFolder": "Grup Eposta Klasörü",
+        "markAsRead": "Okundu olarak işaretle"
+    },
+    "links": {
+        "emailFolder": "Klasör",
+        "groupEmailFolder": "Grup Eposta Klasörü"
+    },
+    "labels": {
+        "Create EmailFilter": "Eposta Filtresi Oluştur",
+        "Emails": "Epostalar"
+    },
+    "options": {
+        "action": {
+            "Skip": "Yoksay",
+            "Move to Folder": "Klasöre Yaz"
+        }
+    },
+    "tooltips": {
+        "name": "Filtreye açıklayıcı bir ad verin.",
+        "bodyContains": "E-postanın gövdesi belirtilen kelimeleri veya cümleleri içerir.",
+        "from": "Belirtilen adreslere eposta gönderilir. İhtiyaç yok ise boş bırakın. Joker karakter de kullanabilirsiniz *.",
+        "to": "Belirtilen adrese gönderilen epostalar. Gerekirse boş bırakın. Joker karakteri * kullanabilirsiniz.",
+        "isGlobal": "Bu filtre, sisteme gelen tüm e-postalara uygulanır."
     }
-  },
-  "links": {
-    "emailFolder": "Klasör",
-    "groupEmailFolder": "Grup Eposta Klasörü"
-  }
 }

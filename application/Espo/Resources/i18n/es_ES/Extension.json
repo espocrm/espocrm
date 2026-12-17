@@ -1,17 +1,17 @@
 {
-  "fields": {
-    "name": "Nombre",
-    "version": "Versión",
-    "description": "Descripción",
-    "isInstalled": "Instalado",
-    "checkVersionUrl": "Una URL para verificar nuevas versiones"
-  },
-  "labels": {
-    "Uninstall": "Desinstalar",
-    "Install": "Instalar"
-  },
-  "messages": {
-    "uninstalled": "Extensión {name} ha sido desinstalada",
-    "fileExceedsMaxUploadSize": "El tamaño del archivo supera el tamaño máximo de carga {maxSize}. Considere aumentar `post_max_size` o instalar la extensión mediante la CLI."
-  }
+    "fields": {
+        "name": "Nombre",
+        "version": "Versión",
+        "description": "Descripción",
+        "isInstalled": "Instalado",
+        "checkVersionUrl": "Una URL para verificar nuevas versiones"
+    },
+    "labels": {
+        "Uninstall": "Desinstalar",
+        "Install": "Instalar"
+    },
+    "messages": {
+        "uninstalled": "Extensión {name} ha sido desinstalada",
+        "fileExceedsMaxUploadSize": "El tamaño del archivo supera el tamaño máximo de carga {maxSize}. Considere aumentar `post_max_size` o instalar la extensión mediante la CLI."
+    }
 }

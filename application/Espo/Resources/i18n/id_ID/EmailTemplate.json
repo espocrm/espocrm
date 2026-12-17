@@ -1,20 +1,20 @@
 {
-  "fields": {
-    "name": "Nama",
-    "isHtml": "Apakah Html",
-    "body": "Isi",
-    "subject": "Subyek",
-    "attachments": "lampiran",
-    "insertField": "Insert kolom",
-    "oneOff": "Satu-off"
-  },
-  "labels": {
-    "Create EmailTemplate": "Buat Template Email"
-  },
-  "tooltips": {
-    "oneOff": "Periksa apakah Anda akan menggunakan template ini hanya sekali. Misalnya. untuk Mass Email."
-  },
-  "presetFilters": {
-    "actual": "Aktual"
-  }
+    "fields": {
+        "name": "Nama",
+        "isHtml": "Apakah Html",
+        "body": "Isi",
+        "subject": "Subyek",
+        "attachments": "lampiran",
+        "oneOff": "Satu-off",
+        "insertField": "Insert kolom"
+    },
+    "labels": {
+        "Create EmailTemplate": "Buat Template Email"
+    },
+    "tooltips": {
+        "oneOff": "Periksa apakah Anda akan menggunakan template ini hanya sekali. Misalnya. untuk Mass Email."
+    },
+    "presetFilters": {
+        "actual": "Aktual"
+    }
 }

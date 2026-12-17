@@ -1,74 +1,74 @@
 {
-  "fields": {
-    "name": "Naam",
-    "roles": "Functies",
-    "assignmentPermission": "Toewijzing rechten",
-    "userPermission": "Gebruikers rechten",
-    "portalPermission": "Portaal rechten",
-    "groupEmailAccountPermission": "Groep e-mailaccount rechten",
-    "exportPermission": "Exporteer rechten",
-    "dataPrivacyPermission": "Data privacy rechten",
-    "massUpdatePermission": "Rechten voor massale update",
-    "followerManagementPermission": "Volgersbeheer Toestemming",
-    "data": "Gegevens",
-    "fieldData": "Veldgegevens",
-    "messagePermission": "Toestemming voor berichten",
-    "auditPermission": "Controle Toestemming",
-    "mentionPermission": "Vermeld toestemming",
-    "userCalendarPermission": "Gebruiker Kalendermachtiging",
-    "lockPermission": "Vergrendelingsrechten"
-  },
-  "links": {
-    "users": "Gebruikers",
-    "teams": "Groepen"
-  },
-  "labels": {
-    "Access": "Toegang",
-    "Create Role": "Creëer Functie",
-    "Scope Level": "Toepassingsniveau",
-    "Field Level": "Veldniveau",
-    "Baseline": "Basislijn"
-  },
-  "options": {
-    "accessList": {
-      "not-set": "niet-actief",
-      "enabled": "ingeschakeld",
-      "disabled": "uitgeschakeld"
+    "fields": {
+        "name": "Naam",
+        "roles": "Functies",
+        "assignmentPermission": "Toewijzing rechten",
+        "userPermission": "Gebruikers rechten",
+        "messagePermission": "Toestemming voor berichten",
+        "portalPermission": "Portaal rechten",
+        "groupEmailAccountPermission": "Groep e-mailaccount rechten",
+        "exportPermission": "Exporteer rechten",
+        "massUpdatePermission": "Rechten voor massale update",
+        "followerManagementPermission": "Volgersbeheer Toestemming",
+        "dataPrivacyPermission": "Data privacy rechten",
+        "auditPermission": "Controle Toestemming",
+        "mentionPermission": "Vermeld toestemming",
+        "userCalendarPermission": "Gebruiker Kalendermachtiging",
+        "lockPermission": "Vergrendelingsrechten",
+        "data": "Gegevens",
+        "fieldData": "Veldgegevens"
     },
-    "levelList": {
-      "all": "alle",
-      "team": "groep",
-      "account": "relatie",
-      "contact": "contact",
-      "own": "eigen",
-      "no": "nee",
-      "yes": "ja",
-      "not-set": "niet-actief"
+    "links": {
+        "users": "Gebruikers",
+        "teams": "Groepen"
+    },
+    "tooltips": {
+        "lockPermission": "Hiermee kun je records vergrendelen en ontgrendelen.",
+        "messagePermission": "Berichten naar andere gebruikers sturen.\n\n* all - naar iedereen sturen\n* team - alleen naar teamleden sturen\n* nee - niet sturen",
+        "assignmentPermission": "Records aan andere gebruikers toewijzen.\n\n* alle - geen beperking\n* team - alleen aan teamgenoten toewijzen\n* no - alleen aan zichzelf toewijzen",
+        "userPermission": "Bekijken van streams van andere gebruikers. Stelt gebruikers in staat rechten te bekijken van  gebruikers  voor specifieke records.",
+        "userCalendarPermission": "Sta toe om agenda's van andere gebruikers te bekijken.",
+        "portalPermission": "Toegang tot portaalinformatie, de mogelijkheid om berichten te posten voor portaalgebruikers.",
+        "groupEmailAccountPermission": "Toegang tot e-mailaccounts van groepen, de mogelijkheid om e-mails te versturen via SMTP van groepen.",
+        "exportPermission": "Het kunnen exporteren van records.",
+        "massUpdatePermission": "Het uitvoeren van massale updates van records.",
+        "followerManagementPermission": "Maakt het mogelijk om volgers van specifieke records te beheren.",
+        "dataPrivacyPermission": "Toestaan ​​om persoonlijke gegevens te bekijken en te wissen.",
+        "auditPermission": "Hiermee kan het auditlogboek worden bekeken.",
+        "mentionPermission": "Hiermee kunnen andere gebruikers in de stream worden genoemd.\n\n* all - kan iedereen vermelden\n* team - kan alleen teamgenoten noemen\n* nee - kan niet vermelden"
+    },
+    "labels": {
+        "Access": "Toegang",
+        "Create Role": "Creëer Functie",
+        "Scope Level": "Toepassingsniveau",
+        "Field Level": "Veldniveau",
+        "Baseline": "Basislijn"
+    },
+    "options": {
+        "accessList": {
+            "not-set": "niet-actief",
+            "enabled": "ingeschakeld",
+            "disabled": "uitgeschakeld"
+        },
+        "levelList": {
+            "all": "alle",
+            "team": "groep",
+            "account": "relatie",
+            "contact": "contact",
+            "own": "eigen",
+            "no": "nee",
+            "yes": "ja",
+            "not-set": "niet-actief"
+        }
+    },
+    "actions": {
+        "read": "Lees",
+        "edit": "Bewerken",
+        "delete": "Verwijder",
+        "stream": "Stream",
+        "create": "Creëer"
+    },
+    "messages": {
+        "changesAfterClearCache": "Alle wijzigingen in een toegangscontrolesysteem worden toegepast nadat de cache is geschoond."
     }
-  },
-  "actions": {
-    "read": "Lees",
-    "edit": "Bewerken",
-    "delete": "Verwijder",
-    "stream": "Stream",
-    "create": "Creëer"
-  },
-  "messages": {
-    "changesAfterClearCache": "Alle wijzigingen in een toegangscontrolesysteem worden toegepast nadat de cache is geschoond."
-  },
-  "tooltips": {
-    "dataPrivacyPermission": "Toestaan ​​om persoonlijke gegevens te bekijken en te wissen.",
-    "followerManagementPermission": "Maakt het mogelijk om volgers van specifieke records te beheren.",
-    "messagePermission": "Berichten naar andere gebruikers sturen.\n\n* all - naar iedereen sturen\n* team - alleen naar teamleden sturen\n* nee - niet sturen",
-    "assignmentPermission": "Records aan andere gebruikers toewijzen.\n\n* alle - geen beperking\n* team - alleen aan teamgenoten toewijzen\n* no - alleen aan zichzelf toewijzen",
-    "portalPermission": "Toegang tot portaalinformatie, de mogelijkheid om berichten te posten voor portaalgebruikers.",
-    "groupEmailAccountPermission": "Toegang tot e-mailaccounts van groepen, de mogelijkheid om e-mails te versturen via SMTP van groepen.",
-    "exportPermission": "Het kunnen exporteren van records.",
-    "massUpdatePermission": "Het uitvoeren van massale updates van records.",
-    "auditPermission": "Hiermee kan het auditlogboek worden bekeken.",
-    "mentionPermission": "Hiermee kunnen andere gebruikers in de stream worden genoemd.\n\n* all - kan iedereen vermelden\n* team - kan alleen teamgenoten noemen\n* nee - kan niet vermelden",
-    "userPermission": "Bekijken van streams van andere gebruikers. Stelt gebruikers in staat rechten te bekijken van  gebruikers  voor specifieke records.",
-    "userCalendarPermission": "Sta toe om agenda's van andere gebruikers te bekijken.",
-    "lockPermission": "Hiermee kun je records vergrendelen en ontgrendelen."
-  }
 }

@@ -1,22 +1,22 @@
 {
-  "fields": {
-    "user": "Kullanıcı",
-    "ipAddress": "IP Adresi",
-    "lastAccess": "Son Erişim Tarihi",
-    "createdAt": "Giriş Tarihi",
-    "isActive": "Etkin mi?"
-  },
-  "links": {
-    "actionHistoryRecords": "Eylem Tarihçesi"
-  },
-  "presetFilters": {
-    "active": "Etkin",
-    "inactive": "Pasif"
-  },
-  "labels": {
-    "Set Inactive": "Pasif Yap"
-  },
-  "massActions": {
-    "setInactive": "Pasif Yap"
-  }
+    "fields": {
+        "user": "Kullanıcı",
+        "ipAddress": "IP Adresi",
+        "lastAccess": "Son Erişim Tarihi",
+        "createdAt": "Giriş Tarihi",
+        "isActive": "Etkin mi?"
+    },
+    "links": {
+        "actionHistoryRecords": "Eylem Tarihçesi"
+    },
+    "presetFilters": {
+        "active": "Etkin",
+        "inactive": "Pasif"
+    },
+    "labels": {
+        "Set Inactive": "Pasif Yap"
+    },
+    "massActions": {
+        "setInactive": "Pasif Yap"
+    }
 }

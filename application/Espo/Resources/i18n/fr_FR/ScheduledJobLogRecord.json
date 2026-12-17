@@ -1,7 +1,7 @@
 {
-  "fields": {
-    "status": "Statut",
-    "executionTime": "Temps d'exécution",
-    "target": "Cible"
-  }
+    "fields": {
+        "status": "Statut",
+        "executionTime": "Temps d'exécution",
+        "target": "Cible"
+    }
 }

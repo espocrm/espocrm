@@ -1,40 +1,40 @@
 {
-  "fields": {
-    "from": "Fra",
-    "to": "Til",
-    "subject": "Emne",
-    "bodyContains": "Brødtekst inneholder",
-    "action": "Handling",
-    "isGlobal": "Er global",
-    "emailFolder": "Mappe",
-    "groupEmailFolder": "E-postmappe for gruppe",
-    "markAsRead": "Marker som lest",
-    "bodyContainsAll": "Brødtekst inneholder alle",
-    "skipNotification": "Hopp over varsling"
-  },
-  "labels": {
-    "Create EmailFilter": "Nytt epostfilter",
-    "Emails": "Eposter"
-  },
-  "options": {
-    "action": {
-      "Skip": "Ignorer",
-      "Move to Folder": "Legg til i mappe",
-      "None": "Ingen",
-      "Move to Group Folder": "Legg i gruppemappe"
+    "fields": {
+        "from": "Fra",
+        "to": "Til",
+        "subject": "Emne",
+        "bodyContains": "Brødtekst inneholder",
+        "bodyContainsAll": "Brødtekst inneholder alle",
+        "action": "Handling",
+        "isGlobal": "Er global",
+        "emailFolder": "Mappe",
+        "groupEmailFolder": "E-postmappe for gruppe",
+        "markAsRead": "Marker som lest",
+        "skipNotification": "Hopp over varsling"
+    },
+    "links": {
+        "emailFolder": "Mappe",
+        "groupEmailFolder": "E-postmappe for gruppe"
+    },
+    "labels": {
+        "Create EmailFilter": "Nytt epostfilter",
+        "Emails": "Eposter"
+    },
+    "options": {
+        "action": {
+            "None": "Ingen",
+            "Skip": "Ignorer",
+            "Move to Folder": "Legg til i mappe",
+            "Move to Group Folder": "Legg i gruppemappe"
+        }
+    },
+    "tooltips": {
+        "name": "Gi filteret et beskrivende navn.",
+        "subject": "Bruk et jokertegn (`*`): \n\n * `text*` – starter med tekst\n * `*text*` – inneholder tekst\n * `*text` – slutter med tekst",
+        "bodyContains": "Epostens brødtekst inneholder en eller flere av de spesifiserte ordene eller frasene.",
+        "bodyContainsAll": "En e-postbrødtekst inneholder alle de angitte ordene eller frasene.",
+        "from": "E-poster sendt fra den angitte adressen vil bli filtrert. La stå tomt hvis det ikke er nødvendig. Du kan bruke et jokertegn (`*`).",
+        "to": "E-poster sendt til den angitte adressen vil bli filtrert. La stå tomt hvis det ikke er nødvendig. Du kan bruke et jokertegn (`*`).",
+        "isGlobal": "Bruker dette filteret for alle eposter som kommer inn til applikasjonen."
     }
-  },
-  "tooltips": {
-    "name": "Gi filteret et beskrivende navn.",
-    "bodyContains": "Epostens brødtekst inneholder en eller flere av de spesifiserte ordene eller frasene.",
-    "isGlobal": "Bruker dette filteret for alle eposter som kommer inn til applikasjonen.",
-    "bodyContainsAll": "En e-postbrødtekst inneholder alle de angitte ordene eller frasene.",
-    "subject": "Bruk et jokertegn (`*`): \n\n * `text*` – starter med tekst\n * `*text*` – inneholder tekst\n * `*text` – slutter med tekst",
-    "from": "E-poster sendt fra den angitte adressen vil bli filtrert. La stå tomt hvis det ikke er nødvendig. Du kan bruke et jokertegn (`*`).",
-    "to": "E-poster sendt til den angitte adressen vil bli filtrert. La stå tomt hvis det ikke er nødvendig. Du kan bruke et jokertegn (`*`)."
-  },
-  "links": {
-    "emailFolder": "Mappe",
-    "groupEmailFolder": "E-postmappe for gruppe"
-  }
 }

@@ -1,23 +1,23 @@
 {
-  "modes": {
-    "month": "Mėnuo",
-    "week": "Savaitė",
-    "agendaWeek": "Savaitė",
-    "day": "Diena",
-    "agendaDay": "Diena",
-    "timeline": "Chronologija"
-  },
-  "labels": {
-    "Today": "Šiandien",
-    "Create": "Sukurti",
-    "Shared": "Pasidalinta",
-    "Add User": "Pridėti vartotoją",
-    "current": "esamas",
-    "time": "laikas",
-    "User List": "Vartotojų sąrašas",
-    "View Calendar": "Peržiūrėti kalendorių",
-    "Create Shared View": "Sukurkite bendrąjį rodinį",
-    "Edit Shared View": "Redaguoti bendrą vaizdą",
-    "Shared Mode Options": "Bendrojo režimo parinktys"
-  }
+    "modes": {
+        "month": "Mėnuo",
+        "week": "Savaitė",
+        "agendaWeek": "Savaitė",
+        "day": "Diena",
+        "agendaDay": "Diena",
+        "timeline": "Chronologija"
+    },
+    "labels": {
+        "Today": "Šiandien",
+        "Create": "Sukurti",
+        "Shared": "Pasidalinta",
+        "Add User": "Pridėti vartotoją",
+        "current": "esamas",
+        "time": "laikas",
+        "User List": "Vartotojų sąrašas",
+        "View Calendar": "Peržiūrėti kalendorių",
+        "Create Shared View": "Sukurkite bendrąjį rodinį",
+        "Edit Shared View": "Redaguoti bendrą vaizdą",
+        "Shared Mode Options": "Bendrojo režimo parinktys"
+    }
 }

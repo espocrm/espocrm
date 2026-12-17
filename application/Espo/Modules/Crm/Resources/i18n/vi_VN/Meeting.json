@@ -1,37 +1,37 @@
 {
-  "fields": {
-    "name": "Tên",
-    "parent": "Chủ",
-    "status": "Trạng thái",
-    "dateStart": "Ngày bắt đầu",
-    "dateEnd": "Ngày kết thúc",
-    "duration": "Thời gian",
-    "description": "Mô tả",
-    "users": "Người dùng",
-    "contacts": "Sổ liên lạc",
-    "leads": "Trưởng nhóm",
-    "reminders": "Nhắc nhở"
-  },
-  "options": {
-    "status": {
-      "Planned": "Đã lên kế hoạch",
-      "Held": "Đã được tổ chức",
-      "Not Held": "Chưa được tổ chức"
+    "fields": {
+        "name": "Tên",
+        "parent": "Chủ",
+        "status": "Trạng thái",
+        "dateStart": "Ngày bắt đầu",
+        "dateEnd": "Ngày kết thúc",
+        "duration": "Thời gian",
+        "description": "Mô tả",
+        "users": "Người dùng",
+        "contacts": "Sổ liên lạc",
+        "leads": "Trưởng nhóm",
+        "reminders": "Nhắc nhở"
     },
-    "acceptanceStatus": {
-      "None": "trống"
+    "options": {
+        "status": {
+            "Planned": "Đã lên kế hoạch",
+            "Held": "Đã được tổ chức",
+            "Not Held": "Chưa được tổ chức"
+        },
+        "acceptanceStatus": {
+            "None": "trống"
+        }
+    },
+    "labels": {
+        "Create Meeting": "Tạo buổi hẹn",
+        "Set Held": "Tổ chức",
+        "Set Not Held": "Không tổ chức",
+        "Send Invitations": "Gửi giấy mời",
+        "before": "trước"
+    },
+    "presetFilters": {
+        "planned": "Đã lên kế hoạch",
+        "held": "Đã được tổ chức",
+        "todays": "Hôm nay"
     }
-  },
-  "labels": {
-    "Create Meeting": "Tạo buổi hẹn",
-    "Set Held": "Tổ chức",
-    "Set Not Held": "Không tổ chức",
-    "Send Invitations": "Gửi giấy mời",
-    "before": "trước"
-  },
-  "presetFilters": {
-    "planned": "Đã lên kế hoạch",
-    "held": "Đã được tổ chức",
-    "todays": "Hôm nay"
-  }
 }

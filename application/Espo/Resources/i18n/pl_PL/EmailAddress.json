@@ -1,15 +1,15 @@
 {
-  "labels": {
-    "Primary": "Główny",
-    "Opted Out": "Wypisany",
-    "Invalid": "Błędny"
-  },
-  "fields": {
-    "optOut": "Zrezygnowano",
-    "invalid": "Nieważny",
-    "lower": "Nazwa małymi literami"
-  },
-  "presetFilters": {
-    "orphan": "Sierota"
-  }
+    "labels": {
+        "Primary": "Główny",
+        "Opted Out": "Wypisany",
+        "Invalid": "Błędny"
+    },
+    "fields": {
+        "optOut": "Zrezygnowano",
+        "invalid": "Nieważny",
+        "lower": "Nazwa małymi literami"
+    },
+    "presetFilters": {
+        "orphan": "Sierota"
+    }
 }

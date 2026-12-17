@@ -1,90 +1,90 @@
 {
-  "fields": {
-    "name": "Naam",
-    "description": "Beschrijving",
-    "status": "Status",
-    "type": "Type",
-    "startDate": "Start datum",
-    "endDate": "Eind datum",
-    "targetLists": "Doellijsten",
-    "excludingTargetLists": "Doellijsten uitgesloten",
-    "sentCount": "Verzonden",
-    "openedCount": "Geopend",
-    "clickedCount": "Geklikt",
-    "optedOutCount": "Afgemeld",
-    "bouncedCount": "Bounced",
-    "hardBouncedCount": "Harde bounce",
-    "softBouncedCount": "Soft Bounced",
-    "leadCreatedCount": "Lead gecreëerd",
-    "revenue": "Omzet",
-    "revenueConverted": "Omzet (geconverteerd)",
-    "budget": "Budget",
-    "budgetConverted": "Budget (geconverteerd)",
-    "contactsTemplate": "Contacten-sjabloon",
-    "leadsTemplate": "Leads sjabloon",
-    "accountsTemplate": "Relaties-sjabloon",
-    "usersTemplate": "Gebruikers Sjabloon",
-    "mailMergeOnlyWithAddress": "Records overslaan zonder ingevuld adres",
-    "optedInCount": "Aangemeld",
-    "budgetCurrency": "Budgetvaluta"
-  },
-  "links": {
-    "targetLists": "Doellijsten",
-    "excludingTargetLists": "Doellijsten uitgesloten",
-    "accounts": "Relaties",
-    "contacts": "Contacten",
-    "leads": "Leads",
-    "opportunities": "Kansen",
-    "campaignLogRecords": "Log",
-    "massEmails": "Verzamel e-mails",
-    "trackingUrls": "Tracking URLs",
-    "contactsTemplate": "Contacten-sjabloon",
-    "leadsTemplate": "Leads sjabloon",
-    "accountsTemplate": "Relaties-sjabloon",
-    "usersTemplate": "Gebruikers Sjabloon"
-  },
-  "options": {
-    "type": {
-      "Email": "E-mail",
-      "Web": "Web",
-      "Television": "Televisie",
-      "Radio": "Radio",
-      "Newsletter": "Nieuwsbrief",
-      "Mail": "Post",
-      "Informational Email": "Informatieve e-mail"
+    "fields": {
+        "name": "Naam",
+        "description": "Beschrijving",
+        "status": "Status",
+        "type": "Type",
+        "startDate": "Start datum",
+        "endDate": "Eind datum",
+        "targetLists": "Doellijsten",
+        "excludingTargetLists": "Doellijsten uitgesloten",
+        "sentCount": "Verzonden",
+        "openedCount": "Geopend",
+        "clickedCount": "Geklikt",
+        "optedOutCount": "Afgemeld",
+        "bouncedCount": "Bounced",
+        "optedInCount": "Aangemeld",
+        "hardBouncedCount": "Harde bounce",
+        "softBouncedCount": "Soft Bounced",
+        "leadCreatedCount": "Lead gecreëerd",
+        "revenue": "Omzet",
+        "revenueConverted": "Omzet (geconverteerd)",
+        "budget": "Budget",
+        "budgetConverted": "Budget (geconverteerd)",
+        "budgetCurrency": "Budgetvaluta",
+        "contactsTemplate": "Contacten-sjabloon",
+        "leadsTemplate": "Leads sjabloon",
+        "accountsTemplate": "Relaties-sjabloon",
+        "usersTemplate": "Gebruikers Sjabloon",
+        "mailMergeOnlyWithAddress": "Records overslaan zonder ingevuld adres"
     },
-    "status": {
-      "Planning": "Planning",
-      "Active": "Actief",
-      "Inactive": "Inactief",
-      "Complete": "Voltooi"
+    "links": {
+        "targetLists": "Doellijsten",
+        "excludingTargetLists": "Doellijsten uitgesloten",
+        "accounts": "Relaties",
+        "contacts": "Contacten",
+        "leads": "Leads",
+        "opportunities": "Kansen",
+        "campaignLogRecords": "Log",
+        "massEmails": "Verzamel e-mails",
+        "trackingUrls": "Tracking URLs",
+        "contactsTemplate": "Contacten-sjabloon",
+        "leadsTemplate": "Leads sjabloon",
+        "accountsTemplate": "Relaties-sjabloon",
+        "usersTemplate": "Gebruikers Sjabloon"
+    },
+    "options": {
+        "type": {
+            "Email": "E-mail",
+            "Informational Email": "Informatieve e-mail",
+            "Web": "Web",
+            "Television": "Televisie",
+            "Radio": "Radio",
+            "Newsletter": "Nieuwsbrief",
+            "Mail": "Post"
+        },
+        "status": {
+            "Planning": "Planning",
+            "Active": "Actief",
+            "Inactive": "Inactief",
+            "Complete": "Voltooi"
+        }
+    },
+    "labels": {
+        "Create Campaign": "Creëer Campagne",
+        "Target Lists": "Doellijsten",
+        "Statistics": "Statistieken",
+        "hard": "hard",
+        "soft": "soft",
+        "Unsubscribe": "Uitschrijven",
+        "Mass Emails": "Verzamel e-mails",
+        "Email Templates": "E-mail sjablonen",
+        "Unsubscribe again": "Weer uitschrijven",
+        "Subscribe again": "Abonneer opnieuw",
+        "Create Target List": "Creëer Doellijst",
+        "Mail Merge": "Mailmerge",
+        "Generate Mail Merge PDF": "Genereer Mail Merge PDF"
+    },
+    "presetFilters": {
+        "active": "Actief"
+    },
+    "messages": {
+        "cannotChangeType": "Kan type niet veranderen.",
+        "unsubscribed": "U bent uitgeschreven van onze mailinglijst.",
+        "subscribedAgain": "U bent opnieuw ingeschreven."
+    },
+    "tooltips": {
+        "targetLists": "Doelen die berichten zouden moeten ontvangen.",
+        "excludingTargetLists": "Doelen die geen berichten mogen ontvangen."
     }
-  },
-  "labels": {
-    "Create Campaign": "Creëer Campagne",
-    "Target Lists": "Doellijsten",
-    "Statistics": "Statistieken",
-    "hard": "hard",
-    "soft": "soft",
-    "Unsubscribe": "Uitschrijven",
-    "Mass Emails": "Verzamel e-mails",
-    "Email Templates": "E-mail sjablonen",
-    "Unsubscribe again": "Weer uitschrijven",
-    "Subscribe again": "Abonneer opnieuw",
-    "Create Target List": "Creëer Doellijst",
-    "Mail Merge": "Mailmerge",
-    "Generate Mail Merge PDF": "Genereer Mail Merge PDF"
-  },
-  "presetFilters": {
-    "active": "Actief"
-  },
-  "messages": {
-    "unsubscribed": "U bent uitgeschreven van onze mailinglijst.",
-    "subscribedAgain": "U bent opnieuw ingeschreven.",
-    "cannotChangeType": "Kan type niet veranderen."
-  },
-  "tooltips": {
-    "targetLists": "Doelen die berichten zouden moeten ontvangen.",
-    "excludingTargetLists": "Doelen die geen berichten mogen ontvangen."
-  }
 }

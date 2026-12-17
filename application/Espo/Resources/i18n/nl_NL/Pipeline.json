@@ -1,22 +1,22 @@
 {
-  "labels": {
-    "Create Pipeline": "Pijplijn aanmaken"
-  },
-  "fields": {
-    "order": "Bestelling",
-    "status": "Status",
-    "entityType": "Entiteitstype",
-    "field": "Veld",
-    "isAvailableForAll": "Voor iedereen beschikbaar",
-    "color": "Kleur"
-  },
-  "links": {
-    "stages": "Fasen"
-  },
-  "options": {
-    "status": {
-      "Active": "Actief",
-      "Inactive": "Inactief"
+    "labels": {
+        "Create Pipeline": "Pijplijn aanmaken"
+    },
+    "fields": {
+        "order": "Bestelling",
+        "status": "Status",
+        "entityType": "Entiteitstype",
+        "field": "Veld",
+        "isAvailableForAll": "Voor iedereen beschikbaar",
+        "color": "Kleur"
+    },
+    "links": {
+        "stages": "Fasen"
+    },
+    "options": {
+        "status": {
+            "Active": "Actief",
+            "Inactive": "Inactief"
+        }
     }
-  }
 }

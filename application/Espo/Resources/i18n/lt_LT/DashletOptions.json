@@ -1,48 +1,48 @@
 {
-  "fields": {
-    "title": "Pavadinimas",
-    "dateFrom": "Data nuo",
-    "dateTo": "Data iki",
-    "autorefreshInterval": "Automatinio atnaujinimo intervalas",
-    "displayRecords": "Rodyti įrašus",
-    "isDoubleHeight": "Aukštis 2x",
-    "mode": "Režimas",
-    "enabledScopeList": "Ką rodyti",
-    "users": "Vartotojai",
-    "entityType": "Vedinio tipas",
-    "primaryFilter": "Pirminis filtras",
-    "boolFilterList": "Papildomi filtrai",
-    "expandedLayout": "Išdėstymas",
-    "dateFilter": "Datos filtras",
-    "skipOwn": "Nerodyti savo įrašų",
-    "text": "Tekstas",
-    "folder": "Aplankas",
-    "includeShared": "Įtraukite bendrus",
-    "sortBy": "Užsakyti pagal",
-    "sortDirection": "Užsakymo kryptis"
-  },
-  "options": {
-    "mode": {
-      "agendaWeek": "Savaitė (darbotvarkė)",
-      "basicWeek": "Savaitė",
-      "month": "Mėnuo",
-      "basicDay": "Diena",
-      "agendaDay": "Diena (darbotvarkė) ",
-      "timeline": "Chronologija"
+    "fields": {
+        "title": "Pavadinimas",
+        "dateFrom": "Data nuo",
+        "dateTo": "Data iki",
+        "autorefreshInterval": "Automatinio atnaujinimo intervalas",
+        "displayRecords": "Rodyti įrašus",
+        "isDoubleHeight": "Aukštis 2x",
+        "mode": "Režimas",
+        "enabledScopeList": "Ką rodyti",
+        "users": "Vartotojai",
+        "entityType": "Vedinio tipas",
+        "primaryFilter": "Pirminis filtras",
+        "boolFilterList": "Papildomi filtrai",
+        "sortBy": "Užsakyti pagal",
+        "sortDirection": "Užsakymo kryptis",
+        "expandedLayout": "Išdėstymas",
+        "skipOwn": "Nerodyti savo įrašų",
+        "dateFilter": "Datos filtras",
+        "text": "Tekstas",
+        "folder": "Aplankas",
+        "includeShared": "Įtraukite bendrus"
     },
-    "sortDirection": {
-      "asc": "Kylantis",
-      "desc": "Nusileidžiantis"
+    "options": {
+        "mode": {
+            "agendaWeek": "Savaitė (darbotvarkė)",
+            "basicWeek": "Savaitė",
+            "month": "Mėnuo",
+            "basicDay": "Diena",
+            "agendaDay": "Diena (darbotvarkė) ",
+            "timeline": "Chronologija"
+        },
+        "sortDirection": {
+            "asc": "Kylantis",
+            "desc": "Nusileidžiantis"
+        }
+    },
+    "messages": {
+        "selectEntityType": "Pasirinkite vedinio tipą  iš skydelio variantų"
+    },
+    "tooltips": {
+        "skipOwn": "Jūsų naudotojo paskyros veiksmai nebus rodomi."
+    },
+    "otherFields": {
+        "soft": "Minkšta spalva",
+        "small": "Mažasis šriftas"
     }
-  },
-  "messages": {
-    "selectEntityType": "Pasirinkite vedinio tipą  iš skydelio variantų"
-  },
-  "tooltips": {
-    "skipOwn": "Jūsų naudotojo paskyros veiksmai nebus rodomi."
-  },
-  "otherFields": {
-    "soft": "Minkšta spalva",
-    "small": "Mažasis šriftas"
-  }
 }

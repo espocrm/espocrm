@@ -1,35 +1,35 @@
 {
-  "fields": {
-    "name": "نام",
-    "entityType": "نوع موجودیت",
-    "header": "سرتیتر",
-    "footer": "پاورقی",
-    "leftMargin": "حاشیه چپ",
-    "topMargin": "حاشیه بالا",
-    "rightMargin": "حاشیه راست",
-    "bottomMargin": "حاشیه پایین",
-    "footerPosition": "چاپ پاورقی",
-    "variables": "متغیرهایی موجود",
-    "pageOrientation": "جهت صفحه",
-    "pageFormat": "قطع کاغذ"
-  },
-  "labels": {
-    "Create Template": "ایجاد الگو"
-  },
-  "tooltips": {
-    "footer": "از شماره {pageNumber} برای چاپ شماره صفحه استفاده کنید."
-  },
-  "options": {
-    "pageOrientation": {
-      "Portrait": "پرتره",
-      "Landscape": "دورنما"
+    "fields": {
+        "name": "نام",
+        "entityType": "نوع موجودیت",
+        "header": "سرتیتر",
+        "footer": "پاورقی",
+        "leftMargin": "حاشیه چپ",
+        "topMargin": "حاشیه بالا",
+        "rightMargin": "حاشیه راست",
+        "bottomMargin": "حاشیه پایین",
+        "footerPosition": "چاپ پاورقی",
+        "variables": "متغیرهایی موجود",
+        "pageOrientation": "جهت صفحه",
+        "pageFormat": "قطع کاغذ"
     },
-    "placeholders": {
-      "today": "امروز (تاریخ)",
-      "now": "اکنون (تاریخ-زمان)"
+    "labels": {
+        "Create Template": "ایجاد الگو"
     },
-    "pageFormat": {
-      "Custom": "سفارشی"
+    "options": {
+        "pageOrientation": {
+            "Portrait": "پرتره",
+            "Landscape": "دورنما"
+        },
+        "pageFormat": {
+            "Custom": "سفارشی"
+        },
+        "placeholders": {
+            "today": "امروز (تاریخ)",
+            "now": "اکنون (تاریخ-زمان)"
+        }
+    },
+    "tooltips": {
+        "footer": "از شماره {pageNumber} برای چاپ شماره صفحه استفاده کنید."
     }
-  }
 }

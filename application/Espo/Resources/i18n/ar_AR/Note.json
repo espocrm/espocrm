@@ -1,34 +1,34 @@
 {
-  "fields": {
-    "post": "منشور",
-    "attachments": "مرفقات",
-    "targetType": "هدف",
-    "teams": "فرق",
-    "users": "مستخدمين",
-    "portals": "بوابات",
-    "type": "يكتب",
-    "isGlobal": "هو عالمي",
-    "isInternal": "داخلي (للمستخدمين الداخليين)",
-    "related": "متعلق ب",
-    "createdByGender": "تم إنشاؤها حسب الجنس",
-    "data": "بيانات",
-    "number": "رقم"
-  },
-  "filters": {
-    "all": "الكل",
-    "posts": "المشاركات",
-    "updates": "تحديثات"
-  },
-  "messages": {
-    "writeMessage": "قم بكتابة رسالتك هنا"
-  },
-  "options": {
-    "type": {
-      "Post": "بريد"
+    "fields": {
+        "post": "منشور",
+        "attachments": "مرفقات",
+        "targetType": "هدف",
+        "teams": "فرق",
+        "users": "مستخدمين",
+        "portals": "بوابات",
+        "type": "يكتب",
+        "isGlobal": "هو عالمي",
+        "isInternal": "داخلي (للمستخدمين الداخليين)",
+        "related": "متعلق ب",
+        "createdByGender": "تم إنشاؤها حسب الجنس",
+        "data": "بيانات",
+        "number": "رقم"
+    },
+    "filters": {
+        "all": "الكل",
+        "posts": "المشاركات",
+        "updates": "تحديثات"
+    },
+    "options": {
+        "type": {
+            "Post": "بريد"
+        }
+    },
+    "messages": {
+        "writeMessage": "قم بكتابة رسالتك هنا"
+    },
+    "links": {
+        "superParent": "سوبر الوالد",
+        "related": "متعلق ب"
     }
-  },
-  "links": {
-    "superParent": "سوبر الوالد",
-    "related": "متعلق ب"
-  }
 }

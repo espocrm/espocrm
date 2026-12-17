@@ -1,29 +1,29 @@
 {
-  "fields": {
-    "status": "اسٹیٹس",
-    "executeTime": "بوقت عمل",
-    "attempts": "کوششیں باقی ہیں",
-    "failedAttempts": "ناکام کوششیں",
-    "scheduledJob": "شیڈول جاب",
-    "data": "ڈیٹا",
-    "scheduledJobJob": "شیڈول ملازمت کا نام",
-    "executedAt": "بوقت عمل",
-    "startedAt": "شروع ہوا",
-    "targetType": "ہدف کی قسم",
-    "targetId": "ہدف ID",
-    "number": "نمبر",
-    "queue": "قطار",
-    "job": "نوکری",
-    "group": "گروپ",
-    "className": "کلاس کا نام",
-    "targetGroup": "ٹارگٹ گروپ"
-  },
-  "options": {
-    "status": {
-      "Pending": "باقی",
-      "Success": "مکمل",
-      "Running": "چل رہا ہے",
-      "Failed": "ناکام"
+    "fields": {
+        "status": "اسٹیٹس",
+        "executeTime": "بوقت عمل",
+        "executedAt": "بوقت عمل",
+        "startedAt": "شروع ہوا",
+        "attempts": "کوششیں باقی ہیں",
+        "failedAttempts": "ناکام کوششیں",
+        "scheduledJob": "شیڈول جاب",
+        "scheduledJobJob": "شیڈول ملازمت کا نام",
+        "data": "ڈیٹا",
+        "targetType": "ہدف کی قسم",
+        "targetId": "ہدف ID",
+        "number": "نمبر",
+        "queue": "قطار",
+        "group": "گروپ",
+        "className": "کلاس کا نام",
+        "targetGroup": "ٹارگٹ گروپ",
+        "job": "نوکری"
+    },
+    "options": {
+        "status": {
+            "Pending": "باقی",
+            "Success": "مکمل",
+            "Running": "چل رہا ہے",
+            "Failed": "ناکام"
+        }
     }
-  }
 }

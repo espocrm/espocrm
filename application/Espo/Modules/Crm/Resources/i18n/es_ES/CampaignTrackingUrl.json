@@ -1,24 +1,25 @@
 {
-  "fields": {
-    "urlToUse": "Código para insertar en lugar de la URL",
-    "campaign": "Campaña",
-    "action": "Acción",
-    "message": "Mensaje"
-  },
-  "links": {
-    "campaign": "Campaña"
-  },
-  "labels": {
-    "Create CampaignTrackingUrl": "Crear URL de seguimiento"
-  },
-  "options": {
-    "action": {
-      "Redirect": "Redirigir",
-      "Show Message": "Mostrar mensaje"
+    "fields": {
+        "url": "URL",
+        "action": "Acción",
+        "urlToUse": "Código para insertar en lugar de la URL",
+        "message": "Mensaje",
+        "campaign": "Campaña"
+    },
+    "links": {
+        "campaign": "Campaña"
+    },
+    "labels": {
+        "Create CampaignTrackingUrl": "Crear URL de seguimiento"
+    },
+    "options": {
+        "action": {
+            "Redirect": "Redirigir",
+            "Show Message": "Mostrar mensaje"
+        }
+    },
+    "tooltips": {
+        "url": "El destinatario será redirigido a esta ubicación después de seguir el enlace.",
+        "message": "El mensaje se mostrará al destinatario después de que sigan el enlace. Se admite Markdown."
     }
-  },
-  "tooltips": {
-    "url": "El destinatario será redirigido a esta ubicación después de seguir el enlace.",
-    "message": "El mensaje se mostrará al destinatario después de que sigan el enlace. Se admite Markdown."
-  }
 }

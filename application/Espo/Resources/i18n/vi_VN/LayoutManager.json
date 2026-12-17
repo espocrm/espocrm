@@ -1,27 +1,27 @@
 {
-  "fields": {
-    "width": "Chiều ngang (%)",
-    "link": "Liên kết",
-    "align": "Căn chỉnh",
-    "style": "Giao diện",
-    "isLarge": "Cỡ chữ lớn"
-  },
-  "options": {
-    "align": {
-      "left": "Trái",
-      "right": "Phải"
+    "fields": {
+        "width": "Chiều ngang (%)",
+        "link": "Liên kết",
+        "align": "Căn chỉnh",
+        "style": "Giao diện",
+        "isLarge": "Cỡ chữ lớn"
     },
-    "style": {
-      "default": "Mặc định",
-      "success": "Thành công",
-      "danger": "Nguy hiểm",
-      "info": "Thông tin",
-      "warning": "Cảnh báo",
-      "primary": "Chính"
+    "options": {
+        "align": {
+            "left": "Trái",
+            "right": "Phải"
+        },
+        "style": {
+            "default": "Mặc định",
+            "success": "Thành công",
+            "danger": "Nguy hiểm",
+            "info": "Thông tin",
+            "warning": "Cảnh báo",
+            "primary": "Chính"
+        }
+    },
+    "labels": {
+        "New panel": "Khung mới",
+        "Layout": "Bố cục"
     }
-  },
-  "labels": {
-    "New panel": "Khung mới",
-    "Layout": "Bố cục"
-  }
 }

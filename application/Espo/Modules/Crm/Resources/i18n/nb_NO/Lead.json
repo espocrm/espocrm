@@ -1,69 +1,69 @@
 {
-  "labels": {
-    "Converted To": "Konvertert til",
-    "Create Lead": "Opprett ledetråd",
-    "Convert": "Konvertert",
-    "convert": "konvertert"
-  },
-  "fields": {
-    "name": "Navn",
-    "emailAddress": "Epost",
-    "title": "Tittel",
-    "website": "Nettside",
-    "phoneNumber": "Telefon",
-    "accountName": "Kontonavn",
-    "doNotCall": "Ikke forstyrr!",
-    "address": "Adresse",
-    "source": "Kilde",
-    "opportunityAmount": "Beløp for mulighet",
-    "opportunityAmountConverted": "Beløp for mulighet (konverter)",
-    "description": "Beskrivelse",
-    "createdAccount": "Konto",
-    "createdContact": "Kontakt",
-    "createdOpportunity": "Mulighet",
-    "campaign": "Kampanje",
-    "targetLists": "Målgrupper",
-    "targetList": "Målgruppe",
-    "industry": "Industri",
-    "acceptanceStatus": "Akseptstatus",
-    "opportunityAmountCurrency": "Mulighetsbeløp valuta",
-    "acceptanceStatusMeetings": "Akseptstatus(Møter)",
-    "acceptanceStatusCalls": "Akseptstatus (Telefon Samtaler)",
-    "convertedAt": "Konvertert",
-    "originalEmail": "Opprinnelig e-post"
-  },
-  "links": {
-    "targetLists": "Målgrupper",
-    "campaignLogRecords": "Kampanjelogg",
-    "campaign": "Kampanje",
-    "createdAccount": "Konto",
-    "createdContact": "Kontakt",
-    "createdOpportunity": "Mulighet",
-    "cases": "Saker",
-    "documents": "Dokumenter"
-  },
-  "options": {
-    "status": {
-      "New": "Ny",
-      "Assigned": "Tildelt",
-      "In Process": "Under behandling",
-      "Converted": "Konvertert",
-      "Recycled": "Brukt på nytt",
-      "Dead": "Død"
+    "labels": {
+        "Converted To": "Konvertert til",
+        "Create Lead": "Opprett ledetråd",
+        "Convert": "Konvertert",
+        "convert": "konvertert"
     },
-    "source": {
-      "Call": "Samtale",
-      "Email": "Epost",
-      "Existing Customer": "Eksisterende kunde",
-      "Public Relations": "Informasjon og samfunnskontakt (PR)",
-      "Web Site": "Nettside",
-      "Campaign": "Kampanje",
-      "Other": "Annet"
+    "fields": {
+        "name": "Navn",
+        "emailAddress": "Epost",
+        "title": "Tittel",
+        "website": "Nettside",
+        "phoneNumber": "Telefon",
+        "accountName": "Kontonavn",
+        "doNotCall": "Ikke forstyrr!",
+        "address": "Adresse",
+        "source": "Kilde",
+        "opportunityAmount": "Beløp for mulighet",
+        "opportunityAmountConverted": "Beløp for mulighet (konverter)",
+        "description": "Beskrivelse",
+        "createdAccount": "Konto",
+        "createdContact": "Kontakt",
+        "createdOpportunity": "Mulighet",
+        "convertedAt": "Konvertert",
+        "campaign": "Kampanje",
+        "targetLists": "Målgrupper",
+        "targetList": "Målgruppe",
+        "industry": "Industri",
+        "acceptanceStatus": "Akseptstatus",
+        "opportunityAmountCurrency": "Mulighetsbeløp valuta",
+        "acceptanceStatusMeetings": "Akseptstatus(Møter)",
+        "acceptanceStatusCalls": "Akseptstatus (Telefon Samtaler)",
+        "originalEmail": "Opprinnelig e-post"
+    },
+    "links": {
+        "targetLists": "Målgrupper",
+        "campaignLogRecords": "Kampanjelogg",
+        "campaign": "Kampanje",
+        "createdAccount": "Konto",
+        "createdContact": "Kontakt",
+        "createdOpportunity": "Mulighet",
+        "cases": "Saker",
+        "documents": "Dokumenter"
+    },
+    "options": {
+        "status": {
+            "New": "Ny",
+            "Assigned": "Tildelt",
+            "In Process": "Under behandling",
+            "Converted": "Konvertert",
+            "Recycled": "Brukt på nytt",
+            "Dead": "Død"
+        },
+        "source": {
+            "Call": "Samtale",
+            "Email": "Epost",
+            "Existing Customer": "Eksisterende kunde",
+            "Public Relations": "Informasjon og samfunnskontakt (PR)",
+            "Web Site": "Nettside",
+            "Campaign": "Kampanje",
+            "Other": "Annet"
+        }
+    },
+    "presetFilters": {
+        "active": "Aktive",
+        "actual": "Åpne",
+        "converted": "Konvertert"
     }
-  },
-  "presetFilters": {
-    "active": "Aktive",
-    "converted": "Konvertert",
-    "actual": "Åpne"
-  }
 }

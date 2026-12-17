@@ -1,5 +1,5 @@
 {
-  "fields": {
-    "hasAccessToken": "有访问令牌"
-  }
+    "fields": {
+        "hasAccessToken": "有访问令牌"
+    }
 }

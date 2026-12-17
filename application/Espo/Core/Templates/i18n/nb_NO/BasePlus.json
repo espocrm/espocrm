@@ -1,10 +1,10 @@
 {
-  "links": {
-    "meetings": "Møter",
-    "calls": "Samtaler",
-    "tasks": "Oppgaver"
-  },
-  "labels": {
-    "Create {entityType}": "Opprett {entityTypeTranslated}"
-  }
+    "links": {
+        "meetings": "Møter",
+        "calls": "Samtaler",
+        "tasks": "Oppgaver"
+    },
+    "labels": {
+        "Create {entityType}": "Opprett {entityTypeTranslated}"
+    }
 }

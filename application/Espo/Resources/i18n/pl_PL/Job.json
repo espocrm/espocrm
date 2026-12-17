@@ -1,29 +1,29 @@
 {
-  "fields": {
-    "status": "Status",
-    "executeTime": "Wykonaj o",
-    "attempts": "Pozostałe próby",
-    "failedAttempts": "Nieudane próby",
-    "scheduledJob": "Zaplanowane zadanie",
-    "data": "Dane",
-    "scheduledJobJob": "Nazwa zaplanowanego zadania",
-    "executedAt": "Wykonano",
-    "startedAt": "Rozpoczęto",
-    "targetType": "Typ celu",
-    "targetId": "ID celu",
-    "number": "Numer",
-    "queue": "Kolejka",
-    "job": "Praca",
-    "group": "Grupa",
-    "className": "Nazwa klasy",
-    "targetGroup": "Grupa docelowa"
-  },
-  "options": {
-    "status": {
-      "Pending": "Oczekiwanie",
-      "Success": "Sukces",
-      "Running": "W trakcie",
-      "Failed": "Niepowodzenie"
+    "fields": {
+        "status": "Status",
+        "executeTime": "Wykonaj o",
+        "executedAt": "Wykonano",
+        "startedAt": "Rozpoczęto",
+        "attempts": "Pozostałe próby",
+        "failedAttempts": "Nieudane próby",
+        "scheduledJob": "Zaplanowane zadanie",
+        "scheduledJobJob": "Nazwa zaplanowanego zadania",
+        "data": "Dane",
+        "targetType": "Typ celu",
+        "targetId": "ID celu",
+        "number": "Numer",
+        "queue": "Kolejka",
+        "group": "Grupa",
+        "className": "Nazwa klasy",
+        "targetGroup": "Grupa docelowa",
+        "job": "Praca"
+    },
+    "options": {
+        "status": {
+            "Pending": "Oczekiwanie",
+            "Success": "Sukces",
+            "Running": "W trakcie",
+            "Failed": "Niepowodzenie"
+        }
     }
-  }
 }

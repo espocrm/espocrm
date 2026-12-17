@@ -1,35 +1,35 @@
 {
-  "fields": {
-    "link": "Bağlantı",
-    "notSortable": "Sıralanamaz",
-    "align": "Hizala",
-    "panelName": "Panel Adı",
-    "style": "Stil",
-    "sticked": "Yapışmış",
-    "isLarge": "Büyük yazı boyutu",
-    "dynamicLogicVisible": "Paneli görünür kılan koşullar",
-    "width": "En"
-  },
-  "options": {
-    "align": {
-      "left": "Sol",
-      "right": "Sağ"
+    "fields": {
+        "width": "En",
+        "link": "Bağlantı",
+        "notSortable": "Sıralanamaz",
+        "align": "Hizala",
+        "panelName": "Panel Adı",
+        "style": "Stil",
+        "sticked": "Yapışmış",
+        "isLarge": "Büyük yazı boyutu",
+        "dynamicLogicVisible": "Paneli görünür kılan koşullar"
     },
-    "style": {
-      "default": "Varsayılan",
-      "success": "Başarılı ",
-      "danger": "Uyarı",
-      "info": "Bilgi",
-      "warning": "Uyarı",
-      "primary": "Öncelikli"
+    "options": {
+        "align": {
+            "left": "Sol",
+            "right": "Sağ"
+        },
+        "style": {
+            "default": "Varsayılan",
+            "success": "Başarılı ",
+            "danger": "Uyarı",
+            "info": "Bilgi",
+            "warning": "Uyarı",
+            "primary": "Öncelikli"
+        }
+    },
+    "labels": {
+        "New panel": "Yeni Pano",
+        "Layout": "Görünüm"
+    },
+    "messages": {
+        "alreadyExists": "`{name}` düzeni zaten var.",
+        "createInfo": "Özel liste düzenleri, ilişki panelleri tarafından kullanılabilir."
     }
-  },
-  "labels": {
-    "New panel": "Yeni Pano",
-    "Layout": "Görünüm"
-  },
-  "messages": {
-    "alreadyExists": "`{name}` düzeni zaten var.",
-    "createInfo": "Özel liste düzenleri, ilişki panelleri tarafından kullanılabilir."
-  }
 }

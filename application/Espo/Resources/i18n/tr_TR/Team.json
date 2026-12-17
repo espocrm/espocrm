@@ -1,23 +1,23 @@
 {
-  "fields": {
-    "name": "Ad",
-    "roles": "Roller",
-    "positionList": "Pozisyon Listesi",
-    "workingTimeCalendar": "Çalışma Süresi Takvimi"
-  },
-  "links": {
-    "users": "Kullanıcılar",
-    "notes": "Notlar",
-    "roles": "Roller",
-    "inboundEmails": "Grup Eposta Hesapları",
-    "workingTimeCalendar": "Çalışma Süresi Takvimi",
-    "groupEmailFolders": "Grup Eposta Klasörü"
-  },
-  "tooltips": {
-    "roles": "Rollere Erişim. Bu ekibin kullanıcıları, seçilen rollerden erişim kontrolü düzeyi elde eder.",
-    "positionList": "Bu takımdaki mevcut pozisyonlar. Örn, Satış Görevlisi, Müdür."
-  },
-  "labels": {
-    "Create Team": "Takım Oluştur"
-  }
+    "fields": {
+        "name": "Ad",
+        "roles": "Roller",
+        "workingTimeCalendar": "Çalışma Süresi Takvimi",
+        "positionList": "Pozisyon Listesi"
+    },
+    "links": {
+        "users": "Kullanıcılar",
+        "notes": "Notlar",
+        "roles": "Roller",
+        "workingTimeCalendar": "Çalışma Süresi Takvimi",
+        "inboundEmails": "Grup Eposta Hesapları",
+        "groupEmailFolders": "Grup Eposta Klasörü"
+    },
+    "tooltips": {
+        "roles": "Rollere Erişim. Bu ekibin kullanıcıları, seçilen rollerden erişim kontrolü düzeyi elde eder.",
+        "positionList": "Bu takımdaki mevcut pozisyonlar. Örn, Satış Görevlisi, Müdür."
+    },
+    "labels": {
+        "Create Team": "Takım Oluştur"
+    }
 }

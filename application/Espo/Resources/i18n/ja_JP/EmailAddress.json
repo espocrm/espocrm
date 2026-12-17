@@ -1,14 +1,14 @@
 {
-  "labels": {
-    "Primary": "プライマリ",
-    "Opted Out": "オプトアウト",
-    "Invalid": "無効"
-  },
-  "fields": {
-    "optOut": "オプトアウト",
-    "invalid": "無効"
-  },
-  "presetFilters": {
-    "orphan": "孤児"
-  }
+    "labels": {
+        "Primary": "プライマリ",
+        "Opted Out": "オプトアウト",
+        "Invalid": "無効"
+    },
+    "fields": {
+        "optOut": "オプトアウト",
+        "invalid": "無効"
+    },
+    "presetFilters": {
+        "orphan": "孤児"
+    }
 }

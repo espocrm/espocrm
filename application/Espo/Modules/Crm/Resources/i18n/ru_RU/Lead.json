@@ -1,73 +1,73 @@
 {
-  "labels": {
-    "Converted To": "Конвертирован в",
-    "Create Lead": "Создать кандидата",
-    "Convert": "Конвертировать",
-    "convert": "конвертация"
-  },
-  "fields": {
-    "name": "Имя",
-    "emailAddress": "Адрес эл. почты",
-    "title": "Должность",
-    "website": "Сайт",
-    "phoneNumber": "Телефон",
-    "accountName": "Контрагент",
-    "doNotCall": "Не звонить",
-    "address": "Адрес",
-    "status": "Статус",
-    "source": "Источник",
-    "opportunityAmount": "Сумма сделки",
-    "opportunityAmountConverted": "Сумма сделки (сконвертированная)",
-    "description": "Описание",
-    "createdAccount": "Контрагент",
-    "createdContact": "Контакт",
-    "createdOpportunity": "Cделка",
-    "campaign": "Кампания",
-    "targetLists": "Списки целей",
-    "targetList": "Список целей",
-    "industry": "Вид деятельности",
-    "acceptanceStatus": "Статус принятия",
-    "opportunityAmountCurrency": "Валюта суммы сделки",
-    "acceptanceStatusMeetings": "Статус принятия (Встречи)",
-    "acceptanceStatusCalls": "Статус принятия (Звонки)",
-    "convertedAt": "Конвертирован в",
-    "originalEmail": "Оригинальное электронное письмо",
-    "pipeline": "Трубопровод"
-  },
-  "links": {
-    "targetLists": "Списки целей",
-    "campaignLogRecords": "Журнал кампании",
-    "campaign": "Кампания",
-    "createdAccount": "Контрагент",
-    "createdContact": "Контакт",
-    "createdOpportunity": "Cделка",
-    "cases": "Сделки",
-    "documents": "Документы",
-    "pipeline": "Трубопровод"
-  },
-  "options": {
-    "status": {
-      "New": "Новый",
-      "Assigned": "Назначен",
-      "In Process": "В процессе",
-      "Converted": "Конвертирован",
-      "Recycled": "Удален",
-      "Dead": "Мертв"
+    "labels": {
+        "Converted To": "Конвертирован в",
+        "Create Lead": "Создать кандидата",
+        "Convert": "Конвертировать",
+        "convert": "конвертация"
     },
-    "source": {
-      "Call": "Звонок",
-      "Email": "Эл. письмо",
-      "Existing Customer": "Существующий клиент",
-      "Partner": "Партнер",
-      "Public Relations": "Связи с общественностью",
-      "Web Site": "Сайт",
-      "Campaign": "Кампания",
-      "Other": "Другое"
+    "fields": {
+        "name": "Имя",
+        "emailAddress": "Адрес эл. почты",
+        "title": "Должность",
+        "website": "Сайт",
+        "phoneNumber": "Телефон",
+        "accountName": "Контрагент",
+        "doNotCall": "Не звонить",
+        "address": "Адрес",
+        "status": "Статус",
+        "source": "Источник",
+        "opportunityAmount": "Сумма сделки",
+        "opportunityAmountConverted": "Сумма сделки (сконвертированная)",
+        "description": "Описание",
+        "createdAccount": "Контрагент",
+        "createdContact": "Контакт",
+        "createdOpportunity": "Cделка",
+        "convertedAt": "Конвертирован в",
+        "campaign": "Кампания",
+        "targetLists": "Списки целей",
+        "targetList": "Список целей",
+        "industry": "Вид деятельности",
+        "acceptanceStatus": "Статус принятия",
+        "opportunityAmountCurrency": "Валюта суммы сделки",
+        "acceptanceStatusMeetings": "Статус принятия (Встречи)",
+        "acceptanceStatusCalls": "Статус принятия (Звонки)",
+        "originalEmail": "Оригинальное электронное письмо",
+        "pipeline": "Трубопровод"
+    },
+    "links": {
+        "targetLists": "Списки целей",
+        "campaignLogRecords": "Журнал кампании",
+        "campaign": "Кампания",
+        "createdAccount": "Контрагент",
+        "createdContact": "Контакт",
+        "createdOpportunity": "Cделка",
+        "cases": "Сделки",
+        "documents": "Документы",
+        "pipeline": "Трубопровод"
+    },
+    "options": {
+        "status": {
+            "New": "Новый",
+            "Assigned": "Назначен",
+            "In Process": "В процессе",
+            "Converted": "Конвертирован",
+            "Recycled": "Удален",
+            "Dead": "Мертв"
+        },
+        "source": {
+            "Call": "Звонок",
+            "Email": "Эл. письмо",
+            "Existing Customer": "Существующий клиент",
+            "Partner": "Партнер",
+            "Public Relations": "Связи с общественностью",
+            "Web Site": "Сайт",
+            "Campaign": "Кампания",
+            "Other": "Другое"
+        }
+    },
+    "presetFilters": {
+        "active": "Активный",
+        "actual": "Открыть",
+        "converted": "Конвертированны"
     }
-  },
-  "presetFilters": {
-    "active": "Активный",
-    "converted": "Конвертированны",
-    "actual": "Открыть"
-  }
 }

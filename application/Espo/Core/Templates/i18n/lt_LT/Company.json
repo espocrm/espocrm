@@ -1,15 +1,15 @@
 {
-  "fields": {
-    "billingAddress": "Mokėtojo adresas",
-    "shippingAddress": "Siuntimo adresas",
-    "website": "Internetinė Svetainė"
-  },
-  "links": {
-    "meetings": "Susitikimai",
-    "calls": "Skambučiai",
-    "tasks": "Užduotys"
-  },
-  "labels": {
-    "Create {entityType}": "Sukurti {entityTypeTranslated}"
-  }
+    "fields": {
+        "billingAddress": "Mokėtojo adresas",
+        "shippingAddress": "Siuntimo adresas",
+        "website": "Internetinė Svetainė"
+    },
+    "links": {
+        "meetings": "Susitikimai",
+        "calls": "Skambučiai",
+        "tasks": "Užduotys"
+    },
+    "labels": {
+        "Create {entityType}": "Sukurti {entityTypeTranslated}"
+    }
 }

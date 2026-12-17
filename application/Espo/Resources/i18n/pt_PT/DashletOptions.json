@@ -1,34 +1,34 @@
 {
-  "fields": {
-    "title": "Título",
-    "dateFrom": "Data de",
-    "dateTo": "Data até",
-    "autorefreshInterval": "Intervalo de atualização automática",
-    "displayRecords": "Exibir registos",
-    "isDoubleHeight": "Altura 2x",
-    "mode": "Modo",
-    "enabledScopeList": "O que exibir",
-    "users": "Utilizadores",
-    "entityType": "Tipo de entidade",
-    "primaryFilter": "Filtro primário",
-    "boolFilterList": "Filtros adicionais",
-    "dateFilter": "Filtro data",
-    "skipOwn": "Não mostrar registos próprios"
-  },
-  "options": {
-    "mode": {
-      "agendaWeek": "Semana (agenda)",
-      "basicWeek": "Semana",
-      "month": "Mês",
-      "basicDay": "Dia",
-      "agendaDay": "Dia (agenda)",
-      "timeline": "Linha do tempo"
+    "fields": {
+        "title": "Título",
+        "dateFrom": "Data de",
+        "dateTo": "Data até",
+        "autorefreshInterval": "Intervalo de atualização automática",
+        "displayRecords": "Exibir registos",
+        "isDoubleHeight": "Altura 2x",
+        "mode": "Modo",
+        "enabledScopeList": "O que exibir",
+        "users": "Utilizadores",
+        "entityType": "Tipo de entidade",
+        "primaryFilter": "Filtro primário",
+        "boolFilterList": "Filtros adicionais",
+        "skipOwn": "Não mostrar registos próprios",
+        "dateFilter": "Filtro data"
+    },
+    "options": {
+        "mode": {
+            "agendaWeek": "Semana (agenda)",
+            "basicWeek": "Semana",
+            "month": "Mês",
+            "basicDay": "Dia",
+            "agendaDay": "Dia (agenda)",
+            "timeline": "Linha do tempo"
+        }
+    },
+    "messages": {
+        "selectEntityType": "Selecione tipo de entidade nas opções de dashlet."
+    },
+    "tooltips": {
+        "skipOwn": "Ações feitas pela sua conta de utilizador não serão exibidas"
     }
-  },
-  "messages": {
-    "selectEntityType": "Selecione tipo de entidade nas opções de dashlet."
-  },
-  "tooltips": {
-    "skipOwn": "Ações feitas pela sua conta de utilizador não serão exibidas"
-  }
 }

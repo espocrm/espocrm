@@ -1,27 +1,27 @@
 {
-  "insertFromSourceLabels": {
-    "Document": "Inserir Documento"
-  },
-  "fields": {
-    "role": "Regra",
-    "file": "Arquivo",
-    "type": "Tipo",
-    "field": "Campo",
-    "storage": "Armazenamento",
-    "size": "Tam. (bytes)",
-    "isBeingUploaded": "Está sendo carregado"
-  },
-  "options": {
-    "role": {
-      "Attachment": "Anexo",
-      "Inline Attachment": "Anexo Inline",
-      "Import File": "Importar Arquivo",
-      "Export File": "Exportar Arquivo",
-      "Mail Merge": "Mala Direta",
-      "Mass Pdf": "PDF em Massa"
+    "fields": {
+        "role": "Regra",
+        "file": "Arquivo",
+        "type": "Tipo",
+        "field": "Campo",
+        "storage": "Armazenamento",
+        "size": "Tam. (bytes)",
+        "isBeingUploaded": "Está sendo carregado"
+    },
+    "options": {
+        "role": {
+            "Attachment": "Anexo",
+            "Inline Attachment": "Anexo Inline",
+            "Import File": "Importar Arquivo",
+            "Export File": "Exportar Arquivo",
+            "Mail Merge": "Mala Direta",
+            "Mass Pdf": "PDF em Massa"
+        }
+    },
+    "insertFromSourceLabels": {
+        "Document": "Inserir Documento"
+    },
+    "presetFilters": {
+        "orphan": "Órfão"
     }
-  },
-  "presetFilters": {
-    "orphan": "Órfão"
-  }
 }

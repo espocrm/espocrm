@@ -1,75 +1,75 @@
 {
-  "fields": {
-    "dateFormat": "Format daty",
-    "timeFormat": "Format Czasu",
-    "timeZone": "Strefa Czasowa",
-    "weekStart": "Pierwszy dzień tygodnia",
-    "thousandSeparator": "Separator Dziesiętny",
-    "decimalMark": "Znak rozdzielenia",
-    "defaultCurrency": "Domyślna waluta",
-    "currencyList": "Domyślana Lista",
-    "language": "Język",
-    "exportDelimiter": "Znak rodzielenia eksportu",
-    "signature": "Sygnatura",
-    "dashboardTabList": "Lista zakładek",
-    "tabList": "Lista zakładek",
-    "defaultReminders": "Domyślne powiadomienia",
-    "theme": "Motyw",
-    "useCustomTabList": "Własna lista zakładek",
-    "receiveAssignmentEmailNotifications": "Prześlij wiadomość po przypisaniu",
-    "receiveMentionEmailNotifications": "Powiadomienia e-mail o wzmiankach w postach",
-    "receiveStreamEmailNotifications": "Powiadomienia e-mail o wpisach i aktualizacjach statusu",
-    "dashboardLayout": "Styl Głównego Panelu",
-    "emailReplyForceHtml": "Odpowiadanie na e-maile w HTML",
-    "autoFollowEntityTypeList": "Automatycznie obserwuj",
-    "emailReplyToAllByDefault": "Domyślnie odpowiadaj wszystkim",
-    "doNotFillAssignedUserIfNotRequired": "Nie wypełniaj wstępnie przypisanego użytkownika podczas tworzenia rekordu",
-    "followEntityOnStreamPost": "Automatycznie obserwuj rekord po opublikowaniu w strumieniu",
-    "followCreatedEntities": "Automatycznie obserwuj utworzone rekordy",
-    "followCreatedEntityTypeList": "Automatyczne obserwuj utworzone rekordy określonych typów jednostek",
-    "emailUseExternalClient": "Użyj zewnętrznego klienta pocztowego",
-    "assignmentNotificationsIgnoreEntityTypeList": "Powiadomienia w aplikacji",
-    "assignmentEmailNotificationsIgnoreEntityTypeList": "Powiadomienia e-mailem",
-    "dashboardLocked": "Zablokuj pulpit",
-    "textSearchStoringDisabled": "Wyłącz zapamiętywanie filtru tekstowego",
-    "calendarSlotDuration": "Długość przedziału czasu w kalendarzu",
-    "calendarScrollHour": "Przewiń kalendarz do godziny",
-    "defaultRemindersTask": "Domyślne przypomnienia dla zadań",
-    "addCustomTabs": "Dodaj własne zakładki",
-    "reactionNotifications": "Powiadomienia w aplikacji o reakcjach",
-    "pageContentWidth": "Szerokość treści",
-    "reactionNotificationsNotFollowed": "Powiadomienia o reakcjach w nieobserwowanych rekordach",
-    "followAsCollaborator": "Automatycznie obserwuj po dodaniu jako współpracownika",
-    "notificationGrouping": "Grupuj powiadomienia",
-    "notificationSound": "Dźwięk powiadomienia"
-  },
-  "options": {
-    "weekStart": {
-      "0": "Niedziela",
-      "1": "Poniedziałek"
+    "fields": {
+        "dateFormat": "Format daty",
+        "timeFormat": "Format Czasu",
+        "timeZone": "Strefa Czasowa",
+        "weekStart": "Pierwszy dzień tygodnia",
+        "thousandSeparator": "Separator Dziesiętny",
+        "decimalMark": "Znak rozdzielenia",
+        "defaultCurrency": "Domyślna waluta",
+        "currencyList": "Domyślana Lista",
+        "language": "Język",
+        "exportDelimiter": "Znak rodzielenia eksportu",
+        "receiveAssignmentEmailNotifications": "Prześlij wiadomość po przypisaniu",
+        "receiveMentionEmailNotifications": "Powiadomienia e-mail o wzmiankach w postach",
+        "receiveStreamEmailNotifications": "Powiadomienia e-mail o wpisach i aktualizacjach statusu",
+        "assignmentNotificationsIgnoreEntityTypeList": "Powiadomienia w aplikacji",
+        "assignmentEmailNotificationsIgnoreEntityTypeList": "Powiadomienia e-mailem",
+        "reactionNotifications": "Powiadomienia w aplikacji o reakcjach",
+        "reactionNotificationsNotFollowed": "Powiadomienia o reakcjach w nieobserwowanych rekordach",
+        "notificationGrouping": "Grupuj powiadomienia",
+        "notificationSound": "Dźwięk powiadomienia",
+        "autoFollowEntityTypeList": "Automatycznie obserwuj",
+        "signature": "Sygnatura",
+        "dashboardTabList": "Lista zakładek",
+        "tabList": "Lista zakładek",
+        "defaultReminders": "Domyślne powiadomienia",
+        "defaultRemindersTask": "Domyślne przypomnienia dla zadań",
+        "theme": "Motyw",
+        "pageContentWidth": "Szerokość treści",
+        "useCustomTabList": "Własna lista zakładek",
+        "addCustomTabs": "Dodaj własne zakładki",
+        "emailReplyToAllByDefault": "Domyślnie odpowiadaj wszystkim",
+        "dashboardLayout": "Styl Głównego Panelu",
+        "dashboardLocked": "Zablokuj pulpit",
+        "emailReplyForceHtml": "Odpowiadanie na e-maile w HTML",
+        "doNotFillAssignedUserIfNotRequired": "Nie wypełniaj wstępnie przypisanego użytkownika podczas tworzenia rekordu",
+        "followEntityOnStreamPost": "Automatycznie obserwuj rekord po opublikowaniu w strumieniu",
+        "followCreatedEntities": "Automatycznie obserwuj utworzone rekordy",
+        "followCreatedEntityTypeList": "Automatyczne obserwuj utworzone rekordy określonych typów jednostek",
+        "followAsCollaborator": "Automatycznie obserwuj po dodaniu jako współpracownika",
+        "emailUseExternalClient": "Użyj zewnętrznego klienta pocztowego",
+        "textSearchStoringDisabled": "Wyłącz zapamiętywanie filtru tekstowego",
+        "calendarSlotDuration": "Długość przedziału czasu w kalendarzu",
+        "calendarScrollHour": "Przewiń kalendarz do godziny"
     },
-    "pageContentWidth": {
-      "": "Normalna",
-      "Wide": "Szeroka"
+    "options": {
+        "weekStart": {
+            "0": "Niedziela",
+            "1": "Poniedziałek"
+        },
+        "pageContentWidth": {
+            "": "Normalna",
+            "Wide": "Szeroka"
+        }
+    },
+    "labels": {
+        "Notifications": "powiadomienia",
+        "User Interface": "Interfejs Użytkownika",
+        "Misc": "Różne",
+        "Locale": "Lokalizacja",
+        "Reset Dashboard to Default": "Zresetuj pulpit do ustawień domyślnych"
+    },
+    "tooltips": {
+        "addCustomTabs": "Jeśli zaznaczone, własne zakładki zostaną dodane do domyślnych. W przeciwnym razie własne zakładki zastąpią domyślne.",
+        "autoFollowEntityTypeList": "Automatycznie śledź WSZYSTKIE nowe rekordy (utworzone przez dowolnego użytkownika) wybranych typów jednostek, aby móc przeglądać informacje w strumieniu i otrzymywać powiadomienia o wszystkich rekordach w systemie.",
+        "doNotFillAssignedUserIfNotRequired": "Podczas tworzenia nowego rekordu pole „Przypisany użytkownik” nie będzie wstępnie wypełniane bieżącym użytkownikiem. Jeśli to pole jest wymagane, ten parametr nie ma zastosowania.",
+        "followCreatedEntities": "Utworzone rekordy będą automatycznie obserwowane, niezależnie od tego, komu zostały przypisane.",
+        "followCreatedEntityTypeList": "Rekordy wybranych typów encji będą automatycznie obserwowane, niezależnie od tego, komu zostały przypisane. Użyj tego parametru, aby obserwować tylko określone typy encji."
+    },
+    "tabFields": {
+        "label": "Etykieta",
+        "iconClass": "Ikona",
+        "color": "Kolor"
     }
-  },
-  "labels": {
-    "Notifications": "powiadomienia",
-    "User Interface": "Interfejs Użytkownika",
-    "Misc": "Różne",
-    "Locale": "Lokalizacja",
-    "Reset Dashboard to Default": "Zresetuj pulpit do ustawień domyślnych"
-  },
-  "tooltips": {
-    "autoFollowEntityTypeList": "Automatycznie śledź WSZYSTKIE nowe rekordy (utworzone przez dowolnego użytkownika) wybranych typów jednostek, aby móc przeglądać informacje w strumieniu i otrzymywać powiadomienia o wszystkich rekordach w systemie.",
-    "addCustomTabs": "Jeśli zaznaczone, własne zakładki zostaną dodane do domyślnych. W przeciwnym razie własne zakładki zastąpią domyślne.",
-    "doNotFillAssignedUserIfNotRequired": "Podczas tworzenia nowego rekordu pole „Przypisany użytkownik” nie będzie wstępnie wypełniane bieżącym użytkownikiem. Jeśli to pole jest wymagane, ten parametr nie ma zastosowania.",
-    "followCreatedEntities": "Utworzone rekordy będą automatycznie obserwowane, niezależnie od tego, komu zostały przypisane.",
-    "followCreatedEntityTypeList": "Rekordy wybranych typów encji będą automatycznie obserwowane, niezależnie od tego, komu zostały przypisane. Użyj tego parametru, aby obserwować tylko określone typy encji."
-  },
-  "tabFields": {
-    "label": "Etykieta",
-    "iconClass": "Ikona",
-    "color": "Kolor"
-  }
 }

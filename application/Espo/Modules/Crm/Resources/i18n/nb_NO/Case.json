@@ -1,60 +1,60 @@
 {
-  "fields": {
-    "name": "Navn",
-    "number": "Nummer",
-    "account": "Konto",
-    "contact": "Kontakt",
-    "contacts": "Kontakter",
-    "priority": "Prioritet",
-    "description": "Beskrivelse",
-    "lead": "Ledetråd",
-    "attachments": "Vedlegg",
-    "inboundEmail": "Epostkonto for gruppe",
-    "originalEmail": "Opprinnelig e-post",
-    "isInternal": "Skjult fra portalen"
-  },
-  "links": {
-    "account": "Konto",
-    "contact": "Kontakt (primær)",
-    "Contacts": "Kontakter",
-    "meetings": "Møter",
-    "calls": "Samtaler",
-    "tasks": "Gjøremål",
-    "emails": "Eposter",
-    "articles": "Kunnskapsbaseartikler",
-    "lead": "Ledetråd",
-    "attachments": "Vedlegg",
-    "inboundEmail": "Epostkonto for gruppe"
-  },
-  "options": {
-    "status": {
-      "New": "Ny",
-      "Assigned": "Tildelt",
-      "Pending": "Venter",
-      "Closed": "Lukket",
-      "Rejected": "Avslått",
-      "Duplicate": "Dupliser"
+    "fields": {
+        "name": "Navn",
+        "number": "Nummer",
+        "account": "Konto",
+        "contact": "Kontakt",
+        "contacts": "Kontakter",
+        "priority": "Prioritet",
+        "description": "Beskrivelse",
+        "inboundEmail": "Epostkonto for gruppe",
+        "lead": "Ledetråd",
+        "attachments": "Vedlegg",
+        "originalEmail": "Opprinnelig e-post",
+        "isInternal": "Skjult fra portalen"
     },
-    "priority": {
-      "Low": "Lav",
-      "Normal": "Vanlig",
-      "High": "Høy",
-      "Urgent": "Haster"
+    "links": {
+        "inboundEmail": "Epostkonto for gruppe",
+        "account": "Konto",
+        "contact": "Kontakt (primær)",
+        "Contacts": "Kontakter",
+        "meetings": "Møter",
+        "calls": "Samtaler",
+        "tasks": "Gjøremål",
+        "emails": "Eposter",
+        "articles": "Kunnskapsbaseartikler",
+        "lead": "Ledetråd",
+        "attachments": "Vedlegg"
     },
-    "type": {
-      "Question": "Spørsmål",
-      "Incident": "Hendelse"
+    "options": {
+        "status": {
+            "New": "Ny",
+            "Assigned": "Tildelt",
+            "Pending": "Venter",
+            "Closed": "Lukket",
+            "Rejected": "Avslått",
+            "Duplicate": "Dupliser"
+        },
+        "priority": {
+            "Low": "Lav",
+            "Normal": "Vanlig",
+            "High": "Høy",
+            "Urgent": "Haster"
+        },
+        "type": {
+            "Question": "Spørsmål",
+            "Incident": "Hendelse"
+        }
+    },
+    "labels": {
+        "Create Case": "Opprett sak",
+        "Close": "Lukk",
+        "Reject": "Avslå",
+        "Closed": "Lukket",
+        "Rejected": "Avslått"
+    },
+    "presetFilters": {
+        "open": "Åpen",
+        "closed": "Lukket"
     }
-  },
-  "labels": {
-    "Create Case": "Opprett sak",
-    "Close": "Lukk",
-    "Reject": "Avslå",
-    "Closed": "Lukket",
-    "Rejected": "Avslått"
-  },
-  "presetFilters": {
-    "open": "Åpen",
-    "closed": "Lukket"
-  }
 }

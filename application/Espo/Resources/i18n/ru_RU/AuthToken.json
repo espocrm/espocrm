@@ -1,23 +1,23 @@
 {
-  "fields": {
-    "user": "Пользователь",
-    "ipAddress": "IP адрес",
-    "lastAccess": "Дата последнего подключения",
-    "createdAt": "Дата входа",
-    "isActive": "Активен",
-    "portal": "Портал"
-  },
-  "links": {
-    "actionHistoryRecords": "История действий"
-  },
-  "presetFilters": {
-    "active": "Активный",
-    "inactive": "Неактивный"
-  },
-  "labels": {
-    "Set Inactive": "Селать неактивным"
-  },
-  "massActions": {
-    "setInactive": "Селать неактивным"
-  }
+    "fields": {
+        "user": "Пользователь",
+        "ipAddress": "IP адрес",
+        "lastAccess": "Дата последнего подключения",
+        "createdAt": "Дата входа",
+        "isActive": "Активен",
+        "portal": "Портал"
+    },
+    "links": {
+        "actionHistoryRecords": "История действий"
+    },
+    "presetFilters": {
+        "active": "Активный",
+        "inactive": "Неактивный"
+    },
+    "labels": {
+        "Set Inactive": "Селать неактивным"
+    },
+    "massActions": {
+        "setInactive": "Селать неактивным"
+    }
 }

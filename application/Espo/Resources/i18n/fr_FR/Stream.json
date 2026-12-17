@@ -1,14 +1,14 @@
 {
-  "messages": {
-    "infoMention": "Tapez ** @ username ** pour mentionner l'utilisateur dans le message.",
-    "infoSyntax": "Syntaxe de marquage disponible",
-    "couldNotAddFollowerUserHasNoAccessToStream": "Impossible d'ajouter l'utilisateur '{userName}' aux abonnés. L'utilisateur n'a pas d'accès 'stream' (flux) à l'enregistrement."
-  },
-  "syntaxItems": {
-    "multilineCode": "code multiligne",
-    "strongText": "texte fort",
-    "emphasizedText": "texte souligné",
-    "deletedText": "texte supprimé",
-    "link": "texte du lien"
-  }
+    "messages": {
+        "infoMention": "Tapez ** @ username ** pour mentionner l'utilisateur dans le message.",
+        "infoSyntax": "Syntaxe de marquage disponible",
+        "couldNotAddFollowerUserHasNoAccessToStream": "Impossible d'ajouter l'utilisateur '{userName}' aux abonnés. L'utilisateur n'a pas d'accès 'stream' (flux) à l'enregistrement."
+    },
+    "syntaxItems": {
+        "multilineCode": "code multiligne",
+        "strongText": "texte fort",
+        "emphasizedText": "texte souligné",
+        "deletedText": "texte supprimé",
+        "link": "texte du lien"
+    }
 }

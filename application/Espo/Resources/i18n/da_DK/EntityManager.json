@@ -1,70 +1,70 @@
 {
-  "labels": {
-    "Fields": "Felter",
-    "Relationships": "Relationer",
-    "Schedule": "Planlæg",
-    "Formula": "Formel"
-  },
-  "fields": {
-    "name": "Navn",
-    "labelSingular": "Betegnelse Ental",
-    "labelPlural": "Betegnelse Flertal",
-    "stream": "aktiviteter",
-    "label": "Betegnelse",
-    "linkType": "Relationsype",
-    "entityForeign": "Fremmedentitet",
-    "linkForeign": "Fremmedlink",
-    "labelForeign": "Fremmedbetegnelse",
-    "sortBy": "Standard Sortering (Felt)",
-    "sortDirection": "Standard Sortering (Rækkefølge)",
-    "relationName": "Midterste Tabelnavn",
-    "linkMultipleField": "Link flere Felter",
-    "linkMultipleFieldForeign": "Fremmedlink flere Felter",
-    "disabled": "Inaktiv",
-    "textFilterFields": "Tekstfilter Felter",
-    "audited": "Revideret",
-    "auditedForeign": "Revideret af udenforstående",
-    "statusField": "Statusfelt",
-    "beforeSaveCustomScript": "Før Lagring af Brugerdefineret Script",
-    "color": "Farve",
-    "kanbanViewMode": "Kanban view",
-    "kanbanStatusIgnoreList": "Ignorerede grupper i Kanban visning",
-    "iconClass": "Ikon",
-    "fullTextSearch": "Fuld tekst søgning"
-  },
-  "options": {
-    "type": {
-      "": "Ingen",
-      "Base": "Basis",
-      "CategoryTree": "Kategoritræ",
-      "Event": "Begivenhed",
-      "Company": "Firma"
+    "labels": {
+        "Fields": "Felter",
+        "Relationships": "Relationer",
+        "Schedule": "Planlæg",
+        "Formula": "Formel"
     },
-    "linkType": {
-      "manyToMany": "n:n",
-      "oneToMany": "1:n",
-      "manyToOne": "n:1",
-      "parentToChildren": "Forældre til Børn",
-      "childrenToParent": "Børn til Forældre"
+    "fields": {
+        "name": "Navn",
+        "labelSingular": "Betegnelse Ental",
+        "labelPlural": "Betegnelse Flertal",
+        "stream": "aktiviteter",
+        "label": "Betegnelse",
+        "linkType": "Relationsype",
+        "entityForeign": "Fremmedentitet",
+        "linkForeign": "Fremmedlink",
+        "labelForeign": "Fremmedbetegnelse",
+        "sortBy": "Standard Sortering (Felt)",
+        "sortDirection": "Standard Sortering (Rækkefølge)",
+        "relationName": "Midterste Tabelnavn",
+        "linkMultipleField": "Link flere Felter",
+        "linkMultipleFieldForeign": "Fremmedlink flere Felter",
+        "disabled": "Inaktiv",
+        "textFilterFields": "Tekstfilter Felter",
+        "audited": "Revideret",
+        "auditedForeign": "Revideret af udenforstående",
+        "statusField": "Statusfelt",
+        "beforeSaveCustomScript": "Før Lagring af Brugerdefineret Script",
+        "color": "Farve",
+        "kanbanViewMode": "Kanban view",
+        "kanbanStatusIgnoreList": "Ignorerede grupper i Kanban visning",
+        "iconClass": "Ikon",
+        "fullTextSearch": "Fuld tekst søgning"
     },
-    "sortDirection": {
-      "asc": "Stigende",
-      "desc": "Faldende"
+    "options": {
+        "type": {
+            "": "Ingen",
+            "Base": "Basis",
+            "CategoryTree": "Kategoritræ",
+            "Event": "Begivenhed",
+            "Company": "Firma"
+        },
+        "linkType": {
+            "manyToMany": "n:n",
+            "oneToMany": "1:n",
+            "manyToOne": "n:1",
+            "parentToChildren": "Forældre til Børn",
+            "childrenToParent": "Børn til Forældre"
+        },
+        "sortDirection": {
+            "asc": "Stigende",
+            "desc": "Faldende"
+        }
+    },
+    "messages": {
+        "entityCreated": "Entitet er oprettet",
+        "linkAlreadyExists": "Navnekonflikt i Link",
+        "linkConflict": "Navnekonflikt i Link eller Felt med samme navn eksisterer allerede."
+    },
+    "tooltips": {
+        "statusField": "Opdateringer af dette felt bliver logget i listen",
+        "textFilterFields": "Felter brugt af tekstsøgning",
+        "stream": "hvorvidt entiteten har en Liste",
+        "disabled": "Marker hvis du ikke behøver denne entitet i dit system.",
+        "linkAudited": "Oprettelse af relaterede poster og sammenkædning med eksisterende poster bliver logget i Listen.",
+        "linkMultipleField": "'Forbind-Flere'-feltet er en bekvem måde at redigere relationer. Brug den ikke, hvis du har markeret et stort antal relaterede poster.",
+        "entityType": "Base Plus - har Aktivitets-, historiks- og opgavepaneler.",
+        "fullTextSearch": "Løbende genopretning er nødvendig"
     }
-  },
-  "messages": {
-    "entityCreated": "Entitet er oprettet",
-    "linkAlreadyExists": "Navnekonflikt i Link",
-    "linkConflict": "Navnekonflikt i Link eller Felt med samme navn eksisterer allerede."
-  },
-  "tooltips": {
-    "statusField": "Opdateringer af dette felt bliver logget i listen",
-    "textFilterFields": "Felter brugt af tekstsøgning",
-    "stream": "hvorvidt entiteten har en Liste",
-    "disabled": "Marker hvis du ikke behøver denne entitet i dit system.",
-    "linkAudited": "Oprettelse af relaterede poster og sammenkædning med eksisterende poster bliver logget i Listen.",
-    "linkMultipleField": "'Forbind-Flere'-feltet er en bekvem måde at redigere relationer. Brug den ikke, hvis du har markeret et stort antal relaterede poster.",
-    "entityType": "Base Plus - har Aktivitets-, historiks- og opgavepaneler.",
-    "fullTextSearch": "Løbende genopretning er nødvendig"
-  }
 }

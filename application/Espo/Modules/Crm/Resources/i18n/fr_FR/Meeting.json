@@ -1,57 +1,57 @@
 {
-  "fields": {
-    "name": "Nom",
-    "status": "Statut",
-    "dateStart": "Date de début",
-    "dateEnd": "Date de fin",
-    "duration": "Durée",
-    "users": "Utilisateurs",
-    "leads": "Prospects",
-    "reminders": "Notifications",
-    "account": "Compte",
-    "acceptanceStatus": "Statut d'acceptation",
-    "dateStartDate": "Date de début (toute la journée)",
-    "dateEndDate": "Date de fin (toute la journée)",
-    "isAllDay": "Est toute la journée",
-    "sourceEmail": "Source E-mail",
-    "joinUrl": "Rejoindre l'URL"
-  },
-  "options": {
-    "status": {
-      "Planned": "Prévu",
-      "Held": "Effectué",
-      "Not Held": "Non effectué"
+    "fields": {
+        "name": "Nom",
+        "status": "Statut",
+        "dateStart": "Date de début",
+        "dateEnd": "Date de fin",
+        "duration": "Durée",
+        "users": "Utilisateurs",
+        "leads": "Prospects",
+        "reminders": "Notifications",
+        "account": "Compte",
+        "acceptanceStatus": "Statut d'acceptation",
+        "dateStartDate": "Date de début (toute la journée)",
+        "dateEndDate": "Date de fin (toute la journée)",
+        "isAllDay": "Est toute la journée",
+        "sourceEmail": "Source E-mail",
+        "joinUrl": "Rejoindre l'URL"
     },
-    "acceptanceStatus": {
-      "None": "Aucun",
-      "Accepted": "Accepté",
-      "Declined": "Décliné"
+    "options": {
+        "status": {
+            "Planned": "Prévu",
+            "Held": "Effectué",
+            "Not Held": "Non effectué"
+        },
+        "acceptanceStatus": {
+            "None": "Aucun",
+            "Accepted": "Accepté",
+            "Declined": "Décliné"
+        }
+    },
+    "massActions": {
+        "setHeld": "Définir comme effectué",
+        "setNotHeld": "Définir comme non effectué"
+    },
+    "labels": {
+        "Create Meeting": "Créer un Rendez-vous",
+        "Set Held": "Définir comme effectué",
+        "Set Not Held": "Définir comme non effectué",
+        "Send Invitations": "Envoyer des Invitations",
+        "Send Cancellation": "Envoyer l'annulation",
+        "on time": "à l'heure",
+        "before": "en avance",
+        "All-Day": "Toute la journée",
+        "Acceptance": "Acceptation"
+    },
+    "presetFilters": {
+        "planned": "Prévu",
+        "held": "Effectué",
+        "todays": "Aujourd'hui"
+    },
+    "messages": {
+        "sendInvitationsToSelectedAttendees": "Des eMails d'invitation seront envoyés aux sélectionnés.",
+        "sendCancellationsToSelectedAttendees": "Des eMails d'annulation seront envoyés aux sélectionnés.",
+        "selectAcceptanceStatus": "Définissez votre statut d'acceptation.",
+        "nothingHasBeenSent": "Aucun envoi effectué"
     }
-  },
-  "massActions": {
-    "setHeld": "Définir comme effectué",
-    "setNotHeld": "Définir comme non effectué"
-  },
-  "labels": {
-    "Create Meeting": "Créer un Rendez-vous",
-    "Set Held": "Définir comme effectué",
-    "Set Not Held": "Définir comme non effectué",
-    "Send Invitations": "Envoyer des Invitations",
-    "on time": "à l'heure",
-    "before": "en avance",
-    "All-Day": "Toute la journée",
-    "Send Cancellation": "Envoyer l'annulation",
-    "Acceptance": "Acceptation"
-  },
-  "presetFilters": {
-    "planned": "Prévu",
-    "held": "Effectué",
-    "todays": "Aujourd'hui"
-  },
-  "messages": {
-    "nothingHasBeenSent": "Aucun envoi effectué",
-    "selectAcceptanceStatus": "Définissez votre statut d'acceptation.",
-    "sendInvitationsToSelectedAttendees": "Des eMails d'invitation seront envoyés aux sélectionnés.",
-    "sendCancellationsToSelectedAttendees": "Des eMails d'annulation seront envoyés aux sélectionnés."
-  }
 }

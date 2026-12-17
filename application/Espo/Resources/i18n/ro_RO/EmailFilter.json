@@ -1,28 +1,28 @@
 {
-  "fields": {
-    "from": "De la",
-    "to": "Către",
-    "subject": "Subiect",
-    "bodyContains": "Conținutul Conține",
-    "action": "Acțiune",
-    "isGlobal": "Este Global",
-    "emailFolder": "Dosar"
-  },
-  "labels": {
-    "Create EmailFilter": "Creează Filtru Email",
-    "Emails": "Email-uri"
-  },
-  "tooltips": {
-    "from": "Email-urile trimise de la adresa specificată. Dacă nu este necesar, lasă gol. Poți folosi un wildcard *.",
-    "to": "Email-urile trimise de la adresa specificată. Dacă nu este necesar, lasă gol. Poți folosi un wildcard *.",
-    "name": "Dă-i filtrului un nume descriptiv.",
-    "bodyContains": "Conținutul email-ului conține unul dintre cuvintele sau frazele specificate.",
-    "isGlobal": "Aplică acest filtru la toate email-urile primite în sistem."
-  },
-  "options": {
-    "action": {
-      "Skip": "Ignoră",
-      "Move to Folder": "Pune în Dosar"
+    "fields": {
+        "from": "De la",
+        "to": "Către",
+        "subject": "Subiect",
+        "bodyContains": "Conținutul Conține",
+        "action": "Acțiune",
+        "isGlobal": "Este Global",
+        "emailFolder": "Dosar"
+    },
+    "labels": {
+        "Create EmailFilter": "Creează Filtru Email",
+        "Emails": "Email-uri"
+    },
+    "options": {
+        "action": {
+            "Skip": "Ignoră",
+            "Move to Folder": "Pune în Dosar"
+        }
+    },
+    "tooltips": {
+        "name": "Dă-i filtrului un nume descriptiv.",
+        "bodyContains": "Conținutul email-ului conține unul dintre cuvintele sau frazele specificate.",
+        "from": "Email-urile trimise de la adresa specificată. Dacă nu este necesar, lasă gol. Poți folosi un wildcard *.",
+        "to": "Email-urile trimise de la adresa specificată. Dacă nu este necesar, lasă gol. Poți folosi un wildcard *.",
+        "isGlobal": "Aplică acest filtru la toate email-urile primite în sistem."
     }
-  }
 }

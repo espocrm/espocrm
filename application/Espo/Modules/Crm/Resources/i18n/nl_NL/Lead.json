@@ -1,73 +1,73 @@
 {
-  "labels": {
-    "Converted To": "Geconverteerd naar",
-    "Create Lead": "Creëer Lead",
-    "Convert": "Converteren",
-    "convert": "converteren"
-  },
-  "fields": {
-    "name": "Naam",
-    "emailAddress": "E-mail",
-    "title": "Titel",
-    "website": "Website",
-    "phoneNumber": "Telefoon",
-    "accountName": "Relatie naam",
-    "doNotCall": "Niet Bellen",
-    "address": "Adres",
-    "status": "Status",
-    "source": "Bron",
-    "opportunityAmount": "Kans bedrag",
-    "opportunityAmountConverted": "Kans bedrag (geconverteerd)",
-    "description": "Beschrijving",
-    "createdAccount": "Relatie",
-    "createdContact": "Contact",
-    "createdOpportunity": "Kans",
-    "campaign": "Campagne",
-    "targetLists": "Doellijsten",
-    "targetList": "Doellijst",
-    "industry": "Industrie",
-    "acceptanceStatus": "Acceptatiestatus",
-    "opportunityAmountCurrency": "Kans bedrag valuta",
-    "acceptanceStatusMeetings": "Acceptatiestatus (vergaderingen)",
-    "acceptanceStatusCalls": "Acceptatiestatus (oproepen)",
-    "convertedAt": "Geconverteerd op",
-    "originalEmail": "Originele e-mail",
-    "pipeline": "Pijpleiding"
-  },
-  "links": {
-    "targetLists": "Doellijsten",
-    "campaignLogRecords": "Campagne log",
-    "campaign": "Campagne",
-    "createdAccount": "Relatie",
-    "createdContact": "Contact",
-    "createdOpportunity": "Kans",
-    "cases": "Tickets",
-    "documents": "Documenten",
-    "pipeline": "Pijpleiding"
-  },
-  "options": {
-    "status": {
-      "New": "Nieuw",
-      "Assigned": "Toegewezen",
-      "In Process": "In behandeling",
-      "Converted": "Geconverteerd",
-      "Recycled": "Opnieuw verwerkt",
-      "Dead": "Vervallen"
+    "labels": {
+        "Converted To": "Geconverteerd naar",
+        "Create Lead": "Creëer Lead",
+        "Convert": "Converteren",
+        "convert": "converteren"
     },
-    "source": {
-      "Call": "Gesprek",
-      "Email": "E-mail",
-      "Existing Customer": "Bestaande klant",
-      "Partner": "Partner",
-      "Public Relations": "Public Relations",
-      "Web Site": "Website",
-      "Campaign": "Campagne",
-      "Other": "Overig"
+    "fields": {
+        "name": "Naam",
+        "emailAddress": "E-mail",
+        "title": "Titel",
+        "website": "Website",
+        "phoneNumber": "Telefoon",
+        "accountName": "Relatie naam",
+        "doNotCall": "Niet Bellen",
+        "address": "Adres",
+        "status": "Status",
+        "source": "Bron",
+        "opportunityAmount": "Kans bedrag",
+        "opportunityAmountConverted": "Kans bedrag (geconverteerd)",
+        "description": "Beschrijving",
+        "createdAccount": "Relatie",
+        "createdContact": "Contact",
+        "createdOpportunity": "Kans",
+        "convertedAt": "Geconverteerd op",
+        "campaign": "Campagne",
+        "targetLists": "Doellijsten",
+        "targetList": "Doellijst",
+        "industry": "Industrie",
+        "acceptanceStatus": "Acceptatiestatus",
+        "opportunityAmountCurrency": "Kans bedrag valuta",
+        "acceptanceStatusMeetings": "Acceptatiestatus (vergaderingen)",
+        "acceptanceStatusCalls": "Acceptatiestatus (oproepen)",
+        "originalEmail": "Originele e-mail",
+        "pipeline": "Pijpleiding"
+    },
+    "links": {
+        "targetLists": "Doellijsten",
+        "campaignLogRecords": "Campagne log",
+        "campaign": "Campagne",
+        "createdAccount": "Relatie",
+        "createdContact": "Contact",
+        "createdOpportunity": "Kans",
+        "cases": "Tickets",
+        "documents": "Documenten",
+        "pipeline": "Pijpleiding"
+    },
+    "options": {
+        "status": {
+            "New": "Nieuw",
+            "Assigned": "Toegewezen",
+            "In Process": "In behandeling",
+            "Converted": "Geconverteerd",
+            "Recycled": "Opnieuw verwerkt",
+            "Dead": "Vervallen"
+        },
+        "source": {
+            "Call": "Gesprek",
+            "Email": "E-mail",
+            "Existing Customer": "Bestaande klant",
+            "Partner": "Partner",
+            "Public Relations": "Public Relations",
+            "Web Site": "Website",
+            "Campaign": "Campagne",
+            "Other": "Overig"
+        }
+    },
+    "presetFilters": {
+        "active": "Actief",
+        "actual": "Open",
+        "converted": "Geconverteerd"
     }
-  },
-  "presetFilters": {
-    "active": "Actief",
-    "converted": "Geconverteerd",
-    "actual": "Open"
-  }
 }

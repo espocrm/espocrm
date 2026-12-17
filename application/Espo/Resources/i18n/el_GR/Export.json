@@ -1,8 +1,8 @@
 {
-  "fields": {
-    "fieldList": "Λίστα Πεδίων",
-    "exportAllFields": "Εξαγωγή όλων των πεδίων",
-    "format": "Διάταξη",
-    "xlsxTitle": "Τίτλος"
-  }
+    "fields": {
+        "exportAllFields": "Εξαγωγή όλων των πεδίων",
+        "fieldList": "Λίστα Πεδίων",
+        "format": "Διάταξη",
+        "xlsxTitle": "Τίτλος"
+    }
 }

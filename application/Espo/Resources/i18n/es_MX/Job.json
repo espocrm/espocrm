@@ -1,22 +1,19 @@
 {
-  "fields": {
-    "status": "Estado",
-    "executeTime": "Ejecutar a",
-    "attempts": "Intentos Izquierda",
-    "failedAttempts": "Intentos Fallidos",
-    "serviceName": "Servicio",
-    "methodName": "Método",
-    "scheduledJob": "Tarea Agendada",
-    "data": "Datos",
-    "method": "Método (obsoleto)",
-    "scheduledJobJob": "Nombre del Trabajo Agendado"
-  },
-  "options": {
-    "status": {
-      "Pending": "Pendiente",
-      "Success": "Correcto",
-      "Running": "en ejecución...",
-      "Failed": "Falló"
+    "fields": {
+        "status": "Estado",
+        "executeTime": "Ejecutar a",
+        "attempts": "Intentos Izquierda",
+        "failedAttempts": "Intentos Fallidos",
+        "scheduledJob": "Tarea Agendada",
+        "scheduledJobJob": "Nombre del Trabajo Agendado",
+        "data": "Datos"
+    },
+    "options": {
+        "status": {
+            "Pending": "Pendiente",
+            "Success": "Correcto",
+            "Running": "en ejecución...",
+            "Failed": "Falló"
+        }
     }
-  }
 }

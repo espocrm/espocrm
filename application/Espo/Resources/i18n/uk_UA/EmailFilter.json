@@ -1,36 +1,36 @@
 {
-  "fields": {
-    "from": "Від",
-    "to": "До",
-    "subject": "Тема",
-    "bodyContains": "Тіло містить",
-    "action": "Дія",
-    "isGlobal": "Глобальний",
-    "emailFolder": "Папка",
-    "groupEmailFolder": "Групова папка ел. пошти",
-    "markAsRead": "Позначити прочитаним",
-    "bodyContainsAll": "Тіло містить у собі все"
-  },
-  "labels": {
-    "Create EmailFilter": "Створити фільтр пошти",
-    "Emails": "Електронні адреси"
-  },
-  "options": {
-    "action": {
-      "Skip": "Ігнорувати",
-      "Move to Folder": "Помістити в папку",
-      "None": "Немає",
-      "Move to Group Folder": "Помістити в групову папку"
+    "fields": {
+        "from": "Від",
+        "to": "До",
+        "subject": "Тема",
+        "bodyContains": "Тіло містить",
+        "bodyContainsAll": "Тіло містить у собі все",
+        "action": "Дія",
+        "isGlobal": "Глобальний",
+        "emailFolder": "Папка",
+        "groupEmailFolder": "Групова папка ел. пошти",
+        "markAsRead": "Позначити прочитаним"
+    },
+    "links": {
+        "emailFolder": "Папка",
+        "groupEmailFolder": "Групова папка ел. пошти"
+    },
+    "labels": {
+        "Create EmailFilter": "Створити фільтр пошти",
+        "Emails": "Електронні адреси"
+    },
+    "options": {
+        "action": {
+            "None": "Немає",
+            "Skip": "Ігнорувати",
+            "Move to Folder": "Помістити в папку",
+            "Move to Group Folder": "Помістити в групову папку"
+        }
+    },
+    "tooltips": {
+        "name": "Надайте фільтру описову назву.",
+        "bodyContains": "Тіло листа містить будь-яке з вказаних слів або фраз.",
+        "bodyContainsAll": "Тіло листа містить усі зазначені слова або фрази.",
+        "isGlobal": "Цей фільтр застосовується для всіх електронних листів, що надходять в систему."
     }
-  },
-  "tooltips": {
-    "name": "Надайте фільтру описову назву.",
-    "bodyContains": "Тіло листа містить будь-яке з вказаних слів або фраз.",
-    "isGlobal": "Цей фільтр застосовується для всіх електронних листів, що надходять в систему.",
-    "bodyContainsAll": "Тіло листа містить усі зазначені слова або фрази."
-  },
-  "links": {
-    "emailFolder": "Папка",
-    "groupEmailFolder": "Групова папка ел. пошти"
-  }
 }

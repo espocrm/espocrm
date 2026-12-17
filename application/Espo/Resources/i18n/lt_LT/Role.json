@@ -1,74 +1,74 @@
 {
-  "fields": {
-    "name": "Vardas",
-    "roles": "Rolės",
-    "assignmentPermission": "Priskyrimo leidimas",
-    "userPermission": "Vartotojo leidimas",
-    "portalPermission": "Portalo leidimas",
-    "groupEmailAccountPermission": "Grupės el. pašto paskyros leidimas",
-    "exportPermission": "Eksportuoti leidimą",
-    "dataPrivacyPermission": "Duomenų privatumo leidimas",
-    "massUpdatePermission": "Masinio atnaujinimo teisė",
-    "followerManagementPermission": "Sekėjų valdymo leidimas",
-    "data": "Duomenys",
-    "fieldData": "Lauko duomenys",
-    "messagePermission": "Pranešimo leidimas",
-    "auditPermission": "Audito leidimas",
-    "mentionPermission": "Paminėti leidimą",
-    "userCalendarPermission": "Naudotojo kalendoriaus leidimas",
-    "lockPermission": "Užrakinti leidimą"
-  },
-  "links": {
-    "users": "Vartotojai",
-    "teams": "Komandos"
-  },
-  "labels": {
-    "Access": "Prieiga",
-    "Create Role": "Sukurti rolę",
-    "Scope Level": "Taikymo lygis",
-    "Field Level": "Laukelių lygis",
-    "Baseline": "Bazinis"
-  },
-  "options": {
-    "accessList": {
-      "not-set": "Nenustatyta",
-      "enabled": "įjungta",
-      "disabled": "išjumgta"
+    "fields": {
+        "name": "Vardas",
+        "roles": "Rolės",
+        "assignmentPermission": "Priskyrimo leidimas",
+        "userPermission": "Vartotojo leidimas",
+        "messagePermission": "Pranešimo leidimas",
+        "portalPermission": "Portalo leidimas",
+        "groupEmailAccountPermission": "Grupės el. pašto paskyros leidimas",
+        "exportPermission": "Eksportuoti leidimą",
+        "massUpdatePermission": "Masinio atnaujinimo teisė",
+        "followerManagementPermission": "Sekėjų valdymo leidimas",
+        "dataPrivacyPermission": "Duomenų privatumo leidimas",
+        "auditPermission": "Audito leidimas",
+        "mentionPermission": "Paminėti leidimą",
+        "userCalendarPermission": "Naudotojo kalendoriaus leidimas",
+        "lockPermission": "Užrakinti leidimą",
+        "data": "Duomenys",
+        "fieldData": "Lauko duomenys"
     },
-    "levelList": {
-      "all": "visi",
-      "team": "komanda",
-      "account": "paskyra",
-      "contact": "kontaktai",
-      "own": "mano",
-      "no": "ne",
-      "yes": "taip",
-      "not-set": "Nenustatyta"
+    "links": {
+        "users": "Vartotojai",
+        "teams": "Komandos"
+    },
+    "tooltips": {
+        "lockPermission": "Leidžia užrakinti ir atrakinti įrašus.",
+        "messagePermission": "Leidžia siųsti pranešimus kitiems naudotojams.\n\n* all - gali siųsti visiems\n* komanda - gali siųsti tik komandos draugams\n* ne - negalima siųsti",
+        "assignmentPermission": "Leidžia priskirti įrašus kitiems naudotojams.\n\n* visi - be apribojimų\n* komanda - galima priskirti tik komandos nariams\n* ne - galima priskirti tik sau",
+        "userPermission": "Leidžia peržiūrėti kitų naudotojų srautą. Leidžia naudotojams peržiūrėti kitų naudotojų prieigos lygius prie konkrečių įrašų.",
+        "userCalendarPermission": "Leidžia peržiūrėti kitų naudotojų kalendorius.",
+        "portalPermission": "Prieiga prie portalo informacijos, galimybė rašyti pranešimus portalo naudotojams.",
+        "groupEmailAccountPermission": "Prieiga prie grupės el. pašto paskyrų, galimybė siųsti el. laiškus iš grupės SMTP.",
+        "exportPermission": "Leidžia eksportuoti įrašus.",
+        "massUpdatePermission": "Galimybė masiškai atnaujinti įrašus.",
+        "followerManagementPermission": "Leidžia valdyti konkrečių įrašų sekėjus.",
+        "dataPrivacyPermission": "Leidžia peržiūrėti ir ištrinti asmens duomenis.",
+        "auditPermission": "Leidžia peržiūrėti audito žurnalą.",
+        "mentionPermission": "Leidžia paminėti kitus naudotojus sraute.\n\n* visi - galima paminėti visus\n* komanda - galima paminėti tik komandos narius\n* ne - negalima paminėti"
+    },
+    "labels": {
+        "Access": "Prieiga",
+        "Create Role": "Sukurti rolę",
+        "Scope Level": "Taikymo lygis",
+        "Field Level": "Laukelių lygis",
+        "Baseline": "Bazinis"
+    },
+    "options": {
+        "accessList": {
+            "not-set": "Nenustatyta",
+            "enabled": "įjungta",
+            "disabled": "išjumgta"
+        },
+        "levelList": {
+            "all": "visi",
+            "team": "komanda",
+            "account": "paskyra",
+            "contact": "kontaktai",
+            "own": "mano",
+            "no": "ne",
+            "yes": "taip",
+            "not-set": "Nenustatyta"
+        }
+    },
+    "actions": {
+        "read": "Skaityti",
+        "edit": "Taisyti",
+        "delete": "Ištrinti",
+        "stream": "Srautas",
+        "create": "Sukurti"
+    },
+    "messages": {
+        "changesAfterClearCache": "Visi prieigos kontrolės pakeitimai bus taikomi, kai išvaloma talpyklos atmintinė."
     }
-  },
-  "actions": {
-    "read": "Skaityti",
-    "edit": "Taisyti",
-    "delete": "Ištrinti",
-    "stream": "Srautas",
-    "create": "Sukurti"
-  },
-  "messages": {
-    "changesAfterClearCache": "Visi prieigos kontrolės pakeitimai bus taikomi, kai išvaloma talpyklos atmintinė."
-  },
-  "tooltips": {
-    "dataPrivacyPermission": "Leidžia peržiūrėti ir ištrinti asmens duomenis.",
-    "followerManagementPermission": "Leidžia valdyti konkrečių įrašų sekėjus.",
-    "messagePermission": "Leidžia siųsti pranešimus kitiems naudotojams.\n\n* all - gali siųsti visiems\n* komanda - gali siųsti tik komandos draugams\n* ne - negalima siųsti",
-    "assignmentPermission": "Leidžia priskirti įrašus kitiems naudotojams.\n\n* visi - be apribojimų\n* komanda - galima priskirti tik komandos nariams\n* ne - galima priskirti tik sau",
-    "portalPermission": "Prieiga prie portalo informacijos, galimybė rašyti pranešimus portalo naudotojams.",
-    "groupEmailAccountPermission": "Prieiga prie grupės el. pašto paskyrų, galimybė siųsti el. laiškus iš grupės SMTP.",
-    "exportPermission": "Leidžia eksportuoti įrašus.",
-    "massUpdatePermission": "Galimybė masiškai atnaujinti įrašus.",
-    "auditPermission": "Leidžia peržiūrėti audito žurnalą.",
-    "mentionPermission": "Leidžia paminėti kitus naudotojus sraute.\n\n* visi - galima paminėti visus\n* komanda - galima paminėti tik komandos narius\n* ne - negalima paminėti",
-    "userPermission": "Leidžia peržiūrėti kitų naudotojų srautą. Leidžia naudotojams peržiūrėti kitų naudotojų prieigos lygius prie konkrečių įrašų.",
-    "userCalendarPermission": "Leidžia peržiūrėti kitų naudotojų kalendorius.",
-    "lockPermission": "Leidžia užrakinti ir atrakinti įrašus."
-  }
 }

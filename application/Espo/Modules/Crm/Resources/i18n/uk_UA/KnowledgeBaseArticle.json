@@ -1,47 +1,47 @@
 {
-  "labels": {
-    "Create KnowledgeBaseArticle": "Створити статтю",
-    "Any": "Будь-яка",
-    "Send in Email": "Надіслати в електронному листі",
-    "Move Up": "Перемістити вгору",
-    "Move Down": "Перемістити вниз",
-    "Move to Top": "Перемістити на початок",
-    "Move to Bottom": "Перемістити в кінець"
-  },
-  "fields": {
-    "name": "Назва",
-    "status": "Статус",
-    "type": "Тип",
-    "attachments": "Вкладення",
-    "publishDate": "Дата публікації",
-    "expirationDate": "Термін придатності",
-    "description": "Опис",
-    "body": "Тіло",
-    "categories": "Категорії",
-    "language": "Мова",
-    "portals": "Портали"
-  },
-  "links": {
-    "cases": "Звернення",
-    "opportunities": "Угоди",
-    "categories": "Категорії",
-    "portals": "Портали"
-  },
-  "options": {
-    "status": {
-      "In Review": "На розгляді",
-      "Draft": "Чернетка",
-      "Archived": "В архіві",
-      "Published": "Опубліковано"
+    "labels": {
+        "Create KnowledgeBaseArticle": "Створити статтю",
+        "Any": "Будь-яка",
+        "Send in Email": "Надіслати в електронному листі",
+        "Move Up": "Перемістити вгору",
+        "Move Down": "Перемістити вниз",
+        "Move to Top": "Перемістити на початок",
+        "Move to Bottom": "Перемістити в кінець"
     },
-    "type": {
-      "Article": "Стаття"
+    "fields": {
+        "name": "Назва",
+        "status": "Статус",
+        "type": "Тип",
+        "attachments": "Вкладення",
+        "publishDate": "Дата публікації",
+        "expirationDate": "Термін придатності",
+        "description": "Опис",
+        "body": "Тіло",
+        "categories": "Категорії",
+        "language": "Мова",
+        "portals": "Портали"
+    },
+    "links": {
+        "cases": "Звернення",
+        "opportunities": "Угоди",
+        "categories": "Категорії",
+        "portals": "Портали"
+    },
+    "options": {
+        "status": {
+            "In Review": "На розгляді",
+            "Draft": "Чернетка",
+            "Archived": "В архіві",
+            "Published": "Опубліковано"
+        },
+        "type": {
+            "Article": "Стаття"
+        }
+    },
+    "tooltips": {
+        "portals": "Стаття буде доступна тільки на вказаних порталах."
+    },
+    "presetFilters": {
+        "published": "Опубліковано"
     }
-  },
-  "presetFilters": {
-    "published": "Опубліковано"
-  },
-  "tooltips": {
-    "portals": "Стаття буде доступна тільки на вказаних порталах."
-  }
 }

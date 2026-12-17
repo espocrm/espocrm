@@ -1,64 +1,64 @@
 {
-  "fields": {
-    "name": "Имя",
-    "campaign": "Кампания",
-    "isActive": "Активный",
-    "subscribeToTargetList": "Подписаться на список целей",
-    "subscribeContactToTargetList": "Подписаться на контакт, если существует",
-    "targetList": "Список целей",
-    "fieldList": "Список полей, чтобы передавать",
-    "optInConfirmation": "Двойное подтверждение подписки",
-    "optInConfirmationEmailTemplate": "Шаблон письма для подтверждения подписки",
-    "optInConfirmationLifetime": "Время подтверждения подписки (часы)",
-    "optInConfirmationSuccessMessage": "Текст для показа после подтверждения подписки",
-    "leadSource": "Источник кандидата",
-    "apiKey": "Ключ API",
-    "targetTeam": "Группа",
-    "exampleRequestMethod": "Метод",
-    "exampleRequestPayload": "Полезная нагрузка",
-    "createLeadBeforeOptInConfirmation": "Создать лидов до подтверждения",
-    "duplicateCheck": "Проверка на дубликаты",
-    "skipOptInConfirmationIfSubscribed": "Пропустить подтверждение, если кандидат уже в списке целей",
-    "smtpAccount": "SMTP-аккаунт",
-    "inboundEmail": "Учетная запись эл. почты группы",
-    "exampleRequestHeaders": "Заголовки",
-    "phoneNumberCountry": "Код страны телефона",
-    "fieldParams": "Параметры поля",
-    "formId": "Идентификатор формы",
-    "formEnabled": "Веб-форма",
-    "formUrl": "URL-адрес формы",
-    "formSuccessText": "Текст для отображения после отправки формы",
-    "formText": "Текст для отображения на форме",
-    "formSuccessRedirectUrl": "URL-адрес для перенаправления после отправки формы",
-    "formLanguage": "Язык, используемый в бланке",
-    "formFrameAncestors": "Разрешенные хосты для встраивания форм",
-    "formCaptcha": "Используйте капчу",
-    "formTitle": "Название формы",
-    "formTheme": "Форма Тема"
-  },
-  "links": {
-    "targetList": "Список целей",
-    "campaign": "Кампания",
-    "optInConfirmationEmailTemplate": "Шаблон письма для подтверждения подписки",
-    "targetTeam": "Группа",
-    "logRecords": "Журнал",
-    "inboundEmail": "Учетная запись эл. почты группы"
-  },
-  "labels": {
-    "Create LeadCapture": "Создать точку входа",
-    "Generate New API Key": "Сгенерировать новый ключ API",
-    "Request": "Запрос",
-    "Confirm Opt-In": "Подтвердить подписку",
-    "Generate New Form ID": "Создать новый идентификатор формы",
-    "Web Form": "Веб-форма"
-  },
-  "messages": {
-    "generateApiKey": "Создать новый ключ API",
-    "optInConfirmationExpired": "Срок действия ссылки в подтверждение подписки истек.",
-    "optInIsConfirmed": "Подписку подтверждено."
-  },
-  "tooltips": {
-    "optInConfirmationSuccessMessage": "Markdown поддерживается.",
-    "formCaptcha": "Чтобы иметь возможность использовать Captcha, вам необходимо настроить ее в разделе **Администрирование** > **Интеграции**."
-  }
+    "fields": {
+        "name": "Имя",
+        "campaign": "Кампания",
+        "isActive": "Активный",
+        "subscribeToTargetList": "Подписаться на список целей",
+        "subscribeContactToTargetList": "Подписаться на контакт, если существует",
+        "targetList": "Список целей",
+        "fieldList": "Список полей, чтобы передавать",
+        "optInConfirmation": "Двойное подтверждение подписки",
+        "optInConfirmationEmailTemplate": "Шаблон письма для подтверждения подписки",
+        "optInConfirmationLifetime": "Время подтверждения подписки (часы)",
+        "optInConfirmationSuccessMessage": "Текст для показа после подтверждения подписки",
+        "leadSource": "Источник кандидата",
+        "apiKey": "Ключ API",
+        "targetTeam": "Группа",
+        "exampleRequestMethod": "Метод",
+        "exampleRequestPayload": "Полезная нагрузка",
+        "exampleRequestHeaders": "Заголовки",
+        "createLeadBeforeOptInConfirmation": "Создать лидов до подтверждения",
+        "skipOptInConfirmationIfSubscribed": "Пропустить подтверждение, если кандидат уже в списке целей",
+        "smtpAccount": "SMTP-аккаунт",
+        "inboundEmail": "Учетная запись эл. почты группы",
+        "duplicateCheck": "Проверка на дубликаты",
+        "phoneNumberCountry": "Код страны телефона",
+        "fieldParams": "Параметры поля",
+        "formId": "Идентификатор формы",
+        "formEnabled": "Веб-форма",
+        "formUrl": "URL-адрес формы",
+        "formTitle": "Название формы",
+        "formTheme": "Форма Тема",
+        "formSuccessText": "Текст для отображения после отправки формы",
+        "formText": "Текст для отображения на форме",
+        "formSuccessRedirectUrl": "URL-адрес для перенаправления после отправки формы",
+        "formLanguage": "Язык, используемый в бланке",
+        "formFrameAncestors": "Разрешенные хосты для встраивания форм",
+        "formCaptcha": "Используйте капчу"
+    },
+    "links": {
+        "targetList": "Список целей",
+        "campaign": "Кампания",
+        "optInConfirmationEmailTemplate": "Шаблон письма для подтверждения подписки",
+        "targetTeam": "Группа",
+        "inboundEmail": "Учетная запись эл. почты группы",
+        "logRecords": "Журнал"
+    },
+    "labels": {
+        "Create LeadCapture": "Создать точку входа",
+        "Generate New API Key": "Сгенерировать новый ключ API",
+        "Request": "Запрос",
+        "Confirm Opt-In": "Подтвердить подписку",
+        "Generate New Form ID": "Создать новый идентификатор формы",
+        "Web Form": "Веб-форма"
+    },
+    "messages": {
+        "generateApiKey": "Создать новый ключ API",
+        "optInConfirmationExpired": "Срок действия ссылки в подтверждение подписки истек.",
+        "optInIsConfirmed": "Подписку подтверждено."
+    },
+    "tooltips": {
+        "formCaptcha": "Чтобы иметь возможность использовать Captcha, вам необходимо настроить ее в разделе **Администрирование** > **Интеграции**.",
+        "optInConfirmationSuccessMessage": "Markdown поддерживается."
+    }
 }

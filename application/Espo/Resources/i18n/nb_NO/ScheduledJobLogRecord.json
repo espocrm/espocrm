@@ -1,6 +1,6 @@
 {
-  "fields": {
-    "executionTime": "Utførelsestid",
-    "target": "Mål"
-  }
+    "fields": {
+        "executionTime": "Utførelsestid",
+        "target": "Mål"
+    }
 }

@@ -1,21 +1,21 @@
 {
-  "modes": {
-    "month": "місяць",
-    "week": "тиждень",
-    "agendaWeek": "тиждень",
-    "day": "день",
-    "agendaDay": "день",
-    "timeline": "часова шкала"
-  },
-  "labels": {
-    "Today": "Сьогодні",
-    "Create": "Створити",
-    "Shared": "Спільний",
-    "Add User": "Додати користувача",
-    "current": "поточний",
-    "time": "час",
-    "User List": "Список користувачів",
-    "View Calendar": "Переглянути календар",
-    "Create Shared View": "Створити спільний перегляд"
-  }
+    "modes": {
+        "month": "місяць",
+        "week": "тиждень",
+        "agendaWeek": "тиждень",
+        "day": "день",
+        "agendaDay": "день",
+        "timeline": "часова шкала"
+    },
+    "labels": {
+        "Today": "Сьогодні",
+        "Create": "Створити",
+        "Shared": "Спільний",
+        "Add User": "Додати користувача",
+        "current": "поточний",
+        "time": "час",
+        "User List": "Список користувачів",
+        "View Calendar": "Переглянути календар",
+        "Create Shared View": "Створити спільний перегляд"
+    }
 }

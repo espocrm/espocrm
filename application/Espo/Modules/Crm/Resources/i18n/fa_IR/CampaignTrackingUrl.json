@@ -1,8 +1,8 @@
 {
-  "fields": {
-    "campaign": "کمپین"
-  },
-  "links": {
-    "campaign": "کمپین"
-  }
+    "fields": {
+        "campaign": "کمپین"
+    },
+    "links": {
+        "campaign": "کمپین"
+    }
 }

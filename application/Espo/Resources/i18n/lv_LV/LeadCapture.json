@@ -1,65 +1,65 @@
 {
-  "fields": {
-    "name": "Vārds/nosaukums",
-    "campaign": "Kampaņa",
-    "isActive": "Ir aktīvs",
-    "subscribeToTargetList": "Abonēt mērķa sarakstu",
-    "subscribeContactToTargetList": "Abonēt kontaktu, ja tāds pastāv",
-    "targetList": "Mērķa saraksts",
-    "fieldList": "Lietderīgās slodzes lauki",
-    "optInConfirmation": "Dubultā piekrišana",
-    "optInConfirmationEmailTemplate": "Izvēlēšanās apstiprinājuma e-pasta veidne",
-    "optInConfirmationLifetime": "Izvēlēšanās apstiprinājuma mūžs (stundās)",
-    "optInConfirmationSuccessMessage": "Pēc izvēlēšanās apstiprinājuma rādāmais teksts",
-    "leadSource": "Potenciālā klienta avots",
-    "apiKey": "API atslēga",
-    "targetTeam": "Mērķa adresātu grupa",
-    "exampleRequestMethod": "Metode",
-    "exampleRequestUrl": "Vietrādis URL",
-    "exampleRequestPayload": "Lietderīgā slodze",
-    "createLeadBeforeOptInConfirmation": "Izveidot Lead pirms apstiprināšanas",
-    "duplicateCheck": "Dublikātu pārbaude",
-    "skipOptInConfirmationIfSubscribed": "Izlaist apstiprinājumu, ja līderis jau ir mērķa sarakstā",
-    "smtpAccount": "SMTP konts",
-    "inboundEmail": "Grupas e-pasta konts",
-    "exampleRequestHeaders": "Virsraksti",
-    "phoneNumberCountry": "Tālruņa valsts kods",
-    "fieldParams": "Lauka params",
-    "formId": "Veidlapas ID",
-    "formEnabled": "Tīmekļa veidlapa",
-    "formUrl": "Veidlapas URL",
-    "formSuccessText": "Teksts, kas tiks parādīts pēc veidlapas iesniegšanas",
-    "formText": "Veidlapā parādāmā teksta rādīšana",
-    "formSuccessRedirectUrl": "URL, uz kuru pāradresēt pēc veidlapas iesniegšanas",
-    "formLanguage": "Veidlapā lietotā valoda",
-    "formFrameAncestors": "Atļautie veidlapas iegultošanas mitekļi",
-    "formCaptcha": "Izmantojiet Captcha",
-    "formTitle": "Veidlapas nosaukums",
-    "formTheme": "Formas tēma"
-  },
-  "links": {
-    "targetList": "Mērķa adresātu saraksts",
-    "campaign": "Kampaņa",
-    "optInConfirmationEmailTemplate": "Izvēlēšanās apstiprinājuma e-pasta veidne",
-    "targetTeam": "Mērķa adresātu grupa",
-    "logRecords": "Reģistrs",
-    "inboundEmail": "Grupas e-pasta konts"
-  },
-  "labels": {
-    "Create LeadCapture": "Izveidot ieejas punktu",
-    "Generate New API Key": "Ģenerēt jaunu API atslēgu",
-    "Request": "Pieprasīt",
-    "Confirm Opt-In": "Apstiprināt izvēlēšanos",
-    "Generate New Form ID": "Izveidot jaunu veidlapas ID",
-    "Web Form": "Tīmekļa veidlapa"
-  },
-  "messages": {
-    "generateApiKey": "Izveidot jaunu API atslēgu",
-    "optInConfirmationExpired": "Izvēlēšanās apstiprinājuma saites derīgums ir beidzies.",
-    "optInIsConfirmed": "Izvēlēšanās ir apstiprināta."
-  },
-  "tooltips": {
-    "optInConfirmationSuccessMessage": "Tiek atbalstīts \"Markdown\".",
-    "formCaptcha": "Lai varētu izmantot Captcha, tas jākonfigurē sadaļā **Administrācija** > **Integrācija**."
-  }
+    "fields": {
+        "name": "Vārds/nosaukums",
+        "campaign": "Kampaņa",
+        "isActive": "Ir aktīvs",
+        "subscribeToTargetList": "Abonēt mērķa sarakstu",
+        "subscribeContactToTargetList": "Abonēt kontaktu, ja tāds pastāv",
+        "targetList": "Mērķa saraksts",
+        "fieldList": "Lietderīgās slodzes lauki",
+        "optInConfirmation": "Dubultā piekrišana",
+        "optInConfirmationEmailTemplate": "Izvēlēšanās apstiprinājuma e-pasta veidne",
+        "optInConfirmationLifetime": "Izvēlēšanās apstiprinājuma mūžs (stundās)",
+        "optInConfirmationSuccessMessage": "Pēc izvēlēšanās apstiprinājuma rādāmais teksts",
+        "leadSource": "Potenciālā klienta avots",
+        "apiKey": "API atslēga",
+        "targetTeam": "Mērķa adresātu grupa",
+        "exampleRequestMethod": "Metode",
+        "exampleRequestUrl": "Vietrādis URL",
+        "exampleRequestPayload": "Lietderīgā slodze",
+        "exampleRequestHeaders": "Virsraksti",
+        "createLeadBeforeOptInConfirmation": "Izveidot Lead pirms apstiprināšanas",
+        "skipOptInConfirmationIfSubscribed": "Izlaist apstiprinājumu, ja līderis jau ir mērķa sarakstā",
+        "smtpAccount": "SMTP konts",
+        "inboundEmail": "Grupas e-pasta konts",
+        "duplicateCheck": "Dublikātu pārbaude",
+        "phoneNumberCountry": "Tālruņa valsts kods",
+        "fieldParams": "Lauka params",
+        "formId": "Veidlapas ID",
+        "formEnabled": "Tīmekļa veidlapa",
+        "formUrl": "Veidlapas URL",
+        "formTitle": "Veidlapas nosaukums",
+        "formTheme": "Formas tēma",
+        "formSuccessText": "Teksts, kas tiks parādīts pēc veidlapas iesniegšanas",
+        "formText": "Veidlapā parādāmā teksta rādīšana",
+        "formSuccessRedirectUrl": "URL, uz kuru pāradresēt pēc veidlapas iesniegšanas",
+        "formLanguage": "Veidlapā lietotā valoda",
+        "formFrameAncestors": "Atļautie veidlapas iegultošanas mitekļi",
+        "formCaptcha": "Izmantojiet Captcha"
+    },
+    "links": {
+        "targetList": "Mērķa adresātu saraksts",
+        "campaign": "Kampaņa",
+        "optInConfirmationEmailTemplate": "Izvēlēšanās apstiprinājuma e-pasta veidne",
+        "targetTeam": "Mērķa adresātu grupa",
+        "inboundEmail": "Grupas e-pasta konts",
+        "logRecords": "Reģistrs"
+    },
+    "labels": {
+        "Create LeadCapture": "Izveidot ieejas punktu",
+        "Generate New API Key": "Ģenerēt jaunu API atslēgu",
+        "Request": "Pieprasīt",
+        "Confirm Opt-In": "Apstiprināt izvēlēšanos",
+        "Generate New Form ID": "Izveidot jaunu veidlapas ID",
+        "Web Form": "Tīmekļa veidlapa"
+    },
+    "messages": {
+        "generateApiKey": "Izveidot jaunu API atslēgu",
+        "optInConfirmationExpired": "Izvēlēšanās apstiprinājuma saites derīgums ir beidzies.",
+        "optInIsConfirmed": "Izvēlēšanās ir apstiprināta."
+    },
+    "tooltips": {
+        "formCaptcha": "Lai varētu izmantot Captcha, tas jākonfigurē sadaļā **Administrācija** > **Integrācija**.",
+        "optInConfirmationSuccessMessage": "Tiek atbalstīts \"Markdown\"."
+    }
 }

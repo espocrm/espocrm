@@ -1,26 +1,23 @@
 {
-  "fields": {
-    "status": "Durum",
-    "executeTime": "Burda Çalıştır",
-    "attempts": "Kalan Hak",
-    "failedAttempts": "Başarısız denemeler",
-    "serviceName": "Servis",
-    "methodName": "Metod",
-    "scheduledJob": "İş planla",
-    "data": "Veri",
-    "method": "Metod",
-    "scheduledJobJob": "Zamanlanmış Görev Adı",
-    "startedAt": "Başlangıç",
-    "number": "Numara",
-    "queue": "Kuyruk",
-    "job": "Görev"
-  },
-  "options": {
-    "status": {
-      "Pending": "Bekliyor",
-      "Success": "Başarılı",
-      "Running": "Çalışıyor",
-      "Failed": "Başarısız"
+    "fields": {
+        "status": "Durum",
+        "executeTime": "Burda Çalıştır",
+        "startedAt": "Başlangıç",
+        "attempts": "Kalan Hak",
+        "failedAttempts": "Başarısız denemeler",
+        "scheduledJob": "İş planla",
+        "scheduledJobJob": "Zamanlanmış Görev Adı",
+        "data": "Veri",
+        "number": "Numara",
+        "queue": "Kuyruk",
+        "job": "Görev"
+    },
+    "options": {
+        "status": {
+            "Pending": "Bekliyor",
+            "Success": "Başarılı",
+            "Running": "Çalışıyor",
+            "Failed": "Başarısız"
+        }
     }
-  }
 }
