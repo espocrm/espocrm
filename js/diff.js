@@ -31,6 +31,8 @@ const cp = require('child_process');
 const archiver = require('archiver');
 const process = require('process');
 const buildUtils = require('./build-utils');
+const Git = require('./diff/git');
+const {isPrerelease, compareVersions} = require('./diff/version-utils');
 
 const bundleConfig = require('../frontend/bundle-config.json');
 
@@ -43,48 +45,44 @@ const exec = cp.exec;
  */
 class Diff
 {
-    constructor(espoPath, params) {
+    /**
+     * @param {string} espoPath
+     * @param {Object} [params]
+     * @param {Git} [git]
+     */
+    constructor(espoPath, params, git) {
         this.espoPath = espoPath;
         this.params = params || {};
+        this.git = git || new Git(espoPath);
     }
 
+    /**
+     * @return {string[]}
+     */
     _getTagList() {
-        const dirInitial = process.cwd();
-
-        process.chdir(this.espoPath);
-
-        const tagsString = cp.execSync('git tag -l --sort=-v:refname').toString();
-        const tagList = tagsString.trim().split("\n");
-
-        process.chdir(dirInitial);
-
-        return tagList;
+        return this.git.getTagList();
     }
 
     buildClosestUpgradePackages() {
         const versionFromList = this._getPreviousVersionList(true);
 
-        this.buildMultipleUpgradePackages(versionFromList);
+        return this.buildMultipleUpgradePackages(versionFromList, this._getLinePackageList());
     }
 
     buildAllUpgradePackages() {
         const versionFromList = this._getPreviousVersionList();
 
-        this.buildMultipleUpgradePackages(versionFromList);
+        return this.buildMultipleUpgradePackages(versionFromList, this._getLinePackageList());
     }
 
     _getPreviousVersionList(closest) {
-        const dirInitial = process.cwd();
-
         const version = this.getTargetVersion();
-
-        process.chdir(this.espoPath);
 
         const versionFromList = [];
 
-        const majorVersionNumber = version.split('.')[0];
-        const minorVersionNumber = version.split('.')[1];
-        const hotfixVersionNumber = version.split('.')[2];
+        const majorVersionNumber = version.split('-')[0].split('.')[0];
+        const minorVersionNumber = version.split('-')[0].split('.')[1];
+        const hotfixVersionNumber = version.split('-')[0].split('.')[2];
 
         const tagList = this._getTagList()
             .filter(it => {
@@ -120,7 +118,7 @@ class Diff
                 continue;
             }
 
-            if (!~tag.indexOf('beta') && !~tag.indexOf('alpha')) {
+            if (!isPrerelease(tag)) {
                 const minorVersionNumberI = tag.split('.')[1];
 
                 if (minorVersionNumberI !== minorVersionNumber) {
@@ -154,7 +152,7 @@ class Diff
                     continue;
                 }
 
-                if (!~tag.indexOf('beta') && !~tag.indexOf('alpha')) {
+                if (!isPrerelease(tag)) {
                     versionFromList.push(tag);
 
                     if (patchVersionNumberI === '0') {
@@ -164,28 +162,78 @@ class Diff
             }
         }
 
-        process.chdir(dirInitial);
+        for (const tag of this._getClosestPrereleaseVersionList()) {
+            if (!versionFromList.includes(tag)) {
+                versionFromList.push(tag);
+            }
+        }
 
         return versionFromList;
+    }
+
+    /**
+     * Pre-releases lower than the target version with no release between them and the target.
+     *
+     * @return {string[]}
+     */
+    _getClosestPrereleaseVersionList() {
+        const version = this.getTargetVersion();
+
+        const list = [];
+
+        for (const tag of this._getTagList()) {
+            if (!/^\d+\.\d+\.\d+/.test(tag)) {
+                continue;
+            }
+
+            if (compareVersions(tag, version) >= 0) {
+                continue;
+            }
+
+            if (!isPrerelease(tag)) {
+                break;
+            }
+
+            list.push(tag);
+        }
+
+        return list;
     }
 
     getTargetVersion() {
         return this.params.targetVersion ?? (require(this.espoPath + '/package.json') || {}).version;
     }
 
-    buildMultipleUpgradePackages(versionFromList) {
+    /**
+     * @param {string[]} versionFromList
+     * @param {{
+     *     name: string,
+     *     versionFromList: string[],
+     *     acceptableVersions: string[],
+     *     upgradeDataFolder: string,
+     * }[]} [linePackageList]
+     * @return {Promise<void>}
+     */
+    buildMultipleUpgradePackages(versionFromList, linePackageList = []) {
         const params = this.params;
         const espoPath = this.espoPath;
+        const git = this.git;
 
         async function buildMultiple() {
             for (const versionFrom of versionFromList) {
-                const diff = new Diff(espoPath, params);
+                const diff = new Diff(espoPath, params, git);
 
                 await diff.buildUpgradePackage(versionFrom);
             }
+
+            for (const item of linePackageList) {
+                const diff = new Diff(espoPath, params, git);
+
+                await diff._buildPackage(item);
+            }
         }
 
-        buildMultiple();
+        return buildMultiple();
     }
 
     _versionExists(version) {
@@ -193,15 +241,105 @@ class Diff
     }
 
     buildUpgradePackage(versionFrom) {
-        const params = this.params;
-        const espoPath = this.espoPath;
-
         if (!this._versionExists(versionFrom)) {
             throw new Error('Version ' + versionFrom + ' does not exist.');
         }
 
+        const version = this.getTargetVersion();
+
+        let upgradeDataFolder = versionFrom + '-' + version;
+
+        const isMinorVersion =
+            versionFrom.split('.')[1] !== version.split('.')[1] ||
+            versionFrom.split('.')[0] !== version.split('.')[0];
+
+        if (isMinorVersion) {
+            upgradeDataFolder = version.split('.')[0] + '.' + version.split('.')[1];
+        }
+
+        return this._buildPackage({
+            name: this.params.acceptedVersionName || versionFrom,
+            versionFromList: [versionFrom],
+            acceptableVersions: [versionFrom],
+            upgradeDataFolder: upgradeDataFolder,
+        });
+    }
+
+    /**
+     * A package that upgrades any version of the current minor line to the target version.
+     * None if the target is the first version in the line (x.y.0).
+     *
+     * @return {{
+     *     name: string,
+     *     versionFromList: string[],
+     *     acceptableVersions: string[],
+     *     upgradeDataFolder: string,
+     * }[]}
+     */
+    _getLinePackageList() {
+        const version = this.getTargetVersion();
+
+        const [major, minor, patch] = version.split('-')[0].split('.').map(it => parseInt(it));
+
+        if (patch === 0) {
+            return [];
+        }
+
+        const line = major + '.' + minor;
+        const name = line + '.x';
+
+        const getLine = tag => tag.split('-')[0].split('.').slice(0, 2).join('.');
+
+        const versionFromList = this._getTagList()
+            .filter(tag => /^\d+\.\d+\.\d+/.test(tag))
+            .filter(tag => getLine(tag) === line && compareVersions(tag, version) < 0);
+
+        const upgradeDataFolder = name + '-' + version;
+
+        if (!fs.existsSync(this.espoPath + '/upgrades/' + upgradeDataFolder)) {
+            const pairFolderList = versionFromList
+                .map(tag => tag + '-' + version)
+                .filter(folder => fs.existsSync(this.espoPath + '/upgrades/' + folder));
+
+            if (pairFolderList.length) {
+                throw new Error(
+                    "Upgrade data exists in 'upgrades/" + pairFolderList.join("', 'upgrades/") + "', " +
+                    "but not in 'upgrades/" + upgradeDataFolder + "'. " +
+                    "Create it for the " + name + " upgrade package."
+                );
+            }
+        }
+
+        if (!versionFromList.length) {
+            return [];
+        }
+
+        return [{
+            name: name,
+            versionFromList: versionFromList,
+            acceptableVersions: ['>=' + line + '.0 <' + version],
+            upgradeDataFolder: upgradeDataFolder,
+        }];
+    }
+
+    /**
+     * @param {{
+     *     name: string,
+     *     versionFromList: string[],
+     *     acceptableVersions: string[],
+     *     upgradeDataFolder: string,
+     * }} dto
+     * @return {Promise<void>}
+     */
+    _buildPackage(dto) {
+        const params = this.params;
+        const espoPath = this.espoPath;
+
+        const versionFromList = dto.versionFromList;
+        const upgradeDataFolder = dto.upgradeDataFolder;
+
         return new Promise(resolve => {
-            const acceptedVersionName = params.acceptedVersionName || versionFrom;
+            const acceptedVersionName = dto.name;
             const isDev = params.isDev;
             const withVendor = params.withVendor ?? true;
             const forceScripts = params.forceScripts;
@@ -217,18 +355,9 @@ class Diff
 
             const tempFolderPath = currentPath + '/build/upgradeTmp';
             const folderName = 'EspoCRM-upgrade-' + acceptedVersionName + '-to-' + version;
-            const upgradePath = currentPath + '/build/' + folderName;
-            const zipPath = currentPath + '/build/' + folderName + '.zip';
-            let upgradeDataFolder = versionFrom + '-' + version;
-
-
-            const isMinorVersion =
-                versionFrom.split('.')[1] !== version.split('.')[1] ||
-                versionFrom.split('.')[0] !== version.split('.')[0];
-
-            if (isMinorVersion) {
-                upgradeDataFolder = version.split('.')[0] + '.' + version.split('.')[1];
-            }
+            const upgradesPath = currentPath + '/build/upgrades';
+            const upgradePath = upgradesPath + '/' + folderName;
+            const zipPath = upgradesPath + '/' + folderName + '.zip';
 
             const upgradeDataFolderPath = currentPath + '/upgrades/' + upgradeDataFolder;
             const upgradeFolderExists = fs.existsSync(upgradeDataFolderPath);
@@ -261,7 +390,7 @@ class Diff
             }
 
             if (!fs.existsSync(upgradePath)) {
-                fs.mkdirSync(upgradePath);
+                fs.mkdirSync(upgradePath, {recursive: true});
             }
 
             if (!fs.existsSync(upgradePath + '/files')) {
@@ -280,32 +409,31 @@ class Diff
                 }
             }
 
-            const libData = this._getLibData({
-                versionFrom: versionFrom,
-                currentPath: currentPath,
-            });
+            const libFilesToCopy = [];
+            let deleteFileList = [];
 
-            const deleteFileList = this._getDeletedFileList(versionFrom)
-                .concat(libData.filesToDelete)
-                .filter((item, i, list) => list.indexOf(item) === i);
+            for (const versionFrom of versionFromList) {
+                const libData = this._getLibData({
+                    versionFrom: versionFrom,
+                    currentPath: currentPath,
+                });
 
-            const tagList = this._getTagList();
+                libFilesToCopy.push(...libData.filesToCopy);
+
+                deleteFileList.push(...this._getDeletedFileList(versionFrom), ...libData.filesToDelete);
+            }
+
+            deleteFileList = deleteFileList.filter((item, i, list) => list.indexOf(item) === i);
 
             process.chdir(buildPath);
 
-            let fileList = upgradeData.mandatoryFiles || [];
+            let fileList = [...(upgradeData.mandatoryFiles || [])];
 
-            const stdout = cp.execSync('git diff --name-only ' + versionFrom).toString();
+            for (const versionFrom of versionFromList) {
+                fileList.push(...this.git.getChangedFileList(versionFrom));
+            }
 
-            (stdout || '').trim().split('\n').forEach(file => {
-                if (file === '') {
-                    return;
-                }
-
-                fileList.push(file);
-            });
-
-            libData.filesToCopy.forEach(item => fileList.push(item));
+            libFilesToCopy.forEach(item => fileList.push(item));
 
             fileList.push('application/Espo/Resources/defaults/config.php');
 
@@ -327,7 +455,9 @@ class Diff
                 fileList.push('client/css/espo/' + file);
             });
 
-            fileList = fileList.filter(item => fs.existsSync(item));
+            fileList = fileList
+                .filter((item, i, list) => list.indexOf(item) === i)
+                .filter(item => fs.existsSync(item));
 
             fs.writeFileSync(diffFilePath, fileList.join('\n'));
 
@@ -351,17 +481,7 @@ class Diff
             execute('xargs -a ' + diffFilePath + ' cp -p --parents -t ' + upgradePath + '/files' , () => {
                 const date = this._getCurrentDate();
 
-                let versionList = [];
-
-                tagList.forEach(tag => {
-                    if (tag === versionFrom) {
-                        versionList.push(tag);
-                    }
-
-                    /*if (!tag || tag === version) {
-                        return;
-                    }*/
-                });
+                let versionList = [...dto.acceptableVersions];
 
                 if (isDev) {
                     versionList = [];
@@ -405,7 +525,7 @@ class Diff
 
                 if (withVendor) {
                     this._processVendor({
-                        versionFrom: versionFrom,
+                        versionFromList: versionFromList,
                         currentPath: currentPath,
                         tempFolderPath: tempFolderPath,
                         upgradePath: upgradePath,
@@ -423,7 +543,7 @@ class Diff
     }
 
     _notifyIfBadBranch() {
-        const currentBranch = cp.execSync('git rev-parse --abbrev-ref HEAD').toString().trim();
+        const currentBranch = this.git.getCurrentBranch();
 
         if (
             currentBranch !== 'master' &&
@@ -447,13 +567,9 @@ class Diff
     }
 
     _getDeletedFileList(versionFrom) {
-        const dirInitial = process.cwd();
-
-        process.chdir(this.espoPath);
-
-        let deletedFileList = this._getRepositoryDeletedFileList(versionFrom);
-        const previousAllFileList = this._getPreviousAllFileList(versionFrom);
-        const actualAllFileList = this._getActualAllFileList();
+        let deletedFileList = this.git.getDeletedFileList(versionFrom);
+        const previousAllFileList = this.git.getFileList(versionFrom);
+        const actualAllFileList = this.git.getFileList('HEAD');
 
         previousAllFileList.forEach(file => {
             if (
@@ -477,57 +593,7 @@ class Diff
             return true;
         });
 
-        process.chdir(dirInitial);
-
         return deletedFileList;
-    }
-
-    _getRepositoryDeletedFileList(versionFrom) {
-        const deletedFileList = [];
-
-        const stdout = cp.execSync('git diff --name-only --diff-filter=D ' + versionFrom).toString();
-
-        (stdout || '').trim().split('\n').forEach(file => {
-            if (file === '') {
-                return;
-            }
-
-            deletedFileList.push(file);
-        });
-
-        return deletedFileList;
-    }
-
-    _getActualAllFileList() {
-        const actualAllFileList = [];
-
-        const stdout = cp.execSync('git ls-tree -r --name-only HEAD').toString();
-
-        (stdout || '').trim().split('\n').forEach(file => {
-            if (file === '') {
-                return;
-            }
-
-            actualAllFileList.push(file);
-        });
-
-        return actualAllFileList;
-    }
-
-    _getPreviousAllFileList(versionFrom) {
-        const previousAllFileList = [];
-
-        const stdout = cp.execSync('git ls-tree -r --name-only ' + versionFrom).toString();
-
-        (stdout || '').trim().split('\n').forEach(file => {
-            if (file === '') {
-                return;
-            }
-
-            previousAllFileList.push(file);
-        });
-
-        return previousAllFileList;
     }
 
     _deleteGitFolderInVendor(dir) {
@@ -555,15 +621,14 @@ class Diff
         const versionFrom = dto.versionFrom;
         const currentPath = dto.currentPath;
 
-        const output = cp.execSync("git show " + versionFrom + " --format=%H").toString();
-        const commitHash = output.trim().split("\n")[3];
+        const commitHash = this.git.getCommitHash(versionFrom);
 
         if (!commitHash) {
             throw new Error("Couldn't find commit hash.");
         }
 
-        const packageLockOldContents = cp.execSync("git show " + commitHash + ":package-lock.json").toString();
-        const packageLockNewContents = cp.execSync("cat " + currentPath + "/package-lock.json").toString();
+        const packageLockOldContents = this.git.getFileContents(commitHash, 'package-lock.json');
+        const packageLockNewContents = fs.readFileSync(currentPath + '/package-lock.json').toString();
 
         const depsOld = JSON.parse(packageLockOldContents).dependencies || {};
         const depsNew = JSON.parse(packageLockNewContents).dependencies || {};
@@ -578,22 +643,24 @@ class Diff
         if (~this._getVersionAllFileList(versionFrom).indexOf('frontend/libs.json')) {
             libOldDataList = JSON
                 .parse(
-                    cp.execSync("git show " + commitHash + ":frontend/libs.json").toString() || '[]'
+                    this.git.getFileContents(commitHash, 'frontend/libs.json') || '[]'
                 )
                 .filter(item => !item.bundle);
 
             bundledOldDataList = JSON
                 .parse(
-                    cp.execSync("git show " + commitHash + ":frontend/libs.json").toString() || '[]'
+                    this.git.getFileContents(commitHash, 'frontend/libs.json') || '[]'
                 )
                 .filter(item => item.bundle)
                 .filter(item => item.src || item.files);
         }
 
-        const libNewDataList = require(this.espoPath + '/frontend/libs.json')
+        const libNewDataAllList = JSON.parse(fs.readFileSync(this.espoPath + '/frontend/libs.json').toString());
+
+        const libNewDataList = libNewDataAllList
             .filter(item => !item.bundle);
 
-        const bundledNewDataList = require(this.espoPath + '/frontend/libs.json')
+        const bundledNewDataList = libNewDataAllList
             .filter(item => item.bundle)
             .filter(item => item.src || item.files);
 
@@ -840,56 +907,25 @@ class Diff
     }
 
     _getVersionAllFileList(version) {
-        const output = cp.execSync("git show " + version + " --format=%H").toString();
-        const commitHash = output.trim().split("\n")[3];
-
-        const list = [];
-
-        cp.execSync("git ls-tree -r " + commitHash + " --name-only")
-            .toString()
-            .trim()
-            .split('\n')
-            .forEach(file => {
-                if (file === '') {
-                    return;
-                }
-
-                list.push(file);
-            });
-
-        return list;
+        return this.git.getFileList(this.git.getCommitHash(version));
     }
 
     _processVendor(dto) {
-        const versionFrom = dto.versionFrom;
+        const versionFromList = dto.versionFromList;
         const currentPath = dto.currentPath;
         const tempFolderPath = dto.tempFolderPath;
         const upgradePath = dto.upgradePath;
 
-        const output = cp.execSync("git show " + versionFrom + " --format=%H").toString();
-        const commitHash = output.trim().split("\n")[3];
+        const composerLockNewContents = fs.readFileSync(currentPath + '/composer.lock').toString()
+            .replace(/(\r\n)/g, '\n');
+        const composerNewContents = fs.readFileSync(currentPath + '/composer.json').toString()
+            .replace(/(\r\n)/g, '\n');
 
-        if (!commitHash) {
-            throw new Error("Couldn't find commit hash.");
-        }
+        const folderList = this._getVendorFolderList(versionFromList, composerNewContents, composerLockNewContents);
 
-        const composerLockOldContents = cp.execSync("git show " + commitHash + ":composer.lock").toString();
-        const composerOldContents = cp.execSync("git show " + commitHash + ":composer.json").toString();
-        let composerLockNewContents = cp.execSync("cat " + currentPath + "/composer.lock").toString();
-        let composerNewContents = cp.execSync("cat " + currentPath + "/composer.json").toString();
-
-        composerNewContents = composerNewContents.replace(/(\r\n)/g, '\n');
-        composerLockNewContents = composerLockNewContents.replace(/(\r\n)/g, '\n');
-
-        if (
-            composerLockNewContents === composerLockOldContents &&
-            composerOldContents === composerNewContents
-        ) {
+        if (!folderList) {
             return;
         }
-
-        const newPackages = JSON.parse(composerLockNewContents).packages;
-        const oldPackages = JSON.parse(composerLockOldContents).packages;
 
         fs.mkdirSync(tempFolderPath);
         fs.mkdirSync(tempFolderPath + '/new');
@@ -915,43 +951,6 @@ class Diff
         cp.execSync("mv " + vendorPath + "/composer " + upgradePath + "/vendorFiles/composer");
         cp.execSync("mv " + vendorPath + "/bin "+ upgradePath + "/vendorFiles/bin");
 
-        const folderList = [];
-
-        for (const item of newPackages) {
-            const name = item.name;
-
-            if (name.indexOf('composer/') === 0) {
-                continue;
-            }
-
-            let isFound = false;
-            let toAdd = false;
-
-            for (const oItem of oldPackages) {
-                if (oItem.name !== name) {
-                    continue;
-                }
-
-                isFound = true;
-
-                if (item.version !== oItem.version) {
-                     toAdd = true;
-                }
-            }
-
-            if (!isFound) {
-                toAdd = true;
-            }
-
-            if (toAdd) {
-                const folder = name.split('/')[0];
-
-                if (!~folderList.indexOf(folder)) {
-                    folderList.push(folder);
-                }
-            }
-        }
-
         for (const folder of folderList) {
             this._deleteGitFolderInVendor(vendorPath + '/' + folder);
 
@@ -963,6 +962,87 @@ class Diff
         }
 
         deleteDirRecursively(tempFolderPath);
+    }
+
+    /**
+     * Vendor folders of packages that are added or changed compared to any of the versions.
+     *
+     * @param {string[]} versionFromList
+     * @param {string} composerNewContents
+     * @param {string} composerLockNewContents
+     * @return {string[]|null} Null if Composer files are not changed compared to all the versions.
+     */
+    _getVendorFolderList(versionFromList, composerNewContents, composerLockNewContents) {
+        /** @type {Record<string, *>[][]} */
+        const oldPackagesList = [];
+
+        for (const versionFrom of versionFromList) {
+            const commitHash = this.git.getCommitHash(versionFrom);
+
+            if (!commitHash) {
+                throw new Error("Couldn't find commit hash.");
+            }
+
+            const composerLockOldContents = this.git.getFileContents(commitHash, 'composer.lock');
+            const composerOldContents = this.git.getFileContents(commitHash, 'composer.json');
+
+            if (
+                composerLockNewContents === composerLockOldContents &&
+                composerOldContents === composerNewContents
+            ) {
+                continue;
+            }
+
+            oldPackagesList.push(JSON.parse(composerLockOldContents).packages);
+        }
+
+        if (!oldPackagesList.length) {
+            return null;
+        }
+
+        const newPackages = JSON.parse(composerLockNewContents).packages;
+
+        const folderList = [];
+
+        for (const item of newPackages) {
+            const name = item.name;
+
+            if (name.indexOf('composer/') === 0) {
+                continue;
+            }
+
+            let toAdd = false;
+
+            for (const oldPackages of oldPackagesList) {
+                let isFound = false;
+
+                for (const oItem of oldPackages) {
+                    if (oItem.name !== name) {
+                        continue;
+                    }
+
+                    isFound = true;
+
+                    if (item.version !== oItem.version) {
+                        toAdd = true;
+                    }
+                }
+
+                if (!isFound) {
+                    toAdd = true;
+                }
+            }
+
+            if (toAdd) {
+                const folder = name.split('/')[0];
+
+                if (!~folderList.indexOf(folder)) {
+                    folderList.push(folder);
+                }
+            }
+        }
+
+        return folderList;
     }
 
     _processArchive(dto) {

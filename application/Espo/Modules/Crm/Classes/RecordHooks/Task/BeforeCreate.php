@@ -63,7 +63,7 @@ class BeforeCreate implements SaveHook
             throw new BadRequest("Email record not found.");
         }
 
-        if (!$this->acl->checkEntityRead($entity)) {
+        if (!$this->acl->checkEntityRead($email)) {
             throw new Forbidden("No access to email.");
         }
 

@@ -85,7 +85,13 @@ class Application
         try {
             $runnerRunner->run($className, $params);
         } catch (RunnerException $e) {
-            die($e->getMessage());
+            $message = $e->getMessage();
+
+            if (!str_starts_with(php_sapi_name() ?: '', 'cli')) {
+                $message = htmlspecialchars($message);
+            }
+
+            die($message);
         }
     }
 

@@ -55,7 +55,21 @@ jobs:
         ini-values: memory_limit=1024M
 
     - name: NPM install
-      run: npm install
+      run: npm ci
+
+    - name: Get Composer cache directory
+      id: composer-cache
+      run: echo "dir=$(composer config cache-files-dir)" >> "$GITHUB_OUTPUT"
+
+    - name: Cache Composer
+      uses: actions/cache@v4
+      with:
+        path: ${{ steps.composer-cache.outputs.dir }}
+        key: composer-${{ runner.os }}-${{ matrix.php-versions }}-${{ hashFiles('composer.lock') }}
+        restore-keys: composer-${{ runner.os }}-${{ matrix.php-versions }}-
+
+    - name: Composer install
+      run: composer install
 
     - name: Build
       run: npm run build-test
