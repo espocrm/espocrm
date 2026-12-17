@@ -72,8 +72,6 @@
         "changesAfterClearCache": "All changes in an access control will be applied after cache is cleared.",
         "cannotRemoveBaseline": "Cannot remove the role as it is set as the Baseline Role in the settings.",
         "cannotRemoveUsedByUsers": "Cannot remove the role as it is assigned to one or more users.",
-        "cannotRemoveUsedByTeams": "Cannot remove the role as it is assigned to one or more teams.",
-        "cannotRemoveWithUsers": "Cannot remove the role as it has users.",
-        "cannotRemoveWithTeams": "Cannot remove the role as it has teams."
+        "cannotRemoveUsedByTeams": "Cannot remove the role as it is assigned to one or more teams."
     }
 }

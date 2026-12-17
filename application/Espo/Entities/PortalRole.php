@@ -39,6 +39,9 @@ class PortalRole extends Entity
     /** @since 11.0.0 */
     public const string LINK_PORTALS = 'portals';
 
+    /** @since 11.0.0 */
+    public const string LINK_USERS = 'users';
+
     public function getRawData(): stdClass
     {
         return $this->get('data') ?? (object) [];

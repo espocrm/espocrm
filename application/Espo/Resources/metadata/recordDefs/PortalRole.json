@@ -19,7 +19,6 @@
         "Espo\\Classes\\RecordHooks\\PortalRole\\AfterSave"
     ],
     "beforeDeleteHookClassNameList": [
-        "Espo\\Classes\\RecordHooks\\PortalRole\\BeforeDelete",
-        "Espo\\Classes\\RecordHooks\\PortalRole\\BeforeDeleteCheck"
+        "Espo\\Classes\\RecordHooks\\PortalRole\\BeforeDelete"
     ]
 }

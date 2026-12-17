@@ -56,15 +56,25 @@ class BeforeDelete implements DeleteHook
      */
     private function assertNotReferenced(PortalRole $entity): void
     {
-        $portal = $this->entityManager
-            ->getRelation($entity, PortalRole::LINK_PORTALS)
-            ->findOne();
-
-        if ($portal) {
+        if ($this->hasRelated($entity, PortalRole::LINK_PORTALS)) {
             throw Conflict::createWithBody(
                 'Cannot remove a portal role assigned to portals.',
                 Body::create()->withMessageTranslation('cannotRemoveUsedByPortals', PortalRole::ENTITY_TYPE)
             );
         }
+
+        if ($this->hasRelated($entity, PortalRole::LINK_USERS)) {
+            throw Conflict::createWithBody(
+                'Cannot remove a portal role assigned to users.',
+                Body::create()->withMessageTranslation('cannotRemoveUsedByUsers', PortalRole::ENTITY_TYPE)
+            );
+        }
+    }
+
+    private function hasRelated(PortalRole $entity, string $link): bool
+    {
+        return (bool) $this->entityManager
+            ->getRelation($entity, $link)
+            ->findOne();
     }
 }

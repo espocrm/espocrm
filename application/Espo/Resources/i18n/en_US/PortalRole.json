@@ -16,6 +16,6 @@
     },
     "messages": {
         "cannotRemoveUsedByPortals": "Cannot remove the role as it is assigned to one or more portals.",
-        "cannotRemoveWithUsers": "Cannot remove the role as it has users."
+        "cannotRemoveUsedByUsers": "Cannot remove the role as it is assigned to one or more users."
     }
 }
