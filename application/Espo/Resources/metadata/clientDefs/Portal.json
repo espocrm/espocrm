@@ -17,5 +17,6 @@
             "createDisabled": true
         }
     },
-    "searchPanelDisabled": true
+    "searchPanelDisabled": true,
+    "massRemoveDisabled": true
 }

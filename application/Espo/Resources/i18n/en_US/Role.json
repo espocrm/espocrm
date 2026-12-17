@@ -69,6 +69,8 @@
         "create": "Create"
     },
     "messages": {
-        "changesAfterClearCache": "All changes in an access control will be applied after cache is cleared."
+        "changesAfterClearCache": "All changes in an access control will be applied after cache is cleared.",
+        "cannotRemoveWithUsers": "Cannot remove the role as it has users.",
+        "cannotRemoveWithTeams": "Cannot remove the role as it has teams."
     }
 }

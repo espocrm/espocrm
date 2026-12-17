@@ -1,9 +1,16 @@
 {
     "massActions": {
         "delete": {
-            "allowed": true
+            "allowed": true,
+            "implementationClassName": "Espo\\Classes\\MassAction\\Team\\MassDelete"
         }
     },
+    "beforeDeleteHookClassNameList": [
+        "Espo\\Classes\\RecordHooks\\Team\\BeforeDeleteCheck"
+    ],
+    "afterDeleteHookClassNameList": [
+        "Espo\\Classes\\RecordHooks\\Team\\ClearCacheAfterDelete"
+    ],
     "afterUpdateHookClassNameList": [
         "Espo\\Classes\\RecordHooks\\Team\\AfterUpdate"
     ],

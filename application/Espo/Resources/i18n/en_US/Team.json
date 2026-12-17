@@ -24,5 +24,8 @@
     },
     "labels": {
         "Create Team": "Create Team"
+    },
+    "messages": {
+        "cannotRemoveWithUsers": "Cannot remove the team as it has users."
     }
 }
