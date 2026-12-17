@@ -46,6 +46,7 @@ class UpdateInputFilter implements Filter
     {
         if (!$this->user->isEffectiveAdmin()) {
             $data->clear('event');
+            $data->clear('userId');
         }
     }
 }

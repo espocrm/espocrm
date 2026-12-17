@@ -15,6 +15,7 @@
         "Field Level": "Field Level"
     },
     "messages": {
-        "cannotRemoveUsedByPortals": "Cannot remove the role as it is assigned to one or more portals."
+        "cannotRemoveUsedByPortals": "Cannot remove the role as it is assigned to one or more portals.",
+        "cannotRemoveWithUsers": "Cannot remove the role as it has users."
     }
 }

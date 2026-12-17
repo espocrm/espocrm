@@ -1,7 +1,7 @@
 {
     "massActions": {
         "delete": {
-            "allowed": true
+            "allowed": false
         }
     },
     "forceSelectAllAttributes": true,
@@ -19,6 +19,7 @@
         "Espo\\Classes\\RecordHooks\\Role\\AfterSave"
     ],
     "beforeDeleteHookClassNameList": [
-        "Espo\\Classes\\RecordHooks\\Role\\BeforeDelete"
+        "Espo\\Classes\\RecordHooks\\Role\\BeforeDelete",
+        "Espo\\Classes\\RecordHooks\\Role\\BeforeDeleteCheck"
     ]
 }

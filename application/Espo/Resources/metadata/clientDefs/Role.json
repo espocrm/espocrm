@@ -17,5 +17,6 @@
     },
     "views": {
         "list": "views/role/list"
-    }
+    },
+    "massRemoveDisabled": true
 }
