@@ -168,6 +168,10 @@ module.exports = grunt => {
                 'client/modules/crm/lib/*',
                 'client/css/espo/*',
             ],
+            build: {
+                src: ['build/*'],
+                dot: true,
+            },
             final: ['build/tmp'],
             release: ['build/EspoCRM-' + version],
             beforeFinal: {src: cleanupBeforeFinal},
@@ -512,6 +516,46 @@ module.exports = grunt => {
         archive.finalize();
     });
 
+    grunt.registerTask('release-json', () => {
+        const crypto = require('crypto');
+
+        const buildPath = currentPath + '/build';
+        const upgradesPath = buildPath + '/upgrades';
+
+        const getChecksum = file => {
+            const hash = crypto.createHash('sha256')
+                .update(fs.readFileSync(file))
+                .digest('hex');
+
+            return 'sha256:' + hash;
+        };
+
+        const file = 'EspoCRM-' + version + '.zip';
+        const upgradeFileEnding = '-to-' + version + '.zip';
+
+        const upgradeFileList = fs.existsSync(upgradesPath) ?
+            fs.readdirSync(upgradesPath)
+                .filter(name => name.startsWith('EspoCRM-upgrade-') && name.endsWith(upgradeFileEnding))
+                .sort() :
+            [];
+
+        const upgrades = upgradeFileList.map(name => ({
+            file: name,
+            checksum: getChecksum(upgradesPath + '/' + name),
+        }));
+
+        const data = {
+            version: version,
+            file: file,
+            checksum: getChecksum(buildPath + '/' + file),
+            upgrades: upgrades,
+        };
+
+        fs.writeFileSync(buildPath + '/release.json', JSON.stringify(data, null, 4) + '\n');
+
+        console.log("Release data has been written: build/release.json");
+    });
+
     grunt.registerTask('npm-install', () => {
         cp.execSync("npm ci", {stdio: ['ignore', 'ignore', 'pipe']});
     });
@@ -575,9 +619,11 @@ module.exports = grunt => {
     ]);
 
     grunt.registerTask('release', [
+        'clean:build',
         'build',
         'upgrade',
         'zip',
+        'release-json',
         'clean:release',
     ]);
 

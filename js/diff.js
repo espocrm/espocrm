@@ -217,8 +217,9 @@ class Diff
 
             const tempFolderPath = currentPath + '/build/upgradeTmp';
             const folderName = 'EspoCRM-upgrade-' + acceptedVersionName + '-to-' + version;
-            const upgradePath = currentPath + '/build/' + folderName;
-            const zipPath = currentPath + '/build/' + folderName + '.zip';
+            const upgradesPath = currentPath + '/build/upgrades';
+            const upgradePath = upgradesPath + '/' + folderName;
+            const zipPath = upgradesPath + '/' + folderName + '.zip';
             let upgradeDataFolder = versionFrom + '-' + version;
 
 
@@ -261,7 +262,7 @@ class Diff
             }
 
             if (!fs.existsSync(upgradePath)) {
-                fs.mkdirSync(upgradePath);
+                fs.mkdirSync(upgradePath, {recursive: true});
             }
 
             if (!fs.existsSync(upgradePath + '/files')) {
