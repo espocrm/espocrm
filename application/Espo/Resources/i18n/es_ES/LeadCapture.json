@@ -1,64 +1,65 @@
 {
-  "fields": {
-    "name": "Nombre",
-    "campaign": "Campaña",
-    "isActive": "Está activo",
-    "subscribeToTargetList": "Suscríbase a la lista de objetivos",
-    "subscribeContactToTargetList": "Suscribir contacto si existe",
-    "targetList": "Lista de objetivos",
-    "fieldList": "Campos de carga útil",
-    "optInConfirmation": "Doble confirmación de suscripción",
-    "optInConfirmationEmailTemplate": "Plantilla de email de cofirmación de suscripción",
-    "optInConfirmationLifetime": "Tiempo de vida del enlace de confirmación de suscripción (horas)",
-    "optInConfirmationSuccessMessage": "Texto para mostrar después de la confirmación de correo",
-    "leadSource": "Toma de contacto del posible cliente",
-    "apiKey": "Clave de API",
-    "targetTeam": "Equipo objetivo",
-    "exampleRequestMethod": "Método",
-    "exampleRequestPayload": "Carga útil",
-    "createLeadBeforeOptInConfirmation": "Crear cliente potencial antes de la confirmación",
-    "duplicateCheck": "Duplicar verificación",
-    "skipOptInConfirmationIfSubscribed": "Omitir confirmación si el cliente potencial ya está en la lista de objetivos",
-    "smtpAccount": "Cuenta SMTP",
-    "inboundEmail": "Cuenta de correo grupal",
-    "exampleRequestHeaders": "Cabeceras",
-    "phoneNumberCountry": "Código telefónico del país",
-    "fieldParams": "Parámetros de campo",
-    "formId": "ID del formulario",
-    "formEnabled": "Formulario web",
-    "formUrl": "URL del formulario",
-    "formSuccessText": "Texto a mostrar después de enviar el formulario",
-    "formText": "Texto para mostrar en el formulario",
-    "formSuccessRedirectUrl": "URL a la que redirigir después de enviar el formulario",
-    "formLanguage": "Lenguaje utilizado en el formulario",
-    "formFrameAncestors": "Hosts permitidos para incrustar formularios",
-    "formCaptcha": "Utilice Captcha",
-    "formTitle": "Título del formulario",
-    "formTheme": "Tema del formulario"
-  },
-  "links": {
-    "targetList": "Lista de objetivos",
-    "campaign": "Campaña",
-    "optInConfirmationEmailTemplate": "Plantilla de email de cofirmación de suscripción",
-    "targetTeam": "Equipo objetivo",
-    "logRecords": "Registro",
-    "inboundEmail": "Cuenta de correo grupal"
-  },
-  "labels": {
-    "Create LeadCapture": "Crear punto de entrada",
-    "Generate New API Key": "Generar una nueva clave de API",
-    "Request": "Solicitud",
-    "Confirm Opt-In": "Confirmar suscripción",
-    "Generate New Form ID": "Generar nuevo ID de formulario",
-    "Web Form": "Formulario web"
-  },
-  "messages": {
-    "generateApiKey": "Crear nueva clave de API",
-    "optInConfirmationExpired": "El enlace de confirmación de suscripción ha caducado.",
-    "optInIsConfirmed": "Correo está confirmado."
-  },
-  "tooltips": {
-    "optInConfirmationSuccessMessage": "Markdown es soportado",
-    "formCaptcha": "Para poder utilizar Captcha, debes configurarlo en **Administración** > **Integraciones**."
-  }
+    "fields": {
+        "name": "Nombre",
+        "campaign": "Campaña",
+        "isActive": "Está activo",
+        "subscribeToTargetList": "Suscríbase a la lista de objetivos",
+        "subscribeContactToTargetList": "Suscribir contacto si existe",
+        "targetList": "Lista de objetivos",
+        "fieldList": "Campos de carga útil",
+        "optInConfirmation": "Doble confirmación de suscripción",
+        "optInConfirmationEmailTemplate": "Plantilla de email de cofirmación de suscripción",
+        "optInConfirmationLifetime": "Tiempo de vida del enlace de confirmación de suscripción (horas)",
+        "optInConfirmationSuccessMessage": "Texto para mostrar después de la confirmación de correo",
+        "leadSource": "Toma de contacto del posible cliente",
+        "apiKey": "Clave de API",
+        "targetTeam": "Equipo objetivo",
+        "exampleRequestMethod": "Método",
+        "exampleRequestUrl": "URL",
+        "exampleRequestPayload": "Carga útil",
+        "exampleRequestHeaders": "Cabeceras",
+        "createLeadBeforeOptInConfirmation": "Crear cliente potencial antes de la confirmación",
+        "skipOptInConfirmationIfSubscribed": "Omitir confirmación si el cliente potencial ya está en la lista de objetivos",
+        "smtpAccount": "Cuenta SMTP",
+        "inboundEmail": "Cuenta de correo grupal",
+        "duplicateCheck": "Duplicar verificación",
+        "phoneNumberCountry": "Código telefónico del país",
+        "fieldParams": "Parámetros de campo",
+        "formId": "ID del formulario",
+        "formEnabled": "Formulario web",
+        "formUrl": "URL del formulario",
+        "formTitle": "Título del formulario",
+        "formTheme": "Tema del formulario",
+        "formSuccessText": "Texto a mostrar después de enviar el formulario",
+        "formText": "Texto para mostrar en el formulario",
+        "formSuccessRedirectUrl": "URL a la que redirigir después de enviar el formulario",
+        "formLanguage": "Lenguaje utilizado en el formulario",
+        "formFrameAncestors": "Hosts permitidos para incrustar formularios",
+        "formCaptcha": "Utilice Captcha"
+    },
+    "links": {
+        "targetList": "Lista de objetivos",
+        "campaign": "Campaña",
+        "optInConfirmationEmailTemplate": "Plantilla de email de cofirmación de suscripción",
+        "targetTeam": "Equipo objetivo",
+        "inboundEmail": "Cuenta de correo grupal",
+        "logRecords": "Registro"
+    },
+    "labels": {
+        "Create LeadCapture": "Crear punto de entrada",
+        "Generate New API Key": "Generar una nueva clave de API",
+        "Request": "Solicitud",
+        "Confirm Opt-In": "Confirmar suscripción",
+        "Generate New Form ID": "Generar nuevo ID de formulario",
+        "Web Form": "Formulario web"
+    },
+    "messages": {
+        "generateApiKey": "Crear nueva clave de API",
+        "optInConfirmationExpired": "El enlace de confirmación de suscripción ha caducado.",
+        "optInIsConfirmed": "Correo está confirmado."
+    },
+    "tooltips": {
+        "formCaptcha": "Para poder utilizar Captcha, debes configurarlo en **Administración** > **Integraciones**.",
+        "optInConfirmationSuccessMessage": "Markdown es soportado"
+    }
 }

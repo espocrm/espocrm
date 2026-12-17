@@ -1,29 +1,29 @@
 {
-  "insertFromSourceLabels": {
-    "Document": "Insertar documento"
-  },
-  "fields": {
-    "role": "Rol",
-    "related": "Relacionado",
-    "file": "Archivo",
-    "type": "Tipo",
-    "field": "Campo",
-    "sourceId": "Origen ID",
-    "storage": "Almacenamiento",
-    "size": "Tamaño (bytes)",
-    "isBeingUploaded": "Se está cargando"
-  },
-  "options": {
-    "role": {
-      "Attachment": "Adjunto",
-      "Inline Attachment": "Adjunto en linea",
-      "Import File": "Importar archivos",
-      "Export File": "Exportar archivo",
-      "Mail Merge": "Unificación de correo",
-      "Mass Pdf": "Pdf masivo"
+    "fields": {
+        "role": "Rol",
+        "related": "Relacionado",
+        "file": "Archivo",
+        "type": "Tipo",
+        "field": "Campo",
+        "sourceId": "Origen ID",
+        "storage": "Almacenamiento",
+        "size": "Tamaño (bytes)",
+        "isBeingUploaded": "Se está cargando"
+    },
+    "options": {
+        "role": {
+            "Attachment": "Adjunto",
+            "Inline Attachment": "Adjunto en linea",
+            "Import File": "Importar archivos",
+            "Export File": "Exportar archivo",
+            "Mail Merge": "Unificación de correo",
+            "Mass Pdf": "Pdf masivo"
+        }
+    },
+    "insertFromSourceLabels": {
+        "Document": "Insertar documento"
+    },
+    "presetFilters": {
+        "orphan": "Huérfano"
     }
-  },
-  "presetFilters": {
-    "orphan": "Huérfano"
-  }
 }

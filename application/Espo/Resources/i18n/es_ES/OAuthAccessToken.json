@@ -1,0 +1,27 @@
+{
+    "fields": {
+        "identifier": "Identificador",
+        "status": "Estado",
+        "client": "Cliente",
+        "user": "Usuario",
+        "expiresAt": "Caduca el",
+        "scopes": "Alcances"
+    },
+    "links": {
+        "client": "Cliente",
+        "user": "Usuario"
+    },
+    "options": {
+        "status": {
+            "Active": "Activo",
+            "Revoked": "Revocado",
+            "Expired": "Caducado"
+        }
+    },
+    "massActions": {
+        "revoke": "Revocar"
+    },
+    "messages": {
+        "massRevokeDone": "{count} revocados"
+    }
+}

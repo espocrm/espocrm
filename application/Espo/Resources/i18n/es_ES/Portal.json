@@ -1,41 +1,45 @@
 {
-  "fields": {
-    "name": "Nombre",
-    "logo": "Logotipo",
-    "companyLogo": "Logotipo",
-    "isActive": "Está activo",
-    "isDefault": "Portal por defecto",
-    "tabList": "Lista de pestañas",
-    "quickCreateList": "Lista de creación rápida",
-    "theme": "Tema",
-    "language": "Idioma",
-    "dashboardLayout": "Diseño del escritorio",
-    "dateFormat": "Formato de fecha",
-    "timeFormat": "Formato de hora",
-    "timeZone": "Zona horaria",
-    "weekStart": "Primer día de la semana",
-    "defaultCurrency": "Moneda por defecto",
-    "customUrl": "URL personalizada",
-    "customId": "ID personalizado",
-    "layoutSet": "Conjunto de diseño",
-    "authenticationProvider": "Proveedor de autenticación",
-    "authTokenLifetime": "Duración del token de autorización (horas)",
-    "authTokenMaxIdleTime": "Tiempo máximo de inactividad del token de autenticación (horas)",
-    "applicationName": "Nombre de la aplicación"
-  },
-  "links": {
-    "users": "Usuarios",
-    "notes": "Notas",
-    "layoutSet": "Conjunto de diseño",
-    "authenticationProvider": "Proveedor de autenticación"
-  },
-  "tooltips": {
-    "portalRoles": "Los roles del portal indicados se aplicarán a todos los usuarios de este portal.",
-    "layoutSet": "Proporciona la capacidad de tener diseños que difieran de los estándar."
-  },
-  "labels": {
-    "Create Portal": "Crear portal",
-    "User Interface": "Interfaz del Usuario",
-    "Settings": "Ajustes"
-  }
+    "fields": {
+        "name": "Nombre",
+        "logo": "Logotipo",
+        "companyLogo": "Logotipo",
+        "url": "URL",
+        "portalRoles": "Roles",
+        "isActive": "Está activo",
+        "isDefault": "Portal por defecto",
+        "tabList": "Lista de pestañas",
+        "applicationName": "Nombre de la aplicación",
+        "quickCreateList": "Lista de creación rápida",
+        "theme": "Tema",
+        "language": "Idioma",
+        "dashboardLayout": "Diseño del escritorio",
+        "dateFormat": "Formato de fecha",
+        "timeFormat": "Formato de hora",
+        "timeZone": "Zona horaria",
+        "weekStart": "Primer día de la semana",
+        "defaultCurrency": "Moneda por defecto",
+        "layoutSet": "Conjunto de diseño",
+        "authenticationProvider": "Proveedor de autenticación",
+        "customUrl": "URL personalizada",
+        "customId": "ID personalizado",
+        "authTokenLifetime": "Duración del token de autorización (horas)",
+        "authTokenMaxIdleTime": "Tiempo máximo de inactividad del token de autenticación (horas)"
+    },
+    "links": {
+        "users": "Usuarios",
+        "portalRoles": "Roles",
+        "layoutSet": "Conjunto de diseño",
+        "authenticationProvider": "Proveedor de autenticación",
+        "notes": "Notas"
+    },
+    "tooltips": {
+        "layoutSet": "Proporciona la capacidad de tener diseños que difieran de los estándar.",
+        "portalRoles": "Los roles del portal indicados se aplicarán a todos los usuarios de este portal."
+    },
+    "labels": {
+        "Create Portal": "Crear portal",
+        "User Interface": "Interfaz del Usuario",
+        "General": "General",
+        "Settings": "Ajustes"
+    }
 }

@@ -1,13 +1,15 @@
 {
-  "labels": {
-    "Primary": "Principal",
-    "Opted Out": "Se dieron de baja",
-    "Invalid": "Inválido"
-  },
-  "fields": {
-    "invalid": "Inválido"
-  },
-  "presetFilters": {
-    "orphan": "Huérfano"
-  }
+    "labels": {
+        "Primary": "Principal",
+        "Opted Out": "Se dieron de baja",
+        "Invalid": "Inválido"
+    },
+    "fields": {
+        "optOut": "Se dio de baja",
+        "invalid": "Inválido",
+        "lower": "Nombre en minúsculas"
+    },
+    "presetFilters": {
+        "orphan": "Huérfano"
+    }
 }

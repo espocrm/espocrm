@@ -1,0 +1,25 @@
+{
+    "fields": {
+        "hash": "Hash",
+        "status": "Estado",
+        "client": "Cliente",
+        "user": "Usuario",
+        "expiresAt": "Caduca el",
+        "redirectUri": "URI de redirección",
+        "scopes": "Alcances"
+    },
+    "links": {
+        "client": "Cliente",
+        "user": "Usuario"
+    },
+    "options": {
+        "status": {
+            "Active": "Activo",
+            "Revoked": "Revocado",
+            "Expired": "Caducado"
+        }
+    },
+    "massActions": {
+        "revoke": "Revocar"
+    }
+}

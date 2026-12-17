@@ -1,17 +1,17 @@
 {
-  "links": {
-    "users": "Usuarios"
-  },
-  "labels": {
-    "Access": "Acceder",
-    "Create PortalRole": "Crear rol del portal",
-    "Scope Level": "Nivel de acceso a entidades",
-    "Field Level": "Nivel de acceso a campos"
-  },
-  "fields": {
-    "exportPermission": "Permisos de exportación",
-    "massUpdatePermission": "Permiso de actualización masiva",
-    "data": "Datos",
-    "fieldData": "Campo de datos"
-  }
+    "fields": {
+        "exportPermission": "Permisos de exportación",
+        "massUpdatePermission": "Permiso de actualización masiva",
+        "data": "Datos",
+        "fieldData": "Campo de datos"
+    },
+    "links": {
+        "users": "Usuarios"
+    },
+    "labels": {
+        "Access": "Acceder",
+        "Create PortalRole": "Crear rol del portal",
+        "Scope Level": "Nivel de acceso a entidades",
+        "Field Level": "Nivel de acceso a campos"
+    }
 }

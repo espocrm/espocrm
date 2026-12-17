@@ -1,32 +1,30 @@
 {
-  "fields": {
-    "status": "Estado",
-    "executeTime": "Ejecutar a",
-    "attempts": "Intentos restantes",
-    "failedAttempts": "Intentos Fallidos",
-    "serviceName": "Servicio",
-    "methodName": "Método",
-    "scheduledJob": "Tarea Programada",
-    "data": "Datos",
-    "method": "Método",
-    "scheduledJobJob": "Nombre de trabajo programado",
-    "executedAt": "Ejecutado en",
-    "startedAt": "Empezó a las",
-    "targetType": "Tipo de objetivo",
-    "targetId": "ID Objetivo",
-    "number": "Numero",
-    "queue": "Cola",
-    "job": "Trabajo",
-    "group": "Grupo",
-    "className": "Nombre de la clase",
-    "targetGroup": "Grupo objetivo"
-  },
-  "options": {
-    "status": {
-      "Pending": "Pendiente",
-      "Success": "Exitoso",
-      "Running": "Corriendo",
-      "Failed": "Falló"
+    "fields": {
+        "status": "Estado",
+        "executeTime": "Ejecutar a",
+        "executedAt": "Ejecutado en",
+        "startedAt": "Empezó a las",
+        "attempts": "Intentos restantes",
+        "failedAttempts": "Intentos Fallidos",
+        "scheduledJob": "Tarea Programada",
+        "scheduledJobJob": "Nombre de trabajo programado",
+        "data": "Datos",
+        "targetType": "Tipo de objetivo",
+        "targetId": "ID Objetivo",
+        "number": "Numero",
+        "queue": "Cola",
+        "group": "Grupo",
+        "className": "Nombre de la clase",
+        "targetGroup": "Grupo objetivo",
+        "job": "Trabajo",
+        "pid": "PID"
+    },
+    "options": {
+        "status": {
+            "Pending": "Pendiente",
+            "Success": "Exitoso",
+            "Running": "Corriendo",
+            "Failed": "Falló"
+        }
     }
-  }
 }

@@ -1,8 +1,8 @@
 {
-  "fields": {
-    "method": "Método"
-  },
-  "labels": {
-    "Create AuthenticationProvider": "Crear proveedor"
-  }
+    "fields": {
+        "method": "Método"
+    },
+    "labels": {
+        "Create AuthenticationProvider": "Crear proveedor"
+    }
 }

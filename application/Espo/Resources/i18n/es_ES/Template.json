@@ -1,46 +1,54 @@
 {
-  "fields": {
-    "name": "Nombre",
-    "body": "Cuerpo",
-    "entityType": "Tipo de entidad",
-    "header": "Cabecera",
-    "footer": "Pié",
-    "leftMargin": "Margen Izquierdo",
-    "topMargin": "Margen Superior",
-    "rightMargin": "Margen Derecho",
-    "bottomMargin": "Margen Inferior",
-    "printFooter": "Imprimir Pié",
-    "footerPosition": "Posición del Pié",
-    "variables": "Etiquetas disponibles.",
-    "pageOrientation": "Oriteción de página",
-    "pageFormat": "Formato de papel",
-    "fontFace": "Fuente",
-    "pageWidth": "Ancho de página (mm)",
-    "pageHeight": "Altura de página (mm)",
-    "headerPosition": "Posición del encabezado",
-    "printHeader": "Encabezado de impresión",
-    "title": "Título",
-    "style": "Estilo"
-  },
-  "labels": {
-    "Create Template": "Crear plantilla"
-  },
-  "tooltips": {
-    "footer": "Use {pageNumber} para imprimir el número de página.",
-    "variables": "Copie y Pegue la etiqueta necesaria en el encabezado, cuerpo o pie de página."
-  },
-  "options": {
-    "pageOrientation": {
-      "Portrait": "Vertical",
-      "Landscape": "Horizontal"
+    "fields": {
+        "name": "Nombre",
+        "body": "Cuerpo",
+        "entityType": "Tipo de entidad",
+        "header": "Cabecera",
+        "footer": "Pié",
+        "leftMargin": "Margen Izquierdo",
+        "topMargin": "Margen Superior",
+        "rightMargin": "Margen Derecho",
+        "bottomMargin": "Margen Inferior",
+        "printFooter": "Imprimir Pié",
+        "printHeader": "Encabezado de impresión",
+        "footerPosition": "Posición del Pié",
+        "headerPosition": "Posición del encabezado",
+        "variables": "Etiquetas disponibles.",
+        "pageOrientation": "Oriteción de página",
+        "pageFormat": "Formato de papel",
+        "pageWidth": "Ancho de página (mm)",
+        "pageHeight": "Altura de página (mm)",
+        "fontFace": "Fuente",
+        "title": "Título",
+        "style": "Estilo",
+        "status": "Estado",
+        "filename": "Nombre de archivo"
     },
-    "placeholders": {
-      "today": "Hoy (fecha)",
-      "now": "Ahora (fecha/hora)",
-      "pagebreak": "Salto de página"
+    "labels": {
+        "Create Template": "Crear plantilla"
     },
-    "pageFormat": {
-      "Custom": "Personalizada"
+    "options": {
+        "status": {
+            "Active": "Activa",
+            "Inactive": "Inactiva"
+        },
+        "pageOrientation": {
+            "Portrait": "Vertical",
+            "Landscape": "Horizontal"
+        },
+        "pageFormat": {
+            "Custom": "Personalizada"
+        },
+        "placeholders": {
+            "pagebreak": "Salto de página",
+            "today": "Hoy (fecha)",
+            "now": "Ahora (fecha/hora)"
+        }
+    },
+    "tooltips": {
+        "body": "Consulte la [documentación](https://docs.espocrm.com/user-guide/printing-to-pdf/#templates).\n\nUse la vista de código para editar el marcado con precisión.\n\nAtributos de etiqueta adicionales:\n- `x-if`\n- `iterate`",
+        "filename": "Nombre de archivo opcional. Los atributos de la entidad se pueden usar como marcadores de posición.\n\nMarcador de posición adicional:\n- `{{today}}`\n\nEjemplo:\n`Documento_{{today}}_{{name}}`",
+        "footer": "Use {pageNumber} para imprimir el número de página.",
+        "variables": "Copie y Pegue la etiqueta necesaria en el encabezado, cuerpo o pie de página."
     }
-  }
 }

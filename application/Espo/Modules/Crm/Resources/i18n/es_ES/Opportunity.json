@@ -1,53 +1,53 @@
 {
-  "fields": {
-    "name": "Nombre",
-    "account": "Cuenta",
-    "stage": "Etapa de ventas",
-    "amount": "Ingresos esperados",
-    "probability": "Probabilidad de ganar (%)",
-    "leadSource": "Toma de contacto del posible cliente",
-    "doNotCall": "No llamar",
-    "closeDate": "Fecha esperada de cierre",
-    "contacts": "Contactos",
-    "description": "Descripción",
-    "amountConverted": "Cantidad (convertido)",
-    "amountWeightedConverted": "Cantidad Ponderada",
-    "campaign": "Campaña",
-    "originalLead": "Posible cliente de origen",
-    "amountCurrency": "Monto de la Moneda",
-    "contactRole": "Rol de contacto",
-    "lastStage": "Última etapa",
-    "contact": "Contacto (principal)"
-  },
-  "links": {
-    "contacts": "Contactos",
-    "documents": "Documentos",
-    "campaign": "Campaña",
-    "originalLead": "Posible cliente de origen",
-    "contact": "Contacto (principal)"
-  },
-  "options": {
-    "stage": {
-      "Prospecting": "Prospección",
-      "Qualification": "Calificación",
-      "Needs Analysis": "Análisis de necesidades",
-      "Value Proposition": "Propuesta de valor",
-      "Id. Decision Makers": "Identificar tomador de decisiones",
-      "Perception Analysis": "Análisis de percepcion",
-      "Proposal/Price Quote": "Propuesta/Presupuesto",
-      "Negotiation/Review": "Negociación/Revisión",
-      "Closed Won": "Cerrado ganado",
-      "Closed Lost": "Cerrado perdido",
-      "Proposal": "Propuesta",
-      "Negotiation": "Negociación"
+    "fields": {
+        "name": "Nombre",
+        "account": "Cuenta",
+        "stage": "Etapa de ventas",
+        "amount": "Ingresos esperados",
+        "probability": "Probabilidad de ganar (%)",
+        "leadSource": "Toma de contacto del posible cliente",
+        "doNotCall": "No llamar",
+        "closeDate": "Fecha esperada de cierre",
+        "contacts": "Contactos",
+        "contact": "Contacto (principal)",
+        "description": "Descripción",
+        "amountConverted": "Cantidad (convertido)",
+        "amountWeightedConverted": "Cantidad Ponderada",
+        "campaign": "Campaña",
+        "originalLead": "Posible cliente de origen",
+        "amountCurrency": "Monto de la Moneda",
+        "contactRole": "Rol de contacto",
+        "lastStage": "Última etapa"
+    },
+    "links": {
+        "contacts": "Contactos",
+        "contact": "Contacto (principal)",
+        "documents": "Documentos",
+        "campaign": "Campaña",
+        "originalLead": "Posible cliente de origen"
+    },
+    "options": {
+        "stage": {
+            "Prospecting": "Prospección",
+            "Qualification": "Calificación",
+            "Proposal": "Propuesta",
+            "Negotiation": "Negociación",
+            "Needs Analysis": "Análisis de necesidades",
+            "Value Proposition": "Propuesta de valor",
+            "Id. Decision Makers": "Identificar tomador de decisiones",
+            "Perception Analysis": "Análisis de percepcion",
+            "Proposal/Price Quote": "Propuesta/Presupuesto",
+            "Negotiation/Review": "Negociación/Revisión",
+            "Closed Won": "Cerrado ganado",
+            "Closed Lost": "Cerrado perdido"
+        }
+    },
+    "labels": {
+        "Create Opportunity": "Crear oportunidad"
+    },
+    "presetFilters": {
+        "open": "Abiertos",
+        "won": "Ganados",
+        "lost": "Perdido"
     }
-  },
-  "labels": {
-    "Create Opportunity": "Crear oportunidad"
-  },
-  "presetFilters": {
-    "open": "Abiertos",
-    "won": "Ganados",
-    "lost": "Perdido"
-  }
 }

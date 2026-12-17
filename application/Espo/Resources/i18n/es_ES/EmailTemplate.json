@@ -1,33 +1,40 @@
 {
-  "fields": {
-    "name": "Nombre",
-    "status": "Estado",
-    "body": "Cuerpo",
-    "subject": "Asunto",
-    "attachments": "Adjuntos",
-    "oneOff": "Único",
-    "category": "Categoría",
-    "insertField": "Marcadores de posición"
-  },
-  "labels": {
-    "Create EmailTemplate": "Crear plantilla de correo",
-    "Info": "Información",
-    "Available placeholders": "Placeholders disponibles"
-  },
-  "tooltips": {
-    "oneOff": "Marque la casilla si usted va a utilizar esta plantilla solo una vez. Por ejemplo para correo masivo."
-  },
-  "placeholderTexts": {
-    "optOutLink": "un enlace para darse de baja",
-    "today": "El día de hoy",
-    "now": "Fecha y hora actual",
-    "currentYear": "Año actual",
-    "optOutUrl": "URL para un enlace para cancelar la suscripción"
-  },
-  "messages": {
-    "infoText": "Marcadores de posición disponibles:\n\n{optOutUrl} & # 8211; URL para un enlace para darse de baja;\n\n{optOutLink} & # 8211; un enlace para darse de baja."
-  },
-  "presetFilters": {
-    "actual": "Actuales"
-  }
+    "fields": {
+        "name": "Nombre",
+        "status": "Estado",
+        "isHtml": "HTML",
+        "body": "Cuerpo",
+        "subject": "Asunto",
+        "attachments": "Adjuntos",
+        "oneOff": "Único",
+        "category": "Categoría",
+        "insertField": "Marcadores de posición"
+    },
+    "labels": {
+        "Create EmailTemplate": "Crear plantilla de correo",
+        "Info": "Información",
+        "Available placeholders": "Placeholders disponibles"
+    },
+    "options": {
+        "status": {
+            "Active": "Activa",
+            "Inactive": "Inactiva"
+        }
+    },
+    "messages": {
+        "infoText": "Marcadores de posición disponibles:\n\n{optOutUrl} & # 8211; URL para un enlace para darse de baja;\n\n{optOutLink} & # 8211; un enlace para darse de baja."
+    },
+    "tooltips": {
+        "oneOff": "Marque la casilla si usted va a utilizar esta plantilla solo una vez. Por ejemplo para correo masivo."
+    },
+    "presetFilters": {
+        "actual": "Actuales"
+    },
+    "placeholderTexts": {
+        "today": "El día de hoy",
+        "now": "Fecha y hora actual",
+        "currentYear": "Año actual",
+        "optOutUrl": "URL para un enlace para cancelar la suscripción",
+        "optOutLink": "un enlace para darse de baja"
+    }
 }
