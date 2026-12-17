@@ -53,7 +53,8 @@ class Diff
 
         process.chdir(this.espoPath);
 
-        const tagsString = cp.execSync('git tag -l --sort=-v:refname').toString();
+        // The suffix setting sorts pre-releases (e.g. 6.0.0-beta1) below their release (6.0.0).
+        const tagsString = cp.execSync('git -c versionsort.suffix=- tag -l --sort=-v:refname').toString();
         const tagList = tagsString.trim().split("\n");
 
         process.chdir(dirInitial);
@@ -82,9 +83,9 @@ class Diff
 
         const versionFromList = [];
 
-        const majorVersionNumber = version.split('.')[0];
-        const minorVersionNumber = version.split('.')[1];
-        const hotfixVersionNumber = version.split('.')[2];
+        const majorVersionNumber = version.split('-')[0].split('.')[0];
+        const minorVersionNumber = version.split('-')[0].split('.')[1];
+        const hotfixVersionNumber = version.split('-')[0].split('.')[2];
 
         const tagList = this._getTagList()
             .filter(it => {
@@ -120,7 +121,7 @@ class Diff
                 continue;
             }
 
-            if (!~tag.indexOf('beta') && !~tag.indexOf('alpha')) {
+            if (!isPrerelease(tag)) {
                 const minorVersionNumberI = tag.split('.')[1];
 
                 if (minorVersionNumberI !== minorVersionNumber) {
@@ -154,7 +155,7 @@ class Diff
                     continue;
                 }
 
-                if (!~tag.indexOf('beta') && !~tag.indexOf('alpha')) {
+                if (!isPrerelease(tag)) {
                     versionFromList.push(tag);
 
                     if (patchVersionNumberI === '0') {
@@ -164,9 +165,44 @@ class Diff
             }
         }
 
+        for (const tag of this._getClosestPrereleaseVersionList()) {
+            if (!versionFromList.includes(tag)) {
+                versionFromList.push(tag);
+            }
+        }
+
         process.chdir(dirInitial);
 
         return versionFromList;
+    }
+
+    /**
+     * Pre-releases lower than the target version with no release between them and the target.
+     *
+     * @return {string[]}
+     */
+    _getClosestPrereleaseVersionList() {
+        const version = this.getTargetVersion();
+
+        const list = [];
+
+        for (const tag of this._getTagList()) {
+            if (!/^\d+\.\d+\.\d+/.test(tag)) {
+                continue;
+            }
+
+            if (compareVersions(tag, version) >= 0) {
+                continue;
+            }
+
+            if (!isPrerelease(tag)) {
+                break;
+            }
+
+            list.push(tag);
+        }
+
+        return list;
     }
 
     getTargetVersion() {
@@ -1019,6 +1055,54 @@ function deleteDirRecursively(path) {
 
 function execute(command, callback) {
     exec(command, (error, stdout) => callback(stdout));
+}
+
+/**
+ * @param {string} version
+ * @return {boolean}
+ */
+function isPrerelease(version) {
+    return version.includes('-');
+}
+
+/**
+ * Compares versions like `10.2.0`, `10.2.0-beta.1`, `6.0.0-beta1`. A pre-release is lower than its release.
+ *
+ * @param {string} a
+ * @param {string} b
+ * @return {number}
+ */
+function compareVersions(a, b) {
+    const [aCore, ...aRest] = a.split('-');
+    const [bCore, ...bRest] = b.split('-');
+
+    const aParts = aCore.split('.').map(it => parseInt(it));
+    const bParts = bCore.split('.').map(it => parseInt(it));
+
+    for (let i = 0; i < Math.max(aParts.length, bParts.length); i++) {
+        const diff = (aParts[i] || 0) - (bParts[i] || 0);
+
+        if (diff !== 0) {
+            return diff;
+        }
+    }
+
+    const aPre = aRest.join('-');
+    const bPre = bRest.join('-');
+
+    if (aPre === bPre) {
+        return 0;
+    }
+
+    if (!aPre) {
+        return 1;
+    }
+
+    if (!bPre) {
+        return -1;
+    }
+
+    return aPre.localeCompare(bPre, undefined, {numeric: true});
 }
 
 module.exports = Diff;
