@@ -63,13 +63,13 @@ class Diff
     buildClosestUpgradePackages() {
         const versionFromList = this._getPreviousVersionList(true);
 
-        this.buildMultipleUpgradePackages(versionFromList);
+        this.buildMultipleUpgradePackages(versionFromList, this._getLinePackageList());
     }
 
     buildAllUpgradePackages() {
         const versionFromList = this._getPreviousVersionList();
 
-        this.buildMultipleUpgradePackages(versionFromList);
+        this.buildMultipleUpgradePackages(versionFromList, this._getLinePackageList());
     }
 
     _getPreviousVersionList(closest) {
@@ -207,7 +207,16 @@ class Diff
         return this.params.targetVersion ?? (require(this.espoPath + '/package.json') || {}).version;
     }
 
-    buildMultipleUpgradePackages(versionFromList) {
+    /**
+     * @param {string[]} versionFromList
+     * @param {{
+     *     name: string,
+     *     versionFromList: string[],
+     *     acceptableVersions: string[],
+     *     upgradeDataFolder: string,
+     * }[]} [linePackageList]
+     */
+    buildMultipleUpgradePackages(versionFromList, linePackageList = []) {
         const params = this.params;
         const espoPath = this.espoPath;
 
@@ -216,6 +225,12 @@ class Diff
                 const diff = new Diff(espoPath, params);
 
                 await diff.buildUpgradePackage(versionFrom);
+            }
+
+            for (const item of linePackageList) {
+                const diff = new Diff(espoPath, params);
+
+                await diff._buildPackage(item);
             }
         }
 
@@ -227,15 +242,105 @@ class Diff
     }
 
     buildUpgradePackage(versionFrom) {
-        const params = this.params;
-        const espoPath = this.espoPath;
-
         if (!this._versionExists(versionFrom)) {
             throw new Error('Version ' + versionFrom + ' does not exist.');
         }
 
+        const version = this.getTargetVersion();
+
+        let upgradeDataFolder = versionFrom + '-' + version;
+
+        const isMinorVersion =
+            versionFrom.split('.')[1] !== version.split('.')[1] ||
+            versionFrom.split('.')[0] !== version.split('.')[0];
+
+        if (isMinorVersion) {
+            upgradeDataFolder = version.split('.')[0] + '.' + version.split('.')[1];
+        }
+
+        return this._buildPackage({
+            name: this.params.acceptedVersionName || versionFrom,
+            versionFromList: [versionFrom],
+            acceptableVersions: [versionFrom],
+            upgradeDataFolder: upgradeDataFolder,
+        });
+    }
+
+    /**
+     * A package that upgrades any version of the current minor line to the target version.
+     * None if the target is the first version in the line (x.y.0).
+     *
+     * @return {{
+     *     name: string,
+     *     versionFromList: string[],
+     *     acceptableVersions: string[],
+     *     upgradeDataFolder: string,
+     * }[]}
+     */
+    _getLinePackageList() {
+        const version = this.getTargetVersion();
+
+        const [major, minor, patch] = version.split('-')[0].split('.').map(it => parseInt(it));
+
+        if (patch === 0) {
+            return [];
+        }
+
+        const line = major + '.' + minor;
+        const name = line + '.x';
+
+        const getLine = tag => tag.split('-')[0].split('.').slice(0, 2).join('.');
+
+        const versionFromList = this._getTagList()
+            .filter(tag => /^\d+\.\d+\.\d+/.test(tag))
+            .filter(tag => getLine(tag) === line && compareVersions(tag, version) < 0);
+
+        const upgradeDataFolder = name + '-' + version;
+
+        if (!fs.existsSync(this.espoPath + '/upgrades/' + upgradeDataFolder)) {
+            const pairFolderList = versionFromList
+                .map(tag => tag + '-' + version)
+                .filter(folder => fs.existsSync(this.espoPath + '/upgrades/' + folder));
+
+            if (pairFolderList.length) {
+                throw new Error(
+                    "Upgrade data exists in 'upgrades/" + pairFolderList.join("', 'upgrades/") + "', " +
+                    "but not in 'upgrades/" + upgradeDataFolder + "'. " +
+                    "Create it for the " + name + " upgrade package."
+                );
+            }
+        }
+
+        if (!versionFromList.length) {
+            return [];
+        }
+
+        return [{
+            name: name,
+            versionFromList: versionFromList,
+            acceptableVersions: ['>=' + line + '.0 <' + version],
+            upgradeDataFolder: upgradeDataFolder,
+        }];
+    }
+
+    /**
+     * @param {{
+     *     name: string,
+     *     versionFromList: string[],
+     *     acceptableVersions: string[],
+     *     upgradeDataFolder: string,
+     * }} dto
+     * @return {Promise<void>}
+     */
+    _buildPackage(dto) {
+        const params = this.params;
+        const espoPath = this.espoPath;
+
+        const versionFromList = dto.versionFromList;
+        const upgradeDataFolder = dto.upgradeDataFolder;
+
         return new Promise(resolve => {
-            const acceptedVersionName = params.acceptedVersionName || versionFrom;
+            const acceptedVersionName = dto.name;
             const isDev = params.isDev;
             const withVendor = params.withVendor ?? true;
             const forceScripts = params.forceScripts;
@@ -254,16 +359,6 @@ class Diff
             const upgradesPath = currentPath + '/build/upgrades';
             const upgradePath = upgradesPath + '/' + folderName;
             const zipPath = upgradesPath + '/' + folderName + '.zip';
-            let upgradeDataFolder = versionFrom + '-' + version;
-
-
-            const isMinorVersion =
-                versionFrom.split('.')[1] !== version.split('.')[1] ||
-                versionFrom.split('.')[0] !== version.split('.')[0];
-
-            if (isMinorVersion) {
-                upgradeDataFolder = version.split('.')[0] + '.' + version.split('.')[1];
-            }
 
             const upgradeDataFolderPath = currentPath + '/upgrades/' + upgradeDataFolder;
             const upgradeFolderExists = fs.existsSync(upgradeDataFolderPath);
@@ -315,32 +410,39 @@ class Diff
                 }
             }
 
-            const libData = this._getLibData({
-                versionFrom: versionFrom,
-                currentPath: currentPath,
-            });
+            const libFilesToCopy = [];
+            let deleteFileList = [];
 
-            const deleteFileList = this._getDeletedFileList(versionFrom)
-                .concat(libData.filesToDelete)
-                .filter((item, i, list) => list.indexOf(item) === i);
+            for (const versionFrom of versionFromList) {
+                const libData = this._getLibData({
+                    versionFrom: versionFrom,
+                    currentPath: currentPath,
+                });
 
-            const tagList = this._getTagList();
+                libFilesToCopy.push(...libData.filesToCopy);
+
+                deleteFileList.push(...this._getDeletedFileList(versionFrom), ...libData.filesToDelete);
+            }
+
+            deleteFileList = deleteFileList.filter((item, i, list) => list.indexOf(item) === i);
 
             process.chdir(buildPath);
 
-            let fileList = upgradeData.mandatoryFiles || [];
+            let fileList = [...(upgradeData.mandatoryFiles || [])];
 
-            const stdout = cp.execSync('git diff --name-only ' + versionFrom).toString();
+            for (const versionFrom of versionFromList) {
+                const stdout = cp.execSync('git diff --name-only ' + versionFrom).toString();
 
-            (stdout || '').trim().split('\n').forEach(file => {
-                if (file === '') {
-                    return;
-                }
+                (stdout || '').trim().split('\n').forEach(file => {
+                    if (file === '') {
+                        return;
+                    }
 
-                fileList.push(file);
-            });
+                    fileList.push(file);
+                });
+            }
 
-            libData.filesToCopy.forEach(item => fileList.push(item));
+            libFilesToCopy.forEach(item => fileList.push(item));
 
             fileList.push('application/Espo/Resources/defaults.php');
 
@@ -362,7 +464,9 @@ class Diff
                 fileList.push('client/css/espo/' + file);
             });
 
-            fileList = fileList.filter(item => fs.existsSync(item));
+            fileList = fileList
+                .filter((item, i, list) => list.indexOf(item) === i)
+                .filter(item => fs.existsSync(item));
 
             fs.writeFileSync(diffFilePath, fileList.join('\n'));
 
@@ -386,17 +490,7 @@ class Diff
             execute('xargs -a ' + diffFilePath + ' cp -p --parents -t ' + upgradePath + '/files' , () => {
                 const date = this._getCurrentDate();
 
-                let versionList = [];
-
-                tagList.forEach(tag => {
-                    if (tag === versionFrom) {
-                        versionList.push(tag);
-                    }
-
-                    /*if (!tag || tag === version) {
-                        return;
-                    }*/
-                });
+                let versionList = [...dto.acceptableVersions];
 
                 if (isDev) {
                     versionList = [];
@@ -440,7 +534,7 @@ class Diff
 
                 if (withVendor) {
                     this._processVendor({
-                        versionFrom: versionFrom,
+                        versionFromList: versionFromList,
                         currentPath: currentPath,
                         tempFolderPath: tempFolderPath,
                         upgradePath: upgradePath,
@@ -896,35 +990,46 @@ class Diff
     }
 
     _processVendor(dto) {
-        const versionFrom = dto.versionFrom;
+        const versionFromList = dto.versionFromList;
         const currentPath = dto.currentPath;
         const tempFolderPath = dto.tempFolderPath;
         const upgradePath = dto.upgradePath;
 
-        const output = cp.execSync("git show " + versionFrom + " --format=%H").toString();
-        const commitHash = output.trim().split("\n")[3];
-
-        if (!commitHash) {
-            throw new Error("Couldn't find commit hash.");
-        }
-
-        const composerLockOldContents = cp.execSync("git show " + commitHash + ":composer.lock").toString();
-        const composerOldContents = cp.execSync("git show " + commitHash + ":composer.json").toString();
         let composerLockNewContents = cp.execSync("cat " + currentPath + "/composer.lock").toString();
         let composerNewContents = cp.execSync("cat " + currentPath + "/composer.json").toString();
 
         composerNewContents = composerNewContents.replace(/(\r\n)/g, '\n');
         composerLockNewContents = composerLockNewContents.replace(/(\r\n)/g, '\n');
 
-        if (
-            composerLockNewContents === composerLockOldContents &&
-            composerOldContents === composerNewContents
-        ) {
+        /** @type {Record<string, *>[][]} */
+        const oldPackagesList = [];
+
+        for (const versionFrom of versionFromList) {
+            const output = cp.execSync("git show " + versionFrom + " --format=%H").toString();
+            const commitHash = output.trim().split("\n")[3];
+
+            if (!commitHash) {
+                throw new Error("Couldn't find commit hash.");
+            }
+
+            const composerLockOldContents = cp.execSync("git show " + commitHash + ":composer.lock").toString();
+            const composerOldContents = cp.execSync("git show " + commitHash + ":composer.json").toString();
+
+            if (
+                composerLockNewContents === composerLockOldContents &&
+                composerOldContents === composerNewContents
+            ) {
+                continue;
+            }
+
+            oldPackagesList.push(JSON.parse(composerLockOldContents).packages);
+        }
+
+        if (!oldPackagesList.length) {
             return;
         }
 
         const newPackages = JSON.parse(composerLockNewContents).packages;
-        const oldPackages = JSON.parse(composerLockOldContents).packages;
 
         fs.mkdirSync(tempFolderPath);
         fs.mkdirSync(tempFolderPath + '/new');
@@ -959,23 +1064,26 @@ class Diff
                 continue;
             }
 
-            let isFound = false;
             let toAdd = false;
 
-            for (const oItem of oldPackages) {
-                if (oItem.name !== name) {
-                    continue;
+            for (const oldPackages of oldPackagesList) {
+                let isFound = false;
+
+                for (const oItem of oldPackages) {
+                    if (oItem.name !== name) {
+                        continue;
+                    }
+
+                    isFound = true;
+
+                    if (item.version !== oItem.version) {
+                        toAdd = true;
+                    }
                 }
 
-                isFound = true;
-
-                if (item.version !== oItem.version) {
-                     toAdd = true;
+                if (!isFound) {
+                    toAdd = true;
                 }
-            }
-
-            if (!isFound) {
-                toAdd = true;
             }
 
             if (toAdd) {
