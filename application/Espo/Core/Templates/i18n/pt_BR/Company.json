@@ -1,14 +1,14 @@
 {
-  "fields": {
-    "billingAddress": "Endereço de Cobrança",
-    "shippingAddress": "Endereço de Entrega"
-  },
-  "links": {
-    "meetings": "Reuniões",
-    "calls": "Ligações",
-    "tasks": "Tarefas"
-  },
-  "labels": {
-    "Create {entityType}": "Criar {entityTypeTranslated}"
-  }
+    "fields": {
+        "billingAddress": "Endereço de Cobrança",
+        "shippingAddress": "Endereço de Entrega"
+    },
+    "links": {
+        "meetings": "Reuniões",
+        "calls": "Ligações",
+        "tasks": "Tarefas"
+    },
+    "labels": {
+        "Create {entityType}": "Criar {entityTypeTranslated}"
+    }
 }

@@ -1,12 +1,12 @@
 {
-  "fields": {
-    "urlToUse": "Kode untuk menyisipkan bukan URL",
-    "campaign": "Kampanye"
-  },
-  "links": {
-    "campaign": "Kampanye"
-  },
-  "labels": {
-    "Create CampaignTrackingUrl": "Buat Tracking URL"
-  }
+    "fields": {
+        "urlToUse": "Kode untuk menyisipkan bukan URL",
+        "campaign": "Kampanye"
+    },
+    "links": {
+        "campaign": "Kampanye"
+    },
+    "labels": {
+        "Create CampaignTrackingUrl": "Buat Tracking URL"
+    }
 }

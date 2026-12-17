@@ -1,51 +1,51 @@
 {
-  "fields": {
-    "name": "Naam",
-    "parent": "Behorende bij",
-    "status": "Status",
-    "dateStart": "Start Datum",
-    "dateEnd": "Eind Datum",
-    "direction": "Richting",
-    "duration": "Duur",
-    "description": "Beschrijving",
-    "users": "Gebruikers",
-    "contacts": "Contacten",
-    "leads": "Leads",
-    "reminders": "Herinneringen",
-    "account": "Relatie",
-    "acceptanceStatus": "Acceptatiestatus",
-    "uid": "UID"
-  },
-  "options": {
-    "status": {
-      "Planned": "Gepland",
-      "Held": "Gedaan",
-      "Not Held": "Niet gedaan"
+    "fields": {
+        "name": "Naam",
+        "parent": "Behorende bij",
+        "status": "Status",
+        "dateStart": "Start Datum",
+        "dateEnd": "Eind Datum",
+        "direction": "Richting",
+        "duration": "Duur",
+        "description": "Beschrijving",
+        "users": "Gebruikers",
+        "contacts": "Contacten",
+        "leads": "Leads",
+        "reminders": "Herinneringen",
+        "account": "Relatie",
+        "acceptanceStatus": "Acceptatiestatus",
+        "uid": "UID"
     },
-    "direction": {
-      "Outbound": "Uitgaand",
-      "Inbound": "Inkomend"
+    "options": {
+        "status": {
+            "Planned": "Gepland",
+            "Held": "Gedaan",
+            "Not Held": "Niet gedaan"
+        },
+        "direction": {
+            "Outbound": "Uitgaand",
+            "Inbound": "Inkomend"
+        },
+        "acceptanceStatus": {
+            "None": "Geen",
+            "Accepted": "Geaccepteerd",
+            "Declined": "Geweigerd",
+            "Tentative": "Voorlopig"
+        }
     },
-    "acceptanceStatus": {
-      "None": "Geen",
-      "Accepted": "Geaccepteerd",
-      "Declined": "Geweigerd",
-      "Tentative": "Voorlopig"
+    "massActions": {
+        "setHeld": "Gedaan",
+        "setNotHeld": "Niet gedaan"
+    },
+    "labels": {
+        "Create Call": "Creëer Gesprek",
+        "Set Held": "Gedaan",
+        "Set Not Held": "Niet gedaan",
+        "Send Invitations": "Uitnodiging versturen"
+    },
+    "presetFilters": {
+        "planned": "Gepland",
+        "held": "Gedaan",
+        "todays": "Vandaag"
     }
-  },
-  "massActions": {
-    "setHeld": "Gedaan",
-    "setNotHeld": "Niet gedaan"
-  },
-  "labels": {
-    "Create Call": "Creëer Gesprek",
-    "Set Held": "Gedaan",
-    "Set Not Held": "Niet gedaan",
-    "Send Invitations": "Uitnodiging versturen"
-  },
-  "presetFilters": {
-    "planned": "Gepland",
-    "held": "Gedaan",
-    "todays": "Vandaag"
-  }
 }

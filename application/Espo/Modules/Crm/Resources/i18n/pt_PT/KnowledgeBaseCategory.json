@@ -1,10 +1,10 @@
 {
-  "labels": {
-    "Create KnowledgeBaseCategory": "Criar categoria",
-    "Manage Categories": "Gerir Categorias",
-    "Articles": "Artigos"
-  },
-  "links": {
-    "articles": "Artigos"
-  }
+    "labels": {
+        "Create KnowledgeBaseCategory": "Criar categoria",
+        "Manage Categories": "Gerir Categorias",
+        "Articles": "Artigos"
+    },
+    "links": {
+        "articles": "Artigos"
+    }
 }

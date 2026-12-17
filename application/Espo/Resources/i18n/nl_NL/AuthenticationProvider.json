@@ -1,8 +1,8 @@
 {
-  "fields": {
-    "method": "Methode"
-  },
-  "labels": {
-    "Create AuthenticationProvider": "Creëer aanbieder"
-  }
+    "fields": {
+        "method": "Methode"
+    },
+    "labels": {
+        "Create AuthenticationProvider": "Creëer aanbieder"
+    }
 }

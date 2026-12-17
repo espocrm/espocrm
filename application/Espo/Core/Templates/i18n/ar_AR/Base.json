@@ -1,5 +1,5 @@
 {
-  "labels": {
-    "Create {entityType}": "إنشاء {الكيانTypeTranslated}"
-  }
+    "labels": {
+        "Create {entityType}": "إنشاء {الكيانTypeTranslated}"
+    }
 }

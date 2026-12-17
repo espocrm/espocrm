@@ -1,10 +1,10 @@
 {
-  "links": {
-    "meetings": "Срещи",
-    "calls": "Разговори",
-    "tasks": "Задачи"
-  },
-  "labels": {
-    "Create {entityType}": "Създаване на {entityTypeTranslated}"
-  }
+    "links": {
+        "meetings": "Срещи",
+        "calls": "Разговори",
+        "tasks": "Задачи"
+    },
+    "labels": {
+        "Create {entityType}": "Създаване на {entityTypeTranslated}"
+    }
 }

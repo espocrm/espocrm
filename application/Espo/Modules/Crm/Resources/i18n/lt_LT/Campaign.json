@@ -1,89 +1,89 @@
 {
-  "fields": {
-    "name": "Vardas",
-    "description": "Aprašymas",
-    "status": "Statusas",
-    "type": "Tipas",
-    "startDate": "Pradžios data",
-    "endDate": "Pabaigos data",
-    "targetLists": "Adresatų sarašai ",
-    "excludingTargetLists": "Neįtraukti adresatų sąrašų",
-    "sentCount": "Išsiųsta",
-    "openedCount": "Atverta",
-    "clickedCount": "Paspausta",
-    "optedOutCount": "Pasirinkta",
-    "bouncedCount": "Atmesta",
-    "hardBouncedCount": "Griežtai atmestas",
-    "softBouncedCount": "Laikinai atmestas",
-    "leadCreatedCount": "Potencialūs klientai sukurti",
-    "revenue": "Pajamos",
-    "revenueConverted": "Pajamos (konvertuotos)",
-    "budget": "Biudžetas",
-    "budgetConverted": "Biudžetas (kovertuotas)",
-    "contactsTemplate": "Kontaktai šablonas",
-    "leadsTemplate": "Potencialių klientų šablonas",
-    "accountsTemplate": "Sąskaitų šablonas",
-    "usersTemplate": "Vartotojų šablonas",
-    "mailMergeOnlyWithAddress": "Praleisti įrašus be užpildyto adreso",
-    "optedInCount": "Pasirinkta",
-    "budgetCurrency": "Biudžetas Valiuta"
-  },
-  "links": {
-    "targetLists": "Adresatų sąrašai",
-    "excludingTargetLists": "Neįtraukti adresatų sąrašų",
-    "accounts": "Įmonės",
-    "contacts": "Kontaktai",
-    "leads": "Potencialūs klientai",
-    "opportunities": "Galimybės",
-    "massEmails": "Masiniai el. laiškai",
-    "trackingUrls": "Stebėjimo URL",
-    "contactsTemplate": "Kontaktai šablonas",
-    "leadsTemplate": "Potencialių klientų šablonas",
-    "accountsTemplate": "Sąskaitų šablonas",
-    "usersTemplate": "Vartotojų šablonas"
-  },
-  "options": {
-    "type": {
-      "Email": "El. paštas",
-      "Web": "Internetas",
-      "Television": "Televizija",
-      "Radio": "Radijas",
-      "Newsletter": "Naujienlaiškis",
-      "Mail": "Paštas",
-      "Informational Email": "Informacinis el. paštas"
+    "fields": {
+        "name": "Vardas",
+        "description": "Aprašymas",
+        "status": "Statusas",
+        "type": "Tipas",
+        "startDate": "Pradžios data",
+        "endDate": "Pabaigos data",
+        "targetLists": "Adresatų sarašai ",
+        "excludingTargetLists": "Neįtraukti adresatų sąrašų",
+        "sentCount": "Išsiųsta",
+        "openedCount": "Atverta",
+        "clickedCount": "Paspausta",
+        "optedOutCount": "Pasirinkta",
+        "bouncedCount": "Atmesta",
+        "optedInCount": "Pasirinkta",
+        "hardBouncedCount": "Griežtai atmestas",
+        "softBouncedCount": "Laikinai atmestas",
+        "leadCreatedCount": "Potencialūs klientai sukurti",
+        "revenue": "Pajamos",
+        "revenueConverted": "Pajamos (konvertuotos)",
+        "budget": "Biudžetas",
+        "budgetConverted": "Biudžetas (kovertuotas)",
+        "budgetCurrency": "Biudžetas Valiuta",
+        "contactsTemplate": "Kontaktai šablonas",
+        "leadsTemplate": "Potencialių klientų šablonas",
+        "accountsTemplate": "Sąskaitų šablonas",
+        "usersTemplate": "Vartotojų šablonas",
+        "mailMergeOnlyWithAddress": "Praleisti įrašus be užpildyto adreso"
     },
-    "status": {
-      "Planning": "Planuojama",
-      "Active": "Aktyvus",
-      "Inactive": "Neaktyvus",
-      "Complete": "Įvykdyta"
+    "links": {
+        "targetLists": "Adresatų sąrašai",
+        "excludingTargetLists": "Neįtraukti adresatų sąrašų",
+        "accounts": "Įmonės",
+        "contacts": "Kontaktai",
+        "leads": "Potencialūs klientai",
+        "opportunities": "Galimybės",
+        "massEmails": "Masiniai el. laiškai",
+        "trackingUrls": "Stebėjimo URL",
+        "contactsTemplate": "Kontaktai šablonas",
+        "leadsTemplate": "Potencialių klientų šablonas",
+        "accountsTemplate": "Sąskaitų šablonas",
+        "usersTemplate": "Vartotojų šablonas"
+    },
+    "options": {
+        "type": {
+            "Email": "El. paštas",
+            "Informational Email": "Informacinis el. paštas",
+            "Web": "Internetas",
+            "Television": "Televizija",
+            "Radio": "Radijas",
+            "Newsletter": "Naujienlaiškis",
+            "Mail": "Paštas"
+        },
+        "status": {
+            "Planning": "Planuojama",
+            "Active": "Aktyvus",
+            "Inactive": "Neaktyvus",
+            "Complete": "Įvykdyta"
+        }
+    },
+    "labels": {
+        "Create Campaign": "Sukurti kampaniją",
+        "Target Lists": "Adresatų sąrašai",
+        "Statistics": "Statistika",
+        "hard": "kieta",
+        "soft": "minkšta",
+        "Unsubscribe": "Atsisakyti prenumeratos",
+        "Mass Emails": "Masiniai el. laiškai",
+        "Email Templates": "El. laiškų šabonai",
+        "Unsubscribe again": "Atsisakyti prenumeratos dar kartą",
+        "Subscribe again": "Užsisakyti prenumeratą dar kartą",
+        "Create Target List": "Sukurti adresatų sąrašą",
+        "Mail Merge": "Pašto suliejimo",
+        "Generate Mail Merge PDF": "Sukurkite \"Mail Merge PDF\""
+    },
+    "presetFilters": {
+        "active": "Aktyvus"
+    },
+    "messages": {
+        "cannotChangeType": "Negalima pakeisti tipo.",
+        "unsubscribed": "Jūsų el, pašto adresas buvo pašalintas iš mūsų adresatų sąrašo.",
+        "subscribedAgain": "Jūs užsisakėte prenumeratą dar kartą"
+    },
+    "tooltips": {
+        "targetLists": "Adresatai, kurie turėtų gauti laiškus.",
+        "excludingTargetLists": "Adresatai, kurie neturėtų gauti laiškų."
     }
-  },
-  "labels": {
-    "Create Campaign": "Sukurti kampaniją",
-    "Target Lists": "Adresatų sąrašai",
-    "Statistics": "Statistika",
-    "hard": "kieta",
-    "soft": "minkšta",
-    "Unsubscribe": "Atsisakyti prenumeratos",
-    "Mass Emails": "Masiniai el. laiškai",
-    "Email Templates": "El. laiškų šabonai",
-    "Unsubscribe again": "Atsisakyti prenumeratos dar kartą",
-    "Subscribe again": "Užsisakyti prenumeratą dar kartą",
-    "Create Target List": "Sukurti adresatų sąrašą",
-    "Mail Merge": "Pašto suliejimo",
-    "Generate Mail Merge PDF": "Sukurkite \"Mail Merge PDF\""
-  },
-  "presetFilters": {
-    "active": "Aktyvus"
-  },
-  "messages": {
-    "unsubscribed": "Jūsų el, pašto adresas buvo pašalintas iš mūsų adresatų sąrašo.",
-    "subscribedAgain": "Jūs užsisakėte prenumeratą dar kartą",
-    "cannotChangeType": "Negalima pakeisti tipo."
-  },
-  "tooltips": {
-    "targetLists": "Adresatai, kurie turėtų gauti laiškus.",
-    "excludingTargetLists": "Adresatai, kurie neturėtų gauti laiškų."
-  }
 }

@@ -1,61 +1,61 @@
 {
-  "fields": {
-    "name": "Nosaukums",
-    "status": "Statuss",
-    "host": "Resursdators",
-    "username": "Lietotājvārds",
-    "password": "Parole",
-    "port": "Ports",
-    "monitoredFolders": "Pārraudzītās mapes",
-    "fetchSince": "Ienest, sākot ar",
-    "emailAddress": "E-pasta adrese",
-    "sentFolder": "Nosūtīto e-pastu mape",
-    "storeSentEmails": "Uzkrāt nosūtītos e-pastus",
-    "keepFetchedEmailsUnread": "Ienestos e-pastus norādīt kā neizlasītos",
-    "emailFolder": "Ielikt mapē",
-    "useSmtp": "Lietot SMTP",
-    "smtpHost": "SMTP resursdators",
-    "smtpPort": "SMTP port",
-    "smtpAuth": "SMTP autentifikācija",
-    "smtpSecurity": "SMTP drošība",
-    "smtpUsername": "SMTP lietotājvārds",
-    "smtpPassword": "SMTP parole",
-    "useImap": "Ienest e-pastus",
-    "smtpAuthMechanism": "SMTP autentificēšanas mehānisms",
-    "security": "Drošība",
-    "connectedAt": "Savienots ar",
-    "folderMap": "Mapes kartēšana"
-  },
-  "links": {
-    "filters": "Filtri",
-    "emails": "E-pasti"
-  },
-  "options": {
-    "status": {
-      "Active": "Aktīvs",
-      "Inactive": "Neaktīvs"
+    "fields": {
+        "name": "Nosaukums",
+        "status": "Statuss",
+        "host": "Resursdators",
+        "username": "Lietotājvārds",
+        "password": "Parole",
+        "port": "Ports",
+        "monitoredFolders": "Pārraudzītās mapes",
+        "security": "Drošība",
+        "fetchSince": "Ienest, sākot ar",
+        "emailAddress": "E-pasta adrese",
+        "sentFolder": "Nosūtīto e-pastu mape",
+        "storeSentEmails": "Uzkrāt nosūtītos e-pastus",
+        "keepFetchedEmailsUnread": "Ienestos e-pastus norādīt kā neizlasītos",
+        "emailFolder": "Ielikt mapē",
+        "connectedAt": "Savienots ar",
+        "useImap": "Ienest e-pastus",
+        "useSmtp": "Lietot SMTP",
+        "smtpHost": "SMTP resursdators",
+        "smtpPort": "SMTP port",
+        "smtpAuth": "SMTP autentifikācija",
+        "smtpSecurity": "SMTP drošība",
+        "smtpAuthMechanism": "SMTP autentificēšanas mehānisms",
+        "smtpUsername": "SMTP lietotājvārds",
+        "smtpPassword": "SMTP parole",
+        "folderMap": "Mapes kartēšana"
+    },
+    "links": {
+        "filters": "Filtri",
+        "emails": "E-pasti"
+    },
+    "options": {
+        "status": {
+            "Active": "Aktīvs",
+            "Inactive": "Neaktīvs"
+        }
+    },
+    "labels": {
+        "Create EmailAccount": "Izveidot e-pasta kontu",
+        "Main": "Galvenais",
+        "Test Connection": "Testa savienojums",
+        "Send Test Email": "Nosūtīt testa e-pastu"
+    },
+    "presetFilters": {
+        "active": "Aktīvais"
+    },
+    "messages": {
+        "resetFetchData": "E-pasti tiks atkārtoti lejupielādēti, sākot no norādītās dienas. Esošie e-pasti netiks dublēti.",
+        "noFolder": "Kartētā mape neeksistē.",
+        "couldNotConnectToImap": "Nevarēja savienoties ar IMAP serveri",
+        "connectionIsOk": "Savienojums izveidots",
+        "imapNotConnected": "Nevar izveidot savienojumu ar [IMAP kontu](#EmailAccount/view/{id})."
+    },
+    "tooltips": {
+        "useSmtp": "Iespēja sūtīt e-pasta ziņojumus.",
+        "emailAddress": "Lietotāja ierakstam (piešķirtajam lietotājam) jābūt vienādai e-pasta adresei, lai varētu izmantot šo e-pasta kontu sūtīšanai.",
+        "monitoredFolders": "Vairākas mapes cita no citas jāatdala ar komatu.\n\nJūs varat pievienot \"nosūtīto ziņojumu\" mapi, lai sinhronizētu e-pastus, kas nosūtīti no ārējā e-pasta klienta.",
+        "storeSentEmails": "Nosūtītie e-pasti tiks uzglabāti IMAP serverī. E-pasta adreses laukam jāatbilst adresei, no kurienes e-pasti tiks nosūtīti."
     }
-  },
-  "labels": {
-    "Create EmailAccount": "Izveidot e-pasta kontu",
-    "Main": "Galvenais",
-    "Test Connection": "Testa savienojums",
-    "Send Test Email": "Nosūtīt testa e-pastu"
-  },
-  "messages": {
-    "couldNotConnectToImap": "Nevarēja savienoties ar IMAP serveri",
-    "connectionIsOk": "Savienojums izveidots",
-    "imapNotConnected": "Nevar izveidot savienojumu ar [IMAP kontu](#EmailAccount/view/{id}).",
-    "noFolder": "Kartētā mape neeksistē.",
-    "resetFetchData": "E-pasti tiks atkārtoti lejupielādēti, sākot no norādītās dienas. Esošie e-pasti netiks dublēti."
-  },
-  "tooltips": {
-    "storeSentEmails": "Nosūtītie e-pasti tiks uzglabāti IMAP serverī. E-pasta adreses laukam jāatbilst adresei, no kurienes e-pasti tiks nosūtīti.",
-    "useSmtp": "Iespēja sūtīt e-pasta ziņojumus.",
-    "emailAddress": "Lietotāja ierakstam (piešķirtajam lietotājam) jābūt vienādai e-pasta adresei, lai varētu izmantot šo e-pasta kontu sūtīšanai.",
-    "monitoredFolders": "Vairākas mapes cita no citas jāatdala ar komatu.\n\nJūs varat pievienot \"nosūtīto ziņojumu\" mapi, lai sinhronizētu e-pastus, kas nosūtīti no ārējā e-pasta klienta."
-  },
-  "presetFilters": {
-    "active": "Aktīvais"
-  }
 }

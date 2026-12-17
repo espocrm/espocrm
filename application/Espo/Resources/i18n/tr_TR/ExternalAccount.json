@@ -1,6 +1,6 @@
 {
-  "labels": {
-    "Connect": "Bağlan",
-    "Connected": "Bağlandı"
-  }
+    "labels": {
+        "Connect": "Bağlan",
+        "Connected": "Bağlandı"
+    }
 }

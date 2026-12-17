@@ -1,36 +1,36 @@
 {
-  "fields": {
-    "title": "Título",
-    "dateFrom": "Desde",
-    "dateTo": "Até a data",
-    "autorefreshInterval": "Intervalo para auto-atualização",
-    "displayRecords": "Exibir Registros",
-    "isDoubleHeight": "Altura 2x",
-    "mode": "Modo",
-    "enabledScopeList": "O que exibir",
-    "users": "Usuários",
-    "entityType": "Tipo da Entidade",
-    "primaryFilter": "Filtro Primário",
-    "boolFilterList": "Filtros Adicionais",
-    "dateFilter": "Filtro por Data",
-    "skipOwn": "Não mostrar os próprios registros",
-    "text": "Texto",
-    "folder": "Pasta"
-  },
-  "options": {
-    "mode": {
-      "agendaWeek": "Semana (agenda)",
-      "basicWeek": "Semana",
-      "month": "Mês",
-      "basicDay": "Dia",
-      "agendaDay": "Dia (agenda)",
-      "timeline": "Linha do Tempo"
+    "fields": {
+        "title": "Título",
+        "dateFrom": "Desde",
+        "dateTo": "Até a data",
+        "autorefreshInterval": "Intervalo para auto-atualização",
+        "displayRecords": "Exibir Registros",
+        "isDoubleHeight": "Altura 2x",
+        "mode": "Modo",
+        "enabledScopeList": "O que exibir",
+        "users": "Usuários",
+        "entityType": "Tipo da Entidade",
+        "primaryFilter": "Filtro Primário",
+        "boolFilterList": "Filtros Adicionais",
+        "skipOwn": "Não mostrar os próprios registros",
+        "dateFilter": "Filtro por Data",
+        "text": "Texto",
+        "folder": "Pasta"
+    },
+    "options": {
+        "mode": {
+            "agendaWeek": "Semana (agenda)",
+            "basicWeek": "Semana",
+            "month": "Mês",
+            "basicDay": "Dia",
+            "agendaDay": "Dia (agenda)",
+            "timeline": "Linha do Tempo"
+        }
+    },
+    "messages": {
+        "selectEntityType": "Selecione Tipo de Entidade nas opções do painel."
+    },
+    "tooltips": {
+        "skipOwn": "As ações feitas pela sua conta de usuário não serão exibidas."
     }
-  },
-  "messages": {
-    "selectEntityType": "Selecione Tipo de Entidade nas opções do painel."
-  },
-  "tooltips": {
-    "skipOwn": "As ações feitas pela sua conta de usuário não serão exibidas."
-  }
 }

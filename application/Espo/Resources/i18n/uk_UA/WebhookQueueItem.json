@@ -1,7 +1,7 @@
 {
-  "fields": {
-    "event": "Подія",
-    "status": "Статус",
-    "attempts": "Спроби"
-  }
+    "fields": {
+        "event": "Подія",
+        "status": "Статус",
+        "attempts": "Спроби"
+    }
 }

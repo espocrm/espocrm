@@ -1,14 +1,14 @@
 {
-  "labels": {
-    "Create EmailTemplateCategory": "Sınıf Oluştur",
-    "Manage Categories": "Sınıf Yönetimi",
-    "EmailTemplates": "Eposta Şablonları"
-  },
-  "fields": {
-    "order": "Sipariş",
-    "childList": "Alt Liste"
-  },
-  "links": {
-    "emailTemplates": "Eposta şablonları"
-  }
+    "labels": {
+        "Create EmailTemplateCategory": "Sınıf Oluştur",
+        "Manage Categories": "Sınıf Yönetimi",
+        "EmailTemplates": "Eposta Şablonları"
+    },
+    "fields": {
+        "order": "Sipariş",
+        "childList": "Alt Liste"
+    },
+    "links": {
+        "emailTemplates": "Eposta şablonları"
+    }
 }

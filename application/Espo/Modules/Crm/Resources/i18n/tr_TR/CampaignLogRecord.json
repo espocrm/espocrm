@@ -1,42 +1,42 @@
 {
-  "fields": {
-    "action": "Eylem",
-    "actionDate": "Tarih",
-    "data": "Veri",
-    "campaign": "Kampanya",
-    "parent": "Hedef",
-    "object": "Nesne",
-    "application": "Uygulama",
-    "queueItem": "Sıra Öğesi",
-    "stringData": "Dize Verileri",
-    "stringAdditionalData": "Dize Ek Veri",
-    "isTest": "Test mi?"
-  },
-  "links": {
-    "queueItem": "Sıra Öğesi",
-    "parent": "Üst",
-    "object": "Nesne",
-    "campaign": "Kampanya"
-  },
-  "options": {
-    "action": {
-      "Sent": "Gönderildi",
-      "Opened": "Açılmış",
-      "Opted Out": "Devre dışı bırakıldı",
-      "Bounced": "Geri Döndü",
-      "Clicked": "tıklandı",
-      "Lead Created": "Potansiyel Oluşturuldu"
+    "fields": {
+        "action": "Eylem",
+        "actionDate": "Tarih",
+        "data": "Veri",
+        "campaign": "Kampanya",
+        "parent": "Hedef",
+        "object": "Nesne",
+        "application": "Uygulama",
+        "queueItem": "Sıra Öğesi",
+        "stringData": "Dize Verileri",
+        "stringAdditionalData": "Dize Ek Veri",
+        "isTest": "Test mi?"
+    },
+    "links": {
+        "queueItem": "Sıra Öğesi",
+        "parent": "Üst",
+        "object": "Nesne",
+        "campaign": "Kampanya"
+    },
+    "options": {
+        "action": {
+            "Sent": "Gönderildi",
+            "Opened": "Açılmış",
+            "Opted Out": "Devre dışı bırakıldı",
+            "Bounced": "Geri Döndü",
+            "Clicked": "tıklandı",
+            "Lead Created": "Potansiyel Oluşturuldu"
+        }
+    },
+    "labels": {
+        "All": "Hepsi"
+    },
+    "presetFilters": {
+        "sent": "Gönderildi",
+        "opened": "Açılmış",
+        "optedOut": "Devre dışı bırakıldı",
+        "bounced": "Geri Döndü",
+        "clicked": "tıklandı",
+        "leadCreated": "Potansiyel Oluşturuldu"
     }
-  },
-  "labels": {
-    "All": "Hepsi"
-  },
-  "presetFilters": {
-    "sent": "Gönderildi",
-    "opened": "Açılmış",
-    "optedOut": "Devre dışı bırakıldı",
-    "bounced": "Geri Döndü",
-    "clicked": "tıklandı",
-    "leadCreated": "Potansiyel Oluşturuldu"
-  }
 }

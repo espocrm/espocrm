@@ -1,43 +1,43 @@
 {
-  "fields": {
-    "name": "Navn",
-    "description": "Beskrivelse",
-    "entryCount": "Antall enheter",
-    "campaigns": "Kampanjer",
-    "endDate": "Sluttdato",
-    "targetLists": "Målgrupper",
-    "includingActionList": "Inkludert",
-    "excludingActionList": "Eksludert",
-    "optedOutCount": "Antall avmeldte",
-    "targetStatus": "Målstatus",
-    "isOptedOut": "Har reservert seg",
-    "sourceCampaign": "Kildekampanje",
-    "category": "Kategori"
-  },
-  "links": {
-    "accounts": "Kontoer",
-    "contacts": "Kontakter",
-    "leads": "Ledetråder",
-    "campaigns": "Kampanjer",
-    "massEmails": "Masseutsendte eposter",
-    "category": "Kategori"
-  },
-  "options": {
-    "type": {
-      "Email": "Epost",
-      "Web": "Nettside",
-      "Television": "Fjernsyn",
-      "Newsletter": "Nyhetsbrev"
+    "fields": {
+        "name": "Navn",
+        "description": "Beskrivelse",
+        "entryCount": "Antall enheter",
+        "optedOutCount": "Antall avmeldte",
+        "campaigns": "Kampanjer",
+        "endDate": "Sluttdato",
+        "targetLists": "Målgrupper",
+        "includingActionList": "Inkludert",
+        "excludingActionList": "Eksludert",
+        "targetStatus": "Målstatus",
+        "isOptedOut": "Har reservert seg",
+        "sourceCampaign": "Kildekampanje",
+        "category": "Kategori"
     },
-    "targetStatus": {
-      "Opted Out": "Avmeldt",
-      "Listed": "Oppført"
+    "links": {
+        "accounts": "Kontoer",
+        "contacts": "Kontakter",
+        "leads": "Ledetråder",
+        "campaigns": "Kampanjer",
+        "massEmails": "Masseutsendte eposter",
+        "category": "Kategori"
+    },
+    "options": {
+        "type": {
+            "Email": "Epost",
+            "Web": "Nettside",
+            "Television": "Fjernsyn",
+            "Newsletter": "Nyhetsbrev"
+        },
+        "targetStatus": {
+            "Opted Out": "Avmeldt",
+            "Listed": "Oppført"
+        }
+    },
+    "labels": {
+        "Create TargetList": "Opprett målgruppe",
+        "Opted Out": "Avmeldt",
+        "Cancel Opt-Out": "Angre avmelding",
+        "Opt-Out": "Avmeld"
     }
-  },
-  "labels": {
-    "Create TargetList": "Opprett målgruppe",
-    "Opted Out": "Avmeldt",
-    "Cancel Opt-Out": "Angre avmelding",
-    "Opt-Out": "Avmeld"
-  }
 }

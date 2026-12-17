@@ -1,8 +1,8 @@
 {
-  "labels": {
-    "Create EmailTemplateCategory": "Tạo chuyên mục"
-  },
-  "fields": {
-    "order": "Thứ tự"
-  }
+    "labels": {
+        "Create EmailTemplateCategory": "Tạo chuyên mục"
+    },
+    "fields": {
+        "order": "Thứ tự"
+    }
 }

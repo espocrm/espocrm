@@ -1,39 +1,39 @@
 {
-  "fields": {
-    "username": "Потребител",
-    "ipAddress": "IP адрес",
-    "requestTime": "Дата и време на заявката",
-    "createdAt": "Дата и време на заявката",
-    "isDenied": "Е неуспешно",
-    "denialReason": "Причина за отказ",
-    "portal": "Портал",
-    "user": "Потребител",
-    "authToken": "Създаден токън за автентификация",
-    "requestUrl": "URL адрес на заявката",
-    "requestMethod": "Метод на заявката",
-    "authTokenIsActive": "Сесията е активна",
-    "authenticationMethod": "Метод за удостоверяване"
-  },
-  "links": {
-    "authToken": "Създаден токън за автентификация",
-    "user": "Потребител",
-    "portal": "Портал",
-    "actionHistoryRecords": "История за действие"
-  },
-  "presetFilters": {
-    "denied": "Неуспешен",
-    "accepted": "Успешен"
-  },
-  "options": {
-    "denialReason": {
-      "CREDENTIALS": "Невалидни идентификационни данни",
-      "INACTIVE_USER": "Деактивиран потребител",
-      "IS_PORTAL_USER": "Потребителят е към външен портал",
-      "IS_NOT_PORTAL_USER": "Потребителят не е към външен портал",
-      "USER_IS_NOT_IN_PORTAL": "Потребителят не е свързан с този портал",
-      "IS_SYSTEM_USER": "Е системен потребител",
-      "FORBIDDEN": "Забранено",
-      "WRONG_CODE": "Грешен 2FA код"
+    "fields": {
+        "username": "Потребител",
+        "ipAddress": "IP адрес",
+        "requestTime": "Дата и време на заявката",
+        "createdAt": "Дата и време на заявката",
+        "isDenied": "Е неуспешно",
+        "denialReason": "Причина за отказ",
+        "portal": "Портал",
+        "user": "Потребител",
+        "authToken": "Създаден токън за автентификация",
+        "requestUrl": "URL адрес на заявката",
+        "requestMethod": "Метод на заявката",
+        "authTokenIsActive": "Сесията е активна",
+        "authenticationMethod": "Метод за удостоверяване"
+    },
+    "links": {
+        "authToken": "Създаден токън за автентификация",
+        "user": "Потребител",
+        "portal": "Портал",
+        "actionHistoryRecords": "История за действие"
+    },
+    "presetFilters": {
+        "denied": "Неуспешен",
+        "accepted": "Успешен"
+    },
+    "options": {
+        "denialReason": {
+            "CREDENTIALS": "Невалидни идентификационни данни",
+            "WRONG_CODE": "Грешен 2FA код",
+            "INACTIVE_USER": "Деактивиран потребител",
+            "IS_PORTAL_USER": "Потребителят е към външен портал",
+            "IS_NOT_PORTAL_USER": "Потребителят не е към външен портал",
+            "USER_IS_NOT_IN_PORTAL": "Потребителят не е свързан с този портал",
+            "IS_SYSTEM_USER": "Е системен потребител",
+            "FORBIDDEN": "Забранено"
+        }
     }
-  }
 }

@@ -1,38 +1,37 @@
 {
-  "labels": {
-    "Create Document": "Buat Dokumen",
-    "Details": "rincian"
-  },
-  "fields": {
-    "name": "Nama",
-    "file": "Berkas",
-    "type": "Mengetik",
-    "publishDate": "mempublikasikan Tanggal",
-    "expirationDate": "Tanggal kadaluarsa",
-    "description": "Deskripsi",
-    "accounts": "Akun",
-    "folder": "Direktori"
-  },
-  "links": {
-    "accounts": "Akun",
-    "opportunities": "peluang",
-    "folder": "Direktori"
-  },
-  "options": {
-    "status": {
-      "Active": "Aktif",
-      "Draft": "Konsep",
-      "Expired": "kedaluwarsa",
-      "Canceled": "Dibatalkan"
+    "labels": {
+        "Create Document": "Buat Dokumen",
+        "Details": "rincian"
     },
-    "type": {
-      "": "tak satupun",
-      "Contract": "Kontrak",
-      "License Agreement": "Perjanjian lisensi"
+    "fields": {
+        "name": "Nama",
+        "file": "Berkas",
+        "type": "Mengetik",
+        "publishDate": "mempublikasikan Tanggal",
+        "expirationDate": "Tanggal kadaluarsa",
+        "description": "Deskripsi",
+        "accounts": "Akun",
+        "folder": "Direktori"
+    },
+    "links": {
+        "accounts": "Akun",
+        "opportunities": "peluang",
+        "folder": "Direktori"
+    },
+    "options": {
+        "status": {
+            "Active": "Aktif",
+            "Draft": "Konsep",
+            "Expired": "kedaluwarsa",
+            "Canceled": "Dibatalkan"
+        },
+        "type": {
+            "Contract": "Kontrak",
+            "License Agreement": "Perjanjian lisensi"
+        }
+    },
+    "presetFilters": {
+        "active": "Aktif",
+        "draft": "Konsep"
     }
-  },
-  "presetFilters": {
-    "active": "Aktif",
-    "draft": "Konsep"
-  }
 }

@@ -1,9 +1,9 @@
 {
-  "links": {
-    "targetLists": "Kontaktlister"
-  },
-  "fields": {
-    "acceptanceStatusMeetings": "Accept satus (Møde)",
-    "acceptanceStatusCalls": "Accept status (Opkald)"
-  }
+    "fields": {
+        "acceptanceStatusMeetings": "Accept satus (Møde)",
+        "acceptanceStatusCalls": "Accept status (Opkald)"
+    },
+    "links": {
+        "targetLists": "Kontaktlister"
+    }
 }

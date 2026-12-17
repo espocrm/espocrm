@@ -1,57 +1,57 @@
 {
-  "fields": {
-    "name": "Nome",
-    "status": "Stato",
-    "port": "Porta",
-    "monitoredFolders": "Cartelle Monitorate",
-    "fetchSince": "Recupera da",
-    "emailAddress": "Indirizzo email",
-    "sentFolder": "Cartella Inviate",
-    "storeSentEmails": "Conserva Email Inviate",
-    "keepFetchedEmailsUnread": "Mantieni le email non lette",
-    "emailFolder": "Sposta nella Cartella",
-    "useSmtp": "Usa SMTP",
-    "smtpHost": "Host SMTP",
-    "smtpPort": "Porta SMTP",
-    "smtpAuth": "Autenticazione SMTP",
-    "smtpSecurity": "Sicurezza SMTP",
-    "smtpUsername": "Nome utente SMTP",
-    "smtpPassword": "Password SMTP",
-    "useImap": "Scarica email",
-    "smtpAuthMechanism": "Meccanismo di Autenticazione SMTP",
-    "security": "Sicurezza",
-    "connectedAt": "Connesso Alle",
-    "folderMap": "Mappatura cartelle"
-  },
-  "links": {
-    "filters": "Filtri",
-    "emails": "Email"
-  },
-  "options": {
-    "status": {
-      "Active": "Attivo",
-      "Inactive": "Inattivo"
+    "fields": {
+        "name": "Nome",
+        "status": "Stato",
+        "port": "Porta",
+        "monitoredFolders": "Cartelle Monitorate",
+        "security": "Sicurezza",
+        "fetchSince": "Recupera da",
+        "emailAddress": "Indirizzo email",
+        "sentFolder": "Cartella Inviate",
+        "storeSentEmails": "Conserva Email Inviate",
+        "keepFetchedEmailsUnread": "Mantieni le email non lette",
+        "emailFolder": "Sposta nella Cartella",
+        "connectedAt": "Connesso Alle",
+        "useImap": "Scarica email",
+        "useSmtp": "Usa SMTP",
+        "smtpHost": "Host SMTP",
+        "smtpPort": "Porta SMTP",
+        "smtpAuth": "Autenticazione SMTP",
+        "smtpSecurity": "Sicurezza SMTP",
+        "smtpAuthMechanism": "Meccanismo di Autenticazione SMTP",
+        "smtpUsername": "Nome utente SMTP",
+        "smtpPassword": "Password SMTP",
+        "folderMap": "Mappatura cartelle"
+    },
+    "links": {
+        "filters": "Filtri",
+        "emails": "Email"
+    },
+    "options": {
+        "status": {
+            "Active": "Attivo",
+            "Inactive": "Inattivo"
+        }
+    },
+    "labels": {
+        "Create EmailAccount": "Crea Account Email",
+        "Main": "Principale",
+        "Test Connection": "Test della connessione",
+        "Send Test Email": "Invia email di prova"
+    },
+    "presetFilters": {
+        "active": "Attivo"
+    },
+    "messages": {
+        "noFolder": "La cartella mappata non esiste.",
+        "couldNotConnectToImap": "Impossibile connettersi al server IMAP",
+        "connectionIsOk": "La Connessione è Ok",
+        "imapNotConnected": "Impossibile connettersi a [account IMAP](#EmailAccount/view/{id})."
+    },
+    "tooltips": {
+        "useSmtp": "La possibilità di inviare email.",
+        "emailAddress": "Il record utente (utente assegnato) deve avere lo stesso indirizzo email per poter utilizzare questo account di posta elettronica per l'invio.",
+        "monitoredFolders": "Seleziona le cartelle IMAP da importare. Se lo desideri, puoi associarle alle cartelle Espo.\n\nPuoi aggiungere la cartella “Inviati” per sincronizzare le e-mail inviate da un client di posta elettronica esterno.",
+        "storeSentEmails": "Le e-mail inviate verranno archiviate sul server IMAP. Il campo Indirizzo e-mail deve corrispondere all'indirizzo da cui verranno inviate le e-mail."
     }
-  },
-  "labels": {
-    "Create EmailAccount": "Crea Account Email",
-    "Main": "Principale",
-    "Test Connection": "Test della connessione",
-    "Send Test Email": "Invia email di prova"
-  },
-  "messages": {
-    "couldNotConnectToImap": "Impossibile connettersi al server IMAP",
-    "connectionIsOk": "La Connessione è Ok",
-    "imapNotConnected": "Impossibile connettersi a [account IMAP](#EmailAccount/view/{id}).",
-    "noFolder": "La cartella mappata non esiste."
-  },
-  "tooltips": {
-    "storeSentEmails": "Le e-mail inviate verranno archiviate sul server IMAP. Il campo Indirizzo e-mail deve corrispondere all'indirizzo da cui verranno inviate le e-mail.",
-    "useSmtp": "La possibilità di inviare email.",
-    "emailAddress": "Il record utente (utente assegnato) deve avere lo stesso indirizzo email per poter utilizzare questo account di posta elettronica per l'invio.",
-    "monitoredFolders": "Seleziona le cartelle IMAP da importare. Se lo desideri, puoi associarle alle cartelle Espo.\n\nPuoi aggiungere la cartella “Inviati” per sincronizzare le e-mail inviate da un client di posta elettronica esterno."
-  },
-  "presetFilters": {
-    "active": "Attivo"
-  }
 }

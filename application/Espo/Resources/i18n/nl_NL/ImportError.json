@@ -1,24 +1,24 @@
 {
-  "fields": {
-    "type": "Type",
-    "validationFailures": "Validatiefouten",
-    "import": "Import",
-    "rowIndex": "Rij index",
-    "exportRowIndex": "Rij index exporteren",
-    "lineNumber": "Lijnnummer",
-    "exportLineNumber": "Exportregelnummer",
-    "row": "Rij",
-    "entityType": "Type entiteit"
-  },
-  "options": {
-    "type": {
-      "Validation": "Validatie",
-      "Access": "Toegang",
-      "Not-Found": "Niet gevonden"
+    "fields": {
+        "type": "Type",
+        "validationFailures": "Validatiefouten",
+        "import": "Import",
+        "rowIndex": "Rij index",
+        "exportRowIndex": "Rij index exporteren",
+        "lineNumber": "Lijnnummer",
+        "exportLineNumber": "Exportregelnummer",
+        "row": "Rij",
+        "entityType": "Type entiteit"
+    },
+    "options": {
+        "type": {
+            "Validation": "Validatie",
+            "Access": "Toegang",
+            "Not-Found": "Niet gevonden"
+        }
+    },
+    "tooltips": {
+        "lineNumber": "Een regelnummer in de originele CSV.",
+        "exportLineNumber": "Een regelnummer in de export CSV."
     }
-  },
-  "tooltips": {
-    "lineNumber": "Een regelnummer in de originele CSV.",
-    "exportLineNumber": "Een regelnummer in de export CSV."
-  }
 }

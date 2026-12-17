@@ -1,13 +1,13 @@
 {
-  "labels": {
-    "Create Lead": "Sukurti potencialų klientą",
-    "Create Contact": "Sukurti kontaktą",
-    "Create Task": "Sukurti užduotį",
-    "Create Case": "Sukurti atvejį",
-    "Add to Contact": "Pridėti prie kontaktų",
-    "Add to Lead": "Pridėti prie potencialaus kliento"
-  },
-  "fields": {
-    "tasks": "Užduotys"
-  }
+    "labels": {
+        "Create Lead": "Sukurti potencialų klientą",
+        "Create Contact": "Sukurti kontaktą",
+        "Add to Contact": "Pridėti prie kontaktų",
+        "Add to Lead": "Pridėti prie potencialaus kliento",
+        "Create Task": "Sukurti užduotį",
+        "Create Case": "Sukurti atvejį"
+    },
+    "fields": {
+        "tasks": "Užduotys"
+    }
 }

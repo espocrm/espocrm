@@ -1,14 +1,14 @@
 {
-  "fields": {
-    "billingAddress": "Betalingsadresse",
-    "shippingAddress": "Leveringsadresse"
-  },
-  "links": {
-    "meetings": "Møder",
-    "calls": "Opkald",
-    "tasks": "Opgaver"
-  },
-  "labels": {
-    "Create {entityType}": "Opret {entityTypeTranslated} "
-  }
+    "fields": {
+        "billingAddress": "Betalingsadresse",
+        "shippingAddress": "Leveringsadresse"
+    },
+    "links": {
+        "meetings": "Møder",
+        "calls": "Opkald",
+        "tasks": "Opgaver"
+    },
+    "labels": {
+        "Create {entityType}": "Opret {entityTypeTranslated} "
+    }
 }

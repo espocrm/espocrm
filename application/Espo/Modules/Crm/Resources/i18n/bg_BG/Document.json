@@ -1,42 +1,41 @@
 {
-  "labels": {
-    "Create Document": "Създаване на документ",
-    "Details": "Детайли"
-  },
-  "fields": {
-    "name": "Име",
-    "status": "Статус",
-    "file": "Файл",
-    "type": "Тип",
-    "publishDate": "Дата на публикуване",
-    "expirationDate": "Срок на валидност",
-    "description": "Описание",
-    "accounts": "Клиенти",
-    "folder": "Папка"
-  },
-  "links": {
-    "accounts": "Клиенти",
-    "opportunities": "Сделки",
-    "folder": "Папка",
-    "leads": "Потенциални продажби",
-    "contacts": "Контакти"
-  },
-  "options": {
-    "status": {
-      "Active": "Активен",
-      "Draft": "Чернова",
-      "Expired": "Изтекъл",
-      "Canceled": "Отменен"
+    "labels": {
+        "Create Document": "Създаване на документ",
+        "Details": "Детайли"
     },
-    "type": {
-      "": "Нито един",
-      "Contract": "Договор",
-      "NDA": "Споразумение за неразкриване на информация",
-      "License Agreement": "Лицензионно споразумение"
+    "fields": {
+        "name": "Име",
+        "status": "Статус",
+        "file": "Файл",
+        "type": "Тип",
+        "publishDate": "Дата на публикуване",
+        "expirationDate": "Срок на валидност",
+        "description": "Описание",
+        "accounts": "Клиенти",
+        "folder": "Папка"
+    },
+    "links": {
+        "accounts": "Клиенти",
+        "opportunities": "Сделки",
+        "folder": "Папка",
+        "leads": "Потенциални продажби",
+        "contacts": "Контакти"
+    },
+    "options": {
+        "status": {
+            "Active": "Активен",
+            "Draft": "Чернова",
+            "Expired": "Изтекъл",
+            "Canceled": "Отменен"
+        },
+        "type": {
+            "Contract": "Договор",
+            "NDA": "Споразумение за неразкриване на информация",
+            "License Agreement": "Лицензионно споразумение"
+        }
+    },
+    "presetFilters": {
+        "active": "Активни",
+        "draft": "Чернови"
     }
-  },
-  "presetFilters": {
-    "active": "Активни",
-    "draft": "Чернови"
-  }
 }

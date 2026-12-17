@@ -1,74 +1,74 @@
 {
-  "fields": {
-    "name": "Nazwa",
-    "roles": "Rola",
-    "assignmentPermission": "Uprawnienia przypisania",
-    "userPermission": "Uprawnienia użytkownika",
-    "portalPermission": "Uprawnienia do portalu",
-    "groupEmailAccountPermission": "Uprawnienia do grupowego konta e-mail",
-    "exportPermission": "Eksportuj uprawnienia",
-    "dataPrivacyPermission": "Uprawnienia do danych osobowych",
-    "massUpdatePermission": "Uprawnienie do masowej aktualizacji",
-    "followerManagementPermission": "Uprawnienia do zarządzania obserwatorami",
-    "data": "Dane",
-    "fieldData": "Dane pól",
-    "messagePermission": "Uprawnienia do wysyłania wiadomości",
-    "auditPermission": "Uprawnienia do audytu",
-    "mentionPermission": "Uprawnienia do wzmianek",
-    "userCalendarPermission": "Uprawnienia do kalendarzy użytkowników",
-    "lockPermission": "Uprawnienia do blokowania"
-  },
-  "links": {
-    "users": "Użytkownik",
-    "teams": "Zespoły"
-  },
-  "labels": {
-    "Access": "Dostęp",
-    "Create Role": "Utwórz Role",
-    "Scope Level": "Poziom modułów",
-    "Field Level": "Poziom pól",
-    "Baseline": "Bazowa"
-  },
-  "options": {
-    "accessList": {
-      "not-set": "nie ustawiony",
-      "enabled": "włączony",
-      "disabled": "wyłączony"
+    "fields": {
+        "name": "Nazwa",
+        "roles": "Rola",
+        "assignmentPermission": "Uprawnienia przypisania",
+        "userPermission": "Uprawnienia użytkownika",
+        "messagePermission": "Uprawnienia do wysyłania wiadomości",
+        "portalPermission": "Uprawnienia do portalu",
+        "groupEmailAccountPermission": "Uprawnienia do grupowego konta e-mail",
+        "exportPermission": "Eksportuj uprawnienia",
+        "massUpdatePermission": "Uprawnienie do masowej aktualizacji",
+        "followerManagementPermission": "Uprawnienia do zarządzania obserwatorami",
+        "dataPrivacyPermission": "Uprawnienia do danych osobowych",
+        "auditPermission": "Uprawnienia do audytu",
+        "mentionPermission": "Uprawnienia do wzmianek",
+        "userCalendarPermission": "Uprawnienia do kalendarzy użytkowników",
+        "lockPermission": "Uprawnienia do blokowania",
+        "data": "Dane",
+        "fieldData": "Dane pól"
     },
-    "levelList": {
-      "all": "wszystko",
-      "team": "zespół",
-      "account": "Klient",
-      "contact": "kontakt",
-      "own": "własny",
-      "no": "nie",
-      "yes": "tak",
-      "not-set": "nie ustawiony"
+    "links": {
+        "users": "Użytkownik",
+        "teams": "Zespoły"
+    },
+    "tooltips": {
+        "lockPermission": "Pozwala blokować i odblokowywać rekordy.",
+        "messagePermission": "Pozwala wysyłać wiadomości do innych użytkowników.\n\n* wszystko – może wysyłać do wszystkich\n* zespół – może wysyłać tylko do członków swoich zespołów\n* nie – nie może wysyłać",
+        "assignmentPermission": "Pozwala przypisywać rekordy innym użytkownikom.\n\n* wszystko – bez ograniczeń\n* zespół – może przypisywać tylko członkom swoich zespołów\n* nie – może przypisywać tylko sobie",
+        "userPermission": "Pozwala przeglądać Komunikator innych użytkowników. Pozwala użytkownikom sprawdzać poziomy dostępu innych użytkowników do określonych rekordów.",
+        "userCalendarPermission": "Pozwala przeglądać kalendarze innych użytkowników.",
+        "portalPermission": "Dostęp do informacji o portalach, możliwość publikowania wiadomości dla użytkowników portalu.",
+        "groupEmailAccountPermission": "Dostęp do grupowych kont e-mail, możliwość wysyłania wiadomości e-mail przez grupowy SMTP.",
+        "exportPermission": "Pozwala eksportować rekordy.",
+        "massUpdatePermission": "Możliwość masowej aktualizacji rekordów.",
+        "followerManagementPermission": "Pozwala zarządzać obserwatorami określonych rekordów.",
+        "dataPrivacyPermission": "Zezwól na przeglądanie oraz czyszczenie danych osobowych.",
+        "auditPermission": "Pozwala przeglądać dziennik audytu.",
+        "mentionPermission": "Pozwala wspominać innych użytkowników w Komunikatorze.\n\n* wszystko – może wspominać wszystkich\n* zespół – może wspominać tylko członków swoich zespołów\n* nie – nie może wspominać"
+    },
+    "labels": {
+        "Access": "Dostęp",
+        "Create Role": "Utwórz Role",
+        "Scope Level": "Poziom modułów",
+        "Field Level": "Poziom pól",
+        "Baseline": "Bazowa"
+    },
+    "options": {
+        "accessList": {
+            "not-set": "nie ustawiony",
+            "enabled": "włączony",
+            "disabled": "wyłączony"
+        },
+        "levelList": {
+            "all": "wszystko",
+            "team": "zespół",
+            "account": "Klient",
+            "contact": "kontakt",
+            "own": "własny",
+            "no": "nie",
+            "yes": "tak",
+            "not-set": "nie ustawiony"
+        }
+    },
+    "actions": {
+        "read": "Przeczytany",
+        "edit": "Edytuj",
+        "delete": "Usuń",
+        "stream": "Komunikator",
+        "create": "Utwórz"
+    },
+    "messages": {
+        "changesAfterClearCache": "Wszystkie zmiany w dostępie zostaną aktywowany w momencie wyczyszczenia pamięci."
     }
-  },
-  "actions": {
-    "read": "Przeczytany",
-    "edit": "Edytuj",
-    "delete": "Usuń",
-    "stream": "Komunikator",
-    "create": "Utwórz"
-  },
-  "messages": {
-    "changesAfterClearCache": "Wszystkie zmiany w dostępie zostaną aktywowany w momencie wyczyszczenia pamięci."
-  },
-  "tooltips": {
-    "dataPrivacyPermission": "Zezwól na przeglądanie oraz czyszczenie danych osobowych.",
-    "followerManagementPermission": "Pozwala zarządzać obserwatorami określonych rekordów.",
-    "messagePermission": "Pozwala wysyłać wiadomości do innych użytkowników.\n\n* wszystko – może wysyłać do wszystkich\n* zespół – może wysyłać tylko do członków swoich zespołów\n* nie – nie może wysyłać",
-    "assignmentPermission": "Pozwala przypisywać rekordy innym użytkownikom.\n\n* wszystko – bez ograniczeń\n* zespół – może przypisywać tylko członkom swoich zespołów\n* nie – może przypisywać tylko sobie",
-    "portalPermission": "Dostęp do informacji o portalach, możliwość publikowania wiadomości dla użytkowników portalu.",
-    "groupEmailAccountPermission": "Dostęp do grupowych kont e-mail, możliwość wysyłania wiadomości e-mail przez grupowy SMTP.",
-    "exportPermission": "Pozwala eksportować rekordy.",
-    "massUpdatePermission": "Możliwość masowej aktualizacji rekordów.",
-    "auditPermission": "Pozwala przeglądać dziennik audytu.",
-    "mentionPermission": "Pozwala wspominać innych użytkowników w Komunikatorze.\n\n* wszystko – może wspominać wszystkich\n* zespół – może wspominać tylko członków swoich zespołów\n* nie – nie może wspominać",
-    "userPermission": "Pozwala przeglądać Komunikator innych użytkowników. Pozwala użytkownikom sprawdzać poziomy dostępu innych użytkowników do określonych rekordów.",
-    "userCalendarPermission": "Pozwala przeglądać kalendarze innych użytkowników.",
-    "lockPermission": "Pozwala blokować i odblokowywać rekordy."
-  }
 }

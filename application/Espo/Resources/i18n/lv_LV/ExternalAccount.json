@@ -1,11 +1,11 @@
 {
-  "labels": {
-    "Connect": "Savienot",
-    "Connected": "Savienots",
-    "Disconnect": "Atvienojiet",
-    "Disconnected": "Atvienots"
-  },
-  "messages": {
-    "externalAccountNoConnectDisabled": "Integrācijas '{integration}' ārējais konts ir atspējots, jo nav iespējams izveidot savienojumu."
-  }
+    "labels": {
+        "Connect": "Savienot",
+        "Disconnect": "Atvienojiet",
+        "Disconnected": "Atvienots",
+        "Connected": "Savienots"
+    },
+    "messages": {
+        "externalAccountNoConnectDisabled": "Integrācijas '{integration}' ārējais konts ir atspējots, jo nav iespējams izveidot savienojumu."
+    }
 }

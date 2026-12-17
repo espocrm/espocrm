@@ -1,44 +1,44 @@
 {
-  "fields": {
-    "name": "Nazwa",
-    "description": "Opis",
-    "entryCount": "Ilość jednostek",
-    "campaigns": "Kampanie",
-    "endDate": "Data zakończenia",
-    "targetLists": "Listy docelowe",
-    "includingActionList": "Włącznie z",
-    "excludingActionList": "Nie licząc",
-    "optedOutCount": "Liczba rezygnacji",
-    "targetStatus": "Stan docelowy",
-    "isOptedOut": "Zrezygnowano",
-    "sourceCampaign": "Kampania źródłowa",
-    "category": "Kategoria"
-  },
-  "links": {
-    "accounts": "Klienci",
-    "contacts": "Kontakty",
-    "leads": "Potencjalne kontakty",
-    "campaigns": "Kampanie",
-    "massEmails": "Wiadomości masowe",
-    "category": "Kategoria"
-  },
-  "options": {
-    "type": {
-      "Email": "E-mail",
-      "Web": "Strona internetowa",
-      "Television": "Telewizja",
-      "Radio": "Radio",
-      "Newsletter": "Newsletter"
+    "fields": {
+        "name": "Nazwa",
+        "description": "Opis",
+        "entryCount": "Ilość jednostek",
+        "optedOutCount": "Liczba rezygnacji",
+        "campaigns": "Kampanie",
+        "endDate": "Data zakończenia",
+        "targetLists": "Listy docelowe",
+        "includingActionList": "Włącznie z",
+        "excludingActionList": "Nie licząc",
+        "targetStatus": "Stan docelowy",
+        "isOptedOut": "Zrezygnowano",
+        "sourceCampaign": "Kampania źródłowa",
+        "category": "Kategoria"
     },
-    "targetStatus": {
-      "Opted Out": "Wycofał się",
-      "Listed": "Katalogowany"
+    "links": {
+        "accounts": "Klienci",
+        "contacts": "Kontakty",
+        "leads": "Potencjalne kontakty",
+        "campaigns": "Kampanie",
+        "massEmails": "Wiadomości masowe",
+        "category": "Kategoria"
+    },
+    "options": {
+        "type": {
+            "Email": "E-mail",
+            "Web": "Strona internetowa",
+            "Television": "Telewizja",
+            "Radio": "Radio",
+            "Newsletter": "Newsletter"
+        },
+        "targetStatus": {
+            "Opted Out": "Wycofał się",
+            "Listed": "Katalogowany"
+        }
+    },
+    "labels": {
+        "Create TargetList": "Utwórz listę docelową",
+        "Opted Out": "Wypisany",
+        "Cancel Opt-Out": "Anuluj wypisanie",
+        "Opt-Out": "Wypisz się"
     }
-  },
-  "labels": {
-    "Create TargetList": "Utwórz listę docelową",
-    "Opted Out": "Wypisany",
-    "Cancel Opt-Out": "Anuluj wypisanie",
-    "Opt-Out": "Wypisz się"
-  }
 }

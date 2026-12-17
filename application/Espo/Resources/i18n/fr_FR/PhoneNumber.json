@@ -1,10 +1,10 @@
 {
-  "fields": {
-    "optOut": "Désinscrit",
-    "invalid": "Invalide",
-    "numeric": "Donnée numérique"
-  },
-  "presetFilters": {
-    "orphan": "Orphelin"
-  }
+    "fields": {
+        "optOut": "Désinscrit",
+        "invalid": "Invalide",
+        "numeric": "Donnée numérique"
+    },
+    "presetFilters": {
+        "orphan": "Orphelin"
+    }
 }

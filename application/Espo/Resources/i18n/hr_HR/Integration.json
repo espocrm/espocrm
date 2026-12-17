@@ -1,16 +1,16 @@
 {
-  "fields": {
-    "enabled": "Omogućeno",
-    "clientId": "ID klijenta",
-    "clientSecret": "Tajna Klijenta",
-    "redirectUri": "Preusmjeravanje URI",
-    "apiKey": "API ključ"
-  },
-  "messages": {
-    "selectIntegration": "Izaberite neku integraciju iz menija.",
-    "noIntegrations": "Nema integracija je na raspolaganju."
-  },
-  "titles": {
-    "GoogleMaps": "Google mape"
-  }
+    "fields": {
+        "enabled": "Omogućeno",
+        "clientId": "ID klijenta",
+        "clientSecret": "Tajna Klijenta",
+        "redirectUri": "Preusmjeravanje URI",
+        "apiKey": "API ključ"
+    },
+    "titles": {
+        "GoogleMaps": "Google mape"
+    },
+    "messages": {
+        "selectIntegration": "Izaberite neku integraciju iz menija.",
+        "noIntegrations": "Nema integracija je na raspolaganju."
+    }
 }

@@ -1,15 +1,15 @@
 {
-  "messages": {
-    "infoMention": "Ierakstiet **@ lietotājvārds**, lai ierakstītajā amatā minētu lietotāju.",
-    "infoSyntax": "Pieejamā marķēšanas sintakse",
-    "couldNotAddFollowerUserHasNoAccessToStream": "Nevar pievienot lietotāju '{userName}' sekotājiem. Lietotājam nav piekļuves ierakstam 'stream'."
-  },
-  "syntaxItems": {
-    "code": "kods",
-    "multilineCode": "daudzrindu kods",
-    "strongText": "spēcīgs teksts",
-    "emphasizedText": "uzsvērts teksts",
-    "deletedText": "svītrots teksts",
-    "link": "saites teksts"
-  }
+    "messages": {
+        "infoMention": "Ierakstiet **@ lietotājvārds**, lai ierakstītajā amatā minētu lietotāju.",
+        "infoSyntax": "Pieejamā marķēšanas sintakse",
+        "couldNotAddFollowerUserHasNoAccessToStream": "Nevar pievienot lietotāju '{userName}' sekotājiem. Lietotājam nav piekļuves ierakstam 'stream'."
+    },
+    "syntaxItems": {
+        "code": "kods",
+        "multilineCode": "daudzrindu kods",
+        "strongText": "spēcīgs teksts",
+        "emphasizedText": "uzsvērts teksts",
+        "deletedText": "svītrots teksts",
+        "link": "saites teksts"
+    }
 }

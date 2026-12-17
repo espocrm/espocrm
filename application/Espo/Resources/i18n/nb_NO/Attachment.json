@@ -1,28 +1,28 @@
 {
-  "insertFromSourceLabels": {
-    "Document": "Sett inn dokument"
-  },
-  "fields": {
-    "role": "Rolle",
-    "related": "Relatert",
-    "file": "Fil",
-    "field": "Felt",
-    "sourceId": "Kilde-ID",
-    "storage": "Lagring",
-    "size": "Størrelse (byte)",
-    "isBeingUploaded": "Lastes opp"
-  },
-  "options": {
-    "role": {
-      "Attachment": "Vedlegg",
-      "Inline Attachment": "Innebygd vedlegg",
-      "Import File": "Importer fil",
-      "Export File": "Eksporter Fil",
-      "Mail Merge": "E-post Sammenfletting",
-      "Mass Pdf": "Masse-PDF"
+    "fields": {
+        "role": "Rolle",
+        "related": "Relatert",
+        "file": "Fil",
+        "field": "Felt",
+        "sourceId": "Kilde-ID",
+        "storage": "Lagring",
+        "size": "Størrelse (byte)",
+        "isBeingUploaded": "Lastes opp"
+    },
+    "options": {
+        "role": {
+            "Attachment": "Vedlegg",
+            "Inline Attachment": "Innebygd vedlegg",
+            "Import File": "Importer fil",
+            "Export File": "Eksporter Fil",
+            "Mail Merge": "E-post Sammenfletting",
+            "Mass Pdf": "Masse-PDF"
+        }
+    },
+    "insertFromSourceLabels": {
+        "Document": "Sett inn dokument"
+    },
+    "presetFilters": {
+        "orphan": "Foreldreløs"
     }
-  },
-  "presetFilters": {
-    "orphan": "Foreldreløs"
-  }
 }

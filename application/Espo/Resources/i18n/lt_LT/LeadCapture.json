@@ -1,64 +1,64 @@
 {
-  "fields": {
-    "name": "Pavadinimas",
-    "campaign": "Kampanija",
-    "isActive": "Yra aktyvus",
-    "subscribeToTargetList": "Įtraukti į tikslinį sąrašą",
-    "subscribeContactToTargetList": "Įtraukti kontaktą, jei yra",
-    "targetList": "Tikslinis sąrašas",
-    "fieldList": "Išlaidų laukai",
-    "optInConfirmation": "Dvigubas opt-in",
-    "optInConfirmationEmailTemplate": "Sutikimo patvirtinimo el. laiško šablonas",
-    "optInConfirmationLifetime": "Sutikimo patvirtinimo galiojimo laikas (valandos)",
-    "optInConfirmationSuccessMessage": "Tekstas rodomas po patvirtinimo patvirtinimo",
-    "leadSource": "Švino šaltinis",
-    "apiKey": "API raktas",
-    "targetTeam": "Tikslinė komanda",
-    "exampleRequestMethod": "Metodas",
-    "exampleRequestPayload": "Naudingoji apkrova",
-    "createLeadBeforeOptInConfirmation": "Sukurti potencialų klientą prieš patvirtinimą",
-    "duplicateCheck": "Dublikatų tikrinimas",
-    "skipOptInConfirmationIfSubscribed": "Praleisti patvirtinimą, jei potencialus klientas jau įtrauktas į tikslinį sąrašą",
-    "smtpAccount": "SMTP paskyra",
-    "inboundEmail": "Grupės el. pašto paskyra",
-    "exampleRequestHeaders": "Antraštės",
-    "phoneNumberCountry": "Telefono šalies kodas",
-    "fieldParams": "Lauko parametrai",
-    "formId": "Formos ID",
-    "formEnabled": "Interneto forma",
-    "formUrl": "Formos URL adresas",
-    "formSuccessText": "Tekstas, rodomas pateikus formą",
-    "formText": "Formoje rodomas tekstas",
-    "formSuccessRedirectUrl": "URL, į kurį nukreipiama pateikus formą",
-    "formLanguage": "Formoje naudojama kalba",
-    "formFrameAncestors": "Leidžiami domenai formos įterpimui",
-    "formCaptcha": "Naudokite Captcha",
-    "formTitle": "Formos pavadinimas",
-    "formTheme": "Formos tema"
-  },
-  "links": {
-    "targetList": "Tikslinis sąrašas",
-    "campaign": "Kampanija",
-    "optInConfirmationEmailTemplate": "Atsisakyti patvirtinimo el. Laiško šablono",
-    "targetTeam": "Tikslinė komanda",
-    "logRecords": "Prisijungti",
-    "inboundEmail": "Grupės el. pašto paskyra"
-  },
-  "labels": {
-    "Create LeadCapture": "Sukurkite atvykimo tašką",
-    "Generate New API Key": "Sukurti naują API raktą",
-    "Request": "Užklausa",
-    "Confirm Opt-In": "Patvirtinkite pasirinkimą",
-    "Generate New Form ID": "Sukurti naujos formos ID",
-    "Web Form": "Interneto forma"
-  },
-  "messages": {
-    "generateApiKey": "Sukurkite naują API raktą",
-    "optInConfirmationExpired": "Prisijungimo patvirtinimo nuoroda nebegalioja.",
-    "optInIsConfirmed": "Sutikimas patvirtintas."
-  },
-  "tooltips": {
-    "optInConfirmationSuccessMessage": "Palaikomas „Markdown“ formatas.",
-    "formCaptcha": "Kad galėtumėte naudoti Captcha, turite ją sukonfigūruoti skiltyje **Administravimas** > **Susiejimai**."
-  }
+    "fields": {
+        "name": "Pavadinimas",
+        "campaign": "Kampanija",
+        "isActive": "Yra aktyvus",
+        "subscribeToTargetList": "Įtraukti į tikslinį sąrašą",
+        "subscribeContactToTargetList": "Įtraukti kontaktą, jei yra",
+        "targetList": "Tikslinis sąrašas",
+        "fieldList": "Išlaidų laukai",
+        "optInConfirmation": "Dvigubas opt-in",
+        "optInConfirmationEmailTemplate": "Sutikimo patvirtinimo el. laiško šablonas",
+        "optInConfirmationLifetime": "Sutikimo patvirtinimo galiojimo laikas (valandos)",
+        "optInConfirmationSuccessMessage": "Tekstas rodomas po patvirtinimo patvirtinimo",
+        "leadSource": "Švino šaltinis",
+        "apiKey": "API raktas",
+        "targetTeam": "Tikslinė komanda",
+        "exampleRequestMethod": "Metodas",
+        "exampleRequestPayload": "Naudingoji apkrova",
+        "exampleRequestHeaders": "Antraštės",
+        "createLeadBeforeOptInConfirmation": "Sukurti potencialų klientą prieš patvirtinimą",
+        "skipOptInConfirmationIfSubscribed": "Praleisti patvirtinimą, jei potencialus klientas jau įtrauktas į tikslinį sąrašą",
+        "smtpAccount": "SMTP paskyra",
+        "inboundEmail": "Grupės el. pašto paskyra",
+        "duplicateCheck": "Dublikatų tikrinimas",
+        "phoneNumberCountry": "Telefono šalies kodas",
+        "fieldParams": "Lauko parametrai",
+        "formId": "Formos ID",
+        "formEnabled": "Interneto forma",
+        "formUrl": "Formos URL adresas",
+        "formTitle": "Formos pavadinimas",
+        "formTheme": "Formos tema",
+        "formSuccessText": "Tekstas, rodomas pateikus formą",
+        "formText": "Formoje rodomas tekstas",
+        "formSuccessRedirectUrl": "URL, į kurį nukreipiama pateikus formą",
+        "formLanguage": "Formoje naudojama kalba",
+        "formFrameAncestors": "Leidžiami domenai formos įterpimui",
+        "formCaptcha": "Naudokite Captcha"
+    },
+    "links": {
+        "targetList": "Tikslinis sąrašas",
+        "campaign": "Kampanija",
+        "optInConfirmationEmailTemplate": "Atsisakyti patvirtinimo el. Laiško šablono",
+        "targetTeam": "Tikslinė komanda",
+        "inboundEmail": "Grupės el. pašto paskyra",
+        "logRecords": "Prisijungti"
+    },
+    "labels": {
+        "Create LeadCapture": "Sukurkite atvykimo tašką",
+        "Generate New API Key": "Sukurti naują API raktą",
+        "Request": "Užklausa",
+        "Confirm Opt-In": "Patvirtinkite pasirinkimą",
+        "Generate New Form ID": "Sukurti naujos formos ID",
+        "Web Form": "Interneto forma"
+    },
+    "messages": {
+        "generateApiKey": "Sukurkite naują API raktą",
+        "optInConfirmationExpired": "Prisijungimo patvirtinimo nuoroda nebegalioja.",
+        "optInIsConfirmed": "Sutikimas patvirtintas."
+    },
+    "tooltips": {
+        "formCaptcha": "Kad galėtumėte naudoti Captcha, turite ją sukonfigūruoti skiltyje **Administravimas** > **Susiejimai**.",
+        "optInConfirmationSuccessMessage": "Palaikomas „Markdown“ formatas."
+    }
 }

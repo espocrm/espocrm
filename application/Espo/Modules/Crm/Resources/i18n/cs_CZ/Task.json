@@ -1,55 +1,55 @@
 {
-  "fields": {
-    "name": "Název",
-    "parent": "Rodič",
-    "status": "Stav",
-    "dateStart": "Datum zahájení",
-    "dateEnd": "Datum dokončení",
-    "dateStartDate": "Datum zahájení (celý den)",
-    "dateEndDate": "Datum ukončení (celý den)",
-    "priority": "Priorita",
-    "description": "Popis",
-    "isOverdue": "Je zpozděné",
-    "account": "Organizace",
-    "dateCompleted": "Datum dokončení",
-    "attachments": "Přílohy",
-    "reminders": "Připomenutí",
-    "contact": "Kontakt",
-    "originalEmail": "Původní email"
-  },
-  "links": {
-    "attachments": "Přílohy",
-    "account": "Organizace",
-    "contact": "Kontakt"
-  },
-  "options": {
-    "status": {
-      "Not Started": "Nezahájeno",
-      "Started": "Zahájeno",
-      "Completed": "Dokončeno",
-      "Canceled": "Zrušeno",
-      "Deferred": "Odloženo"
+    "fields": {
+        "name": "Název",
+        "parent": "Rodič",
+        "status": "Stav",
+        "dateStart": "Datum zahájení",
+        "dateEnd": "Datum dokončení",
+        "dateStartDate": "Datum zahájení (celý den)",
+        "dateEndDate": "Datum ukončení (celý den)",
+        "priority": "Priorita",
+        "description": "Popis",
+        "isOverdue": "Je zpozděné",
+        "account": "Organizace",
+        "dateCompleted": "Datum dokončení",
+        "attachments": "Přílohy",
+        "reminders": "Připomenutí",
+        "contact": "Kontakt",
+        "originalEmail": "Původní email"
     },
-    "priority": {
-      "Low": "Malá",
-      "Normal": "Normální",
-      "High": "Vysoká",
-      "Urgent": "Urgentní"
+    "links": {
+        "attachments": "Přílohy",
+        "account": "Organizace",
+        "contact": "Kontakt"
+    },
+    "options": {
+        "status": {
+            "Not Started": "Nezahájeno",
+            "Started": "Zahájeno",
+            "Completed": "Dokončeno",
+            "Canceled": "Zrušeno",
+            "Deferred": "Odloženo"
+        },
+        "priority": {
+            "Low": "Malá",
+            "Normal": "Normální",
+            "High": "Vysoká",
+            "Urgent": "Urgentní"
+        }
+    },
+    "labels": {
+        "Create Task": "Vytvořit úkol",
+        "Complete": "Dokončit",
+        "overdue": "Po termínu"
+    },
+    "presetFilters": {
+        "actual": "Aktuální",
+        "completed": "Dokončené",
+        "deferred": "Odložený",
+        "todays": "Dnešní",
+        "overdue": "Zpožděné"
+    },
+    "nameOptions": {
+        "replyToEmail": "Odpovědět na email"
     }
-  },
-  "labels": {
-    "Create Task": "Vytvořit úkol",
-    "Complete": "Dokončit",
-    "overdue": "Po termínu"
-  },
-  "presetFilters": {
-    "completed": "Dokončené",
-    "todays": "Dnešní",
-    "overdue": "Zpožděné",
-    "deferred": "Odložený",
-    "actual": "Aktuální"
-  },
-  "nameOptions": {
-    "replyToEmail": "Odpovědět na email"
-  }
 }

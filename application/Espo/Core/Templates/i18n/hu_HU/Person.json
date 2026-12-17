@@ -1,13 +1,13 @@
 {
-  "fields": {
-    "address": "Cím"
-  },
-  "links": {
-    "meetings": "találkozók",
-    "calls": "felhívja",
-    "tasks": "Feladatok"
-  },
-  "labels": {
-    "Create {entityType}": "{EntityTypeTranslated} létrehozása"
-  }
+    "fields": {
+        "address": "Cím"
+    },
+    "links": {
+        "meetings": "találkozók",
+        "calls": "felhívja",
+        "tasks": "Feladatok"
+    },
+    "labels": {
+        "Create {entityType}": "{EntityTypeTranslated} létrehozása"
+    }
 }

@@ -1,40 +1,40 @@
 {
-  "fields": {
-    "action": "Azione",
-    "actionDate": "Data",
-    "campaign": "Campagna",
-    "parent": "Obiettivo",
-    "object": "Oggetto",
-    "application": "Applicazione",
-    "queueItem": "Articolo in coda",
-    "isTest": "È un Test"
-  },
-  "links": {
-    "queueItem": "Articolo in coda",
-    "parent": "Genitore",
-    "object": "Oggetto"
-  },
-  "options": {
-    "action": {
-      "Sent": "Inviato",
-      "Opened": "Aperto",
-      "Opted Out": "Cancella",
-      "Bounced": "Respinto",
-      "Clicked": "Cliccato",
-      "Lead Created": "Lead Creato",
-      "Opted In": "Iscritto"
+    "fields": {
+        "action": "Azione",
+        "actionDate": "Data",
+        "campaign": "Campagna",
+        "parent": "Obiettivo",
+        "object": "Oggetto",
+        "application": "Applicazione",
+        "queueItem": "Articolo in coda",
+        "isTest": "È un Test"
+    },
+    "links": {
+        "queueItem": "Articolo in coda",
+        "parent": "Genitore",
+        "object": "Oggetto"
+    },
+    "options": {
+        "action": {
+            "Sent": "Inviato",
+            "Opened": "Aperto",
+            "Opted Out": "Cancella",
+            "Bounced": "Respinto",
+            "Clicked": "Cliccato",
+            "Lead Created": "Lead Creato",
+            "Opted In": "Iscritto"
+        }
+    },
+    "labels": {
+        "All": "Tutti"
+    },
+    "presetFilters": {
+        "sent": "Inviato",
+        "opened": "Aperto",
+        "optedOut": "Cancellati",
+        "optedIn": "Iscritto",
+        "bounced": "Respinto",
+        "clicked": "Cliccato",
+        "leadCreated": "Lead Creato"
     }
-  },
-  "labels": {
-    "All": "Tutti"
-  },
-  "presetFilters": {
-    "sent": "Inviato",
-    "opened": "Aperto",
-    "optedOut": "Cancellati",
-    "bounced": "Respinto",
-    "clicked": "Cliccato",
-    "leadCreated": "Lead Creato",
-    "optedIn": "Iscritto"
-  }
 }

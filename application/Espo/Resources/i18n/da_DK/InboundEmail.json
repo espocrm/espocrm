@@ -1,71 +1,71 @@
 {
-  "fields": {
-    "name": "Navn",
-    "emailAddress": "Imailadresse",
-    "assignToUser": "Tildel til Bruger",
-    "host": "Vært",
-    "username": "Brugernavn",
-    "password": "Kodeord",
-    "monitoredFolders": "Overvågede Mapper",
-    "trashFolder": "Papirkurv",
-    "createCase": "Opret Sag",
-    "reply": "Autosvar",
-    "caseDistribution": "Sag Fordeling",
-    "replyEmailTemplate": "Skabelon Besvar-email",
-    "replyFromAddress": "Besvar Fra Adresse",
-    "replyToAddress": "Svar Til Adresse",
-    "replyFromName": "Svar Fra Navn",
-    "targetUserPosition": "Position Målgruppe",
-    "fetchSince": "Hent Siden",
-    "addAllTeamUsers": "For alle teambrugere",
-    "team": "Målteam",
-    "sentFolder": "Sendt mappe",
-    "storeSentEmails": "Gem sendte Emails",
-    "useSmtp": "Brug SMTP",
-    "smtpHost": "SMTP Vært",
-    "smtpSecurity": "SMTP Sikkerhed",
-    "smtpUsername": "SMTP Brugernavne",
-    "smtpPassword": "SMTP password",
-    "fromName": "Fra navn",
-    "smtpIsShared": "SMTP er delt",
-    "smtpIsForMassEmail": "SMTP er for masse-Emails",
-    "useImap": "Hent Emails",
-    "keepFetchedEmailsUnread": "Gør hentede Emails ulæste"
-  },
-  "tooltips": {
-    "reply": "Giv afsender besked om, at deres email er modtaget\n\nKun en email i en bestemt tidsperiode til en modtager for at undgå looping",
-    "createCase": "Opret automatisk en sag fra indkommende emails",
-    "replyToAddress": "Angiv denne malbox emailadresse for at modtage svar her.",
-    "caseDistribution": "Hvordan sager tildeles. Tildelt direkte til brugeren eller til teamet.",
-    "assignToUser": "Bruger sager bliver tildelt.",
-    "team": "Team sager bliver tildelt",
-    "teams": "Teams emails bliver tildelt",
-    "addAllTeamUsers": "Emails vil kunne ses i alle brugeres indbakke i angivne teams.",
-    "monitoredFolders": "Flere mapper skal seperares ved komma",
-    "smtpIsShared": "Hvis markeret, vil brugerne kunne sende e-mails ved hjælp af denne SMTP. Tilgængelighed styres af Roller gennem tilladelsen til gruppens Email-konto.",
-    "smtpIsForMassEmail": "Hvis tjekket, så vil SMTP være tilgænge for masse-Emails",
-    "storeSentEmails": "Sendte emails vil blive gemt på IMAP server"
-  },
-  "links": {
-    "filters": "Filtre",
-    "assignToUser": "Tildel til brugeren"
-  },
-  "options": {
-    "status": {
-      "Active": "Aktiv",
-      "Inactive": "Inaktiv"
+    "fields": {
+        "name": "Navn",
+        "emailAddress": "Imailadresse",
+        "team": "Målteam",
+        "assignToUser": "Tildel til Bruger",
+        "host": "Vært",
+        "username": "Brugernavn",
+        "password": "Kodeord",
+        "monitoredFolders": "Overvågede Mapper",
+        "trashFolder": "Papirkurv",
+        "createCase": "Opret Sag",
+        "reply": "Autosvar",
+        "caseDistribution": "Sag Fordeling",
+        "replyEmailTemplate": "Skabelon Besvar-email",
+        "replyFromAddress": "Besvar Fra Adresse",
+        "replyToAddress": "Svar Til Adresse",
+        "replyFromName": "Svar Fra Navn",
+        "targetUserPosition": "Position Målgruppe",
+        "fetchSince": "Hent Siden",
+        "addAllTeamUsers": "For alle teambrugere",
+        "sentFolder": "Sendt mappe",
+        "storeSentEmails": "Gem sendte Emails",
+        "keepFetchedEmailsUnread": "Gør hentede Emails ulæste",
+        "useImap": "Hent Emails",
+        "useSmtp": "Brug SMTP",
+        "smtpHost": "SMTP Vært",
+        "smtpSecurity": "SMTP Sikkerhed",
+        "smtpUsername": "SMTP Brugernavne",
+        "smtpPassword": "SMTP password",
+        "fromName": "Fra navn",
+        "smtpIsShared": "SMTP er delt",
+        "smtpIsForMassEmail": "SMTP er for masse-Emails"
     },
-    "caseDistribution": {
-      "": "Ingen",
-      "Direct-Assignment": "Direkte tildeling",
-      "Least-Busy": "Mindst-Optaget"
+    "tooltips": {
+        "reply": "Giv afsender besked om, at deres email er modtaget\n\nKun en email i en bestemt tidsperiode til en modtager for at undgå looping",
+        "createCase": "Opret automatisk en sag fra indkommende emails",
+        "replyToAddress": "Angiv denne malbox emailadresse for at modtage svar her.",
+        "caseDistribution": "Hvordan sager tildeles. Tildelt direkte til brugeren eller til teamet.",
+        "assignToUser": "Bruger sager bliver tildelt.",
+        "team": "Team sager bliver tildelt",
+        "teams": "Teams emails bliver tildelt",
+        "addAllTeamUsers": "Emails vil kunne ses i alle brugeres indbakke i angivne teams.",
+        "monitoredFolders": "Flere mapper skal seperares ved komma",
+        "smtpIsShared": "Hvis markeret, vil brugerne kunne sende e-mails ved hjælp af denne SMTP. Tilgængelighed styres af Roller gennem tilladelsen til gruppens Email-konto.",
+        "smtpIsForMassEmail": "Hvis tjekket, så vil SMTP være tilgænge for masse-Emails",
+        "storeSentEmails": "Sendte emails vil blive gemt på IMAP server"
+    },
+    "links": {
+        "filters": "Filtre",
+        "assignToUser": "Tildel til brugeren"
+    },
+    "options": {
+        "status": {
+            "Active": "Aktiv",
+            "Inactive": "Inaktiv"
+        },
+        "caseDistribution": {
+            "": "Ingen",
+            "Direct-Assignment": "Direkte tildeling",
+            "Least-Busy": "Mindst-Optaget"
+        }
+    },
+    "labels": {
+        "Create InboundEmail": "Opret Emailkonto",
+        "Actions": "Handlinger"
+    },
+    "messages": {
+        "couldNotConnectToImap": "Kunne ikke forbinde til IMAPserver"
     }
-  },
-  "labels": {
-    "Create InboundEmail": "Opret Emailkonto",
-    "Actions": "Handlinger"
-  },
-  "messages": {
-    "couldNotConnectToImap": "Kunne ikke forbinde til IMAPserver"
-  }
 }

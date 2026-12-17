@@ -1,33 +1,33 @@
 {
-  "fields": {
-    "title": "Título",
-    "dateFrom": "Fecha desde",
-    "dateTo": "Fecha hasta",
-    "autorefreshInterval": "Intervalo de actualización",
-    "displayRecords": "Mostrar Registros",
-    "isDoubleHeight": "Altitud 2x",
-    "mode": "Modo",
-    "enabledScopeList": "Qué mostrar",
-    "users": "Usuarios",
-    "entityType": "Tipo de Entidad",
-    "primaryFilter": "Filtro Primario",
-    "boolFilterList": "Filtros Adicionales",
-    "sortBy": "Campo para Ordenar",
-    "sortDirection": "Ordenar (dirección)",
-    "expandedLayout": "Formato",
-    "dateFilter": "Filtro de Fecha"
-  },
-  "options": {
-    "mode": {
-      "agendaWeek": "Semana (agenda)",
-      "basicWeek": "Semana",
-      "month": "Mes",
-      "basicDay": "Día",
-      "agendaDay": "Día (agenda)",
-      "timeline": "Cronograma"
+    "fields": {
+        "title": "Título",
+        "dateFrom": "Fecha desde",
+        "dateTo": "Fecha hasta",
+        "autorefreshInterval": "Intervalo de actualización",
+        "displayRecords": "Mostrar Registros",
+        "isDoubleHeight": "Altitud 2x",
+        "mode": "Modo",
+        "enabledScopeList": "Qué mostrar",
+        "users": "Usuarios",
+        "entityType": "Tipo de Entidad",
+        "primaryFilter": "Filtro Primario",
+        "boolFilterList": "Filtros Adicionales",
+        "sortBy": "Campo para Ordenar",
+        "sortDirection": "Ordenar (dirección)",
+        "expandedLayout": "Formato",
+        "dateFilter": "Filtro de Fecha"
+    },
+    "options": {
+        "mode": {
+            "agendaWeek": "Semana (agenda)",
+            "basicWeek": "Semana",
+            "month": "Mes",
+            "basicDay": "Día",
+            "agendaDay": "Día (agenda)",
+            "timeline": "Cronograma"
+        }
+    },
+    "messages": {
+        "selectEntityType": "Seleccionar el Tipo de Entidad en las opciones del panel."
     }
-  },
-  "messages": {
-    "selectEntityType": "Seleccionar el Tipo de Entidad en las opciones del panel."
-  }
 }

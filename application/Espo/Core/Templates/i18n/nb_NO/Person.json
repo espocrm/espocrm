@@ -1,13 +1,13 @@
 {
-  "fields": {
-    "address": "Adresse"
-  },
-  "links": {
-    "meetings": "Møter",
-    "calls": "Samtaler",
-    "tasks": "Oppgaver"
-  },
-  "labels": {
-    "Create {entityType}": "Opprett {entityTypeTranslated}"
-  }
+    "fields": {
+        "address": "Adresse"
+    },
+    "links": {
+        "meetings": "Møter",
+        "calls": "Samtaler",
+        "tasks": "Oppgaver"
+    },
+    "labels": {
+        "Create {entityType}": "Opprett {entityTypeTranslated}"
+    }
 }

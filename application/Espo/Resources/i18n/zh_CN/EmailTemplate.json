@@ -1,34 +1,34 @@
 {
-  "fields": {
-    "name": "名称",
-    "status": "状态",
-    "body": "正文",
-    "subject": "主题",
-    "attachments": "附件",
-    "oneOff": "一次性",
-    "category": "分类"
-  },
-  "labels": {
-    "Create EmailTemplate": "创建邮件模板",
-    "Info": "信息",
-    "Available placeholders": "可用变量"
-  },
-  "tooltips": {
-    "oneOff": "如果此模板你仅用一次则选中此项。例如，批量邮件。"
-  },
-  "placeholderTexts": {
-    "optOutLink": "取消订阅链接",
-    "today": "今天的日期",
-    "now": "当前日期 & 时间",
-    "currentYear": "今年"
-  },
-  "options": {
-    "status": {
-      "Active": "启用",
-      "Inactive": "未启用"
+    "fields": {
+        "name": "名称",
+        "status": "状态",
+        "body": "正文",
+        "subject": "主题",
+        "attachments": "附件",
+        "oneOff": "一次性",
+        "category": "分类"
+    },
+    "labels": {
+        "Create EmailTemplate": "创建邮件模板",
+        "Info": "信息",
+        "Available placeholders": "可用变量"
+    },
+    "options": {
+        "status": {
+            "Active": "启用",
+            "Inactive": "未启用"
+        }
+    },
+    "tooltips": {
+        "oneOff": "如果此模板你仅用一次则选中此项。例如，批量邮件。"
+    },
+    "presetFilters": {
+        "actual": "启用"
+    },
+    "placeholderTexts": {
+        "today": "今天的日期",
+        "now": "当前日期 & 时间",
+        "currentYear": "今年",
+        "optOutLink": "取消订阅链接"
     }
-  },
-  "presetFilters": {
-    "actual": "启用"
-  }
 }

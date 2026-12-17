@@ -1,26 +1,26 @@
 {
-  "fields": {
-    "notSortable": "Nu se poate sorta",
-    "align": "Aliniere",
-    "panelName": "Nume Panou",
-    "style": "Stil",
-    "sticked": "Lipit"
-  },
-  "options": {
-    "align": {
-      "left": "Stânga",
-      "right": "Dreapta"
+    "fields": {
+        "notSortable": "Nu se poate sorta",
+        "align": "Aliniere",
+        "panelName": "Nume Panou",
+        "style": "Stil",
+        "sticked": "Lipit"
     },
-    "style": {
-      "default": "Implicit",
-      "success": "Succes",
-      "danger": "Pericol",
-      "warning": "Avertisment",
-      "primary": "Primar"
+    "options": {
+        "align": {
+            "left": "Stânga",
+            "right": "Dreapta"
+        },
+        "style": {
+            "default": "Implicit",
+            "success": "Succes",
+            "danger": "Pericol",
+            "warning": "Avertisment",
+            "primary": "Primar"
+        }
+    },
+    "labels": {
+        "New panel": "Panou nou",
+        "Layout": "Aspect"
     }
-  },
-  "labels": {
-    "New panel": "Panou nou",
-    "Layout": "Aspect"
-  }
 }

@@ -1,29 +1,29 @@
 {
-  "insertFromSourceLabels": {
-    "Document": "Wstaw dokument"
-  },
-  "fields": {
-    "role": "Rola",
-    "related": "Powiązane",
-    "file": "Plik",
-    "type": "Typ",
-    "field": "Pole",
-    "sourceId": "ID źródła",
-    "storage": "Pamięć",
-    "size": "Rozmiar (bajty)",
-    "isBeingUploaded": "Jest przesyłany"
-  },
-  "options": {
-    "role": {
-      "Attachment": "Załącznik",
-      "Inline Attachment": "Załącznik wbudowany",
-      "Import File": "Importuj plik",
-      "Export File": "Eksportuj plik",
-      "Mail Merge": "Łączenie maili",
-      "Mass Pdf": "Masowy PDF"
+    "fields": {
+        "role": "Rola",
+        "related": "Powiązane",
+        "file": "Plik",
+        "type": "Typ",
+        "field": "Pole",
+        "sourceId": "ID źródła",
+        "storage": "Pamięć",
+        "size": "Rozmiar (bajty)",
+        "isBeingUploaded": "Jest przesyłany"
+    },
+    "options": {
+        "role": {
+            "Attachment": "Załącznik",
+            "Inline Attachment": "Załącznik wbudowany",
+            "Import File": "Importuj plik",
+            "Export File": "Eksportuj plik",
+            "Mail Merge": "Łączenie maili",
+            "Mass Pdf": "Masowy PDF"
+        }
+    },
+    "insertFromSourceLabels": {
+        "Document": "Wstaw dokument"
+    },
+    "presetFilters": {
+        "orphan": "Sierota"
     }
-  },
-  "presetFilters": {
-    "orphan": "Sierota"
-  }
 }

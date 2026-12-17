@@ -1,8 +1,8 @@
 {
-  "fields": {
-    "method": "Metodas"
-  },
-  "labels": {
-    "Create AuthenticationProvider": "Sukurti teikėją"
-  }
+    "fields": {
+        "method": "Metodas"
+    },
+    "labels": {
+        "Create AuthenticationProvider": "Sukurti teikėją"
+    }
 }

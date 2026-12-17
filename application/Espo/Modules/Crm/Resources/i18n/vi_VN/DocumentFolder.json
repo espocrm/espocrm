@@ -1,9 +1,9 @@
 {
-  "labels": {
-    "Manage Categories": "Quản lý thư mục",
-    "Documents": "Tài liệu"
-  },
-  "links": {
-    "documents": "Tài liệu"
-  }
+    "labels": {
+        "Manage Categories": "Quản lý thư mục",
+        "Documents": "Tài liệu"
+    },
+    "links": {
+        "documents": "Tài liệu"
+    }
 }

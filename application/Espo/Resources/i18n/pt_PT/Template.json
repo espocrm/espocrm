@@ -1,45 +1,45 @@
 {
-  "fields": {
-    "name": "Nome",
-    "body": "Corpo",
-    "entityType": "Tipo de Entidade",
-    "header": "Cabeçalho",
-    "footer": "Rodapé",
-    "leftMargin": "Margem esquerda",
-    "topMargin": "Margem superior",
-    "rightMargin": "Margem direita",
-    "bottomMargin": "Margem inferior",
-    "printFooter": "Imprimir rodapé",
-    "footerPosition": "Posição do Rodapé",
-    "variables": "Espaços reservados disponíveis",
-    "pageOrientation": "Orientação da página",
-    "pageFormat": "Formato folha",
-    "fontFace": "Tipo de letra",
-    "pageWidth": "Largura da página (mm)",
-    "pageHeight": "Altura da página (mm)",
-    "headerPosition": "Posição do cabeçalho",
-    "printHeader": "Imprimir cabeçalho",
-    "title": "Título"
-  },
-  "labels": {
-    "Create Template": "Criar template"
-  },
-  "tooltips": {
-    "footer": "Use {pageNumber} para imprimir o número da página",
-    "variables": "Copie e cole o placeholder necessário para Cabeçalho, Corpo ou Rodapé."
-  },
-  "options": {
-    "pageOrientation": {
-      "Portrait": "Vertical",
-      "Landscape": "Horizontal"
+    "fields": {
+        "name": "Nome",
+        "body": "Corpo",
+        "entityType": "Tipo de Entidade",
+        "header": "Cabeçalho",
+        "footer": "Rodapé",
+        "leftMargin": "Margem esquerda",
+        "topMargin": "Margem superior",
+        "rightMargin": "Margem direita",
+        "bottomMargin": "Margem inferior",
+        "printFooter": "Imprimir rodapé",
+        "printHeader": "Imprimir cabeçalho",
+        "footerPosition": "Posição do Rodapé",
+        "headerPosition": "Posição do cabeçalho",
+        "variables": "Espaços reservados disponíveis",
+        "pageOrientation": "Orientação da página",
+        "pageFormat": "Formato folha",
+        "pageWidth": "Largura da página (mm)",
+        "pageHeight": "Altura da página (mm)",
+        "fontFace": "Tipo de letra",
+        "title": "Título"
     },
-    "placeholders": {
-      "today": "Hoje (data)",
-      "now": "Agora (data-hora)",
-      "pagebreak": "Quebra de página"
+    "labels": {
+        "Create Template": "Criar template"
     },
-    "pageFormat": {
-      "Custom": "Customizado"
+    "options": {
+        "pageOrientation": {
+            "Portrait": "Vertical",
+            "Landscape": "Horizontal"
+        },
+        "pageFormat": {
+            "Custom": "Customizado"
+        },
+        "placeholders": {
+            "pagebreak": "Quebra de página",
+            "today": "Hoje (data)",
+            "now": "Agora (data-hora)"
+        }
+    },
+    "tooltips": {
+        "footer": "Use {pageNumber} para imprimir o número da página",
+        "variables": "Copie e cole o placeholder necessário para Cabeçalho, Corpo ou Rodapé."
     }
-  }
 }

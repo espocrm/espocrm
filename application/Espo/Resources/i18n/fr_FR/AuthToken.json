@@ -1,15 +1,15 @@
 {
-  "fields": {
-    "user": "Utilisateur",
-    "ipAddress": "Adresse IP",
-    "lastAccess": "Dernière date d'accès",
-    "createdAt": "Date de connexion",
-    "isActive": "Actif"
-  },
-  "links": {
-    "actionHistoryRecords": "Historique Action"
-  },
-  "massActions": {
-    "setInactive": "Passer en inactif"
-  }
+    "fields": {
+        "user": "Utilisateur",
+        "ipAddress": "Adresse IP",
+        "lastAccess": "Dernière date d'accès",
+        "createdAt": "Date de connexion",
+        "isActive": "Actif"
+    },
+    "links": {
+        "actionHistoryRecords": "Historique Action"
+    },
+    "massActions": {
+        "setInactive": "Passer en inactif"
+    }
 }

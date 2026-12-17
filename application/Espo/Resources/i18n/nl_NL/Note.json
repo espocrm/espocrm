@@ -1,67 +1,67 @@
 {
-  "fields": {
-    "post": "Post",
-    "attachments": "Bijlagen",
-    "targetType": "Doel",
-    "teams": "Groepen",
-    "users": "Gebruikers",
-    "portals": "Portals",
-    "type": "Type",
-    "isGlobal": "Is globaal",
-    "isInternal": "Is intern (voor interne gebruikers)",
-    "related": "Verwant",
-    "createdByGender": "Gemaakt door geslacht",
-    "data": "Data",
-    "number": "Nummer",
-    "isPinned": "Is vastgemaakt"
-  },
-  "filters": {
-    "all": "Alle",
-    "posts": "Berichten",
-    "updates": "Updates",
-    "activity": "Activiteit"
-  },
-  "messages": {
-    "writeMessage": "Schrijf je bericht hier",
-    "pinnedMaxCountExceeded": "Kan geen notities meer vastpinnen. Het maximaal toegestane aantal is {count}."
-  },
-  "options": {
-    "type": {
-      "Post": "Post",
-      "Create": "Creër",
-      "CreateRelated": "Gerelateerde creëren",
-      "Update": "Update",
-      "Status": "Status",
-      "Assign": "Toewijzen",
-      "Relate": "Koppel",
-      "Unrelate": "Ontkoppel",
-      "EmailReceived": "Email ontvangen",
-      "EmailSent": "Email verstuurd"
+    "fields": {
+        "post": "Post",
+        "attachments": "Bijlagen",
+        "targetType": "Doel",
+        "teams": "Groepen",
+        "users": "Gebruikers",
+        "portals": "Portals",
+        "type": "Type",
+        "isGlobal": "Is globaal",
+        "isInternal": "Is intern (voor interne gebruikers)",
+        "isPinned": "Is vastgemaakt",
+        "related": "Verwant",
+        "createdByGender": "Gemaakt door geslacht",
+        "data": "Data",
+        "number": "Nummer"
     },
-    "targetType": {
-      "self": "Zelf",
-      "users": "Gebruikers",
-      "teams": "Teams",
-      "all": "Alle interne gebruikers",
-      "portals": "Portaal Gebruikers"
+    "filters": {
+        "all": "Alle",
+        "posts": "Berichten",
+        "updates": "Updates",
+        "activity": "Activiteit"
+    },
+    "options": {
+        "targetType": {
+            "self": "Zelf",
+            "users": "Gebruikers",
+            "teams": "Teams",
+            "all": "Alle interne gebruikers",
+            "portals": "Portaal Gebruikers"
+        },
+        "type": {
+            "Post": "Post",
+            "Create": "Creër",
+            "CreateRelated": "Gerelateerde creëren",
+            "Update": "Update",
+            "Status": "Status",
+            "Assign": "Toewijzen",
+            "Relate": "Koppel",
+            "Unrelate": "Ontkoppel",
+            "EmailReceived": "Email ontvangen",
+            "EmailSent": "Email verstuurd"
+        }
+    },
+    "labels": {
+        "View Posts": "Posts bekijken",
+        "View Attachments": "Bekijk bijlagen",
+        "View Activity": "Activiteit bekijken",
+        "Pin": "Pin",
+        "Unpin": "Ontpin",
+        "Pinned": "Vastgezet",
+        "Quote Reply": "Quote Beantwoorden"
+    },
+    "messages": {
+        "writeMessage": "Schrijf je bericht hier",
+        "pinnedMaxCountExceeded": "Kan geen notities meer vastpinnen. Het maximaal toegestane aantal is {count}."
+    },
+    "links": {
+        "portals": "Portalen",
+        "attachments": "Bijlagen",
+        "superParent": "Behorende bij",
+        "related": "Verwant"
+    },
+    "otherFields": {
+        "to": "Aan"
     }
-  },
-  "links": {
-    "superParent": "Behorende bij",
-    "related": "Verwant",
-    "portals": "Portalen",
-    "attachments": "Bijlagen"
-  },
-  "labels": {
-    "View Posts": "Posts bekijken",
-    "View Activity": "Activiteit bekijken",
-    "Pin": "Pin",
-    "Unpin": "Ontpin",
-    "Pinned": "Vastgezet",
-    "Quote Reply": "Quote Beantwoorden",
-    "View Attachments": "Bekijk bijlagen"
-  },
-  "otherFields": {
-    "to": "Aan"
-  }
 }

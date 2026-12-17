@@ -1,13 +1,13 @@
 {
-  "fields": {
-    "address": "Adres "
-  },
-  "links": {
-    "meetings": "Toplantılar",
-    "calls": "(Seslenme)",
-    "tasks": "Görevler"
-  },
-  "labels": {
-    "Create {entityType}": "{entityTypeTranslated} oluştur"
-  }
+    "fields": {
+        "address": "Adres "
+    },
+    "links": {
+        "meetings": "Toplantılar",
+        "calls": "(Seslenme)",
+        "tasks": "Görevler"
+    },
+    "labels": {
+        "Create {entityType}": "{entityTypeTranslated} oluştur"
+    }
 }

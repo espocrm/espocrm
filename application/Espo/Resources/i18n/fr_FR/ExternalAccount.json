@@ -1,11 +1,11 @@
 {
-  "labels": {
-    "Connect": "Connecter",
-    "Connected": "Connecté",
-    "Disconnect": "Déconnecter",
-    "Disconnected": "Déconnecté"
-  },
-  "messages": {
-    "externalAccountNoConnectDisabled": "Le compte externe de l'intégration '{integration}' a été désactivé en raison de l'impossibilité de se connecter."
-  }
+    "labels": {
+        "Connect": "Connecter",
+        "Disconnect": "Déconnecter",
+        "Disconnected": "Déconnecté",
+        "Connected": "Connecté"
+    },
+    "messages": {
+        "externalAccountNoConnectDisabled": "Le compte externe de l'intégration '{integration}' a été désactivé en raison de l'impossibilité de se connecter."
+    }
 }

@@ -1,71 +1,71 @@
 {
-  "fields": {
-    "name": "Navn",
-    "roles": "Roller",
-    "assignmentPermission": "Tildelingsrettigheter",
-    "userPermission": "Brukerrettigheter",
-    "portalPermission": "Portalrettigheter",
-    "groupEmailAccountPermission": "Tillatelse for gruppe-e-postkonto",
-    "exportPermission": "Eksporter Tillatelser",
-    "dataPrivacyPermission": "Tillatelse for personvern",
-    "massUpdatePermission": "Endre utvalgte Tillatelse",
-    "followerManagementPermission": "Tillatelse for følgeradministrasjon",
-    "fieldData": "Feltdata",
-    "messagePermission": "Meldingstillatelse",
-    "auditPermission": "Revisjonstillatelse",
-    "mentionPermission": "Tillatelse for omtale",
-    "userCalendarPermission": "Tillatelse for brukerkalender"
-  },
-  "links": {
-    "users": "Brukere",
-    "teams": "Grupper"
-  },
-  "labels": {
-    "Access": "Tilgang",
-    "Create Role": "Opprett rolle",
-    "Scope Level": "Omfangsnivå",
-    "Field Level": "Feltnivå",
-    "Baseline": "Basislinje"
-  },
-  "options": {
-    "accessList": {
-      "not-set": "udefinert",
-      "enabled": "aktivert",
-      "disabled": "deaktivert"
+    "fields": {
+        "name": "Navn",
+        "roles": "Roller",
+        "assignmentPermission": "Tildelingsrettigheter",
+        "userPermission": "Brukerrettigheter",
+        "messagePermission": "Meldingstillatelse",
+        "portalPermission": "Portalrettigheter",
+        "groupEmailAccountPermission": "Tillatelse for gruppe-e-postkonto",
+        "exportPermission": "Eksporter Tillatelser",
+        "massUpdatePermission": "Endre utvalgte Tillatelse",
+        "followerManagementPermission": "Tillatelse for følgeradministrasjon",
+        "dataPrivacyPermission": "Tillatelse for personvern",
+        "auditPermission": "Revisjonstillatelse",
+        "mentionPermission": "Tillatelse for omtale",
+        "userCalendarPermission": "Tillatelse for brukerkalender",
+        "fieldData": "Feltdata"
     },
-    "levelList": {
-      "all": "alle",
-      "team": "gruppe",
-      "account": "konto",
-      "contact": "kontakt",
-      "own": "eie",
-      "no": "nei",
-      "yes": "ja",
-      "not-set": "udefinert"
+    "links": {
+        "users": "Brukere",
+        "teams": "Grupper"
+    },
+    "tooltips": {
+        "messagePermission": "Tillater å sende meldinger til andre brukere.\n\n* alle – kan sende til alle\n* team – kan bare sende til lagkamerater\n* nei – kan ikke sende",
+        "assignmentPermission": "Tillater å tildele poster til andre brukere.\n\n* alle – ingen begrensning\n* team – kan bare tildele til lagkamerater\n* nei – kan bare tildele til seg selv",
+        "userPermission": "Tillater å se strømmen til andre brukere. Tillater brukere å se tilgangsnivåene andre brukere har for bestemte poster.",
+        "userCalendarPermission": "Tillater å se kalenderne til andre brukere.",
+        "portalPermission": "Tilgang til portalinformasjon, muligheten til å legge ut meldinger til portalbrukere.",
+        "groupEmailAccountPermission": "Tilgang til gruppe-e-postkontoer, muligheten til å sende e-poster fra gruppe-SMTP.",
+        "exportPermission": "Tillater å eksportere poster.",
+        "massUpdatePermission": "Muligheten til å utføre masseoppdatering av poster.",
+        "followerManagementPermission": "Tillater å administrere følgere for spesifikke poster.",
+        "dataPrivacyPermission": "Tillater å vise og slette personopplysninger.",
+        "auditPermission": "Tillater å vise revisjonsloggen.",
+        "mentionPermission": "Tillater å omtale andre brukere i strømmen.\n\n* alle – kan omtale alle\n* team – kan bare omtale lagkamerater\n* nei – kan ikke omtale"
+    },
+    "labels": {
+        "Access": "Tilgang",
+        "Create Role": "Opprett rolle",
+        "Scope Level": "Omfangsnivå",
+        "Field Level": "Feltnivå",
+        "Baseline": "Basislinje"
+    },
+    "options": {
+        "accessList": {
+            "not-set": "udefinert",
+            "enabled": "aktivert",
+            "disabled": "deaktivert"
+        },
+        "levelList": {
+            "all": "alle",
+            "team": "gruppe",
+            "account": "konto",
+            "contact": "kontakt",
+            "own": "eie",
+            "no": "nei",
+            "yes": "ja",
+            "not-set": "udefinert"
+        }
+    },
+    "actions": {
+        "read": "Les",
+        "edit": "Rediger",
+        "delete": "Slett",
+        "stream": "Strøm",
+        "create": "Opprett"
+    },
+    "messages": {
+        "changesAfterClearCache": "Endringer i tillgangskontrollen vil først tre i kraft etter at hurtigminne er tømt."
     }
-  },
-  "actions": {
-    "read": "Les",
-    "edit": "Rediger",
-    "delete": "Slett",
-    "stream": "Strøm",
-    "create": "Opprett"
-  },
-  "messages": {
-    "changesAfterClearCache": "Endringer i tillgangskontrollen vil først tre i kraft etter at hurtigminne er tømt."
-  },
-  "tooltips": {
-    "dataPrivacyPermission": "Tillater å vise og slette personopplysninger.",
-    "followerManagementPermission": "Tillater å administrere følgere for spesifikke poster.",
-    "messagePermission": "Tillater å sende meldinger til andre brukere.\n\n* alle – kan sende til alle\n* team – kan bare sende til lagkamerater\n* nei – kan ikke sende",
-    "assignmentPermission": "Tillater å tildele poster til andre brukere.\n\n* alle – ingen begrensning\n* team – kan bare tildele til lagkamerater\n* nei – kan bare tildele til seg selv",
-    "portalPermission": "Tilgang til portalinformasjon, muligheten til å legge ut meldinger til portalbrukere.",
-    "groupEmailAccountPermission": "Tilgang til gruppe-e-postkontoer, muligheten til å sende e-poster fra gruppe-SMTP.",
-    "exportPermission": "Tillater å eksportere poster.",
-    "massUpdatePermission": "Muligheten til å utføre masseoppdatering av poster.",
-    "auditPermission": "Tillater å vise revisjonsloggen.",
-    "mentionPermission": "Tillater å omtale andre brukere i strømmen.\n\n* alle – kan omtale alle\n* team – kan bare omtale lagkamerater\n* nei – kan ikke omtale",
-    "userPermission": "Tillater å se strømmen til andre brukere. Tillater brukere å se tilgangsnivåene andre brukere har for bestemte poster.",
-    "userCalendarPermission": "Tillater å se kalenderne til andre brukere."
-  }
 }

@@ -1,7 +1,7 @@
 {
-  "fields": {
-    "status": "Statusas",
-    "executionTime": "Vykdymo laikas",
-    "target": "Adresatas"
-  }
+    "fields": {
+        "status": "Statusas",
+        "executionTime": "Vykdymo laikas",
+        "target": "Adresatas"
+    }
 }

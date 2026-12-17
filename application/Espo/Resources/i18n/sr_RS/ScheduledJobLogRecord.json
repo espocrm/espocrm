@@ -1,6 +1,6 @@
 {
-  "fields": {
-    "executionTime": "Vreme izvršenja",
-    "target": "Meta"
-  }
+    "fields": {
+        "executionTime": "Vreme izvršenja",
+        "target": "Meta"
+    }
 }

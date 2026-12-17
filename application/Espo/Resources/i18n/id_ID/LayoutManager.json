@@ -1,13 +1,13 @@
 {
-  "fields": {
-    "width": "Lebar (%)",
-    "link": "Tautan",
-    "align": "Rata"
-  },
-  "options": {
-    "align": {
-      "left": "Kiri",
-      "right": "Kanan"
+    "fields": {
+        "width": "Lebar (%)",
+        "link": "Tautan",
+        "align": "Rata"
+    },
+    "options": {
+        "align": {
+            "left": "Kiri",
+            "right": "Kanan"
+        }
     }
-  }
 }

@@ -1,44 +1,44 @@
 {
-  "fields": {
-    "name": "Nama",
-    "parent": "Induk",
-    "dateStart": "Tanggal mulai",
-    "dateEnd": "Tanggal jatuh tempo",
-    "dateStartDate": "Tanggal mulai (sepanjang hari)",
-    "dateEndDate": "Tanggal akhir (sepanjang hari)",
-    "priority": "Prioritas",
-    "description": "Deskripsi",
-    "isOverdue": "Apakah tempo",
-    "account": "Rekening",
-    "dateCompleted": "Tanggal Selesai",
-    "attachments": "lampiran"
-  },
-  "links": {
-    "attachments": "lampiran"
-  },
-  "options": {
-    "status": {
-      "Not Started": "Belum mulai",
-      "Started": "mulai",
-      "Completed": "Lengkap",
-      "Canceled": "Dibatalkan",
-      "Deferred": "Tangguhan"
+    "fields": {
+        "name": "Nama",
+        "parent": "Induk",
+        "dateStart": "Tanggal mulai",
+        "dateEnd": "Tanggal jatuh tempo",
+        "dateStartDate": "Tanggal mulai (sepanjang hari)",
+        "dateEndDate": "Tanggal akhir (sepanjang hari)",
+        "priority": "Prioritas",
+        "description": "Deskripsi",
+        "isOverdue": "Apakah tempo",
+        "account": "Rekening",
+        "dateCompleted": "Tanggal Selesai",
+        "attachments": "lampiran"
     },
-    "priority": {
-      "Low": "Rendah",
-      "High": "Tinggi",
-      "Urgent": "Penting"
+    "links": {
+        "attachments": "lampiran"
+    },
+    "options": {
+        "status": {
+            "Not Started": "Belum mulai",
+            "Started": "mulai",
+            "Completed": "Lengkap",
+            "Canceled": "Dibatalkan",
+            "Deferred": "Tangguhan"
+        },
+        "priority": {
+            "Low": "Rendah",
+            "High": "Tinggi",
+            "Urgent": "Penting"
+        }
+    },
+    "labels": {
+        "Create Task": "Buat tugas",
+        "Complete": "Lengkap"
+    },
+    "presetFilters": {
+        "actual": "Sebenarnya",
+        "completed": "Lengkap",
+        "deferred": "Tangguhan",
+        "todays": "hari ini",
+        "overdue": "Terlambat"
     }
-  },
-  "labels": {
-    "Create Task": "Buat tugas",
-    "Complete": "Lengkap"
-  },
-  "presetFilters": {
-    "actual": "Sebenarnya",
-    "completed": "Lengkap",
-    "todays": "hari ini",
-    "overdue": "Terlambat",
-    "deferred": "Tangguhan"
-  }
 }

@@ -1,10 +1,10 @@
 {
-  "labels": {
-    "Create KnowledgeBaseCategory": "Napravi Kategoriju",
-    "Manage Categories": "Izmjena Kategorije",
-    "Articles": "Članci"
-  },
-  "links": {
-    "articles": "Članci"
-  }
+    "labels": {
+        "Create KnowledgeBaseCategory": "Napravi Kategoriju",
+        "Manage Categories": "Izmjena Kategorije",
+        "Articles": "Članci"
+    },
+    "links": {
+        "articles": "Članci"
+    }
 }

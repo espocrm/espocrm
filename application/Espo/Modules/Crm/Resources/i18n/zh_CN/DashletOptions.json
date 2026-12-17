@@ -1,5 +1,5 @@
 {
-  "fields": {
-    "futureDays": "接下来的 X 天"
-  }
+    "fields": {
+        "futureDays": "接下来的 X 天"
+    }
 }

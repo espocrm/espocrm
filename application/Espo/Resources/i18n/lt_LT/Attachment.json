@@ -1,28 +1,28 @@
 {
-  "insertFromSourceLabels": {
-    "Document": "Įterpti dokumentą"
-  },
-  "fields": {
-    "role": "Vaidmuo",
-    "related": "Susijęs",
-    "file": "Failas",
-    "type": "Įveskite",
-    "field": "Laukas",
-    "sourceId": "Šaltinio ID",
-    "storage": "Sandėliavimas",
-    "size": "Dydis (baitai)",
-    "isBeingUploaded": "Įkeliama"
-  },
-  "options": {
-    "role": {
-      "Attachment": "Priedas",
-      "Import File": "Importuoti failą",
-      "Export File": "Eksporto failas",
-      "Mail Merge": "Pašto suliejimo",
-      "Mass Pdf": "Masinis pdf"
+    "fields": {
+        "role": "Vaidmuo",
+        "related": "Susijęs",
+        "file": "Failas",
+        "type": "Įveskite",
+        "field": "Laukas",
+        "sourceId": "Šaltinio ID",
+        "storage": "Sandėliavimas",
+        "size": "Dydis (baitai)",
+        "isBeingUploaded": "Įkeliama"
+    },
+    "options": {
+        "role": {
+            "Attachment": "Priedas",
+            "Import File": "Importuoti failą",
+            "Export File": "Eksporto failas",
+            "Mail Merge": "Pašto suliejimo",
+            "Mass Pdf": "Masinis pdf"
+        }
+    },
+    "insertFromSourceLabels": {
+        "Document": "Įterpti dokumentą"
+    },
+    "presetFilters": {
+        "orphan": "Našlaitis"
     }
-  },
-  "presetFilters": {
-    "orphan": "Našlaitis"
-  }
 }

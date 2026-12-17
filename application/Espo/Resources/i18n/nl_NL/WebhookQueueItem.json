@@ -1,22 +1,22 @@
 {
-  "fields": {
-    "event": "Evenement",
-    "webhook": "Webhook",
-    "target": "Doel",
-    "data": "Gegevens",
-    "status": "Status",
-    "processedAt": "Verwerkt op",
-    "attempts": "Pogingen",
-    "processAt": "Verwerking bij"
-  },
-  "links": {
-    "webhook": "Webhook"
-  },
-  "options": {
-    "status": {
-      "Pending": "In behandeling",
-      "Success": "Succes",
-      "Failed": "Mislukt"
+    "fields": {
+        "event": "Evenement",
+        "webhook": "Webhook",
+        "target": "Doel",
+        "data": "Gegevens",
+        "status": "Status",
+        "processedAt": "Verwerkt op",
+        "attempts": "Pogingen",
+        "processAt": "Verwerking bij"
+    },
+    "links": {
+        "webhook": "Webhook"
+    },
+    "options": {
+        "status": {
+            "Pending": "In behandeling",
+            "Success": "Succes",
+            "Failed": "Mislukt"
+        }
     }
-  }
 }

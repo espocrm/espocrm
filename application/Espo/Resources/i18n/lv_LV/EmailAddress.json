@@ -1,15 +1,15 @@
 {
-  "labels": {
-    "Primary": "Primārais",
-    "Opted Out": "Neizvēlēties",
-    "Invalid": "Nederīgs"
-  },
-  "fields": {
-    "optOut": "Izslēgts",
-    "invalid": "Nederīgs",
-    "lower": "Nosaukums ar mazajiem burtiem"
-  },
-  "presetFilters": {
-    "orphan": "Bāreņi"
-  }
+    "labels": {
+        "Primary": "Primārais",
+        "Opted Out": "Neizvēlēties",
+        "Invalid": "Nederīgs"
+    },
+    "fields": {
+        "optOut": "Izslēgts",
+        "invalid": "Nederīgs",
+        "lower": "Nosaukums ar mazajiem burtiem"
+    },
+    "presetFilters": {
+        "orphan": "Bāreņi"
+    }
 }

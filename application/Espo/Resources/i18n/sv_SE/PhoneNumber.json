@@ -1,10 +1,10 @@
 {
-  "fields": {
-    "type": "Typ",
-    "optOut": "Opt-out",
-    "invalid": "Ogiltig"
-  },
-  "presetFilters": {
-    "orphan": "Föräldralös"
-  }
+    "fields": {
+        "type": "Typ",
+        "optOut": "Opt-out",
+        "invalid": "Ogiltig"
+    },
+    "presetFilters": {
+        "orphan": "Föräldralös"
+    }
 }

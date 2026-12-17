@@ -1,29 +1,29 @@
 {
-  "fields": {
-    "status": "Statusas",
-    "executeTime": "Vykdyti",
-    "attempts": "Liko bandymų",
-    "failedAttempts": "Nepavykę bandymai",
-    "scheduledJob": "Suplanuoti darbai",
-    "data": "Duomenys",
-    "scheduledJobJob": "Numatytas darbo pavadinimas",
-    "executedAt": "Vykdoma adresu",
-    "startedAt": "Pradėta nuo",
-    "targetType": "Tikslinis tipas",
-    "targetId": "Tikslinis ID",
-    "number": "Numeris",
-    "queue": "Eilė",
-    "job": "Darbas",
-    "group": "Grupė",
-    "className": "Klasės pavadinimas",
-    "targetGroup": "Tikslinė grupė"
-  },
-  "options": {
-    "status": {
-      "Pending": "Vykdoma",
-      "Success": "Pavyko",
-      "Running": "Vykdoma",
-      "Failed": "Nepavyko"
+    "fields": {
+        "status": "Statusas",
+        "executeTime": "Vykdyti",
+        "executedAt": "Vykdoma adresu",
+        "startedAt": "Pradėta nuo",
+        "attempts": "Liko bandymų",
+        "failedAttempts": "Nepavykę bandymai",
+        "scheduledJob": "Suplanuoti darbai",
+        "scheduledJobJob": "Numatytas darbo pavadinimas",
+        "data": "Duomenys",
+        "targetType": "Tikslinis tipas",
+        "targetId": "Tikslinis ID",
+        "number": "Numeris",
+        "queue": "Eilė",
+        "group": "Grupė",
+        "className": "Klasės pavadinimas",
+        "targetGroup": "Tikslinė grupė",
+        "job": "Darbas"
+    },
+    "options": {
+        "status": {
+            "Pending": "Vykdoma",
+            "Success": "Pavyko",
+            "Running": "Vykdoma",
+            "Failed": "Nepavyko"
+        }
     }
-  }
 }

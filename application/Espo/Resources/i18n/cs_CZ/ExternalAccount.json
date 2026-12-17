@@ -1,11 +1,11 @@
 {
-  "labels": {
-    "Connect": "Připojit",
-    "Connected": "Připojeno",
-    "Disconnect": "Odpojit",
-    "Disconnected": "Odpojeno"
-  },
-  "messages": {
-    "externalAccountNoConnectDisabled": "Externí účet pro integraci '{integration}' byl deaktivován z důvodu nemožnosti připojení."
-  }
+    "labels": {
+        "Connect": "Připojit",
+        "Disconnect": "Odpojit",
+        "Disconnected": "Odpojeno",
+        "Connected": "Připojeno"
+    },
+    "messages": {
+        "externalAccountNoConnectDisabled": "Externí účet pro integraci '{integration}' byl deaktivován z důvodu nemožnosti připojení."
+    }
 }

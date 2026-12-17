@@ -1,49 +1,49 @@
 {
-  "fields": {
-    "title": "Titel",
-    "dateFrom": "Datum vanaf",
-    "dateTo": "Datum tot",
-    "autorefreshInterval": "Automatisch bijwerken interval",
-    "displayRecords": "Velden weergeven",
-    "isDoubleHeight": "Hoogte 2x",
-    "mode": "Mode",
-    "enabledScopeList": "Wat te tonen",
-    "users": "Gebruikers",
-    "entityType": "Type entiteit",
-    "primaryFilter": "Primair filter",
-    "boolFilterList": "Extra filters",
-    "expandedLayout": "Lay-out",
-    "dateFilter": "Datumfilter",
-    "skipOwn": "Geen eigen records tonen",
-    "url": "URL",
-    "text": "Tekst",
-    "folder": "Map",
-    "includeShared": "Gedeeld opnemen",
-    "sortBy": "Sorteer op",
-    "sortDirection": "Sorteer richting"
-  },
-  "options": {
-    "mode": {
-      "agendaWeek": "Week (agenda)",
-      "basicWeek": "Week",
-      "month": "Maand",
-      "basicDay": "Dag",
-      "agendaDay": "Dag (agenda)",
-      "timeline": "Tijdlijn"
+    "fields": {
+        "title": "Titel",
+        "dateFrom": "Datum vanaf",
+        "dateTo": "Datum tot",
+        "autorefreshInterval": "Automatisch bijwerken interval",
+        "displayRecords": "Velden weergeven",
+        "isDoubleHeight": "Hoogte 2x",
+        "mode": "Mode",
+        "enabledScopeList": "Wat te tonen",
+        "users": "Gebruikers",
+        "entityType": "Type entiteit",
+        "primaryFilter": "Primair filter",
+        "boolFilterList": "Extra filters",
+        "sortBy": "Sorteer op",
+        "sortDirection": "Sorteer richting",
+        "expandedLayout": "Lay-out",
+        "skipOwn": "Geen eigen records tonen",
+        "url": "URL",
+        "dateFilter": "Datumfilter",
+        "text": "Tekst",
+        "folder": "Map",
+        "includeShared": "Gedeeld opnemen"
     },
-    "sortDirection": {
-      "asc": "Oplopend",
-      "desc": "Aflopend"
+    "options": {
+        "mode": {
+            "agendaWeek": "Week (agenda)",
+            "basicWeek": "Week",
+            "month": "Maand",
+            "basicDay": "Dag",
+            "agendaDay": "Dag (agenda)",
+            "timeline": "Tijdlijn"
+        },
+        "sortDirection": {
+            "asc": "Oplopend",
+            "desc": "Aflopend"
+        }
+    },
+    "messages": {
+        "selectEntityType": "Selecteer entiteit Type in dashlet opties."
+    },
+    "tooltips": {
+        "skipOwn": "Acties van uw gebruikersaccount worden niet weergegeven."
+    },
+    "otherFields": {
+        "soft": "Zachte kleur",
+        "small": "Klein lettertype"
     }
-  },
-  "messages": {
-    "selectEntityType": "Selecteer entiteit Type in dashlet opties."
-  },
-  "tooltips": {
-    "skipOwn": "Acties van uw gebruikersaccount worden niet weergegeven."
-  },
-  "otherFields": {
-    "soft": "Zachte kleur",
-    "small": "Klein lettertype"
-  }
 }

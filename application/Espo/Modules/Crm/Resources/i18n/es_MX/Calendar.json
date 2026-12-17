@@ -1,22 +1,21 @@
 {
-  "modes": {
-    "month": "Mes",
-    "week": "Semana",
-    "agendaWeek": "Semana",
-    "day": "Día",
-    "agendaDay": "Día",
-    "timeline": "Cronograma"
-  },
-  "labels": {
-    "Today": "Hoy",
-    "Create": "Crear",
-    "Shared": "Compartido",
-    "Add User": "Agregar Usuario",
-    "current": "actual",
-    "time": "hora",
-    "User List": "Lista de Usuarios",
-    "Manage Users": "Usuarios",
-    "View Calendar": "Ver Calendario",
-    "Create Shared View": "Crear Vista Compartida"
-  }
+    "modes": {
+        "month": "Mes",
+        "week": "Semana",
+        "agendaWeek": "Semana",
+        "day": "Día",
+        "agendaDay": "Día",
+        "timeline": "Cronograma"
+    },
+    "labels": {
+        "Today": "Hoy",
+        "Create": "Crear",
+        "Shared": "Compartido",
+        "Add User": "Agregar Usuario",
+        "current": "actual",
+        "time": "hora",
+        "User List": "Lista de Usuarios",
+        "View Calendar": "Ver Calendario",
+        "Create Shared View": "Crear Vista Compartida"
+    }
 }

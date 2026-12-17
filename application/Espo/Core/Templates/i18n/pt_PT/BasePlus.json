@@ -1,10 +1,10 @@
 {
-  "links": {
-    "meetings": "Reuniões",
-    "calls": "Chamadas",
-    "tasks": "Tarefas"
-  },
-  "labels": {
-    "Create {entityType}": "Criar {entityTypeTranslated}"
-  }
+    "links": {
+        "meetings": "Reuniões",
+        "calls": "Chamadas",
+        "tasks": "Tarefas"
+    },
+    "labels": {
+        "Create {entityType}": "Criar {entityTypeTranslated}"
+    }
 }

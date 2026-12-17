@@ -1,54 +1,54 @@
 {
-  "fields": {
-    "name": "Име",
-    "body": "Съдържание",
-    "entityType": "Тип на обекта",
-    "header": "Хедър",
-    "footer": "Футър",
-    "leftMargin": "Отстояние от ляво",
-    "topMargin": "Отстояние от горе",
-    "rightMargin": "Отстояние от дясно",
-    "bottomMargin": "Отстояние от долу",
-    "printFooter": "Показване на футъра",
-    "footerPosition": "Позиция на футъра",
-    "variables": "Налични placeholders",
-    "pageOrientation": "Ориентация на страницата",
-    "pageFormat": "Хартиен формат",
-    "fontFace": "Шрифт",
-    "pageWidth": "Ширина на страницата (mm)",
-    "pageHeight": "Височина на страницата (mm)",
-    "headerPosition": "Позиция на хедъра",
-    "printHeader": "Принтирай хедъра",
-    "title": "Заглавие",
-    "style": "Стил",
-    "status": "Статус",
-    "filename": "Име на файл"
-  },
-  "labels": {
-    "Create Template": "Създаване на шаблон"
-  },
-  "tooltips": {
-    "footer": "Използвайте {pageNumber} за отпечатване на номера на страницата.",
-    "variables": "Копирайте и поставете необходимия placeholder в хедъра, съдържанието или футъра.",
-    "filename": "Опционално име на файл. Атрибутите на обекта могат да се използват като заместващи символи.\n\nДопълнителен заместващ символ:\n- `{{today}}`\n\nПример:\n`Document_{{today}}_{{name}}`",
-    "body": "Вижте [документацията](https://docs.espocrm.com/user-guide/printing-to-pdf/#templates).\n\nИзползвайте изгледа на кода за прецизно редактиране на маркъпа.\n\nДопълнителни атрибути на таговете:\n- `x-if`\n- `iterate`"
-  },
-  "options": {
-    "pageOrientation": {
-      "Portrait": "Портрет",
-      "Landscape": "Пейзаж"
+    "fields": {
+        "name": "Име",
+        "body": "Съдържание",
+        "entityType": "Тип на обекта",
+        "header": "Хедър",
+        "footer": "Футър",
+        "leftMargin": "Отстояние от ляво",
+        "topMargin": "Отстояние от горе",
+        "rightMargin": "Отстояние от дясно",
+        "bottomMargin": "Отстояние от долу",
+        "printFooter": "Показване на футъра",
+        "printHeader": "Принтирай хедъра",
+        "footerPosition": "Позиция на футъра",
+        "headerPosition": "Позиция на хедъра",
+        "variables": "Налични placeholders",
+        "pageOrientation": "Ориентация на страницата",
+        "pageFormat": "Хартиен формат",
+        "pageWidth": "Ширина на страницата (mm)",
+        "pageHeight": "Височина на страницата (mm)",
+        "fontFace": "Шрифт",
+        "title": "Заглавие",
+        "style": "Стил",
+        "status": "Статус",
+        "filename": "Име на файл"
     },
-    "placeholders": {
-      "today": "Днес (дата)",
-      "now": "Сега (дата-час)",
-      "pagebreak": "Разделител на страница"
+    "labels": {
+        "Create Template": "Създаване на шаблон"
     },
-    "pageFormat": {
-      "Custom": "Персонализиран"
+    "options": {
+        "status": {
+            "Active": "Активен",
+            "Inactive": "Неактивен"
+        },
+        "pageOrientation": {
+            "Portrait": "Портрет",
+            "Landscape": "Пейзаж"
+        },
+        "pageFormat": {
+            "Custom": "Персонализиран"
+        },
+        "placeholders": {
+            "pagebreak": "Разделител на страница",
+            "today": "Днес (дата)",
+            "now": "Сега (дата-час)"
+        }
     },
-    "status": {
-      "Active": "Активен",
-      "Inactive": "Неактивен"
+    "tooltips": {
+        "body": "Вижте [документацията](https://docs.espocrm.com/user-guide/printing-to-pdf/#templates).\n\nИзползвайте изгледа на кода за прецизно редактиране на маркъпа.\n\nДопълнителни атрибути на таговете:\n- `x-if`\n- `iterate`",
+        "filename": "Опционално име на файл. Атрибутите на обекта могат да се използват като заместващи символи.\n\nДопълнителен заместващ символ:\n- `{{today}}`\n\nПример:\n`Document_{{today}}_{{name}}`",
+        "footer": "Използвайте {pageNumber} за отпечатване на номера на страницата.",
+        "variables": "Копирайте и поставете необходимия placeholder в хедъра, съдържанието или футъра."
     }
-  }
 }

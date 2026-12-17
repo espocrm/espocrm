@@ -1,22 +1,19 @@
 {
-  "fields": {
-    "status": "Állapot",
-    "executeTime": "Végrehajtás óta",
-    "attempts": "Kísérletek balra",
-    "failedAttempts": "Sikertelen kísérletek",
-    "serviceName": "Szolgáltatás",
-    "methodName": "Módszer",
-    "scheduledJob": "Ütemezett munka",
-    "data": "Adat",
-    "method": "Módszer (elavult)",
-    "scheduledJobJob": "Ütemezett feladat neve"
-  },
-  "options": {
-    "status": {
-      "Pending": "Függőben levő",
-      "Success": "Siker",
-      "Running": "Futás",
-      "Failed": "nem sikerült"
+    "fields": {
+        "status": "Állapot",
+        "executeTime": "Végrehajtás óta",
+        "attempts": "Kísérletek balra",
+        "failedAttempts": "Sikertelen kísérletek",
+        "scheduledJob": "Ütemezett munka",
+        "scheduledJobJob": "Ütemezett feladat neve",
+        "data": "Adat"
+    },
+    "options": {
+        "status": {
+            "Pending": "Függőben levő",
+            "Success": "Siker",
+            "Running": "Futás",
+            "Failed": "nem sikerült"
+        }
     }
-  }
 }

@@ -1,22 +1,22 @@
 {
-  "modes": {
-    "month": "Mois",
-    "week": "Semaine",
-    "agendaWeek": "Semaine",
-    "day": "Jour",
-    "agendaDay": "Jour",
-    "timeline": "Plage de temps"
-  },
-  "labels": {
-    "Today": "Aujourd'hui",
-    "Create": "Créer",
-    "Shared": "Partagé",
-    "Add User": "Ajouter un utilisateur",
-    "current": "actuel",
-    "time": "heure",
-    "User List": "Liste utilisateurs",
-    "Create Shared View": "Créer une vue partagée",
-    "Edit Shared View": "Modifier la vue partagée",
-    "Shared Mode Options": "Options du mode partagé"
-  }
+    "modes": {
+        "month": "Mois",
+        "week": "Semaine",
+        "agendaWeek": "Semaine",
+        "day": "Jour",
+        "agendaDay": "Jour",
+        "timeline": "Plage de temps"
+    },
+    "labels": {
+        "Today": "Aujourd'hui",
+        "Create": "Créer",
+        "Shared": "Partagé",
+        "Add User": "Ajouter un utilisateur",
+        "current": "actuel",
+        "time": "heure",
+        "User List": "Liste utilisateurs",
+        "Create Shared View": "Créer une vue partagée",
+        "Edit Shared View": "Modifier la vue partagée",
+        "Shared Mode Options": "Options du mode partagé"
+    }
 }

@@ -1,63 +1,63 @@
 {
-  "fields": {
-    "name": "Navn",
-    "host": "Tjener",
-    "username": "Brukernavn",
-    "password": "Passord",
-    "monitoredFolders": "Overvåkede mapper",
-    "fetchSince": "Hent fra dato",
-    "emailAddress": "Epostadresse",
-    "sentFolder": "Sendt-mappe",
-    "storeSentEmails": "Lagre sendte eposter",
-    "keepFetchedEmailsUnread": "Vis hentede eposter som ulest",
-    "emailFolder": "Legg til i mappe",
-    "useSmtp": "Bruk SMTP",
-    "smtpHost": "SMTP-tjener",
-    "smtpPort": "SMTP-tjener",
-    "smtpAuth": "SMTP-autentisering",
-    "smtpSecurity": "SMTP-sikkerhet",
-    "smtpUsername": "SMTP-brukernavn",
-    "smtpPassword": "SMTP-passord",
-    "useImap": "Hent E-post",
-    "smtpAuthMechanism": "SMTP-Autentisering Metode",
-    "security": "Sikkerhet",
-    "connectedAt": "Tilkoblet kl.",
-    "folderMap": "Mappetilordning"
-  },
-  "links": {
-    "filters": "Filtre",
-    "emails": "Eposter"
-  },
-  "options": {
-    "status": {
-      "Active": "Aktive",
-      "Inactive": "Inaktive"
+    "fields": {
+        "name": "Navn",
+        "host": "Tjener",
+        "username": "Brukernavn",
+        "password": "Passord",
+        "monitoredFolders": "Overvåkede mapper",
+        "security": "Sikkerhet",
+        "fetchSince": "Hent fra dato",
+        "emailAddress": "Epostadresse",
+        "sentFolder": "Sendt-mappe",
+        "storeSentEmails": "Lagre sendte eposter",
+        "keepFetchedEmailsUnread": "Vis hentede eposter som ulest",
+        "emailFolder": "Legg til i mappe",
+        "connectedAt": "Tilkoblet kl.",
+        "useImap": "Hent E-post",
+        "useSmtp": "Bruk SMTP",
+        "smtpHost": "SMTP-tjener",
+        "smtpPort": "SMTP-tjener",
+        "smtpAuth": "SMTP-autentisering",
+        "smtpSecurity": "SMTP-sikkerhet",
+        "smtpAuthMechanism": "SMTP-Autentisering Metode",
+        "smtpUsername": "SMTP-brukernavn",
+        "smtpPassword": "SMTP-passord",
+        "folderMap": "Mappetilordning"
     },
-    "smtpAuthMechanism": {
-      "plain": "Klartekst",
-      "login": "Logg inn"
+    "links": {
+        "filters": "Filtre",
+        "emails": "Eposter"
+    },
+    "options": {
+        "status": {
+            "Active": "Aktive",
+            "Inactive": "Inaktive"
+        },
+        "smtpAuthMechanism": {
+            "plain": "Klartekst",
+            "login": "Logg inn"
+        }
+    },
+    "labels": {
+        "Create EmailAccount": "Opprett epostkonto",
+        "IMAP": "IMAP-innstillinger",
+        "Main": "Hovedinnstillinger",
+        "Test Connection": "Test tilkobling",
+        "Send Test Email": "Send testepost"
+    },
+    "presetFilters": {
+        "active": "Aktiv"
+    },
+    "messages": {
+        "noFolder": "Mappet mappe finnes ikke.",
+        "couldNotConnectToImap": "Kunne ikke koble til IMAP-tjener",
+        "connectionIsOk": "Tilkoblingen er OK",
+        "imapNotConnected": "Kunne ikke koble til [IMAP-konto](#EmailAccount/view/{id})."
+    },
+    "tooltips": {
+        "useSmtp": "Muligheten for å sende E-post",
+        "emailAddress": "Brukerposten (tilordnet bruker) må ha samme e-postadresse for å kunne bruke denne e-postkontoen til sending.",
+        "monitoredFolders": "Velg IMAP-mapper som skal importeres. Valgfritt kan du tilordne dem til Espo-mapper.\n\nDu kan legge til «Sendt»-mappen for å synkronisere e-poster sendt fra en ekstern e-postklient.",
+        "storeSentEmails": "Sendte eposter vil lagres på IMAP-tjeneren. Epostadressefeltet må matche adressen epostene vil sendes fra."
     }
-  },
-  "labels": {
-    "Create EmailAccount": "Opprett epostkonto",
-    "IMAP": "IMAP-innstillinger",
-    "Main": "Hovedinnstillinger",
-    "Test Connection": "Test tilkobling",
-    "Send Test Email": "Send testepost"
-  },
-  "messages": {
-    "couldNotConnectToImap": "Kunne ikke koble til IMAP-tjener",
-    "connectionIsOk": "Tilkoblingen er OK",
-    "imapNotConnected": "Kunne ikke koble til [IMAP-konto](#EmailAccount/view/{id}).",
-    "noFolder": "Mappet mappe finnes ikke."
-  },
-  "tooltips": {
-    "storeSentEmails": "Sendte eposter vil lagres på IMAP-tjeneren. Epostadressefeltet må matche adressen epostene vil sendes fra.",
-    "useSmtp": "Muligheten for å sende E-post",
-    "emailAddress": "Brukerposten (tilordnet bruker) må ha samme e-postadresse for å kunne bruke denne e-postkontoen til sending.",
-    "monitoredFolders": "Velg IMAP-mapper som skal importeres. Valgfritt kan du tilordne dem til Espo-mapper.\n\nDu kan legge til «Sendt»-mappen for å synkronisere e-poster sendt fra en ekstern e-postklient."
-  },
-  "presetFilters": {
-    "active": "Aktiv"
-  }
 }

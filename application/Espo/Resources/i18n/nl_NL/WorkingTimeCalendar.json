@@ -1,31 +1,31 @@
 {
-  "labels": {
-    "Create WorkingTimeCalendar": "Kalender maken"
-  },
-  "fields": {
-    "timeZone": "Tijdzone",
-    "timeRanges": "Werkdag schema",
-    "weekday0": "Zon",
-    "weekday1": "Ma",
-    "weekday2": "Di",
-    "weekday3": "Woe",
-    "weekday4": "Do",
-    "weekday5": "Vr",
-    "weekday6": "Zat",
-    "weekday0TimeRanges": "Zon Schema",
-    "weekday1TimeRanges": "Ma Schema",
-    "weekday2TimeRanges": "Di Schema",
-    "weekday3TimeRanges": "Woe Schema",
-    "weekday4TimeRanges": "Do Schema",
-    "weekday5TimeRanges": "Vr Schema",
-    "weekday6TimeRanges": "Zat Schema",
-    "isDefault": "Is standaard"
-  },
-  "links": {
-    "ranges": "Uitzonderingen",
-    "users": "Gebruikers"
-  },
-  "tooltips": {
-    "isDefault": "Geeft aan of deze kalender de standaardkalender van het systeem is. De standaard werktijdkalender kan worden geconfigureerd via: Beheer > Instellingen > Werktijdkalender."
-  }
+    "labels": {
+        "Create WorkingTimeCalendar": "Kalender maken"
+    },
+    "fields": {
+        "timeZone": "Tijdzone",
+        "timeRanges": "Werkdag schema",
+        "weekday0": "Zon",
+        "weekday1": "Ma",
+        "weekday2": "Di",
+        "weekday3": "Woe",
+        "weekday4": "Do",
+        "weekday5": "Vr",
+        "weekday6": "Zat",
+        "weekday0TimeRanges": "Zon Schema",
+        "weekday1TimeRanges": "Ma Schema",
+        "weekday2TimeRanges": "Di Schema",
+        "weekday3TimeRanges": "Woe Schema",
+        "weekday4TimeRanges": "Do Schema",
+        "weekday5TimeRanges": "Vr Schema",
+        "weekday6TimeRanges": "Zat Schema",
+        "isDefault": "Is standaard"
+    },
+    "links": {
+        "users": "Gebruikers",
+        "ranges": "Uitzonderingen"
+    },
+    "tooltips": {
+        "isDefault": "Geeft aan of deze kalender de standaardkalender van het systeem is. De standaard werktijdkalender kan worden geconfigureerd via: Beheer > Instellingen > Werktijdkalender."
+    }
 }

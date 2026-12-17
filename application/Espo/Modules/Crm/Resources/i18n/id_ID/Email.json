@@ -1,7 +1,7 @@
 {
-  "labels": {
-    "Create Contact": "Buat kontak",
-    "Create Task": "Buat tugas",
-    "Create Case": "Buat Case"
-  }
+    "labels": {
+        "Create Contact": "Buat kontak",
+        "Create Task": "Buat tugas",
+        "Create Case": "Buat Case"
+    }
 }

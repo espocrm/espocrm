@@ -1,60 +1,60 @@
 {
-  "fields": {
-    "post": "Poster",
-    "attachments": "Pièces-jointes",
-    "targetType": "Cible",
-    "teams": "Équipes",
-    "users": "Utilisateurs",
-    "portals": "Portails",
-    "createdByGender": "Créé par Gender",
-    "isPinned": "Est Epinglé"
-  },
-  "filters": {
-    "all": "Tous",
-    "posts": "Publications",
-    "updates": "Mises à jour",
-    "activity": "Activité"
-  },
-  "messages": {
-    "writeMessage": "Écrivez votre message ici",
-    "pinnedMaxCountExceeded": "Ne peut pas épingler plus de notes. Le nombre maximum autorisé est {count}."
-  },
-  "options": {
-    "type": {
-      "Post": "Poster",
-      "Create": "Créer",
-      "CreateRelated": "Créer associé",
-      "Update": "Mise à jour",
-      "Assign": "Attribution",
-      "Relate": "Attacher",
-      "Unrelate": "Détacher",
-      "EmailReceived": "eMail reçu",
-      "EmailSent": "eMail envoyé\n"
+    "fields": {
+        "post": "Poster",
+        "attachments": "Pièces-jointes",
+        "targetType": "Cible",
+        "teams": "Équipes",
+        "users": "Utilisateurs",
+        "portals": "Portails",
+        "isPinned": "Est Epinglé",
+        "createdByGender": "Créé par Gender"
     },
-    "targetType": {
-      "self": "Autonome",
-      "users": "Utilisateurs",
-      "teams": "Équipes",
-      "all": "Tous les utilisateurs internes",
-      "portals": "Utilisateurs du portail"
+    "filters": {
+        "all": "Tous",
+        "posts": "Publications",
+        "updates": "Mises à jour",
+        "activity": "Activité"
+    },
+    "options": {
+        "targetType": {
+            "self": "Autonome",
+            "users": "Utilisateurs",
+            "teams": "Équipes",
+            "all": "Tous les utilisateurs internes",
+            "portals": "Utilisateurs du portail"
+        },
+        "type": {
+            "Post": "Poster",
+            "Create": "Créer",
+            "CreateRelated": "Créer associé",
+            "Update": "Mise à jour",
+            "Assign": "Attribution",
+            "Relate": "Attacher",
+            "Unrelate": "Détacher",
+            "EmailReceived": "eMail reçu",
+            "EmailSent": "eMail envoyé\n"
+        }
+    },
+    "labels": {
+        "View Posts": "Afficher les posts\n",
+        "View Attachments": "Voir les pièces jointes",
+        "View Activity": "Afficher l'activité",
+        "Pin": "Epingler",
+        "Unpin": "Désépingler",
+        "Pinned": "Epinglés",
+        "Quote Reply": "Citation Réponse"
+    },
+    "messages": {
+        "writeMessage": "Écrivez votre message ici",
+        "pinnedMaxCountExceeded": "Ne peut pas épingler plus de notes. Le nombre maximum autorisé est {count}."
+    },
+    "links": {
+        "portals": "Portails",
+        "attachments": "Attachés",
+        "superParent": "Super parent",
+        "related": "Apparenté, relié, connexe"
+    },
+    "otherFields": {
+        "to": "À"
     }
-  },
-  "links": {
-    "superParent": "Super parent",
-    "related": "Apparenté, relié, connexe",
-    "portals": "Portails",
-    "attachments": "Attachés"
-  },
-  "labels": {
-    "View Posts": "Afficher les posts\n",
-    "View Activity": "Afficher l'activité",
-    "Pin": "Epingler",
-    "Unpin": "Désépingler",
-    "Pinned": "Epinglés",
-    "Quote Reply": "Citation Réponse",
-    "View Attachments": "Voir les pièces jointes"
-  },
-  "otherFields": {
-    "to": "À"
-  }
 }

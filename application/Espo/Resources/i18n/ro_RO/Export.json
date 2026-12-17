@@ -1,6 +1,6 @@
 {
-  "fields": {
-    "fieldList": "Listă Câmp",
-    "exportAllFields": "Exportă toate câmpurile"
-  }
+    "fields": {
+        "exportAllFields": "Exportă toate câmpurile",
+        "fieldList": "Listă Câmp"
+    }
 }

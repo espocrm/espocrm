@@ -1,55 +1,55 @@
 {
-  "fields": {
-    "name": "Nom",
-    "number": "Nombre",
-    "status": "Statut",
-    "account": "Compte",
-    "priority": "Priorité",
-    "lead": "Prospect",
-    "attachments": "Les pièces jointes",
-    "inboundEmail": "Compte de messagerie de groupe",
-    "originalEmail": "\n",
-    "isInternal": "Caché du portail"
-  },
-  "links": {
-    "account": "Compte",
-    "contact": "Contact (principal)",
-    "meetings": "Rendez-vous",
-    "calls": "Appels",
-    "tasks": "Tâches",
-    "articles": "Articles base de connaissance",
-    "lead": "Prospect",
-    "attachments": "Les pièces jointes",
-    "inboundEmail": "Compte de messagerie de groupe"
-  },
-  "options": {
-    "status": {
-      "New": "Nouveau",
-      "Assigned": "Assigné",
-      "Pending": "En cours",
-      "Closed": "Fermé",
-      "Rejected": "Rejeté",
-      "Duplicate": "Dupliquer"
+    "fields": {
+        "name": "Nom",
+        "number": "Nombre",
+        "status": "Statut",
+        "account": "Compte",
+        "priority": "Priorité",
+        "inboundEmail": "Compte de messagerie de groupe",
+        "lead": "Prospect",
+        "attachments": "Les pièces jointes",
+        "originalEmail": "\n",
+        "isInternal": "Caché du portail"
     },
-    "priority": {
-      "Low": "Basse",
-      "Normal": "Normale",
-      "High": "Haute",
-      "Urgent": "Urgente"
+    "links": {
+        "inboundEmail": "Compte de messagerie de groupe",
+        "account": "Compte",
+        "contact": "Contact (principal)",
+        "meetings": "Rendez-vous",
+        "calls": "Appels",
+        "tasks": "Tâches",
+        "articles": "Articles base de connaissance",
+        "lead": "Prospect",
+        "attachments": "Les pièces jointes"
     },
-    "type": {
-      "Problem": "Problème"
+    "options": {
+        "status": {
+            "New": "Nouveau",
+            "Assigned": "Assigné",
+            "Pending": "En cours",
+            "Closed": "Fermé",
+            "Rejected": "Rejeté",
+            "Duplicate": "Dupliquer"
+        },
+        "priority": {
+            "Low": "Basse",
+            "Normal": "Normale",
+            "High": "Haute",
+            "Urgent": "Urgente"
+        },
+        "type": {
+            "Problem": "Problème"
+        }
+    },
+    "labels": {
+        "Create Case": "Créer un ticket",
+        "Close": "Fermer",
+        "Reject": "Rejeter",
+        "Closed": "Fermé",
+        "Rejected": "Rejeté"
+    },
+    "presetFilters": {
+        "open": "Ouvert",
+        "closed": "Fermé"
     }
-  },
-  "labels": {
-    "Create Case": "Créer un ticket",
-    "Close": "Fermer",
-    "Reject": "Rejeter",
-    "Closed": "Fermé",
-    "Rejected": "Rejeté"
-  },
-  "presetFilters": {
-    "open": "Ouvert",
-    "closed": "Fermé"
-  }
 }

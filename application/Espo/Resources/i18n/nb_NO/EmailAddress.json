@@ -1,15 +1,15 @@
 {
-  "labels": {
-    "Primary": "Primæradresse",
-    "Opted Out": "Avmeldt",
-    "Invalid": "Ugyldig"
-  },
-  "fields": {
-    "optOut": "Avmeldt",
-    "invalid": "Ugyldig",
-    "lower": "Navn med små bokstaver"
-  },
-  "presetFilters": {
-    "orphan": "Foreldreløs"
-  }
+    "labels": {
+        "Primary": "Primæradresse",
+        "Opted Out": "Avmeldt",
+        "Invalid": "Ugyldig"
+    },
+    "fields": {
+        "optOut": "Avmeldt",
+        "invalid": "Ugyldig",
+        "lower": "Navn med små bokstaver"
+    },
+    "presetFilters": {
+        "orphan": "Foreldreløs"
+    }
 }

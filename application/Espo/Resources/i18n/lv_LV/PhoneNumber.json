@@ -1,11 +1,11 @@
 {
-  "fields": {
-    "type": "Tips",
-    "optOut": "Izslēgts",
-    "invalid": "Nederīgs",
-    "numeric": "Skaitliskā vērtība"
-  },
-  "presetFilters": {
-    "orphan": "Bāreņi"
-  }
+    "fields": {
+        "type": "Tips",
+        "optOut": "Izslēgts",
+        "invalid": "Nederīgs",
+        "numeric": "Skaitliskā vērtība"
+    },
+    "presetFilters": {
+        "orphan": "Bāreņi"
+    }
 }

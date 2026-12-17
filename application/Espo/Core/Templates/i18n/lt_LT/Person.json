@@ -1,13 +1,13 @@
 {
-  "fields": {
-    "address": "Adresas"
-  },
-  "links": {
-    "meetings": "Susitikimai",
-    "calls": "Skambučiai",
-    "tasks": "Užduotys"
-  },
-  "labels": {
-    "Create {entityType}": "Sukurti {entityTypeTranslated}"
-  }
+    "fields": {
+        "address": "Adresas"
+    },
+    "links": {
+        "meetings": "Susitikimai",
+        "calls": "Skambučiai",
+        "tasks": "Užduotys"
+    },
+    "labels": {
+        "Create {entityType}": "Sukurti {entityTypeTranslated}"
+    }
 }

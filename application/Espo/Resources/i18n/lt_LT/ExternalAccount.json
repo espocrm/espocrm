@@ -1,11 +1,11 @@
 {
-  "labels": {
-    "Connect": "Prisijungti",
-    "Connected": "Prisijungta",
-    "Disconnect": "Atjunkite",
-    "Disconnected": "Atjungtas"
-  },
-  "messages": {
-    "externalAccountNoConnectDisabled": "Integracijos \"{integration}\" išorinė paskyra buvo išjungta, nes nepavyko prisijungti."
-  }
+    "labels": {
+        "Connect": "Prisijungti",
+        "Disconnect": "Atjunkite",
+        "Disconnected": "Atjungtas",
+        "Connected": "Prisijungta"
+    },
+    "messages": {
+        "externalAccountNoConnectDisabled": "Integracijos \"{integration}\" išorinė paskyra buvo išjungta, nes nepavyko prisijungti."
+    }
 }

@@ -1,10 +1,10 @@
 {
-  "links": {
-    "targetLists": "Списки целей"
-  },
-  "fields": {
-    "acceptanceStatus": "Статус принятия",
-    "acceptanceStatusMeetings": "Статус принятия (Встречи)",
-    "acceptanceStatusCalls": "Статус принятия (Звонки)"
-  }
+    "fields": {
+        "acceptanceStatus": "Статус принятия",
+        "acceptanceStatusMeetings": "Статус принятия (Встречи)",
+        "acceptanceStatusCalls": "Статус принятия (Звонки)"
+    },
+    "links": {
+        "targetLists": "Списки целей"
+    }
 }

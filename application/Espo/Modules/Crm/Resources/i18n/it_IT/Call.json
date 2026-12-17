@@ -1,48 +1,48 @@
 {
-  "fields": {
-    "name": "Nome",
-    "parent": "Genitore",
-    "status": "Stato",
-    "dateStart": "Data Inizio",
-    "dateEnd": "Data Fine",
-    "direction": "Direzione",
-    "duration": "Durata",
-    "description": "Descrizione",
-    "users": "Utenti",
-    "contacts": "Contatti",
-    "reminders": "Promemoria",
-    "acceptanceStatus": "Stato Accettazione"
-  },
-  "options": {
-    "status": {
-      "Planned": "Pianificata",
-      "Held": "Effettuata",
-      "Not Held": "Non Effettuata"
+    "fields": {
+        "name": "Nome",
+        "parent": "Genitore",
+        "status": "Stato",
+        "dateStart": "Data Inizio",
+        "dateEnd": "Data Fine",
+        "direction": "Direzione",
+        "duration": "Durata",
+        "description": "Descrizione",
+        "users": "Utenti",
+        "contacts": "Contatti",
+        "reminders": "Promemoria",
+        "acceptanceStatus": "Stato Accettazione"
     },
-    "direction": {
-      "Outbound": "In uscita",
-      "Inbound": "In ingresso"
+    "options": {
+        "status": {
+            "Planned": "Pianificata",
+            "Held": "Effettuata",
+            "Not Held": "Non Effettuata"
+        },
+        "direction": {
+            "Outbound": "In uscita",
+            "Inbound": "In ingresso"
+        },
+        "acceptanceStatus": {
+            "None": "Nessuno",
+            "Accepted": "Accettato",
+            "Declined": "Rifiutato",
+            "Tentative": "Incerto"
+        }
     },
-    "acceptanceStatus": {
-      "None": "Nessuno",
-      "Accepted": "Accettato",
-      "Declined": "Rifiutato",
-      "Tentative": "Incerto"
+    "massActions": {
+        "setHeld": "Effettuata",
+        "setNotHeld": "Non Effettuata"
+    },
+    "labels": {
+        "Create Call": "Crea Chiamata",
+        "Set Held": "Effettuata",
+        "Set Not Held": "Non Effettuata",
+        "Send Invitations": "Invia inviti"
+    },
+    "presetFilters": {
+        "planned": "Pianificata",
+        "held": "Effettuata",
+        "todays": "Di Oggi"
     }
-  },
-  "massActions": {
-    "setHeld": "Effettuata",
-    "setNotHeld": "Non Effettuata"
-  },
-  "labels": {
-    "Create Call": "Crea Chiamata",
-    "Set Held": "Effettuata",
-    "Set Not Held": "Non Effettuata",
-    "Send Invitations": "Invia inviti"
-  },
-  "presetFilters": {
-    "planned": "Pianificata",
-    "held": "Effettuata",
-    "todays": "Di Oggi"
-  }
 }

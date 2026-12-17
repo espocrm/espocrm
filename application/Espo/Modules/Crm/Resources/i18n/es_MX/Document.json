@@ -1,42 +1,41 @@
 {
-  "labels": {
-    "Create Document": "Crear Documento",
-    "Details": "Detalles"
-  },
-  "fields": {
-    "name": "Nombre",
-    "status": "Estátus",
-    "file": "Archivo",
-    "type": "Tipo",
-    "publishDate": "Publicar Fecha",
-    "expirationDate": "Fecha de Expiración",
-    "description": "Descripción",
-    "accounts": "Cuentas",
-    "folder": "Carpeta"
-  },
-  "links": {
-    "accounts": "Cuentas",
-    "opportunities": "Oportunidades",
-    "folder": "Carpeta",
-    "leads": "Referencias",
-    "contacts": "Contactos"
-  },
-  "options": {
-    "status": {
-      "Active": "Activo",
-      "Draft": "Borrador",
-      "Expired": "Expirado",
-      "Canceled": "Cancelado"
+    "labels": {
+        "Create Document": "Crear Documento",
+        "Details": "Detalles"
     },
-    "type": {
-      "": "Ninguno",
-      "Contract": "Contrato",
-      "NDA": "AdC",
-      "License Agreement": "Contrato de Licencia"
+    "fields": {
+        "name": "Nombre",
+        "status": "Estátus",
+        "file": "Archivo",
+        "type": "Tipo",
+        "publishDate": "Publicar Fecha",
+        "expirationDate": "Fecha de Expiración",
+        "description": "Descripción",
+        "accounts": "Cuentas",
+        "folder": "Carpeta"
+    },
+    "links": {
+        "accounts": "Cuentas",
+        "opportunities": "Oportunidades",
+        "folder": "Carpeta",
+        "leads": "Referencias",
+        "contacts": "Contactos"
+    },
+    "options": {
+        "status": {
+            "Active": "Activo",
+            "Draft": "Borrador",
+            "Expired": "Expirado",
+            "Canceled": "Cancelado"
+        },
+        "type": {
+            "Contract": "Contrato",
+            "NDA": "AdC",
+            "License Agreement": "Contrato de Licencia"
+        }
+    },
+    "presetFilters": {
+        "active": "Activo",
+        "draft": "Borrador"
     }
-  },
-  "presetFilters": {
-    "active": "Activo",
-    "draft": "Borrador"
-  }
 }

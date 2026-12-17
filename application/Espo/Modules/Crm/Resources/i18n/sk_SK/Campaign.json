@@ -1,84 +1,84 @@
 {
-  "fields": {
-    "name": "Názov",
-    "description": "Popis",
-    "status": "Stav",
-    "type": "Typ",
-    "startDate": "Začiatočný dátum",
-    "endDate": "Konečný dátum",
-    "targetLists": "Cieľový zoznam",
-    "excludingTargetLists": "Vylúčiť cieľové zoznamy",
-    "sentCount": "Poslaný",
-    "openedCount": "Otvorený",
-    "clickedCount": "Kliknutý",
-    "optedOutCount": "Odregistrovaný",
-    "bouncedCount": "Odrazený",
-    "hardBouncedCount": "Tvrdo odrazený",
-    "softBouncedCount": "Ľahko odrazený",
-    "leadCreatedCount": "Prvé kontakty vytvorené",
-    "revenue": "Príjem",
-    "revenueConverted": "Príjem (konvertovaný)",
-    "budget": "Rozpočet",
-    "budgetConverted": "Rozpočet (konvertovaný)",
-    "contactsTemplate": "Šablona kontaktov",
-    "leadsTemplate": "Šablona prvých kontaktov",
-    "accountsTemplate": "Šablona účtov",
-    "usersTemplate": "Šablona používateľov",
-    "mailMergeOnlyWithAddress": "Preskoč záznamy bez vyplnenej adresy"
-  },
-  "links": {
-    "targetLists": "Cieľové zoznamy",
-    "excludingTargetLists": "Vylúčiť cieľové zoznamy",
-    "accounts": "Organizácie",
-    "contacts": "Kontakty",
-    "leads": "Prvé kontakty",
-    "opportunities": "Príležitosti",
-    "campaignLogRecords": "Protokol",
-    "massEmails": "Hromadné emaily",
-    "trackingUrls": "Sledovacie URLs",
-    "contactsTemplate": "Šablona kontaktov",
-    "leadsTemplate": "Šablona prvých kontaktov",
-    "accountsTemplate": "Šablona účtov",
-    "usersTemplate": "Šablona používateľov"
-  },
-  "options": {
-    "type": {
-      "Television": "Televíza",
-      "Radio": "Rozhlas",
-      "Newsletter": "Novinky",
-      "Mail": "Pošta"
+    "fields": {
+        "name": "Názov",
+        "description": "Popis",
+        "status": "Stav",
+        "type": "Typ",
+        "startDate": "Začiatočný dátum",
+        "endDate": "Konečný dátum",
+        "targetLists": "Cieľový zoznam",
+        "excludingTargetLists": "Vylúčiť cieľové zoznamy",
+        "sentCount": "Poslaný",
+        "openedCount": "Otvorený",
+        "clickedCount": "Kliknutý",
+        "optedOutCount": "Odregistrovaný",
+        "bouncedCount": "Odrazený",
+        "hardBouncedCount": "Tvrdo odrazený",
+        "softBouncedCount": "Ľahko odrazený",
+        "leadCreatedCount": "Prvé kontakty vytvorené",
+        "revenue": "Príjem",
+        "revenueConverted": "Príjem (konvertovaný)",
+        "budget": "Rozpočet",
+        "budgetConverted": "Rozpočet (konvertovaný)",
+        "contactsTemplate": "Šablona kontaktov",
+        "leadsTemplate": "Šablona prvých kontaktov",
+        "accountsTemplate": "Šablona účtov",
+        "usersTemplate": "Šablona používateľov",
+        "mailMergeOnlyWithAddress": "Preskoč záznamy bez vyplnenej adresy"
     },
-    "status": {
-      "Planning": "Plánovanie",
-      "Active": "Aktívny",
-      "Inactive": "Neaktívny",
-      "Complete": "Dokončený"
+    "links": {
+        "targetLists": "Cieľové zoznamy",
+        "excludingTargetLists": "Vylúčiť cieľové zoznamy",
+        "accounts": "Organizácie",
+        "contacts": "Kontakty",
+        "leads": "Prvé kontakty",
+        "opportunities": "Príležitosti",
+        "campaignLogRecords": "Protokol",
+        "massEmails": "Hromadné emaily",
+        "trackingUrls": "Sledovacie URLs",
+        "contactsTemplate": "Šablona kontaktov",
+        "leadsTemplate": "Šablona prvých kontaktov",
+        "accountsTemplate": "Šablona účtov",
+        "usersTemplate": "Šablona používateľov"
+    },
+    "options": {
+        "type": {
+            "Television": "Televíza",
+            "Radio": "Rozhlas",
+            "Newsletter": "Novinky",
+            "Mail": "Pošta"
+        },
+        "status": {
+            "Planning": "Plánovanie",
+            "Active": "Aktívny",
+            "Inactive": "Neaktívny",
+            "Complete": "Dokončený"
+        }
+    },
+    "labels": {
+        "Create Campaign": "Vytvoriť kampaň",
+        "Target Lists": "Cieľové zoznamy",
+        "Statistics": "Štatistiky",
+        "hard": "tvrdý",
+        "soft": "jemný",
+        "Unsubscribe": "Odregistrovať",
+        "Mass Emails": "Hromadné emaily",
+        "Email Templates": "Emailové šablóny",
+        "Unsubscribe again": "Odhlásiť odber znova",
+        "Subscribe again": "Prihlásiť odber znova",
+        "Create Target List": "Vytvoriť cieľový list",
+        "Mail Merge": "Spojenie mailov",
+        "Generate Mail Merge PDF": "Generovanie spojených mailov do PDF"
+    },
+    "presetFilters": {
+        "active": "Aktívny"
+    },
+    "messages": {
+        "unsubscribed": "Boli ste odstránený z nášho emailového zoznamu.",
+        "subscribedAgain": "Ste znova prihlásený na odber."
+    },
+    "tooltips": {
+        "targetLists": "Ciele, ktoré by mali obdržať správy.",
+        "excludingTargetLists": "Ciele, ktoré by nemali obdržať správy."
     }
-  },
-  "labels": {
-    "Create Campaign": "Vytvoriť kampaň",
-    "Target Lists": "Cieľové zoznamy",
-    "Statistics": "Štatistiky",
-    "hard": "tvrdý",
-    "soft": "jemný",
-    "Unsubscribe": "Odregistrovať",
-    "Mass Emails": "Hromadné emaily",
-    "Email Templates": "Emailové šablóny",
-    "Unsubscribe again": "Odhlásiť odber znova",
-    "Subscribe again": "Prihlásiť odber znova",
-    "Create Target List": "Vytvoriť cieľový list",
-    "Mail Merge": "Spojenie mailov",
-    "Generate Mail Merge PDF": "Generovanie spojených mailov do PDF"
-  },
-  "presetFilters": {
-    "active": "Aktívny"
-  },
-  "messages": {
-    "unsubscribed": "Boli ste odstránený z nášho emailového zoznamu.",
-    "subscribedAgain": "Ste znova prihlásený na odber."
-  },
-  "tooltips": {
-    "targetLists": "Ciele, ktoré by mali obdržať správy.",
-    "excludingTargetLists": "Ciele, ktoré by nemali obdržať správy."
-  }
 }

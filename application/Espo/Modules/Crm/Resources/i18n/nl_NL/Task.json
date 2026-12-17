@@ -1,56 +1,56 @@
 {
-  "fields": {
-    "name": "Naam",
-    "parent": "Behorende bij",
-    "status": "Status",
-    "dateStart": "Start Datum",
-    "dateEnd": "Voltooi datum",
-    "dateStartDate": "Startdatum (de hele dag)",
-    "dateEndDate": "Datum einde (hele dag)",
-    "priority": "Prioriteit",
-    "description": "Beschrijving",
-    "isOverdue": "Verstreken",
-    "account": "Relatie",
-    "dateCompleted": "Datum voltooid",
-    "attachments": "Bijlagen",
-    "reminders": "Herinneringen",
-    "contact": "Contact",
-    "originalEmail": "Originele e-mail"
-  },
-  "links": {
-    "attachments": "Bijlagen",
-    "account": "Relatie",
-    "contact": "Contact",
-    "email": "E-mail"
-  },
-  "options": {
-    "status": {
-      "Not Started": "Niet Gestart",
-      "Started": "Gestart",
-      "Completed": "Voltooid",
-      "Canceled": "Geannuleerd",
-      "Deferred": "Uitgesteld"
+    "fields": {
+        "name": "Naam",
+        "parent": "Behorende bij",
+        "status": "Status",
+        "dateStart": "Start Datum",
+        "dateEnd": "Voltooi datum",
+        "dateStartDate": "Startdatum (de hele dag)",
+        "dateEndDate": "Datum einde (hele dag)",
+        "priority": "Prioriteit",
+        "description": "Beschrijving",
+        "isOverdue": "Verstreken",
+        "account": "Relatie",
+        "dateCompleted": "Datum voltooid",
+        "attachments": "Bijlagen",
+        "reminders": "Herinneringen",
+        "contact": "Contact",
+        "originalEmail": "Originele e-mail"
     },
-    "priority": {
-      "Low": "Laag",
-      "Normal": "Normaal",
-      "High": "Hoog",
-      "Urgent": "Urgent"
+    "links": {
+        "attachments": "Bijlagen",
+        "account": "Relatie",
+        "contact": "Contact",
+        "email": "E-mail"
+    },
+    "options": {
+        "status": {
+            "Not Started": "Niet Gestart",
+            "Started": "Gestart",
+            "Completed": "Voltooid",
+            "Canceled": "Geannuleerd",
+            "Deferred": "Uitgesteld"
+        },
+        "priority": {
+            "Low": "Laag",
+            "Normal": "Normaal",
+            "High": "Hoog",
+            "Urgent": "Urgent"
+        }
+    },
+    "labels": {
+        "Create Task": "Creëer Taak",
+        "Complete": "Voltooi",
+        "overdue": "verstreken"
+    },
+    "presetFilters": {
+        "actual": "Open",
+        "completed": "Voltooid",
+        "deferred": "Uitgestelde",
+        "todays": "Vandaag",
+        "overdue": "Verstreken"
+    },
+    "nameOptions": {
+        "replyToEmail": "E-mail beantwoorden"
     }
-  },
-  "labels": {
-    "Create Task": "Creëer Taak",
-    "Complete": "Voltooi",
-    "overdue": "verstreken"
-  },
-  "presetFilters": {
-    "completed": "Voltooid",
-    "todays": "Vandaag",
-    "overdue": "Verstreken",
-    "deferred": "Uitgestelde",
-    "actual": "Open"
-  },
-  "nameOptions": {
-    "replyToEmail": "E-mail beantwoorden"
-  }
 }

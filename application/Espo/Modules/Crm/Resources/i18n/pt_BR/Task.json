@@ -1,49 +1,49 @@
 {
-  "fields": {
-    "parent": "Relação",
-    "dateStart": "Data de Início",
-    "dateEnd": "Até a Data",
-    "dateStartDate": "Data de Início (dia todo)",
-    "dateEndDate": "Data Final (dia todo)",
-    "priority": "Prioridade",
-    "description": "Descrição",
-    "isOverdue": "Atrasada",
-    "account": "Conta",
-    "attachments": "Anexos",
-    "reminders": "Lembretes",
-    "contact": "Contato"
-  },
-  "links": {
-    "attachments": "Anexos",
-    "account": "Conta",
-    "contact": "Contato"
-  },
-  "options": {
-    "status": {
-      "Not Started": "Não Iniciada",
-      "Started": "Iniciada",
-      "Completed": "Completa",
-      "Canceled": "Cancelada",
-      "Deferred": "Adiada"
+    "fields": {
+        "parent": "Relação",
+        "dateStart": "Data de Início",
+        "dateEnd": "Até a Data",
+        "dateStartDate": "Data de Início (dia todo)",
+        "dateEndDate": "Data Final (dia todo)",
+        "priority": "Prioridade",
+        "description": "Descrição",
+        "isOverdue": "Atrasada",
+        "account": "Conta",
+        "attachments": "Anexos",
+        "reminders": "Lembretes",
+        "contact": "Contato"
     },
-    "priority": {
-      "Low": "Baixa",
-      "High": "Alta",
-      "Urgent": "Urgente"
+    "links": {
+        "attachments": "Anexos",
+        "account": "Conta",
+        "contact": "Contato"
+    },
+    "options": {
+        "status": {
+            "Not Started": "Não Iniciada",
+            "Started": "Iniciada",
+            "Completed": "Completa",
+            "Canceled": "Cancelada",
+            "Deferred": "Adiada"
+        },
+        "priority": {
+            "Low": "Baixa",
+            "High": "Alta",
+            "Urgent": "Urgente"
+        }
+    },
+    "labels": {
+        "Create Task": "Criar Tarefa",
+        "Complete": "Concluída",
+        "overdue": "atrasado"
+    },
+    "presetFilters": {
+        "completed": "Completa",
+        "deferred": "Adiada",
+        "todays": "Hoje",
+        "overdue": "Atrasada"
+    },
+    "nameOptions": {
+        "replyToEmail": "Responder ao e-mail"
     }
-  },
-  "labels": {
-    "Create Task": "Criar Tarefa",
-    "Complete": "Concluída",
-    "overdue": "atrasado"
-  },
-  "presetFilters": {
-    "completed": "Completa",
-    "todays": "Hoje",
-    "overdue": "Atrasada",
-    "deferred": "Adiada"
-  },
-  "nameOptions": {
-    "replyToEmail": "Responder ao e-mail"
-  }
 }

@@ -1,6 +1,6 @@
 {
-  "fields": {
-    "futureDays": "Ďalších X dní",
-    "useLastStage": "Zoskupiť podľa posleného dosiahnutého štádia"
-  }
+    "fields": {
+        "futureDays": "Ďalších X dní",
+        "useLastStage": "Zoskupiť podľa posleného dosiahnutého štádia"
+    }
 }

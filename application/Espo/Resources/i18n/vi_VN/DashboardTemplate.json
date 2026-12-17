@@ -1,8 +1,8 @@
 {
-  "fields": {
-    "layout": "Bố cục"
-  },
-  "labels": {
-    "Create DashboardTemplate": "Tạo template"
-  }
+    "fields": {
+        "layout": "Bố cục"
+    },
+    "labels": {
+        "Create DashboardTemplate": "Tạo template"
+    }
 }

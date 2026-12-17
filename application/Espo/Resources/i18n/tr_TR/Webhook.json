@@ -1,16 +1,16 @@
 {
-  "labels": {
-    "Create Webhook": "Web Oltası Oluştur"
-  },
-  "fields": {
-    "event": "Etkinlik",
-    "isActive": "Etkin mi?",
-    "user": "API Kullanıcısı",
-    "entityType": "Varlık Türü",
-    "field": "Alan",
-    "secretKey": "Gizli Anahtar"
-  },
-  "links": {
-    "user": "Kullanıcı"
-  }
+    "labels": {
+        "Create Webhook": "Web Oltası Oluştur"
+    },
+    "fields": {
+        "event": "Etkinlik",
+        "isActive": "Etkin mi?",
+        "user": "API Kullanıcısı",
+        "entityType": "Varlık Türü",
+        "field": "Alan",
+        "secretKey": "Gizli Anahtar"
+    },
+    "links": {
+        "user": "Kullanıcı"
+    }
 }

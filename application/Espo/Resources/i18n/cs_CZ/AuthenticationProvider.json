@@ -1,8 +1,8 @@
 {
-  "fields": {
-    "method": "Metoda"
-  },
-  "labels": {
-    "Create AuthenticationProvider": "Vytvořit poskytovatele autentizace"
-  }
+    "fields": {
+        "method": "Metoda"
+    },
+    "labels": {
+        "Create AuthenticationProvider": "Vytvořit poskytovatele autentizace"
+    }
 }

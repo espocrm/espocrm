@@ -1,54 +1,54 @@
 {
-  "fields": {
-    "name": "Vārds",
-    "body": "Pamatteksts",
-    "entityType": "Vienību tips",
-    "header": "Virsraksts",
-    "footer": "Kājene",
-    "leftMargin": "Kreisā piemale",
-    "topMargin": "Augšējā piemale",
-    "rightMargin": "Labā piemale",
-    "bottomMargin": "Apakšējā piemale",
-    "printFooter": "Drukāt kājenes tekstu",
-    "footerPosition": "Kājenes novietojums",
-    "variables": "Pieejamie vietturi",
-    "pageOrientation": "Lappuses orientācija",
-    "pageFormat": "Papīra formāts",
-    "fontFace": "Fonts",
-    "pageWidth": "Lapas platums (mm)",
-    "pageHeight": "Lapas augstums (mm)",
-    "headerPosition": "Virsraksta pozīcija",
-    "printHeader": "Drukāt galveni",
-    "title": "Nosaukums",
-    "style": "Stils",
-    "status": "Statuss",
-    "filename": "Datnes nosaukums"
-  },
-  "labels": {
-    "Create Template": "Izveidot veidni"
-  },
-  "tooltips": {
-    "footer": "Drukājot lappuses numuru, izmantot {pageNumber}.",
-    "variables": "Kopēt un ielīmēt nepieciešamo vietturi virsrakstā, pamattekstā vai kājenē.",
-    "filename": "Fakultatīvs faila nosaukums. Entitāšu atribūtus var izmantot kā vietzīmes.\n\nPapildu vietas turētājs:\n- `{{{todienas}}`\n\nPiemērs:\n`Document_{{today}}_{{name}}`",
-    "body": "Skatīt [dokumentāciju](https://docs.espocrm.com/user-guide/printing-to-pdf/#templates).\n\nPrecīzai atzīmējumu rediģēšanai izmantojiet koda skatu.\n\nPapildu tagu atribūti:\n- `x-if`\n- `iterate`"
-  },
-  "options": {
-    "pageOrientation": {
-      "Portrait": "Portrets",
-      "Landscape": "Ainava"
+    "fields": {
+        "name": "Vārds",
+        "body": "Pamatteksts",
+        "entityType": "Vienību tips",
+        "header": "Virsraksts",
+        "footer": "Kājene",
+        "leftMargin": "Kreisā piemale",
+        "topMargin": "Augšējā piemale",
+        "rightMargin": "Labā piemale",
+        "bottomMargin": "Apakšējā piemale",
+        "printFooter": "Drukāt kājenes tekstu",
+        "printHeader": "Drukāt galveni",
+        "footerPosition": "Kājenes novietojums",
+        "headerPosition": "Virsraksta pozīcija",
+        "variables": "Pieejamie vietturi",
+        "pageOrientation": "Lappuses orientācija",
+        "pageFormat": "Papīra formāts",
+        "pageWidth": "Lapas platums (mm)",
+        "pageHeight": "Lapas augstums (mm)",
+        "fontFace": "Fonts",
+        "title": "Nosaukums",
+        "style": "Stils",
+        "status": "Statuss",
+        "filename": "Datnes nosaukums"
     },
-    "placeholders": {
-      "today": "Šodien (datums)",
-      "now": "Tagad (datums-laiks)",
-      "pagebreak": "Lapas pārtraukums"
+    "labels": {
+        "Create Template": "Izveidot veidni"
     },
-    "pageFormat": {
-      "Custom": "Pielāgots"
+    "options": {
+        "status": {
+            "Active": "Aktīvais",
+            "Inactive": "Neaktīvs"
+        },
+        "pageOrientation": {
+            "Portrait": "Portrets",
+            "Landscape": "Ainava"
+        },
+        "pageFormat": {
+            "Custom": "Pielāgots"
+        },
+        "placeholders": {
+            "pagebreak": "Lapas pārtraukums",
+            "today": "Šodien (datums)",
+            "now": "Tagad (datums-laiks)"
+        }
     },
-    "status": {
-      "Active": "Aktīvais",
-      "Inactive": "Neaktīvs"
+    "tooltips": {
+        "body": "Skatīt [dokumentāciju](https://docs.espocrm.com/user-guide/printing-to-pdf/#templates).\n\nPrecīzai atzīmējumu rediģēšanai izmantojiet koda skatu.\n\nPapildu tagu atribūti:\n- `x-if`\n- `iterate`",
+        "filename": "Fakultatīvs faila nosaukums. Entitāšu atribūtus var izmantot kā vietzīmes.\n\nPapildu vietas turētājs:\n- `{{{todienas}}`\n\nPiemērs:\n`Document_{{today}}_{{name}}`",
+        "footer": "Drukājot lappuses numuru, izmantot {pageNumber}.",
+        "variables": "Kopēt un ielīmēt nepieciešamo vietturi virsrakstā, pamattekstā vai kājenē."
     }
-  }
 }

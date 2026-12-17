@@ -1,39 +1,38 @@
 {
-  "labels": {
-    "Create Document": "Crea Documento",
-    "Details": "Dettagli"
-  },
-  "fields": {
-    "name": "Nome",
-    "status": "Stato",
-    "type": "Tipo",
-    "publishDate": "Data di pubblicazione",
-    "expirationDate": "Data di Scadenza",
-    "description": "Descrizione",
-    "accounts": "Account",
-    "folder": "Cartella"
-  },
-  "links": {
-    "accounts": "Account",
-    "opportunities": "Opportunità",
-    "folder": "Cartella",
-    "contacts": "Contatti"
-  },
-  "options": {
-    "status": {
-      "Active": "Attivo",
-      "Draft": "Bozza",
-      "Expired": "Scaduto",
-      "Canceled": "Cancellato"
+    "labels": {
+        "Create Document": "Crea Documento",
+        "Details": "Dettagli"
     },
-    "type": {
-      "": "Nessuno",
-      "Contract": "Contratto",
-      "License Agreement": "Contratto di licenza"
+    "fields": {
+        "name": "Nome",
+        "status": "Stato",
+        "type": "Tipo",
+        "publishDate": "Data di pubblicazione",
+        "expirationDate": "Data di Scadenza",
+        "description": "Descrizione",
+        "accounts": "Account",
+        "folder": "Cartella"
+    },
+    "links": {
+        "accounts": "Account",
+        "opportunities": "Opportunità",
+        "folder": "Cartella",
+        "contacts": "Contatti"
+    },
+    "options": {
+        "status": {
+            "Active": "Attivo",
+            "Draft": "Bozza",
+            "Expired": "Scaduto",
+            "Canceled": "Cancellato"
+        },
+        "type": {
+            "Contract": "Contratto",
+            "License Agreement": "Contratto di licenza"
+        }
+    },
+    "presetFilters": {
+        "active": "Attivo",
+        "draft": "Bozza"
     }
-  },
-  "presetFilters": {
-    "active": "Attivo",
-    "draft": "Bozza"
-  }
 }

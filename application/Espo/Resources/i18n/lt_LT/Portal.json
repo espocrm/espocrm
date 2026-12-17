@@ -1,44 +1,44 @@
 {
-  "fields": {
-    "name": "Vardas",
-    "logo": "Logotipas",
-    "companyLogo": "Logotipas",
-    "portalRoles": "Rolės",
-    "isActive": "Aktyvus",
-    "isDefault": "Numatytasis",
-    "tabList": "Tabų sąrašas",
-    "quickCreateList": "Greitai sukurti sąrašą",
-    "theme": "Tema",
-    "language": "Kalba",
-    "dashboardLayout": "Prietaisų skydelio išdėstymas",
-    "dateFormat": "Datos formatas",
-    "timeFormat": "Laiko formatas",
-    "timeZone": "Laiko zona",
-    "weekStart": "Pirma savaitės diena",
-    "defaultCurrency": "Pagrindinė valiuta",
-    "customUrl": "Pritaikytas URL",
-    "customId": "Pritaikytas ID",
-    "layoutSet": "Maketų rinkinys",
-    "authenticationProvider": "Autentifikavimo teikėjas",
-    "authTokenLifetime": "Auth žetono veikimo laikas (valandos)",
-    "authTokenMaxIdleTime": "Auth žetonas Maksimalus neveikimo laikas (valandos)",
-    "applicationName": "Programos pavadinimas"
-  },
-  "links": {
-    "users": "Vartotojai",
-    "portalRoles": "Rolės",
-    "notes": "Pastabos",
-    "layoutSet": "Maketų rinkinys",
-    "authenticationProvider": "Autentifikavimo teikėjas"
-  },
-  "tooltips": {
-    "portalRoles": "Nurodyti portalo vaidmenys bus taikomi visiems šio portalo naudotojams.",
-    "layoutSet": "Suteikiama galimybė kurti kitokius nei standartiniai maketus."
-  },
-  "labels": {
-    "Create Portal": "Sukurti portalą",
-    "User Interface": "Vartotojo sąsaja",
-    "General": "Pagrindinis",
-    "Settings": "Nustatymai"
-  }
+    "fields": {
+        "name": "Vardas",
+        "logo": "Logotipas",
+        "companyLogo": "Logotipas",
+        "portalRoles": "Rolės",
+        "isActive": "Aktyvus",
+        "isDefault": "Numatytasis",
+        "tabList": "Tabų sąrašas",
+        "applicationName": "Programos pavadinimas",
+        "quickCreateList": "Greitai sukurti sąrašą",
+        "theme": "Tema",
+        "language": "Kalba",
+        "dashboardLayout": "Prietaisų skydelio išdėstymas",
+        "dateFormat": "Datos formatas",
+        "timeFormat": "Laiko formatas",
+        "timeZone": "Laiko zona",
+        "weekStart": "Pirma savaitės diena",
+        "defaultCurrency": "Pagrindinė valiuta",
+        "layoutSet": "Maketų rinkinys",
+        "authenticationProvider": "Autentifikavimo teikėjas",
+        "customUrl": "Pritaikytas URL",
+        "customId": "Pritaikytas ID",
+        "authTokenLifetime": "Auth žetono veikimo laikas (valandos)",
+        "authTokenMaxIdleTime": "Auth žetonas Maksimalus neveikimo laikas (valandos)"
+    },
+    "links": {
+        "users": "Vartotojai",
+        "portalRoles": "Rolės",
+        "layoutSet": "Maketų rinkinys",
+        "authenticationProvider": "Autentifikavimo teikėjas",
+        "notes": "Pastabos"
+    },
+    "tooltips": {
+        "layoutSet": "Suteikiama galimybė kurti kitokius nei standartiniai maketus.",
+        "portalRoles": "Nurodyti portalo vaidmenys bus taikomi visiems šio portalo naudotojams."
+    },
+    "labels": {
+        "Create Portal": "Sukurti portalą",
+        "User Interface": "Vartotojo sąsaja",
+        "General": "Pagrindinis",
+        "Settings": "Nustatymai"
+    }
 }

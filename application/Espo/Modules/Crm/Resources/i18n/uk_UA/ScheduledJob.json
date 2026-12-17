@@ -1,8 +1,8 @@
 {
-  "options": {
-    "job": {
-      "ProcessMassEmail": "Запустити масову розсилку",
-      "ControlKnowledgeBaseArticleStatus": "Перевірка статусу статтей бази знань"
+    "options": {
+        "job": {
+            "ProcessMassEmail": "Запустити масову розсилку",
+            "ControlKnowledgeBaseArticleStatus": "Перевірка статусу статтей бази знань"
+        }
     }
-  }
 }

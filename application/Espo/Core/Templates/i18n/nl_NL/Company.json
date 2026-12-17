@@ -1,15 +1,15 @@
 {
-  "fields": {
-    "billingAddress": "Factuuradres",
-    "shippingAddress": "Vestigingsadres",
-    "website": "Website"
-  },
-  "links": {
-    "meetings": "Vergaderingen",
-    "calls": "Gesprekken",
-    "tasks": "Taken"
-  },
-  "labels": {
-    "Create {entityType}": "Creëer {entityTypeTranslated}"
-  }
+    "fields": {
+        "billingAddress": "Factuuradres",
+        "shippingAddress": "Vestigingsadres",
+        "website": "Website"
+    },
+    "links": {
+        "meetings": "Vergaderingen",
+        "calls": "Gesprekken",
+        "tasks": "Taken"
+    },
+    "labels": {
+        "Create {entityType}": "Creëer {entityTypeTranslated}"
+    }
 }

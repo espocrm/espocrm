@@ -1,106 +1,106 @@
 {
-  "fields": {
-    "name": "Nazwa",
-    "emailAddress": "Adres e-mail",
-    "status": "Status",
-    "assignToUser": "Przydzielone do użytkownika",
-    "host": "Host",
-    "username": "Nazwa użytkownika",
-    "password": "Hasło",
-    "port": "Port",
-    "monitoredFolders": "Monitorowane katalogi",
-    "trashFolder": "Katalog kosza",
-    "createCase": "Utwórz sprawę",
-    "reply": "Auto-odpowiedź",
-    "caseDistribution": "Dystrybucja spraw",
-    "replyEmailTemplate": "Szablon wiadomości odpowiedzi",
-    "replyFromAddress": "Pole nadawca",
-    "replyToAddress": "Odpowiedz do",
-    "replyFromName": "Nazwa nadawcy",
-    "targetUserPosition": "Pozycja użytkownika docelowego",
-    "fetchSince": "Pobieraj od",
-    "addAllTeamUsers": "Dla wszystkich członków zespołu",
-    "team": "Zespół",
-    "teams": "Zespoły",
-    "sentFolder": "Folder Wysłane",
-    "storeSentEmails": "Przechowuj wysłane maile",
-    "useSmtp": "Użyj SMTP",
-    "smtpHost": "Host SMTP",
-    "smtpPort": "Port SMTP",
-    "smtpAuth": "Autoryzacja SMTP",
-    "smtpSecurity": "Bezpieczeństwo SMTP",
-    "smtpUsername": "Użytkownik SMTP",
-    "smtpPassword": "Hasło SMTP",
-    "fromName": "Nazwa w polu Od",
-    "smtpIsShared": "Konto SMTP jest wspóldzielone",
-    "smtpIsForMassEmail": "Konto SMTP będzie dostępne dla masowej wysyłki",
-    "useImap": "Pobierz wiadomości e-mail",
-    "keepFetchedEmailsUnread": "Zachowaj nieprzeczytane pobrane maile",
-    "smtpAuthMechanism": "Mechanizm SMTP Auth",
-    "security": "Bezpieczeństwo",
-    "groupEmailFolder": "Grupowy folder e-mail",
-    "connectedAt": "Połączono",
-    "excludeFromReply": "Wyklucz z odpowiedzi",
-    "isSystem": "Systemowe"
-  },
-  "tooltips": {
-    "reply": "Powiadamiaj nadawcę o dostarczeniu jego wiadomości.\n\nZostanie wysłana tylko jedna wiadomość na jednego odbiorcę w jednostce czasu aby ustrzec przed powstaniem pętli.",
-    "caseDistribution": "Sposób przydzielania spraw: bezpośrednio do użytkownika lub w ramach zespołu.",
-    "assignToUser": "Wiadomości użytkownika/sprawy zostaną przypisane do.",
-    "team": "Zespołowe wiadomości/sprawy będą powiązane z.",
-    "teams": "E-maile zespołów zostaną przypisane.",
-    "addAllTeamUsers": "Emails will appear in Inbox of all users of a specified team.",
-    "targetUserPosition": "Define the position of users which will be destributed with cases.",
-    "monitoredFolders": "Wiele folderów należy oddzielić przecinkami.",
-    "storeSentEmails": "Wysłane e-maile będą przechowywane na serwerze IMAP.",
-    "useSmtp": "Możliwość wysyłania e-maili.",
-    "groupEmailFolder": "Umieszczaj przychodzące wiadomości e-mail w folderze grupowym.",
-    "excludeFromReply": "Przy odpowiadaniu na e-maile wysłane na adres tego konta jego adres e-mail nie zostanie dodany do DW.\n\nPo włączeniu tego parametru adres e-mail tego konta będzie widoczny dla użytkowników z uprawnieniem do wysyłania e-maili.",
-    "isSystem": "Systemowe konto e-mail.",
-    "createCase": "Automatycznie twórz sprawy z wiadomości przychodzących.",
-    "replyToAddress": "Aby kierować odpowiedzi na to konto pocztowe, podaj adres e-mail tego konta.",
-    "smtpIsShared": "Jeśli zaznaczono, użytkownicy będą mogli wysyłać wiadomości przez ten serwer SMTP. Dostępność kontrolują role poprzez uprawnienie do grupowego konta pocztowego.",
-    "smtpIsForMassEmail": "Jeśli zaznaczono, SMTP będzie dostępny dla poczty masowej."
-  },
-  "links": {
-    "filters": "Filtry",
-    "emails": "Wiadomości",
-    "assignToUser": "Przypisz do użytkownika",
-    "groupEmailFolder": "Grupowy folder e-mail"
-  },
-  "options": {
-    "status": {
-      "Active": "Aktywne",
-      "Inactive": "Nieaktywny"
+    "fields": {
+        "name": "Nazwa",
+        "emailAddress": "Adres e-mail",
+        "team": "Zespół",
+        "status": "Status",
+        "assignToUser": "Przydzielone do użytkownika",
+        "host": "Host",
+        "username": "Nazwa użytkownika",
+        "password": "Hasło",
+        "port": "Port",
+        "monitoredFolders": "Monitorowane katalogi",
+        "trashFolder": "Katalog kosza",
+        "security": "Bezpieczeństwo",
+        "createCase": "Utwórz sprawę",
+        "reply": "Auto-odpowiedź",
+        "caseDistribution": "Dystrybucja spraw",
+        "replyEmailTemplate": "Szablon wiadomości odpowiedzi",
+        "replyFromAddress": "Pole nadawca",
+        "replyToAddress": "Odpowiedz do",
+        "replyFromName": "Nazwa nadawcy",
+        "targetUserPosition": "Pozycja użytkownika docelowego",
+        "fetchSince": "Pobieraj od",
+        "addAllTeamUsers": "Dla wszystkich członków zespołu",
+        "teams": "Zespoły",
+        "sentFolder": "Folder Wysłane",
+        "storeSentEmails": "Przechowuj wysłane maile",
+        "keepFetchedEmailsUnread": "Zachowaj nieprzeczytane pobrane maile",
+        "connectedAt": "Połączono",
+        "excludeFromReply": "Wyklucz z odpowiedzi",
+        "useImap": "Pobierz wiadomości e-mail",
+        "useSmtp": "Użyj SMTP",
+        "smtpHost": "Host SMTP",
+        "smtpPort": "Port SMTP",
+        "smtpAuth": "Autoryzacja SMTP",
+        "smtpSecurity": "Bezpieczeństwo SMTP",
+        "smtpAuthMechanism": "Mechanizm SMTP Auth",
+        "smtpUsername": "Użytkownik SMTP",
+        "smtpPassword": "Hasło SMTP",
+        "fromName": "Nazwa w polu Od",
+        "smtpIsShared": "Konto SMTP jest wspóldzielone",
+        "smtpIsForMassEmail": "Konto SMTP będzie dostępne dla masowej wysyłki",
+        "groupEmailFolder": "Grupowy folder e-mail",
+        "isSystem": "Systemowe"
     },
-    "caseDistribution": {
-      "": "Brak",
-      "Direct-Assignment": "Przydział bezpośredni",
-      "Round-Robin": "Przydział rotacyjny",
-      "Least-Busy": "Najmniej obciążony"
+    "tooltips": {
+        "isSystem": "Systemowe konto e-mail.",
+        "useSmtp": "Możliwość wysyłania e-maili.",
+        "reply": "Powiadamiaj nadawcę o dostarczeniu jego wiadomości.\n\nZostanie wysłana tylko jedna wiadomość na jednego odbiorcę w jednostce czasu aby ustrzec przed powstaniem pętli.",
+        "createCase": "Automatycznie twórz sprawy z wiadomości przychodzących.",
+        "replyToAddress": "Aby kierować odpowiedzi na to konto pocztowe, podaj adres e-mail tego konta.",
+        "caseDistribution": "Sposób przydzielania spraw: bezpośrednio do użytkownika lub w ramach zespołu.",
+        "assignToUser": "Wiadomości użytkownika/sprawy zostaną przypisane do.",
+        "team": "Zespołowe wiadomości/sprawy będą powiązane z.",
+        "teams": "E-maile zespołów zostaną przypisane.",
+        "targetUserPosition": "Define the position of users which will be destributed with cases.",
+        "addAllTeamUsers": "Emails will appear in Inbox of all users of a specified team.",
+        "monitoredFolders": "Wiele folderów należy oddzielić przecinkami.",
+        "smtpIsShared": "Jeśli zaznaczono, użytkownicy będą mogli wysyłać wiadomości przez ten serwer SMTP. Dostępność kontrolują role poprzez uprawnienie do grupowego konta pocztowego.",
+        "smtpIsForMassEmail": "Jeśli zaznaczono, SMTP będzie dostępny dla poczty masowej.",
+        "storeSentEmails": "Wysłane e-maile będą przechowywane na serwerze IMAP.",
+        "groupEmailFolder": "Umieszczaj przychodzące wiadomości e-mail w folderze grupowym.",
+        "excludeFromReply": "Przy odpowiadaniu na e-maile wysłane na adres tego konta jego adres e-mail nie zostanie dodany do DW.\n\nPo włączeniu tego parametru adres e-mail tego konta będzie widoczny dla użytkowników z uprawnieniem do wysyłania e-maili."
     },
-    "smtpAuthMechanism": {
-      "plain": "PLAIN",
-      "login": "LOGIN",
-      "crammd5": "CRAM-MD5"
+    "links": {
+        "filters": "Filtry",
+        "emails": "Wiadomości",
+        "assignToUser": "Przypisz do użytkownika",
+        "groupEmailFolder": "Grupowy folder e-mail"
     },
-    "smtpSecurity": {
-      "SSL": "SSL/TLS",
-      "TLS": "STARTTLS"
+    "options": {
+        "status": {
+            "Active": "Aktywne",
+            "Inactive": "Nieaktywny"
+        },
+        "caseDistribution": {
+            "": "Brak",
+            "Direct-Assignment": "Przydział bezpośredni",
+            "Round-Robin": "Przydział rotacyjny",
+            "Least-Busy": "Najmniej obciążony"
+        },
+        "smtpAuthMechanism": {
+            "plain": "PLAIN",
+            "login": "LOGIN",
+            "crammd5": "CRAM-MD5"
+        },
+        "smtpSecurity": {
+            "SSL": "SSL/TLS",
+            "TLS": "STARTTLS"
+        },
+        "security": {
+            "SSL": "SSL/TLS",
+            "TLS": "STARTTLS"
+        }
     },
-    "security": {
-      "SSL": "SSL/TLS",
-      "TLS": "STARTTLS"
+    "labels": {
+        "Create InboundEmail": "Utwórz konto pocztowe",
+        "IMAP": "IMAP",
+        "Actions": "Akcje",
+        "Main": "Główne"
+    },
+    "messages": {
+        "couldNotConnectToImap": "Nie można połączyć się z serwerem IMAP",
+        "imapNotConnected": "Nie można połączyć z grupowym [kontem IMAP](#InboundEmail/view/{id})."
     }
-  },
-  "labels": {
-    "Create InboundEmail": "Utwórz konto pocztowe",
-    "IMAP": "IMAP",
-    "Actions": "Akcje",
-    "Main": "Główne"
-  },
-  "messages": {
-    "couldNotConnectToImap": "Nie można połączyć się z serwerem IMAP",
-    "imapNotConnected": "Nie można połączyć z grupowym [kontem IMAP](#InboundEmail/view/{id})."
-  }
 }

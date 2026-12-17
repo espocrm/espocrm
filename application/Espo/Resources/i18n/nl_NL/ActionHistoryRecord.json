@@ -1,30 +1,30 @@
 {
-  "fields": {
-    "user": "Gebruiker",
-    "action": "Actie",
-    "createdAt": "Datum",
-    "target": "Doel",
-    "targetType": "Doel type",
-    "authToken": "Auth sleutel",
-    "ipAddress": "IP adres",
-    "authLogRecord": "Auth log record",
-    "userType": "Type gebruiker"
-  },
-  "links": {
-    "authToken": "Auth sleutel",
-    "user": "Gebruiker",
-    "target": "Doel",
-    "authLogRecord": "Auth log record"
-  },
-  "presetFilters": {
-    "onlyMy": "Alleen mijn"
-  },
-  "options": {
-    "action": {
-      "read": "Lees",
-      "update": "Update",
-      "delete": "Verwijder",
-      "create": "Creëer"
+    "fields": {
+        "user": "Gebruiker",
+        "action": "Actie",
+        "createdAt": "Datum",
+        "userType": "Type gebruiker",
+        "target": "Doel",
+        "targetType": "Doel type",
+        "authToken": "Auth sleutel",
+        "ipAddress": "IP adres",
+        "authLogRecord": "Auth log record"
+    },
+    "links": {
+        "authToken": "Auth sleutel",
+        "authLogRecord": "Auth log record",
+        "user": "Gebruiker",
+        "target": "Doel"
+    },
+    "presetFilters": {
+        "onlyMy": "Alleen mijn"
+    },
+    "options": {
+        "action": {
+            "read": "Lees",
+            "update": "Update",
+            "delete": "Verwijder",
+            "create": "Creëer"
+        }
     }
-  }
 }

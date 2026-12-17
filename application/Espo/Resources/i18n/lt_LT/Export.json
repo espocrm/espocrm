@@ -1,29 +1,29 @@
 {
-  "fields": {
-    "fieldList": "Laukelių sąrašas",
-    "exportAllFields": "Eksportuoti visus laukus",
-    "format": "Formatas",
-    "status": "Statusas",
-    "xlsxRecordLinks": "Įrašų nuorodos",
-    "xlsxTitle": "Pavadinimas"
-  },
-  "options": {
-    "status": {
-      "Pending": "Laukiama",
-      "Running": "Bėgimas",
-      "Success": "Sėkmė",
-      "Failed": "Nepavyko"
+    "fields": {
+        "exportAllFields": "Eksportuoti visus laukus",
+        "fieldList": "Laukelių sąrašas",
+        "format": "Formatas",
+        "status": "Statusas",
+        "xlsxRecordLinks": "Įrašų nuorodos",
+        "xlsxTitle": "Pavadinimas"
     },
-    "format": {
-      "xlsx": "XLSX · Skaičiuoklė"
+    "options": {
+        "format": {
+            "xlsx": "XLSX · Skaičiuoklė"
+        },
+        "status": {
+            "Pending": "Laukiama",
+            "Running": "Bėgimas",
+            "Success": "Sėkmė",
+            "Failed": "Nepavyko"
+        }
+    },
+    "tooltips": {
+        "xlsxLite": "Sunaudojama daug mažiau atminties. Rekomenduojama, jei eksportuojama daug įrašų.",
+        "xlsxTitle": "Spausdinti antraštę ir einamąją datą antraštėje."
+    },
+    "messages": {
+        "exportProcessed": "Eksportas apdorotas. Atsisiųskite [failą]({url}).",
+        "infoText": "Eksportas apdorojamas neveikiant cron. Tai gali užtrukti šiek tiek laiko. Šio modalinio dialogo uždarymas neturės įtakos vykdymo procesui."
     }
-  },
-  "messages": {
-    "exportProcessed": "Eksportas apdorotas. Atsisiųskite [failą]({url}).",
-    "infoText": "Eksportas apdorojamas neveikiant cron. Tai gali užtrukti šiek tiek laiko. Šio modalinio dialogo uždarymas neturės įtakos vykdymo procesui."
-  },
-  "tooltips": {
-    "xlsxLite": "Sunaudojama daug mažiau atminties. Rekomenduojama, jei eksportuojama daug įrašų.",
-    "xlsxTitle": "Spausdinti antraštę ir einamąją datą antraštėje."
-  }
 }

@@ -1,10 +1,10 @@
 {
-  "links": {
-    "targetLists": "Целеви списъци"
-  },
-  "fields": {
-    "acceptanceStatus": "Статус за приемане",
-    "acceptanceStatusMeetings": "Статус на приемане (Срещи)",
-    "acceptanceStatusCalls": "Статус на приемане (Разговори)"
-  }
+    "fields": {
+        "acceptanceStatus": "Статус за приемане",
+        "acceptanceStatusMeetings": "Статус на приемане (Срещи)",
+        "acceptanceStatusCalls": "Статус на приемане (Разговори)"
+    },
+    "links": {
+        "targetLists": "Целеви списъци"
+    }
 }

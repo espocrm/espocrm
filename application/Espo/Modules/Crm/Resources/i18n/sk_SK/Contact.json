@@ -1,53 +1,53 @@
 {
-  "fields": {
-    "name": "Názov",
-    "accountRole": "Titul",
-    "account": "Organizácia",
-    "accounts": "Organizácie",
-    "phoneNumber": "Telefón",
-    "accountType": "Typ organizácie",
-    "doNotCall": "Nevolať",
-    "address": "Adresa",
-    "opportunityRole": "Rola príležitosti",
-    "description": "Popis",
-    "campaign": "Kampaň",
-    "targetLists": "Zoznamy cieľov",
-    "targetList": "Zoznam cieľov",
-    "portalUser": "Portálový používateľ",
-    "originalLead": "Pôvodný prvý kontakt",
-    "acceptanceStatus": "Akceptačný status",
-    "accountIsInactive": "Účet neaktívny",
-    "acceptanceStatusMeetings": "Akceptačný stav (stretnutia)",
-    "acceptanceStatusCalls": "Akceptačný stav (Hovory)",
-    "title": "Názov spoločnosti"
-  },
-  "links": {
-    "opportunities": "Príležitosti",
-    "cases": "Prípady",
-    "targetLists": "Zoznamy cieľov",
-    "campaignLogRecords": "Protokol kampane",
-    "campaign": "Kampaň",
-    "account": "Organizácia (Primárna)",
-    "accounts": "Organizácie",
-    "casesPrimary": "Prípady (Primárne)",
-    "portalUser": "Portálový používateľ",
-    "originalLead": "Pôvodný prvý kontakt",
-    "documents": "Dokumenty",
-    "tasksPrimary": "Úlohy (rozbalené)"
-  },
-  "labels": {
-    "Create Contact": "Vytvoriť kontakt"
-  },
-  "options": {
-    "opportunityRole": {
-      "Decision Maker": "Kto rozhoduje",
-      "Evaluator": "Kto ohodnocuje",
-      "Influencer": "Kto ovplyvňuje"
+    "fields": {
+        "name": "Názov",
+        "title": "Názov spoločnosti",
+        "account": "Organizácia",
+        "accounts": "Organizácie",
+        "phoneNumber": "Telefón",
+        "accountType": "Typ organizácie",
+        "doNotCall": "Nevolať",
+        "address": "Adresa",
+        "opportunityRole": "Rola príležitosti",
+        "accountRole": "Titul",
+        "description": "Popis",
+        "campaign": "Kampaň",
+        "targetLists": "Zoznamy cieľov",
+        "targetList": "Zoznam cieľov",
+        "portalUser": "Portálový používateľ",
+        "originalLead": "Pôvodný prvý kontakt",
+        "acceptanceStatus": "Akceptačný status",
+        "accountIsInactive": "Účet neaktívny",
+        "acceptanceStatusMeetings": "Akceptačný stav (stretnutia)",
+        "acceptanceStatusCalls": "Akceptačný stav (Hovory)"
+    },
+    "links": {
+        "opportunities": "Príležitosti",
+        "cases": "Prípady",
+        "targetLists": "Zoznamy cieľov",
+        "campaignLogRecords": "Protokol kampane",
+        "campaign": "Kampaň",
+        "account": "Organizácia (Primárna)",
+        "accounts": "Organizácie",
+        "casesPrimary": "Prípady (Primárne)",
+        "tasksPrimary": "Úlohy (rozbalené)",
+        "portalUser": "Portálový používateľ",
+        "originalLead": "Pôvodný prvý kontakt",
+        "documents": "Dokumenty"
+    },
+    "labels": {
+        "Create Contact": "Vytvoriť kontakt"
+    },
+    "options": {
+        "opportunityRole": {
+            "Decision Maker": "Kto rozhoduje",
+            "Evaluator": "Kto ohodnocuje",
+            "Influencer": "Kto ovplyvňuje"
+        }
+    },
+    "presetFilters": {
+        "portalUsers": "Portáloví používatelia",
+        "notPortalUsers": "Nie portáloví používatelia",
+        "accountActive": "Aktívny"
     }
-  },
-  "presetFilters": {
-    "portalUsers": "Portáloví používatelia",
-    "notPortalUsers": "Nie portáloví používatelia",
-    "accountActive": "Aktívny"
-  }
 }

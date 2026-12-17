@@ -1,30 +1,28 @@
 {
-  "fields": {
-    "status": "Statut",
-    "executeTime": "Exécuté à",
-    "attempts": "Tentatives restantes",
-    "failedAttempts": "Tentatives échouées",
-    "methodName": "Méthode",
-    "scheduledJob": "Tâche planifiée",
-    "data": "Données",
-    "method": "Méthode",
-    "scheduledJobJob": "Nom du travail planifié",
-    "executedAt": "Exécuté à",
-    "startedAt": "Commencé à",
-    "targetType": "Type de cible",
-    "targetId": "ID cible",
-    "number": "Nombre",
-    "job": "Emploi",
-    "group": "Groupe",
-    "className": "Nom de classe",
-    "targetGroup": "Groupe cible"
-  },
-  "options": {
-    "status": {
-      "Pending": "En attente",
-      "Success": "Succès",
-      "Running": "En cours",
-      "Failed": "Échec"
+    "fields": {
+        "status": "Statut",
+        "executeTime": "Exécuté à",
+        "executedAt": "Exécuté à",
+        "startedAt": "Commencé à",
+        "attempts": "Tentatives restantes",
+        "failedAttempts": "Tentatives échouées",
+        "scheduledJob": "Tâche planifiée",
+        "scheduledJobJob": "Nom du travail planifié",
+        "data": "Données",
+        "targetType": "Type de cible",
+        "targetId": "ID cible",
+        "number": "Nombre",
+        "group": "Groupe",
+        "className": "Nom de classe",
+        "targetGroup": "Groupe cible",
+        "job": "Emploi"
+    },
+    "options": {
+        "status": {
+            "Pending": "En attente",
+            "Success": "Succès",
+            "Running": "En cours",
+            "Failed": "Échec"
+        }
     }
-  }
 }

@@ -1,6 +1,6 @@
 {
-  "labels": {
-    "Connect": "Csatlakozás",
-    "Connected": "csatlakoztatva"
-  }
+    "labels": {
+        "Connect": "Csatlakozás",
+        "Connected": "csatlakoztatva"
+    }
 }

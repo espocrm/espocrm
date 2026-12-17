@@ -1,29 +1,29 @@
 {
-  "fields": {
-    "name": "Ime",
-    "body": "Telo",
-    "entityType": "Tip entiteta",
-    "header": "Heder",
-    "footer": "Futer",
-    "leftMargin": "Leva margina",
-    "topMargin": "Gornja margina",
-    "rightMargin": "Desna margina",
-    "bottomMargin": "Donja margina",
-    "printFooter": "Štampaj futer",
-    "footerPosition": "Pozicija futera",
-    "variables": "Dostupni upisi",
-    "pageOrientation": "Orijentacija Stranice",
-    "pageFormat": "Format papria"
-  },
-  "labels": {
-    "Create Template": "Napravi šablon"
-  },
-  "tooltips": {
-    "footer": "Koristiti {pageNumber} za štampanje broja stranice."
-  },
-  "options": {
-    "pageOrientation": {
-      "Portrait": "Portret"
+    "fields": {
+        "name": "Ime",
+        "body": "Telo",
+        "entityType": "Tip entiteta",
+        "header": "Heder",
+        "footer": "Futer",
+        "leftMargin": "Leva margina",
+        "topMargin": "Gornja margina",
+        "rightMargin": "Desna margina",
+        "bottomMargin": "Donja margina",
+        "printFooter": "Štampaj futer",
+        "footerPosition": "Pozicija futera",
+        "variables": "Dostupni upisi",
+        "pageOrientation": "Orijentacija Stranice",
+        "pageFormat": "Format papria"
+    },
+    "labels": {
+        "Create Template": "Napravi šablon"
+    },
+    "options": {
+        "pageOrientation": {
+            "Portrait": "Portret"
+        }
+    },
+    "tooltips": {
+        "footer": "Koristiti {pageNumber} za štampanje broja stranice."
     }
-  }
 }

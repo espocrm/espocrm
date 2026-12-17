@@ -1,48 +1,48 @@
 {
-  "fields": {
-    "title": "Amats",
-    "dateFrom": "Datums no",
-    "dateTo": "Datums līdz",
-    "autorefreshInterval": "Atjaunināšanas intervāls\n",
-    "displayRecords": "Rādīt ierakstus",
-    "isDoubleHeight": "Augstums 2x",
-    "mode": "Režīms",
-    "enabledScopeList": "Ko rādīt",
-    "users": "Lietotāji",
-    "entityType": "Vienību tips",
-    "primaryFilter": "Primārais filtrs",
-    "boolFilterList": "Papildu filtri",
-    "expandedLayout": "Izkārtojums",
-    "dateFilter": "Datumu filtrs",
-    "skipOwn": "Neparādiet savus ierakstus",
-    "text": "Teksts",
-    "folder": "Mapes",
-    "includeShared": "Iekļaut koplietošanas",
-    "sortBy": "Pasūtīt pēc",
-    "sortDirection": "Pasūtījuma virziens"
-  },
-  "options": {
-    "mode": {
-      "agendaWeek": "Nedēļa (dienas kārtība)",
-      "basicWeek": "Nedēļa",
-      "month": "Mēnesis",
-      "basicDay": "Diena",
-      "agendaDay": "Diena (dienas kārtība)",
-      "timeline": "Laika grafiks"
+    "fields": {
+        "title": "Amats",
+        "dateFrom": "Datums no",
+        "dateTo": "Datums līdz",
+        "autorefreshInterval": "Atjaunināšanas intervāls\n",
+        "displayRecords": "Rādīt ierakstus",
+        "isDoubleHeight": "Augstums 2x",
+        "mode": "Režīms",
+        "enabledScopeList": "Ko rādīt",
+        "users": "Lietotāji",
+        "entityType": "Vienību tips",
+        "primaryFilter": "Primārais filtrs",
+        "boolFilterList": "Papildu filtri",
+        "sortBy": "Pasūtīt pēc",
+        "sortDirection": "Pasūtījuma virziens",
+        "expandedLayout": "Izkārtojums",
+        "skipOwn": "Neparādiet savus ierakstus",
+        "dateFilter": "Datumu filtrs",
+        "text": "Teksts",
+        "folder": "Mapes",
+        "includeShared": "Iekļaut koplietošanas"
     },
-    "sortDirection": {
-      "asc": "Augošais",
-      "desc": "Lejupejošais"
+    "options": {
+        "mode": {
+            "agendaWeek": "Nedēļa (dienas kārtība)",
+            "basicWeek": "Nedēļa",
+            "month": "Mēnesis",
+            "basicDay": "Diena",
+            "agendaDay": "Diena (dienas kārtība)",
+            "timeline": "Laika grafiks"
+        },
+        "sortDirection": {
+            "asc": "Augošais",
+            "desc": "Lejupejošais"
+        }
+    },
+    "messages": {
+        "selectEntityType": "Atlasīt vienības tipu minipaneļa opcijās."
+    },
+    "tooltips": {
+        "skipOwn": "Jūsu lietotāja konta veiktās darbības netiks rādītas."
+    },
+    "otherFields": {
+        "soft": "Mīksta krāsa",
+        "small": "Mazais fonts"
     }
-  },
-  "messages": {
-    "selectEntityType": "Atlasīt vienības tipu minipaneļa opcijās."
-  },
-  "tooltips": {
-    "skipOwn": "Jūsu lietotāja konta veiktās darbības netiks rādītas."
-  },
-  "otherFields": {
-    "soft": "Mīksta krāsa",
-    "small": "Mazais fonts"
-  }
 }

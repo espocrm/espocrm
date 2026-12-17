@@ -1,7 +1,7 @@
 {
-  "fields": {
-    "futureDays": "اگلے x دن",
-    "useLastStage": "گروپ بائی آخری مرحلہ پر پہنچا",
-    "team": "ٹیم"
-  }
+    "fields": {
+        "team": "ٹیم",
+        "futureDays": "اگلے x دن",
+        "useLastStage": "گروپ بائی آخری مرحلہ پر پہنچا"
+    }
 }

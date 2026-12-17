@@ -1,40 +1,40 @@
 {
-  "fields": {
-    "name": "Ім'я",
-    "logo": "Лого",
-    "companyLogo": "Лого",
-    "portalRoles": "Ролі",
-    "isActive": "Активний",
-    "isDefault": "За замовчуванням",
-    "tabList": "Список вкладок",
-    "quickCreateList": "Список для швидкого створення",
-    "theme": "Тема",
-    "language": "Мова",
-    "dashboardLayout": "Макет панелі дашлетів",
-    "dateFormat": "Формат дати",
-    "timeFormat": "Формат часу",
-    "timeZone": "Часовий пояс",
-    "weekStart": "Перший день тижня",
-    "defaultCurrency": "Валюта за замовчуванням",
-    "customUrl": "Власний URL",
-    "customId": "Власний ID",
-    "layoutSet": "Набір макетів",
-    "authenticationProvider": "Провайдер автентифікації"
-  },
-  "links": {
-    "users": "Користувачі",
-    "portalRoles": "Ролі",
-    "notes": "Примітки",
-    "layoutSet": "Набір макетів",
-    "authenticationProvider": "Провайдер автентифікації"
-  },
-  "tooltips": {
-    "portalRoles": "Вказані ролі порталу будуть застосовуватись до всіх користувачів цього порталу."
-  },
-  "labels": {
-    "Create Portal": "Створити портал",
-    "User Interface": "Інтерфейс користувача",
-    "General": "Загальне",
-    "Settings": "Налаштування"
-  }
+    "fields": {
+        "name": "Ім'я",
+        "logo": "Лого",
+        "companyLogo": "Лого",
+        "portalRoles": "Ролі",
+        "isActive": "Активний",
+        "isDefault": "За замовчуванням",
+        "tabList": "Список вкладок",
+        "quickCreateList": "Список для швидкого створення",
+        "theme": "Тема",
+        "language": "Мова",
+        "dashboardLayout": "Макет панелі дашлетів",
+        "dateFormat": "Формат дати",
+        "timeFormat": "Формат часу",
+        "timeZone": "Часовий пояс",
+        "weekStart": "Перший день тижня",
+        "defaultCurrency": "Валюта за замовчуванням",
+        "layoutSet": "Набір макетів",
+        "authenticationProvider": "Провайдер автентифікації",
+        "customUrl": "Власний URL",
+        "customId": "Власний ID"
+    },
+    "links": {
+        "users": "Користувачі",
+        "portalRoles": "Ролі",
+        "layoutSet": "Набір макетів",
+        "authenticationProvider": "Провайдер автентифікації",
+        "notes": "Примітки"
+    },
+    "tooltips": {
+        "portalRoles": "Вказані ролі порталу будуть застосовуватись до всіх користувачів цього порталу."
+    },
+    "labels": {
+        "Create Portal": "Створити портал",
+        "User Interface": "Інтерфейс користувача",
+        "General": "Загальне",
+        "Settings": "Налаштування"
+    }
 }

@@ -1,32 +1,32 @@
 {
-  "fields": {
-    "name": "Navn",
-    "isHtml": "Er Html",
-    "body": "Indhold",
-    "subject": "Emne",
-    "attachments": "Vedhæftet",
-    "insertField": "Indsæt Felt",
-    "oneOff": "Kun en gang",
-    "category": "Kategori"
-  },
-  "labels": {
-    "Create EmailTemplate": "Opret Emailskabelon",
-    "Available placeholders": "Tilgængelige pladsholdere"
-  },
-  "tooltips": {
-    "oneOff": "Check hvis du kun skal bruge denne skabelon en enkelt gang. F.eks. til masse-email."
-  },
-  "presetFilters": {
-    "actual": "Aktuel"
-  },
-  "messages": {
-    "infoText": "Tilgængelige pladsholdere\n\n{optOutUrl} &#8211; URL for et Unsubscribe link\n\n{optOutLink} &#8211; et unsubscribe link"
-  },
-  "placeholderTexts": {
-    "optOutUrl": "URL for et afmeldningslink",
-    "optOutLink": "Et afmeldningslink",
-    "today": "Dags dato",
-    "now": "Nuværende dato og tid",
-    "currentYear": "Nuværende år"
-  }
+    "fields": {
+        "name": "Navn",
+        "isHtml": "Er Html",
+        "body": "Indhold",
+        "subject": "Emne",
+        "attachments": "Vedhæftet",
+        "oneOff": "Kun en gang",
+        "category": "Kategori",
+        "insertField": "Indsæt Felt"
+    },
+    "labels": {
+        "Create EmailTemplate": "Opret Emailskabelon",
+        "Available placeholders": "Tilgængelige pladsholdere"
+    },
+    "messages": {
+        "infoText": "Tilgængelige pladsholdere\n\n{optOutUrl} &#8211; URL for et Unsubscribe link\n\n{optOutLink} &#8211; et unsubscribe link"
+    },
+    "tooltips": {
+        "oneOff": "Check hvis du kun skal bruge denne skabelon en enkelt gang. F.eks. til masse-email."
+    },
+    "presetFilters": {
+        "actual": "Aktuel"
+    },
+    "placeholderTexts": {
+        "today": "Dags dato",
+        "now": "Nuværende dato og tid",
+        "currentYear": "Nuværende år",
+        "optOutUrl": "URL for et afmeldningslink",
+        "optOutLink": "Et afmeldningslink"
+    }
 }

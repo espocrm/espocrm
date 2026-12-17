@@ -1,74 +1,74 @@
 {
-  "fields": {
-    "dateFormat": "Datos formatas",
-    "timeFormat": "Laiko formatas",
-    "timeZone": "Laiko zona",
-    "weekStart": "Pirma savaitės diena",
-    "thousandSeparator": "Tūkstančių atskyriklis",
-    "decimalMark": "Dešimtainis ženklas",
-    "defaultCurrency": "Pagrindinė valiuta",
-    "currencyList": "Valiutų sąrašas",
-    "language": "Kalba",
-    "exportDelimiter": "Eksporto delimiteris",
-    "signature": "El. pašto parašas",
-    "dashboardTabList": "Tabų sąrašas",
-    "tabList": "Tabų sąrašas",
-    "defaultReminders": "Numatyti priminimai",
-    "theme": "Tema",
-    "useCustomTabList": "Pritaikytas lentelių sąrašas",
-    "receiveAssignmentEmailNotifications": "El. Laiškų siuntimas perduodant",
-    "receiveMentionEmailNotifications": "El. Pašto pranešimai apie paminimus pranešimuose",
-    "receiveStreamEmailNotifications": "Pranešimai el. paštu apie įrašus ir būsenos pasikeitimus",
-    "dashboardLayout": "Prietaisų skydelio išdėstymas",
-    "emailReplyForceHtml": "Siųsti atsakymą HTML formatu",
-    "autoFollowEntityTypeList": "Globalus auto-sekimas",
-    "emailReplyToAllByDefault": "Atsakyti visiems pagal numatytus nustatymus",
-    "doNotFillAssignedUserIfNotRequired": "Neužpildykite priskirto vartotojo įrašų kūrimo metu",
-    "followEntityOnStreamPost": "Automatiškai sekti  įrašus, paskelbus \"Sraute\"",
-    "followCreatedEntities": "Automatiškai sekti sukurtus įrašus",
-    "followCreatedEntityTypeList": "Automatiškai sekti specialių vedinių tipų sukurtus įrašus",
-    "emailUseExternalClient": "Naudokite išorinį el. Pašto klientą",
-    "assignmentNotificationsIgnoreEntityTypeList": "Pranešimai apie paskyrimą programėlėje",
-    "assignmentEmailNotificationsIgnoreEntityTypeList": "Pranešimai apie paskyrimą el. paštu",
-    "dashboardLocked": "Užrakinti prietaisų skydelį",
-    "textSearchStoringDisabled": "Išjungti teksto filtro saugojimą",
-    "calendarSlotDuration": "Kalendoriaus laiko tarpsnis Trukmė",
-    "calendarScrollHour": "Kalendoriaus slinkimas į valandą",
-    "defaultRemindersTask": "Numatytuosius užduočių priminimus",
-    "addCustomTabs": "Pridėti pasirinktinius skirtukus",
-    "reactionNotifications": "Programėlės pranešimai apie reakcijas",
-    "pageContentWidth": "Turinio plotis",
-    "reactionNotificationsNotFollowed": "Pranešimai apie reakcijas į nesekamus įrašus",
-    "followAsCollaborator": "Automatinis sekimas, kai pridedamas kaip bendradarbis",
-    "notificationGrouping": "Grupiniai pranešimai",
-    "notificationSound": "Pranešimo garsas"
-  },
-  "options": {
-    "weekStart": {
-      "0": "Sekmadienis",
-      "1": "Pirmadienis"
+    "fields": {
+        "dateFormat": "Datos formatas",
+        "timeFormat": "Laiko formatas",
+        "timeZone": "Laiko zona",
+        "weekStart": "Pirma savaitės diena",
+        "thousandSeparator": "Tūkstančių atskyriklis",
+        "decimalMark": "Dešimtainis ženklas",
+        "defaultCurrency": "Pagrindinė valiuta",
+        "currencyList": "Valiutų sąrašas",
+        "language": "Kalba",
+        "exportDelimiter": "Eksporto delimiteris",
+        "receiveAssignmentEmailNotifications": "El. Laiškų siuntimas perduodant",
+        "receiveMentionEmailNotifications": "El. Pašto pranešimai apie paminimus pranešimuose",
+        "receiveStreamEmailNotifications": "Pranešimai el. paštu apie įrašus ir būsenos pasikeitimus",
+        "assignmentNotificationsIgnoreEntityTypeList": "Pranešimai apie paskyrimą programėlėje",
+        "assignmentEmailNotificationsIgnoreEntityTypeList": "Pranešimai apie paskyrimą el. paštu",
+        "reactionNotifications": "Programėlės pranešimai apie reakcijas",
+        "reactionNotificationsNotFollowed": "Pranešimai apie reakcijas į nesekamus įrašus",
+        "notificationGrouping": "Grupiniai pranešimai",
+        "notificationSound": "Pranešimo garsas",
+        "autoFollowEntityTypeList": "Globalus auto-sekimas",
+        "signature": "El. pašto parašas",
+        "dashboardTabList": "Tabų sąrašas",
+        "tabList": "Tabų sąrašas",
+        "defaultReminders": "Numatyti priminimai",
+        "defaultRemindersTask": "Numatytuosius užduočių priminimus",
+        "theme": "Tema",
+        "pageContentWidth": "Turinio plotis",
+        "useCustomTabList": "Pritaikytas lentelių sąrašas",
+        "addCustomTabs": "Pridėti pasirinktinius skirtukus",
+        "emailReplyToAllByDefault": "Atsakyti visiems pagal numatytus nustatymus",
+        "dashboardLayout": "Prietaisų skydelio išdėstymas",
+        "dashboardLocked": "Užrakinti prietaisų skydelį",
+        "emailReplyForceHtml": "Siųsti atsakymą HTML formatu",
+        "doNotFillAssignedUserIfNotRequired": "Neužpildykite priskirto vartotojo įrašų kūrimo metu",
+        "followEntityOnStreamPost": "Automatiškai sekti  įrašus, paskelbus \"Sraute\"",
+        "followCreatedEntities": "Automatiškai sekti sukurtus įrašus",
+        "followCreatedEntityTypeList": "Automatiškai sekti specialių vedinių tipų sukurtus įrašus",
+        "followAsCollaborator": "Automatinis sekimas, kai pridedamas kaip bendradarbis",
+        "emailUseExternalClient": "Naudokite išorinį el. Pašto klientą",
+        "textSearchStoringDisabled": "Išjungti teksto filtro saugojimą",
+        "calendarSlotDuration": "Kalendoriaus laiko tarpsnis Trukmė",
+        "calendarScrollHour": "Kalendoriaus slinkimas į valandą"
     },
-    "pageContentWidth": {
-      "": "Normalus",
-      "Wide": "Platus"
+    "options": {
+        "weekStart": {
+            "0": "Sekmadienis",
+            "1": "Pirmadienis"
+        },
+        "pageContentWidth": {
+            "": "Normalus",
+            "Wide": "Platus"
+        }
+    },
+    "labels": {
+        "Notifications": "Pranešimai",
+        "User Interface": "Vartotojo sąsaja",
+        "Misc": "Įvairūs",
+        "Reset Dashboard to Default": "Iš naujo nustatyti informacijos suvestinę pagal nutylėjimą"
+    },
+    "tooltips": {
+        "addCustomTabs": "Jei pažymėta, pasirinktiniai skirtukai bus pridėti prie numatytųjų skirtukų. Priešingu atveju vietoj numatytųjų skirtukų bus naudojami pasirinktiniai skirtukai.",
+        "autoFollowEntityTypeList": "Automatiškai sekti visus naujus sukurtus įrašus (sukurtus bet kurio vartotojo) pasirinktų vedinių tipų, kad galėtumėte matyti sraute esančią informaciją ir gauti pranešimus apie visus sistemos įrašus.",
+        "doNotFillAssignedUserIfNotRequired": "Kurdamas įrašą priskirtas vartotojas nebus užpildytas, nebent laukelis yra privalomas.",
+        "followCreatedEntities": "Kuriant naujus įrašus jie bus automatiškai stebimi, net jei jie bus priskirti kitam vartotojui.",
+        "followCreatedEntityTypeList": "Kai kuriate naujus pasirinktų subjektų tipų įrašus, jie bus automatiškai stebimi, net jei jie bus priskirti kitam vartotojui."
+    },
+    "tabFields": {
+        "label": "Etiketė",
+        "iconClass": "Ikona",
+        "color": "Spalva"
     }
-  },
-  "labels": {
-    "Notifications": "Pranešimai",
-    "User Interface": "Vartotojo sąsaja",
-    "Misc": "Įvairūs",
-    "Reset Dashboard to Default": "Iš naujo nustatyti informacijos suvestinę pagal nutylėjimą"
-  },
-  "tooltips": {
-    "autoFollowEntityTypeList": "Automatiškai sekti visus naujus sukurtus įrašus (sukurtus bet kurio vartotojo) pasirinktų vedinių tipų, kad galėtumėte matyti sraute esančią informaciją ir gauti pranešimus apie visus sistemos įrašus.",
-    "addCustomTabs": "Jei pažymėta, pasirinktiniai skirtukai bus pridėti prie numatytųjų skirtukų. Priešingu atveju vietoj numatytųjų skirtukų bus naudojami pasirinktiniai skirtukai.",
-    "doNotFillAssignedUserIfNotRequired": "Kurdamas įrašą priskirtas vartotojas nebus užpildytas, nebent laukelis yra privalomas.",
-    "followCreatedEntities": "Kuriant naujus įrašus jie bus automatiškai stebimi, net jei jie bus priskirti kitam vartotojui.",
-    "followCreatedEntityTypeList": "Kai kuriate naujus pasirinktų subjektų tipų įrašus, jie bus automatiškai stebimi, net jei jie bus priskirti kitam vartotojui."
-  },
-  "tabFields": {
-    "label": "Etiketė",
-    "iconClass": "Ikona",
-    "color": "Spalva"
-  }
 }

@@ -1,73 +1,73 @@
 {
-  "labels": {
-    "Converted To": "Konvertuota į",
-    "Create Lead": "Sukurti potencialų klientą",
-    "Convert": "Konvertuoti",
-    "convert": "konvertuoti"
-  },
-  "fields": {
-    "name": "Vardas",
-    "emailAddress": "El. paštas",
-    "title": "Pavadinimas",
-    "website": "Internetinė Svetainė",
-    "phoneNumber": "Telefonas",
-    "accountName": "Įmonės pavadinimas",
-    "doNotCall": "Neskambinti",
-    "address": "Adresas",
-    "status": "Statusas",
-    "source": "Šaltinis",
-    "opportunityAmount": "Pardavimo galimybės suma",
-    "opportunityAmountConverted": "Galimybių suma (konvertuota)",
-    "description": "Aprašymas",
-    "createdAccount": "Įmonė",
-    "createdContact": "Kontaktas",
-    "createdOpportunity": "Galimybė",
-    "campaign": "Kampanija",
-    "targetLists": "Adresatų sarašai",
-    "targetList": "Adresatų sarašas",
-    "industry": "Pramonės šaka",
-    "acceptanceStatus": "Priėmimo statusas",
-    "opportunityAmountCurrency": "Galimybių suma Valiuta",
-    "acceptanceStatusMeetings": "Priėmimo statusas (susitikimai)",
-    "acceptanceStatusCalls": "Priėmimo statusas (skambučiai)",
-    "convertedAt": "Konvertuota į",
-    "originalEmail": "Originalus el. paštas",
-    "pipeline": "Dujotiekis"
-  },
-  "links": {
-    "targetLists": "Adresatų sarašai",
-    "campaignLogRecords": "Kampanijos žurnalas",
-    "campaign": "Kampanija",
-    "createdAccount": "Įmonė",
-    "createdContact": "Kontaktas",
-    "createdOpportunity": "Galimybė",
-    "cases": "Atvejai",
-    "documents": "Dokumentai",
-    "pipeline": "Dujotiekis"
-  },
-  "options": {
-    "status": {
-      "New": "Naujas",
-      "Assigned": "Priskirta",
-      "In Process": "Vyksta",
-      "Converted": "Konvertuota",
-      "Recycled": "Ištrinta",
-      "Dead": "Numarintas"
+    "labels": {
+        "Converted To": "Konvertuota į",
+        "Create Lead": "Sukurti potencialų klientą",
+        "Convert": "Konvertuoti",
+        "convert": "konvertuoti"
     },
-    "source": {
-      "Call": "Skambutis",
-      "Email": "El. paštas",
-      "Existing Customer": "Egzistuojantis klientas",
-      "Partner": "Partneris",
-      "Public Relations": "Viešieji ryšiai",
-      "Web Site": "Internetinė svetainė",
-      "Campaign": "Kampanija",
-      "Other": "Kiti"
+    "fields": {
+        "name": "Vardas",
+        "emailAddress": "El. paštas",
+        "title": "Pavadinimas",
+        "website": "Internetinė Svetainė",
+        "phoneNumber": "Telefonas",
+        "accountName": "Įmonės pavadinimas",
+        "doNotCall": "Neskambinti",
+        "address": "Adresas",
+        "status": "Statusas",
+        "source": "Šaltinis",
+        "opportunityAmount": "Pardavimo galimybės suma",
+        "opportunityAmountConverted": "Galimybių suma (konvertuota)",
+        "description": "Aprašymas",
+        "createdAccount": "Įmonė",
+        "createdContact": "Kontaktas",
+        "createdOpportunity": "Galimybė",
+        "convertedAt": "Konvertuota į",
+        "campaign": "Kampanija",
+        "targetLists": "Adresatų sarašai",
+        "targetList": "Adresatų sarašas",
+        "industry": "Pramonės šaka",
+        "acceptanceStatus": "Priėmimo statusas",
+        "opportunityAmountCurrency": "Galimybių suma Valiuta",
+        "acceptanceStatusMeetings": "Priėmimo statusas (susitikimai)",
+        "acceptanceStatusCalls": "Priėmimo statusas (skambučiai)",
+        "originalEmail": "Originalus el. paštas",
+        "pipeline": "Dujotiekis"
+    },
+    "links": {
+        "targetLists": "Adresatų sarašai",
+        "campaignLogRecords": "Kampanijos žurnalas",
+        "campaign": "Kampanija",
+        "createdAccount": "Įmonė",
+        "createdContact": "Kontaktas",
+        "createdOpportunity": "Galimybė",
+        "cases": "Atvejai",
+        "documents": "Dokumentai",
+        "pipeline": "Dujotiekis"
+    },
+    "options": {
+        "status": {
+            "New": "Naujas",
+            "Assigned": "Priskirta",
+            "In Process": "Vyksta",
+            "Converted": "Konvertuota",
+            "Recycled": "Ištrinta",
+            "Dead": "Numarintas"
+        },
+        "source": {
+            "Call": "Skambutis",
+            "Email": "El. paštas",
+            "Existing Customer": "Egzistuojantis klientas",
+            "Partner": "Partneris",
+            "Public Relations": "Viešieji ryšiai",
+            "Web Site": "Internetinė svetainė",
+            "Campaign": "Kampanija",
+            "Other": "Kiti"
+        }
+    },
+    "presetFilters": {
+        "active": "Aktyvus",
+        "actual": "Atviri",
+        "converted": "Konvertuota"
     }
-  },
-  "presetFilters": {
-    "active": "Aktyvus",
-    "converted": "Konvertuota",
-    "actual": "Atviri"
-  }
 }

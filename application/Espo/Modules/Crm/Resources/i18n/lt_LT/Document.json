@@ -1,41 +1,40 @@
 {
-  "labels": {
-    "Create Document": "Sukurti dokumentą",
-    "Details": "Išsamiau"
-  },
-  "fields": {
-    "name": "Vardas",
-    "status": "Statusas",
-    "file": "Failas",
-    "type": "Tipas",
-    "publishDate": "Paskelbimo data",
-    "expirationDate": "Galiojimo pabaigos data",
-    "description": "Aprašymas",
-    "accounts": "Įmonės",
-    "folder": "Aplankas"
-  },
-  "links": {
-    "accounts": "Įmonės",
-    "opportunities": "Galimybės",
-    "folder": "Aplankas",
-    "leads": "Potencialūs klientai",
-    "contacts": "Kontaktai"
-  },
-  "options": {
-    "status": {
-      "Active": "Aktyvus",
-      "Draft": "Juodraštis",
-      "Expired": "Pasibaigė",
-      "Canceled": "Atšaukta"
+    "labels": {
+        "Create Document": "Sukurti dokumentą",
+        "Details": "Išsamiau"
     },
-    "type": {
-      "": "Joks",
-      "Contract": "Kontraktas",
-      "License Agreement": "Licencijos sutartis"
+    "fields": {
+        "name": "Vardas",
+        "status": "Statusas",
+        "file": "Failas",
+        "type": "Tipas",
+        "publishDate": "Paskelbimo data",
+        "expirationDate": "Galiojimo pabaigos data",
+        "description": "Aprašymas",
+        "accounts": "Įmonės",
+        "folder": "Aplankas"
+    },
+    "links": {
+        "accounts": "Įmonės",
+        "opportunities": "Galimybės",
+        "folder": "Aplankas",
+        "leads": "Potencialūs klientai",
+        "contacts": "Kontaktai"
+    },
+    "options": {
+        "status": {
+            "Active": "Aktyvus",
+            "Draft": "Juodraštis",
+            "Expired": "Pasibaigė",
+            "Canceled": "Atšaukta"
+        },
+        "type": {
+            "Contract": "Kontraktas",
+            "License Agreement": "Licencijos sutartis"
+        }
+    },
+    "presetFilters": {
+        "active": "Aktyvus",
+        "draft": "Juodraštis"
     }
-  },
-  "presetFilters": {
-    "active": "Aktyvus",
-    "draft": "Juodraštis"
-  }
 }

@@ -1,28 +1,28 @@
 {
-  "fields": {
-    "name": "Nazwa",
-    "roles": "Rola",
-    "positionList": "Lista stanowisk",
-    "layoutSet": "Zestaw układu",
-    "workingTimeCalendar": "Kalendarz czasu pracy",
-    "userRole": "Rola użytkownika"
-  },
-  "links": {
-    "users": "Użytkownik",
-    "notes": "Notatki",
-    "roles": "Role",
-    "inboundEmails": "Grupowe konta pocztowe",
-    "layoutSet": "Zestaw układu",
-    "workingTimeCalendar": "Kalendarz czasu pracy",
-    "groupEmailFolders": "Grupowe foldery e-mail"
-  },
-  "labels": {
-    "Create Team": "Utwórz Zespół"
-  },
-  "tooltips": {
-    "workingTimeCalendar": "Kalendarz zostanie zastosowany do użytkowników, którzy mają ten zespół ustawiony jako domyślny.",
-    "layoutSet": "Zapewnia możliwość posiadania układów różniących się od standardowych. Zestaw układów zostanie zastosowany do użytkowników, dla których ten zespół jest ustawiony jako zespół domyślny.",
-    "roles": "Role dostępu. Użytkownicy tego zespołu otrzymują poziom kontroli dostępu z określonych ról.",
-    "positionList": "Stanowiska dostępne w tym zespole. Na przykład: Sprzedawca, Kierownik."
-  }
+    "fields": {
+        "name": "Nazwa",
+        "roles": "Rola",
+        "layoutSet": "Zestaw układu",
+        "workingTimeCalendar": "Kalendarz czasu pracy",
+        "positionList": "Lista stanowisk",
+        "userRole": "Rola użytkownika"
+    },
+    "links": {
+        "users": "Użytkownik",
+        "notes": "Notatki",
+        "roles": "Role",
+        "layoutSet": "Zestaw układu",
+        "workingTimeCalendar": "Kalendarz czasu pracy",
+        "inboundEmails": "Grupowe konta pocztowe",
+        "groupEmailFolders": "Grupowe foldery e-mail"
+    },
+    "tooltips": {
+        "workingTimeCalendar": "Kalendarz zostanie zastosowany do użytkowników, którzy mają ten zespół ustawiony jako domyślny.",
+        "layoutSet": "Zapewnia możliwość posiadania układów różniących się od standardowych. Zestaw układów zostanie zastosowany do użytkowników, dla których ten zespół jest ustawiony jako zespół domyślny.",
+        "roles": "Role dostępu. Użytkownicy tego zespołu otrzymują poziom kontroli dostępu z określonych ról.",
+        "positionList": "Stanowiska dostępne w tym zespole. Na przykład: Sprzedawca, Kierownik."
+    },
+    "labels": {
+        "Create Team": "Utwórz Zespół"
+    }
 }

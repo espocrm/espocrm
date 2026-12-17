@@ -1,36 +1,36 @@
 {
-  "options": {
-    "operators": {
-      "equals": "Vienāds ar",
-      "notEquals": "Nav vienāds ar",
-      "greaterThan": "Lielāks nekā",
-      "lessThan": "Mazāks nekā",
-      "greaterThanOrEquals": "Lielāks vai vienāds ar",
-      "lessThanOrEquals": "Mazāks vai Vienāds ar",
-      "in": "Ietilpst",
-      "notIn": "Nav",
-      "inPast": "Pagātnē",
-      "inFuture": "Ir nākotne",
-      "isToday": "Ir šodiena",
-      "isTrue": "Ir patiess",
-      "isFalse": "Ir aplams",
-      "isEmpty": "Ir tukšs",
-      "isNotEmpty": "Nav tukšs",
-      "contains": "Satur",
-      "has": "Satur",
-      "notContains": "Nesatur",
-      "notHas": "Nesatur",
-      "startsWith": "Sākas ar",
-      "endsWith": "Beidzas ar",
-      "matches": "Sērkociņi (reg exp)"
+    "labels": {
+        "Field": "Lauks"
+    },
+    "options": {
+        "operators": {
+            "equals": "Vienāds ar",
+            "notEquals": "Nav vienāds ar",
+            "greaterThan": "Lielāks nekā",
+            "lessThan": "Mazāks nekā",
+            "greaterThanOrEquals": "Lielāks vai vienāds ar",
+            "lessThanOrEquals": "Mazāks vai Vienāds ar",
+            "in": "Ietilpst",
+            "notIn": "Nav",
+            "inPast": "Pagātnē",
+            "inFuture": "Ir nākotne",
+            "isToday": "Ir šodiena",
+            "isTrue": "Ir patiess",
+            "isFalse": "Ir aplams",
+            "isEmpty": "Ir tukšs",
+            "isNotEmpty": "Nav tukšs",
+            "contains": "Satur",
+            "has": "Satur",
+            "notContains": "Nesatur",
+            "notHas": "Nesatur",
+            "startsWith": "Sākas ar",
+            "endsWith": "Beidzas ar",
+            "matches": "Sērkociņi (reg exp)"
+        }
+    },
+    "fields": {
+        "localField": "Vietējais lauks",
+        "foreignField": "Ārvalstu lauks",
+        "matchRequired": "Nepieciešama atbilsme"
     }
-  },
-  "labels": {
-    "Field": "Lauks"
-  },
-  "fields": {
-    "localField": "Vietējais lauks",
-    "foreignField": "Ārvalstu lauks",
-    "matchRequired": "Nepieciešama atbilsme"
-  }
 }

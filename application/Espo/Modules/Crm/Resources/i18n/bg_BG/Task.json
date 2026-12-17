@@ -1,56 +1,56 @@
 {
-  "fields": {
-    "name": "Име",
-    "parent": "Родител",
-    "status": "Статус",
-    "dateStart": "Начална дата",
-    "dateEnd": "Дата до",
-    "dateStartDate": "Начална дата (цял ден)",
-    "dateEndDate": "Крайна дата (цял ден)",
-    "priority": "Приоритет",
-    "description": "Описание",
-    "isOverdue": "Е просрочена",
-    "account": "Клиент",
-    "dateCompleted": "Дата на завършване",
-    "attachments": "Прикачени файлове",
-    "reminders": "Напомняния",
-    "contact": "Контакт",
-    "originalEmail": "Оригинален имейл"
-  },
-  "links": {
-    "attachments": "Прикачени файлове",
-    "account": "Клиент",
-    "contact": "Контакт",
-    "email": "Имейл"
-  },
-  "options": {
-    "status": {
-      "Not Started": "Не е стартирана",
-      "Started": "Започната",
-      "Completed": "Завършен",
-      "Canceled": "Отменена",
-      "Deferred": "Отложена"
+    "fields": {
+        "name": "Име",
+        "parent": "Родител",
+        "status": "Статус",
+        "dateStart": "Начална дата",
+        "dateEnd": "Дата до",
+        "dateStartDate": "Начална дата (цял ден)",
+        "dateEndDate": "Крайна дата (цял ден)",
+        "priority": "Приоритет",
+        "description": "Описание",
+        "isOverdue": "Е просрочена",
+        "account": "Клиент",
+        "dateCompleted": "Дата на завършване",
+        "attachments": "Прикачени файлове",
+        "reminders": "Напомняния",
+        "contact": "Контакт",
+        "originalEmail": "Оригинален имейл"
     },
-    "priority": {
-      "Low": "Нисък",
-      "Normal": "Нормален",
-      "High": "Висок",
-      "Urgent": "Спешен"
+    "links": {
+        "attachments": "Прикачени файлове",
+        "account": "Клиент",
+        "contact": "Контакт",
+        "email": "Имейл"
+    },
+    "options": {
+        "status": {
+            "Not Started": "Не е стартирана",
+            "Started": "Започната",
+            "Completed": "Завършен",
+            "Canceled": "Отменена",
+            "Deferred": "Отложена"
+        },
+        "priority": {
+            "Low": "Нисък",
+            "Normal": "Нормален",
+            "High": "Висок",
+            "Urgent": "Спешен"
+        }
+    },
+    "labels": {
+        "Create Task": "Създаване на задача",
+        "Complete": "Завършване",
+        "overdue": "просрочена"
+    },
+    "presetFilters": {
+        "actual": "Отворени",
+        "completed": "Завършени",
+        "deferred": "Разсрочено",
+        "todays": "Днешните",
+        "overdue": "Просрочени"
+    },
+    "nameOptions": {
+        "replyToEmail": "Отговор до имейл"
     }
-  },
-  "labels": {
-    "Create Task": "Създаване на задача",
-    "Complete": "Завършване",
-    "overdue": "просрочена"
-  },
-  "presetFilters": {
-    "completed": "Завършени",
-    "todays": "Днешните",
-    "overdue": "Просрочени",
-    "deferred": "Разсрочено",
-    "actual": "Отворени"
-  },
-  "nameOptions": {
-    "replyToEmail": "Отговор до имейл"
-  }
 }

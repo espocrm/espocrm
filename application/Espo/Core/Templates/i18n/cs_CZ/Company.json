@@ -1,15 +1,15 @@
 {
-  "fields": {
-    "billingAddress": "Fakturační adresa",
-    "shippingAddress": "Dodací adresa",
-    "website": "Webová stránka"
-  },
-  "links": {
-    "meetings": "Schůzky",
-    "calls": "Hovory",
-    "tasks": "Úkoly"
-  },
-  "labels": {
-    "Create {entityType}": "Vytvořit {entityTypeTranslated}"
-  }
+    "fields": {
+        "billingAddress": "Fakturační adresa",
+        "shippingAddress": "Dodací adresa",
+        "website": "Webová stránka"
+    },
+    "links": {
+        "meetings": "Schůzky",
+        "calls": "Hovory",
+        "tasks": "Úkoly"
+    },
+    "labels": {
+        "Create {entityType}": "Vytvořit {entityTypeTranslated}"
+    }
 }

@@ -1,23 +1,23 @@
 {
-  "modes": {
-    "month": "Miesiąc",
-    "week": "Tydzień",
-    "agendaWeek": "Tydzień",
-    "day": "Dzień",
-    "agendaDay": "Dzień",
-    "timeline": "Oś czasu"
-  },
-  "labels": {
-    "Today": "Dziś",
-    "Create": "Utwórz",
-    "Shared": "Udostępnij",
-    "Add User": "Dodaj użytkownika",
-    "current": "obecne",
-    "time": "czas",
-    "User List": "Lista użytkowników",
-    "View Calendar": "Zobacz kalendarz",
-    "Create Shared View": "Utwórz widok udostępniony",
-    "Edit Shared View": "Edytuj widok udostępniony",
-    "Shared Mode Options": "Opcje trybu udostępnionego"
-  }
+    "modes": {
+        "month": "Miesiąc",
+        "week": "Tydzień",
+        "agendaWeek": "Tydzień",
+        "day": "Dzień",
+        "agendaDay": "Dzień",
+        "timeline": "Oś czasu"
+    },
+    "labels": {
+        "Today": "Dziś",
+        "Create": "Utwórz",
+        "Shared": "Udostępnij",
+        "Add User": "Dodaj użytkownika",
+        "current": "obecne",
+        "time": "czas",
+        "User List": "Lista użytkowników",
+        "View Calendar": "Zobacz kalendarz",
+        "Create Shared View": "Utwórz widok udostępniony",
+        "Edit Shared View": "Edytuj widok udostępniony",
+        "Shared Mode Options": "Opcje trybu udostępnionego"
+    }
 }

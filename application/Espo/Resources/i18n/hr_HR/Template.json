@@ -1,32 +1,32 @@
 {
-  "fields": {
-    "name": "Ime",
-    "body": "Sadržaj",
-    "entityType": "Vrsta entiteta",
-    "leftMargin": "Lijeva margina",
-    "topMargin": "Gornja margina",
-    "rightMargin": "Desna margina",
-    "bottomMargin": "Donja margina",
-    "printFooter": "Štampaj footer",
-    "footerPosition": "Pozicija footera",
-    "variables": "Dostupni zapisi",
-    "pageOrientation": "Orijentacija stranice",
-    "pageFormat": "Format stranice"
-  },
-  "labels": {
-    "Create Template": "Napravi šablonu"
-  },
-  "tooltips": {
-    "footer": "Koristiti {pageNumber} za ispis stranice određenog broja."
-  },
-  "options": {
-    "pageOrientation": {
-      "Portrait": "Portret",
-      "Landscape": "Pejzaž"
+    "fields": {
+        "name": "Ime",
+        "body": "Sadržaj",
+        "entityType": "Vrsta entiteta",
+        "leftMargin": "Lijeva margina",
+        "topMargin": "Gornja margina",
+        "rightMargin": "Desna margina",
+        "bottomMargin": "Donja margina",
+        "printFooter": "Štampaj footer",
+        "footerPosition": "Pozicija footera",
+        "variables": "Dostupni zapisi",
+        "pageOrientation": "Orijentacija stranice",
+        "pageFormat": "Format stranice"
     },
-    "placeholders": {
-      "today": "Danas (datum)",
-      "now": "Sada (datum-vrijeme)"
+    "labels": {
+        "Create Template": "Napravi šablonu"
+    },
+    "options": {
+        "pageOrientation": {
+            "Portrait": "Portret",
+            "Landscape": "Pejzaž"
+        },
+        "placeholders": {
+            "today": "Danas (datum)",
+            "now": "Sada (datum-vrijeme)"
+        }
+    },
+    "tooltips": {
+        "footer": "Koristiti {pageNumber} za ispis stranice određenog broja."
     }
-  }
 }

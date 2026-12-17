@@ -1,52 +1,52 @@
 {
-  "fields": {
-    "name": "Ad",
-    "account": "Firma",
-    "stage": "Aşama",
-    "amount": "Tutar",
-    "probability": "Olasılık, %",
-    "leadSource": "Potansiyel Kaynağı",
-    "doNotCall": "Arama Yapma",
-    "closeDate": "Kapanış Tarii",
-    "contacts": "Kişiler",
-    "description": "Açıklama",
-    "amountConverted": "Tutar (dönüştürülen)",
-    "amountWeightedConverted": "Ağırlıklı Tutar",
-    "campaign": "Kampanya",
-    "originalLead": "Orijinal Potansiyel",
-    "amountCurrency": "Döviz Tutarı",
-    "contactRole": "İlgili Rolü",
-    "lastStage": "Son aşama",
-    "contact": "Kişi (Birincil)"
-  },
-  "links": {
-    "contacts": "Kişiler",
-    "documents": "Belgeler",
-    "campaign": "Kampanya",
-    "originalLead": "Orijinal Potansiyel",
-    "contact": "Kişi (Birincil)"
-  },
-  "options": {
-    "stage": {
-      "Prospecting": "Araştırma",
-      "Qualification": "Yeterlilik",
-      "Needs Analysis": "Analiz Yapılmalı",
-      "Value Proposition": "Değer Önerisi",
-      "Id. Decision Makers": "Id. Karar Vericiler",
-      "Perception Analysis": "Algı Analizi",
-      "Negotiation/Review": "Görüşme/İnceleme",
-      "Closed Won": "Kapalı Kazanç",
-      "Closed Lost": "Kapalı Kayıp",
-      "Proposal": "Teklif",
-      "Negotiation": "Görüşme"
+    "fields": {
+        "name": "Ad",
+        "account": "Firma",
+        "stage": "Aşama",
+        "amount": "Tutar",
+        "probability": "Olasılık, %",
+        "leadSource": "Potansiyel Kaynağı",
+        "doNotCall": "Arama Yapma",
+        "closeDate": "Kapanış Tarii",
+        "contacts": "Kişiler",
+        "contact": "Kişi (Birincil)",
+        "description": "Açıklama",
+        "amountConverted": "Tutar (dönüştürülen)",
+        "amountWeightedConverted": "Ağırlıklı Tutar",
+        "campaign": "Kampanya",
+        "originalLead": "Orijinal Potansiyel",
+        "amountCurrency": "Döviz Tutarı",
+        "contactRole": "İlgili Rolü",
+        "lastStage": "Son aşama"
+    },
+    "links": {
+        "contacts": "Kişiler",
+        "contact": "Kişi (Birincil)",
+        "documents": "Belgeler",
+        "campaign": "Kampanya",
+        "originalLead": "Orijinal Potansiyel"
+    },
+    "options": {
+        "stage": {
+            "Prospecting": "Araştırma",
+            "Qualification": "Yeterlilik",
+            "Proposal": "Teklif",
+            "Negotiation": "Görüşme",
+            "Needs Analysis": "Analiz Yapılmalı",
+            "Value Proposition": "Değer Önerisi",
+            "Id. Decision Makers": "Id. Karar Vericiler",
+            "Perception Analysis": "Algı Analizi",
+            "Negotiation/Review": "Görüşme/İnceleme",
+            "Closed Won": "Kapalı Kazanç",
+            "Closed Lost": "Kapalı Kayıp"
+        }
+    },
+    "labels": {
+        "Create Opportunity": "Fırsat Oluştur"
+    },
+    "presetFilters": {
+        "open": "Aç ",
+        "won": "Kazanıldı",
+        "lost": "Kayıp Edildi"
     }
-  },
-  "labels": {
-    "Create Opportunity": "Fırsat Oluştur"
-  },
-  "presetFilters": {
-    "open": "Aç ",
-    "won": "Kazanıldı",
-    "lost": "Kayıp Edildi"
-  }
 }

@@ -1,10 +1,10 @@
 {
-  "labels": {
-    "Create Lead": "Vytvoriť prvý kontakt",
-    "Create Contact": "Vytvoriť kontakt",
-    "Create Task": "Vytvoriť úlohu",
-    "Create Case": "Vytvoriť prípad",
-    "Add to Contact": "Pridať do kontaktu",
-    "Add to Lead": "Pridať do prvého kontaktu"
-  }
+    "labels": {
+        "Create Lead": "Vytvoriť prvý kontakt",
+        "Create Contact": "Vytvoriť kontakt",
+        "Add to Contact": "Pridať do kontaktu",
+        "Add to Lead": "Pridať do prvého kontaktu",
+        "Create Task": "Vytvoriť úlohu",
+        "Create Case": "Vytvoriť prípad"
+    }
 }

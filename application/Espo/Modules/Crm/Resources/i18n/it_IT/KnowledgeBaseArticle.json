@@ -1,48 +1,48 @@
 {
-  "labels": {
-    "Create KnowledgeBaseArticle": "Crea Articolo",
-    "Any": "Tutto",
-    "Send in Email": "Spedisci via Email",
-    "Move Up": "Sposta in Alto",
-    "Move Down": "Sposta in Basso",
-    "Move to Top": "Sposta in Alto",
-    "Move to Bottom": "Sposta in Basso"
-  },
-  "fields": {
-    "name": "Nome",
-    "status": "Stato",
-    "type": "Tipo",
-    "attachments": "Allegati",
-    "publishDate": "Data di pubblicazione",
-    "expirationDate": "Data di Scadenza",
-    "description": "Descrizione",
-    "body": "Corpo",
-    "categories": "Categorie",
-    "language": "Lingua",
-    "portals": "Portali",
-    "bodyPlain": "Corpo semplice"
-  },
-  "links": {
-    "cases": "Casi",
-    "opportunities": "Opportunità",
-    "categories": "Categorie",
-    "portals": "Portali"
-  },
-  "options": {
-    "status": {
-      "In Review": "In Revisione",
-      "Draft": "Bozza",
-      "Archived": "Archiviato",
-      "Published": "Pubblicato"
+    "labels": {
+        "Create KnowledgeBaseArticle": "Crea Articolo",
+        "Any": "Tutto",
+        "Send in Email": "Spedisci via Email",
+        "Move Up": "Sposta in Alto",
+        "Move Down": "Sposta in Basso",
+        "Move to Top": "Sposta in Alto",
+        "Move to Bottom": "Sposta in Basso"
     },
-    "type": {
-      "Article": "Articolo"
+    "fields": {
+        "name": "Nome",
+        "status": "Stato",
+        "type": "Tipo",
+        "attachments": "Allegati",
+        "publishDate": "Data di pubblicazione",
+        "expirationDate": "Data di Scadenza",
+        "description": "Descrizione",
+        "body": "Corpo",
+        "categories": "Categorie",
+        "language": "Lingua",
+        "portals": "Portali",
+        "bodyPlain": "Corpo semplice"
+    },
+    "links": {
+        "cases": "Casi",
+        "opportunities": "Opportunità",
+        "categories": "Categorie",
+        "portals": "Portali"
+    },
+    "options": {
+        "status": {
+            "In Review": "In Revisione",
+            "Draft": "Bozza",
+            "Archived": "Archiviato",
+            "Published": "Pubblicato"
+        },
+        "type": {
+            "Article": "Articolo"
+        }
+    },
+    "tooltips": {
+        "portals": "L'articolo sarà disponibile solo nei portali specificati."
+    },
+    "presetFilters": {
+        "published": "Pubblicato"
     }
-  },
-  "presetFilters": {
-    "published": "Pubblicato"
-  },
-  "tooltips": {
-    "portals": "L'articolo sarà disponibile solo nei portali specificati."
-  }
 }

@@ -1,16 +1,16 @@
 {
-  "fields": {
-    "name": "Nome",
-    "version": "Versão",
-    "description": "Descrição",
-    "isInstalled": "Instalada",
-    "checkVersionUrl": "Uma URL para verificar novas versões"
-  },
-  "labels": {
-    "Uninstall": "Desinstalar",
-    "Install": "Instalar"
-  },
-  "messages": {
-    "uninstalled": "A extensão {name} foi desinstalada"
-  }
+    "fields": {
+        "name": "Nome",
+        "version": "Versão",
+        "description": "Descrição",
+        "isInstalled": "Instalada",
+        "checkVersionUrl": "Uma URL para verificar novas versões"
+    },
+    "labels": {
+        "Uninstall": "Desinstalar",
+        "Install": "Instalar"
+    },
+    "messages": {
+        "uninstalled": "A extensão {name} foi desinstalada"
+    }
 }

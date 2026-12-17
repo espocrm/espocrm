@@ -1,10 +1,10 @@
 {
-  "links": {
-    "targetLists": "Lista de alvos"
-  },
-  "fields": {
-    "acceptanceStatus": "Status de Aceitação",
-    "acceptanceStatusMeetings": "Status de Aceitação (Reuniões)",
-    "acceptanceStatusCalls": "Status de Aceitação (Ligações)"
-  }
+    "fields": {
+        "acceptanceStatus": "Status de Aceitação",
+        "acceptanceStatusMeetings": "Status de Aceitação (Reuniões)",
+        "acceptanceStatusCalls": "Status de Aceitação (Ligações)"
+    },
+    "links": {
+        "targetLists": "Lista de alvos"
+    }
 }

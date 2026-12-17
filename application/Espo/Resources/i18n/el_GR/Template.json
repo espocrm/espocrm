@@ -1,41 +1,41 @@
 {
-  "fields": {
-    "name": "Όνομα",
-    "body": "Σώμα",
-    "entityType": "Τύπος Οντότητας",
-    "header": "Επικεφαλίδα",
-    "footer": "Υποσέλιδο",
-    "leftMargin": "Αριστερό περιθώριο",
-    "topMargin": "Κορυφή περιθώριο",
-    "rightMargin": "Δεξί περιθώριο",
-    "bottomMargin": "Κάτω περιθώριο",
-    "printFooter": "Υποσέλιδο εκτύπωσης",
-    "footerPosition": "Θέση υποσέλιδου",
-    "variables": "Διαθέσιμα Placeholders",
-    "pageOrientation": "Προσανατολισμός Σελίδας",
-    "pageFormat": "Διάταξη χαρτιού",
-    "fontFace": "Γραμματοσειρά",
-    "headerPosition": "Θέση Κεφαλίδας",
-    "style": "Στυλ"
-  },
-  "labels": {
-    "Create Template": "Δημιουργία προτύπου"
-  },
-  "tooltips": {
-    "footer": "Χρησιμοποιήστε {page Number} για να εκτυπώσετε τον αριθμό της σελίδας.",
-    "variables": "Αντιγράψτε-επικολλήστε το απαιτούμενο placeholder στην Κεφαλίδα, Σώμα ή Υποσέλιδο."
-  },
-  "options": {
-    "pageOrientation": {
-      "Portrait": "Κάθετος",
-      "Landscape": "Οριζόντιος"
+    "fields": {
+        "name": "Όνομα",
+        "body": "Σώμα",
+        "entityType": "Τύπος Οντότητας",
+        "header": "Επικεφαλίδα",
+        "footer": "Υποσέλιδο",
+        "leftMargin": "Αριστερό περιθώριο",
+        "topMargin": "Κορυφή περιθώριο",
+        "rightMargin": "Δεξί περιθώριο",
+        "bottomMargin": "Κάτω περιθώριο",
+        "printFooter": "Υποσέλιδο εκτύπωσης",
+        "footerPosition": "Θέση υποσέλιδου",
+        "headerPosition": "Θέση Κεφαλίδας",
+        "variables": "Διαθέσιμα Placeholders",
+        "pageOrientation": "Προσανατολισμός Σελίδας",
+        "pageFormat": "Διάταξη χαρτιού",
+        "fontFace": "Γραμματοσειρά",
+        "style": "Στυλ"
     },
-    "placeholders": {
-      "today": "Σήμερα (ημερομηνία)",
-      "now": "Τώρα (ημερομηνία-ώρα)"
+    "labels": {
+        "Create Template": "Δημιουργία προτύπου"
     },
-    "pageFormat": {
-      "Custom": "Προσαρμοσμένο"
+    "options": {
+        "pageOrientation": {
+            "Portrait": "Κάθετος",
+            "Landscape": "Οριζόντιος"
+        },
+        "pageFormat": {
+            "Custom": "Προσαρμοσμένο"
+        },
+        "placeholders": {
+            "today": "Σήμερα (ημερομηνία)",
+            "now": "Τώρα (ημερομηνία-ώρα)"
+        }
+    },
+    "tooltips": {
+        "footer": "Χρησιμοποιήστε {page Number} για να εκτυπώσετε τον αριθμό της σελίδας.",
+        "variables": "Αντιγράψτε-επικολλήστε το απαιτούμενο placeholder στην Κεφαλίδα, Σώμα ή Υποσέλιδο."
     }
-  }
 }

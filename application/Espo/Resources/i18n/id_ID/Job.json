@@ -1,17 +1,14 @@
 {
-  "fields": {
-    "executeTime": "mengeksekusi Pada",
-    "serviceName": "Layanan",
-    "methodName": "metode",
-    "scheduledJob": "Pekerjaan Terjadwal",
-    "method": "metode"
-  },
-  "options": {
-    "status": {
-      "Pending": "Tunda",
-      "Success": "Berhasil",
-      "Running": "Berjalan",
-      "Failed": "Gagal"
+    "fields": {
+        "executeTime": "mengeksekusi Pada",
+        "scheduledJob": "Pekerjaan Terjadwal"
+    },
+    "options": {
+        "status": {
+            "Pending": "Tunda",
+            "Success": "Berhasil",
+            "Running": "Berjalan",
+            "Failed": "Gagal"
+        }
     }
-  }
 }

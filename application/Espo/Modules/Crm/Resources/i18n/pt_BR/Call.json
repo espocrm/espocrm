@@ -1,48 +1,48 @@
 {
-  "fields": {
-    "name": "Nome",
-    "parent": "Relação",
-    "dateStart": "Data de Início",
-    "dateEnd": "Data Final",
-    "direction": "Direção",
-    "duration": "Duração",
-    "description": "Descrição",
-    "users": "Usuários",
-    "contacts": "Contatos",
-    "reminders": "Lembretes",
-    "account": "Conta",
-    "acceptanceStatus": "Status de Aceitação"
-  },
-  "options": {
-    "status": {
-      "Planned": "Planejado",
-      "Held": "Realizada",
-      "Not Held": "Não Realizada"
+    "fields": {
+        "name": "Nome",
+        "parent": "Relação",
+        "dateStart": "Data de Início",
+        "dateEnd": "Data Final",
+        "direction": "Direção",
+        "duration": "Duração",
+        "description": "Descrição",
+        "users": "Usuários",
+        "contacts": "Contatos",
+        "reminders": "Lembretes",
+        "account": "Conta",
+        "acceptanceStatus": "Status de Aceitação"
     },
-    "direction": {
-      "Outbound": "Saída",
-      "Inbound": "Entrada"
+    "options": {
+        "status": {
+            "Planned": "Planejado",
+            "Held": "Realizada",
+            "Not Held": "Não Realizada"
+        },
+        "direction": {
+            "Outbound": "Saída",
+            "Inbound": "Entrada"
+        },
+        "acceptanceStatus": {
+            "None": "Nenhum",
+            "Accepted": "Aceita",
+            "Declined": "Rejeitada",
+            "Tentative": "Tentativa"
+        }
     },
-    "acceptanceStatus": {
-      "None": "Nenhum",
-      "Accepted": "Aceita",
-      "Declined": "Rejeitada",
-      "Tentative": "Tentativa"
+    "massActions": {
+        "setHeld": "Marcar para Realizar",
+        "setNotHeld": "Marcar Não Realizado"
+    },
+    "labels": {
+        "Create Call": "Criar Ligação",
+        "Set Held": "Marcar como Realizada",
+        "Set Not Held": "Marcar como não realizada",
+        "Send Invitations": "Enviar Convites"
+    },
+    "presetFilters": {
+        "planned": "Planejado",
+        "held": "Realizado",
+        "todays": "Hoje"
     }
-  },
-  "massActions": {
-    "setHeld": "Marcar para Realizar",
-    "setNotHeld": "Marcar Não Realizado"
-  },
-  "labels": {
-    "Create Call": "Criar Ligação",
-    "Set Held": "Marcar como Realizada",
-    "Set Not Held": "Marcar como não realizada",
-    "Send Invitations": "Enviar Convites"
-  },
-  "presetFilters": {
-    "planned": "Planejado",
-    "held": "Realizado",
-    "todays": "Hoje"
-  }
 }

@@ -1,37 +1,37 @@
 {
-  "fields": {
-    "name": "Nome",
-    "description": "Descrição",
-    "entryCount": "Contagem de entradas",
-    "campaigns": "Campanhas",
-    "endDate": "Data fim",
-    "targetLists": "Públicos Alvo",
-    "includingActionList": "Incluindo",
-    "excludingActionList": "Excluindo",
-    "optedOutCount": "Contagem de saída (opt-out)",
-    "targetStatus": "Estado ",
-    "isOptedOut": "Opted-out"
-  },
-  "links": {
-    "accounts": "Contas",
-    "contacts": "Contatos",
-    "campaigns": "Campanhas",
-    "massEmails": "Emails em massa"
-  },
-  "options": {
-    "type": {
-      "Television": "Televisão",
-      "Radio": "Rádio"
+    "fields": {
+        "name": "Nome",
+        "description": "Descrição",
+        "entryCount": "Contagem de entradas",
+        "optedOutCount": "Contagem de saída (opt-out)",
+        "campaigns": "Campanhas",
+        "endDate": "Data fim",
+        "targetLists": "Públicos Alvo",
+        "includingActionList": "Incluindo",
+        "excludingActionList": "Excluindo",
+        "targetStatus": "Estado ",
+        "isOptedOut": "Opted-out"
     },
-    "targetStatus": {
-      "Opted Out": "Opted-out",
-      "Listed": "Listado"
+    "links": {
+        "accounts": "Contas",
+        "contacts": "Contatos",
+        "campaigns": "Campanhas",
+        "massEmails": "Emails em massa"
+    },
+    "options": {
+        "type": {
+            "Television": "Televisão",
+            "Radio": "Rádio"
+        },
+        "targetStatus": {
+            "Opted Out": "Opted-out",
+            "Listed": "Listado"
+        }
+    },
+    "labels": {
+        "Create TargetList": "Criar Público Alvo",
+        "Opted Out": "Opted-out",
+        "Cancel Opt-Out": "Cancelar opt-out",
+        "Opt-Out": "Opt-out"
     }
-  },
-  "labels": {
-    "Create TargetList": "Criar Público Alvo",
-    "Opted Out": "Opted-out",
-    "Cancel Opt-Out": "Cancelar opt-out",
-    "Opt-Out": "Opt-out"
-  }
 }

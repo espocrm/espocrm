@@ -1,11 +1,11 @@
 {
-  "fields": {
-    "autoFollowEntityTypeList": "Auto-Follow",
-    "emailReplyToAllByDefault": "Email Reply to All by Default",
-    "doNotFillAssignedUserIfNotRequired": "Do not fill Assigned User if not required",
-    "followEntityOnStreamPost": "Auto-follow entity after posting in Stream"
-  },
-  "tooltips": {
-    "autoFollowEntityTypeList": "User will automatically follow all new records of the selected entity types, will see information in the stream and receive notifications."
-  }
+    "fields": {
+        "autoFollowEntityTypeList": "Auto-Follow",
+        "emailReplyToAllByDefault": "Email Reply to All by Default",
+        "doNotFillAssignedUserIfNotRequired": "Do not fill Assigned User if not required",
+        "followEntityOnStreamPost": "Auto-follow entity after posting in Stream"
+    },
+    "tooltips": {
+        "autoFollowEntityTypeList": "User will automatically follow all new records of the selected entity types, will see information in the stream and receive notifications."
+    }
 }

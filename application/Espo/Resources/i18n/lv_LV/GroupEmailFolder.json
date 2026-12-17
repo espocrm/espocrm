@@ -1,8 +1,8 @@
 {
-  "links": {
-    "emails": "E-pasti"
-  },
-  "labels": {
-    "Create GroupEmailFolder": "Izveidot mapi"
-  }
+    "links": {
+        "emails": "E-pasti"
+    },
+    "labels": {
+        "Create GroupEmailFolder": "Izveidot mapi"
+    }
 }

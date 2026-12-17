@@ -1,7 +1,7 @@
 {
-  "fields": {
-    "futureDays": "Volgende X dagen",
-    "useLastStage": "Groeperen op laatst bereikte fase",
-    "team": "Groep"
-  }
+    "fields": {
+        "team": "Groep",
+        "futureDays": "Volgende X dagen",
+        "useLastStage": "Groeperen op laatst bereikte fase"
+    }
 }

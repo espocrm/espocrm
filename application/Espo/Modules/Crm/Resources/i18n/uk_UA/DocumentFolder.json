@@ -1,10 +1,10 @@
 {
-  "labels": {
-    "Create DocumentFolder": "Створити папку для документів",
-    "Manage Categories": "Керування папками",
-    "Documents": "Документи"
-  },
-  "links": {
-    "documents": "Документи"
-  }
+    "labels": {
+        "Create DocumentFolder": "Створити папку для документів",
+        "Manage Categories": "Керування папками",
+        "Documents": "Документи"
+    },
+    "links": {
+        "documents": "Документи"
+    }
 }

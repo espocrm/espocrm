@@ -1,60 +1,60 @@
 {
-  "fields": {
-    "name": "Ім'я",
-    "parent": "Батько",
-    "status": "Статус",
-    "dateStart": "Дата початку",
-    "dateEnd": "Дата закінчення",
-    "duration": "Тривалість",
-    "description": "Опис",
-    "users": "Користувачі",
-    "contacts": "Контакти",
-    "leads": "Ліди",
-    "reminders": "Нагадування",
-    "account": "Контраґент",
-    "acceptanceStatus": "Статус підтвердження",
-    "dateStartDate": "Дата початку (цілий день)",
-    "dateEndDate": "Дата завершення (цілий день)",
-    "isAllDay": "Є цілий день",
-    "sourceEmail": "Електронна пошта джерела"
-  },
-  "options": {
-    "status": {
-      "Planned": "Заплановано",
-      "Held": "Проведено",
-      "Not Held": "Не проведено"
+    "fields": {
+        "name": "Ім'я",
+        "parent": "Батько",
+        "status": "Статус",
+        "dateStart": "Дата початку",
+        "dateEnd": "Дата закінчення",
+        "duration": "Тривалість",
+        "description": "Опис",
+        "users": "Користувачі",
+        "contacts": "Контакти",
+        "leads": "Ліди",
+        "reminders": "Нагадування",
+        "account": "Контраґент",
+        "acceptanceStatus": "Статус підтвердження",
+        "dateStartDate": "Дата початку (цілий день)",
+        "dateEndDate": "Дата завершення (цілий день)",
+        "isAllDay": "Є цілий день",
+        "sourceEmail": "Електронна пошта джерела"
     },
-    "acceptanceStatus": {
-      "None": "Нема",
-      "Accepted": "Прийнято",
-      "Declined": "Відхилено",
-      "Tentative": "Попереднє"
+    "options": {
+        "status": {
+            "Planned": "Заплановано",
+            "Held": "Проведено",
+            "Not Held": "Не проведено"
+        },
+        "acceptanceStatus": {
+            "None": "Нема",
+            "Accepted": "Прийнято",
+            "Declined": "Відхилено",
+            "Tentative": "Попереднє"
+        }
+    },
+    "massActions": {
+        "setHeld": "Позначити проведеним",
+        "setNotHeld": "Позначити непроведеним"
+    },
+    "labels": {
+        "Create Meeting": "Створити зустріч",
+        "Set Held": "Позначити проведеним",
+        "Set Not Held": "Позначити непроведеним",
+        "Send Invitations": "Відправити запрошення",
+        "Send Cancellation": "Надіслати скасування",
+        "on time": "вчасно",
+        "before": "перед",
+        "All-Day": "Цілий день",
+        "Acceptance": "Підтвердження"
+    },
+    "presetFilters": {
+        "planned": "Заплановано",
+        "held": "Проведено",
+        "todays": "Сьогоднішнє"
+    },
+    "messages": {
+        "sendInvitationsToSelectedAttendees": "Вибраним учасникам буде надіслано електронні листи із запрошеннями.",
+        "sendCancellationsToSelectedAttendees": "Вибраним учасникам буде надіслано електронні листи про скасування.",
+        "selectAcceptanceStatus": "Встановіть ваш статус підтвердження.",
+        "nothingHasBeenSent": "Нічого не надіслано"
     }
-  },
-  "massActions": {
-    "setHeld": "Позначити проведеним",
-    "setNotHeld": "Позначити непроведеним"
-  },
-  "labels": {
-    "Create Meeting": "Створити зустріч",
-    "Set Held": "Позначити проведеним",
-    "Set Not Held": "Позначити непроведеним",
-    "Send Invitations": "Відправити запрошення",
-    "on time": "вчасно",
-    "before": "перед",
-    "All-Day": "Цілий день",
-    "Send Cancellation": "Надіслати скасування",
-    "Acceptance": "Підтвердження"
-  },
-  "presetFilters": {
-    "planned": "Заплановано",
-    "held": "Проведено",
-    "todays": "Сьогоднішнє"
-  },
-  "messages": {
-    "nothingHasBeenSent": "Нічого не надіслано",
-    "selectAcceptanceStatus": "Встановіть ваш статус підтвердження.",
-    "sendInvitationsToSelectedAttendees": "Вибраним учасникам буде надіслано електронні листи із запрошеннями.",
-    "sendCancellationsToSelectedAttendees": "Вибраним учасникам буде надіслано електронні листи про скасування."
-  }
 }

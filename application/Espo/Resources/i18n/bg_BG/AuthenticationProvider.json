@@ -1,8 +1,8 @@
 {
-  "fields": {
-    "method": "Метод"
-  },
-  "labels": {
-    "Create AuthenticationProvider": "Създаване на доставчик"
-  }
+    "fields": {
+        "method": "Метод"
+    },
+    "labels": {
+        "Create AuthenticationProvider": "Създаване на доставчик"
+    }
 }

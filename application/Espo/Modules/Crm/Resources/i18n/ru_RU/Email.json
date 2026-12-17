@@ -1,13 +1,13 @@
 {
-  "labels": {
-    "Create Lead": "Создать лида",
-    "Create Contact": "Создать контакт",
-    "Create Task": "Создать задачу",
-    "Create Case": "Создать обращение",
-    "Add to Contact": "Добавить в контакты",
-    "Add to Lead": "Добавить в лиды"
-  },
-  "fields": {
-    "tasks": "Задачи"
-  }
+    "labels": {
+        "Create Lead": "Создать лида",
+        "Create Contact": "Создать контакт",
+        "Add to Contact": "Добавить в контакты",
+        "Add to Lead": "Добавить в лиды",
+        "Create Task": "Создать задачу",
+        "Create Case": "Создать обращение"
+    },
+    "fields": {
+        "tasks": "Задачи"
+    }
 }

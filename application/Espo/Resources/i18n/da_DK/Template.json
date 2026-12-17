@@ -1,38 +1,35 @@
 {
-  "fields": {
-    "name": "Navn",
-    "body": "Indhold",
-    "entityType": "Entitetstype",
-    "leftMargin": "Venstre Margin",
-    "rightMargin": "Højre Margin",
-    "bottomMargin": "Bund Margin",
-    "printFooter": "Udskriv Footer",
-    "pageOrientation": "Side orientering",
-    "pageFormat": "Papir format",
-    "fontFace": "Skrifttype",
-    "pageWidth": "Sidebredde (mm)",
-    "pageHeight": "Sidehøjde (mm)"
-  },
-  "labels": {
-    "Create Template": "Opret Skabelon"
-  },
-  "tooltips": {
-    "footer": "Brug {pageNumber} til at printe sidetal."
-  },
-  "options": {
-    "pageOrientation": {
-      "Portrait": "Portræt",
-      "Landscape": "Landskab"
+    "fields": {
+        "name": "Navn",
+        "body": "Indhold",
+        "entityType": "Entitetstype",
+        "leftMargin": "Venstre Margin",
+        "rightMargin": "Højre Margin",
+        "bottomMargin": "Bund Margin",
+        "printFooter": "Udskriv Footer",
+        "pageOrientation": "Side orientering",
+        "pageFormat": "Papir format",
+        "pageWidth": "Sidebredde (mm)",
+        "pageHeight": "Sidehøjde (mm)",
+        "fontFace": "Skrifttype"
     },
-    "placeholders": {
-      "today": "Dags dato",
-      "now": "Nu (tidspunkt)"
+    "labels": {
+        "Create Template": "Opret Skabelon"
     },
-    "fontFace": {
-      "cid0kr": "\nCID-0 kr"
+    "options": {
+        "pageOrientation": {
+            "Portrait": "Portræt",
+            "Landscape": "Landskab"
+        },
+        "pageFormat": {
+            "Custom": "Brugerdefinerede"
+        },
+        "placeholders": {
+            "today": "Dags dato",
+            "now": "Nu (tidspunkt)"
+        }
     },
-    "pageFormat": {
-      "Custom": "Brugerdefinerede"
+    "tooltips": {
+        "footer": "Brug {pageNumber} til at printe sidetal."
     }
-  }
 }

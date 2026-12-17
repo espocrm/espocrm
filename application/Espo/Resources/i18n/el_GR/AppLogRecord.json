@@ -1,11 +1,11 @@
 {
-  "fields": {
-    "message": "Μήνυμα",
-    "level": "Επίπεδο",
-    "file": "Αρχείο",
-    "line": "Γραμμή"
-  },
-  "presetFilters": {
-    "errors": "Σφάλματα"
-  }
+    "fields": {
+        "message": "Μήνυμα",
+        "level": "Επίπεδο",
+        "file": "Αρχείο",
+        "line": "Γραμμή"
+    },
+    "presetFilters": {
+        "errors": "Σφάλματα"
+    }
 }

@@ -1,29 +1,29 @@
 {
-  "fields": {
-    "status": "Статус",
-    "executeTime": "Выполнено в",
-    "attempts": "Осталось попыток",
-    "failedAttempts": "Неудачных попыток",
-    "scheduledJob": "Задание планировщика",
-    "data": "Данные",
-    "scheduledJobJob": "Название задания",
-    "executedAt": "Выполнено в",
-    "startedAt": "Началось в",
-    "targetType": "Тип цели",
-    "targetId": "ID цели",
-    "number": "Номер",
-    "queue": "Очередь",
-    "job": "Задание",
-    "group": "Группа",
-    "className": "Название класса",
-    "targetGroup": "Целевая группа"
-  },
-  "options": {
-    "status": {
-      "Pending": "В ожидании",
-      "Success": "Успех",
-      "Running": "Выполняется",
-      "Failed": "Сбой"
+    "fields": {
+        "status": "Статус",
+        "executeTime": "Выполнено в",
+        "executedAt": "Выполнено в",
+        "startedAt": "Началось в",
+        "attempts": "Осталось попыток",
+        "failedAttempts": "Неудачных попыток",
+        "scheduledJob": "Задание планировщика",
+        "scheduledJobJob": "Название задания",
+        "data": "Данные",
+        "targetType": "Тип цели",
+        "targetId": "ID цели",
+        "number": "Номер",
+        "queue": "Очередь",
+        "group": "Группа",
+        "className": "Название класса",
+        "targetGroup": "Целевая группа",
+        "job": "Задание"
+    },
+    "options": {
+        "status": {
+            "Pending": "В ожидании",
+            "Success": "Успех",
+            "Running": "Выполняется",
+            "Failed": "Сбой"
+        }
     }
-  }
 }

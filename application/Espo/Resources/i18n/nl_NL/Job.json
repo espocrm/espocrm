@@ -1,29 +1,29 @@
 {
-  "fields": {
-    "status": "Status",
-    "executeTime": "Uitgevoerd op",
-    "attempts": "Pogingen over",
-    "failedAttempts": "Mislukte pogingen",
-    "scheduledJob": "Geplande Opdracht",
-    "data": "Data",
-    "scheduledJobJob": "Naam geplande taak",
-    "executedAt": "Uitgevoerd bij",
-    "startedAt": "Begonnen bij",
-    "targetType": "Doeltype",
-    "targetId": "Doel-ID",
-    "number": "Nummer",
-    "queue": "Wachtrij",
-    "job": "Baan",
-    "group": "Groep",
-    "className": "Class Naam",
-    "targetGroup": "Doelgroep"
-  },
-  "options": {
-    "status": {
-      "Pending": "In behandeling",
-      "Success": "Succesvol",
-      "Running": "Actief",
-      "Failed": "Mislukt"
+    "fields": {
+        "status": "Status",
+        "executeTime": "Uitgevoerd op",
+        "executedAt": "Uitgevoerd bij",
+        "startedAt": "Begonnen bij",
+        "attempts": "Pogingen over",
+        "failedAttempts": "Mislukte pogingen",
+        "scheduledJob": "Geplande Opdracht",
+        "scheduledJobJob": "Naam geplande taak",
+        "data": "Data",
+        "targetType": "Doeltype",
+        "targetId": "Doel-ID",
+        "number": "Nummer",
+        "queue": "Wachtrij",
+        "group": "Groep",
+        "className": "Class Naam",
+        "targetGroup": "Doelgroep",
+        "job": "Baan"
+    },
+    "options": {
+        "status": {
+            "Pending": "In behandeling",
+            "Success": "Succesvol",
+            "Running": "Actief",
+            "Failed": "Mislukt"
+        }
     }
-  }
 }

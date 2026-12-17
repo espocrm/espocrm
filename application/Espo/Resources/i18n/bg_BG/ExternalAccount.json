@@ -1,11 +1,11 @@
 {
-  "labels": {
-    "Connect": "Свързване",
-    "Connected": "Свързано",
-    "Disconnect": "Изклюване",
-    "Disconnected": "Изключен"
-  },
-  "messages": {
-    "externalAccountNoConnectDisabled": "Външен акаунт за интеграция „{integration}“ е деактивиран поради невъзможност за свързване."
-  }
+    "labels": {
+        "Connect": "Свързване",
+        "Disconnect": "Изклюване",
+        "Disconnected": "Изключен",
+        "Connected": "Свързано"
+    },
+    "messages": {
+        "externalAccountNoConnectDisabled": "Външен акаунт за интеграция „{integration}“ е деактивиран поради невъзможност за свързване."
+    }
 }

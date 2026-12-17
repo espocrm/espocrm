@@ -1,56 +1,56 @@
 {
-  "fields": {
-    "notSortable": "Non Ordinabile",
-    "align": "Allinea",
-    "panelName": "Nome del pannello",
-    "style": "Stile",
-    "isLarge": "Carattere Grande",
-    "dynamicLogicVisible": "Condizioni che rendono visibile il pannello",
-    "hidden": "Nascosto",
-    "dynamicLogicStyled": "Condizioni che applicano lo stile.",
-    "noLabel": "Nessuna Etichetta",
-    "tabLabel": "Etichetta Scheda",
-    "tabBreak": "Interruzione Scheda",
-    "width": "Larghezza",
-    "noteText": "Testo Nota",
-    "noteStyle": "Stile Nota",
-    "isMuted": "Colore tenue",
-    "sticked": "Attaccato alla parte superiore"
-  },
-  "options": {
-    "align": {
-      "left": "Sinistra",
-      "right": "Destra"
+    "fields": {
+        "width": "Larghezza",
+        "notSortable": "Non Ordinabile",
+        "align": "Allinea",
+        "panelName": "Nome del pannello",
+        "style": "Stile",
+        "sticked": "Attaccato alla parte superiore",
+        "isMuted": "Colore tenue",
+        "isLarge": "Carattere Grande",
+        "hidden": "Nascosto",
+        "noLabel": "Nessuna Etichetta",
+        "dynamicLogicVisible": "Condizioni che rendono visibile il pannello",
+        "dynamicLogicStyled": "Condizioni che applicano lo stile.",
+        "tabLabel": "Etichetta Scheda",
+        "tabBreak": "Interruzione Scheda",
+        "noteText": "Testo Nota",
+        "noteStyle": "Stile Nota"
     },
-    "style": {
-      "default": "Predefinito",
-      "success": "Successo",
-      "danger": "Pericolo",
-      "warning": "Avvertimento",
-      "primary": "Primario"
+    "options": {
+        "align": {
+            "left": "Sinistra",
+            "right": "Destra"
+        },
+        "style": {
+            "default": "Predefinito",
+            "success": "Successo",
+            "danger": "Pericolo",
+            "warning": "Avvertimento",
+            "primary": "Primario"
+        }
+    },
+    "labels": {
+        "New panel": "Nuovo pannello",
+        "Layout": "Struttura"
+    },
+    "messages": {
+        "alreadyExists": "Layout `{name}` già esistente.",
+        "createInfo": "I layout lista personalizzati possono essere usati per i pannelli relazione.",
+        "cantBeEmpty": "Il layout non può essere vuoto.",
+        "fieldsIncompatible": "I campi non possono essere presenti contemporaneamente nel layout: {fields}."
+    },
+    "tooltips": {
+        "noteText": "Un testo da visualizzare nel pannello. Il Markdown è supportato.",
+        "tabBreak": "Una scheda separata per il pannello e per tutti i pannelli successivi fino alla successiva interruzione di scheda.",
+        "noLabel": "Non visualizzare l'etichetta della colonna nell'intestazione.",
+        "notSortable": "Disabilita la possibilità di ordinare per colonna.",
+        "width": "Larghezza della colonna. Si raccomanda di avere una colonna senza larghezza specificata, di solito dovrebbe essere il campo *Nome*.",
+        "sticked": "Il pannello sarà attaccato a quello sovrastante. Non ci saranno spazi tra i pannelli.",
+        "hiddenPanel": "È necessario fare clic su \"Mostra altro\" per visualizzare il pannello.",
+        "panelStyle": "Un colore per il pannello",
+        "dynamicLogicVisible": "Se impostato, il pannello sarà nascosto a meno che la condizione non sia soddisfatta.",
+        "dynamicLogicStyled": "Un colore verrà applicato se viene soddisfatta una condizione specifica. Il colore è definito dal parametro *Stile*.",
+        "link": "Se selezionato, il valore del campo verrà visualizzato come collegamento che punta alla vista dettaglio del record. Di solito è usato per i campi *Nome*."
     }
-  },
-  "labels": {
-    "New panel": "Nuovo pannello",
-    "Layout": "Struttura"
-  },
-  "tooltips": {
-    "link": "Se selezionato, il valore del campo verrà visualizzato come collegamento che punta alla vista dettaglio del record. Di solito è usato per i campi *Nome*.",
-    "hiddenPanel": "È necessario fare clic su \"Mostra altro\" per visualizzare il pannello.",
-    "sticked": "Il pannello sarà attaccato a quello sovrastante. Non ci saranno spazi tra i pannelli.",
-    "panelStyle": "Un colore per il pannello",
-    "dynamicLogicVisible": "Se impostato, il pannello sarà nascosto a meno che la condizione non sia soddisfatta.",
-    "dynamicLogicStyled": "Un colore verrà applicato se viene soddisfatta una condizione specifica. Il colore è definito dal parametro *Stile*.",
-    "tabBreak": "Una scheda separata per il pannello e per tutti i pannelli successivi fino alla successiva interruzione di scheda.",
-    "noLabel": "Non visualizzare l'etichetta della colonna nell'intestazione.",
-    "notSortable": "Disabilita la possibilità di ordinare per colonna.",
-    "width": "Larghezza della colonna. Si raccomanda di avere una colonna senza larghezza specificata, di solito dovrebbe essere il campo *Nome*.",
-    "noteText": "Un testo da visualizzare nel pannello. Il Markdown è supportato."
-  },
-  "messages": {
-    "cantBeEmpty": "Il layout non può essere vuoto.",
-    "fieldsIncompatible": "I campi non possono essere presenti contemporaneamente nel layout: {fields}.",
-    "alreadyExists": "Layout `{name}` già esistente.",
-    "createInfo": "I layout lista personalizzati possono essere usati per i pannelli relazione."
-  }
 }

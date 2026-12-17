@@ -1,56 +1,56 @@
 {
-  "fields": {
-    "name": "Название",
-    "parent": "Источник",
-    "status": "Статус",
-    "dateStart": "Дата начала",
-    "dateEnd": "Дата окончания",
-    "dateStartDate": "Дата начала (весь день)",
-    "dateEndDate": "Дата окончания (весь день)",
-    "priority": "Приоритет",
-    "description": "Описание",
-    "isOverdue": "Просрочена",
-    "account": "Контрагент",
-    "dateCompleted": "Дата завершения",
-    "attachments": "Вложения",
-    "reminders": "Напоминания",
-    "contact": "Контакт",
-    "originalEmail": "Оригинальное электронное письмо"
-  },
-  "links": {
-    "attachments": "Вложения",
-    "account": "Контрагент",
-    "contact": "Контакт",
-    "email": "Электронная почта"
-  },
-  "options": {
-    "status": {
-      "Not Started": "Не началась",
-      "Started": "Началась",
-      "Completed": "Завершена",
-      "Canceled": "Отменена",
-      "Deferred": "Отложена"
+    "fields": {
+        "name": "Название",
+        "parent": "Источник",
+        "status": "Статус",
+        "dateStart": "Дата начала",
+        "dateEnd": "Дата окончания",
+        "dateStartDate": "Дата начала (весь день)",
+        "dateEndDate": "Дата окончания (весь день)",
+        "priority": "Приоритет",
+        "description": "Описание",
+        "isOverdue": "Просрочена",
+        "account": "Контрагент",
+        "dateCompleted": "Дата завершения",
+        "attachments": "Вложения",
+        "reminders": "Напоминания",
+        "contact": "Контакт",
+        "originalEmail": "Оригинальное электронное письмо"
     },
-    "priority": {
-      "Low": "Низкий",
-      "Normal": "Обычный",
-      "High": "Высокий",
-      "Urgent": "Срочно"
+    "links": {
+        "attachments": "Вложения",
+        "account": "Контрагент",
+        "contact": "Контакт",
+        "email": "Электронная почта"
+    },
+    "options": {
+        "status": {
+            "Not Started": "Не началась",
+            "Started": "Началась",
+            "Completed": "Завершена",
+            "Canceled": "Отменена",
+            "Deferred": "Отложена"
+        },
+        "priority": {
+            "Low": "Низкий",
+            "Normal": "Обычный",
+            "High": "Высокий",
+            "Urgent": "Срочно"
+        }
+    },
+    "labels": {
+        "Create Task": "Создать задачу",
+        "Complete": "Завершить",
+        "overdue": "просроченный"
+    },
+    "presetFilters": {
+        "actual": "Открыть",
+        "completed": "Завершенные",
+        "deferred": "Отложенные",
+        "todays": "На сегодня",
+        "overdue": "Просроченные"
+    },
+    "nameOptions": {
+        "replyToEmail": "Ответить на электронное письмо"
     }
-  },
-  "labels": {
-    "Create Task": "Создать задачу",
-    "Complete": "Завершить",
-    "overdue": "просроченный"
-  },
-  "presetFilters": {
-    "completed": "Завершенные",
-    "todays": "На сегодня",
-    "overdue": "Просроченные",
-    "deferred": "Отложенные",
-    "actual": "Открыть"
-  },
-  "nameOptions": {
-    "replyToEmail": "Ответить на электронное письмо"
-  }
 }

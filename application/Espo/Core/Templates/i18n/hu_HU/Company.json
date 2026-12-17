@@ -1,15 +1,15 @@
 {
-  "fields": {
-    "billingAddress": "számlázási cím",
-    "shippingAddress": "szállítási cím",
-    "website": "Weboldal"
-  },
-  "links": {
-    "meetings": "találkozók",
-    "calls": "felhívja",
-    "tasks": "Feladatok"
-  },
-  "labels": {
-    "Create {entityType}": "{EntityTypeTranslated} létrehozása"
-  }
+    "fields": {
+        "billingAddress": "számlázási cím",
+        "shippingAddress": "szállítási cím",
+        "website": "Weboldal"
+    },
+    "links": {
+        "meetings": "találkozók",
+        "calls": "felhívja",
+        "tasks": "Feladatok"
+    },
+    "labels": {
+        "Create {entityType}": "{EntityTypeTranslated} létrehozása"
+    }
 }

@@ -1,52 +1,52 @@
 {
-  "fields": {
-    "name": "Név",
-    "accountRole": "Cím",
-    "account": "számla",
-    "accounts": "Fiókok",
-    "phoneNumber": "Telefon",
-    "accountType": "Fiók Típus",
-    "doNotCall": "Ne hívj",
-    "address": "Cím",
-    "opportunityRole": "Lehetőség szerep",
-    "description": "Leírás",
-    "campaign": "Kampány",
-    "targetLists": "Céllista",
-    "targetList": "Tűztábla",
-    "portalUser": "Portál felhasználó",
-    "originalLead": "Eredeti vezető",
-    "acceptanceStatus": "Átvételi állapot",
-    "accountIsInactive": "inaktív fiók",
-    "acceptanceStatusMeetings": "Átvételi állapot (ülések)",
-    "acceptanceStatusCalls": "Átvételi állapot (hívások)"
-  },
-  "links": {
-    "opportunities": "lehetőségek",
-    "cases": "Olyan esetek,",
-    "targetLists": "Céllista",
-    "campaignLogRecords": "Kampánynapló",
-    "campaign": "Kampány",
-    "account": "Fiók (elsődleges)",
-    "accounts": "Fiókok",
-    "casesPrimary": "Ügyek (elsődleges)",
-    "portalUser": "Portál felhasználó",
-    "originalLead": "Eredeti vezető",
-    "documents": "Dokumentumok",
-    "tasksPrimary": "Feladatok (bővítve)"
-  },
-  "labels": {
-    "Create Contact": "Kapcsolat létrehozása"
-  },
-  "options": {
-    "opportunityRole": {
-      "Decision Maker": "Döntéshozó",
-      "Evaluator": "Kiértékelő",
-      "Influencer": "Befolyásoló"
+    "fields": {
+        "name": "Név",
+        "account": "számla",
+        "accounts": "Fiókok",
+        "phoneNumber": "Telefon",
+        "accountType": "Fiók Típus",
+        "doNotCall": "Ne hívj",
+        "address": "Cím",
+        "opportunityRole": "Lehetőség szerep",
+        "accountRole": "Cím",
+        "description": "Leírás",
+        "campaign": "Kampány",
+        "targetLists": "Céllista",
+        "targetList": "Tűztábla",
+        "portalUser": "Portál felhasználó",
+        "originalLead": "Eredeti vezető",
+        "acceptanceStatus": "Átvételi állapot",
+        "accountIsInactive": "inaktív fiók",
+        "acceptanceStatusMeetings": "Átvételi állapot (ülések)",
+        "acceptanceStatusCalls": "Átvételi állapot (hívások)"
+    },
+    "links": {
+        "opportunities": "lehetőségek",
+        "cases": "Olyan esetek,",
+        "targetLists": "Céllista",
+        "campaignLogRecords": "Kampánynapló",
+        "campaign": "Kampány",
+        "account": "Fiók (elsődleges)",
+        "accounts": "Fiókok",
+        "casesPrimary": "Ügyek (elsődleges)",
+        "tasksPrimary": "Feladatok (bővítve)",
+        "portalUser": "Portál felhasználó",
+        "originalLead": "Eredeti vezető",
+        "documents": "Dokumentumok"
+    },
+    "labels": {
+        "Create Contact": "Kapcsolat létrehozása"
+    },
+    "options": {
+        "opportunityRole": {
+            "Decision Maker": "Döntéshozó",
+            "Evaluator": "Kiértékelő",
+            "Influencer": "Befolyásoló"
+        }
+    },
+    "presetFilters": {
+        "portalUsers": "Portál felhasználók",
+        "notPortalUsers": "Nem Portal felhasználók",
+        "accountActive": "Aktív"
     }
-  },
-  "presetFilters": {
-    "portalUsers": "Portál felhasználók",
-    "notPortalUsers": "Nem Portal felhasználók",
-    "accountActive": "Aktív"
-  }
 }

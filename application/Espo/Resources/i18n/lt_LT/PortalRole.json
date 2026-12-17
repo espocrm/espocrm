@@ -1,17 +1,17 @@
 {
-  "links": {
-    "users": "Vartotojai"
-  },
-  "labels": {
-    "Access": "Prieiga",
-    "Create PortalRole": "Sukurti portalo rolę",
-    "Scope Level": "Taikymo lygis",
-    "Field Level": "Laukelio lygis"
-  },
-  "fields": {
-    "exportPermission": "Eksportuoti leidimą",
-    "massUpdatePermission": "Masinio atnaujinimo teisės",
-    "data": "Duomenys",
-    "fieldData": "Lauko duomenys"
-  }
+    "fields": {
+        "exportPermission": "Eksportuoti leidimą",
+        "massUpdatePermission": "Masinio atnaujinimo teisės",
+        "data": "Duomenys",
+        "fieldData": "Lauko duomenys"
+    },
+    "links": {
+        "users": "Vartotojai"
+    },
+    "labels": {
+        "Access": "Prieiga",
+        "Create PortalRole": "Sukurti portalo rolę",
+        "Scope Level": "Taikymo lygis",
+        "Field Level": "Laukelio lygis"
+    }
 }

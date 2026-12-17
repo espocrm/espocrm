@@ -1,7 +1,7 @@
 {
-  "labels": {
-    "Primary": "Primær",
-    "Opted Out": "Fravalgt",
-    "Invalid": "Ugyldig"
-  }
+    "labels": {
+        "Primary": "Primær",
+        "Opted Out": "Fravalgt",
+        "Invalid": "Ugyldig"
+    }
 }

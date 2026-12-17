@@ -1,8 +1,8 @@
 {
-  "fields": {
-    "method": "Metode"
-  },
-  "labels": {
-    "Create AuthenticationProvider": "Izveidot pakalpojumu sniedzēju"
-  }
+    "fields": {
+        "method": "Metode"
+    },
+    "labels": {
+        "Create AuthenticationProvider": "Izveidot pakalpojumu sniedzēju"
+    }
 }

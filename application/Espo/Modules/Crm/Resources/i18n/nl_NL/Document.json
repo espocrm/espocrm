@@ -1,43 +1,42 @@
 {
-  "labels": {
-    "Create Document": "Creëer Document",
-    "Details": "Details"
-  },
-  "fields": {
-    "name": "Naam",
-    "status": "Status",
-    "file": "Bestand",
-    "type": "Type",
-    "publishDate": "Publicatiedatum",
-    "expirationDate": "Vervaldatum",
-    "description": "Beschrijving",
-    "accounts": "Relaties",
-    "folder": "Map"
-  },
-  "links": {
-    "accounts": "Relaties",
-    "opportunities": "Kansen",
-    "folder": "Map",
-    "leads": "Leads",
-    "contacts": "Contacten"
-  },
-  "options": {
-    "status": {
-      "Active": "Actief",
-      "Draft": "Concept",
-      "Expired": "Vervallen",
-      "Canceled": "Geannuleerd"
+    "labels": {
+        "Create Document": "Creëer Document",
+        "Details": "Details"
     },
-    "type": {
-      "": "Geen",
-      "Contract": "Contract",
-      "NDA": "NDA",
-      "EULA": "EULA",
-      "License Agreement": "Licentie Overeenkomst"
+    "fields": {
+        "name": "Naam",
+        "status": "Status",
+        "file": "Bestand",
+        "type": "Type",
+        "publishDate": "Publicatiedatum",
+        "expirationDate": "Vervaldatum",
+        "description": "Beschrijving",
+        "accounts": "Relaties",
+        "folder": "Map"
+    },
+    "links": {
+        "accounts": "Relaties",
+        "opportunities": "Kansen",
+        "folder": "Map",
+        "leads": "Leads",
+        "contacts": "Contacten"
+    },
+    "options": {
+        "status": {
+            "Active": "Actief",
+            "Draft": "Concept",
+            "Expired": "Vervallen",
+            "Canceled": "Geannuleerd"
+        },
+        "type": {
+            "Contract": "Contract",
+            "NDA": "NDA",
+            "EULA": "EULA",
+            "License Agreement": "Licentie Overeenkomst"
+        }
+    },
+    "presetFilters": {
+        "active": "Actief",
+        "draft": "Concept"
     }
-  },
-  "presetFilters": {
-    "active": "Actief",
-    "draft": "Concept"
-  }
 }

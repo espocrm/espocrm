@@ -1,37 +1,33 @@
 {
-  "fields": {
-    "name": "Tên",
-    "body": "Nội dung",
-    "entityType": "Loại Entity",
-    "header": "Phần đầu",
-    "footer": "Phần chân",
-    "leftMargin": "Canh trái",
-    "topMargin": "Căn trên",
-    "rightMargin": "Căn phải",
-    "bottomMargin": "Căn dưới",
-    "printFooter": "In phần chân",
-    "footerPosition": "Vị trí phần chân",
-    "pageFormat": "Định dạng trang",
-    "fontFace": "Phông chữ"
-  },
-  "labels": {
-    "Create Template": "Tạo mẫu"
-  },
-  "options": {
-    "pageOrientation": {
-      "Portrait": "Chiều đứng",
-      "Landscape": "Chiều ngang"
+    "fields": {
+        "name": "Tên",
+        "body": "Nội dung",
+        "entityType": "Loại Entity",
+        "header": "Phần đầu",
+        "footer": "Phần chân",
+        "leftMargin": "Canh trái",
+        "topMargin": "Căn trên",
+        "rightMargin": "Căn phải",
+        "bottomMargin": "Căn dưới",
+        "printFooter": "In phần chân",
+        "footerPosition": "Vị trí phần chân",
+        "pageFormat": "Định dạng trang",
+        "fontFace": "Phông chữ"
     },
-    "placeholders": {
-      "today": "Hôm nay (ngày)",
-      "now": "Hiện tại (ngày giờ)"
+    "labels": {
+        "Create Template": "Tạo mẫu"
     },
-    "fontFace": {
-      "symbol": "Ký tự đặc biệt",
-      "times": "Thời gian"
-    },
-    "pageFormat": {
-      "Custom": "Tùy chỉnh"
+    "options": {
+        "pageOrientation": {
+            "Portrait": "Chiều đứng",
+            "Landscape": "Chiều ngang"
+        },
+        "pageFormat": {
+            "Custom": "Tùy chỉnh"
+        },
+        "placeholders": {
+            "today": "Hôm nay (ngày)",
+            "now": "Hiện tại (ngày giờ)"
+        }
     }
-  }
 }

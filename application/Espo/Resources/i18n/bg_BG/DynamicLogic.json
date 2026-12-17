@@ -1,36 +1,36 @@
 {
-  "options": {
-    "operators": {
-      "equals": "Се равнява",
-      "notEquals": "Не е равно на",
-      "greaterThan": "По-голям от",
-      "lessThan": "По-малко от",
-      "greaterThanOrEquals": "По-голямо или равно на",
-      "lessThanOrEquals": "По-малко или равно на",
-      "in": "В",
-      "notIn": "Не в",
-      "inPast": "В минало",
-      "inFuture": "Е в бъдеще",
-      "isToday": "Днес",
-      "isTrue": "Да",
-      "isFalse": "Не",
-      "isEmpty": "Е празно",
-      "isNotEmpty": "Не е празно",
-      "contains": "Съдържа",
-      "has": "Съдържа",
-      "notContains": "Не Съдържа",
-      "notHas": "Не Съдържа",
-      "startsWith": "Започва с",
-      "endsWith": "Завършва с",
-      "matches": "Съвпада (regex)"
+    "labels": {
+        "Field": "Поле"
+    },
+    "options": {
+        "operators": {
+            "equals": "Се равнява",
+            "notEquals": "Не е равно на",
+            "greaterThan": "По-голям от",
+            "lessThan": "По-малко от",
+            "greaterThanOrEquals": "По-голямо или равно на",
+            "lessThanOrEquals": "По-малко или равно на",
+            "in": "В",
+            "notIn": "Не в",
+            "inPast": "В минало",
+            "inFuture": "Е в бъдеще",
+            "isToday": "Днес",
+            "isTrue": "Да",
+            "isFalse": "Не",
+            "isEmpty": "Е празно",
+            "isNotEmpty": "Не е празно",
+            "contains": "Съдържа",
+            "has": "Съдържа",
+            "notContains": "Не Съдържа",
+            "notHas": "Не Съдържа",
+            "startsWith": "Започва с",
+            "endsWith": "Завършва с",
+            "matches": "Съвпада (regex)"
+        }
+    },
+    "fields": {
+        "localField": "Локално поле",
+        "foreignField": "Външно поле",
+        "matchRequired": "Изисква се съвпадение"
     }
-  },
-  "labels": {
-    "Field": "Поле"
-  },
-  "fields": {
-    "localField": "Локално поле",
-    "foreignField": "Външно поле",
-    "matchRequired": "Изисква се съвпадение"
-  }
 }

@@ -1,41 +1,41 @@
 {
-  "fields": {
-    "name": "Vārds",
-    "status": "Statuss",
-    "job": "Darbs",
-    "scheduling": "Ieplānošana"
-  },
-  "links": {
-    "log": "Reģistrs"
-  },
-  "labels": {
-    "Create ScheduledJob": "Izveidot ieplānoto darbu",
-    "As often as possible": "Cik bieži vien iespējams"
-  },
-  "options": {
-    "job": {
-      "Cleanup": "Tīrīšana",
-      "CheckInboundEmails": "Pārbaudīt grupas e-pasta kontus",
-      "CheckEmailAccounts": "Pārbaudīt personiskos e-pasta kontus",
-      "SendEmailReminders": "Nosūtīt atgādinājumus pa e-pastu ",
-      "AuthTokenControl": "Autentifikācijas tokenu vadība",
-      "SendEmailNotifications": "Nosūtīt e-pasta paziņojumus",
-      "CheckNewVersion": "Pārbaudīt, vai ir jauna versija",
-      "ProcessWebhookQueue": "Webhook rindas apstrāde",
-      "SendScheduledEmails": "Sūtīt plānotos e-pasta ziņojumus"
+    "fields": {
+        "name": "Vārds",
+        "status": "Statuss",
+        "job": "Darbs",
+        "scheduling": "Ieplānošana"
     },
-    "cronSetup": {
-      "linux": "Piezīme: lai izpildītu \"Espo\" ieplānotos darbus, pievienojiet uzdevumu plānotāja ciļņa failam šo rindu: ",
-      "mac": "Piezīme: lai izpildītu \"Espo\" ieplānotos darbus, pievienojiet uzdevumu plānotāja ciļņa failam šo rindu: ",
-      "windows": "Piezīme: lai izpildītu \"Espo\" ieplānotos darbus, izmantojot \"Windows\" ieplānotos uzdevumus, izveidojiet pakešfailu ar šādām komandām:",
-      "default": "Piezīme: pievienojiet uzdevumu plānotāja darbam (ieplānotajiem uzdevumiem) šo komandu:"
+    "links": {
+        "log": "Reģistrs"
     },
-    "status": {
-      "Active": "Aktīvs",
-      "Inactive": "Neaktīvs"
+    "labels": {
+        "As often as possible": "Cik bieži vien iespējams",
+        "Create ScheduledJob": "Izveidot ieplānoto darbu"
+    },
+    "options": {
+        "job": {
+            "Cleanup": "Tīrīšana",
+            "CheckInboundEmails": "Pārbaudīt grupas e-pasta kontus",
+            "CheckEmailAccounts": "Pārbaudīt personiskos e-pasta kontus",
+            "SendEmailReminders": "Nosūtīt atgādinājumus pa e-pastu ",
+            "AuthTokenControl": "Autentifikācijas tokenu vadība",
+            "SendEmailNotifications": "Nosūtīt e-pasta paziņojumus",
+            "CheckNewVersion": "Pārbaudīt, vai ir jauna versija",
+            "ProcessWebhookQueue": "Webhook rindas apstrāde",
+            "SendScheduledEmails": "Sūtīt plānotos e-pasta ziņojumus"
+        },
+        "cronSetup": {
+            "linux": "Piezīme: lai izpildītu \"Espo\" ieplānotos darbus, pievienojiet uzdevumu plānotāja ciļņa failam šo rindu: ",
+            "mac": "Piezīme: lai izpildītu \"Espo\" ieplānotos darbus, pievienojiet uzdevumu plānotāja ciļņa failam šo rindu: ",
+            "windows": "Piezīme: lai izpildītu \"Espo\" ieplānotos darbus, izmantojot \"Windows\" ieplānotos uzdevumus, izveidojiet pakešfailu ar šādām komandām:",
+            "default": "Piezīme: pievienojiet uzdevumu plānotāja darbam (ieplānotajiem uzdevumiem) šo komandu:"
+        },
+        "status": {
+            "Active": "Aktīvs",
+            "Inactive": "Neaktīvs"
+        }
+    },
+    "tooltips": {
+        "scheduling": "Crontab pieraksts. Nosaka uzdevumu izpildes biežumu.\n\n`*/5 * * * * *` - ik pēc 5 minūtēm\n\n`0 */2 * * * *` - ik pēc 2 stundām\n\n`30 1 * * * *` - reizi dienā pulksten 01:30\n\n`0 0 0 1 * * *` - mēneša pirmajā dienā"
     }
-  },
-  "tooltips": {
-    "scheduling": "Crontab pieraksts. Nosaka uzdevumu izpildes biežumu.\n\n`*/5 * * * * *` - ik pēc 5 minūtēm\n\n`0 */2 * * * *` - ik pēc 2 stundām\n\n`30 1 * * * *` - reizi dienā pulksten 01:30\n\n`0 0 0 1 * * *` - mēneša pirmajā dienā"
-  }
 }

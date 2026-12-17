@@ -1,6 +1,6 @@
 {
-  "fields": {
-    "futureDays": "Sonraki X Gün",
-    "useLastStage": "Son ulaşılan aşamaya göre gruplandır"
-  }
+    "fields": {
+        "futureDays": "Sonraki X Gün",
+        "useLastStage": "Son ulaşılan aşamaya göre gruplandır"
+    }
 }

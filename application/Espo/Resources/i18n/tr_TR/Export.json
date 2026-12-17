@@ -1,9 +1,9 @@
 {
-  "fields": {
-    "fieldList": "Alan Listesi",
-    "exportAllFields": "Tüm alanları dışa aktar",
-    "xlsxLite": "Hafif",
-    "xlsxRecordLinks": "Bağlantıları Kaydet",
-    "xlsxTitle": "Başlık"
-  }
+    "fields": {
+        "exportAllFields": "Tüm alanları dışa aktar",
+        "fieldList": "Alan Listesi",
+        "xlsxLite": "Hafif",
+        "xlsxRecordLinks": "Bağlantıları Kaydet",
+        "xlsxTitle": "Başlık"
+    }
 }

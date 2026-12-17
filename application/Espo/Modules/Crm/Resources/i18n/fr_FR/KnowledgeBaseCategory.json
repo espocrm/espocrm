@@ -1,6 +1,6 @@
 {
-  "labels": {
-    "Create KnowledgeBaseCategory": "Créer une catégorie",
-    "Manage Categories": "Gérer les catégories"
-  }
+    "labels": {
+        "Create KnowledgeBaseCategory": "Créer une catégorie",
+        "Manage Categories": "Gérer les catégories"
+    }
 }

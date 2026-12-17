@@ -1,6 +1,6 @@
 {
-  "labels": {
-    "Connect": "Menghubungkan",
-    "Connected": "terhubung"
-  }
+    "labels": {
+        "Connect": "Menghubungkan",
+        "Connected": "terhubung"
+    }
 }

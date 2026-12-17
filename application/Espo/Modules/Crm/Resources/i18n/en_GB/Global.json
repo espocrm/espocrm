@@ -1,7 +1,7 @@
 {
-  "fields": {
-    "billingAddressState": "County",
-    "addressState": "County",
-    "shippingAddressState": "County (Shipping)"
-  }
+    "fields": {
+        "billingAddressState": "County",
+        "addressState": "County",
+        "shippingAddressState": "County (Shipping)"
+    }
 }

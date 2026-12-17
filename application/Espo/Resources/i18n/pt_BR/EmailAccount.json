@@ -1,49 +1,49 @@
 {
-  "fields": {
-    "name": "Nome",
-    "username": "Usuário",
-    "password": "Senha",
-    "port": "Porta",
-    "monitoredFolders": "Pastas monitoradas",
-    "fetchSince": "Recuperar desde",
-    "emailAddress": "Endereço de E-mail",
-    "sentFolder": "Enviar pasta",
-    "storeSentEmails": "Armazenar emails enviados",
-    "keepFetchedEmailsUnread": "Manter e-mails buscados como não lidos",
-    "emailFolder": "Colocar na Pasta",
-    "useSmtp": "Usar SMTP",
-    "smtpHost": "Host SMTP",
-    "smtpPort": "Porta SMTP",
-    "smtpAuth": "Autenticação SMTP",
-    "smtpSecurity": "Segurança SMTP",
-    "smtpUsername": "Usuário SMTP",
-    "smtpPassword": "Senha SMTP",
-    "useImap": "Buscar emails",
-    "smtpAuthMechanism": "Mecanismo de Autenticação SMTP",
-    "security": "Segurança"
-  },
-  "links": {
-    "filters": "Filtros"
-  },
-  "options": {
-    "status": {
-      "Active": "Ativa",
-      "Inactive": "Inativa"
+    "fields": {
+        "name": "Nome",
+        "username": "Usuário",
+        "password": "Senha",
+        "port": "Porta",
+        "monitoredFolders": "Pastas monitoradas",
+        "security": "Segurança",
+        "fetchSince": "Recuperar desde",
+        "emailAddress": "Endereço de E-mail",
+        "sentFolder": "Enviar pasta",
+        "storeSentEmails": "Armazenar emails enviados",
+        "keepFetchedEmailsUnread": "Manter e-mails buscados como não lidos",
+        "emailFolder": "Colocar na Pasta",
+        "useImap": "Buscar emails",
+        "useSmtp": "Usar SMTP",
+        "smtpHost": "Host SMTP",
+        "smtpPort": "Porta SMTP",
+        "smtpAuth": "Autenticação SMTP",
+        "smtpSecurity": "Segurança SMTP",
+        "smtpAuthMechanism": "Mecanismo de Autenticação SMTP",
+        "smtpUsername": "Usuário SMTP",
+        "smtpPassword": "Senha SMTP"
+    },
+    "links": {
+        "filters": "Filtros"
+    },
+    "options": {
+        "status": {
+            "Active": "Ativa",
+            "Inactive": "Inativa"
+        }
+    },
+    "labels": {
+        "Create EmailAccount": "Criar conta de e-mail",
+        "Main": "Principal",
+        "Test Connection": "Testar conexão",
+        "Send Test Email": "Enviar Email de Teste"
+    },
+    "messages": {
+        "couldNotConnectToImap": "Não foi possível conectar ao servidor IMAP",
+        "connectionIsOk": "Conexão está OK"
+    },
+    "tooltips": {
+        "useSmtp": "A capacidade de enviar emails.",
+        "emailAddress": "O registro do usuário (usuário designado) deve ter o mesmo endereço de email para poder usar esta conta de email para envio.",
+        "storeSentEmails": "Os emails enviados serão armazenados no servidor IMAP. O campo Endereço de email deve corresponder ao endereço de onde os emails serão enviados."
     }
-  },
-  "labels": {
-    "Create EmailAccount": "Criar conta de e-mail",
-    "Main": "Principal",
-    "Test Connection": "Testar conexão",
-    "Send Test Email": "Enviar Email de Teste"
-  },
-  "messages": {
-    "couldNotConnectToImap": "Não foi possível conectar ao servidor IMAP",
-    "connectionIsOk": "Conexão está OK"
-  },
-  "tooltips": {
-    "storeSentEmails": "Os emails enviados serão armazenados no servidor IMAP. O campo Endereço de email deve corresponder ao endereço de onde os emails serão enviados.",
-    "useSmtp": "A capacidade de enviar emails.",
-    "emailAddress": "O registro do usuário (usuário designado) deve ter o mesmo endereço de email para poder usar esta conta de email para envio."
-  }
 }

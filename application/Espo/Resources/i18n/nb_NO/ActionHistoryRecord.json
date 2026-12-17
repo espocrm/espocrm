@@ -1,30 +1,30 @@
 {
-  "fields": {
-    "user": "Bruker",
-    "action": "Handling",
-    "createdAt": "Dato",
-    "target": "Mål",
-    "targetType": "Måltype",
-    "authToken": "Autentisering Nøkkel",
-    "ipAddress": "IP-adresse",
-    "authLogRecord": "Autentisering Log Historie",
-    "userType": "Brukertype"
-  },
-  "links": {
-    "authToken": "Autentisering Nøkkel",
-    "user": "Bruker",
-    "target": "Mål",
-    "authLogRecord": "Autentisering Log Historie"
-  },
-  "presetFilters": {
-    "onlyMy": "Kun Min"
-  },
-  "options": {
-    "action": {
-      "read": "Les",
-      "update": "Oppdater",
-      "delete": "Slett",
-      "create": "Opprett"
+    "fields": {
+        "user": "Bruker",
+        "action": "Handling",
+        "createdAt": "Dato",
+        "userType": "Brukertype",
+        "target": "Mål",
+        "targetType": "Måltype",
+        "authToken": "Autentisering Nøkkel",
+        "ipAddress": "IP-adresse",
+        "authLogRecord": "Autentisering Log Historie"
+    },
+    "links": {
+        "authToken": "Autentisering Nøkkel",
+        "authLogRecord": "Autentisering Log Historie",
+        "user": "Bruker",
+        "target": "Mål"
+    },
+    "presetFilters": {
+        "onlyMy": "Kun Min"
+    },
+    "options": {
+        "action": {
+            "read": "Les",
+            "update": "Oppdater",
+            "delete": "Slett",
+            "create": "Opprett"
+        }
     }
-  }
 }

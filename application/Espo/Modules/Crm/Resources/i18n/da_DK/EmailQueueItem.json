@@ -1,28 +1,28 @@
 {
-  "fields": {
-    "name": "Navn",
-    "target": "Mål",
-    "sentAt": "Dato Sendt",
-    "attemptCount": "Forsøg",
-    "emailAddress": "Emailadresse",
-    "massEmail": "Masse-Email",
-    "isTest": "Er Test"
-  },
-  "links": {
-    "target": "Mål",
-    "massEmail": "Masse-Email"
-  },
-  "options": {
-    "status": {
-      "Pending": "Afventer",
-      "Sent": "Sendt",
-      "Failed": "Fejlet",
-      "Sending": "Sender"
+    "fields": {
+        "name": "Navn",
+        "target": "Mål",
+        "sentAt": "Dato Sendt",
+        "attemptCount": "Forsøg",
+        "emailAddress": "Emailadresse",
+        "massEmail": "Masse-Email",
+        "isTest": "Er Test"
+    },
+    "links": {
+        "target": "Mål",
+        "massEmail": "Masse-Email"
+    },
+    "options": {
+        "status": {
+            "Pending": "Afventer",
+            "Sent": "Sendt",
+            "Failed": "Fejlet",
+            "Sending": "Sender"
+        }
+    },
+    "presetFilters": {
+        "pending": "Afventer",
+        "sent": "Sendt",
+        "failed": "Fejlet"
     }
-  },
-  "presetFilters": {
-    "pending": "Afventer",
-    "sent": "Sendt",
-    "failed": "Fejlet"
-  }
 }

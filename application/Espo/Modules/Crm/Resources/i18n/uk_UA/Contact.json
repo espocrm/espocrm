@@ -1,55 +1,55 @@
 {
-  "fields": {
-    "name": "Ім'я",
-    "emailAddress": "Електронна пошта",
-    "accountRole": "Посада",
-    "account": "Контрагент",
-    "accounts": "Контрагенти",
-    "phoneNumber": "Телефон",
-    "accountType": "Тип контрагента",
-    "doNotCall": "Не дзвонити",
-    "address": "Адреса",
-    "opportunityRole": "Роль угоди",
-    "description": "Опис",
-    "campaign": "Кампанія",
-    "targetLists": "Цільові списки",
-    "targetList": "Цільовий список",
-    "portalUser": "Користувач порталів",
-    "originalLead": "Початковий лід",
-    "acceptanceStatus": "Статус підтвердження",
-    "accountIsInactive": "Неактивний акаунт",
-    "acceptanceStatusMeetings": "Статус підтвердження (Зустрічі)",
-    "acceptanceStatusCalls": "Статус підтвердження (Дзвінки)",
-    "title": "Назва облікового запису",
-    "hasPortalUser": "Є користувачем порталу"
-  },
-  "links": {
-    "opportunities": "Угоди",
-    "cases": "Звернення",
-    "targetLists": "Цільові списки",
-    "campaignLogRecords": "Журнал кампанії",
-    "campaign": "Кампанія",
-    "account": "Контрагент (основний)",
-    "accounts": "Контрагенти",
-    "casesPrimary": "Звернення (Основні)",
-    "portalUser": "Користувач порталу",
-    "originalLead": "Початковий лід",
-    "documents": "Документи",
-    "tasksPrimary": "Завдання (розширено)",
-    "opportunitiesPrimary": "Угоди (Основні)"
-  },
-  "labels": {
-    "Create Contact": "Створити контакт"
-  },
-  "options": {
-    "opportunityRole": {
-      "Decision Maker": "Приймає рішення",
-      "Evaluator": "Оцінює",
-      "Influencer": "Впливає"
+    "fields": {
+        "name": "Ім'я",
+        "emailAddress": "Електронна пошта",
+        "title": "Назва облікового запису",
+        "account": "Контрагент",
+        "accounts": "Контрагенти",
+        "phoneNumber": "Телефон",
+        "accountType": "Тип контрагента",
+        "doNotCall": "Не дзвонити",
+        "address": "Адреса",
+        "opportunityRole": "Роль угоди",
+        "accountRole": "Посада",
+        "description": "Опис",
+        "campaign": "Кампанія",
+        "targetLists": "Цільові списки",
+        "targetList": "Цільовий список",
+        "portalUser": "Користувач порталів",
+        "hasPortalUser": "Є користувачем порталу",
+        "originalLead": "Початковий лід",
+        "acceptanceStatus": "Статус підтвердження",
+        "accountIsInactive": "Неактивний акаунт",
+        "acceptanceStatusMeetings": "Статус підтвердження (Зустрічі)",
+        "acceptanceStatusCalls": "Статус підтвердження (Дзвінки)"
+    },
+    "links": {
+        "opportunities": "Угоди",
+        "cases": "Звернення",
+        "targetLists": "Цільові списки",
+        "campaignLogRecords": "Журнал кампанії",
+        "campaign": "Кампанія",
+        "account": "Контрагент (основний)",
+        "accounts": "Контрагенти",
+        "casesPrimary": "Звернення (Основні)",
+        "tasksPrimary": "Завдання (розширено)",
+        "opportunitiesPrimary": "Угоди (Основні)",
+        "portalUser": "Користувач порталу",
+        "originalLead": "Початковий лід",
+        "documents": "Документи"
+    },
+    "labels": {
+        "Create Contact": "Створити контакт"
+    },
+    "options": {
+        "opportunityRole": {
+            "Decision Maker": "Приймає рішення",
+            "Evaluator": "Оцінює",
+            "Influencer": "Впливає"
+        }
+    },
+    "presetFilters": {
+        "portalUsers": "Користувачі порталів",
+        "notPortalUsers": "Не користувачі порталу"
     }
-  },
-  "presetFilters": {
-    "portalUsers": "Користувачі порталів",
-    "notPortalUsers": "Не користувачі порталу"
-  }
 }

@@ -1,48 +1,48 @@
 {
-  "fields": {
-    "title": "Название",
-    "dateFrom": "Дата от",
-    "dateTo": "Дата по",
-    "autorefreshInterval": "Интервал автообновления",
-    "displayRecords": "Отображать записей",
-    "isDoubleHeight": "Высота 2x",
-    "mode": "Режим",
-    "enabledScopeList": "Что отображать",
-    "users": "Пользователи",
-    "entityType": "Тип объекта",
-    "primaryFilter": "Первичный фильтр",
-    "boolFilterList": "Дополнительные фильтры",
-    "expandedLayout": "Макет",
-    "dateFilter": "Фильтр даты",
-    "skipOwn": "Не показывать собственные записи",
-    "text": "Текст",
-    "folder": "Папка",
-    "includeShared": "Включить общий",
-    "sortBy": "Заказать по",
-    "sortDirection": "Направление заказа"
-  },
-  "options": {
-    "mode": {
-      "agendaWeek": "Неделя (расписание)",
-      "basicWeek": "Неделя",
-      "month": "Месяц",
-      "basicDay": "День",
-      "agendaDay": "День (повестка дня)",
-      "timeline": "Расписание"
+    "fields": {
+        "title": "Название",
+        "dateFrom": "Дата от",
+        "dateTo": "Дата по",
+        "autorefreshInterval": "Интервал автообновления",
+        "displayRecords": "Отображать записей",
+        "isDoubleHeight": "Высота 2x",
+        "mode": "Режим",
+        "enabledScopeList": "Что отображать",
+        "users": "Пользователи",
+        "entityType": "Тип объекта",
+        "primaryFilter": "Первичный фильтр",
+        "boolFilterList": "Дополнительные фильтры",
+        "sortBy": "Заказать по",
+        "sortDirection": "Направление заказа",
+        "expandedLayout": "Макет",
+        "skipOwn": "Не показывать собственные записи",
+        "dateFilter": "Фильтр даты",
+        "text": "Текст",
+        "folder": "Папка",
+        "includeShared": "Включить общий"
     },
-    "sortDirection": {
-      "asc": "Восходящий",
-      "desc": "Спуск"
+    "options": {
+        "mode": {
+            "agendaWeek": "Неделя (расписание)",
+            "basicWeek": "Неделя",
+            "month": "Месяц",
+            "basicDay": "День",
+            "agendaDay": "День (повестка дня)",
+            "timeline": "Расписание"
+        },
+        "sortDirection": {
+            "asc": "Восходящий",
+            "desc": "Спуск"
+        }
+    },
+    "messages": {
+        "selectEntityType": "Выберите тип объекта в параметрах панели."
+    },
+    "tooltips": {
+        "skipOwn": "Действия, выполненные вашей учетной записью, отображаться не будут."
+    },
+    "otherFields": {
+        "soft": "Мягкий цвет",
+        "small": "Мелкий шрифт"
     }
-  },
-  "messages": {
-    "selectEntityType": "Выберите тип объекта в параметрах панели."
-  },
-  "tooltips": {
-    "skipOwn": "Действия, выполненные вашей учетной записью, отображаться не будут."
-  },
-  "otherFields": {
-    "soft": "Мягкий цвет",
-    "small": "Мелкий шрифт"
-  }
 }

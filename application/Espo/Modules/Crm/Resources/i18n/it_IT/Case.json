@@ -1,59 +1,59 @@
 {
-  "fields": {
-    "name": "Nome",
-    "number": "Numero",
-    "status": "Stato",
-    "contact": "Contatto",
-    "contacts": "Contatti",
-    "priority": "Priorità",
-    "type": "Tipo",
-    "description": "Descrizione",
-    "attachments": "Allegati",
-    "inboundEmail": "Account Email di Gruppo",
-    "originalEmail": "Email Originale",
-    "isInternal": "Nascosto dal portale"
-  },
-  "links": {
-    "contact": "Contatto (Primario)",
-    "Contacts": "Contatti",
-    "meetings": "Riunioni",
-    "calls": "Chiamate",
-    "tasks": "Compiti",
-    "emails": "Email",
-    "articles": "Articoli della Base di Conoscenza",
-    "attachments": "Allegati",
-    "inboundEmail": "Account Email di Gruppo"
-  },
-  "options": {
-    "status": {
-      "New": "Nuovo",
-      "Assigned": "Assegnato",
-      "Pending": "In Attesa",
-      "Closed": "Chiuso",
-      "Rejected": "Rigettato",
-      "Duplicate": "Duplicato"
+    "fields": {
+        "name": "Nome",
+        "number": "Numero",
+        "status": "Stato",
+        "contact": "Contatto",
+        "contacts": "Contatti",
+        "priority": "Priorità",
+        "type": "Tipo",
+        "description": "Descrizione",
+        "inboundEmail": "Account Email di Gruppo",
+        "attachments": "Allegati",
+        "originalEmail": "Email Originale",
+        "isInternal": "Nascosto dal portale"
     },
-    "priority": {
-      "Low": "Basso",
-      "Normal": "Normale",
-      "High": "Alto",
-      "Urgent": "Urgente"
+    "links": {
+        "inboundEmail": "Account Email di Gruppo",
+        "contact": "Contatto (Primario)",
+        "Contacts": "Contatti",
+        "meetings": "Riunioni",
+        "calls": "Chiamate",
+        "tasks": "Compiti",
+        "emails": "Email",
+        "articles": "Articoli della Base di Conoscenza",
+        "attachments": "Allegati"
     },
-    "type": {
-      "Question": "Domanda",
-      "Incident": "Incidente",
-      "Problem": "Problema"
+    "options": {
+        "status": {
+            "New": "Nuovo",
+            "Assigned": "Assegnato",
+            "Pending": "In Attesa",
+            "Closed": "Chiuso",
+            "Rejected": "Rigettato",
+            "Duplicate": "Duplicato"
+        },
+        "priority": {
+            "Low": "Basso",
+            "Normal": "Normale",
+            "High": "Alto",
+            "Urgent": "Urgente"
+        },
+        "type": {
+            "Question": "Domanda",
+            "Incident": "Incidente",
+            "Problem": "Problema"
+        }
+    },
+    "labels": {
+        "Create Case": "Crea Caso",
+        "Close": "Chiuso",
+        "Reject": "Rigettato",
+        "Closed": "Chiuso",
+        "Rejected": "Rigettato"
+    },
+    "presetFilters": {
+        "open": "Aperto",
+        "closed": "Chiuso"
     }
-  },
-  "labels": {
-    "Create Case": "Crea Caso",
-    "Close": "Chiuso",
-    "Reject": "Rigettato",
-    "Closed": "Chiuso",
-    "Rejected": "Rigettato"
-  },
-  "presetFilters": {
-    "open": "Aperto",
-    "closed": "Chiuso"
-  }
 }

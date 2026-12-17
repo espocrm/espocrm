@@ -1,48 +1,48 @@
 {
-  "fields": {
-    "name": "Nombre",
-    "status": "Estado",
-    "host": "Servidor",
-    "username": "Nombre de Usuario",
-    "password": "Contraseña",
-    "port": "Puerto",
-    "monitoredFolders": "Carpetas Supervisadas",
-    "fetchSince": "Obtener Desde",
-    "emailAddress": "Dirección de Correo",
-    "sentFolder": "Carpeta de Enviados",
-    "storeSentEmails": "Almacenar Correos Enviados",
-    "keepFetchedEmailsUnread": "Mantener los correos obtenidos sin leer",
-    "emailFolder": "Poner en la Carpeta",
-    "smtpHost": "Servidor SMTP",
-    "smtpPort": "Puerto SMTP",
-    "smtpAuth": "Cuenta SMTP",
-    "smtpSecurity": "Seguridad SMTP",
-    "smtpUsername": "Usuario SMTP",
-    "smtpPassword": "Contraseña SMTP",
-    "useImap": "Obtener Correos"
-  },
-  "links": {
-    "filters": "Filtros",
-    "emails": "Correos"
-  },
-  "options": {
-    "status": {
-      "Active": "Activo",
-      "Inactive": "Inactivo"
+    "fields": {
+        "name": "Nombre",
+        "status": "Estado",
+        "host": "Servidor",
+        "username": "Nombre de Usuario",
+        "password": "Contraseña",
+        "port": "Puerto",
+        "monitoredFolders": "Carpetas Supervisadas",
+        "fetchSince": "Obtener Desde",
+        "emailAddress": "Dirección de Correo",
+        "sentFolder": "Carpeta de Enviados",
+        "storeSentEmails": "Almacenar Correos Enviados",
+        "keepFetchedEmailsUnread": "Mantener los correos obtenidos sin leer",
+        "emailFolder": "Poner en la Carpeta",
+        "useImap": "Obtener Correos",
+        "smtpHost": "Servidor SMTP",
+        "smtpPort": "Puerto SMTP",
+        "smtpAuth": "Cuenta SMTP",
+        "smtpSecurity": "Seguridad SMTP",
+        "smtpUsername": "Usuario SMTP",
+        "smtpPassword": "Contraseña SMTP"
+    },
+    "links": {
+        "filters": "Filtros",
+        "emails": "Correos"
+    },
+    "options": {
+        "status": {
+            "Active": "Activo",
+            "Inactive": "Inactivo"
+        }
+    },
+    "labels": {
+        "Create EmailAccount": "Crear Cuenta de Correo",
+        "Main": "Principal",
+        "Test Connection": "Probar conexión",
+        "Send Test Email": "Enviar Correo de Prueba"
+    },
+    "messages": {
+        "couldNotConnectToImap": "No se pudo conectar con el servidor IMAP",
+        "connectionIsOk": "Conexión correcta"
+    },
+    "tooltips": {
+        "monitoredFolders": "Si usa varias carpetas, debe separarlas con coma",
+        "storeSentEmails": "Los correos enviados serán guardados en el servidor IMAP.  El campo de  dirección del correo deberá coincidir con las direcciones de los correos que serán enviados."
     }
-  },
-  "labels": {
-    "Create EmailAccount": "Crear Cuenta de Correo",
-    "Main": "Principal",
-    "Test Connection": "Probar conexión",
-    "Send Test Email": "Enviar Correo de Prueba"
-  },
-  "messages": {
-    "couldNotConnectToImap": "No se pudo conectar con el servidor IMAP",
-    "connectionIsOk": "Conexión correcta"
-  },
-  "tooltips": {
-    "monitoredFolders": "Si usa varias carpetas, debe separarlas con coma",
-    "storeSentEmails": "Los correos enviados serán guardados en el servidor IMAP.  El campo de  dirección del correo deberá coincidir con las direcciones de los correos que serán enviados."
-  }
 }

@@ -1,48 +1,48 @@
 {
-  "labels": {
-    "Create KnowledgeBaseArticle": "Utwórz artykuł",
-    "Any": "Dowolny",
-    "Send in Email": "Wyślij w wiadomości",
-    "Move Up": "Przesuń w górę",
-    "Move Down": "Przesuń w dół",
-    "Move to Top": "Przesuń na wierzch",
-    "Move to Bottom": "Przesuń pod spód"
-  },
-  "fields": {
-    "name": "Nazwa",
-    "status": "Status",
-    "type": "Typ",
-    "attachments": "Załączniki",
-    "publishDate": "Data publikacji",
-    "expirationDate": "Data przedawnienia",
-    "description": "Opis",
-    "body": "Treść",
-    "categories": "Kategorie",
-    "language": "Język",
-    "portals": "Portale",
-    "bodyPlain": "Treść (zwykły tekst)"
-  },
-  "links": {
-    "cases": "Sprawy",
-    "opportunities": "Szanse sprzedaży",
-    "categories": "Kategorie",
-    "portals": "Portale"
-  },
-  "options": {
-    "status": {
-      "In Review": "W recenzji",
-      "Draft": "Szkic",
-      "Archived": "Zarchiwizowany",
-      "Published": "Opublikowane"
+    "labels": {
+        "Create KnowledgeBaseArticle": "Utwórz artykuł",
+        "Any": "Dowolny",
+        "Send in Email": "Wyślij w wiadomości",
+        "Move Up": "Przesuń w górę",
+        "Move Down": "Przesuń w dół",
+        "Move to Top": "Przesuń na wierzch",
+        "Move to Bottom": "Przesuń pod spód"
     },
-    "type": {
-      "Article": "Artykuł"
+    "fields": {
+        "name": "Nazwa",
+        "status": "Status",
+        "type": "Typ",
+        "attachments": "Załączniki",
+        "publishDate": "Data publikacji",
+        "expirationDate": "Data przedawnienia",
+        "description": "Opis",
+        "body": "Treść",
+        "categories": "Kategorie",
+        "language": "Język",
+        "portals": "Portale",
+        "bodyPlain": "Treść (zwykły tekst)"
+    },
+    "links": {
+        "cases": "Sprawy",
+        "opportunities": "Szanse sprzedaży",
+        "categories": "Kategorie",
+        "portals": "Portale"
+    },
+    "options": {
+        "status": {
+            "In Review": "W recenzji",
+            "Draft": "Szkic",
+            "Archived": "Zarchiwizowany",
+            "Published": "Opublikowane"
+        },
+        "type": {
+            "Article": "Artykuł"
+        }
+    },
+    "tooltips": {
+        "portals": "Artykuł będzie dostępny tylko w konkretnych portalach."
+    },
+    "presetFilters": {
+        "published": "Opublikowane"
     }
-  },
-  "presetFilters": {
-    "published": "Opublikowane"
-  },
-  "tooltips": {
-    "portals": "Artykuł będzie dostępny tylko w konkretnych portalach."
-  }
 }

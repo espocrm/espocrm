@@ -1,63 +1,63 @@
 {
-  "fields": {
-    "name": "Име",
-    "number": "Номер",
-    "status": "Статус",
-    "account": "Клиент",
-    "contact": "Контакт",
-    "contacts": "Контакти",
-    "priority": "Приоритет",
-    "type": "Тип",
-    "description": "Описание",
-    "lead": "Потенциална продажба",
-    "attachments": "Прикачени файлове",
-    "inboundEmail": "Групов имейл акаунт",
-    "originalEmail": "Оригинален имейл",
-    "isInternal": "Скрит от портала"
-  },
-  "links": {
-    "account": "Клиент",
-    "contact": "Контакт (Основен)",
-    "Contacts": "Контакти",
-    "meetings": "Срещи",
-    "calls": "Обаждания",
-    "tasks": "Задачи",
-    "emails": "Имейли",
-    "articles": "Статии от базата знания",
-    "lead": "Потенциална продажба",
-    "attachments": "Прикачени файлове",
-    "inboundEmail": "Групов имейл акаунт"
-  },
-  "options": {
-    "status": {
-      "New": "Нов",
-      "Assigned": "Назначен",
-      "Pending": "Отворен",
-      "Closed": "Затворен",
-      "Rejected": "Отхвърлен",
-      "Duplicate": "Дублиран"
+    "fields": {
+        "name": "Име",
+        "number": "Номер",
+        "status": "Статус",
+        "account": "Клиент",
+        "contact": "Контакт",
+        "contacts": "Контакти",
+        "priority": "Приоритет",
+        "type": "Тип",
+        "description": "Описание",
+        "inboundEmail": "Групов имейл акаунт",
+        "lead": "Потенциална продажба",
+        "attachments": "Прикачени файлове",
+        "originalEmail": "Оригинален имейл",
+        "isInternal": "Скрит от портала"
     },
-    "priority": {
-      "Low": "Нисък",
-      "Normal": "Нормален",
-      "High": "Висок",
-      "Urgent": "Спешен"
+    "links": {
+        "inboundEmail": "Групов имейл акаунт",
+        "account": "Клиент",
+        "contact": "Контакт (Основен)",
+        "Contacts": "Контакти",
+        "meetings": "Срещи",
+        "calls": "Обаждания",
+        "tasks": "Задачи",
+        "emails": "Имейли",
+        "articles": "Статии от базата знания",
+        "lead": "Потенциална продажба",
+        "attachments": "Прикачени файлове"
     },
-    "type": {
-      "Question": "Въпрос",
-      "Incident": "Инцидент",
-      "Problem": "Проблем"
+    "options": {
+        "status": {
+            "New": "Нов",
+            "Assigned": "Назначен",
+            "Pending": "Отворен",
+            "Closed": "Затворен",
+            "Rejected": "Отхвърлен",
+            "Duplicate": "Дублиран"
+        },
+        "priority": {
+            "Low": "Нисък",
+            "Normal": "Нормален",
+            "High": "Висок",
+            "Urgent": "Спешен"
+        },
+        "type": {
+            "Question": "Въпрос",
+            "Incident": "Инцидент",
+            "Problem": "Проблем"
+        }
+    },
+    "labels": {
+        "Create Case": "Създаване на тикет",
+        "Close": "Затваряне",
+        "Reject": "Отхвърляне",
+        "Closed": "Затворен",
+        "Rejected": "Отхвърлен"
+    },
+    "presetFilters": {
+        "open": "Отворени",
+        "closed": "Затворени"
     }
-  },
-  "labels": {
-    "Create Case": "Създаване на тикет",
-    "Close": "Затваряне",
-    "Reject": "Отхвърляне",
-    "Closed": "Затворен",
-    "Rejected": "Отхвърлен"
-  },
-  "presetFilters": {
-    "open": "Отворени",
-    "closed": "Затворени"
-  }
 }

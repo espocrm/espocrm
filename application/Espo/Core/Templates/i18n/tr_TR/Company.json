@@ -1,15 +1,15 @@
 {
-  "fields": {
-    "billingAddress": "Fatura Adresi",
-    "shippingAddress": "Teslimat Adresi",
-    "website": "Web sitesi"
-  },
-  "links": {
-    "meetings": "Toplantılar",
-    "calls": "(Seslenme)",
-    "tasks": "Görevler"
-  },
-  "labels": {
-    "Create {entityType}": "{entityTypeTranslated} oluştur"
-  }
+    "fields": {
+        "billingAddress": "Fatura Adresi",
+        "shippingAddress": "Teslimat Adresi",
+        "website": "Web sitesi"
+    },
+    "links": {
+        "meetings": "Toplantılar",
+        "calls": "(Seslenme)",
+        "tasks": "Görevler"
+    },
+    "labels": {
+        "Create {entityType}": "{entityTypeTranslated} oluştur"
+    }
 }

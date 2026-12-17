@@ -1,17 +1,17 @@
 {
-  "links": {
-    "users": "Użytkownicy"
-  },
-  "labels": {
-    "Access": "Dostęp",
-    "Create PortalRole": "Utwórz rolę portalu",
-    "Scope Level": "Poziom modułów",
-    "Field Level": "Poziom pól"
-  },
-  "fields": {
-    "exportPermission": "Eksportuj uprawnienia",
-    "massUpdatePermission": "Uprawnienie do masowej aktualizacji",
-    "data": "Dane",
-    "fieldData": "Dane pól"
-  }
+    "fields": {
+        "exportPermission": "Eksportuj uprawnienia",
+        "massUpdatePermission": "Uprawnienie do masowej aktualizacji",
+        "data": "Dane",
+        "fieldData": "Dane pól"
+    },
+    "links": {
+        "users": "Użytkownicy"
+    },
+    "labels": {
+        "Access": "Dostęp",
+        "Create PortalRole": "Utwórz rolę portalu",
+        "Scope Level": "Poziom modułów",
+        "Field Level": "Poziom pól"
+    }
 }

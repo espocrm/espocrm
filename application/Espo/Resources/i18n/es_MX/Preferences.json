@@ -1,61 +1,51 @@
 {
-  "fields": {
-    "dateFormat": "Formato de fecha",
-    "timeFormat": "Formato de tiempo",
-    "timeZone": "Zona Horaria",
-    "weekStart": "Primer día de la semana",
-    "thousandSeparator": "Separador de miles",
-    "decimalMark": "Separador decimal",
-    "defaultCurrency": "Moneda Default",
-    "currencyList": "Lista de Moneda",
-    "language": "Idioma",
-    "smtpServer": "Servidor",
-    "smtpPort": "Puerto",
-    "smtpAuth": "Autorizar",
-    "smtpSecurity": "Seguridad",
-    "smtpUsername": "Nombre de Usuario",
-    "emailAddress": "Correo Electrónico",
-    "smtpPassword": "Contraseña",
-    "smtpEmailAddress": "Correo Electrónico",
-    "exportDelimiter": "Exportar Delimitador",
-    "signature": "Firma de correo",
-    "dashboardTabList": "Lista de Pestañas",
-    "tabList": "Lista de Pestañas",
-    "defaultReminders": "Recordatorios Default",
-    "theme": "Tema",
-    "useCustomTabList": "Lista de Pestañas Personalizada",
-    "receiveAssignmentEmailNotifications": "Notificaciones por correo sobre asignaciones",
-    "receiveMentionEmailNotifications": "Notificaciones por correo sobre menciones en publicaciones",
-    "receiveStreamEmailNotifications": "Notificar por correo las publicaciones y actualizaciones de estátus",
-    "dashboardLayout": "Formato del Tablero",
-    "emailReplyForceHtml": "Responder correo en HTML",
-    "autoFollowEntityTypeList": "Seguimiento-automático Global",
-    "emailReplyToAllByDefault": "Responder a todos por default",
-    "doNotFillAssignedUserIfNotRequired": "No pre-llenar el campo de usuario al crear un registro",
-    "followEntityOnStreamPost": "Seguimiento-automático del registro al publicarlo en el Flujo",
-    "followCreatedEntities": "Seguimiento-automático de los registros creados",
-    "followCreatedEntityTypeList": "Seguimiento-automático de los registros de tipos de entidad específicos",
-    "emailUseExternalClient": "Use un cliente externo de correo",
-    "scopeColorsDisabled": "Desactivar colores en alcance",
-    "tabColorsDisabled": "Desactivar colores en pestañas"
-  },
-  "options": {
-    "weekStart": {
-      "0": "Domingo",
-      "1": "Lunes"
+    "fields": {
+        "dateFormat": "Formato de fecha",
+        "timeFormat": "Formato de tiempo",
+        "timeZone": "Zona Horaria",
+        "weekStart": "Primer día de la semana",
+        "thousandSeparator": "Separador de miles",
+        "decimalMark": "Separador decimal",
+        "defaultCurrency": "Moneda Default",
+        "currencyList": "Lista de Moneda",
+        "language": "Idioma",
+        "exportDelimiter": "Exportar Delimitador",
+        "receiveAssignmentEmailNotifications": "Notificaciones por correo sobre asignaciones",
+        "receiveMentionEmailNotifications": "Notificaciones por correo sobre menciones en publicaciones",
+        "receiveStreamEmailNotifications": "Notificar por correo las publicaciones y actualizaciones de estátus",
+        "autoFollowEntityTypeList": "Seguimiento-automático Global",
+        "signature": "Firma de correo",
+        "dashboardTabList": "Lista de Pestañas",
+        "tabList": "Lista de Pestañas",
+        "defaultReminders": "Recordatorios Default",
+        "theme": "Tema",
+        "useCustomTabList": "Lista de Pestañas Personalizada",
+        "emailReplyToAllByDefault": "Responder a todos por default",
+        "dashboardLayout": "Formato del Tablero",
+        "emailReplyForceHtml": "Responder correo en HTML",
+        "doNotFillAssignedUserIfNotRequired": "No pre-llenar el campo de usuario al crear un registro",
+        "followEntityOnStreamPost": "Seguimiento-automático del registro al publicarlo en el Flujo",
+        "followCreatedEntities": "Seguimiento-automático de los registros creados",
+        "followCreatedEntityTypeList": "Seguimiento-automático de los registros de tipos de entidad específicos",
+        "emailUseExternalClient": "Use un cliente externo de correo"
+    },
+    "options": {
+        "weekStart": {
+            "0": "Domingo",
+            "1": "Lunes"
+        }
+    },
+    "labels": {
+        "Notifications": "Notificaciones",
+        "User Interface": "Interfaz de Usuario",
+        "Misc": "Misceláneos",
+        "Locale": "Localización",
+        "Reset Dashboard to Default": "Restaurar el Tablero default"
+    },
+    "tooltips": {
+        "autoFollowEntityTypeList": "Seguir automáticamente TODOS los nuevos registros (de cualquier usuario) de los tipos de entidad seleccionados.  Así podrá ver información del flujo y recibir notificaciones sobre todo lo registrado en el sistema.",
+        "doNotFillAssignedUserIfNotRequired": "El registro creado por el usuario asignado no será llenado con el propio usuario, a menos que el campo sea requerido.",
+        "followCreatedEntities": "Cuando se creen nuevos registros, se seguirán automáticamente, aunque sean asignados a otro usuario.",
+        "followCreatedEntityTypeList": "Cuando se creen nuevos registros de cierto tipo de entidades, se seguirán automáticamente, aunque sean asignados a otro usuario."
     }
-  },
-  "labels": {
-    "Notifications": "Notificaciones",
-    "User Interface": "Interfaz de Usuario",
-    "Misc": "Misceláneos",
-    "Locale": "Localización",
-    "Reset Dashboard to Default": "Restaurar el Tablero default"
-  },
-  "tooltips": {
-    "autoFollowEntityTypeList": "Seguir automáticamente TODOS los nuevos registros (de cualquier usuario) de los tipos de entidad seleccionados.  Así podrá ver información del flujo y recibir notificaciones sobre todo lo registrado en el sistema.",
-    "doNotFillAssignedUserIfNotRequired": "El registro creado por el usuario asignado no será llenado con el propio usuario, a menos que el campo sea requerido.",
-    "followCreatedEntities": "Cuando se creen nuevos registros, se seguirán automáticamente, aunque sean asignados a otro usuario.",
-    "followCreatedEntityTypeList": "Cuando se creen nuevos registros de cierto tipo de entidades, se seguirán automáticamente, aunque sean asignados a otro usuario."
-  }
 }

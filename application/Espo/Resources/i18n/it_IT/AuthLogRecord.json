@@ -1,39 +1,39 @@
 {
-  "fields": {
-    "username": "Nome utente",
-    "ipAddress": "Indirizzo IP",
-    "requestTime": "Orario richiesta",
-    "createdAt": "Richiesto alle",
-    "isDenied": "Negato",
-    "denialReason": "Ragione Negazione",
-    "portal": "Portale",
-    "user": "Utente",
-    "authToken": "Token di Autorizzazione Creato",
-    "requestUrl": "Url di richiesta",
-    "requestMethod": "Metodo di richiesta",
-    "authTokenIsActive": "Il token di autorizzazione è attivo",
-    "authenticationMethod": "Metodo di autenticazione"
-  },
-  "links": {
-    "authToken": "Token di Autorizzazione Creato",
-    "user": "Utente",
-    "portal": "Portale",
-    "actionHistoryRecords": "Cronologia delle azioni"
-  },
-  "presetFilters": {
-    "denied": "Negato",
-    "accepted": "Accettato"
-  },
-  "options": {
-    "denialReason": {
-      "CREDENTIALS": "Credenziali non valide",
-      "INACTIVE_USER": "Utente non attivo",
-      "IS_PORTAL_USER": "Utente del portale",
-      "IS_NOT_PORTAL_USER": "Non è un utente del portale",
-      "USER_IS_NOT_IN_PORTAL": "L'utente non è appartenente al portale",
-      "IS_SYSTEM_USER": "È l'utente di sistema",
-      "FORBIDDEN": "Proibito",
-      "WRONG_CODE": "Codice errato"
+    "fields": {
+        "username": "Nome utente",
+        "ipAddress": "Indirizzo IP",
+        "requestTime": "Orario richiesta",
+        "createdAt": "Richiesto alle",
+        "isDenied": "Negato",
+        "denialReason": "Ragione Negazione",
+        "portal": "Portale",
+        "user": "Utente",
+        "authToken": "Token di Autorizzazione Creato",
+        "requestUrl": "Url di richiesta",
+        "requestMethod": "Metodo di richiesta",
+        "authTokenIsActive": "Il token di autorizzazione è attivo",
+        "authenticationMethod": "Metodo di autenticazione"
+    },
+    "links": {
+        "authToken": "Token di Autorizzazione Creato",
+        "user": "Utente",
+        "portal": "Portale",
+        "actionHistoryRecords": "Cronologia delle azioni"
+    },
+    "presetFilters": {
+        "denied": "Negato",
+        "accepted": "Accettato"
+    },
+    "options": {
+        "denialReason": {
+            "CREDENTIALS": "Credenziali non valide",
+            "WRONG_CODE": "Codice errato",
+            "INACTIVE_USER": "Utente non attivo",
+            "IS_PORTAL_USER": "Utente del portale",
+            "IS_NOT_PORTAL_USER": "Non è un utente del portale",
+            "USER_IS_NOT_IN_PORTAL": "L'utente non è appartenente al portale",
+            "IS_SYSTEM_USER": "È l'utente di sistema",
+            "FORBIDDEN": "Proibito"
+        }
     }
-  }
 }

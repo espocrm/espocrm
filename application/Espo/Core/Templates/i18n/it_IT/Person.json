@@ -1,13 +1,13 @@
 {
-  "fields": {
-    "address": "Indirizzo"
-  },
-  "links": {
-    "meetings": "Riunioni",
-    "calls": "Chiamate",
-    "tasks": "Compiti"
-  },
-  "labels": {
-    "Create {entityType}": "Crea {entityTypeTranslated}"
-  }
+    "fields": {
+        "address": "Indirizzo"
+    },
+    "links": {
+        "meetings": "Riunioni",
+        "calls": "Chiamate",
+        "tasks": "Compiti"
+    },
+    "labels": {
+        "Create {entityType}": "Crea {entityTypeTranslated}"
+    }
 }

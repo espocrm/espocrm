@@ -1,7 +1,7 @@
 {
-  "fields": {
-    "status": "Stav",
-    "executionTime": "Čas vykonání",
-    "target": "Cíl"
-  }
+    "fields": {
+        "status": "Stav",
+        "executionTime": "Čas vykonání",
+        "target": "Cíl"
+    }
 }

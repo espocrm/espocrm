@@ -1,39 +1,39 @@
 {
-  "fields": {
-    "name": "Názov",
-    "description": "Popis",
-    "entryCount": "Počet vstupov",
-    "campaigns": "Kampane",
-    "endDate": "Dátum ukončenia",
-    "targetLists": "Cieľové zoznamy",
-    "includingActionList": "Vrátane",
-    "excludingActionList": "Vylúčené",
-    "optedOutCount": "Počet vylúčených z odberu",
-    "targetStatus": "Cieľový stav",
-    "isOptedOut": "Je vylúčený z odberu"
-  },
-  "links": {
-    "accounts": "Organizácie",
-    "contacts": "Kontakty",
-    "leads": "Prvé kontakty",
-    "campaigns": "Kampane",
-    "massEmails": "Hromadné emaily"
-  },
-  "options": {
-    "type": {
-      "Television": "Televízia",
-      "Radio": "Rozhlas",
-      "Newsletter": "Novinky"
+    "fields": {
+        "name": "Názov",
+        "description": "Popis",
+        "entryCount": "Počet vstupov",
+        "optedOutCount": "Počet vylúčených z odberu",
+        "campaigns": "Kampane",
+        "endDate": "Dátum ukončenia",
+        "targetLists": "Cieľové zoznamy",
+        "includingActionList": "Vrátane",
+        "excludingActionList": "Vylúčené",
+        "targetStatus": "Cieľový stav",
+        "isOptedOut": "Je vylúčený z odberu"
     },
-    "targetStatus": {
-      "Opted Out": "Vylúčený z odberu",
-      "Listed": "Zaradený"
+    "links": {
+        "accounts": "Organizácie",
+        "contacts": "Kontakty",
+        "leads": "Prvé kontakty",
+        "campaigns": "Kampane",
+        "massEmails": "Hromadné emaily"
+    },
+    "options": {
+        "type": {
+            "Television": "Televízia",
+            "Radio": "Rozhlas",
+            "Newsletter": "Novinky"
+        },
+        "targetStatus": {
+            "Opted Out": "Vylúčený z odberu",
+            "Listed": "Zaradený"
+        }
+    },
+    "labels": {
+        "Create TargetList": "Vytvoriť zoznam cieľov",
+        "Opted Out": "Odregistrovaný",
+        "Cancel Opt-Out": "Zrušiť odregistrovanie",
+        "Opt-Out": "Odregistrovať"
     }
-  },
-  "labels": {
-    "Create TargetList": "Vytvoriť zoznam cieľov",
-    "Opted Out": "Odregistrovaný",
-    "Cancel Opt-Out": "Zrušiť odregistrovanie",
-    "Opt-Out": "Odregistrovať"
-  }
 }

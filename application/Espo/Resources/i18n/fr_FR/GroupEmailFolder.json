@@ -1,8 +1,8 @@
 {
-  "links": {
-    "emails": "eMails"
-  },
-  "labels": {
-    "Create GroupEmailFolder": "Créer un dossier"
-  }
+    "links": {
+        "emails": "eMails"
+    },
+    "labels": {
+        "Create GroupEmailFolder": "Créer un dossier"
+    }
 }

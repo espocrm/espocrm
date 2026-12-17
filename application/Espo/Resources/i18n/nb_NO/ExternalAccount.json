@@ -1,11 +1,11 @@
 {
-  "labels": {
-    "Connect": "Koble til",
-    "Connected": "Tilkoblet",
-    "Disconnect": "Koble fra",
-    "Disconnected": "Frakoblet"
-  },
-  "messages": {
-    "externalAccountNoConnectDisabled": "Ekstern konto for integrasjonen '{integration}' er deaktivert fordi det ikke var mulig å koble til."
-  }
+    "labels": {
+        "Connect": "Koble til",
+        "Disconnect": "Koble fra",
+        "Disconnected": "Frakoblet",
+        "Connected": "Tilkoblet"
+    },
+    "messages": {
+        "externalAccountNoConnectDisabled": "Ekstern konto for integrasjonen '{integration}' er deaktivert fordi det ikke var mulig å koble til."
+    }
 }

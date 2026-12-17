@@ -1,5 +1,5 @@
 {
-  "labels": {
-    "Create {entityType}": "{entityTypeTranslated} を作成する"
-  }
+    "labels": {
+        "Create {entityType}": "{entityTypeTranslated} を作成する"
+    }
 }

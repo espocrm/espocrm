@@ -1,61 +1,61 @@
 {
-  "fields": {
-    "name": "Název",
-    "parent": "Rodič",
-    "status": "Stav",
-    "dateStart": "Datum zahájení",
-    "dateEnd": "Datum ukončení",
-    "duration": "Trvání",
-    "description": "Popis",
-    "users": "Uživatelé",
-    "contacts": "Kontakty",
-    "leads": "Potenciály",
-    "reminders": "Připomenutí",
-    "account": "Organizace",
-    "acceptanceStatus": "Stav přijetí",
-    "dateStartDate": "Datum zahájení (celý den)",
-    "dateEndDate": "Datum ukončení (celý den)",
-    "isAllDay": "Celý den",
-    "sourceEmail": "Zdrojový e-mail",
-    "joinUrl": "URL pro připojení"
-  },
-  "options": {
-    "status": {
-      "Planned": "Plánovaný",
-      "Held": "Uskutečněno",
-      "Not Held": "Neuskutečněno"
+    "fields": {
+        "name": "Název",
+        "parent": "Rodič",
+        "status": "Stav",
+        "dateStart": "Datum zahájení",
+        "dateEnd": "Datum ukončení",
+        "duration": "Trvání",
+        "description": "Popis",
+        "users": "Uživatelé",
+        "contacts": "Kontakty",
+        "leads": "Potenciály",
+        "reminders": "Připomenutí",
+        "account": "Organizace",
+        "acceptanceStatus": "Stav přijetí",
+        "dateStartDate": "Datum zahájení (celý den)",
+        "dateEndDate": "Datum ukončení (celý den)",
+        "isAllDay": "Celý den",
+        "sourceEmail": "Zdrojový e-mail",
+        "joinUrl": "URL pro připojení"
     },
-    "acceptanceStatus": {
-      "None": "-",
-      "Accepted": "Přijatý",
-      "Declined": "Odmítnutý",
-      "Tentative": "Předběžný"
+    "options": {
+        "status": {
+            "Planned": "Plánovaný",
+            "Held": "Uskutečněno",
+            "Not Held": "Neuskutečněno"
+        },
+        "acceptanceStatus": {
+            "None": "-",
+            "Accepted": "Přijatý",
+            "Declined": "Odmítnutý",
+            "Tentative": "Předběžný"
+        }
+    },
+    "massActions": {
+        "setHeld": "Označit jako uskutečněno",
+        "setNotHeld": "Označit jako neuskutečněno"
+    },
+    "labels": {
+        "Create Meeting": "Vytvořit schůzku",
+        "Set Held": "Označit jako uskutečněno",
+        "Set Not Held": "Označit jako neuskutečněno",
+        "Send Invitations": "Odeslat pozvánky",
+        "Send Cancellation": "Odeslat zrušení",
+        "on time": "na čas",
+        "before": "před",
+        "All-Day": "Celý den",
+        "Acceptance": "Přijetí"
+    },
+    "presetFilters": {
+        "planned": "Plánovaný",
+        "held": "Uskutečněný",
+        "todays": "Dnešní"
+    },
+    "messages": {
+        "sendInvitationsToSelectedAttendees": "Odeslat pozvánky vybraným účastníkům",
+        "sendCancellationsToSelectedAttendees": "Odeslat zrušení vybraným účastníkům",
+        "selectAcceptanceStatus": "Nastavit svůj stav přijetí.",
+        "nothingHasBeenSent": "Nic nebylo odesláno"
     }
-  },
-  "massActions": {
-    "setHeld": "Označit jako uskutečněno",
-    "setNotHeld": "Označit jako neuskutečněno"
-  },
-  "labels": {
-    "Create Meeting": "Vytvořit schůzku",
-    "Set Held": "Označit jako uskutečněno",
-    "Set Not Held": "Označit jako neuskutečněno",
-    "Send Invitations": "Odeslat pozvánky",
-    "on time": "na čas",
-    "before": "před",
-    "All-Day": "Celý den",
-    "Send Cancellation": "Odeslat zrušení",
-    "Acceptance": "Přijetí"
-  },
-  "presetFilters": {
-    "planned": "Plánovaný",
-    "held": "Uskutečněný",
-    "todays": "Dnešní"
-  },
-  "messages": {
-    "nothingHasBeenSent": "Nic nebylo odesláno",
-    "selectAcceptanceStatus": "Nastavit svůj stav přijetí.",
-    "sendInvitationsToSelectedAttendees": "Odeslat pozvánky vybraným účastníkům",
-    "sendCancellationsToSelectedAttendees": "Odeslat zrušení vybraným účastníkům"
-  }
 }

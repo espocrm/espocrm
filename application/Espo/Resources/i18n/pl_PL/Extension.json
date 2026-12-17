@@ -1,17 +1,17 @@
 {
-  "fields": {
-    "name": "Nazwa",
-    "version": "Wersja",
-    "description": "Opis",
-    "isInstalled": "Zainstalowano",
-    "checkVersionUrl": "Adres URL do sprawdzania nowych wersji"
-  },
-  "labels": {
-    "Uninstall": "Odinstaluj",
-    "Install": "Instaluj"
-  },
-  "messages": {
-    "uninstalled": "Rozszerzenie {name} zostało usunięte",
-    "fileExceedsMaxUploadSize": "Rozmiar pliku przekracza maksymalny rozmiar przesyłania {maxSize}. Należy rozważyć zwiększenie `post_max_size` lub zainstalować rozszerzenie przez CLI."
-  }
+    "fields": {
+        "name": "Nazwa",
+        "version": "Wersja",
+        "description": "Opis",
+        "isInstalled": "Zainstalowano",
+        "checkVersionUrl": "Adres URL do sprawdzania nowych wersji"
+    },
+    "labels": {
+        "Uninstall": "Odinstaluj",
+        "Install": "Instaluj"
+    },
+    "messages": {
+        "uninstalled": "Rozszerzenie {name} zostało usunięte",
+        "fileExceedsMaxUploadSize": "Rozmiar pliku przekracza maksymalny rozmiar przesyłania {maxSize}. Należy rozważyć zwiększenie `post_max_size` lub zainstalować rozszerzenie przez CLI."
+    }
 }

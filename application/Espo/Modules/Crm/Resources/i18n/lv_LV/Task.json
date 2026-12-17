@@ -1,56 +1,56 @@
 {
-  "fields": {
-    "name": "Vārds",
-    "parent": "Primārais elements",
-    "status": "Statuss",
-    "dateStart": "Sākuma datums",
-    "dateEnd": "Termiņš",
-    "dateStartDate": "Sākuma datums (visa diena)",
-    "dateEndDate": "Beigu datums (visa diena)",
-    "priority": "Prioritāte",
-    "description": "Apraksts",
-    "isOverdue": "Nokavēts",
-    "account": "Konts",
-    "dateCompleted": "Pabeigšanas datums",
-    "attachments": "Pielikumi",
-    "reminders": "Atgādinājumi",
-    "contact": "Kontakts",
-    "originalEmail": "Sākotnējais e-pasta vēstule"
-  },
-  "links": {
-    "attachments": "Pielikumi",
-    "account": "Konts",
-    "contact": "Kontakts",
-    "email": "E-pasts"
-  },
-  "options": {
-    "status": {
-      "Not Started": "Nav sākts",
-      "Started": "Sākts",
-      "Completed": "Pabeigts",
-      "Canceled": "Atcelts",
-      "Deferred": "Atlikts"
+    "fields": {
+        "name": "Vārds",
+        "parent": "Primārais elements",
+        "status": "Statuss",
+        "dateStart": "Sākuma datums",
+        "dateEnd": "Termiņš",
+        "dateStartDate": "Sākuma datums (visa diena)",
+        "dateEndDate": "Beigu datums (visa diena)",
+        "priority": "Prioritāte",
+        "description": "Apraksts",
+        "isOverdue": "Nokavēts",
+        "account": "Konts",
+        "dateCompleted": "Pabeigšanas datums",
+        "attachments": "Pielikumi",
+        "reminders": "Atgādinājumi",
+        "contact": "Kontakts",
+        "originalEmail": "Sākotnējais e-pasta vēstule"
     },
-    "priority": {
-      "Low": "Zema",
-      "Normal": "Normāla",
-      "High": "Augsta",
-      "Urgent": "Steidzams"
+    "links": {
+        "attachments": "Pielikumi",
+        "account": "Konts",
+        "contact": "Kontakts",
+        "email": "E-pasts"
+    },
+    "options": {
+        "status": {
+            "Not Started": "Nav sākts",
+            "Started": "Sākts",
+            "Completed": "Pabeigts",
+            "Canceled": "Atcelts",
+            "Deferred": "Atlikts"
+        },
+        "priority": {
+            "Low": "Zema",
+            "Normal": "Normāla",
+            "High": "Augsta",
+            "Urgent": "Steidzams"
+        }
+    },
+    "labels": {
+        "Create Task": "Izveidot uzdevumu",
+        "Complete": "Pabeigts",
+        "overdue": "nokavēts"
+    },
+    "presetFilters": {
+        "actual": "Atvērt",
+        "completed": "Pabeigts",
+        "deferred": "Atlikts",
+        "todays": "Šīsdienas",
+        "overdue": "Nokavēts"
+    },
+    "nameOptions": {
+        "replyToEmail": "Atbildēt uz e-pastu"
     }
-  },
-  "labels": {
-    "Create Task": "Izveidot uzdevumu",
-    "Complete": "Pabeigts",
-    "overdue": "nokavēts"
-  },
-  "presetFilters": {
-    "completed": "Pabeigts",
-    "todays": "Šīsdienas",
-    "overdue": "Nokavēts",
-    "deferred": "Atlikts",
-    "actual": "Atvērt"
-  },
-  "nameOptions": {
-    "replyToEmail": "Atbildēt uz e-pastu"
-  }
 }

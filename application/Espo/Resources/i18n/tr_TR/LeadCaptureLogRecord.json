@@ -1,13 +1,13 @@
 {
-  "fields": {
-    "number": "numara",
-    "data": "Veri",
-    "target": "Hedef",
-    "leadCapture": "Yakalanan Fırsat",
-    "createdAt": "Giriş Tarihi"
-  },
-  "links": {
-    "leadCapture": "Yakalanan Fırsat",
-    "target": "Hedef"
-  }
+    "fields": {
+        "number": "numara",
+        "data": "Veri",
+        "target": "Hedef",
+        "leadCapture": "Yakalanan Fırsat",
+        "createdAt": "Giriş Tarihi"
+    },
+    "links": {
+        "leadCapture": "Yakalanan Fırsat",
+        "target": "Hedef"
+    }
 }

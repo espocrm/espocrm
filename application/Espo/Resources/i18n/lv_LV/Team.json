@@ -1,28 +1,28 @@
 {
-  "fields": {
-    "name": "Vārds",
-    "roles": "Lomas",
-    "positionList": "Amatu saraksts",
-    "layoutSet": "Izkārtojuma komplekts",
-    "workingTimeCalendar": "Darba laika kalendārs",
-    "userRole": "Lietotāja loma"
-  },
-  "links": {
-    "users": "Lietotāji",
-    "notes": "Piezīmes",
-    "roles": "Lomas",
-    "inboundEmails": "Grupas e-pasta konti",
-    "layoutSet": "Izkārtojuma komplekts",
-    "workingTimeCalendar": "Darba laika kalendārs",
-    "groupEmailFolders": "Grupas e-pasta mapes"
-  },
-  "labels": {
-    "Create Team": "Izveidot grupu"
-  },
-  "tooltips": {
-    "workingTimeCalendar": "Kalendārs tiks piemērots lietotājiem, kuriem šī komanda ir iestatīta kā noklusējuma komanda.",
-    "layoutSet": "Nodrošina iespēju izmantot izkārtojumus, kas atšķiras no standarta izkārtojumiem. Izkārtojumu komplekts tiks piemērots lietotājiem, kuriem šī komanda ir iestatīta kā noklusējuma komanda.",
-    "roles": "Piekļuves lomas. Šīs grupas lietotāji iegūs piekļuves kontroles līmeni no atlasītajām lomām.",
-    "positionList": "Šajā grupā pieejamie amati. Piem., pārdevējs, pārvaldnieks."
-  }
+    "fields": {
+        "name": "Vārds",
+        "roles": "Lomas",
+        "layoutSet": "Izkārtojuma komplekts",
+        "workingTimeCalendar": "Darba laika kalendārs",
+        "positionList": "Amatu saraksts",
+        "userRole": "Lietotāja loma"
+    },
+    "links": {
+        "users": "Lietotāji",
+        "notes": "Piezīmes",
+        "roles": "Lomas",
+        "layoutSet": "Izkārtojuma komplekts",
+        "workingTimeCalendar": "Darba laika kalendārs",
+        "inboundEmails": "Grupas e-pasta konti",
+        "groupEmailFolders": "Grupas e-pasta mapes"
+    },
+    "tooltips": {
+        "workingTimeCalendar": "Kalendārs tiks piemērots lietotājiem, kuriem šī komanda ir iestatīta kā noklusējuma komanda.",
+        "layoutSet": "Nodrošina iespēju izmantot izkārtojumus, kas atšķiras no standarta izkārtojumiem. Izkārtojumu komplekts tiks piemērots lietotājiem, kuriem šī komanda ir iestatīta kā noklusējuma komanda.",
+        "roles": "Piekļuves lomas. Šīs grupas lietotāji iegūs piekļuves kontroles līmeni no atlasītajām lomām.",
+        "positionList": "Šajā grupā pieejamie amati. Piem., pārdevējs, pārvaldnieks."
+    },
+    "labels": {
+        "Create Team": "Izveidot grupu"
+    }
 }

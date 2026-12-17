@@ -1,52 +1,52 @@
 {
-  "fields": {
-    "name": "Nome",
-    "body": "Corpo",
-    "entityType": "Tipo di Entità",
-    "header": "Intestazione",
-    "footer": "Piè di pagina",
-    "leftMargin": "Margine sinistro",
-    "topMargin": "Marigne superiore",
-    "rightMargin": "Margine destro",
-    "bottomMargin": "Margine inferiore",
-    "printFooter": "Stampa piè di Pagina",
-    "footerPosition": "Posizione piè  di pagina",
-    "variables": "Segnaposto disponibili",
-    "pageOrientation": "Orientamento pagina",
-    "pageFormat": "Formato carta",
-    "pageWidth": "Larghezza pagina",
-    "pageHeight": "Altezza della pagina",
-    "headerPosition": "Posizione Intestazione",
-    "printHeader": "Stampa Intestazione",
-    "title": "Titolo",
-    "style": "Stile",
-    "status": "Stato",
-    "filename": "Nome file"
-  },
-  "labels": {
-    "Create Template": "Crea Modello"
-  },
-  "tooltips": {
-    "footer": "Utilizzare {pageNumber} per stampare il numero di pagina.",
-    "variables": "Copia e incolla il placeholder necessario in Intestazione, Corpo o Piè di pagina.",
-    "filename": "Un nome file opzionale. Gli attributi dell'entità possono essere utilizzati come segnaposto.\n\nSegnaposto aggiuntivo:\n- `{{today}}`\n\nEsempio:\n`Documento_{{today}}_{{name}}`"
-  },
-  "options": {
-    "pageOrientation": {
-      "Portrait": "Ritratto",
-      "Landscape": "Paesaggio"
+    "fields": {
+        "name": "Nome",
+        "body": "Corpo",
+        "entityType": "Tipo di Entità",
+        "header": "Intestazione",
+        "footer": "Piè di pagina",
+        "leftMargin": "Margine sinistro",
+        "topMargin": "Marigne superiore",
+        "rightMargin": "Margine destro",
+        "bottomMargin": "Margine inferiore",
+        "printFooter": "Stampa piè di Pagina",
+        "printHeader": "Stampa Intestazione",
+        "footerPosition": "Posizione piè  di pagina",
+        "headerPosition": "Posizione Intestazione",
+        "variables": "Segnaposto disponibili",
+        "pageOrientation": "Orientamento pagina",
+        "pageFormat": "Formato carta",
+        "pageWidth": "Larghezza pagina",
+        "pageHeight": "Altezza della pagina",
+        "title": "Titolo",
+        "style": "Stile",
+        "status": "Stato",
+        "filename": "Nome file"
     },
-    "placeholders": {
-      "today": "Oggi (Data)",
-      "now": "Ora (data-ora)",
-      "pagebreak": "Interruzione pagina"
+    "labels": {
+        "Create Template": "Crea Modello"
     },
-    "pageFormat": {
-      "Custom": "Personalizzato"
+    "options": {
+        "status": {
+            "Active": "Attivo",
+            "Inactive": "Inattivo"
+        },
+        "pageOrientation": {
+            "Portrait": "Ritratto",
+            "Landscape": "Paesaggio"
+        },
+        "pageFormat": {
+            "Custom": "Personalizzato"
+        },
+        "placeholders": {
+            "pagebreak": "Interruzione pagina",
+            "today": "Oggi (Data)",
+            "now": "Ora (data-ora)"
+        }
     },
-    "status": {
-      "Active": "Attivo",
-      "Inactive": "Inattivo"
+    "tooltips": {
+        "filename": "Un nome file opzionale. Gli attributi dell'entità possono essere utilizzati come segnaposto.\n\nSegnaposto aggiuntivo:\n- `{{today}}`\n\nEsempio:\n`Documento_{{today}}_{{name}}`",
+        "footer": "Utilizzare {pageNumber} per stampare il numero di pagina.",
+        "variables": "Copia e incolla il placeholder necessario in Intestazione, Corpo o Piè di pagina."
     }
-  }
 }

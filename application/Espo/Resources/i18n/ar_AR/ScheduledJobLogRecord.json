@@ -1,7 +1,7 @@
 {
-  "fields": {
-    "status": "الحالة",
-    "executionTime": "زمن التنفيذ",
-    "target": "الهدف"
-  }
+    "fields": {
+        "status": "الحالة",
+        "executionTime": "زمن التنفيذ",
+        "target": "الهدف"
+    }
 }

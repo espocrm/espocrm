@@ -1,7 +1,7 @@
 {
-  "fields": {
-    "fieldList": "Zoznam polí",
-    "exportAllFields": "Exportovať všetky polia",
-    "format": "Formát"
-  }
+    "fields": {
+        "exportAllFields": "Exportovať všetky polia",
+        "fieldList": "Zoznam polí",
+        "format": "Formát"
+    }
 }

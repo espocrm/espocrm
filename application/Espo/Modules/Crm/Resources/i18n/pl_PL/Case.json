@@ -1,63 +1,63 @@
 {
-  "fields": {
-    "name": "Nazwa",
-    "number": "Numer",
-    "status": "Status",
-    "account": "Klient",
-    "contact": "Kontakty",
-    "contacts": "Kontakty",
-    "priority": "Priorytet",
-    "type": "Rodzaj",
-    "description": "Opis",
-    "lead": "Potencjalny kontakt",
-    "attachments": "Załączniki",
-    "inboundEmail": "Grupowe Konto Email",
-    "originalEmail": "Oryginalny e-mail",
-    "isInternal": "Ukryta w portalu"
-  },
-  "links": {
-    "account": "Klient",
-    "contact": "Kontakt (główny)",
-    "Contacts": "Kontakty",
-    "meetings": "Spotkania",
-    "calls": "Rozmowy",
-    "tasks": "Zadania",
-    "emails": "Wiadomości",
-    "articles": "Artykuły bazy wiedzy",
-    "lead": "Potencjalny kontakt",
-    "attachments": "Załączniki",
-    "inboundEmail": "Grupowe Konto Email"
-  },
-  "options": {
-    "status": {
-      "New": "Nowy",
-      "Assigned": "Przypisany",
-      "Pending": "Oczekiwanie",
-      "Closed": "Zamknięty",
-      "Rejected": "Odrzucony",
-      "Duplicate": "Powielony"
+    "fields": {
+        "name": "Nazwa",
+        "number": "Numer",
+        "status": "Status",
+        "account": "Klient",
+        "contact": "Kontakty",
+        "contacts": "Kontakty",
+        "priority": "Priorytet",
+        "type": "Rodzaj",
+        "description": "Opis",
+        "inboundEmail": "Grupowe Konto Email",
+        "lead": "Potencjalny kontakt",
+        "attachments": "Załączniki",
+        "originalEmail": "Oryginalny e-mail",
+        "isInternal": "Ukryta w portalu"
     },
-    "priority": {
-      "Low": "Niski",
-      "Normal": "Normalny",
-      "High": "Wysoki",
-      "Urgent": "Pilne"
+    "links": {
+        "inboundEmail": "Grupowe Konto Email",
+        "account": "Klient",
+        "contact": "Kontakt (główny)",
+        "Contacts": "Kontakty",
+        "meetings": "Spotkania",
+        "calls": "Rozmowy",
+        "tasks": "Zadania",
+        "emails": "Wiadomości",
+        "articles": "Artykuły bazy wiedzy",
+        "lead": "Potencjalny kontakt",
+        "attachments": "Załączniki"
     },
-    "type": {
-      "Question": "Pytanie",
-      "Incident": "Zdarzenie",
-      "Problem": "Problem"
+    "options": {
+        "status": {
+            "New": "Nowy",
+            "Assigned": "Przypisany",
+            "Pending": "Oczekiwanie",
+            "Closed": "Zamknięty",
+            "Rejected": "Odrzucony",
+            "Duplicate": "Powielony"
+        },
+        "priority": {
+            "Low": "Niski",
+            "Normal": "Normalny",
+            "High": "Wysoki",
+            "Urgent": "Pilne"
+        },
+        "type": {
+            "Question": "Pytanie",
+            "Incident": "Zdarzenie",
+            "Problem": "Problem"
+        }
+    },
+    "labels": {
+        "Create Case": "Utwórz sprawę",
+        "Close": "Zamknij",
+        "Reject": "Odrzuć",
+        "Closed": "Zamknięty",
+        "Rejected": "Odrzucony"
+    },
+    "presetFilters": {
+        "open": "Otwarte",
+        "closed": "Zamknięty"
     }
-  },
-  "labels": {
-    "Create Case": "Utwórz sprawę",
-    "Close": "Zamknij",
-    "Reject": "Odrzuć",
-    "Closed": "Zamknięty",
-    "Rejected": "Odrzucony"
-  },
-  "presetFilters": {
-    "open": "Otwarte",
-    "closed": "Zamknięty"
-  }
 }

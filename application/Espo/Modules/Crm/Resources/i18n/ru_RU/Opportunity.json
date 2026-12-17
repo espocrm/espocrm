@@ -1,53 +1,53 @@
 {
-  "fields": {
-    "name": "Название",
-    "account": "Контрагент",
-    "stage": "Стадия",
-    "amount": "Сумма",
-    "probability": "Вероятность успеха, %",
-    "leadSource": "Источник кандидата",
-    "doNotCall": "Не звонить",
-    "closeDate": "Дата закрытия",
-    "contacts": "Контакты",
-    "description": "Описание",
-    "amountConverted": "Сумма (сконвертированная)",
-    "amountWeightedConverted": "Сумма (средневзвешенная)",
-    "campaign": "Кампания",
-    "originalLead": "Оригинальный лид",
-    "amountCurrency": "Валюта суммы",
-    "contactRole": "Роль контактов",
-    "lastStage": "Последняя стадия",
-    "contact": "Контакт (основной)"
-  },
-  "links": {
-    "contacts": "Контакты",
-    "documents": "Документы",
-    "campaign": "Кампания",
-    "originalLead": "Оригинальный лид",
-    "contact": "Контакт (основной)"
-  },
-  "options": {
-    "stage": {
-      "Prospecting": "Привлечение клиента",
-      "Qualification": "Оценка возможности",
-      "Needs Analysis": "Требует анализа",
-      "Value Proposition": "Выбор предложения/оферты",
-      "Id. Decision Makers": "Определение ответственного лица",
-      "Perception Analysis": "Проведение анализа",
-      "Proposal/Price Quote": "Отправлено предложение/оферта",
-      "Negotiation/Review": "Согласование/рассмотрение",
-      "Closed Won": "Закрыто - Успех",
-      "Closed Lost": "Закрыто - Провал",
-      "Proposal": "Предложение",
-      "Negotiation": "Согласование"
+    "fields": {
+        "name": "Название",
+        "account": "Контрагент",
+        "stage": "Стадия",
+        "amount": "Сумма",
+        "probability": "Вероятность успеха, %",
+        "leadSource": "Источник кандидата",
+        "doNotCall": "Не звонить",
+        "closeDate": "Дата закрытия",
+        "contacts": "Контакты",
+        "contact": "Контакт (основной)",
+        "description": "Описание",
+        "amountConverted": "Сумма (сконвертированная)",
+        "amountWeightedConverted": "Сумма (средневзвешенная)",
+        "campaign": "Кампания",
+        "originalLead": "Оригинальный лид",
+        "amountCurrency": "Валюта суммы",
+        "contactRole": "Роль контактов",
+        "lastStage": "Последняя стадия"
+    },
+    "links": {
+        "contacts": "Контакты",
+        "contact": "Контакт (основной)",
+        "documents": "Документы",
+        "campaign": "Кампания",
+        "originalLead": "Оригинальный лид"
+    },
+    "options": {
+        "stage": {
+            "Prospecting": "Привлечение клиента",
+            "Qualification": "Оценка возможности",
+            "Proposal": "Предложение",
+            "Negotiation": "Согласование",
+            "Needs Analysis": "Требует анализа",
+            "Value Proposition": "Выбор предложения/оферты",
+            "Id. Decision Makers": "Определение ответственного лица",
+            "Perception Analysis": "Проведение анализа",
+            "Proposal/Price Quote": "Отправлено предложение/оферта",
+            "Negotiation/Review": "Согласование/рассмотрение",
+            "Closed Won": "Закрыто - Успех",
+            "Closed Lost": "Закрыто - Провал"
+        }
+    },
+    "labels": {
+        "Create Opportunity": "Создать сделку"
+    },
+    "presetFilters": {
+        "open": "Открыть",
+        "won": "Успешные",
+        "lost": "Провальные"
     }
-  },
-  "labels": {
-    "Create Opportunity": "Создать сделку"
-  },
-  "presetFilters": {
-    "open": "Открыть",
-    "won": "Успешные",
-    "lost": "Провальные"
-  }
 }

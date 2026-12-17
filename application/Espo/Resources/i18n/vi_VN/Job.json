@@ -1,20 +1,18 @@
 {
-  "fields": {
-    "status": "Tình trạng",
-    "executeTime": "Thực thi lúc",
-    "serviceName": "Dịch vụ",
-    "methodName": "Phương thức",
-    "scheduledJob": "Bộ định thời công việc",
-    "data": "Dữ liệu",
-    "startedAt": "Bắt đầu lúc",
-    "number": "Số"
-  },
-  "options": {
-    "status": {
-      "Pending": "Đang chờ",
-      "Success": "Thành công",
-      "Running": "Đang chạy",
-      "Failed": "Lỗi"
+    "fields": {
+        "status": "Tình trạng",
+        "executeTime": "Thực thi lúc",
+        "startedAt": "Bắt đầu lúc",
+        "scheduledJob": "Bộ định thời công việc",
+        "data": "Dữ liệu",
+        "number": "Số"
+    },
+    "options": {
+        "status": {
+            "Pending": "Đang chờ",
+            "Success": "Thành công",
+            "Running": "Đang chạy",
+            "Failed": "Lỗi"
+        }
     }
-  }
 }

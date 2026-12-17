@@ -1,15 +1,15 @@
 {
-  "fields": {
-    "dateStart": "Date de début",
-    "dateEnd": "Date de fin",
-    "reminders": "Rappels",
-    "dateStartDate": "Date de début (toute la journée)",
-    "dateEndDate": "Date de fin (toute la journée)",
-    "isAllDay": "Est toute la journée"
-  },
-  "labels": {
-    "Create {entityType}": "Créer un {entityTypeTranslated}",
-    "Schedule {entityType}": "Programmer un {entityTypeTranslated}",
-    "Log {entityType}": "Log de {entityTypeTranslated}"
-  }
+    "fields": {
+        "dateStart": "Date de début",
+        "dateEnd": "Date de fin",
+        "reminders": "Rappels",
+        "dateStartDate": "Date de début (toute la journée)",
+        "dateEndDate": "Date de fin (toute la journée)",
+        "isAllDay": "Est toute la journée"
+    },
+    "labels": {
+        "Create {entityType}": "Créer un {entityTypeTranslated}",
+        "Schedule {entityType}": "Programmer un {entityTypeTranslated}",
+        "Log {entityType}": "Log de {entityTypeTranslated}"
+    }
 }

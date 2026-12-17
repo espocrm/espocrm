@@ -1,57 +1,57 @@
 {
-  "fields": {
-    "name": "Имя",
-    "emailAddress": "Адрес эл. почты",
-    "accountRole": "Должность",
-    "account": "Контрагент",
-    "accounts": "Контрагенты",
-    "phoneNumber": "Телефон",
-    "accountType": "Тип контрагента",
-    "doNotCall": "Не звонить",
-    "address": "Адрес",
-    "opportunityRole": "Роль в сделке",
-    "description": "Описание",
-    "campaign": "Кампания",
-    "targetLists": "Списки целей",
-    "targetList": "Список целей",
-    "portalUser": "Пользователь портала",
-    "originalLead": "Изначальный кандидат",
-    "acceptanceStatus": "Статус принятия",
-    "accountIsInactive": "Неактивный контрагент",
-    "acceptanceStatusMeetings": "Статус принятия (Встречи)",
-    "acceptanceStatusCalls": "Статус принятия (Звонки)",
-    "title": "Название счета",
-    "hasPortalUser": "Есть пользователь портала",
-    "originalEmail": "Оригинальное электронное письмо"
-  },
-  "links": {
-    "opportunities": "Сделки",
-    "cases": "Обращения",
-    "targetLists": "Списки целей",
-    "campaignLogRecords": "Журнал кампании",
-    "campaign": "Кампания",
-    "account": "Контрагент (основной)",
-    "accounts": "Контрагенты",
-    "casesPrimary": "Обращения (основной)",
-    "portalUser": "Пользователь портала",
-    "originalLead": "Изначальный кандидат",
-    "documents": "Документы",
-    "tasksPrimary": "Задачи (развернуто)",
-    "opportunitiesPrimary": "Сделки (основные)"
-  },
-  "labels": {
-    "Create Contact": "Создать контакт"
-  },
-  "options": {
-    "opportunityRole": {
-      "Decision Maker": "Принимающий решение",
-      "Evaluator": "Оценщик",
-      "Influencer": "Консультант"
+    "fields": {
+        "name": "Имя",
+        "emailAddress": "Адрес эл. почты",
+        "title": "Название счета",
+        "account": "Контрагент",
+        "accounts": "Контрагенты",
+        "phoneNumber": "Телефон",
+        "accountType": "Тип контрагента",
+        "doNotCall": "Не звонить",
+        "address": "Адрес",
+        "opportunityRole": "Роль в сделке",
+        "accountRole": "Должность",
+        "description": "Описание",
+        "campaign": "Кампания",
+        "targetLists": "Списки целей",
+        "targetList": "Список целей",
+        "portalUser": "Пользователь портала",
+        "hasPortalUser": "Есть пользователь портала",
+        "originalLead": "Изначальный кандидат",
+        "acceptanceStatus": "Статус принятия",
+        "accountIsInactive": "Неактивный контрагент",
+        "acceptanceStatusMeetings": "Статус принятия (Встречи)",
+        "acceptanceStatusCalls": "Статус принятия (Звонки)",
+        "originalEmail": "Оригинальное электронное письмо"
+    },
+    "links": {
+        "opportunities": "Сделки",
+        "cases": "Обращения",
+        "targetLists": "Списки целей",
+        "campaignLogRecords": "Журнал кампании",
+        "campaign": "Кампания",
+        "account": "Контрагент (основной)",
+        "accounts": "Контрагенты",
+        "casesPrimary": "Обращения (основной)",
+        "tasksPrimary": "Задачи (развернуто)",
+        "opportunitiesPrimary": "Сделки (основные)",
+        "portalUser": "Пользователь портала",
+        "originalLead": "Изначальный кандидат",
+        "documents": "Документы"
+    },
+    "labels": {
+        "Create Contact": "Создать контакт"
+    },
+    "options": {
+        "opportunityRole": {
+            "Decision Maker": "Принимающий решение",
+            "Evaluator": "Оценщик",
+            "Influencer": "Консультант"
+        }
+    },
+    "presetFilters": {
+        "portalUsers": "Пользователи порталов",
+        "notPortalUsers": "Не пользователи порталов",
+        "accountActive": "Активные отношения"
     }
-  },
-  "presetFilters": {
-    "portalUsers": "Пользователи порталов",
-    "notPortalUsers": "Не пользователи порталов",
-    "accountActive": "Активные отношения"
-  }
 }

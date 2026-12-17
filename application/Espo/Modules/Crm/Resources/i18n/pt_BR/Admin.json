@@ -1,12 +1,12 @@
 {
-  "layouts": {
-    "detailConvert": "Converter Lead",
-    "listForAccount": "Lista (para Contas)",
-    "listForContact": "Lista (para Contato)"
-  },
-  "templates": {
-    "invitation": "Convite",
-    "reminder": "Lembrete",
-    "cancellation": "Cancelamento"
-  }
+    "layouts": {
+        "detailConvert": "Converter Lead",
+        "listForAccount": "Lista (para Contas)",
+        "listForContact": "Lista (para Contato)"
+    },
+    "templates": {
+        "invitation": "Convite",
+        "cancellation": "Cancelamento",
+        "reminder": "Lembrete"
+    }
 }

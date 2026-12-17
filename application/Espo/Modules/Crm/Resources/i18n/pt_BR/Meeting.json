@@ -1,57 +1,57 @@
 {
-  "fields": {
-    "name": "Nome",
-    "parent": "Relação",
-    "dateStart": "Data de Início",
-    "dateEnd": "Data Final",
-    "duration": "Duração",
-    "description": "Descrição",
-    "users": "Usuários",
-    "contacts": "Contatos",
-    "reminders": "Lembretes",
-    "account": "Conta",
-    "acceptanceStatus": "Status de Aceitação",
-    "dateStartDate": "Data de Início (dia todo)",
-    "dateEndDate": "Data Final (dia todo)",
-    "isAllDay": "É o Dia Todo",
-    "sourceEmail": "E-mail de origem"
-  },
-  "options": {
-    "status": {
-      "Planned": "Planejada",
-      "Held": "Realizada",
-      "Not Held": "Não Realizada"
+    "fields": {
+        "name": "Nome",
+        "parent": "Relação",
+        "dateStart": "Data de Início",
+        "dateEnd": "Data Final",
+        "duration": "Duração",
+        "description": "Descrição",
+        "users": "Usuários",
+        "contacts": "Contatos",
+        "reminders": "Lembretes",
+        "account": "Conta",
+        "acceptanceStatus": "Status de Aceitação",
+        "dateStartDate": "Data de Início (dia todo)",
+        "dateEndDate": "Data Final (dia todo)",
+        "isAllDay": "É o Dia Todo",
+        "sourceEmail": "E-mail de origem"
     },
-    "acceptanceStatus": {
-      "None": "Nenhum",
-      "Accepted": "Aceita",
-      "Declined": "Rejeitada",
-      "Tentative": "Tentativa"
+    "options": {
+        "status": {
+            "Planned": "Planejada",
+            "Held": "Realizada",
+            "Not Held": "Não Realizada"
+        },
+        "acceptanceStatus": {
+            "None": "Nenhum",
+            "Accepted": "Aceita",
+            "Declined": "Rejeitada",
+            "Tentative": "Tentativa"
+        }
+    },
+    "massActions": {
+        "setHeld": "Marcar Realizada",
+        "setNotHeld": "Marcar Não Realizada"
+    },
+    "labels": {
+        "Create Meeting": "Criar Reunião",
+        "Set Held": "Marcar como Realizada",
+        "Set Not Held": "Marcar como não realizada",
+        "Send Invitations": "Enviar convites",
+        "Send Cancellation": "Enviar Cancelamento",
+        "on time": "na hora",
+        "before": "antes",
+        "All-Day": "Dia Todo"
+    },
+    "presetFilters": {
+        "planned": "Planejada",
+        "held": "Realizada",
+        "todays": "Hoje"
+    },
+    "messages": {
+        "sendInvitationsToSelectedAttendees": "E-mails de convite serão enviados aos participantes selecionados.",
+        "sendCancellationsToSelectedAttendees": "E-mails de cancelamento serão enviados aos participantes selecionados.",
+        "selectAcceptanceStatus": "Defina seu status de aceitação.",
+        "nothingHasBeenSent": "Nada foi enviado"
     }
-  },
-  "massActions": {
-    "setHeld": "Marcar Realizada",
-    "setNotHeld": "Marcar Não Realizada"
-  },
-  "labels": {
-    "Create Meeting": "Criar Reunião",
-    "Set Held": "Marcar como Realizada",
-    "Set Not Held": "Marcar como não realizada",
-    "Send Invitations": "Enviar convites",
-    "on time": "na hora",
-    "before": "antes",
-    "All-Day": "Dia Todo",
-    "Send Cancellation": "Enviar Cancelamento"
-  },
-  "presetFilters": {
-    "planned": "Planejada",
-    "held": "Realizada",
-    "todays": "Hoje"
-  },
-  "messages": {
-    "nothingHasBeenSent": "Nada foi enviado",
-    "selectAcceptanceStatus": "Defina seu status de aceitação.",
-    "sendInvitationsToSelectedAttendees": "E-mails de convite serão enviados aos participantes selecionados.",
-    "sendCancellationsToSelectedAttendees": "E-mails de cancelamento serão enviados aos participantes selecionados."
-  }
 }

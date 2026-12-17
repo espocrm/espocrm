@@ -1,106 +1,106 @@
 {
-  "fields": {
-    "name": "Naam",
-    "emailAddress": "E-mailadres",
-    "status": "Status",
-    "assignToUser": "Toewijzen aan gebruiker",
-    "host": "Host",
-    "username": "Gebruikersnaam",
-    "password": "Wachtwoord",
-    "port": "Poort",
-    "monitoredFolders": "Gecontroleerde mappen",
-    "trashFolder": "Prullenbak map",
-    "createCase": "Creëer Ticket",
-    "reply": "Automatisch beantwoorden",
-    "caseDistribution": "Ticket verdeling",
-    "replyEmailTemplate": "Antwoord e-mail sjabloon",
-    "replyFromAddress": "Antwoord Van adres",
-    "replyToAddress": "Antwoord Aan adres",
-    "replyFromName": "Antwoord Van naam",
-    "targetUserPosition": "Functie van gebruiker",
-    "fetchSince": "Opgehaald sinds",
-    "addAllTeamUsers": "Voor alle groep gebruikers",
-    "team": "Doelgroep",
-    "teams": "Groepen",
-    "sentFolder": "Verzonden map",
-    "storeSentEmails": "Verzonden e-mails opslaan",
-    "useSmtp": "Gebruik SMTP",
-    "smtpHost": "SMTP-host",
-    "smtpPort": "SMTP-poort",
-    "smtpAuth": "SMTP Auth",
-    "smtpSecurity": "SMTP-beveiliging",
-    "smtpUsername": "SMTP-gebruikersnaam",
-    "smtpPassword": "SMTP-wachtwoord",
-    "fromName": "Van naam",
-    "smtpIsShared": "SMTP is gedeeld",
-    "smtpIsForMassEmail": "SMTP voor verzamel e-mail",
-    "useImap": "Ophalen van e-mails",
-    "keepFetchedEmailsUnread": "Laat opgehaalde E-mails als ongelezen staan",
-    "smtpAuthMechanism": "SMTP Auth Mechanisme",
-    "security": "Beveiliging",
-    "groupEmailFolder": "Groep e-mail map",
-    "connectedAt": "Verbonden op",
-    "excludeFromReply": "Uitsluiten van beantwoorden",
-    "isSystem": "Is Systeem"
-  },
-  "tooltips": {
-    "reply": "E-mail afzenders melden dat hun e-mails zijn ontvangen.\n\nEr wordt gedurende een bepaalde periode slechts één e-mail naar een bepaalde ontvanger gestuurd om looping te voorkomen.",
-    "caseDistribution": "Hoe tickets zullen worden toegewezen. Direct toegewezen aan de gebruiker of in de groep.",
-    "assignToUser": "Gebruikers e-mails/tickets zullen worden toegewezen aan.",
-    "team": "Groep e-mails/tickets zullen worden gerelateerd aan.",
-    "teams": "E-mails van groepen worden toegewezen aan.",
-    "addAllTeamUsers": "E-mails worden weergegeven in de Inbox van alle gebruikers van opgegeven groepen.",
-    "targetUserPosition": "Definieer de positie van de gebruikers waarover de tickets zullen worden verdeeld.",
-    "monitoredFolders": "Meerdere mappen moeten gescheiden worden door een komma.",
-    "storeSentEmails": "Verzonden e-mails worden opgeslagen op de IMAP-server.",
-    "useSmtp": "De mogelijkheid om e-mails te verzenden.",
-    "groupEmailFolder": "Zet inkomende e-mails in een groepsmap.",
-    "excludeFromReply": "Bij het beantwoorden van e-mails die naar het e-mailadres van dit account zijn verzonden, wordt het e-mailadres niet toegevoegd aan CC.\n\nMerk op dat door deze parameter in te schakelen, het e-mailadres van deze account zichtbaar wordt voor gebruikers die toegang hebben tot het verzenden van e-mails.",
-    "isSystem": "Is het e-mailaccount van systeem.",
-    "createCase": "Maak automatisch een ticket van inkomende e-mails aan.",
-    "replyToAddress": "Geef het e-mailadres van deze mailbox op om reacties hierheen te laten komen.",
-    "smtpIsShared": "Indien ingeschakeld, kunnen gebruikers E-mails verzenden met behulp van deze SMTP. De beschikbaarheid wordt bepaald door functies via de toestemming van de groep e-mailaccounts.",
-    "smtpIsForMassEmail": "Indien ingeschakeld, is SMTP beschikbaar voor verzamel e-mail."
-  },
-  "links": {
-    "filters": "Filters",
-    "emails": "E-mails",
-    "assignToUser": "Toewijzen aan gebruiker",
-    "groupEmailFolder": "Groep e-mail map"
-  },
-  "options": {
-    "status": {
-      "Active": "Actief",
-      "Inactive": "Inactief"
+    "fields": {
+        "name": "Naam",
+        "emailAddress": "E-mailadres",
+        "team": "Doelgroep",
+        "status": "Status",
+        "assignToUser": "Toewijzen aan gebruiker",
+        "host": "Host",
+        "username": "Gebruikersnaam",
+        "password": "Wachtwoord",
+        "port": "Poort",
+        "monitoredFolders": "Gecontroleerde mappen",
+        "trashFolder": "Prullenbak map",
+        "security": "Beveiliging",
+        "createCase": "Creëer Ticket",
+        "reply": "Automatisch beantwoorden",
+        "caseDistribution": "Ticket verdeling",
+        "replyEmailTemplate": "Antwoord e-mail sjabloon",
+        "replyFromAddress": "Antwoord Van adres",
+        "replyToAddress": "Antwoord Aan adres",
+        "replyFromName": "Antwoord Van naam",
+        "targetUserPosition": "Functie van gebruiker",
+        "fetchSince": "Opgehaald sinds",
+        "addAllTeamUsers": "Voor alle groep gebruikers",
+        "teams": "Groepen",
+        "sentFolder": "Verzonden map",
+        "storeSentEmails": "Verzonden e-mails opslaan",
+        "keepFetchedEmailsUnread": "Laat opgehaalde E-mails als ongelezen staan",
+        "connectedAt": "Verbonden op",
+        "excludeFromReply": "Uitsluiten van beantwoorden",
+        "useImap": "Ophalen van e-mails",
+        "useSmtp": "Gebruik SMTP",
+        "smtpHost": "SMTP-host",
+        "smtpPort": "SMTP-poort",
+        "smtpAuth": "SMTP Auth",
+        "smtpSecurity": "SMTP-beveiliging",
+        "smtpAuthMechanism": "SMTP Auth Mechanisme",
+        "smtpUsername": "SMTP-gebruikersnaam",
+        "smtpPassword": "SMTP-wachtwoord",
+        "fromName": "Van naam",
+        "smtpIsShared": "SMTP is gedeeld",
+        "smtpIsForMassEmail": "SMTP voor verzamel e-mail",
+        "groupEmailFolder": "Groep e-mail map",
+        "isSystem": "Is Systeem"
     },
-    "caseDistribution": {
-      "": "Geen",
-      "Direct-Assignment": "Direct toewijzen",
-      "Round-Robin": "Willekeurig",
-      "Least-Busy": "Minst bezet"
+    "tooltips": {
+        "isSystem": "Is het e-mailaccount van systeem.",
+        "useSmtp": "De mogelijkheid om e-mails te verzenden.",
+        "reply": "E-mail afzenders melden dat hun e-mails zijn ontvangen.\n\nEr wordt gedurende een bepaalde periode slechts één e-mail naar een bepaalde ontvanger gestuurd om looping te voorkomen.",
+        "createCase": "Maak automatisch een ticket van inkomende e-mails aan.",
+        "replyToAddress": "Geef het e-mailadres van deze mailbox op om reacties hierheen te laten komen.",
+        "caseDistribution": "Hoe tickets zullen worden toegewezen. Direct toegewezen aan de gebruiker of in de groep.",
+        "assignToUser": "Gebruikers e-mails/tickets zullen worden toegewezen aan.",
+        "team": "Groep e-mails/tickets zullen worden gerelateerd aan.",
+        "teams": "E-mails van groepen worden toegewezen aan.",
+        "targetUserPosition": "Definieer de positie van de gebruikers waarover de tickets zullen worden verdeeld.",
+        "addAllTeamUsers": "E-mails worden weergegeven in de Inbox van alle gebruikers van opgegeven groepen.",
+        "monitoredFolders": "Meerdere mappen moeten gescheiden worden door een komma.",
+        "smtpIsShared": "Indien ingeschakeld, kunnen gebruikers E-mails verzenden met behulp van deze SMTP. De beschikbaarheid wordt bepaald door functies via de toestemming van de groep e-mailaccounts.",
+        "smtpIsForMassEmail": "Indien ingeschakeld, is SMTP beschikbaar voor verzamel e-mail.",
+        "storeSentEmails": "Verzonden e-mails worden opgeslagen op de IMAP-server.",
+        "groupEmailFolder": "Zet inkomende e-mails in een groepsmap.",
+        "excludeFromReply": "Bij het beantwoorden van e-mails die naar het e-mailadres van dit account zijn verzonden, wordt het e-mailadres niet toegevoegd aan CC.\n\nMerk op dat door deze parameter in te schakelen, het e-mailadres van deze account zichtbaar wordt voor gebruikers die toegang hebben tot het verzenden van e-mails."
     },
-    "smtpAuthMechanism": {
-      "plain": "Plat",
-      "login": "Login",
-      "crammd5": "CRAM-MD5"
+    "links": {
+        "filters": "Filters",
+        "emails": "E-mails",
+        "assignToUser": "Toewijzen aan gebruiker",
+        "groupEmailFolder": "Groep e-mail map"
     },
-    "smtpSecurity": {
-      "SSL": "SSL/TLS",
-      "TLS": "STARTTLS"
+    "options": {
+        "status": {
+            "Active": "Actief",
+            "Inactive": "Inactief"
+        },
+        "caseDistribution": {
+            "": "Geen",
+            "Direct-Assignment": "Direct toewijzen",
+            "Round-Robin": "Willekeurig",
+            "Least-Busy": "Minst bezet"
+        },
+        "smtpAuthMechanism": {
+            "plain": "Plat",
+            "login": "Login",
+            "crammd5": "CRAM-MD5"
+        },
+        "smtpSecurity": {
+            "SSL": "SSL/TLS",
+            "TLS": "STARTTLS"
+        },
+        "security": {
+            "SSL": "SSL/TLS",
+            "TLS": "STARTTLS"
+        }
     },
-    "security": {
-      "SSL": "SSL/TLS",
-      "TLS": "STARTTLS"
+    "labels": {
+        "Create InboundEmail": "Creëer E-mail Account",
+        "IMAP": "IMAP",
+        "Actions": "Acties",
+        "Main": "Hoofd"
+    },
+    "messages": {
+        "couldNotConnectToImap": "Kan geen verbinding maken met IMAP server",
+        "imapNotConnected": "Kan geen verbinding maken met groeps [IMAP-account](#InboundEmail/view/{id})."
     }
-  },
-  "labels": {
-    "Create InboundEmail": "Creëer E-mail Account",
-    "IMAP": "IMAP",
-    "Actions": "Acties",
-    "Main": "Hoofd"
-  },
-  "messages": {
-    "couldNotConnectToImap": "Kan geen verbinding maken met IMAP server",
-    "imapNotConnected": "Kan geen verbinding maken met groeps [IMAP-account](#InboundEmail/view/{id})."
-  }
 }

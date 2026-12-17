@@ -1,90 +1,90 @@
 {
-  "fields": {
-    "name": "Nazwa",
-    "description": "Opis",
-    "status": "Status",
-    "type": "Typ",
-    "startDate": "Data rozpoczęcia",
-    "endDate": "Data zakończenia",
-    "targetLists": "Listy docelowe",
-    "excludingTargetLists": "Wykluczone listy docelowe",
-    "sentCount": "Wysłano",
-    "openedCount": "Otwarty",
-    "clickedCount": "Kliknięte",
-    "optedOutCount": "Wypisany",
-    "bouncedCount": "Odrzucone",
-    "hardBouncedCount": "Twarde odrzucenie",
-    "softBouncedCount": "Miękkie odrzucenie",
-    "leadCreatedCount": "Utworzone potencjalne kontakty",
-    "revenue": "Zwrot",
-    "revenueConverted": "Zwrot (skonwertowany)",
-    "budget": "Budżet",
-    "budgetConverted": "Budżet (skonwertowany)",
-    "contactsTemplate": "Szablon kontaktów",
-    "leadsTemplate": "Szablon leadów",
-    "accountsTemplate": "Szablon klientów",
-    "usersTemplate": "Szablon użytkowników",
-    "mailMergeOnlyWithAddress": "Pomiń rekordy bez uzupełnionego adresu",
-    "optedInCount": "Włączono",
-    "budgetCurrency": "Waluta budżetu"
-  },
-  "links": {
-    "targetLists": "Listy docelowe",
-    "excludingTargetLists": "Wykluczone listy docelowe",
-    "accounts": "Klienci",
-    "contacts": "Kontakty",
-    "leads": "Potencjalne kontakty",
-    "opportunities": "Szanse sprzedaży",
-    "campaignLogRecords": "Dziennik",
-    "massEmails": "Poczta masowa",
-    "trackingUrls": "Adresy śledzenia",
-    "contactsTemplate": "Szablon kontaktów",
-    "leadsTemplate": "Szablon leadów",
-    "accountsTemplate": "Szablon klientów",
-    "usersTemplate": "Szablon użytkowników"
-  },
-  "options": {
-    "type": {
-      "Email": "E-mail",
-      "Web": "Strona internetowa",
-      "Television": "Telewizja",
-      "Radio": "Radio",
-      "Newsletter": "Newsletter",
-      "Mail": "Wiadomość",
-      "Informational Email": "E-mail informacyjny"
+    "fields": {
+        "name": "Nazwa",
+        "description": "Opis",
+        "status": "Status",
+        "type": "Typ",
+        "startDate": "Data rozpoczęcia",
+        "endDate": "Data zakończenia",
+        "targetLists": "Listy docelowe",
+        "excludingTargetLists": "Wykluczone listy docelowe",
+        "sentCount": "Wysłano",
+        "openedCount": "Otwarty",
+        "clickedCount": "Kliknięte",
+        "optedOutCount": "Wypisany",
+        "bouncedCount": "Odrzucone",
+        "optedInCount": "Włączono",
+        "hardBouncedCount": "Twarde odrzucenie",
+        "softBouncedCount": "Miękkie odrzucenie",
+        "leadCreatedCount": "Utworzone potencjalne kontakty",
+        "revenue": "Zwrot",
+        "revenueConverted": "Zwrot (skonwertowany)",
+        "budget": "Budżet",
+        "budgetConverted": "Budżet (skonwertowany)",
+        "budgetCurrency": "Waluta budżetu",
+        "contactsTemplate": "Szablon kontaktów",
+        "leadsTemplate": "Szablon leadów",
+        "accountsTemplate": "Szablon klientów",
+        "usersTemplate": "Szablon użytkowników",
+        "mailMergeOnlyWithAddress": "Pomiń rekordy bez uzupełnionego adresu"
     },
-    "status": {
-      "Planning": "Planowanie",
-      "Active": "Aktywny",
-      "Inactive": "Nieaktywny",
-      "Complete": "Gotowe"
+    "links": {
+        "targetLists": "Listy docelowe",
+        "excludingTargetLists": "Wykluczone listy docelowe",
+        "accounts": "Klienci",
+        "contacts": "Kontakty",
+        "leads": "Potencjalne kontakty",
+        "opportunities": "Szanse sprzedaży",
+        "campaignLogRecords": "Dziennik",
+        "massEmails": "Poczta masowa",
+        "trackingUrls": "Adresy śledzenia",
+        "contactsTemplate": "Szablon kontaktów",
+        "leadsTemplate": "Szablon leadów",
+        "accountsTemplate": "Szablon klientów",
+        "usersTemplate": "Szablon użytkowników"
+    },
+    "options": {
+        "type": {
+            "Email": "E-mail",
+            "Informational Email": "E-mail informacyjny",
+            "Web": "Strona internetowa",
+            "Television": "Telewizja",
+            "Radio": "Radio",
+            "Newsletter": "Newsletter",
+            "Mail": "Wiadomość"
+        },
+        "status": {
+            "Planning": "Planowanie",
+            "Active": "Aktywny",
+            "Inactive": "Nieaktywny",
+            "Complete": "Gotowe"
+        }
+    },
+    "labels": {
+        "Create Campaign": "Utwórz kampanię",
+        "Target Lists": "Listy docelowe",
+        "Statistics": "Statystyki",
+        "hard": "twardy",
+        "soft": "miękki",
+        "Unsubscribe": "Wypisz się",
+        "Mass Emails": "Poczta masowa",
+        "Email Templates": "Szablony wiadomości",
+        "Unsubscribe again": "Odsubskrybuj ponownie",
+        "Subscribe again": "Subskrybuj ponownie",
+        "Create Target List": "Utwórz Listę Docelową",
+        "Mail Merge": "Łączenie maili",
+        "Generate Mail Merge PDF": "Wygeneruj plik PDF korespondencji seryjnej"
+    },
+    "presetFilters": {
+        "active": "Aktywny"
+    },
+    "messages": {
+        "cannotChangeType": "Nie można zmienić typu.",
+        "unsubscribed": "Zostałeś wypisany z naszej listy mailingowej.",
+        "subscribedAgain": "Jesteś ponownie subskrybowany."
+    },
+    "tooltips": {
+        "targetLists": "Adresaci, którzy powinni otrzymać wiadomości.",
+        "excludingTargetLists": "Adresaci, którzy nie powinni otrzymać wiadomości."
     }
-  },
-  "labels": {
-    "Create Campaign": "Utwórz kampanię",
-    "Target Lists": "Listy docelowe",
-    "Statistics": "Statystyki",
-    "hard": "twardy",
-    "soft": "miękki",
-    "Unsubscribe": "Wypisz się",
-    "Mass Emails": "Poczta masowa",
-    "Email Templates": "Szablony wiadomości",
-    "Unsubscribe again": "Odsubskrybuj ponownie",
-    "Subscribe again": "Subskrybuj ponownie",
-    "Create Target List": "Utwórz Listę Docelową",
-    "Mail Merge": "Łączenie maili",
-    "Generate Mail Merge PDF": "Wygeneruj plik PDF korespondencji seryjnej"
-  },
-  "presetFilters": {
-    "active": "Aktywny"
-  },
-  "messages": {
-    "unsubscribed": "Zostałeś wypisany z naszej listy mailingowej.",
-    "subscribedAgain": "Jesteś ponownie subskrybowany.",
-    "cannotChangeType": "Nie można zmienić typu."
-  },
-  "tooltips": {
-    "targetLists": "Adresaci, którzy powinni otrzymać wiadomości.",
-    "excludingTargetLists": "Adresaci, którzy nie powinni otrzymać wiadomości."
-  }
 }
