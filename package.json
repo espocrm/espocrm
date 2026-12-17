@@ -12,7 +12,7 @@
     "build-dev": "grunt dev",
     "build-test": "grunt test",
     "build-frontend": "grunt internal",
-    "release": "release",
+    "release": "grunt release",
     "js-tests": "node --test \"js/test/**/*.test.js\"",
     "sa": "php vendor/bin/phpstan",
     "unit-tests": "php vendor/bin/phpunit ./tests/unit",
