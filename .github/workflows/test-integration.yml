@@ -55,7 +55,7 @@ jobs:
       run: mysql -h 127.0.0.1 --port 8888 -u root -ppassword -e 'CREATE DATABASE IF NOT EXISTS integration_test;'
 
     - name: NPM install
-      run: npm install
+      run: npm ci
 
     - name: Build
       run: grunt test

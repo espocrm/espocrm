@@ -55,7 +55,7 @@ jobs:
         ini-values: memory_limit=1024M
 
     - name: NPM install
-      run: npm install
+      run: npm ci
 
     - name: Build
       run: grunt test
