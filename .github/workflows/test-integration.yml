@@ -72,7 +72,7 @@ jobs:
       run: composer install
 
     - name: Build
-      run: npm run build-test
+      run: npm run build-offline-test
 
     - name: Integration testing
       run: vendor/bin/phpunit tests/integration
