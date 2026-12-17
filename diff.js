@@ -37,7 +37,11 @@
  * Parameters:
  * `--targetVersion` – overrides the target version.
  *
+ * `--closest` and `--all` also build packages from the closest pre-releases and from the whole current
+ * minor line (e.g. `10.1.x` to 10.1.8).
+ *
  * Data for upgrade packages is defined in `upgrades/{x.x|x.x.x-x.x.x}/data.json`.
+ * A package from the current minor line uses `upgrades/{x.x.x-x.x.x}`, e.g. `upgrades/10.1.x-10.1.8`.
  *
  * Data parameters:
  * - `mandatoryFiles` – {string[]} – mandatory files to include in upgrade
