@@ -1,0 +1,47 @@
+name: Build draft release
+on:
+  push:
+    tags: ['*.*.*']
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+          cache: 'npm'
+
+      - name: Get PHP version
+        id: php
+        run: echo "version=$(jq -r '.config.platform.php | split(".")[0:2] | join(".")' composer.json)" >> "$GITHUB_OUTPUT"
+
+      - name: Setup PHP with Composer
+        uses: shivammathur/setup-php@v2
+        with:
+          php-version: ${{ steps.php.outputs.version }}
+          tools: composer:v2
+
+      - name: NPM install
+        run: npm ci
+
+      - name: Build release
+        run: npm run release
+
+      - name: Create draft release with assets
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          shopt -s nullglob
+          gh release create "$GITHUB_REF_NAME" \
+            "build/EspoCRM-$GITHUB_REF_NAME.zip" build/upgrades/*.zip \
+            --draft --generate-notes --title "$GITHUB_REF_NAME" \
+            ${{ contains(github.ref_name, '-') && '--prerelease' || '' }}
