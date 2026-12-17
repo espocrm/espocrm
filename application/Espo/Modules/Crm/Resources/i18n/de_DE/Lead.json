@@ -1,73 +1,73 @@
 {
-  "labels": {
-    "Converted To": "Umgewandelt zu",
-    "Create Lead": "Interessent erstellen",
-    "Convert": "Umwandeln",
-    "convert": "umwandeln"
-  },
-  "fields": {
-    "name": "Name",
-    "emailAddress": "E-Mail",
-    "title": "Funktion",
-    "website": "Webseite",
-    "phoneNumber": "Telefon",
-    "accountName": "Firmenname",
-    "doNotCall": "Anrufe unerwünscht",
-    "address": "Adresse",
-    "status": "Status",
-    "source": "Quelle",
-    "opportunityAmount": "Verkaufschance Volumen",
-    "opportunityAmountConverted": "Verkaufschance Volumen (umgerechnet)",
-    "description": "Beschreibung",
-    "createdAccount": "Firma",
-    "createdContact": "Kontakt",
-    "createdOpportunity": "Verkaufschance",
-    "campaign": "Kampagne",
-    "targetLists": "Kontaktlisten",
-    "targetList": "Kontaktliste",
-    "industry": "Branche",
-    "acceptanceStatus": "Akzeptanzstatus",
-    "opportunityAmountCurrency": "Währungsbetrag der Verkaufschance",
-    "acceptanceStatusMeetings": "Akzeptanzstatus (Meetings)",
-    "acceptanceStatusCalls": "Akzeptanzstatus (Anrufe)",
-    "convertedAt": "Konvertiert am",
-    "originalEmail": "Ursprüngliche E-Mail",
-    "pipeline": "Pipeline"
-  },
-  "links": {
-    "targetLists": "Kontaktlisten",
-    "campaignLogRecords": "Kampagnen Log",
-    "campaign": "Kampagne",
-    "createdAccount": "Firma",
-    "createdContact": "Kontakt",
-    "createdOpportunity": "Verkaufschance",
-    "cases": "Fälle",
-    "documents": "Dokumente",
-    "pipeline": "Pipeline"
-  },
-  "options": {
-    "status": {
-      "New": "Neu",
-      "Assigned": "Zugewiesen",
-      "In Process": "In Arbeit",
-      "Converted": "Umgewandelt",
-      "Recycled": "Wiedereröffnet",
-      "Dead": "'Gestorben'"
+    "labels": {
+        "Converted To": "Umgewandelt zu",
+        "Create Lead": "Interessent erstellen",
+        "Convert": "Umwandeln",
+        "convert": "umwandeln"
     },
-    "source": {
-      "Call": "Anruf",
-      "Email": "E-Mail",
-      "Existing Customer": "Bestandskunde",
-      "Partner": "Partner",
-      "Public Relations": "Public Relations",
-      "Web Site": "Webseite",
-      "Campaign": "Kampagne",
-      "Other": "Andere"
+    "fields": {
+        "name": "Name",
+        "emailAddress": "E-Mail",
+        "title": "Funktion",
+        "website": "Webseite",
+        "phoneNumber": "Telefon",
+        "accountName": "Firmenname",
+        "doNotCall": "Anrufe unerwünscht",
+        "address": "Adresse",
+        "status": "Status",
+        "source": "Quelle",
+        "opportunityAmount": "Verkaufschance Volumen",
+        "opportunityAmountConverted": "Verkaufschance Volumen (umgerechnet)",
+        "description": "Beschreibung",
+        "createdAccount": "Firma",
+        "createdContact": "Kontakt",
+        "createdOpportunity": "Verkaufschance",
+        "campaign": "Kampagne",
+        "targetLists": "Kontaktlisten",
+        "targetList": "Kontaktliste",
+        "industry": "Branche",
+        "acceptanceStatus": "Akzeptanzstatus",
+        "opportunityAmountCurrency": "Währungsbetrag der Verkaufschance",
+        "acceptanceStatusMeetings": "Akzeptanzstatus (Meetings)",
+        "acceptanceStatusCalls": "Akzeptanzstatus (Anrufe)",
+        "convertedAt": "Konvertiert am",
+        "originalEmail": "Ursprüngliche E-Mail",
+        "pipeline": "Pipeline"
+    },
+    "links": {
+        "targetLists": "Kontaktlisten",
+        "campaignLogRecords": "Kampagnen Log",
+        "campaign": "Kampagne",
+        "createdAccount": "Firma",
+        "createdContact": "Kontakt",
+        "createdOpportunity": "Verkaufschance",
+        "cases": "Fälle",
+        "documents": "Dokumente",
+        "pipeline": "Pipeline"
+    },
+    "options": {
+        "status": {
+            "New": "Neu",
+            "Assigned": "Zugewiesen",
+            "In Process": "In Arbeit",
+            "Converted": "Umgewandelt",
+            "Recycled": "Wiedereröffnet",
+            "Dead": "'Gestorben'"
+        },
+        "source": {
+            "Call": "Anruf",
+            "Email": "E-Mail",
+            "Existing Customer": "Bestandskunde",
+            "Partner": "Partner",
+            "Public Relations": "Public Relations",
+            "Web Site": "Webseite",
+            "Campaign": "Kampagne",
+            "Other": "Andere"
+        }
+    },
+    "presetFilters": {
+        "active": "Aktiv",
+        "converted": "Umgewandelt",
+        "actual": "Offen"
     }
-  },
-  "presetFilters": {
-    "active": "Aktiv",
-    "converted": "Umgewandelt",
-    "actual": "Offen"
-  }
 }

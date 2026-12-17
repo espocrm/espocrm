@@ -1,7 +1,7 @@
 {
-  "fields": {
-    "futureDays": "Nächste X Tage",
-    "useLastStage": "Gruppierung nach der zuletzt erreichten Verkaufsphase",
-    "team": "Team"
-  }
+    "fields": {
+        "futureDays": "Nächste X Tage",
+        "useLastStage": "Gruppierung nach der zuletzt erreichten Verkaufsphase",
+        "team": "Team"
+    }
 }

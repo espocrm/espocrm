@@ -1,8 +1,8 @@
 {
-  "labels": {
-    "Create TargetListCategory": "Kategorie erstellen"
-  },
-  "links": {
-    "targetLists": "Kontaktlisten"
-  }
+    "labels": {
+        "Create TargetListCategory": "Kategorie erstellen"
+    },
+    "links": {
+        "targetLists": "Kontaktlisten"
+    }
 }

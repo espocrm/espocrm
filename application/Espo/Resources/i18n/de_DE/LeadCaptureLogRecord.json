@@ -1,14 +1,14 @@
 {
-  "fields": {
-    "number": "Nummer",
-    "data": "Daten",
-    "target": "Ziel",
-    "leadCapture": "Erfassung des Interessenten",
-    "createdAt": "Eingegeben am",
-    "isCreated": "Interessent wurde erstellt"
-  },
-  "links": {
-    "leadCapture": "Erfassung des Interessenten",
-    "target": "Ziel"
-  }
+    "fields": {
+        "number": "Nummer",
+        "data": "Daten",
+        "target": "Ziel",
+        "leadCapture": "Erfassung des Interessenten",
+        "createdAt": "Eingegeben am",
+        "isCreated": "Interessent wurde erstellt"
+    },
+    "links": {
+        "leadCapture": "Erfassung des Interessenten",
+        "target": "Ziel"
+    }
 }

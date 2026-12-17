@@ -1,112 +1,112 @@
 {
-  "labels": {
-    "Revert Import": "Import rückgängig machen",
-    "Return to Import": "Zurück zum Import",
-    "Run Import": "Import durchführen",
-    "Back": "Zurück",
-    "Field Mapping": "Feldzuordnung",
-    "Default Values": "Standardwerte",
-    "Add Field": "Feld hinzufügen",
-    "Created": "Erstellt",
-    "Updated": "Aktualisiert",
-    "Result": "Resultat",
-    "Show records": "Datensätze zeigen",
-    "Remove Duplicates": "Duplikate entfernen",
-    "importedCount": "Importiert (Anzahl)",
-    "duplicateCount": "Duplikate (Anzahl)",
-    "updatedCount": "Aktualisiert (Anzahl)",
-    "Create Only": "Nur erstellen",
-    "Create and Update": "Erstellen und aktualisieren",
-    "Update Only": "Nur aktualisieren",
-    "Update by": "Aktualisieren durch",
-    "Set as Not Duplicate": "Als keine Dublette markieren",
-    "File (CSV)": "Datei (CSV)",
-    "First Row Value": "Wert erste Zeile",
-    "Skip": "Überspringen",
-    "Header Row Value": "Wert Kopfzeile",
-    "Field": "Feld",
-    "What to Import?": "Was soll importiert werden?",
-    "Entity Type": "Entitätstyp",
-    "What to do?": "Was soll gemacht werden?",
-    "Header Row": "Kopfzeile",
-    "Person Name Format": "Namensformat Person",
-    "John Smith": "John Smith",
-    "Smith John": "Smith John",
-    "Smith, John": "Smith, John",
-    "Field Delimiter": "Feldbegrenzer",
-    "Date Format": "Datumsformat",
-    "Decimal Mark": "Dezimaltrennzeichen",
-    "Text Qualifier": "Textbegrenzer",
-    "Time Format": "Zeitformat",
-    "Currency": "Währung",
-    "Preview": "Vorschau",
-    "Next": "Weiter",
-    "Step 1": "Schritt 1",
-    "Step 2": "Schritt 2",
-    "Double Quote": "Anführungszeichen",
-    "Single Quote": "Einfaches Hochkomma",
-    "Imported": "Importiert",
-    "Duplicates": "Duplikate",
-    "Skip searching for duplicates": "Duplikatssuche überspringen",
-    "Timezone": "Zeitzone",
-    "Remove Import Log": "Importprotokoll entfernen",
-    "New Import": "Neuer Import",
-    "Import Results": "Importergebnisse",
-    "Silent Mode": "Silent-Modus",
-    "New import with same params": "Neuer Import mit gleichen Parametern",
-    "Run Manually": "Manuell ausführen",
-    "Export": "Export",
-    "Parameters": "Parameter"
-  },
-  "messages": {
-    "utf8": "Sollte UTF-8 kodiert sein",
-    "duplicatesRemoved": "Duplikate entfernt",
-    "inIdle": "Ausführen im Leerlauf (für große Datenmengen über cron)",
-    "revert": "Dadurch werden alle importierten Datensätze dauerhaft entfernt.",
-    "removeDuplicates": "Dadurch werden alle importierten Datensätze, die als Duplikate erkannt wurden, dauerhaft entfernt.",
-    "confirmRevert": "Dadurch werden alle importierten Datensätze dauerhaft entfernt. Sind Sie sicher?",
-    "confirmRemoveDuplicates": "Dadurch werden alle importierten Datensätze, die als Duplikate erkannt wurden, dauerhaft entfernt. Sind Sie sicher?",
-    "removeImportLog": "Dies wird das Importprotokoll entfernen. Alle importierten Datensätze werden beibehalten. Verwenden Sie es, wenn Sie sicher sind, dass der Import in Ordnung ist.",
-    "confirmRemoveImportLog": "Dadurch wird das Importprotokoll entfernt. Alle importierten Aufzeichnungen werden aufbewahrt. Sie können die Importergebnisse nicht rückgängig machen. Sind Sie sicher?",
-    "importRunning": "Import läuft...",
-    "noErrors": "Keine Fehler"
-  },
-  "fields": {
-    "file": "Datei",
-    "entityType": "Entitätstyp",
-    "imported": "Importierte Datensätze",
-    "duplicates": "Doppelte Datensätze",
-    "updated": "Aktualisierte Datensätze",
-    "status": "Status"
-  },
-  "options": {
-    "status": {
-      "Failed": "Fehler",
-      "In Process": "In Arbeit",
-      "Complete": "Fertig",
-      "Standby": "Standby",
-      "Pending": "Ausstehend"
+    "labels": {
+        "Revert Import": "Import rückgängig machen",
+        "Return to Import": "Zurück zum Import",
+        "Run Import": "Import durchführen",
+        "Back": "Zurück",
+        "Field Mapping": "Feldzuordnung",
+        "Default Values": "Standardwerte",
+        "Add Field": "Feld hinzufügen",
+        "Created": "Erstellt",
+        "Updated": "Aktualisiert",
+        "Result": "Resultat",
+        "Show records": "Datensätze zeigen",
+        "Remove Duplicates": "Duplikate entfernen",
+        "importedCount": "Importiert (Anzahl)",
+        "duplicateCount": "Duplikate (Anzahl)",
+        "updatedCount": "Aktualisiert (Anzahl)",
+        "Create Only": "Nur erstellen",
+        "Create and Update": "Erstellen und aktualisieren",
+        "Update Only": "Nur aktualisieren",
+        "Update by": "Aktualisieren durch",
+        "Set as Not Duplicate": "Als keine Dublette markieren",
+        "File (CSV)": "Datei (CSV)",
+        "First Row Value": "Wert erste Zeile",
+        "Skip": "Überspringen",
+        "Header Row Value": "Wert Kopfzeile",
+        "Field": "Feld",
+        "What to Import?": "Was soll importiert werden?",
+        "Entity Type": "Entitätstyp",
+        "What to do?": "Was soll gemacht werden?",
+        "Header Row": "Kopfzeile",
+        "Person Name Format": "Namensformat Person",
+        "John Smith": "John Smith",
+        "Smith John": "Smith John",
+        "Smith, John": "Smith, John",
+        "Field Delimiter": "Feldbegrenzer",
+        "Date Format": "Datumsformat",
+        "Decimal Mark": "Dezimaltrennzeichen",
+        "Text Qualifier": "Textbegrenzer",
+        "Time Format": "Zeitformat",
+        "Currency": "Währung",
+        "Preview": "Vorschau",
+        "Next": "Weiter",
+        "Step 1": "Schritt 1",
+        "Step 2": "Schritt 2",
+        "Double Quote": "Anführungszeichen",
+        "Single Quote": "Einfaches Hochkomma",
+        "Imported": "Importiert",
+        "Duplicates": "Duplikate",
+        "Skip searching for duplicates": "Duplikatssuche überspringen",
+        "Timezone": "Zeitzone",
+        "Remove Import Log": "Importprotokoll entfernen",
+        "New Import": "Neuer Import",
+        "Import Results": "Importergebnisse",
+        "Silent Mode": "Silent-Modus",
+        "New import with same params": "Neuer Import mit gleichen Parametern",
+        "Run Manually": "Manuell ausführen",
+        "Export": "Export",
+        "Parameters": "Parameter"
     },
-    "personNameFormat": {
-      "f l": "Vorname Nachname",
-      "l f": "Nachname Vorname",
-      "f m l": "Vorname 2. Vorname Nachname",
-      "l f m": "Nachname Vorname 2. Vorname",
-      "l, f": "Nachname, Vorname"
+    "messages": {
+        "utf8": "Sollte UTF-8 kodiert sein",
+        "duplicatesRemoved": "Duplikate entfernt",
+        "inIdle": "Ausführen im Leerlauf (für große Datenmengen über cron)",
+        "revert": "Dadurch werden alle importierten Datensätze dauerhaft entfernt.",
+        "removeDuplicates": "Dadurch werden alle importierten Datensätze, die als Duplikate erkannt wurden, dauerhaft entfernt.",
+        "confirmRevert": "Dadurch werden alle importierten Datensätze dauerhaft entfernt. Sind Sie sicher?",
+        "confirmRemoveDuplicates": "Dadurch werden alle importierten Datensätze, die als Duplikate erkannt wurden, dauerhaft entfernt. Sind Sie sicher?",
+        "removeImportLog": "Dies wird das Importprotokoll entfernen. Alle importierten Datensätze werden beibehalten. Verwenden Sie es, wenn Sie sicher sind, dass der Import in Ordnung ist.",
+        "confirmRemoveImportLog": "Dadurch wird das Importprotokoll entfernt. Alle importierten Aufzeichnungen werden aufbewahrt. Sie können die Importergebnisse nicht rückgängig machen. Sind Sie sicher?",
+        "importRunning": "Import läuft...",
+        "noErrors": "Keine Fehler"
+    },
+    "fields": {
+        "file": "Datei",
+        "entityType": "Entitätstyp",
+        "imported": "Importierte Datensätze",
+        "duplicates": "Doppelte Datensätze",
+        "updated": "Aktualisierte Datensätze",
+        "status": "Status"
+    },
+    "options": {
+        "status": {
+            "Failed": "Fehler",
+            "In Process": "In Arbeit",
+            "Complete": "Fertig",
+            "Standby": "Standby",
+            "Pending": "Ausstehend"
+        },
+        "personNameFormat": {
+            "f l": "Vorname Nachname",
+            "l f": "Nachname Vorname",
+            "f m l": "Vorname 2. Vorname Nachname",
+            "l f m": "Nachname Vorname 2. Vorname",
+            "l, f": "Nachname, Vorname"
+        }
+    },
+    "strings": {
+        "commandToRun": "Befehl zum Ausführen (von CLI)",
+        "saveAsDefault": "Als Standard speichern"
+    },
+    "tooltips": {
+        "manualMode": "Wenn dieses Kontrollkästchen markiert ist, müssen Sie den Import manuell aus der CLI ausführen. Der Befehl wird nach dem Einrichten des Imports angezeigt.",
+        "silentMode": "Ein Großteil der After-Save-Skripte wird übersprungen, Ereignisnotizen werden nicht erstellt. Der Import wird schneller ablaufen."
+    },
+    "links": {
+        "errors": "Fehler"
+    },
+    "params": {
+        "phoneNumberCountry": "Landesvorwahl"
     }
-  },
-  "strings": {
-    "commandToRun": "Befehl zum Ausführen (von CLI)",
-    "saveAsDefault": "Als Standard speichern"
-  },
-  "tooltips": {
-    "manualMode": "Wenn dieses Kontrollkästchen markiert ist, müssen Sie den Import manuell aus der CLI ausführen. Der Befehl wird nach dem Einrichten des Imports angezeigt.",
-    "silentMode": "Ein Großteil der After-Save-Skripte wird übersprungen, Ereignisnotizen werden nicht erstellt. Der Import wird schneller ablaufen."
-  },
-  "links": {
-    "errors": "Fehler"
-  },
-  "params": {
-    "phoneNumberCountry": "Landesvorwahl"
-  }
 }

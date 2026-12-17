@@ -1,39 +1,39 @@
 {
-  "fields": {
-    "username": "Benutzername",
-    "ipAddress": "IP-Adresse",
-    "requestTime": "Anforderungszeit",
-    "createdAt": "Zeitstempel",
-    "isDenied": "Verweigert",
-    "denialReason": "Verweigerungsgrund",
-    "portal": "Portal",
-    "user": "Benutzer",
-    "authToken": "Auth Token erstellt",
-    "requestUrl": "Anforderungs-URL",
-    "requestMethod": "Anforderungsmethode",
-    "authTokenIsActive": "Auth Token ist aktiv",
-    "authenticationMethod": "Authentifizierungsmethode"
-  },
-  "links": {
-    "authToken": "Auth Token erstellt",
-    "user": "Benutzer",
-    "portal": "Portal",
-    "actionHistoryRecords": "Aktionsverlauf"
-  },
-  "presetFilters": {
-    "denied": "Verweigert",
-    "accepted": "Akzeptiert"
-  },
-  "options": {
-    "denialReason": {
-      "CREDENTIALS": "Ungültige Anmeldeinformationen",
-      "INACTIVE_USER": "Inaktiver Benutzer",
-      "IS_PORTAL_USER": "Portalbenutzer",
-      "IS_NOT_PORTAL_USER": "Kein Portalbenutzer",
-      "USER_IS_NOT_IN_PORTAL": "Der Benutzer ist nicht mit dem Portal verbunden",
-      "IS_SYSTEM_USER": "Ist Systembenutzer",
-      "FORBIDDEN": "Verboten",
-      "WRONG_CODE": "Falsche Code"
+    "fields": {
+        "username": "Benutzername",
+        "ipAddress": "IP-Adresse",
+        "requestTime": "Anforderungszeit",
+        "createdAt": "Zeitstempel",
+        "isDenied": "Verweigert",
+        "denialReason": "Verweigerungsgrund",
+        "portal": "Portal",
+        "user": "Benutzer",
+        "authToken": "Auth Token erstellt",
+        "requestUrl": "Anforderungs-URL",
+        "requestMethod": "Anforderungsmethode",
+        "authTokenIsActive": "Auth Token ist aktiv",
+        "authenticationMethod": "Authentifizierungsmethode"
+    },
+    "links": {
+        "authToken": "Auth Token erstellt",
+        "user": "Benutzer",
+        "portal": "Portal",
+        "actionHistoryRecords": "Aktionsverlauf"
+    },
+    "presetFilters": {
+        "denied": "Verweigert",
+        "accepted": "Akzeptiert"
+    },
+    "options": {
+        "denialReason": {
+            "CREDENTIALS": "Ungültige Anmeldeinformationen",
+            "INACTIVE_USER": "Inaktiver Benutzer",
+            "IS_PORTAL_USER": "Portalbenutzer",
+            "IS_NOT_PORTAL_USER": "Kein Portalbenutzer",
+            "USER_IS_NOT_IN_PORTAL": "Der Benutzer ist nicht mit dem Portal verbunden",
+            "IS_SYSTEM_USER": "Ist Systembenutzer",
+            "FORBIDDEN": "Verboten",
+            "WRONG_CODE": "Falsche Code"
+        }
     }
-  }
 }

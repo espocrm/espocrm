@@ -1,41 +1,42 @@
 {
-  "labels": {
-    "Create Document": "Ustvari dokument",
-    "Details": "Podrobnosti"
-  },
-  "fields": {
-    "name": "Ime",
-    "status": "Stanje",
-    "file": "mapa",
-    "type": "Vrsta",
-    "publishDate": "Datum objave",
-    "expirationDate": "Rok trajanja",
-    "description": "Opis",
-    "accounts": "Računi",
-    "folder": "Mapa"
-  },
-  "links": {
-    "accounts": "Računi",
-    "opportunities": "Priložnosti",
-    "folder": "Mapa",
-    "leads": "vodi",
-    "contacts": "Kontakti"
-  },
-  "options": {
-    "status": {
-      "Active": "Aktiven",
-      "Draft": "Osnutek",
-      "Expired": "potekel",
-      "Canceled": "Prekinjeno"
+    "labels": {
+        "Create Document": "Ustvari dokument",
+        "Details": "Podrobnosti"
     },
-    "type": {
-      "": "Noben",
-      "Contract": "Pogodba",
-      "License Agreement": "Licenčna pogodba"
+    "fields": {
+        "name": "Ime",
+        "status": "Stanje",
+        "file": "mapa",
+        "type": "Vrsta",
+        "publishDate": "Datum objave",
+        "expirationDate": "Rok trajanja",
+        "description": "Opis",
+        "accounts": "Računi",
+        "folder": "Mapa"
+    },
+    "links": {
+        "accounts": "Računi",
+        "opportunities": "Priložnosti",
+        "folder": "Mapa",
+        "leads": "vodi",
+        "contacts": "Kontakti"
+    },
+    "options": {
+        "status": {
+            "Active": "Aktiven",
+            "Draft": "Osnutek",
+            "Expired": "potekel",
+            "Canceled": "Prekinjeno"
+        },
+        "type": {
+            "Contract": "Pogodba",
+            "NDA": "NDA",
+            "EULA": "EULA",
+            "License Agreement": "Licenčna pogodba"
+        }
+    },
+    "presetFilters": {
+        "active": "Aktiven",
+        "draft": "Osnutek"
     }
-  },
-  "presetFilters": {
-    "active": "Aktiven",
-    "draft": "Osnutek"
-  }
 }

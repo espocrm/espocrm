@@ -1,63 +1,63 @@
 {
-  "fields": {
-    "name": "Name",
-    "number": "Nummer",
-    "status": "Status",
-    "account": "Firma",
-    "contact": "Kontakt",
-    "contacts": "Kontakte",
-    "priority": "Priorität",
-    "type": "Typ",
-    "description": "Beschreibung",
-    "lead": "Interessent",
-    "attachments": "Anhänge",
-    "inboundEmail": "Gruppen-E-Mail-Konto",
-    "originalEmail": "Ursprüngliche E-Mail",
-    "isInternal": "Vor dem Portal verborgen"
-  },
-  "links": {
-    "account": "Firma",
-    "contact": "Kontakt (Primär)",
-    "Contacts": "Kontakte",
-    "meetings": "Meetings",
-    "calls": "Anrufe",
-    "tasks": "Aufgaben",
-    "emails": "E-Mails",
-    "articles": "Wissensbasis Artikel",
-    "lead": "Interessent",
-    "attachments": "Anhänge",
-    "inboundEmail": "Gruppen-E-Mail-Konto"
-  },
-  "options": {
-    "status": {
-      "New": "Neu",
-      "Assigned": "Zugewiesen",
-      "Pending": "Schwebend",
-      "Closed": "Abgeschlossen",
-      "Rejected": "Abgelehnt",
-      "Duplicate": "Duplizieren"
+    "fields": {
+        "name": "Name",
+        "number": "Nummer",
+        "status": "Status",
+        "account": "Firma",
+        "contact": "Kontakt",
+        "contacts": "Kontakte",
+        "priority": "Priorität",
+        "type": "Typ",
+        "description": "Beschreibung",
+        "lead": "Interessent",
+        "attachments": "Anhänge",
+        "inboundEmail": "Gruppen-E-Mail-Konto",
+        "originalEmail": "Ursprüngliche E-Mail",
+        "isInternal": "Vor dem Portal verborgen"
     },
-    "priority": {
-      "Low": "Niedrig",
-      "Normal": "Normal",
-      "High": "Hoch",
-      "Urgent": "Dringend"
+    "links": {
+        "account": "Firma",
+        "contact": "Kontakt (Primär)",
+        "Contacts": "Kontakte",
+        "meetings": "Meetings",
+        "calls": "Anrufe",
+        "tasks": "Aufgaben",
+        "emails": "E-Mails",
+        "articles": "Wissensbasis Artikel",
+        "lead": "Interessent",
+        "attachments": "Anhänge",
+        "inboundEmail": "Gruppen-E-Mail-Konto"
     },
-    "type": {
-      "Question": "Frage",
-      "Incident": "Vorfall",
-      "Problem": "Problem"
+    "options": {
+        "status": {
+            "New": "Neu",
+            "Assigned": "Zugewiesen",
+            "Pending": "Schwebend",
+            "Closed": "Abgeschlossen",
+            "Rejected": "Abgelehnt",
+            "Duplicate": "Duplizieren"
+        },
+        "priority": {
+            "Low": "Niedrig",
+            "Normal": "Normal",
+            "High": "Hoch",
+            "Urgent": "Dringend"
+        },
+        "type": {
+            "Question": "Frage",
+            "Incident": "Vorfall",
+            "Problem": "Problem"
+        }
+    },
+    "labels": {
+        "Create Case": "Fall erstellen",
+        "Close": "Schließen",
+        "Reject": "Ablehnen",
+        "Closed": "Abgeschlossen",
+        "Rejected": "Abgelehnt"
+    },
+    "presetFilters": {
+        "open": "Offen",
+        "closed": "Abgeschlossen"
     }
-  },
-  "labels": {
-    "Create Case": "Fall erstellen",
-    "Close": "Schließen",
-    "Reject": "Ablehnen",
-    "Closed": "Abgeschlossen",
-    "Rejected": "Abgelehnt"
-  },
-  "presetFilters": {
-    "open": "Offen",
-    "closed": "Abgeschlossen"
-  }
 }

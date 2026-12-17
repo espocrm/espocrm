@@ -1,10 +1,10 @@
 {
-  "labels": {
-    "Create DocumentFolder": "Ustvarite mapo z dokumenti",
-    "Manage Categories": "Upravljanje map",
-    "Documents": "Dokumenti"
-  },
-  "links": {
-    "documents": "Dokumenti"
-  }
+    "labels": {
+        "Create DocumentFolder": "Ustvarite mapo z dokumenti",
+        "Manage Categories": "Upravljanje map",
+        "Documents": "Dokumenti"
+    },
+    "links": {
+        "documents": "Dokumenti"
+    }
 }

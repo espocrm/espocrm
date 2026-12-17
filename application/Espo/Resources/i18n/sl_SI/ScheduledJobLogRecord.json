@@ -1,7 +1,7 @@
 {
-  "fields": {
-    "status": "Stanje",
-    "executionTime": "Čas izvedbe",
-    "target": "Tarča"
-  }
+    "fields": {
+        "status": "Stanje",
+        "executionTime": "Čas izvedbe",
+        "target": "Tarča"
+    }
 }

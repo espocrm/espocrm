@@ -270,7 +270,7 @@ class Lang
                         });
                     });
 
-                    contents = JSON.stringify(targetFileObject, null, '  ');
+                    contents = JSON.stringify(targetFileObject, null, '    ');
 
                     if (fs.existsSync(resFilePath)) {
                         fs.unlinkSync(resFilePath);

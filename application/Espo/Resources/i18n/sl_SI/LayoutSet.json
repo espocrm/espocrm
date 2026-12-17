@@ -1,9 +1,9 @@
 {
-  "fields": {
-    "layoutList": "Postavitve"
-  },
-  "labels": {
-    "Create LayoutSet": "Ustvari nabor postavitev",
-    "Edit Layouts": "Uredi postavitve"
-  }
+    "fields": {
+        "layoutList": "Postavitve"
+    },
+    "labels": {
+        "Create LayoutSet": "Ustvari nabor postavitev",
+        "Edit Layouts": "Uredi postavitve"
+    }
 }

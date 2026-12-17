@@ -1,22 +1,22 @@
 {
-  "labels": {
-    "Create Pipeline": "Pipeline erstellen"
-  },
-  "fields": {
-    "order": "Reihenfolge",
-    "status": "Status",
-    "entityType": "Entitätstyp",
-    "field": "Feld",
-    "isAvailableForAll": "Für alle verfügbar",
-    "color": "Farbe"
-  },
-  "links": {
-    "stages": "Phasen"
-  },
-  "options": {
-    "status": {
-      "Active": "Aktiv",
-      "Inactive": "Inaktiv"
+    "labels": {
+        "Create Pipeline": "Pipeline erstellen"
+    },
+    "fields": {
+        "order": "Reihenfolge",
+        "status": "Status",
+        "entityType": "Entitätstyp",
+        "field": "Feld",
+        "isAvailableForAll": "Für alle verfügbar",
+        "color": "Farbe"
+    },
+    "links": {
+        "stages": "Phasen"
+    },
+    "options": {
+        "status": {
+            "Active": "Aktiv",
+            "Inactive": "Inaktiv"
+        }
     }
-  }
 }

@@ -1,31 +1,31 @@
 {
-  "fields": {
-    "fieldList": "Feldliste",
-    "exportAllFields": "Exportieren alle Felder",
-    "format": "Format",
-    "status": "Status",
-    "xlsxLite": "Lite",
-    "xlsxRecordLinks": "Datensatzverknüpfungen",
-    "xlsxTitle": "Titel"
-  },
-  "options": {
-    "format": {
-      "csv": "CSV",
-      "xlsx": "XLSX · Tabelle"
+    "fields": {
+        "fieldList": "Feldliste",
+        "exportAllFields": "Exportieren alle Felder",
+        "format": "Format",
+        "status": "Status",
+        "xlsxLite": "Lite",
+        "xlsxRecordLinks": "Datensatzverknüpfungen",
+        "xlsxTitle": "Titel"
     },
-    "status": {
-      "Pending": "Ausstehend",
-      "Running": "In Bearbeitung",
-      "Success": "Erfolgreich",
-      "Failed": "Fehlgeschlagen"
+    "options": {
+        "format": {
+            "csv": "CSV",
+            "xlsx": "XLSX · Tabelle"
+        },
+        "status": {
+            "Pending": "Ausstehend",
+            "Running": "In Bearbeitung",
+            "Success": "Erfolgreich",
+            "Failed": "Fehlgeschlagen"
+        }
+    },
+    "messages": {
+        "exportProcessed": "Export wurde verarbeitet. [Datei]({url}) herunterladen.",
+        "infoText": "Der Export wird im Leerlauf von cron verarbeitet. Es kann einige Zeit dauern, bis er abgeschlossen ist. Das Schließen dieses modalen Dialogs hat keinen Einfluss auf den Ausführungsprozess."
+    },
+    "tooltips": {
+        "xlsxLite": "Verbraucht viel weniger Speicher. Empfohlen, wenn eine große Anzahl von Datensätzen exportiert wird.",
+        "xlsxTitle": "Druckt eine Überschrift und das aktuelle Datum in der Kopfzeile."
     }
-  },
-  "messages": {
-    "exportProcessed": "Export wurde verarbeitet. [Datei]({url}) herunterladen.",
-    "infoText": "Der Export wird im Leerlauf von cron verarbeitet. Es kann einige Zeit dauern, bis er abgeschlossen ist. Das Schließen dieses modalen Dialogs hat keinen Einfluss auf den Ausführungsprozess."
-  },
-  "tooltips": {
-    "xlsxLite": "Verbraucht viel weniger Speicher. Empfohlen, wenn eine große Anzahl von Datensätzen exportiert wird.",
-    "xlsxTitle": "Druckt eine Überschrift und das aktuelle Datum in der Kopfzeile."
-  }
 }

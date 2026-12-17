@@ -1,44 +1,44 @@
 {
-  "fields": {
-    "name": "Name",
-    "description": "Beschreibung",
-    "entryCount": "Eingabezähler",
-    "campaigns": "Kampagnen",
-    "endDate": "Enddatum",
-    "targetLists": "Kontaktlisten",
-    "includingActionList": "Inklusive",
-    "excludingActionList": "Exklusive",
-    "optedOutCount": "gesetzte Opt-Out Anzahl",
-    "targetStatus": "Zielstatus",
-    "isOptedOut": "Ist Opt-Out gesetzt",
-    "sourceCampaign": "Kampagnenquelle",
-    "category": "Kategorie"
-  },
-  "links": {
-    "accounts": "Firmen",
-    "contacts": "Kontakte",
-    "leads": "Interessenten",
-    "campaigns": "Kampagnen",
-    "massEmails": "Massen E-Mails",
-    "category": "Kategorie"
-  },
-  "options": {
-    "type": {
-      "Email": "E-Mail",
-      "Web": "Web",
-      "Television": "Fernsehen",
-      "Radio": "Radio",
-      "Newsletter": "Newsletter"
+    "fields": {
+        "name": "Name",
+        "description": "Beschreibung",
+        "entryCount": "Eingabezähler",
+        "campaigns": "Kampagnen",
+        "endDate": "Enddatum",
+        "targetLists": "Kontaktlisten",
+        "includingActionList": "Inklusive",
+        "excludingActionList": "Exklusive",
+        "optedOutCount": "gesetzte Opt-Out Anzahl",
+        "targetStatus": "Zielstatus",
+        "isOptedOut": "Ist Opt-Out gesetzt",
+        "sourceCampaign": "Kampagnenquelle",
+        "category": "Kategorie"
     },
-    "targetStatus": {
-      "Opted Out": "Opt-Out gesetzt",
-      "Listed": "aufgelistet"
+    "links": {
+        "accounts": "Firmen",
+        "contacts": "Kontakte",
+        "leads": "Interessenten",
+        "campaigns": "Kampagnen",
+        "massEmails": "Massen E-Mails",
+        "category": "Kategorie"
+    },
+    "options": {
+        "type": {
+            "Email": "E-Mail",
+            "Web": "Web",
+            "Television": "Fernsehen",
+            "Radio": "Radio",
+            "Newsletter": "Newsletter"
+        },
+        "targetStatus": {
+            "Opted Out": "Opt-Out gesetzt",
+            "Listed": "aufgelistet"
+        }
+    },
+    "labels": {
+        "Create TargetList": "Kontaktliste erstellen",
+        "Opted Out": "Opt-Out gesetzt",
+        "Cancel Opt-Out": "Opt-Out zurücksetzen",
+        "Opt-Out": "Opt-Out"
     }
-  },
-  "labels": {
-    "Create TargetList": "Kontaktliste erstellen",
-    "Opted Out": "Opt-Out gesetzt",
-    "Cancel Opt-Out": "Opt-Out zurücksetzen",
-    "Opt-Out": "Opt-Out"
-  }
 }

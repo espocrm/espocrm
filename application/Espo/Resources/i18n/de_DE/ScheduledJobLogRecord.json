@@ -1,7 +1,7 @@
 {
-  "fields": {
-    "status": "Status",
-    "executionTime": "Ausführungszeit",
-    "target": "Ziel"
-  }
+    "fields": {
+        "status": "Status",
+        "executionTime": "Ausführungszeit",
+        "target": "Ziel"
+    }
 }

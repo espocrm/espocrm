@@ -1,16 +1,17 @@
 {
-  "labels": {
-    "Create Webhook": "Ustvari Webhook"
-  },
-  "fields": {
-    "event": "Dogodek",
-    "isActive": "Je aktiven",
-    "user": "Uporabnik API-ja",
-    "entityType": "Vrsta entitete",
-    "field": "Polje",
-    "secretKey": "Skrivni ključ"
-  },
-  "links": {
-    "user": "Uporabnik"
-  }
+    "labels": {
+        "Create Webhook": "Ustvari Webhook"
+    },
+    "fields": {
+        "event": "Dogodek",
+        "url": "URL",
+        "isActive": "Je aktiven",
+        "user": "Uporabnik API-ja",
+        "entityType": "Vrsta entitete",
+        "field": "Polje",
+        "secretKey": "Skrivni ključ"
+    },
+    "links": {
+        "user": "Uporabnik"
+    }
 }

@@ -1,40 +1,40 @@
 {
-  "fields": {
-    "from": "Von",
-    "to": "An",
-    "subject": "Betreff",
-    "bodyContains": "E-Mail Inhalt",
-    "action": "Aktion",
-    "isGlobal": "Ist global",
-    "emailFolder": "Ordner",
-    "groupEmailFolder": "E-Mail Gruppenordner",
-    "markAsRead": "Als gelesen markieren",
-    "bodyContainsAll": "E-Mail-Text enthält alle",
-    "skipNotification": "Benachrichtigung überspringen"
-  },
-  "labels": {
-    "Create EmailFilter": "E-Mail Filter erstellen",
-    "Emails": "E-Mails"
-  },
-  "options": {
-    "action": {
-      "Skip": "Ignorieren",
-      "Move to Folder": "In Ordner ablegen",
-      "None": "Keine",
-      "Move to Group Folder": "In Gruppenordner ablegen"
+    "fields": {
+        "from": "Von",
+        "to": "An",
+        "subject": "Betreff",
+        "bodyContains": "E-Mail Inhalt",
+        "action": "Aktion",
+        "isGlobal": "Ist global",
+        "emailFolder": "Ordner",
+        "groupEmailFolder": "E-Mail Gruppenordner",
+        "markAsRead": "Als gelesen markieren",
+        "bodyContainsAll": "E-Mail-Text enthält alle",
+        "skipNotification": "Benachrichtigung überspringen"
+    },
+    "labels": {
+        "Create EmailFilter": "E-Mail Filter erstellen",
+        "Emails": "E-Mails"
+    },
+    "options": {
+        "action": {
+            "Skip": "Ignorieren",
+            "Move to Folder": "In Ordner ablegen",
+            "None": "Keine",
+            "Move to Group Folder": "In Gruppenordner ablegen"
+        }
+    },
+    "tooltips": {
+        "name": "Ein Name für den Filter",
+        "bodyContains": "Der Text der E-Mail enthält eines der angegebenen Worte oder Phrasen.",
+        "isGlobal": "Wendet diesen Filter auf alle eingehenden E-Mails im System an.",
+        "bodyContainsAll": "Ein E-Mail-Text enthält alle angegebenen Wörter oder Ausdrücke.",
+        "subject": "Verwenden Sie einen Platzhalter (`*`): \n\n * `text*` - beginnt mit Text\n * `*text*` - enthält Text\n * `*text` - endet mit Text",
+        "from": "E-Mails, die von der angegebenen Adresse gesendet werden, werden gefiltert. Bitte leer lassen, wenn nicht benötigt. Sie können einen Platzhalter (`*`) verwenden.",
+        "to": "E-Mails, die an die angegebene Adresse gesendet werden, werden gefiltert. Bitte leer lassen, wenn nicht benötigt. Sie können einen Platzhalter (`*`). verwenden."
+    },
+    "links": {
+        "emailFolder": "Ordner",
+        "groupEmailFolder": "E-Mail-Gruppenordner"
     }
-  },
-  "tooltips": {
-    "name": "Ein Name für den Filter",
-    "bodyContains": "Der Text der E-Mail enthält eines der angegebenen Worte oder Phrasen.",
-    "isGlobal": "Wendet diesen Filter auf alle eingehenden E-Mails im System an.",
-    "bodyContainsAll": "Ein E-Mail-Text enthält alle angegebenen Wörter oder Ausdrücke.",
-    "subject": "Verwenden Sie einen Platzhalter (`*`): \n\n * `text*` - beginnt mit Text\n * `*text*` - enthält Text\n * `*text` - endet mit Text",
-    "from": "E-Mails, die von der angegebenen Adresse gesendet werden, werden gefiltert. Bitte leer lassen, wenn nicht benötigt. Sie können einen Platzhalter (`*`) verwenden.",
-    "to": "E-Mails, die an die angegebene Adresse gesendet werden, werden gefiltert. Bitte leer lassen, wenn nicht benötigt. Sie können einen Platzhalter (`*`). verwenden."
-  },
-  "links": {
-    "emailFolder": "Ordner",
-    "groupEmailFolder": "E-Mail-Gruppenordner"
-  }
 }
