@@ -1,45 +1,45 @@
 {
-  "fields": {
-    "name": "Name",
-    "logo": "Logo",
-    "companyLogo": "Logo",
-    "url": "URL",
-    "portalRoles": "Rollen",
-    "isActive": "Ist aktiv",
-    "isDefault": "Ist Standard",
-    "tabList": "Menüoptionen",
-    "quickCreateList": "Liste Schnellerstellung",
-    "theme": "Design",
-    "language": "Sprache",
-    "dashboardLayout": "Dashboard Layout",
-    "dateFormat": "Datumsformat",
-    "timeFormat": "Zeitformat",
-    "timeZone": "Zeitzone",
-    "weekStart": "Erster Tag der Woche",
-    "defaultCurrency": "Standardwährung",
-    "customUrl": "Benutzerdefinierte URL",
-    "customId": "Benutzerdefinierte ID",
-    "layoutSet": "Layout-Satz",
-    "authenticationProvider": "Authentifizierungsanbieter",
-    "authTokenLifetime": "Auth Token-Lebensdauer (Stunden)",
-    "authTokenMaxIdleTime": "Auth Token Maximale Leerlaufzeit (Stunden)",
-    "applicationName": "Name der Anwendung"
-  },
-  "links": {
-    "users": "Benutzer",
-    "portalRoles": "Rollen",
-    "notes": "Notizen",
-    "layoutSet": "Layout-Satz",
-    "authenticationProvider": "Authentifizierungsanbieter"
-  },
-  "tooltips": {
-    "portalRoles": "Die spezifizierten Portal-Rollen werden auf alle Benutzer dieses Portals angewendet.",
-    "layoutSet": "Bietet die Möglichkeit, von den Standard-Layouts abweichende Layouts zu haben."
-  },
-  "labels": {
-    "Create Portal": "Portal erstellen",
-    "User Interface": "Benutzeroberfläche",
-    "General": "Allgemein",
-    "Settings": "Einstellungen"
-  }
+    "fields": {
+        "name": "Name",
+        "logo": "Logo",
+        "companyLogo": "Logo",
+        "url": "URL",
+        "portalRoles": "Rollen",
+        "isActive": "Ist aktiv",
+        "isDefault": "Ist Standard",
+        "tabList": "Menüoptionen",
+        "quickCreateList": "Liste Schnellerstellung",
+        "theme": "Design",
+        "language": "Sprache",
+        "dashboardLayout": "Dashboard Layout",
+        "dateFormat": "Datumsformat",
+        "timeFormat": "Zeitformat",
+        "timeZone": "Zeitzone",
+        "weekStart": "Erster Tag der Woche",
+        "defaultCurrency": "Standardwährung",
+        "customUrl": "Benutzerdefinierte URL",
+        "customId": "Benutzerdefinierte ID",
+        "layoutSet": "Layout-Satz",
+        "authenticationProvider": "Authentifizierungsanbieter",
+        "authTokenLifetime": "Auth Token-Lebensdauer (Stunden)",
+        "authTokenMaxIdleTime": "Auth Token Maximale Leerlaufzeit (Stunden)",
+        "applicationName": "Name der Anwendung"
+    },
+    "links": {
+        "users": "Benutzer",
+        "portalRoles": "Rollen",
+        "notes": "Notizen",
+        "layoutSet": "Layout-Satz",
+        "authenticationProvider": "Authentifizierungsanbieter"
+    },
+    "tooltips": {
+        "portalRoles": "Die spezifizierten Portal-Rollen werden auf alle Benutzer dieses Portals angewendet.",
+        "layoutSet": "Bietet die Möglichkeit, von den Standard-Layouts abweichende Layouts zu haben."
+    },
+    "labels": {
+        "Create Portal": "Portal erstellen",
+        "User Interface": "Benutzeroberfläche",
+        "General": "Allgemein",
+        "Settings": "Einstellungen"
+    }
 }

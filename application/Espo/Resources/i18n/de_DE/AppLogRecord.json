@@ -1,15 +1,15 @@
 {
-  "fields": {
-    "message": "Nachricht",
-    "code": "Code",
-    "level": "Stufe",
-    "exceptionClass": "Ausnahmeklasse",
-    "file": "Datei",
-    "line": "Zeile",
-    "requestMethod": "Anfrage-Methode",
-    "requestResourcePath": "Angeforderter Ressourcenpfad"
-  },
-  "presetFilters": {
-    "errors": "Fehler"
-  }
+    "fields": {
+        "message": "Nachricht",
+        "code": "Code",
+        "level": "Stufe",
+        "exceptionClass": "Ausnahmeklasse",
+        "file": "Datei",
+        "line": "Zeile",
+        "requestMethod": "Anfrage-Methode",
+        "requestResourcePath": "Angeforderter Ressourcenpfad"
+    },
+    "presetFilters": {
+        "errors": "Fehler"
+    }
 }

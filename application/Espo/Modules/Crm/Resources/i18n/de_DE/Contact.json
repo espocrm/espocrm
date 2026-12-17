@@ -1,57 +1,57 @@
 {
-  "fields": {
-    "name": "Name",
-    "emailAddress": "E-Mail",
-    "accountRole": "Funktion",
-    "account": "Firma",
-    "accounts": "Firmen",
-    "phoneNumber": "Telefon",
-    "accountType": "Firmentyp",
-    "doNotCall": "Anrufe unerwünscht",
-    "address": "Adresse",
-    "opportunityRole": "Verkaufschance Rolle",
-    "description": "Beschreibung",
-    "campaign": "Kampagne",
-    "targetLists": "Kontaktlisten",
-    "targetList": "Kontaktliste",
-    "portalUser": "Portalbenutzer",
-    "originalLead": "Ursprünglicher Interessent",
-    "acceptanceStatus": "Akzeptanzstatus",
-    "accountIsInactive": "Inaktives Konto",
-    "acceptanceStatusMeetings": "Akzeptanzstatus (Meetings)",
-    "acceptanceStatusCalls": "Akzeptanzstatus (Anrufe)",
-    "title": "Firmenfunktion",
-    "hasPortalUser": "Hat Portalbenutzer",
-    "originalEmail": "Ursprüngliche E-Mail"
-  },
-  "links": {
-    "opportunities": "Verkaufschancen",
-    "cases": "Fälle",
-    "targetLists": "Kontaktlisten",
-    "campaignLogRecords": "Kampagnen Log",
-    "campaign": "Kampagne",
-    "account": "Firma (Primär)",
-    "accounts": "Firmen",
-    "casesPrimary": "Fälle (Primär)",
-    "portalUser": "Portalbenutzer",
-    "originalLead": "Ursprünglicher Interessent",
-    "documents": "Dokumente",
-    "tasksPrimary": "Aufgaben (erweitert)",
-    "opportunitiesPrimary": "Chancen (primär)"
-  },
-  "labels": {
-    "Create Contact": "Kontakt erstellen"
-  },
-  "options": {
-    "opportunityRole": {
-      "Decision Maker": "Entscheider",
-      "Evaluator": "Vorentscheider",
-      "Influencer": "Einflussreiche Person"
+    "fields": {
+        "name": "Name",
+        "emailAddress": "E-Mail",
+        "accountRole": "Funktion",
+        "account": "Firma",
+        "accounts": "Firmen",
+        "phoneNumber": "Telefon",
+        "accountType": "Firmentyp",
+        "doNotCall": "Anrufe unerwünscht",
+        "address": "Adresse",
+        "opportunityRole": "Verkaufschance Rolle",
+        "description": "Beschreibung",
+        "campaign": "Kampagne",
+        "targetLists": "Kontaktlisten",
+        "targetList": "Kontaktliste",
+        "portalUser": "Portalbenutzer",
+        "originalLead": "Ursprünglicher Interessent",
+        "acceptanceStatus": "Akzeptanzstatus",
+        "accountIsInactive": "Inaktives Konto",
+        "acceptanceStatusMeetings": "Akzeptanzstatus (Meetings)",
+        "acceptanceStatusCalls": "Akzeptanzstatus (Anrufe)",
+        "title": "Firmenfunktion",
+        "hasPortalUser": "Hat Portalbenutzer",
+        "originalEmail": "Ursprüngliche E-Mail"
+    },
+    "links": {
+        "opportunities": "Verkaufschancen",
+        "cases": "Fälle",
+        "targetLists": "Kontaktlisten",
+        "campaignLogRecords": "Kampagnen Log",
+        "campaign": "Kampagne",
+        "account": "Firma (Primär)",
+        "accounts": "Firmen",
+        "casesPrimary": "Fälle (Primär)",
+        "portalUser": "Portalbenutzer",
+        "originalLead": "Ursprünglicher Interessent",
+        "documents": "Dokumente",
+        "tasksPrimary": "Aufgaben (erweitert)",
+        "opportunitiesPrimary": "Chancen (primär)"
+    },
+    "labels": {
+        "Create Contact": "Kontakt erstellen"
+    },
+    "options": {
+        "opportunityRole": {
+            "Decision Maker": "Entscheider",
+            "Evaluator": "Vorentscheider",
+            "Influencer": "Einflussreiche Person"
+        }
+    },
+    "presetFilters": {
+        "portalUsers": "Portalbenutzer",
+        "notPortalUsers": "Keine Portalbenutzer",
+        "accountActive": "Aktive Beziehung"
     }
-  },
-  "presetFilters": {
-    "portalUsers": "Portalbenutzer",
-    "notPortalUsers": "Keine Portalbenutzer",
-    "accountActive": "Aktive Beziehung"
-  }
 }

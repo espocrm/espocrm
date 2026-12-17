@@ -1,15 +1,15 @@
 {
-  "labels": {
-    "Primary": "Primär",
-    "Opted Out": "Opt-Out gesetzt",
-    "Invalid": "Ungültig"
-  },
-  "fields": {
-    "optOut": "Opted Out",
-    "invalid": "Ungültig",
-    "lower": "Name in Kleinbuchstaben"
-  },
-  "presetFilters": {
-    "orphan": "Verwaist"
-  }
+    "labels": {
+        "Primary": "Primär",
+        "Opted Out": "Opt-Out gesetzt",
+        "Invalid": "Ungültig"
+    },
+    "fields": {
+        "optOut": "Opted Out",
+        "invalid": "Ungültig",
+        "lower": "Name in Kleinbuchstaben"
+    },
+    "presetFilters": {
+        "orphan": "Verwaist"
+    }
 }

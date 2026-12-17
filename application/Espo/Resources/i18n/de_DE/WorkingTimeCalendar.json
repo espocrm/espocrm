@@ -1,31 +1,31 @@
 {
-  "labels": {
-    "Create WorkingTimeCalendar": "Kalender erstellen"
-  },
-  "fields": {
-    "timeZone": "Zeitzone",
-    "timeRanges": "Arbeitstag Zeitplan",
-    "weekday0": "So",
-    "weekday1": "Mo",
-    "weekday2": "Di",
-    "weekday3": "Mi",
-    "weekday4": "Do",
-    "weekday5": "Fr",
-    "weekday6": "Sa",
-    "weekday0TimeRanges": "So Zeitplan",
-    "weekday1TimeRanges": "Mo Zeitplan",
-    "weekday2TimeRanges": "Di Zeitplan",
-    "weekday3TimeRanges": "Mi Zeitplan",
-    "weekday4TimeRanges": "Do Zeitplan",
-    "weekday5TimeRanges": "Fr Zeitplan",
-    "weekday6TimeRanges": "Sa Zeitplan",
-    "isDefault": "Ist Standard"
-  },
-  "links": {
-    "ranges": "Ausnahmen",
-    "users": "Benutzer"
-  },
-  "tooltips": {
-    "isDefault": "Gibt an, ob dieser Kalender der Systemstandard ist. Der Standard-Arbeitszeitkalender kann unter „Administration > Einstellungen > Arbeitszeitkalender“ konfiguriert werden."
-  }
+    "labels": {
+        "Create WorkingTimeCalendar": "Kalender erstellen"
+    },
+    "fields": {
+        "timeZone": "Zeitzone",
+        "timeRanges": "Arbeitstag Zeitplan",
+        "weekday0": "So",
+        "weekday1": "Mo",
+        "weekday2": "Di",
+        "weekday3": "Mi",
+        "weekday4": "Do",
+        "weekday5": "Fr",
+        "weekday6": "Sa",
+        "weekday0TimeRanges": "So Zeitplan",
+        "weekday1TimeRanges": "Mo Zeitplan",
+        "weekday2TimeRanges": "Di Zeitplan",
+        "weekday3TimeRanges": "Mi Zeitplan",
+        "weekday4TimeRanges": "Do Zeitplan",
+        "weekday5TimeRanges": "Fr Zeitplan",
+        "weekday6TimeRanges": "Sa Zeitplan",
+        "isDefault": "Ist Standard"
+    },
+    "links": {
+        "ranges": "Ausnahmen",
+        "users": "Benutzer"
+    },
+    "tooltips": {
+        "isDefault": "Gibt an, ob dieser Kalender der Systemstandard ist. Der Standard-Arbeitszeitkalender kann unter „Administration > Einstellungen > Arbeitszeitkalender“ konfiguriert werden."
+    }
 }

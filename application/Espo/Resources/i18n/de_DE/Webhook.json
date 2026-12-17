@@ -1,22 +1,22 @@
 {
-  "labels": {
-    "Create Webhook": "Webhook erstellen"
-  },
-  "fields": {
-    "event": "Ereignis",
-    "url": "URL",
-    "isActive": "ist aktiv\n",
-    "user": "API-Benutzer",
-    "entityType": "Entitätstyp",
-    "field": "Feld",
-    "secretKey": "Geheimer Schlüssel",
-    "skipOwn": "Eigene überspringen"
-  },
-  "links": {
-    "user": "Benutzer",
-    "queueItems": "Elemente in Warteschlange"
-  },
-  "tooltips": {
-    "skipOwn": "Nicht senden, wenn das Ereignis vom Benutzer ausgelöst wurde, dem der Webhook gehört."
-  }
+    "labels": {
+        "Create Webhook": "Webhook erstellen"
+    },
+    "fields": {
+        "event": "Ereignis",
+        "url": "URL",
+        "isActive": "ist aktiv\n",
+        "user": "API-Benutzer",
+        "entityType": "Entitätstyp",
+        "field": "Feld",
+        "secretKey": "Geheimer Schlüssel",
+        "skipOwn": "Eigene überspringen"
+    },
+    "links": {
+        "user": "Benutzer",
+        "queueItems": "Elemente in Warteschlange"
+    },
+    "tooltips": {
+        "skipOwn": "Nicht senden, wenn das Ereignis vom Benutzer ausgelöst wurde, dem der Webhook gehört."
+    }
 }

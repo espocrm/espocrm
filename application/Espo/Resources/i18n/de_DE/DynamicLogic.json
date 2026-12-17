@@ -1,36 +1,36 @@
 {
-  "options": {
-    "operators": {
-      "equals": "Ist gleich",
-      "notEquals": "Ist nicht gleich",
-      "greaterThan": "Größer als",
-      "lessThan": "Kleiner als",
-      "greaterThanOrEquals": "Größer oder gleich",
-      "lessThanOrEquals": "Kleiner oder gleich",
-      "in": "In",
-      "notIn": "Nicht in",
-      "inPast": "Ist in der Vergangenheit",
-      "inFuture": "Ist in der Zukunft",
-      "isToday": "Ist heute",
-      "isTrue": "Ist wahr",
-      "isFalse": "Ist falsch",
-      "isEmpty": "Ist leer",
-      "isNotEmpty": "Ist nicht leer",
-      "contains": "Enthält",
-      "has": "Enthält",
-      "notContains": "Enthält nicht",
-      "notHas": "Enthält nicht",
-      "startsWith": "Beginnt mit",
-      "endsWith": "Endet mit",
-      "matches": "Matches (reg exp)"
+    "options": {
+        "operators": {
+            "equals": "Ist gleich",
+            "notEquals": "Ist nicht gleich",
+            "greaterThan": "Größer als",
+            "lessThan": "Kleiner als",
+            "greaterThanOrEquals": "Größer oder gleich",
+            "lessThanOrEquals": "Kleiner oder gleich",
+            "in": "In",
+            "notIn": "Nicht in",
+            "inPast": "Ist in der Vergangenheit",
+            "inFuture": "Ist in der Zukunft",
+            "isToday": "Ist heute",
+            "isTrue": "Ist wahr",
+            "isFalse": "Ist falsch",
+            "isEmpty": "Ist leer",
+            "isNotEmpty": "Ist nicht leer",
+            "contains": "Enthält",
+            "has": "Enthält",
+            "notContains": "Enthält nicht",
+            "notHas": "Enthält nicht",
+            "startsWith": "Beginnt mit",
+            "endsWith": "Endet mit",
+            "matches": "Matches (reg exp)"
+        }
+    },
+    "labels": {
+        "Field": "Feld"
+    },
+    "fields": {
+        "localField": "Lokales Feld",
+        "foreignField": "Fremdfeld",
+        "matchRequired": "Übereinstimmung erforderlich"
     }
-  },
-  "labels": {
-    "Field": "Feld"
-  },
-  "fields": {
-    "localField": "Lokales Feld",
-    "foreignField": "Fremdfeld",
-    "matchRequired": "Übereinstimmung erforderlich"
-  }
 }
