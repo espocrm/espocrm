@@ -14,7 +14,7 @@
     "build-offline-test": "grunt offline-test",
     "build-frontend": "grunt internal",
     "frontend-transpile": "grunt transpile",
-    "release": "release",
+    "release": "grunt release",
     "js-tests": "node --test \"js/test/**/*.test.js\"",
     "sa": "php vendor/bin/phpstan",
     "unit-tests": "php vendor/bin/phpunit ./tests/unit",
