@@ -202,15 +202,41 @@ class RecordController extends Controller {
             this.createViewView.call(this, options, model);
         };
 
+        const showDeletedView = (model, isPrepared = false) => {
+            this.clearStoredMainView('view');
+
+            this.listenToOnce(model, 'after:restore-deleted', () => {
+                createView(model);
+            });
+
+            if (!isPrepared) {
+                this.prepareModelView(model, options);
+            }
+
+            this.createViewView(options, model, 'views/deleted-detail');
+        };
+
         if ('model' in options) {
             const model = options.model;
+
+            if (model.get('deleted')) {
+                showDeletedView(model);
+
+                return;
+            }
 
             createView(model);
 
             this.showLoadingNotification();
 
             model.fetch()
-                .then(() => this.hideLoadingNotification())
+                .then(() => {
+                    this.hideLoadingNotification();
+
+                    if (model.get('deleted')) {
+                        showDeletedView(model, true);
+                    }
+                })
                 .catch(xhr => {
                     if (
                         xhr.status === 403 &&
@@ -241,12 +267,7 @@ class RecordController extends Controller {
                     this.hideLoadingNotification();
 
                     if (model.get('deleted')) {
-                        this.listenToOnce(model, 'after:restore-deleted', () => {
-                            createView(model);
-                        });
-
-                        this.prepareModelView(model, options);
-                        this.createViewView(options, model, 'views/deleted-detail');
+                        showDeletedView(model);
 
                         return;
                     }
