@@ -60,19 +60,19 @@ class PostErase implements Action
         $entityType = $request->getRouteParam('entityType') ?? throw new BadRequest();
         $id = $request->getRouteParam('id') ?? throw new BadRequest();
 
-        $fieldList = $request->getParsedBody()->fieldList ?? null;
+        $fields = $request->getParsedBody()->fields ?? null;
 
-        if (!$fieldList || !is_array($fieldList)) {
-            throw new BadRequest("No fieldList.");
+        if (!$fields || !is_array($fields)) {
+            throw new BadRequest("No fields.");
         }
 
-        foreach ($fieldList as $field) {
+        foreach ($fields as $field) {
             if (!is_string($field)) {
-                throw new BadRequest("Bad fieldList.");
+                throw new BadRequest("Bad fields.");
             }
         }
 
-        $this->eraser->erase($entityType, $id, $fieldList);
+        $this->eraser->erase($entityType, $id, $fields);
 
         return ResponseComposer::json(true);
     }

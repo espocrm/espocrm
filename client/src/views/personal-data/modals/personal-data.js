@@ -90,7 +90,7 @@ export default class extends ModalView {
             this.disableButton('erase');
 
             Espo.Ajax.postRequest(`DataPrivacy/${this.scope}/${this.model.id}/erase`, {
-                fieldList: this.fieldList,
+                fields: this.fieldList,
             }).then(() => {
                 Espo.Ui.success(this.translate('Done'));
 
