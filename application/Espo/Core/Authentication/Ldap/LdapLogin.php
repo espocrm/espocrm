@@ -37,6 +37,7 @@ use Espo\Core\FieldProcessing\PhoneNumber\Saver as PhoneNumberSaver;
 use Espo\Core\FieldProcessing\Saver\Params as SaverParams;
 use Espo\Core\Api\Request;
 use Espo\Core\Authentication\AuthToken\AuthToken;
+use Espo\Core\Authentication\Helper\UserFinder;
 use Espo\Core\Authentication\Ldap\Client as Client;
 use Espo\Core\Authentication\Ldap\ClientFactory as ClientFactory;
 use Espo\Core\Authentication\Ldap\Utils as LDAPUtils;
@@ -83,6 +84,7 @@ class LdapLogin implements Login
         private EmailAddressSaver $emailAddressSaver,
         private PhoneNumberSaver $phoneNumberSaver,
         private Util $util,
+        private UserFinder $userFinder,
         private bool $isPortal = false
     ) {
         $this->language = $defaultLanguage;
@@ -309,26 +311,24 @@ class LdapLogin implements Login
             return null;
         }
 
-        /** @var ?User */
-        return $this->entityManager
-            ->getRDBRepository(User::ENTITY_TYPE)
-            ->where([
-                'userName' => $username,
-            ])
-            ->findOne();
+        return $this->userFinder->findByAuthTokenData(
+            username: $username,
+            id: $userId,
+            passwordVersion: $authToken->getPasswordVersion(),
+        );
     }
 
     private function adminLogin(string $username, #[SensitiveParameter] string $password): ?User
     {
-        $user = $this->entityManager
-            ->getRDBRepositoryByClass(User::class)
-            ->where([
-                'userName' => $username,
-                'type' => [User::TYPE_ADMIN, User::TYPE_SUPER_ADMIN],
-            ])
-            ->findOne();
+        $user = $this->userFinder->find($username);
 
-        if (!$user) {
+        if (
+            !$user ||
+            !in_array($user->getType(), [
+                User::TYPE_ADMIN,
+                User::TYPE_SUPER_ADMIN,
+            ])
+        ) {
             return null;
         }
 
