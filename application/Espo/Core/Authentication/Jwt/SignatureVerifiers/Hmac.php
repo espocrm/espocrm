@@ -80,6 +80,6 @@ class Hmac implements SignatureVerifier
 
         $hash = hash_hmac($functionAlgorithm, $input, $this->key, true);
 
-        return $hash === $signature;
+        return hash_equals($hash, $signature);
     }
 }
