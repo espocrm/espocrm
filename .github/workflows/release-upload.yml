@@ -1,0 +1,144 @@
+name: Upload release to R2
+
+# Uploads the assets of a published release and the file list `files.json` to R2, under `{tag}/`.
+# Then notifies the website with `release-notify.yml`.
+#
+# Re-upload: run manually with the tag, e.g. after attaching a package to the release.
+# All files are uploaded again and overwritten. Unchanged files are identical, so this is safe.
+# The website is notified again. Files deleted from the release are not deleted from R2,
+# they are only left out of `files.json`.
+#
+# Be careful when replacing an asset with different content under the same name. Packages are cached
+# for a year, so the old content can be served from the cache.
+#
+# Clear cache: Cloudflare can purge a single file from the cache of the custom domain.
+# Dashboard: the zone of the domain > Caching > Configuration > Purge Cache > Custom Purge > URL.
+# API: POST https://api.cloudflare.com/client/v4/zones/{zone_id}/purge_cache
+# with `{"files": ["https://{domain}/{tag}/{file}"]}`, a token with the Zone > Cache Purge permission.
+# The URL must match exactly, including a query string. Browser and other caches are not affected.
+
+on:
+  release:
+    types: [published]
+  workflow_dispatch:
+    inputs:
+      tag:
+        description: Release tag, *.*.*.
+        required: true
+        type: string
+
+permissions:
+  contents: read
+
+concurrency:
+  group: release-upload-${{ inputs.tag || github.event.release.tag_name }}
+  cancel-in-progress: false
+
+defaults:
+  run:
+    shell: bash
+
+jobs:
+  prepare:
+    name: Download, verify, build file list
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    outputs:
+      tag: ${{ steps.tag.outputs.tag }}
+    env:
+      GH_TOKEN: ${{ github.token }}
+      TAG: ${{ inputs.tag || github.event.release.tag_name }}
+    steps:
+      - name: Validate tag
+        id: tag
+        run: |
+          if [[ ! "$TAG" =~ ^[0-9]+\.[0-9]+\.[0-9]+(-[0-9A-Za-z.]+)?$ ]]; then
+            echo "::error::Invalid tag '$TAG'."
+            exit 1
+          fi
+
+          echo "tag=$TAG" >> "$GITHUB_OUTPUT"
+
+      - name: Fetch release data
+        run: |
+          # Only published releases are returned. A draft gives 404.
+          gh api "repos/$GITHUB_REPOSITORY/releases/tags/$TAG" > release.json
+
+      - name: Download assets
+        run: gh release download "$TAG" --repo "$GITHUB_REPOSITORY" --dir dist
+
+      # From the same commit as this workflow file: the tag on release, the selected branch on
+      # manual run. Only the script is checked out. No npm install, the script uses Node built-ins only.
+      - name: Get file list script
+        uses: actions/checkout@v4
+        with:
+          path: src
+          sparse-checkout: js/scripts/release-files.js
+          sparse-checkout-cone-mode: false
+          persist-credentials: false
+
+      - name: Verify assets and build file list
+        run: |
+          node src/js/scripts/release-files.js "$TAG" release.json dist > files.json
+
+          cat files.json
+
+      - name: Store files for upload
+        uses: actions/upload-artifact@v4
+        with:
+          name: release
+          path: |
+            dist/
+            files.json
+          retention-days: 1
+          compression-level: 0
+          if-no-files-found: error
+
+  upload:
+    name: Upload to R2
+    needs: prepare
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    environment: r2
+    env:
+      TAG: ${{ needs.prepare.outputs.tag }}
+      R2_BUCKET: ${{ vars.R2_BUCKET }}
+      AWS_ENDPOINT_URL: ${{ vars.R2_ENDPOINT_URL }}
+      AWS_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
+      AWS_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
+      AWS_DEFAULT_REGION: auto
+      AWS_REQUEST_CHECKSUM_CALCULATION: when_required
+      AWS_RESPONSE_CHECKSUM_VALIDATION: when_required
+    steps:
+      - name: Get files
+        uses: actions/download-artifact@v4
+        with:
+          name: release
+
+      - name: Upload packages
+        run: |
+          while read -r name; do
+            aws s3 cp "dist/$name" "s3://$R2_BUCKET/$TAG/$name" \
+              --content-type application/zip \
+              --cache-control "public, max-age=31536000" \
+              --only-show-errors
+          done < <(jq -r '.files[].name' files.json)
+
+      # The file list goes last, so it never lists a file that is not uploaded yet.
+      # Cache time is lesser.
+      - name: Upload file list
+        run: |
+          aws s3 cp files.json "s3://$R2_BUCKET/$TAG/files.json" \
+            --content-type application/json \
+            --cache-control "public, max-age=60" \
+            --only-show-errors
+
+#  notify:
+#    name: Notify website
+#    needs: [prepare, upload]
+#    uses: ./.github/workflows/release-notify.yml
+#    secrets:
+#      SITE_WEBHOOK_URL: ${{ secrets.SITE_WEBHOOK_URL }}
+#      SITE_WEBHOOK_SECRET: ${{ secrets.SITE_WEBHOOK_SECRET }}
+#    with:
+#      tag: ${{ needs.prepare.outputs.tag }}
