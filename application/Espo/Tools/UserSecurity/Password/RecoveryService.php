@@ -41,6 +41,7 @@ use Espo\Core\Mail\Exceptions\NoSmtp;
 use Espo\Core\Mail\Exceptions\SendingError;
 use Espo\Core\Mail\SmtpParams;
 use Espo\Core\Utils\Config\ApplicationConfig;
+use Espo\Core\Utils\DateTime\Clock;
 use Espo\Core\Utils\Util;
 use Espo\Entities\Email;
 use Espo\Entities\EmailAddress;
@@ -86,6 +87,7 @@ class RecoveryService
         private AuthenticationMethodProvider $authenticationMethodProvider,
         private UrlValidator $urlValidator,
         private ApplicationConfig $applicationConfig,
+        private Clock $clock,
     ) {}
 
     /**
@@ -104,6 +106,10 @@ class RecoveryService
 
         if (!$request) {
             throw new NotFound("Password recovery: Request not found by ID.");
+        }
+
+        if ($this->isExpired($request)) {
+            throw new NotFound("Password recovery: Request not found.");
         }
 
         $request->getUserId();
@@ -130,9 +136,7 @@ class RecoveryService
      */
     public function request(string $emailAddress, string $userName, ?string $url): bool
     {
-        $config = $this->config;
-
-        $noExposure = $config->get('passwordRecoveryNoExposure') ?? false;
+        $noExposure = $this->config->get('passwordRecoveryNoExposure') ?? false;
 
         $this->assertNotDisabled();
 
@@ -174,7 +178,7 @@ class RecoveryService
             return false;
         }
 
-        if ($config->get('passwordRecoveryForInternalUsersDisabled')) {
+        if ($this->config->get('passwordRecoveryForInternalUsersDisabled')) {
             if ($user->isRegular() || $user->isAdmin()) {
                 $this->fail("User $userId is not allowed, disabled for internal users.");
 
@@ -182,7 +186,7 @@ class RecoveryService
             }
         }
 
-        if ($config->get('passwordRecoveryForAdminDisabled')) {
+        if ($this->config->get('passwordRecoveryForAdminDisabled')) {
             if ($user->isAdmin()) {
                 $this->fail("User $userId is not allowed, disabled for admin users.");
 
@@ -206,9 +210,17 @@ class RecoveryService
             }
         }
 
+        $now = DateTime::fromDateTime($this->clock->now());
+
         $existingRequest = $this->entityManager
             ->getRDBRepositoryByClass(PasswordChangeRequest::class)
-            ->where([PasswordChangeRequest::ATTR_USER_ID=> $user->getId()])
+            ->where([
+                PasswordChangeRequest::ATTR_USER_ID => $user->getId(),
+                'OR' => [
+                    PasswordChangeRequest::FIELD_EXPIRES_AT => null,
+                    PasswordChangeRequest::FIELD_EXPIRES_AT . '>=' => $now->toString(),
+                ],
+            ])
             ->findOne();
 
         if ($existingRequest) {
@@ -221,7 +233,9 @@ class RecoveryService
             return false;
         }
 
-        $request = $this->createRequestNoSave($user, $url);
+        $lifetime = $this->getRecoveryLifetime();
+
+        $request = $this->createRequestNoSave($user, $url, $lifetime);
 
         $microtime = microtime(true);
 
@@ -237,8 +251,6 @@ class RecoveryService
 
         $this->entityManager->saveEntity($request);
 
-        $lifetime = $config->get('passwordRecoveryRequestLifetime') ?? self::REQUEST_LIFETIME;
-
         $this->createCleanupRequestJob($request->getId(), $lifetime);
 
         $timeDiff = $this->getDelay() - floor((microtime(true) - $microtime) / 1000);
@@ -253,12 +265,19 @@ class RecoveryService
     /**
      * @throws Error
      */
-    private function createRequestNoSave(User $user, ?string $url = null): PasswordChangeRequest
+    private function createRequestNoSave(User $user, ?string $url, ?string $lifetime): PasswordChangeRequest
     {
         $this->checkUser($user);
 
+        $expiresAt = null;
+
+        if ($lifetime !== null) {
+            $expiresAt = DateTime::fromDateTime($this->clock->now())->modify('+' . $lifetime);
+        }
+
         return $this->entityManager->getRDBRepositoryByClass(PasswordChangeRequest::class)->getNew()
             ->setUserId($user->getId())
+            ->setExpiresAt($expiresAt)
             ->setRequestId(Util::generateCryptId())
             ->setUrl($url);
     }
@@ -270,11 +289,11 @@ class RecoveryService
     {
         $this->checkUser($user);
 
-        $entity = $this->createRequestNoSave($user, $url);
+        $lifetime = $this->getNewUserLifetime();
+
+        $entity = $this->createRequestNoSave($user, $url, $lifetime);
 
         $this->entityManager->saveEntity($entity);
-
-        $lifetime = $this->config->get('passwordChangeRequestNewUserLifetime') ?? self::NEW_USER_REQUEST_LIFETIME;
 
         $this->createCleanupRequestJob($entity->getId(), $lifetime);
 
@@ -295,12 +314,11 @@ class RecoveryService
 
         $emailAddress = $user->getEmailAddressGroup()->getPrimary()->getAddress();
 
-        $entity = $this->createRequestNoSave($user, $url);
+        $lifetime = $this->getExistingUserLifetime();
+
+        $entity = $this->createRequestNoSave($user, $url, $lifetime);
 
         $this->entityManager->saveEntity($entity);
-
-        $lifetime = $this->config->get('passwordChangeRequestExistingUserLifetime') ??
-            self::EXISTING_USER_REQUEST_LIFETIME;
 
         $this->createCleanupRequestJob($entity->getId(), $lifetime);
 
@@ -604,5 +622,28 @@ class RecoveryService
                 )
             )
             ->findOne();
+    }
+
+    private function getRecoveryLifetime(): string
+    {
+        return $this->config->get('passwordRecoveryRequestLifetime') ?? self::REQUEST_LIFETIME;
+    }
+
+    private function getNewUserLifetime(): string
+    {
+        return $this->config->get('passwordChangeRequestNewUserLifetime') ?? self::NEW_USER_REQUEST_LIFETIME;
+    }
+
+    private function getExistingUserLifetime(): string
+    {
+        return $this->config->get('passwordChangeRequestExistingUserLifetime') ??
+            self::EXISTING_USER_REQUEST_LIFETIME;
+    }
+
+    private function isExpired(PasswordChangeRequest $request): bool
+    {
+        $now = DateTime::fromDateTime($this->clock->now());
+
+        return $request->getExpiresAt() && $request->getExpiresAt()->isLessThan($now);
     }
 }

@@ -31,15 +31,22 @@ namespace tests\integration\Espo\Tools\UserSecurity;
 
 use Espo\Core\Authentication\AuthToken\Data;
 use Espo\Core\Authentication\AuthToken\Manager;
+use Espo\Core\Binding\Binder;
+use Espo\Core\Exceptions\ForbiddenSilent;
 use Espo\Core\Exceptions\NotFound;
+use Espo\Core\Field\DateTime;
 use Espo\Core\Field\EmailAddress;
 use Espo\Core\Field\EmailAddressGroup;
+use Espo\Core\Mail\EmailSender;
+use Espo\Core\Mail\Sender;
+use Espo\Core\Utils\DateTime\Clock;
 use Espo\Core\Utils\Json;
 use Espo\Core\Utils\PasswordHash;
 use Espo\Entities\AuthToken;
 use Espo\Entities\EmailAddress as EmailAddressEntity;
 use Espo\Entities\PasswordChangeRequest;
 use Espo\Entities\User;
+use Espo\EntryPoints\ChangePassword;
 use Espo\ORM\Name\Attribute;
 use Espo\ORM\Query\UpdateBuilder;
 use Espo\Tools\OAuthServer\Entities\AccessToken;
@@ -206,6 +213,222 @@ class PasswordRecoveryTest extends BaseTestCase
         $this->assertTrue($this->fetchAuthToken($otherAuthToken)->isActive());
         $this->assertFalse($otherRefreshToken->isRevoked());
         $this->assertFalse($otherAccessToken->isRevoked());
+    }
+
+    /**
+     * Expiration must work without the cleanup job being run.
+     *
+     * @noinspection PhpUnhandledExceptionInspection
+     */
+    public function testRequestExpiration(): void
+    {
+        $now = DateTime::fromString('2026-01-01 10:00:00');
+        $sentCount = 0;
+
+        $this->reCreateApplicationWithClockAndSender($now, $sentCount);
+
+        $em = $this->getEntityManager();
+
+        $user = $this->createRecoveryUser();
+
+        $service = $this->getInjectableFactory()->create(RecoveryService::class);
+
+        $this->assertTrue($service->request('test.user@example.com', 'test-user', null));
+        $this->assertEquals(1, $sentCount);
+
+        $request = $em->getRDBRepositoryByClass(PasswordChangeRequest::class)
+            ->where([PasswordChangeRequest::ATTR_USER_ID => $user->getId()])
+            ->findOne();
+
+        $this->assertNotNull($request);
+        $this->assertEquals('2026-01-01 13:00:00', $request->getExpiresAt()?->toString());
+
+        // Not expired yet.
+        $now = DateTime::fromString('2026-01-01 11:00:00');
+
+        try {
+            $service->request('test.user@example.com', 'test-user', null);
+
+            $this->fail("A second request allowed while the first one is not expired.");
+        } catch (ForbiddenSilent $e) {
+            $this->assertEquals('Already-Sent', $e->getMessage());
+        }
+
+        $this->assertEquals(1, $sentCount);
+        $this->assertEquals($request->getId(), $service->getRequest($request->getRequestId())->getId());
+
+        // The last valid moment.
+        $now = DateTime::fromString('2026-01-01 13:00:00');
+
+        $this->assertEquals($request->getId(), $service->getRequest($request->getRequestId())->getId());
+
+        // Expired. The cleanup job has not run, the record still exists.
+        $now = DateTime::fromString('2026-01-01 13:00:01');
+
+        try {
+            $service->getRequest($request->getRequestId());
+
+            $this->fail("An expired request is found.");
+        } catch (NotFound) {}
+
+        $this->assertNotNull($em->getEntityById(PasswordChangeRequest::ENTITY_TYPE, $request->getId()));
+
+        // An expired request does not block a new one.
+        $this->assertTrue($service->request('test.user@example.com', 'test-user', null));
+        $this->assertEquals(2, $sentCount);
+
+        $newRequest = $em->getRDBRepositoryByClass(PasswordChangeRequest::class)
+            ->where([
+                PasswordChangeRequest::ATTR_USER_ID => $user->getId(),
+                Attribute::ID . '!=' => $request->getId(),
+            ])
+            ->findOne();
+
+        $this->assertNotNull($newRequest);
+        $this->assertEquals('2026-01-01 16:00:01', $newRequest->getExpiresAt()?->toString());
+        $this->assertEquals($newRequest->getId(), $service->getRequest($newRequest->getRequestId())->getId());
+    }
+
+    /**
+     * @noinspection PhpUnhandledExceptionInspection
+     */
+    public function testChangePasswordByExpiredRequest(): void
+    {
+        $now = DateTime::fromString('2026-01-01 10:00:00');
+        $sentCount = 0;
+
+        $this->reCreateApplicationWithClockAndSender($now, $sentCount);
+
+        $em = $this->getEntityManager();
+        $if = $this->getInjectableFactory();
+
+        $passwordHash = $if->create(PasswordHash::class);
+
+        $user = $this->createRecoveryUser();
+
+        $user->set(User::FIELD_PASSWORD, $passwordHash->hash('old-password'));
+
+        $em->saveEntity($user);
+
+        $request = $if->create(RecoveryService::class)->createRequestForNewUser($user);
+
+        $this->assertEquals('2026-01-03 10:00:00', $request->getExpiresAt()?->toString());
+
+        $this->assertFalse($this->isChangePasswordPageNotFound($request->getRequestId()));
+
+        $now = DateTime::fromString('2026-01-03 10:00:01');
+
+        $this->assertTrue($this->isChangePasswordPageNotFound($request->getRequestId()));
+
+        $apiRequest = $this->createRequest(
+            method: 'POST',
+            headers: ['Content-Type' => 'application/json'],
+            body: Json::encode([
+                'requestId' => $request->getRequestId(),
+                'password' => 'new-password',
+            ]),
+            resourcePath: '/User/changePasswordByRequest',
+        );
+
+        try {
+            $if->create(PostChangePasswordByRequest::class)->process($apiRequest);
+
+            $this->fail("Password changed by an expired request.");
+        } catch (NotFound) {}
+
+        $em->refreshEntity($user);
+
+        $this->assertTrue($passwordHash->verify('old-password', $user->getPassword()));
+    }
+
+    /**
+     * The clock returns the current value of the passed variable, so tests can move the time.
+     */
+    private function reCreateApplicationWithClockAndSender(DateTime &$now, int &$sentCount): void
+    {
+        $clock = $this->createMock(Clock::class);
+
+        $clock->expects(self::any())
+            ->method('now')
+            ->willReturnCallback(function () use (&$now) {
+                return $now->toDateTime();
+            });
+
+        $sender = $this->createMock(Sender::class);
+
+        $sender->expects(self::any())
+            ->method('send')
+            ->willReturnCallback(function () use (&$sentCount) {
+                $sentCount++;
+            });
+
+        $emailSender = $this->createMock(EmailSender::class);
+
+        $emailSender->expects(self::any())
+            ->method('hasSystemSmtp')
+            ->willReturn(true);
+
+        $emailSender->expects(self::any())
+            ->method('create')
+            ->willReturn($sender);
+
+        $this->reCreateApplication(
+            reuse: true,
+            binding: $this->prepareBinding(function (Binder $binder) use ($clock, $emailSender) {
+                $binder
+                    ->bindInstance(Clock::class, $clock)
+                    ->bindInstance(EmailSender::class, $emailSender);
+            }),
+        );
+    }
+
+    private function createRecoveryUser(): User
+    {
+        $em = $this->getEntityManager();
+
+        $user = $em->getRDBRepositoryByClass(User::class)
+            ->getNew()
+            ->setUserName('test-user')
+            ->setType(User::TYPE_REGULAR)
+            ->setEmailAddressGroup(
+                EmailAddressGroup::create([
+                    EmailAddress::create('test.user@example.com'),
+                ])
+            );
+
+        $em->saveEntity($user);
+
+        return $user;
+    }
+
+    /**
+     * @noinspection PhpUnhandledExceptionInspection
+     */
+    private function isChangePasswordPageNotFound(string $requestId): bool
+    {
+        $request = $this->createRequest(
+            method: 'GET',
+            queryParams: [
+                'entryPoint' => 'changePassword',
+                'id' => $requestId,
+            ],
+        );
+
+        $response = $this->createResponse();
+
+        $this->getInjectableFactory()
+            ->create(ChangePassword::class)
+            ->run($request, $response);
+
+        $body = (string) $response->getBody();
+
+        if (str_contains($body, '"notFound":true')) {
+            return true;
+        }
+
+        $this->assertStringContainsString('"notFound":false', $body);
+
+        return false;
     }
 
     private function createAuthToken(string $userId): string

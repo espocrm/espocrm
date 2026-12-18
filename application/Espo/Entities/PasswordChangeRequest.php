@@ -29,6 +29,7 @@
 
 namespace Espo\Entities;
 
+use Espo\Core\Field\DateTime;
 use Espo\Core\ORM\Entity;
 use UnexpectedValueException;
 
@@ -38,6 +39,9 @@ class PasswordChangeRequest extends Entity
 
     public const string FIELD_REQUEST_ID = 'requestId';
     private const string FIELD_URL = 'url';
+
+    /** @since 11.0 */
+    public const string FIELD_EXPIRES_AT = 'expiresAt';
 
     public const string ATTR_USER_ID = 'userId';
 
@@ -60,6 +64,17 @@ class PasswordChangeRequest extends Entity
         }
 
         return $userId;
+    }
+
+    public function getExpiresAt(): ?DateTime
+    {
+        /** @var ?DateTime */
+        return $this->getValueObject(self::FIELD_EXPIRES_AT);
+    }
+
+    public function setExpiresAt(?DateTime $expiresAt): self
+    {
+        return $this->setValueObject(self::FIELD_EXPIRES_AT, $expiresAt);
     }
 
     public function setRequestId(string $requestId): self

@@ -30,6 +30,8 @@
 namespace Espo\EntryPoints;
 
 use Espo\Core\Exceptions\BadRequest;
+use Espo\Core\Field\DateTime;
+use Espo\Core\Utils\DateTime\Clock;
 use Espo\Entities\PasswordChangeRequest;
 use Espo\Core\Utils\Client\ActionRenderer;
 use Espo\Core\EntryPoint\EntryPoint;
@@ -50,6 +52,7 @@ class ChangePassword implements EntryPoint
         private EntityManager $entityManager,
         private ActionRenderer $actionRenderer,
         private ConfigProvider $configProvider,
+        private Clock $clock,
     ) {}
 
     public function run(Request $request, Response $response): void
@@ -66,6 +69,16 @@ class ChangePassword implements EntryPoint
                 PasswordChangeRequest::FIELD_REQUEST_ID => $requestId,
             ])
             ->findOne();
+
+        $now = DateTime::fromDateTime($this->clock->now());
+
+        if (
+            $passwordChangeRequest &&
+            $passwordChangeRequest->getExpiresAt() &&
+            $passwordChangeRequest->getExpiresAt()->isLessThan($now)
+        ) {
+            $passwordChangeRequest = null;
+        }
 
         $strengthParams = [
             'passwordGenerateLength' => $this->configProvider->getGenerateLength(),
