@@ -5,6 +5,6 @@
 <p>Padre: {{parentName}}</p>
 {{/if}}
 {{#if description}}
-<p>{{{description}}}</p>
+{{markdownText description_RAW}}
 {{/if}}
 <p><a href="{{recordUrl}}">Ver registro</a></p>
