@@ -229,6 +229,78 @@ ul.dropdown-menu {
     }
 }
 
+ul.dropdown-menu {
+    > li.has-sub-dropdown {
+        display: flex;
+
+        &:has(> a:hover) {
+            background-color: var(--dropdown-link-hover-bg);
+        }
+
+        > a {
+            flex: 1 1 auto;
+            min-width: 0;
+            padding-right: var(--4px);
+        }
+
+        > .sub-dropdown {
+            flex: 0 0 auto;
+            position: relative;
+
+            > a.sub-dropdown-toggle {
+                display: block;
+                padding: var(--4px) var(--12px);
+                line-height: var(--line-height-computed);
+                color: var(--gray-soft);
+                cursor: pointer;
+
+                &:hover,
+                &:focus {
+                    color: var(--dropdown-link-hover-color);
+                    text-decoration: none;
+                }
+            }
+
+            &.open > a.sub-dropdown-toggle {
+                color: var(--dropdown-link-hover-color);
+                background-color: var(--dropdown-link-hover-bg);
+            }
+
+            &.open > ul.dropdown-menu {
+                display: block;
+                top: calc((var(--5px) + var(--1px)) * -1);
+                bottom: auto;
+                margin: 0;
+                inset-inline-start: 100%;
+                inset-inline-end: auto;
+            }
+
+            &.open.sub-dropdown-up > ul.dropdown-menu {
+                top: auto;
+                bottom: calc((var(--5px) + var(--1px)) * -1);
+            }
+
+            &.open.sub-dropdown-below > ul.dropdown-menu {
+                top: 100%;
+                bottom: auto;
+                inset-inline-start: auto;
+                inset-inline-end: 0;
+            }
+
+            &.open.sub-dropdown-below.sub-dropdown-up > ul.dropdown-menu {
+                top: auto;
+                bottom: 100%;
+            }
+        }
+    }
+
+    &:has(> li.has-sub-dropdown > a > .check-icon) {
+        > li:not(.has-sub-dropdown) > a {
+            padding-inline-end: calc(var(--32px) + var(--4px));
+        }
+    }
+}
+
 .btn-group.open .dropdown-toggle {
     &.btn-text {
         box-shadow: none;

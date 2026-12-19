@@ -29,6 +29,7 @@
 import View from 'view';
 import StoredTextSearch from 'helpers/misc/stored-text-search';
 import Autocomplete from 'ui/autocomplete';
+import DropdownMenuHelper from 'ui/dropdown-menu';
 import FilterView from 'views/search/filter';
 import SearchManager, {AdvancedFilter} from 'search-manager';
 import Utils from 'utils';
@@ -48,12 +49,21 @@ interface BoolFilterDefs {
     accessDataList?: import('utils').AccessDefs[];
 }
 
+type PresetFilterInternal = {
+    name?: string,
+    label?: string,
+    id?: string,
+    style?: string,
+    isUsers?: boolean,
+} | string;
+
 interface PresetFilter {
     name: string | null;
     label?: string;
     primary?: boolean;
     data?: any;
     style?: string;
+    isUsers?: boolean,
 }
 
 type CreateFilterCallback = (view: import('views/search/filter').default) => void;
@@ -105,14 +115,7 @@ class SearchView extends View<ViewSchema> {
 
     private primary: string | null = null
 
-    private presetFilterList: (
-        {
-            name?: string,
-            label?: string,
-            id?: string,
-            style?: string,
-        } | string
-    )[]
+    private presetFilterList: PresetFilterInternal[]
 
     private advanced: Record<string, AdvancedFilter | Partial<AdvancedFilter> | Record<string, any> | null>
 
@@ -174,6 +177,8 @@ class SearchView extends View<ViewSchema> {
     private addFilterButtonElement: HTMLButtonElement | null;
 
     private filterListElement: HTMLUListElement | null;
+
+    private filterMenuHelper: DropdownMenuHelper | null = null
 
     private fieldQuickSearchInput: HTMLInputElement | null;
 
@@ -432,10 +437,19 @@ class SearchView extends View<ViewSchema> {
 
         this.addHandler('click', '.dropdown-menu a[data-action="savePreset"]', () => this.savePresetHandler())
 
-        this.addHandler('click', '.dropdown-menu a[data-action="removePreset"]', async () => {
+        this.addActionHandler('togglePresetSubDropdown', (e, target) => {
+            e.preventDefault();
+            e.stopPropagation();
+
+            this.filterMenuHelper?.toggleSubDropdown(target.parentElement as HTMLElement);
+        });
+
+        this.addHandler('click', '.dropdown-menu a[data-action="removePreset"]', async (_, target) => {
+            const id = target.dataset.id as string;
+
             await this.confirm({message: this.translate('confirmation', 'messages')});
 
-            this.removePreset(this.presetName!);
+            this.removePreset(id);
         });
 
         this.addHandler('change', '.search-row ul.filter-menu input[data-role="boolFilterCheckbox"]', (e) => {
@@ -522,11 +536,20 @@ class SearchView extends View<ViewSchema> {
             });
         }
 
-        const presets = ((this.getPreferences().get('presetFilters') ?? {})[this.scope] ?? []) as string[];
+        this.getStoredPresets().forEach(item => {
+            const o = (typeof item === 'string') ? {name: item} : item
 
-        presets.forEach(item => {
-            this.presetFilterList.push(item);
+            this.presetFilterList.push({
+                ...o,
+                isUsers: true,
+            });
         });
+    }
+
+    private getStoredPresets(): PresetFilterInternal[]  {
+        const all = this.getPreferences().get('presetFilters') ?? {};
+
+        return (all[this.scope] ?? []) as PresetFilterInternal[];
     }
 
     private setupViewModeDataList() {
@@ -759,7 +782,10 @@ class SearchView extends View<ViewSchema> {
 
         presetFilters[this.scope].push(data);
 
-        this.presetFilterList.push(data);
+        this.presetFilterList.push({
+            ...data,
+            isUsers: true,
+        });
 
         this.getPreferences().once('sync', () => {
             this.getPreferences().trigger('update');
@@ -799,6 +825,12 @@ class SearchView extends View<ViewSchema> {
         this.getPreferences().set('presetFilters', presetFilters);
         this.getPreferences().save({patch: true});
         this.getPreferences().trigger('update');
+
+        if (id !== this.presetName) {
+            this.render();
+
+            return;
+        }
 
         this.presetName = this.primary;
         this.advanced = {};
@@ -848,6 +880,14 @@ class SearchView extends View<ViewSchema> {
         this.controlResetButtonVisibility();
         this.initQuickSearchUi();
         this.initTextSearchAutocomplete();
+
+        const filterMenuElement = this.element.querySelector<HTMLElement>('ul.filter-menu');
+
+        this.filterMenuHelper = filterMenuElement ? new DropdownMenuHelper(filterMenuElement) : null;
+
+        if (this.leftDropdownElement) {
+            $(this.leftDropdownElement).on('hide.bs.dropdown', () => this.filterMenuHelper?.closeSubDropdowns());
+        }
     }
 
     private initTextSearchAutocomplete() {
@@ -1019,13 +1059,11 @@ class SearchView extends View<ViewSchema> {
 
             let label = null;
             let style = 'default';
-            let id = null;
 
             this.presetFilterList.forEach(item => {
                 if (typeof item !== 'string' && item.name === presetName) {
                     label = item.label || false;
                     style = item.style || 'default';
-                    id = item.id;
                 }
             });
 
@@ -1033,11 +1071,6 @@ class SearchView extends View<ViewSchema> {
 
             filterLabel = label;
             filterStyle = style;
-
-            if (id) {
-                this.$el.find('ul.dropdown-menu > li.divider.preset-control').removeClass('hidden');
-                this.$el.find('ul.dropdown-menu > li.preset-control.remove-preset').removeClass('hidden');
-            }
         } else {
             this.advancedFiltersPanelElement.classList.remove('hidden');
 
@@ -1045,7 +1078,6 @@ class SearchView extends View<ViewSchema> {
                 if (!this.disableSavePreset) {
                     this.$el.find('ul.dropdown-menu > li.divider.preset-control').removeClass('hidden');
                     this.$el.find('ul.dropdown-menu > li.preset-control.save-preset').removeClass('hidden');
-                    this.$el.find('ul.dropdown-menu > li.preset-control.remove-preset').addClass('hidden');
                 }
             }
 

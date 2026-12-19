@@ -25,7 +25,9 @@
                             ><div class="item-text">{{translate 'all' category='presetFilters' scope=entityType}}</div></a>
                         </li>
                         {{#each presetFilterList}}
-                        <li>
+                        <li
+                            {{#if isUsers}} class="has-sub-dropdown" {{/if}}
+                        >
                             <a
                                 class="preset"
                                 tabindex="0"
@@ -37,19 +39,38 @@
                                 {{~#if label}}{{label}}{{else}}{{translate name category='presetFilters' scope=../entityType}}{{/if~}}
                                 </div>
                             </a>
+                            {{#if isUsers}}
+                                <div class="sub-dropdown">
+                                    <a
+                                        class="sub-dropdown-toggle"
+                                        tabindex="0"
+                                        role="button"
+                                        data-action="togglePresetSubDropdown"
+                                    ><span class="fas fa-caret-right fa-sm"></span></a>
+                                    <template>
+                                        <ul class="dropdown-menu">
+                                            <li>
+                                                <a
+                                                    tabindex="0"
+                                                    role="button"
+                                                    data-action="removePreset"
+                                                    data-id="{{id}}"
+                                                >
+                                                    {{~null~}}
+                                                    <span class="item-icon fas fa-times"></span>
+                                                    {{~null~}}
+                                                    <span class="item-text">{{translate 'Remove Filter'}}</span>
+                                                    {{~null~}}
+                                                </a>
+                                            </li>
+                                        </ul>
+                                    </template>
+                                </div>
+                            {{/if}}
                         </li>
                         {{/each}}
                         <li class="divider preset-control hidden"></li>
 
-                        <li class="preset-control remove-preset hidden">
-                            <a tabindex="0" role="button" data-action="removePreset">
-                                {{~null~}}
-                                <span class="item-icon fas fa-times"></span>
-                                {{~null~}}
-                                <span class="item-text">{{translate 'Remove Filter'}}</span>
-                                {{~null~}}
-                            </a>
-                        </li>
                         <li class="preset-control save-preset hidden">
                             <a tabindex="0" role="button" data-action="savePreset">
                                 {{~null~}}
