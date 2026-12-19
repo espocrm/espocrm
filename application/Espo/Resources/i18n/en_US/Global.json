@@ -278,6 +278,7 @@
         "Primary": "Primary",
         "Save Filter": "Save Filter",
         "Rename": "Rename",
+        "Renamed": "Renamed",
         "Ready": "Ready",
         "Administration": "Administration",
         "Run Import": "Run Import",
@@ -488,7 +489,8 @@
         "cannotRemoveLockedRecord": "Cannot remove a locked record.",
         "noPipeline": "No pipeline.",
         "confirmProgressChange": "Move to **{to}**?",
-        "confirmProgressBackChange": "Move from **{from}** back to **{to}**?"
+        "confirmProgressBackChange": "Move from **{from}** back to **{to}**?",
+        "removePresetFilterConfirmation": "Are you sure you want to remove the filter **{name}**?"
     },
     "boolFilters": {
         "onlyMy": "Only My",

@@ -454,7 +454,12 @@ class SearchView extends View<ViewSchema> {
         this.addHandler('click', '.dropdown-menu a[data-action="removePreset"]', async (_, target) => {
             const id = target.dataset.id as string;
 
-            await this.confirm({message: this.translate('confirmation', 'messages')});
+            const label = this.getPresetFilterList().find(it => it.id === id)?.label ?? '';
+
+            const message = this.translate('removePresetFilterConfirmation', 'messages')
+                .replace('{name}', label);
+
+            await this.confirm({message});
 
             this.removePreset(id);
         });
@@ -831,7 +836,7 @@ class SearchView extends View<ViewSchema> {
 
         await this.reRender();
 
-        Ui.success(this.translate('Done'));
+        Ui.success(this.translate('Renamed'));
     }
 
     private removePreset(id: string) {
