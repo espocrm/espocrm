@@ -82,6 +82,9 @@
     "@textcomplete/textarea": {
         "devPath": "client/lib/original/textcomplete-textarea.js"
     },
+    "highlight.js": {
+        "devPath": "client/lib/original/highlight.js.js"
+    },
     "autonumeric": {},
     "intl-tel-input": {
         "exportsTo": "window",

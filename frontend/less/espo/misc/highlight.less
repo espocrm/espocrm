@@ -1,0 +1,60 @@
+// Syntax highlighting for code blocks (highlight.js).
+
+code.hljs {
+    .hljs-keyword,
+    .hljs-doctag,
+    .hljs-template-tag,
+    .hljs-template-variable,
+    .hljs-type,
+    .hljs-variable.language_ {
+        color: var(--code-syntax-keyword-color);
+    }
+
+    .hljs-title {
+        color: var(--code-syntax-title-color);
+    }
+
+    .hljs-attr,
+    .hljs-attribute,
+    .hljs-literal,
+    .hljs-meta,
+    .hljs-number,
+    .hljs-operator,
+    .hljs-variable,
+    .hljs-selector-attr,
+    .hljs-selector-class,
+    .hljs-selector-id {
+        color: var(--code-syntax-literal-color);
+    }
+
+    .hljs-string,
+    .hljs-regexp,
+    .hljs-meta .hljs-string {
+        color: var(--code-syntax-string-color);
+    }
+
+    .hljs-built_in,
+    .hljs-symbol {
+        color: var(--code-syntax-built-in-color);
+    }
+
+    .hljs-comment {
+        color: var(--code-syntax-comment-color);
+        font-style: italic;
+    }
+
+    .hljs-name,
+    .hljs-quote,
+    .hljs-selector-tag,
+    .hljs-selector-pseudo {
+        color: var(--code-syntax-tag-color);
+    }
+
+    .hljs-meta .hljs-keyword {
+        color: var(--code-syntax-keyword-color);
+    }
+
+    .hljs-subst {
+        color: var(--code-color);
+    }
+}

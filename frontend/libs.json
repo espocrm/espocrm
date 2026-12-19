@@ -137,6 +137,13 @@
         "prepareCommand": "npx rollup node_modules/@textcomplete/textarea/dist/index.js --format amd --file client/lib/original/textcomplete-textarea.js --amd.id @textcomplete/textarea --plugin @rollup/plugin-node-resolve --plugin @rollup/plugin-commonjs --external @textcomplete/core"
     },
     {
+        "src": "client/lib/original/highlight.js.js",
+        "bundle": true,
+        "amdId": "highlight.js",
+        "name": "highlight.js",
+        "prepareCommand": "npx rollup frontend/libs/highlight.mjs --format amd --file client/lib/original/highlight.js.js --amd.id highlight.js --exports default --plugin @rollup/plugin-node-resolve --plugin @rollup/plugin-commonjs"
+    },
+    {
         "src": "node_modules/summernote/dist/summernote.js",
         "amdId": "summernote",
         "minify": true

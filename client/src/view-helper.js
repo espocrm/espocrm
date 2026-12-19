@@ -31,6 +31,7 @@
 import {marked, Lexer} from 'marked';
 import DOMPurify from 'dompurify';
 import Handlebars from 'handlebars';
+import hljs from 'highlight.js';
 
 /**
  * A view helper.
@@ -104,6 +105,27 @@ class ViewHelper {
                     this.lexer.inline(token.text, token.tokens);
 
                     return token;
+                },
+            },
+        });
+
+        // Syntax highlighting.
+        marked.use({
+            renderer: {
+                code({text, lang, escaped}) {
+                    const language = (lang || '').trim().split(/\s+/)[0];
+
+                    if (escaped || !language || !hljs.getLanguage(language)) {
+                        // Fallback to the default renderer.
+                        return false;
+                    }
+
+                    const code = text.replace(/\n$/, '');
+
+                    const html = hljs.highlight(code, {language, ignoreIllegals: true}).value;
+                    const className = Handlebars.Utils.escapeExpression(language);
+
+                    return `<pre><code class="hljs language-${className}">${html}\n</code></pre>\n`;
                 },
             },
         });
