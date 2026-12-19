@@ -200,7 +200,7 @@ class SearchView extends View<ViewSchema> {
             filterFieldDataList: this.getFilterFieldDataList(),
             filterDataList: this.getFilterDataList(),
             presetName: this.presetName,
-            presetFilterList: this.getPresetFilterList(),
+            presetFilterList: this.getPresetFilterDataList(),
             leftDropdown: this.hasLeftDropdown(),
             textFilterDisabled: this.textFilterDisabled,
             viewMode: this.viewMode,
@@ -449,6 +449,18 @@ class SearchView extends View<ViewSchema> {
             const id = target.dataset.id as string;
 
             this.unpackPreset(id);
+        });
+
+        this.addHandler('click', '.dropdown-menu a[data-action="movePresetUp"]', (_, target) => {
+            const id = target.dataset.id as string;
+
+            this.movePreset(id, -1);
+        });
+
+        this.addHandler('click', '.dropdown-menu a[data-action="movePresetDown"]', (_, target) => {
+            const id = target.dataset.id as string;
+
+            this.movePreset(id, 1);
         });
 
         this.addHandler('click', '.dropdown-menu a[data-action="renamePreset"]', (_, target) => {
@@ -855,13 +867,51 @@ class SearchView extends View<ViewSchema> {
 
         Ui.notifyWait();
 
-        await this.getPreferences().save({presetFilters: presetFilters}, {patch: true});
-
-        this.getPreferences().trigger('update');
+        await this.savePresetFiltersToPreferences(presetFilters);
 
         await this.reRender();
 
         Ui.success(this.translate('Renamed'));
+    }
+
+    private async movePreset(id: string, shift: -1 | 1) {
+        const presetFilters = this.getPresetFiltersFromPreferences();
+
+        const list: any[] = presetFilters[this.scope] ?? [];
+
+        const index = list.findIndex(it => it.id === id);
+        const newIndex = index + shift;
+
+        if (index === -1 || newIndex < 0 || newIndex >= list.length) {
+            return;
+        }
+
+        [list[index], list[newIndex]] = [list[newIndex], list[index]];
+
+        const internalList = this.presetFilterList;
+
+        const internalIndex = internalList.findIndex(it => typeof it !== 'string' && it.id === id);
+        const internalNewIndex = internalIndex + shift;
+
+        const neighbor = internalList[internalNewIndex];
+
+        if (neighbor && typeof neighbor !== 'string' && neighbor.isUsers) {
+            [internalList[internalIndex], internalList[internalNewIndex]] = [neighbor, internalList[internalIndex]];
+        }
+
+        await this.savePresetFiltersToPreferences(presetFilters);
+
+        await this.render();
+
+        this.toggleFiltersButtonDropdown();
+
+        Ui.success(this.translate('Done'));
+    }
+
+    private async savePresetFiltersToPreferences(presetFilters: Record<string, any>) {
+        await this.getPreferences().save({presetFilters: presetFilters}, {patch: true});
+
+        this.getPreferences().trigger('update')
     }
 
     private removePreset(id: string) {
@@ -889,9 +939,7 @@ class SearchView extends View<ViewSchema> {
             }
         });
 
-        this.getPreferences().set('presetFilters', presetFilters);
-        this.getPreferences().save({patch: true});
-        this.getPreferences().trigger('update');
+        this.savePresetFiltersToPreferences(presetFilters);
 
         if (id !== this.presetName) {
             this.render();
@@ -1235,6 +1283,31 @@ class SearchView extends View<ViewSchema> {
         });
 
         return output;
+    }
+
+    private getPresetFilterDataList(): (PresetFilter & {
+        canMoveUp: boolean,
+        canMoveDown: boolean,
+        isMovable: boolean,
+    })[] {
+
+        const list = this.getPresetFilterList();
+
+        const usersList = list.filter(it => it.isUsers);
+
+        return list.map(item => {
+            const index = usersList.indexOf(item);
+
+            const canMoveUp = index > 0;
+            const canMoveDown = index !== -1 && index < usersList.length - 1;
+
+            return {
+                ...item,
+                canMoveUp,
+                canMoveDown,
+                isMovable: canMoveUp || canMoveDown,
+            };
+        });
     }
 
     private getPresetData() {
@@ -1638,6 +1711,11 @@ class SearchView extends View<ViewSchema> {
         });
 
         await view.render();
+    }
+
+    private toggleFiltersButtonDropdown() {
+        // @ts-ignore
+        $(this.filtersButton).dropdown('toggle');
     }
 }
 

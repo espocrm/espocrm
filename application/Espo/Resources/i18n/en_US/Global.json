@@ -280,6 +280,8 @@
         "Rename": "Rename",
         "Renamed": "Renamed",
         "Unpack": "Unpack",
+        "Move Up": "Move Up",
+        "Move Down": "Move Down",
         "Ready": "Ready",
         "Administration": "Administration",
         "Run Import": "Run Import",

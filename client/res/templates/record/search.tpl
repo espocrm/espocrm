@@ -92,6 +92,41 @@
                                                     {{~null~}}
                                                 </a>
                                             </li>
+                                            {{#if isMovable}}
+                                            <li class="divider"></li>
+                                            {{/if}}
+                                            {{#if canMoveUp}}
+                                            <li>
+                                                <a
+                                                    tabindex="0"
+                                                    role="button"
+                                                    data-action="movePresetUp"
+                                                    data-id="{{id}}"
+                                                >
+                                                    {{~null~}}
+                                                    <span class="item-icon fas fa-arrow-up fa-sm"></span>
+                                                    {{~null~}}
+                                                    <span class="item-text">{{translate 'Move Up'}}</span>
+                                                    {{~null~}}
+                                                </a>
+                                            </li>
+                                            {{/if}}
+                                            {{#if canMoveDown}}
+                                            <li>
+                                                <a
+                                                    tabindex="0"
+                                                    role="button"
+                                                    data-action="movePresetDown"
+                                                    data-id="{{id}}"
+                                                >
+                                                    {{~null~}}
+                                                    <span class="item-icon fas fa-arrow-down fa-sm"></span>
+                                                    {{~null~}}
+                                                    <span class="item-text">{{translate 'Move Down'}}</span>
+                                                    {{~null~}}
+                                                </a>
+                                            </li>
+                                            {{/if}}
                                         </ul>
                                     </template>
                                 </div>
