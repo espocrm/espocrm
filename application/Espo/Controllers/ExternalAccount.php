@@ -54,6 +54,14 @@ class ExternalAccount extends RecordBase
     }
 
     /**
+     * @throws Forbidden
+     */
+    public function postActionGetDuplicateAttributes(Request $request): stdClass
+    {
+        throw new Forbidden();
+    }
+
+    /**
      * @throws BadRequest
      * @throws Forbidden
      */

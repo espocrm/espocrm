@@ -1,0 +1,6 @@
+{
+    "outputFilterClassNameList": [
+        "Espo\\Classes\\Record\\ExternalAccount\\OutputFilter"
+    ],
+    "exportDisabled": true
+}

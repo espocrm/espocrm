@@ -82,14 +82,7 @@ class ExternalAccount extends Record
             throw new NotFoundSilent();
         }
 
-        [$integration,] = explode('__', $entity->getId());
-
-        $secretAttributeList =
-            $this->metadata->get(['integrations', $integration, 'externalAccountSecretAttributeList']) ?? [];
-
-        foreach ($secretAttributeList as $a) {
-            $entity->clear($a);
-        }
+        $this->prepareEntityForOutput($entity);
 
         return new ReadResult($entity);
     }
