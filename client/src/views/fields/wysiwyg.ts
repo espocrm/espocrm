@@ -69,6 +69,10 @@ interface WysiwygParams extends BaseParams {
      * An attachment field name.
      */
     attachmentField?: string;
+    /**
+     * Display the preview button in the plain mode.
+     */
+    preview?: boolean;
 }
 
 /**
@@ -656,6 +660,8 @@ class WysiwygFieldView <
         this.$element?.addClass('hidden');
         this.$summernote.removeClass('hidden');
 
+        this.toggleTextPreview(false);
+
         const contents = this.getValueForEdit();
 
         this.$summernote.html(contents);
@@ -873,9 +879,15 @@ class WysiwygFieldView <
 
         this.$element?.removeClass('hidden');
 
+        this.toggleTextPreview(true);
+
         if (this.$scrollable) {
             this.$scrollable.off('scroll.' + this.cid + '-edit');
         }
+    }
+
+    private toggleTextPreview(show: boolean) {
+        this.element?.querySelector('.preview-container')?.classList.toggle('hidden', !show);
     }
 
     fetch(): Record<string, unknown> {

@@ -371,6 +371,10 @@
                             "hasPlain": {
                                 "type": "boolean",
                                 "description": "Has a body plain field. As of v11.0.0."
+                            },
+                            "preview": {
+                                "type": "boolean",
+                                "description": "Has preview in plain mode. As of v11.0.0."
                             }
                         }
                     }

@@ -36,6 +36,11 @@
             "hidden": true
         },
         {
+            "name": "preview",
+            "type": "bool",
+            "hidden": true
+        },
+        {
             "name": "useIframe",
             "type": "bool",
             "default": true
