@@ -26,6 +26,8 @@
  * these Appropriate Legal Notices must retain the display of the "EspoCRM" word.
  ************************************************************************/
 
+// Generated.
+
 import type {Ace} from 'ace-builds';
 
 type AceLib = typeof import('ace-builds');
