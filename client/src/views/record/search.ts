@@ -1519,7 +1519,13 @@ class SearchView extends View<ViewSchema> {
     }
 
     private async savePresetHandler() {
-        const view = new SaveFiltersModalView();
+        const existingFilterLabels = this.getPresetFilterList()
+            .filter(it => it.label || it.name)
+            .map(it => it.label || this.translate(it.name as string, 'presetFilters', this.entityType));
+
+        const view = new SaveFiltersModalView({
+            existingFilterLabels,
+        });
 
         await this.assignView('savePreset', view);
 

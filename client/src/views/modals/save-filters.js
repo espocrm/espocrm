@@ -30,8 +30,7 @@ import ModalView from 'views/modal';
 import Model from 'model';
 import VarcharFieldView from 'views/fields/varchar';
 
-class SaveFiltersModalView extends ModalView {
-
+export default class SaveFiltersModalView extends ModalView {
 
     // language=Handlebars
     templateContent = `
@@ -90,7 +89,7 @@ class SaveFiltersModalView extends ModalView {
 
         this.formModel = new Model();
 
-        this.nameFieldView = new VarcharFieldView({
+        this.nameFieldView = new NameFieldView({
             name: 'name',
             params: {
                 required: true
@@ -98,7 +97,8 @@ class SaveFiltersModalView extends ModalView {
             mode: 'edit',
             model: this.formModel,
             labelText: this.translate('name', 'fields'),
-        })
+            existingFilterLabels: this.options.existingFilterLabels ?? [],
+        });
 
         this.assignView('nameField', this.nameFieldView);
     }
@@ -131,4 +131,26 @@ class SaveFiltersModalView extends ModalView {
     }
 }
 
-export default SaveFiltersModalView;
+class NameFieldView extends VarcharFieldView {
+
+    setup() {
+        super.setup();
+
+        /** @type {string[]} */
+        const existingFilterLabels = (this.options.existingFilterLabels ?? [])
+            .map(it => it.toLowerCase());
+
+        this.validations.push(() => {
+            /** @type {string|null} */
+            const value = this.model.attributes[this.name];
+
+            if (!value || !existingFilterLabels.includes(value.toLowerCase())) {
+                return false;
+            }
+
+            this.showValidationMessage(this.translate('fieldValueDuplicate', 'messages'));
+
+            return true;
+        });
+    }
+}
