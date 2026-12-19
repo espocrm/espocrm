@@ -445,6 +445,12 @@ class SearchView extends View<ViewSchema> {
             this.filterMenuHelper?.toggleSubDropdown(target.parentElement as HTMLElement);
         });
 
+        this.addHandler('click', '.dropdown-menu a[data-action="unpackPreset"]', (_, target) => {
+            const id = target.dataset.id as string;
+
+            this.unpackPreset(id);
+        });
+
         this.addHandler('click', '.dropdown-menu a[data-action="renamePreset"]', (_, target) => {
             const id = target.dataset.id as string;
 
@@ -748,6 +754,25 @@ class SearchView extends View<ViewSchema> {
             this.element.querySelector<HTMLElement>('.filters-button')
                 ?.focus({preventScroll: true});
         });
+
+        this.updateCollection();
+    }
+
+    private unpackPreset(id: string) {
+        this.presetName = id;
+
+        const advanced = this.getPresetData();
+
+        this.primary = this.getPrimaryFilterName();
+        this.presetName = this.primary;
+
+        this.removeFilters();
+        this.advanced = advanced;
+
+        this.updateSearch();
+        this.manageLabels();
+
+        this.createFilters(() => this.reRender());
 
         this.updateCollection();
     }

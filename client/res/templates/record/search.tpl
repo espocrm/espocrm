@@ -54,6 +54,20 @@
                                                 <a
                                                     tabindex="0"
                                                     role="button"
+                                                    data-action="unpackPreset"
+                                                    data-id="{{id}}"
+                                                >
+                                                    {{~null~}}
+                                                    <span class="item-icon far fa-object-ungroup fa-sm"></span>
+                                                    {{~null~}}
+                                                    <span class="item-text">{{translate 'Unpack'}}</span>
+                                                    {{~null~}}
+                                                </a>
+                                            </li>
+                                            <li>
+                                                <a
+                                                    tabindex="0"
+                                                    role="button"
                                                     data-action="renamePreset"
                                                     data-id="{{id}}"
                                                 >
