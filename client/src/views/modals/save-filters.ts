@@ -26,11 +26,16 @@
  * these Appropriate Legal Notices must retain the display of the "EspoCRM" word.
  ************************************************************************/
 
-import ModalView from 'views/modal';
+import ModalView, {ModalViewOptions} from 'views/modal';
 import Model from 'model';
-import VarcharFieldView from 'views/fields/varchar';
+import VarcharFieldView, {VarcharOptions} from 'views/fields/varchar';
+import {BaseViewSchema} from 'views/fields/base';
 
-export default class SaveFiltersModalView extends ModalView {
+export default class SaveFiltersModalView extends ModalView<{
+    options: ModalViewOptions & {
+        existingFilterLabels?: string[],
+    },
+}> {
 
     // language=Handlebars
     templateContent = `
@@ -47,23 +52,17 @@ export default class SaveFiltersModalView extends ModalView {
         </div>
     `
 
-    cssName = 'save-filters'
+    protected cssName = 'save-filters'
 
-    /**
-     * @private
-     * @type {VarcharFieldView}
-     */
-    nameFieldView
+    private nameFieldView: NameFieldView
 
-    data() {
-        return {
-            dashletList: this.dashletList,
-        };
-    }
+    private formModel: Model<{
+        name: string | null,
+    }>
 
-    setup() {
+    protected setup() {
         this.shortcutKeys = {
-            'Control+Enter': (e) => {
+            'Control+Enter': (e: KeyboardEvent) => {
                 e.preventDefault();
                 e.stopPropagation();
 
@@ -92,7 +91,7 @@ export default class SaveFiltersModalView extends ModalView {
         this.nameFieldView = new NameFieldView({
             name: 'name',
             params: {
-                required: true
+                required: true,
             },
             mode: 'edit',
             model: this.formModel,
@@ -103,13 +102,13 @@ export default class SaveFiltersModalView extends ModalView {
         this.assignView('nameField', this.nameFieldView);
     }
 
-    afterRender() {
+    protected afterRender() {
         setTimeout(() => {
             this.nameFieldView.element.querySelector('input')?.focus();
         }, 1);
     }
 
-    actionSave() {
+    private actionSave() {
         this.fetchToModel();
 
         if (this.nameFieldView.validate()) {
@@ -117,32 +116,33 @@ export default class SaveFiltersModalView extends ModalView {
         }
 
         this.trigger('save', this.formModel.attributes.name);
-
-        return true;
     }
 
-    /**
-     * @private
-     */
-    fetchToModel() {
+    private fetchToModel() {
         this.formModel.setMultiple({
             ...this.nameFieldView.fetch(),
         });
     }
 }
 
-class NameFieldView extends VarcharFieldView {
+/**
+ * @internal
+ */
+class NameFieldView extends VarcharFieldView<
+    BaseViewSchema,
+    VarcharOptions & {
+        existingFilterLabels?: string[],
+    }
+> {
 
-    setup() {
+    protected setup() {
         super.setup();
 
-        /** @type {string[]} */
         const existingFilterLabels = (this.options.existingFilterLabels ?? [])
             .map(it => it.toLowerCase());
 
         this.validations.push(() => {
-            /** @type {string|null} */
-            const value = this.model.attributes[this.name];
+            const value = this.model.attributes[this.name] as string | null;
 
             if (!value || !existingFilterLabels.includes(value.toLowerCase())) {
                 return false;
