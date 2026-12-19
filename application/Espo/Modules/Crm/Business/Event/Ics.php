@@ -185,6 +185,6 @@ class Ics
             return '';
         }
 
-        return str_replace(["\r\n", "\n"], "\\n", $string);
+        return str_replace(["\r\n", "\r", "\n"], "\\n", $string);
     }
 }
