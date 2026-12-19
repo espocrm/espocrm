@@ -29,6 +29,7 @@
 import TextFieldView from 'views/fields/text';
 import Ajax from 'ajax';
 import Ui from 'ui';
+import {getFormulaAceMode} from 'helpers/misc/formula-ace-mode';
 
 /**
  * @type {{
@@ -110,7 +111,6 @@ class FormulaFieldView extends TextFieldView {
                 ace = /** window.ace */lib;
 
                 const list = [
-                    Espo.loader.requirePromise('lib!ace-mode-javascript'),
                     Espo.loader.requirePromise('lib!ace-ext-language_tools'),
                 ];
 
@@ -205,9 +205,9 @@ class FormulaFieldView extends TextFieldView {
             editor.commands.removeCommand('find');
             editor.setHighlightActiveLine(false);
 
-            const JavaScriptMode = ace.require('ace/mode/javascript').Mode;
+            const Mode = getFormulaAceMode(ace);
 
-            editor.session.setMode(new JavaScriptMode());
+            editor.session.setMode(new Mode());
 
             if (!this.insertDisabled && !this.isReadMode()) {
                 this.initAutocomplete();
@@ -310,6 +310,17 @@ class FormulaFieldView extends TextFieldView {
 
         const attributeList = this.getFormulaAttributeList();
 
+        const keywordList = [
+            'if',
+            'else',
+            'while',
+            'break',
+            'continue',
+            'true',
+            'false',
+            'null',
+        ];
+
         ace.require('ace/ext/language_tools');
 
         this.editor.setOptions({
@@ -391,8 +402,20 @@ class FormulaFieldView extends TextFieldView {
                     };
                 });
 
+                const itemKeywordList = keywordList
+                    .filter(item => item.indexOf(prefix) === 0)
+                    .map(item => {
+                        return {
+                            name: item,
+                            value: item,
+                            meta: 'keyword',
+                        };
+                    });
+
                 // noinspection JSCheckFunctionSignatures
-                itemList = itemList.concat(itemAttributeList);
+                itemList = itemKeywordList
+                    .concat(itemList)
+                    .concat(itemAttributeList);
 
                 callback(null, itemList);
             }
