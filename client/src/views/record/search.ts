@@ -1295,8 +1295,10 @@ class SearchView extends View<ViewSchema> {
 
         const usersList = list.filter(it => it.isUsers);
 
+        const indexes = new Map(usersList.map((it, i) => [it, i]));
+
         return list.map(item => {
-            const index = usersList.indexOf(item);
+            const index = indexes.get(item) ?? -1;
 
             const canMoveUp = index > 0;
             const canMoveDown = index !== -1 && index < usersList.length - 1;
