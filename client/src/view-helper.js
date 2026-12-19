@@ -69,15 +69,13 @@ class ViewHelper {
 
         marked.setOptions({
             breaks: true,
-            tables: false,
-            headerIds: false,
         });
 
-        // @todo Review after updating the marked library.
+        // HTML is not allowed. Tags are converted to text tokens, escaped by the renderer.
         marked.use({
             tokenizer: {
                 tag(src) {
-                    const cap = Lexer.rules.inline.tag.exec(src);
+                    const cap = Lexer.rules.inline.normal.tag.exec(src);
 
                     if (!cap) {
                         return;
@@ -86,13 +84,11 @@ class ViewHelper {
                     return {
                         type: 'text',
                         raw: cap[0],
-                        inLink: this.lexer.state.inLink,
-                        inRawBlock: this.lexer.state.inRawBlock,
-                        text: Handlebars.Utils.escapeExpression(cap[0]),
+                        text: cap[0],
                     };
                 },
                 html(src) {
-                    const cap = Lexer.rules.block.html.exec(src);
+                    const cap = Lexer.rules.block.normal.html.exec(src);
 
                     if (!cap) {
                         return;
@@ -101,11 +97,10 @@ class ViewHelper {
                     const token = {
                         type: 'paragraph',
                         raw: cap[0],
-                        pre: (cap[1] === 'pre' || cap[1] === 'script' || cap[1] === 'style'),
-                        text: Handlebars.Utils.escapeExpression(cap[0]),
+                        text: cap[0],
+                        tokens: [],
                     };
 
-                    token.tokens = [];
                     this.lexer.inline(token.text, token.tokens);
 
                     return token;

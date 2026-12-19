@@ -90,7 +90,7 @@
     "jquery-ui-touch-punch": "^0.2.3",
     "js-base64": "^3.7.2",
     "jsbarcode": "^3.11.4",
-    "marked": "^4.0.10",
+    "marked": "^18.4.2",
     "moment": "^2.29.4",
     "moment-timezone": "^0.5.41",
     "moment-timezone-data-build": "github:yurikuzn/moment-timezone-data-build#0.1.3",
