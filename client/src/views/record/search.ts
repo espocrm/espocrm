@@ -58,6 +58,7 @@ type PresetFilterInternal = {
 } | string;
 
 interface PresetFilter {
+    id?: string;
     name: string | null;
     label?: string;
     primary?: boolean;
@@ -444,6 +445,12 @@ class SearchView extends View<ViewSchema> {
             this.filterMenuHelper?.toggleSubDropdown(target.parentElement as HTMLElement);
         });
 
+        this.addHandler('click', '.dropdown-menu a[data-action="renamePreset"]', (_, target) => {
+            const id = target.dataset.id as string;
+
+            this.renamePresetHandler(id);
+        });
+
         this.addHandler('click', '.dropdown-menu a[data-action="removePreset"]', async (_, target) => {
             const id = target.dataset.id as string;
 
@@ -797,8 +804,38 @@ class SearchView extends View<ViewSchema> {
         this.presetName = id;
     }
 
+    private async renamePreset(id: string, name: string) {
+        const presetFilters = this.getPresetFiltersFromPreferences();
+
+        const list: any[] = presetFilters[this.scope] ?? [];
+
+        const item = list.find(it => it.id === id);
+
+        if (!item) {
+            return;
+        }
+
+        item.label = name;
+
+        for (const it of this.presetFilterList) {
+            if (typeof it !== 'string' && it.id === id) {
+                it.label = name;
+            }
+        }
+
+        Ui.notifyWait();
+
+        await this.getPreferences().save({presetFilters: presetFilters}, {patch: true});
+
+        this.getPreferences().trigger('update');
+
+        await this.reRender();
+
+        Ui.success(this.translate('Done'));
+    }
+
     private removePreset(id: string) {
-        const presetFilters = this.getPreferences().get('presetFilters') || {};
+        const presetFilters = this.getPresetFiltersFromPreferences();
 
         if (!(this.scope in presetFilters)) {
             presetFilters[this.scope] = [];
@@ -840,6 +877,10 @@ class SearchView extends View<ViewSchema> {
         this.render();
         this.updateSearch();
         this.updateCollection();
+    }
+
+    private getPresetFiltersFromPreferences(): Record<string, any> {
+        return this.getPreferences().get('presetFilters') || {};
     }
 
     private updateAddFilterButton() {
@@ -1518,10 +1559,39 @@ class SearchView extends View<ViewSchema> {
         this.storedTextSearchHelper.store(this.textFilter);
     }
 
-    private async savePresetHandler() {
-        const existingFilterLabels = this.getPresetFilterList()
+    private getPresetFilterLabels(excludeId?: string): string[] {
+        return this.getPresetFilterList()
             .filter(it => it.label || it.name)
+            .filter(it => !excludeId || it.id !== excludeId)
             .map(it => it.label || this.translate(it.name as string, 'presetFilters', this.entityType));
+    }
+
+    private async renamePresetHandler(id: string) {
+        const item = this.getPresetFilterList().find(it => it.id === id);
+
+        if (!item) {
+            return;
+        }
+
+        const view = new SaveFiltersModalView({
+            isRename: true,
+            name: item.label,
+            existingFilterLabels: this.getPresetFilterLabels(id),
+        });
+
+        await this.assignView('savePreset', view);
+
+        this.listenToOnce(view, 'save', (name: string) => {
+            view.close();
+
+            this.renamePreset(id, name);
+        });
+
+        await view.render();
+    }
+
+    private async savePresetHandler() {
+        const existingFilterLabels = this.getPresetFilterLabels();
 
         const view = new SaveFiltersModalView({
             existingFilterLabels,

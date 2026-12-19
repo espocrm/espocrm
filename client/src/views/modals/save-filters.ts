@@ -31,9 +31,14 @@ import Model from 'model';
 import VarcharFieldView, {VarcharOptions} from 'views/fields/varchar';
 import {BaseViewSchema} from 'views/fields/base';
 
+/**
+ * @internal
+ */
 export default class SaveFiltersModalView extends ModalView<{
     options: ModalViewOptions & {
         existingFilterLabels?: string[],
+        name?: string,
+        isRename?: boolean,
     },
 }> {
 
@@ -84,9 +89,13 @@ export default class SaveFiltersModalView extends ModalView<{
             },
         ];
 
-        this.headerText = this.translate('Save Filter');
+        this.headerText = this.options.isRename ?
+            this.translate('Rename') :
+            this.translate('Save Filter');
 
-        this.formModel = new Model();
+        this.formModel = new Model({
+            name: this.options.name ?? null,
+        });
 
         this.nameFieldView = new NameFieldView({
             name: 'name',

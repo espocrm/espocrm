@@ -49,6 +49,21 @@
                                     ><span class="fas fa-caret-right fa-sm"></span></a>
                                     <template>
                                         <ul class="dropdown-menu">
+                                            <li class="dropdown-header">{{translate 'Filter'}}</li>
+                                            <li>
+                                                <a
+                                                    tabindex="0"
+                                                    role="button"
+                                                    data-action="renamePreset"
+                                                    data-id="{{id}}"
+                                                >
+                                                    {{~null~}}
+                                                    <span class="item-icon fas fa-pencil fa-sm"></span>
+                                                    {{~null~}}
+                                                    <span class="item-text">{{translate 'Rename'}}</span>
+                                                    {{~null~}}
+                                                </a>
+                                            </li>
                                             <li>
                                                 <a
                                                     tabindex="0"
@@ -59,7 +74,7 @@
                                                     {{~null~}}
                                                     <span class="item-icon fas fa-times"></span>
                                                     {{~null~}}
-                                                    <span class="item-text">{{translate 'Remove Filter'}}</span>
+                                                    <span class="item-text">{{translate 'Remove'}}</span>
                                                     {{~null~}}
                                                 </a>
                                             </li>
