@@ -418,8 +418,8 @@ const Ui = {
         }
 
         const parsedMessage = message.indexOf('\n') !== -1 ?
-            marked.parse(message) :
-            marked.parseInline(message);
+            marked.parse(message, {async: false}) :
+            marked.parseInline(message, {async: false});
 
         let sanitizedMessage = DOMPurify.sanitize(parsedMessage, {}).toString();
 
