@@ -30,6 +30,7 @@
 namespace Espo\Core\Api;
 
 use Espo\Core\Api\Route\ContentType;
+use Espo\Core\Controllers\RecordBase;
 use Espo\Core\Exceptions\NotFound;
 use Espo\Core\Exceptions\NotFoundSilent;
 use Espo\Core\InjectableFactory;
@@ -38,6 +39,7 @@ use Espo\Core\Utils\Json;
 use Espo\Core\Utils\Metadata;
 use ReflectionClass;
 use ReflectionNamedType;
+use RuntimeException;
 use stdClass;
 
 /**
@@ -228,6 +230,10 @@ class ControllerActionProcessor
             $className = $this->metadata->get("recordDefs.$name.controllerClassName");
 
             if ($className) {
+                if (!$this->isRecordController($className)) {
+                    throw new RuntimeException("Controller must extend 'RecordBase'.");
+                }
+
                 return $className;
             }
         }
@@ -248,7 +254,17 @@ class ControllerActionProcessor
             return null;
         }
 
-        return $this->metadata->get("app.entityTemplates.$type.controllerClassName");
+        $className = $this->metadata->get("app.entityTemplates.$type.controllerClassName");
+
+        if (!$className) {
+            return null;
+        }
+
+        if (!$this->isRecordController($className)) {
+            throw new RuntimeException("Template controller must extend 'RecordBase'.");
+        }
+
+        return $className;
     }
 
     private function isEntity(string $name): bool
@@ -258,5 +274,10 @@ class ControllerActionProcessor
         }
 
         return (bool) $this->metadata->get("scopes.$name.entity");
+    }
+
+    private function isRecordController(string $className): bool
+    {
+        return is_a($className, RecordBase::class, true);
     }
 }
