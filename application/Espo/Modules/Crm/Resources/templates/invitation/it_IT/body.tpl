@@ -2,7 +2,7 @@
 <p>Inizio: {{#if isAllDay}}{{dateStartFull}}{{else}}{{dateStartFull}} ({{timeZone}}){{/if}}</p>
 {{#if isUser}}
     {{#if description}}
-    <p>{{{description}}}</p>
+    {{markdownText description_RAW}}
     {{/if}}
 {{/if}}
 <p>

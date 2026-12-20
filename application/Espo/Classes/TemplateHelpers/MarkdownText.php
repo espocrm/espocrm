@@ -40,7 +40,7 @@ class MarkdownText implements Helper
     {
         $value = $data->getArgumentList()[0] ?? null;
 
-        if (!$value || !is_string($value)) {
+        if (!is_string($value) || $value === '') {
             return Result::createEmpty();
         }
 

@@ -47,19 +47,22 @@ export default class extends BaseFieldView {
     }
 
     setup() {
-        this.addHandler('change', '[data-name="variables"]', () => {
-            const attribute = this.$el.find('[data-name="variables"]').val();
+        this.addHandler('change', '[data-name="variables"]', (_e, /** HTMLSelectElement */target) => {
+            const attribute = target.value;
 
-            const $copy = this.$el.find('[data-name="copy"]');
+            /** @type {HTMLInputElement} */
+            const copy = this.element.querySelector('[data-name="copy"]');
 
             if (attribute !== '') {
-                if (this.textVariables[attribute]) {
-                    $copy.val('{{{' + attribute + '}}}');
+                if (this.textVars[attribute]) {
+                    copy.value = `{{markdownText ${attribute}_RAW}}`;
+                } else if (this.wysiwygVars[attribute]) {
+                    copy.value = `{{{${attribute}}}}`;
                 } else {
-                    $copy.val('{{' + attribute + '}}');
+                    copy.value = `{{${attribute}}}`;
                 }
             } else {
-                $copy.val('');
+                copy.value = '';
             }
         });
 
@@ -140,14 +143,16 @@ export default class extends BaseFieldView {
 
         this.attributeList = attributeList;
 
-        this.textVariables = {};
+        this.textVars = {};
+        this.wysiwygVars = {};
 
-        this.attributeList.forEach((item) => {
-            if (
-                ~['text', 'wysiwyg']
-                    .indexOf(this.getMetadata().get(['entityDefs', entityType, 'fields', item, 'type']))
-            ) {
-                this.textVariables[item] = true;
+        this.attributeList.forEach(item => {
+            const type = this.getMetadata().get(['entityDefs', entityType, 'fields', item, 'type']);
+
+            if (type === 'text') {
+                this.textVars[item] = true;
+            } else if (type === 'wysiwyg') {
+                this.wysiwygVars[item] = true;
             }
         });
 
@@ -267,11 +272,12 @@ export default class extends BaseFieldView {
             attributeList.forEach((item) => {
                 const variable = `${link}.${item}`;
 
-                if (
-                    ~['text', 'wysiwyg']
-                        .indexOf(this.getMetadata().get(['entityDefs', scope, 'fields', item, 'type']))
-                ) {
-                    this.textVariables[variable] = true;
+                const type = this.getMetadata().get(['entityDefs', scope, 'fields', item, 'type']);
+
+                if (type === 'text') {
+                    this.textVars[variable] = true;
+                } else if (type === 'wysiwyg') {
+                    this.wysiwygVars[variable] = true;
                 }
             });
         });

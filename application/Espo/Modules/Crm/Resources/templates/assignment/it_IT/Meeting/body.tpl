@@ -5,6 +5,6 @@
 <p>Genitore: {{parentName}}</p>
 {{/if}}
 {{#if description}}
-<p>{{{description}}}</p>
+{{markdownText description_RAW}}
 {{/if}}
 <p><a href="{{recordUrl}}">Vedi record</a></p>
