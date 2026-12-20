@@ -148,6 +148,10 @@ class LdapLogin implements Login
             return Result::fail(FailReason::NO_PASSWORD);
         }
 
+        if (!$username) {
+            return Result::fail(FailReason::NO_USERNAME);
+        }
+
         if ($isPortal) {
             $useLdapAuthForPortalUser = $this->utils->getOption('portalUserLdapAuth');
 
@@ -169,8 +173,6 @@ class LdapLogin implements Login
                 'exception' => $e,
             ]);
 
-            /** @var string $username */
-
             $adminUser = $this->adminLogin($username, $password);
 
             if (!isset($adminUser)) {
@@ -185,8 +187,6 @@ class LdapLogin implements Login
         $userDn = null;
 
         if (!isset($adminUser)) {
-            /** @var string $username */
-
             try {
                 $userDn = $this->findLdapUserDnByUsername($username);
             } catch (Exception $e) {
@@ -230,10 +230,10 @@ class LdapLogin implements Login
         }
 
         $user = $this->entityManager
-            ->getRDBRepository(User::ENTITY_TYPE)
+            ->getRDBRepositoryByClass(User::class)
             ->where([
-                'userName' => $username,
-                'type!=' => [
+                User::FIELD_USER_NAME => $username,
+                User::FIELD_TYPE . '!=' => [
                     User::TYPE_API,
                     User::TYPE_SYSTEM,
                     User::TYPE_SUPER_ADMIN,
@@ -241,7 +241,16 @@ class LdapLogin implements Login
             ])
             ->findOne();
 
-        if (!isset($user)) {
+        if ($user && mb_strtolower($user->getUserName() ?? '') !== mb_strtolower($username)) {
+            $this->log->warning("LDAP: '{username}' matched a different user '{matchedUsername}'.", [
+                'username' => $username,
+                'matchedUsername' => $user->getUserName(),
+            ]);
+
+            return Result::fail(FailReason::USER_NOT_FOUND);
+        }
+
+        if (!$user) {
             if (!$this->utils->getOption('createEspoUser')) {
                 $this->log->warning("LDAP: '{username}' authenticated, but user is not created in Espo.", [
                     'username' => $username,
