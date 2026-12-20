@@ -48,7 +48,8 @@ use Laminas\Ldap\Exception\LdapException;
 use tests\integration\Core\BaseTestCase;
 
 /**
- * The LDAP client fails to bind, so password logins go through the admin fallback.
+ * By default, the LDAP client fails to bind, so password logins go through the admin fallback.
+ * Setting an LDAP user DN makes binds succeed and the user search return that DN.
  */
 class LdapLoginTest extends BaseTestCase
 {
@@ -56,6 +57,9 @@ class LdapLoginTest extends BaseTestCase
 
     private const string USERNAME = 'test';
     private const string PASSWORD = 'test-password';
+    private const string LDAP_PASSWORD = 'ldap-password';
+
+    private ?string $ldapUserDn = null;
 
     protected function setUp(): void
     {
@@ -67,7 +71,20 @@ class LdapLoginTest extends BaseTestCase
         ]);
 
         $client = $this->createMock(Client::class);
-        $client->method('bind')->willThrowException(new LdapException());
+
+        $client
+            ->method('bind')
+            ->willReturnCallback(function () use ($client) {
+                if ($this->ldapUserDn === null) {
+                    throw new LdapException();
+                }
+
+                return $client;
+            });
+
+        $client
+            ->method('search')
+            ->willReturnCallback(fn () => $this->ldapUserDn !== null ? [['dn' => $this->ldapUserDn]] : []);
 
         $clientFactory = $this->createMock(ClientFactory::class);
         $clientFactory->method('create')->willReturn($client);
@@ -139,6 +156,45 @@ class LdapLoginTest extends BaseTestCase
         $result = $this->logInByToken(self::USERNAME, $token, $secret);
 
         $this->assertTrue($result->isFail());
+    }
+
+    public function testLdapSuccessCaseInsensitive(): void
+    {
+        $user = $this->createTestUser(User::TYPE_ADMIN);
+
+        $this->ldapUserDn = 'uid=Test,dc=example,dc=com';
+
+        $result = $this->logInByPassword('Test', self::LDAP_PASSWORD);
+
+        $this->assertTrue($result->isSuccess());
+        $this->assertEquals($user->getId(), $result->getUser()?->getId());
+    }
+
+    public function testLdapFailAccentInsensitiveMatch(): void
+    {
+        $this->createTestUser(User::TYPE_ADMIN);
+
+        $this->ldapUserDn = 'uid=tést,dc=example,dc=com';
+
+        $result = $this->logInByPassword('tést', self::LDAP_PASSWORD);
+
+        $this->assertTrue($result->isFail());
+    }
+
+    public function testLdapFailAccentInsensitiveMatchWithUserCreation(): void
+    {
+        $this->setConfigParams(['ldapCreateEspoUser' => true]);
+
+        $this->createTestUser(User::TYPE_ADMIN);
+
+        $userCount = $this->getEntityManager()->getRDBRepositoryByClass(User::class)->count();
+
+        $this->ldapUserDn = 'uid=tést,dc=example,dc=com';
+
+        $result = $this->logInByPassword('tést', self::LDAP_PASSWORD);
+
+        $this->assertTrue($result->isFail());
+        $this->assertEquals($userCount, $this->getEntityManager()->getRDBRepositoryByClass(User::class)->count());
     }
 
     private function createTestUser(string $type): User
