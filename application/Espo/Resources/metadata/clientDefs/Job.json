@@ -1,4 +1,5 @@
 {
+    "duplicateDisabled": true,
     "modalViews": {
         "detail": "views/admin/job/modals/detail"
     },

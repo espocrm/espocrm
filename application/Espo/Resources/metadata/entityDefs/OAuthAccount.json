@@ -44,7 +44,8 @@
         },
         "expiresAt": {
             "type": "datetime",
-            "readOnly": true
+            "readOnly": true,
+            "duplicateIgnore": true
         },
         "createdAt": {
             "type": "datetime",

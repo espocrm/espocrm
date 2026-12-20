@@ -4,6 +4,7 @@
     "aclPortal": "acl-portal/notification",
     "model": "models/notification",
     "collection": "collections/notification",
+    "duplicateDisabled": true,
     "itemViews": {
         "System": "views/notification/items/system",
         "EmailInbox": "views/notification/items/email-inbox"
