@@ -258,15 +258,6 @@ class LdapLogin implements Login
             return Result::fail(FailReason::DENIED);
         }
 
-        if ($user && $user->getUserName() !== $username) {
-            $this->log->warning("LDAP: '{username}' matched a different user '{matchedUsername}'.", [
-                'username' => $username,
-                'matchedUsername' => $user->getUserName(),
-            ]);
-
-            return Result::fail(FailReason::USER_NOT_FOUND);
-        }
-
         if (!$user) {
             if (!$this->utils->getOption('createEspoUser')) {
                 $this->log->warning("LDAP: '{username}' authenticated, but user is not created in Espo.", [

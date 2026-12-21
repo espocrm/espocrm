@@ -62,6 +62,8 @@ class Espo implements Login
             return Result::fail(FailReason::NO_PASSWORD);
         }
 
+        $username = mb_strtolower($username);
+
         if ($authToken) {
             $user = $this->findUserByAuthTokenData($username, $authToken);
         } else {

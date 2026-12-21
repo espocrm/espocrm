@@ -51,13 +51,15 @@ class UserFinder
 
     public function find(string $username): ?User
     {
-        return $this->entityManager
+        $user = $this->entityManager
             ->getRDBRepositoryByClass(User::class)
             ->where([
                 User::FIELD_USER_NAME => $username,
                 User::FIELD_TYPE . '!=' => self::FORBIDDEN_USER_TYPE_LIST,
             ])
             ->findOne();
+
+        return $this->matchUsername($user, $username);
     }
 
     public function findByAuthTokenData(string $username, string $id, ?int $passwordVersion): ?User
@@ -72,10 +74,12 @@ class UserFinder
             $where[User::FIELD_PASSWORD_VERSION] = $passwordVersion;
         }
 
-        return $this->entityManager
+        $user = $this->entityManager
             ->getRDBRepositoryByClass(User::class)
             ->where($where)
             ->findOne();
+
+        return $this->matchUsername($user, $username);
     }
 
     public function findApiHmac(string $apiKey): ?User
@@ -100,5 +104,14 @@ class UserFinder
                 User::FIELD_AUTH_METHOD => ApiKey::NAME,
             ])
             ->findOne();
+    }
+
+    private function matchUsername(?User $user, string $username): ?User
+    {
+        if ($user && $user->getUserName() !== $username) {
+            return null;
+        }
+
+        return $user;
     }
 }
