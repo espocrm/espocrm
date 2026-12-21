@@ -32,6 +32,7 @@ namespace Espo\Modules\Crm\Tools\MassEmail;
 use Espo\Core\Binding\Attributes\Qualify;
 use Espo\Core\Mail\Exceptions\SendingError;
 use Espo\Core\Mail\Sender\ErrorReason;
+use Espo\Modules\Crm\Tools\MassEmail\Util\BouncedProcessor;
 use Espo\Modules\Crm\Tools\MassEmail\MessagePreparator\Headers;
 use Espo\Core\Field\DateTime;
 use Espo\Core\Mail\ConfigDataProvider;
@@ -86,6 +87,7 @@ class SendingProcessor
         private TemplateProcessor $templateProcessor,
         private ConfigDataProvider $configDataProvider,
         private Config\ApplicationConfig $applicationConfig,
+        private BouncedProcessor $bouncedProcessor,
     ) {}
 
     /**
@@ -443,9 +445,8 @@ class SendingProcessor
             'id' => $queueItem->getId(),
         ]);
 
-        /** @noinspection PhpStatementHasEmptyBodyInspection */
         if ($toBounce) {
-            // @todo Log bounced.
+            $this->bouncedProcessor->process($queueItem, isHard: true);
         }
     }
 

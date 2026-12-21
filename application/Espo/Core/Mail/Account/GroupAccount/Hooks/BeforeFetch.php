@@ -35,12 +35,10 @@ use Espo\Core\Mail\Account\Account;
 use Espo\Core\Mail\Importer\AutoReplyDetector;
 use Espo\Core\Mail\Message;
 use Espo\Core\Mail\Account\GroupAccount\BouncedRecognizer;
+use Espo\Modules\Crm\Tools\MassEmail\Util\BouncedProcessor;
 use Espo\Core\Utils\Log;
-use Espo\Entities\EmailAddress;
 use Espo\ORM\EntityManager;
-use Espo\Repositories\EmailAddress as EmailAddressRepository;
 use Espo\Modules\Crm\Entities\EmailQueueItem;
-use Espo\Modules\Crm\Tools\Campaign\LogService as CampaignService;
 
 use Throwable;
 
@@ -50,8 +48,8 @@ class BeforeFetch implements BeforeFetchInterface
         private Log $log,
         private EntityManager $entityManager,
         private BouncedRecognizer $bouncedRecognizer,
-        private CampaignService $campaignService,
         private AutoReplyDetector $autoReplyDetector,
+        private BouncedProcessor $bouncedProcessor,
     ) {}
 
     public function process(Account $account, Message $message): BeforeFetchResult
@@ -93,34 +91,7 @@ class BeforeFetch implements BeforeFetchInterface
             return false;
         }
 
-        $campaignId = $queueItem->getMassEmail()?->getCampaignId();
-        $emailAddress = $queueItem->getEmailAddress();
-
-        if (!$emailAddress) {
-            return true;
-        }
-
-        /** @var EmailAddressRepository $emailAddressRepository */
-        $emailAddressRepository = $this->entityManager->getRepository(EmailAddress::ENTITY_TYPE);
-
-        if ($isHard) {
-            $emailAddressEntity = $emailAddressRepository->getByAddress($emailAddress);
-
-            if ($emailAddressEntity) {
-                $emailAddressEntity->setInvalid(true);
-
-                $this->entityManager->saveEntity($emailAddressEntity);
-            }
-        }
-
-        $targetType = $queueItem->getTargetType();
-        $targetId = $queueItem->getTargetId();
-
-        $target = $this->entityManager->getEntityById($targetType, $targetId);
-
-        if ($campaignId && $target) {
-            $this->campaignService->logBounced($campaignId, $queueItem, $isHard);
-        }
+        $this->bouncedProcessor->process($queueItem, isHard: $isHard);
 
         return true;
     }

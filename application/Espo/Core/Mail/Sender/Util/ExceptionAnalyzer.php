@@ -66,7 +66,6 @@ class ExceptionAnalyzer
         $message = $exception->getMessage();
 
         return
-            stripos($message, '5.1.1') !== false ||
-            stripos($message, '5.4.6') !== false;
+            stripos($message, '5.1.1') !== false;
     }
 }

@@ -75,7 +75,7 @@ class ExceptionAnalyzerTest extends TestCase
             ],
             '5.4.6' => [
                 '554 5.4.6 Hop count exceeded - possible mail loop.',
-                ErrorReason::recipientNotFound,
+                ErrorReason::unknown,
             ],
             'credentials over recipient' => [
                 '5.1.1 Invalid credentials.',
