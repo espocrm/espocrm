@@ -160,6 +160,8 @@ class LdapLogin implements Login
             }
         }
 
+        $adminUser = null;
+
         $ldapClient = $this->getLdapClient();
 
         /* Login LDAP system user (ldapUsername, ldapPassword) */
@@ -186,7 +188,7 @@ class LdapLogin implements Login
 
         $userDn = null;
 
-        if (!isset($adminUser)) {
+        if (!$adminUser) {
             try {
                 $userDn = $this->findLdapUserDnByUsername($username);
             } catch (Exception $e) {
@@ -229,17 +231,11 @@ class LdapLogin implements Login
             }
         }
 
-        $user = $this->entityManager
-            ->getRDBRepositoryByClass(User::class)
-            ->where([
-                User::FIELD_USER_NAME => $username,
-                User::FIELD_TYPE . '!=' => [
-                    User::TYPE_API,
-                    User::TYPE_SYSTEM,
-                    User::TYPE_SUPER_ADMIN,
-                ],
-            ])
-            ->findOne();
+        $user = $this->userFinder->find($username);
+
+        if ($user && $this->isNotAllowedUser($user)) {
+            return Result::fail(FailReason::DENIED);
+        }
 
         if ($user && mb_strtolower($user->getUserName() ?? '') !== mb_strtolower($username)) {
             $this->log->warning("LDAP: '{username}' matched a different user '{matchedUsername}'.", [
@@ -495,5 +491,14 @@ class LdapLogin implements Login
         }
 
         return $fields;
+    }
+
+    private function isNotAllowedUser(User $user): bool
+    {
+        return in_array($user->getType(), [
+            User::TYPE_API,
+            User::TYPE_SYSTEM,
+            User::TYPE_SUPER_ADMIN,
+        ]);
     }
 }

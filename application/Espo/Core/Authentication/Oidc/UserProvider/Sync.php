@@ -32,9 +32,9 @@ namespace Espo\Core\Authentication\Oidc\UserProvider;
 use Espo\Core\Acl\Cache\Clearer as AclCacheClearer;
 use Espo\Core\ApplicationState;
 use Espo\Core\Authentication\Oidc\ConfigDataProvider;
+use Espo\Core\Authentication\Util\UsernameUtil;
 use Espo\Core\Field\LinkMultiple;
 use Espo\Core\Name\Field;
-use Espo\Core\Utils\Config;
 use Espo\Core\Utils\PasswordHash;
 use Espo\Core\Utils\Util;
 use Espo\Entities\User;
@@ -44,13 +44,13 @@ class Sync
 {
     public function __construct(
         private UsernameValidator $usernameValidator,
-        private Config $config,
         private ConfigDataProvider $configDataProvider,
         private UserRepository $userRepository,
         private PasswordHash $passwordHash,
         private AclCacheClearer $aclCacheClearer,
         private ApplicationState $applicationState,
         private UserInfoPopulator $userInfoPopulator,
+        private UsernameUtil $usernameUtil,
     ) {}
 
     public function createUser(UserInfo $userInfo): User
@@ -210,19 +210,6 @@ class Sync
 
     public function normalizeUsername(string $username): string
     {
-        /** @var ?string $regExp */
-        $regExp = $this->config->get('userNameRegularExpression');
-
-        if (!$regExp) {
-            throw new RuntimeException("No `userNameRegularExpression` in config.");
-        }
-
-        $username = strtolower($username);
-
-        /** @var string $result */
-        $result = preg_replace("/$regExp/", '_', $username);
-
-        /** @var string */
-        return str_replace(' ', '_', $result);
+        return $this->usernameUtil->normalize($username);
     }
 }

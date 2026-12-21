@@ -36,6 +36,7 @@ use Espo\Core\Authentication\Oidc\UserProvider\DefaultUserInfoPopulator;
 use Espo\Core\Authentication\Oidc\UserProvider\Sync;
 use Espo\Core\Authentication\Oidc\UserProvider\UsernameValidator;
 use Espo\Core\Authentication\Oidc\UserProvider\UserRepository;
+use Espo\Core\Authentication\Util\UsernameUtil;
 use Espo\Core\Utils\Config;
 use Espo\Core\Utils\PasswordHash;
 
@@ -54,14 +55,14 @@ class SyncTest extends TestCase
         $populator = new DefaultUserInfoPopulator();
 
         $this->sync = new Sync(
-            $this->createMock(UsernameValidator::class),
-            $this->config,
-            $configDataProvider,
-            $this->createMock(UserRepository::class),
-            $this->createMock(PasswordHash::class),
-            $this->createMock(Clearer::class),
-            $this->createMock(ApplicationState::class),
-            $populator,
+            usernameValidator: $this->createMock(UsernameValidator::class),
+            configDataProvider: $configDataProvider,
+            userRepository: $this->createMock(UserRepository::class),
+            passwordHash: $this->createMock(PasswordHash::class),
+            aclCacheClearer: $this->createMock(Clearer::class),
+            applicationState: $this->createMock(ApplicationState::class),
+            userInfoPopulator: $populator,
+            usernameUtil: new UsernameUtil($this->config),
         );
     }
 
