@@ -41,6 +41,8 @@ use Espo\Core\Authentication\Ldap\ClientFactory;
 use Espo\Core\Authentication\Ldap\LdapLogin;
 use Espo\Core\Authentication\Result;
 use Espo\Core\Binding\Binder;
+use Espo\Core\ORM\DatabaseParamsFactory;
+use Espo\Core\Utils\Database\Platform;
 use Espo\Core\Utils\PasswordHash;
 use Espo\Entities\AuthToken;
 use Espo\Entities\User;
@@ -62,6 +64,9 @@ class LdapLoginTest extends BaseTestCase
     private const string LDAP_PASSWORD = 'ldap-password';
 
     private ?string $ldapUserDn = null;
+
+    /** @var array<string, string[]> */
+    private array $ldapUserEntry = [];
 
     protected function setUp(): void
     {
@@ -89,6 +94,10 @@ class LdapLoginTest extends BaseTestCase
             ->willReturnCallback(fn () => $this->createSearchResult(
                 $this->ldapUserDn !== null ? [['dn' => $this->ldapUserDn]] : []
             ));
+
+        $client
+            ->method('getEntry')
+            ->willReturnCallback(fn () => $this->ldapUserEntry);
 
         $clientFactory = $this->createMock(ClientFactory::class);
         $clientFactory->method('create')->willReturn($client);
@@ -170,6 +179,12 @@ class LdapLoginTest extends BaseTestCase
 
         $result = $this->logInByPassword('Test', self::LDAP_PASSWORD);
 
+        if ($this->isCaseSensitiveDatabase()) {
+            $this->assertTrue($result->isFail());
+
+            return;
+        }
+
         $this->assertTrue($result->isSuccess());
         $this->assertEquals($user->getId(), $result->getUser()?->getId());
     }
@@ -187,18 +202,42 @@ class LdapLoginTest extends BaseTestCase
 
     public function testLdapFailAccentInsensitiveMatchWithUserCreation(): void
     {
-        $this->setConfigParams(['ldapCreateEspoUser' => true]);
+        $this->setConfigParams([
+            'ldapCreateEspoUser' => true,
+            'ldapUserNameAttribute' => 'uid',
+        ]);
 
-        $this->createTestUser(User::TYPE_ADMIN);
+        $user = $this->createTestUser(User::TYPE_ADMIN);
 
         $userCount = $this->getEntityManager()->getRDBRepositoryByClass(User::class)->count();
 
         $this->ldapUserDn = 'uid=tést,dc=example,dc=com';
+        $this->ldapUserEntry = ['uid' => ['tést']];
 
         $result = $this->logInByPassword('tést', self::LDAP_PASSWORD);
 
+        $this->assertNotEquals($user->getId(), $result->getUser()?->getId());
+
+        if ($this->isCaseSensitiveDatabase()) {
+            return;
+        }
+
         $this->assertTrue($result->isFail());
         $this->assertEquals($userCount, $this->getEntityManager()->getRDBRepositoryByClass(User::class)->count());
+    }
+
+    /**
+     * PostgreSQL compares strings exactly, so the user lookup never matches a different-case or different-accent
+     * username there.
+     */
+    private function isCaseSensitiveDatabase(): bool
+    {
+        $platform = $this->getInjectableFactory()
+            ->create(DatabaseParamsFactory::class)
+            ->create()
+            ->getPlatform();
+
+        return $platform === Platform::POSTGRESQL;
     }
 
     private function createTestUser(string $type): User
