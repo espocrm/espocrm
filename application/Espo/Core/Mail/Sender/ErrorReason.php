@@ -29,6 +29,9 @@
 
 namespace Espo\Core\Mail\Sender;
 
+/**
+ * @since 11.0.0
+ */
 enum ErrorReason: string
 {
     case invalidCredentials = 'invalidCredentials';
