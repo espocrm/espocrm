@@ -34,6 +34,7 @@ use Espo\Core\Mail\Exceptions\NoSmtp;
 use Espo\Core\Mail\Sender\AttachmentContainer;
 use Espo\Core\Mail\Sender\MessageContainer;
 use Espo\Core\Mail\Sender\TransportPreparatorFactory;
+use Espo\Core\Mail\Sender\Util\ExceptionAnalyzer;
 use Espo\Core\ORM\Repository\Option\SaveOption;
 use Espo\ORM\EntityCollection;
 use Espo\Core\Field\DateTime;
@@ -84,6 +85,7 @@ class Sender
         private FileStorageManager $fileStorageManager,
         private ConfigDataProvider $configDataProvider,
         private TransportPreparatorFactory $transportPreparatorFactory,
+        private ExceptionAnalyzer $exceptionAnalyzer,
     ) {
         $this->useGlobal();
     }
@@ -370,33 +372,12 @@ class Sender
         if ($e instanceof TransportExceptionInterface) {
             $this->log->error("Email sending error: " . $e->getMessage(), ['exception' => $e]);
 
-            $message = $this->getErrorMessage($e);
+            $reason = $this->exceptionAnalyzer->analyze($e);
 
-            throw new SendingError($message);
+            throw SendingError::create($reason, previous: $e);
         }
 
-        throw new SendingError($e->getMessage());
-    }
-
-    private function getErrorMessage(TransportExceptionInterface $e): string
-    {
-        if (
-            stripos($e->getMessage(), 'password') !== false ||
-            stripos($e->getMessage(), 'credentials') !== false ||
-            stripos($e->getMessage(), '5.7.8') !== false ||
-            stripos($e->getMessage(), '5.7.3') !== false
-        ) {
-            return 'invalidCredentials';
-        }
-
-        if (
-            stripos($e->getMessage(), '5.1.1') !== false ||
-            stripos($e->getMessage(), '5.4.6') !== false
-        ) {
-            return 'recipientNotFound';
-        }
-
-        return "unknownError";
+        throw new SendingError($e->getMessage(), previous: $e);
     }
 
     private function addRecipientAddresses(Email $email, Message $message): void

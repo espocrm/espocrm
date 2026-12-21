@@ -29,4 +29,33 @@
 
 namespace Espo\Core\Mail\Exceptions;
 
-class SendingError extends \Exception {}
+use Espo\Core\Mail\Sender\ErrorReason;
+use Exception;
+use Throwable;
+
+class SendingError extends Exception
+{
+    private ?ErrorReason $reason = null;
+
+    /**
+     * @since 11.0.0
+     * @internal
+     */
+    public static function create(ErrorReason $reason, ?Throwable $previous = null): self
+    {
+        $object = new self($reason->value, previous: $previous);
+        $object->reason = $reason;
+
+        return $object;
+    }
+
+    /**
+     * A reason.
+     *
+     * @since 11.0.0
+     */
+    public function getReason(): ErrorReason
+    {
+        return $this->reason ?? ErrorReason::unknown;
+    }
+}
