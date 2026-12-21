@@ -44,6 +44,8 @@ use Espo\Core\Binding\Binder;
 use Espo\Core\Utils\PasswordHash;
 use Espo\Entities\AuthToken;
 use Espo\Entities\User;
+use ArrayIterator;
+use Laminas\Ldap\Collection;
 use Laminas\Ldap\Exception\LdapException;
 use tests\integration\Core\BaseTestCase;
 
@@ -84,7 +86,9 @@ class LdapLoginTest extends BaseTestCase
 
         $client
             ->method('search')
-            ->willReturnCallback(fn () => $this->ldapUserDn !== null ? [['dn' => $this->ldapUserDn]] : []);
+            ->willReturnCallback(fn () => $this->createSearchResult(
+                $this->ldapUserDn !== null ? [['dn' => $this->ldapUserDn]] : []
+            ));
 
         $clientFactory = $this->createMock(ClientFactory::class);
         $clientFactory->method('create')->willReturn($client);
@@ -228,6 +232,25 @@ class LdapLoginTest extends BaseTestCase
         $this->assertIsString($secret);
 
         return [$token, $secret];
+    }
+
+    /**
+     * @param array<int, array<string, mixed>> $items
+     */
+    private function createSearchResult(array $items): Collection
+    {
+        $iterator = new ArrayIterator($items);
+
+        $collection = $this->createMock(Collection::class);
+
+        $collection->method('count')->willReturn(count($items));
+        $collection->method('rewind')->willReturnCallback(fn () => $iterator->rewind());
+        $collection->method('valid')->willReturnCallback(fn () => $iterator->valid());
+        $collection->method('current')->willReturnCallback(fn () => $iterator->current());
+        $collection->method('key')->willReturnCallback(fn () => $iterator->key());
+        $collection->method('next')->willReturnCallback(fn () => $iterator->next());
+
+        return $collection;
     }
 
     private function logInByPassword(string $username, string $password): Result

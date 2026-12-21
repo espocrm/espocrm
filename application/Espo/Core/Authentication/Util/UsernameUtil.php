@@ -30,6 +30,7 @@
 namespace Espo\Core\Authentication\Util;
 
 use Espo\Core\Utils\Config;
+use Espo\Core\Utils\Metadata;
 use RuntimeException;
 
 /**
@@ -39,6 +40,7 @@ class UsernameUtil
 {
     public function __construct(
         private Config $config,
+        private Metadata $metadata,
     ) {}
 
     public function normalize(string $username): string
@@ -57,5 +59,16 @@ class UsernameUtil
 
         /** @var string */
         return str_replace(' ', '_', $result);
+    }
+
+    public function isLengthAllowed(string $username): bool
+    {
+        $maxLength = $this->metadata->get("entityDefs.User.fields.userName.maxLength");
+
+        if ($maxLength && $maxLength < mb_strlen($username)) {
+            return false;
+        }
+
+        return true;
     }
 }

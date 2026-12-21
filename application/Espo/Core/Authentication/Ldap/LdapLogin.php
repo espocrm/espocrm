@@ -30,6 +30,7 @@
 namespace Espo\Core\Authentication\Ldap;
 
 use Espo\Core\Api\Util;
+use Espo\Core\Authentication\Util\UsernameUtil;
 use Espo\Core\Binding\Attributes\Qualify;
 use Espo\Core\FieldProcessing\Relation\LinkMultipleSaver;
 use Espo\Core\FieldProcessing\EmailAddress\Saver as EmailAddressSaver;
@@ -56,7 +57,6 @@ use Espo\Core\Utils\PasswordHash;
 use Espo\Entities\User;
 use Exception;
 use Laminas\Ldap\Exception\LdapException;
-use Laminas\Ldap\Ldap;
 use SensitiveParameter;
 
 /**
@@ -64,7 +64,7 @@ use SensitiveParameter;
  */
 class LdapLogin implements Login
 {
-    public const NAME = 'LDAP';
+    public const string NAME = 'LDAP';
 
     private LDAPUtils $utils;
     private ?Client $client = null;
@@ -85,6 +85,7 @@ class LdapLogin implements Login
         private PhoneNumberSaver $phoneNumberSaver,
         private Util $util,
         private UserFinder $userFinder,
+        private UsernameUtil $usernameUtil,
         private bool $isPortal = false
     ) {
         $this->language = $defaultLanguage;
@@ -128,9 +129,37 @@ class LdapLogin implements Login
      */
     public function login(Data $data, Request $request): Result
     {
+        if ($this->isPortal && !$this->isEnabledForPortal()) {
+            return $this->baseLogin->login($data, $request);
+        }
+
         $username = $data->getUsername();
         $password = $data->getPassword();
         $authToken = $data->getAuthToken();
+
+        if ($username === '**logout') {
+            return Result::fail(FailReason::NO_PASSWORD);
+        }
+
+        if ($username !== null) {
+            $username = mb_strtolower($username);
+        }
+
+        if ($username !== null && $username !== $this->usernameUtil->normalize($username)) {
+            $this->log->info("LDAP: Rejected not normalized username '{username}'.", [
+                'username' => $username,
+            ]);
+
+            return Result::fail(FailReason::WRONG_CREDENTIALS);
+        }
+
+        if ($username !== null && !$this->usernameUtil->isLengthAllowed($username)) {
+            $this->log->info("LDAP: Rejected too long username '{username}'.", [
+                'username' => $username,
+            ]);
+
+            return Result::fail(FailReason::WRONG_CREDENTIALS);
+        }
 
         $isPortal = $this->isPortal;
 
@@ -144,20 +173,12 @@ class LdapLogin implements Login
             return Result::fail(FailReason::WRONG_CREDENTIALS);
         }
 
-        if (!$password || $username == '**logout') {
+        if (!$password) {
             return Result::fail(FailReason::NO_PASSWORD);
         }
 
         if (!$username) {
             return Result::fail(FailReason::NO_USERNAME);
-        }
-
-        if ($isPortal) {
-            $useLdapAuthForPortalUser = $this->utils->getOption('portalUserLdapAuth');
-
-            if (!$useLdapAuthForPortalUser) {
-                return $this->baseLogin->login($data, $request);
-            }
         }
 
         $adminUser = null;
@@ -198,14 +219,14 @@ class LdapLogin implements Login
                 ]);
             }
 
-            if (!isset($userDn)) {
+            if ($userDn === null) {
                 $this->log->error("LDAP: Authentication failed for '{username}'; user is not found.", [
                     'username' => $username,
                 ]);
 
                 $adminUser = $this->adminLogin($username, $password);
 
-                if (!isset($adminUser)) {
+                if (!$adminUser) {
                     return Result::fail();
                 }
 
@@ -237,7 +258,7 @@ class LdapLogin implements Login
             return Result::fail(FailReason::DENIED);
         }
 
-        if ($user && mb_strtolower($user->getUserName() ?? '') !== mb_strtolower($username)) {
+        if ($user && $user->getUserName() !== $username) {
             $this->log->warning("LDAP: '{username}' matched a different user '{matchedUsername}'.", [
                 'username' => $username,
                 'matchedUsername' => $user->getUserName(),
@@ -259,7 +280,7 @@ class LdapLogin implements Login
 
             $userData = $ldapClient->getEntry($userDn);
 
-            $user = $this->createUser($userData, $isPortal);
+            $user = $this->createUser($userData, $username, $isPortal);
         }
 
         if (!$user) {
@@ -349,7 +370,7 @@ class LdapLogin implements Login
      *
      * @param array<string, mixed> $userData
      */
-    private function createUser(array $userData, bool $isPortal = false): ?User
+    private function createUser(array $userData, string $username, bool $isPortal): ?User
     {
         $this->log->info("LDAP: Creating new user.");
         $this->log->debug("LDAP: user data: {userData}", ['userData' => print_r($userData, true)]);
@@ -386,6 +407,7 @@ class LdapLogin implements Login
         $user = $this->entityManager->getRDBRepositoryByClass(User::class)->getNew();
 
         $user->setMultiple($data);
+        $user->setUserName($username);
 
         $this->entityManager->saveEntity($user, [
             // Prevent `user` service being loaded by hooks.
@@ -421,16 +443,25 @@ class LdapLogin implements Login
             $this->convertToFilterFormat($options['userLoginFilter']) : '';
 
         $objectClass = $options['userObjectClass'];
-        $attribute = $options['userNameAttribute'];
+        $userNameAttribute = $options['userNameAttribute'];
         $usernameEscaped = $this->escapeUsernameFilter($username);
 
-        $searchString = "(&(objectClass=$objectClass)($attribute=$usernameEscaped)$filterString)";
+        $filter = "(&(objectClass=$objectClass)($userNameAttribute=$usernameEscaped)$filterString)";
 
-        /** @var array<int, array{dn: string}> $result */
-        /** @noinspection PhpRedundantOptionalArgumentInspection */
-        $result = $ldapClient->search($searchString, null, Ldap::SEARCH_SCOPE_SUB);
+        $result = $ldapClient->search(
+            filter: $filter,
+            attributes: ['dn'],
+        );
 
-        $this->log->debug("LDAP: user search string: {string}.", ['string' => $searchString]);
+        $this->log->debug("LDAP: User search: {filter}.", ['filter' => $filter]);
+
+        if ($result->count() !== 1) {
+            if ($result->count() > 1) {
+                $this->log->warning("LDAP: Found more than 1 record for search: {filter}.", ['filter' => $filter]);
+            }
+
+            return null;
+        }
 
         foreach ($result as $item) {
             return $item['dn'];
@@ -500,5 +531,10 @@ class LdapLogin implements Login
             User::TYPE_SYSTEM,
             User::TYPE_SUPER_ADMIN,
         ]);
+    }
+
+    private function isEnabledForPortal(): bool
+    {
+        return (bool) $this->utils->getOption('portalUserLdapAuth');
     }
 }
