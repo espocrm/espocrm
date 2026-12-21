@@ -150,6 +150,7 @@
         "groupMoveToArchiveNoEditAccess": "Cannot move from group folder to Archive. No edit access to email.",
         "alreadyImported": "The [email]({link}) already exists in the system.",
         "invalidCredentials": "Invalid credentials.",
+        "recipientNotFound": "Recipient not found.",
         "unknownError": "Unknown error.",
         "recipientAddressRejected": "Recipient address rejected.",
         "noSmtpSetup": "SMTP is not configured: {link}",
