@@ -29,4 +29,12 @@
 
 namespace Espo\Core\Mail\Exceptions;
 
-class NoSmtp extends SendingError {}
+use Espo\Core\Mail\Sender\ErrorReason;
+
+class NoSmtp extends SendingError
+{
+    public function getReason(): ErrorReason
+    {
+        return ErrorReason::notConfigured;
+    }
+}

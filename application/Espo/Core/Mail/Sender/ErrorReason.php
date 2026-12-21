@@ -33,5 +33,7 @@ enum ErrorReason: string
 {
     case invalidCredentials = 'invalidCredentials';
     case recipientNotFound = 'recipientNotFound';
+    case notRfcCompliant = 'notRfcCompliant';
+    case notConfigured = 'notConfigured';
     case unknown = 'unknownError';
 }

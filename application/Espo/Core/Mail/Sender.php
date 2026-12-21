@@ -53,6 +53,7 @@ use Symfony\Component\Mailer\Exception\TransportExceptionInterface;
 use Symfony\Component\Mailer\Transport\TransportInterface;
 use Symfony\Component\Mime\Address;
 use Symfony\Component\Mime\Email as Message;
+use Symfony\Component\Mime\Exception\RfcComplianceException;
 use Symfony\Component\Mime\Part\DataPart;
 
 use Exception;
@@ -258,23 +259,23 @@ class Sender
             $this->applyGlobal();
         }
 
-        $message = new Message();
-
         $params = array_merge($this->params, $this->overrideParams);
 
-        $this->applyHeaders($email, $message);
-        $this->applyFrom($email, $message, $params);
-        $this->addRecipientAddresses($email, $message);
-        $this->applyReplyTo($email, $message, $params);
-        $this->applySubject($email, $message);
-        $this->applyBody($email, $message);
-        $this->applyMessageId($email, $message);
+        try {
+            $message = $this->prepareMessage($email, $params);
+        } catch (RfcComplianceException $e) {
+            throw SendingError::create(ErrorReason::notRfcCompliant, previous: $e);
+        }
 
         if (!$this->transport) {
             throw new LogicException();
         }
 
-        $envelope = $this->prepareEnvelope($message);
+        try {
+            $envelope = $this->prepareEnvelope($message);
+        } catch (RfcComplianceException $e) {
+            throw SendingError::create(ErrorReason::notRfcCompliant, previous: $e);
+        }
 
         if ($this->messageContainer) {
             $this->messageContainer->message = new Sender\Message($message);
@@ -534,6 +535,9 @@ class Sender
         }
     }
 
+    /**
+     * @throws RfcComplianceException
+     */
     private function prepareEnvelope(Message $message): ?Envelope
     {
         if (!$this->envelopeFromAddress) {
@@ -591,5 +595,25 @@ class Sender
 
             $list[] = $part;
         }
+    }
+
+    /**
+     * @param array<string, mixed> $params
+     * @throws NoSmtp
+     * @throws RfcComplianceException
+     */
+    private function prepareMessage(Email $email, array $params): Message
+    {
+        $message = new Message();
+
+        $this->applyHeaders($email, $message);
+        $this->applyFrom($email, $message, $params);
+        $this->addRecipientAddresses($email, $message);
+        $this->applyReplyTo($email, $message, $params);
+        $this->applySubject($email, $message);
+        $this->applyBody($email, $message);
+        $this->applyMessageId($email, $message);
+
+        return $message;
     }
 }

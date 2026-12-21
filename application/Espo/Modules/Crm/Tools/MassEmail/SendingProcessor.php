@@ -31,6 +31,7 @@ namespace Espo\Modules\Crm\Tools\MassEmail;
 
 use Espo\Core\Binding\Attributes\Qualify;
 use Espo\Core\Mail\Exceptions\SendingError;
+use Espo\Core\Mail\Sender\ErrorReason;
 use Espo\Modules\Crm\Tools\MassEmail\MessagePreparator\Headers;
 use Espo\Core\Field\DateTime;
 use Espo\Core\Mail\ConfigDataProvider;
@@ -405,12 +406,25 @@ class SendingProcessor
 
         $logLevel = Log::LEVEL_ERROR;
 
+        $reason = $exception instanceof SendingError ? $exception->getReason() : null;
+
         if ($exception instanceof SendingError) {
             $logLevel = Log::LEVEL_NOTICE;
         }
 
-        if ($exception instanceof SendingError && $exception->getReason() === Sender\ErrorReason::recipientNotFound) {
+        if ($reason === ErrorReason::notConfigured) {
+            $logLevel = Log::LEVEL_ERROR;
+        }
+
+        if (
+            $reason === ErrorReason::recipientNotFound ||
+            $reason === ErrorReason::notRfcCompliant ||
+            $reason === ErrorReason::notConfigured
+        ) {
             $forceFail = true;
+        }
+
+        if ($reason === ErrorReason::recipientNotFound) {
             $toBounce = true;
         }
 

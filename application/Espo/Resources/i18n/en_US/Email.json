@@ -151,6 +151,7 @@
         "alreadyImported": "The [email]({link}) already exists in the system.",
         "invalidCredentials": "Invalid credentials.",
         "recipientNotFound": "Recipient not found.",
+        "notRfcCompliant": "Email is not RFC compliant.",
         "unknownError": "Unknown error.",
         "recipientAddressRejected": "Recipient address rejected.",
         "noSmtpSetup": "SMTP is not configured: {link}",
