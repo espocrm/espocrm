@@ -30,6 +30,7 @@
 namespace Espo\Modules\Crm\Tools\MassEmail;
 
 use Espo\Core\Binding\Attributes\Qualify;
+use Espo\Core\Mail\Exceptions\SendingError;
 use Espo\Modules\Crm\Tools\MassEmail\MessagePreparator\Headers;
 use Espo\Core\Field\DateTime;
 use Espo\Core\Mail\ConfigDataProvider;
@@ -397,17 +398,41 @@ class SendingProcessor
             ->count();
     }
 
-    private function processException(EmailQueueItem $queueItem, Exception $e): void
+    private function processException(EmailQueueItem $queueItem, Exception $exception): void
     {
+        $forceFail = false;
+        $toBounce = false;
+
+        $logLevel = Log::LEVEL_ERROR;
+
+        if ($exception instanceof SendingError) {
+            $logLevel = Log::LEVEL_NOTICE;
+        }
+
+        if ($exception instanceof SendingError && $exception->getReason() === Sender\ErrorReason::recipientNotFound) {
+            $forceFail = true;
+            $toBounce = true;
+        }
+
         $maxAttemptCount = $this->config->get('massEmailMaxAttemptCount', self::MAX_ATTEMPT_COUNT);
 
-        $queueItem->getAttemptCount() >= $maxAttemptCount ?
-            $queueItem->setStatus(EmailQueueItem::STATUS_FAILED) :
-            $queueItem->setStatus(EmailQueueItem::STATUS_PENDING);
+        $status = $queueItem->getAttemptCount() >= $maxAttemptCount || $forceFail ?
+            EmailQueueItem::STATUS_FAILED :
+            EmailQueueItem::STATUS_PENDING;
+
+        $queueItem->setStatus($status);
 
         $this->entityManager->saveEntity($queueItem);
 
-        $this->log->error("Mass Email, send item: {$e->getCode()}, {$e->getMessage()}");
+        $this->log->log($logLevel, "Mass Email: Send item attempt failed. Queue item ID: {id}. {message}", [
+            'message' => $exception->getMessage(),
+            'id' => $queueItem->getId(),
+        ]);
+
+        /** @noinspection PhpStatementHasEmptyBodyInspection */
+        if ($toBounce) {
+            // @todo Log bounced.
+        }
     }
 
     private function getEmailAddressRepository(): EmailAddressRepository

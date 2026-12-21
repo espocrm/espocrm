@@ -32,6 +32,7 @@ namespace Espo\Core\Mail;
 use Espo\Core\FileStorage\Manager as FileStorageManager;
 use Espo\Core\Mail\Exceptions\NoSmtp;
 use Espo\Core\Mail\Sender\AttachmentContainer;
+use Espo\Core\Mail\Sender\ErrorReason;
 use Espo\Core\Mail\Sender\MessageContainer;
 use Espo\Core\Mail\Sender\TransportPreparatorFactory;
 use Espo\Core\Mail\Sender\Util\ExceptionAnalyzer;
@@ -46,6 +47,7 @@ use Espo\Entities\Attachment;
 use Espo\Entities\Email;
 use Espo\ORM\EntityManager;
 
+use Psr\Log\LogLevel;
 use Symfony\Component\Mailer\Envelope;
 use Symfony\Component\Mailer\Exception\TransportExceptionInterface;
 use Symfony\Component\Mailer\Transport\TransportInterface;
@@ -370,9 +372,15 @@ class Sender
     private function handleException(Exception|TransportExceptionInterface $e): never
     {
         if ($e instanceof TransportExceptionInterface) {
-            $this->log->error("Email sending error: " . $e->getMessage(), ['exception' => $e]);
-
             $reason = $this->exceptionAnalyzer->analyze($e);
+
+            $level = LogLevel::ERROR;
+
+            if ($reason === ErrorReason::recipientNotFound) {
+                $level = LogLevel::NOTICE;
+            }
+
+            $this->log->log($level, "Email sending error. " . $e->getMessage(), ['exception' => $e]);
 
             throw SendingError::create($reason, previous: $e);
         }
