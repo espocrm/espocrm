@@ -80,6 +80,7 @@
     },
     "messages": {
         "cannotChangeType": "Cannot change type.",
+        "activeMassEmailExists": "Cannot remove the campaign as there is an active mass email. Wait until it is completed or remove it.",
         "unsubscribed": "You have been unsubscribed from our mailing list.",
         "subscribedAgain": "You are subscribed again."
     },

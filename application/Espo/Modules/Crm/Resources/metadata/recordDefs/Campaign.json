@@ -1,5 +1,8 @@
 {
     "beforeUpdateHookClassNameList": [
         "Espo\\Modules\\Crm\\Classes\\RecordHooks\\Campaign\\BeforeUpdate"
+    ],
+    "beforeDeleteHookClassNameList": [
+        "Espo\\Modules\\Crm\\Classes\\RecordHooks\\Campaign\\BeforeDelete"
     ]
 }
