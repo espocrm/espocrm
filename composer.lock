@@ -817,20 +817,20 @@
         },
         {
             "name": "directorytree/imapengine",
-            "version": "v1.25.7",
+            "version": "v1.29.3",
             "source": {
                 "type": "git",
                 "url": "https://github.com/DirectoryTree/ImapEngine.git",
-                "reference": "54e5806781dda1bf93dabbae5883e3370450c03a"
+                "reference": "80c20b6b53e3801cd5e8188b3e5bc98d556181ed"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/DirectoryTree/ImapEngine/zipball/54e5806781dda1bf93dabbae5883e3370450c03a",
-                "reference": "54e5806781dda1bf93dabbae5883e3370450c03a",
+                "url": "https://api.github.com/repos/DirectoryTree/ImapEngine/zipball/80c20b6b53e3801cd5e8188b3e5bc98d556181ed",
+                "reference": "80c20b6b53e3801cd5e8188b3e5bc98d556181ed",
                 "shasum": ""
             },
             "require": {
-                "egulias/email-validator": "^4.0",
+                "egulias/email-validator": "^3.0|^4.0",
                 "illuminate/collections": ">=9.0",
                 "nesbot/carbon": ">=2.0",
                 "php": "^8.1",
@@ -867,7 +867,7 @@
             ],
             "support": {
                 "issues": "https://github.com/DirectoryTree/ImapEngine/issues",
-                "source": "https://github.com/DirectoryTree/ImapEngine/tree/v1.25.7"
+                "source": "https://github.com/DirectoryTree/ImapEngine/tree/v1.29.3"
             },
             "funding": [
                 {
@@ -875,7 +875,8 @@
                     "type": "github"
                 }
             ],
-            "time": "2026-10-24T14:31:48+00:00"
+            "time": "2026-12-18T14:58:43+00:00",
+            "published-time": "2026-12-18T14:59:13+00:00"
         },
         {
             "name": "doctrine/dbal",
