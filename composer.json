@@ -59,7 +59,8 @@
         "php-amqplib/php-amqplib": "^3.7",
         "predis/predis": "^3.5",
         "psr/cache": "^3.0",
-        "league/oauth2-server": "^9.4"
+        "league/oauth2-server": "^9.4",
+        "giggsey/libphonenumber-for-php": "^9.0"
     },
     "require-dev": {
         "phpunit/phpunit": "^11.5",
