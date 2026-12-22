@@ -75,8 +75,8 @@
         "addCustomTabs": "If checked, custom tabs will be appended to default tabs. Otherwise, custom tabs will be used instead of default tabs.",
         "autoFollowEntityTypeList": "Automatically follow ALL new records (created by any user) of the selected entity types. To be able to see information in the stream and receive notifications about all records in the system.",
         "doNotFillAssignedUserIfNotRequired": "When creating a new record, the assigned user won't be pre-filled with the own user. If the assigned user field is required, then this parameter has no effect.",
-        "followCreatedEntities": "Created records will be automatically followed, regardless of who they assigned to.",
-        "followCreatedEntityTypeList": "Records of the selected entity types will be automatically followed, regardless of who they assigned to. Use this parameter to follow only specific entity types."
+        "followCreatedEntities": "Created records are followed automatically, regardless of who they're assigned to.",
+        "followCreatedEntityTypeList": "Records of the selected entity types will be automatically followed, regardless of who they're assigned to. Use this parameter to follow only specific entity types."
     },
     "tabFields": {
         "label": "Label",
