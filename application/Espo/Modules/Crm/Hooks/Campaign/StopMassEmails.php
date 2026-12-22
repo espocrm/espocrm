@@ -74,7 +74,6 @@ class StopMassEmails implements AfterRemove
             return;
         }
 
-
         if (!in_array($massEmail->getStatus(), self::ACTIVE_STATUS_LIST)) {
             return;
         }
