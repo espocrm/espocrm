@@ -72,6 +72,8 @@ class Processor
     ) {}
 
     /**
+     * `Espo\ORM\Exceptions\ValidationException` can be throw in before-save hooks to prevent from updating.
+     *
      * @throws BadRequest
      * @throws Forbidden
      */
@@ -268,8 +270,6 @@ class Processor
 
              if ($type === FieldType::ATTACHMENT_MULTIPLE) {
                 $data = $this->copyAttachmentMultipleField($field, $data);
-
-                //continue;
             }
         }
 

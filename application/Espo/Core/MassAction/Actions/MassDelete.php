@@ -58,6 +58,11 @@ class MassDelete implements MassAction
         private Log $log,
     ) {}
 
+    /**
+     * `Espo\ORM\Exceptions\ValidationException` can be throw in before-delete hooks to prevent from deleting.
+     *
+     * @inheritDoc
+     */
     public function process(Params $params, Data $data): Result
     {
         $entityType = $params->getEntityType();

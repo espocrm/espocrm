@@ -30,7 +30,7 @@
 namespace Espo\ORM\Exceptions;
 
 /**
- * A low level validation error.
+ * A low level validation error. Can be thrown in before-save and before-delete hooks.
  *
  * @since 10.0.0
  */
