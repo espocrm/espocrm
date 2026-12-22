@@ -29,6 +29,7 @@
 
 namespace Espo\Core\Job\QueueProcessor\QueueProcessors;
 
+use Espo\Core\Field\DateTime;
 use Espo\Core\Job\AsyncPoolFactory;
 use Espo\Core\Job\ConfigDataProvider;
 use Espo\Core\Job\Job\Status;
@@ -39,6 +40,7 @@ use Espo\Core\Job\QueueProcessor\Picker;
 use Espo\Core\Job\QueueUtil;
 use Espo\Core\ORM\EntityManager;
 use Espo\Entities\Job;
+use Espo\ORM\Name\Attribute;
 use Spatie\Async\Pool as AsyncPool;
 
 class ProcessPoolQueueProcessor implements QueueProcessor
@@ -107,12 +109,28 @@ class ProcessPoolQueueProcessor implements QueueProcessor
 
     private function prepareJob(Job $job): void
     {
+        $now = DateTime::createNow();
+
+        // Update query instead of saving to prevent loading a partially loaded entity under the table lock.
+        $updateQuery = $this->entityManager
+            ->getQueryBuilder()
+            ->update()
+            ->in(Job::ENTITY_TYPE)
+            ->set([
+                // Needed for failing not started.
+                Job::FIELD_STARTED_AT => $now->toString(),
+                Job::FIELD_STATUS => Status::READY,
+            ])
+            ->where([Attribute::ID => $job->getId()])
+            ->build();
+
+        $this->entityManager->getQueryExecutor()->execute($updateQuery);
+
         $job
-            // Needed for failing not started.
-            ->setStartedAtNow()
+            ->setStartedAt($now)
             ->setStatus(Status::READY);
 
-        $this->entityManager->saveEntity($job);
+        $job->setAsFetched();
     }
 
     private function runJob(Job $job, AsyncPool $pool): void

@@ -29,12 +29,12 @@
 
 namespace Espo\Core\Job;
 
+use Espo\Core\Field\DateTime;
 use Espo\Core\Job\Job\Jobs\ProcessJobQueueE0;
 use Espo\Core\Job\Job\Jobs\ProcessJobQueueQ0;
 use Espo\Core\Job\Job\Jobs\ProcessJobQueueQ1;
 use Espo\Core\Job\ScheduleProcessor\Params;
 use Espo\Core\Name\Field;
-use Espo\Core\Utils\DateTime as DateTimeUtil;
 use Espo\Core\ORM\Repository\Option\SaveOption;
 use Espo\ORM\Collection;
 use Espo\ORM\EntityManager;
@@ -89,23 +89,20 @@ class ScheduleUtil
     public function addLogRecord(
         string $scheduledJobId,
         string $status,
-        ?string $runTime = null,
+        ?DateTime $startedAt = null,
         ?string $targetId = null,
         ?string $targetType = null
     ): void {
 
-        if (!isset($runTime)) {
-            $runTime = date(DateTimeUtil::SYSTEM_DATE_TIME_FORMAT);
-        }
+        $startedAt ??= DateTime::createNow();
 
-        /** @var ScheduledJob|null $scheduledJob */
-        $scheduledJob = $this->entityManager->getEntityById(ScheduledJob::ENTITY_TYPE, $scheduledJobId);
+        $scheduledJob = $this->entityManager->getRDBRepositoryByClass(ScheduledJob::class)->getById($scheduledJobId);
 
         if (!$scheduledJob) {
             return;
         }
 
-        $scheduledJob->set('lastRun', $runTime);
+        $scheduledJob->set('lastRun', $startedAt->toString());
 
         $this->entityManager->saveEntity($scheduledJob, [SaveOption::SILENT => true]);
 
@@ -115,7 +112,7 @@ class ScheduleUtil
             'scheduledJobId' => $scheduledJobId,
             'name' => $scheduledJob->getName(),
             'status' => $status,
-            'executionTime' => $runTime,
+            'executionTime' => $startedAt->toString(),
             'targetId' => $targetId,
             'targetType' => $targetType,
         ]);

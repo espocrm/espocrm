@@ -380,11 +380,11 @@ class QueueUtil
             }
 
             $this->scheduleUtil->addLogRecord(
-                $scheduledJobId,
-                Status::FAILED,
-                $job->getStartedAt(),
-                $job->getTargetId(),
-                $job->getTargetType()
+                scheduledJobId: $scheduledJobId,
+                status: Status::FAILED,
+                startedAt: $job->getStartedAt(),
+                targetId: $job->getTargetId(),
+                targetType: $job->getTargetType(),
             );
         }
     }

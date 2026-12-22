@@ -53,6 +53,9 @@ class Job extends Entity
     /** @since 10.1.0  */
     public const string FIELD_EXECUTION_TIME = 'executeTime';
 
+    /** @since 11.0.0  */
+    public const string FIELD_STARTED_AT = 'startedAt';
+
     /** @since 10.1.0 */
     public const string ATTR_SCHEDULED_JOB_ID = 'scheduledJobId';
     /** @since 10.1.0 */
@@ -153,9 +156,10 @@ class Job extends Entity
     /**
      * Get a started date-time.
      */
-    public function getStartedAt(): ?string
+    public function getStartedAt(): ?DateTime
     {
-        return $this->get('startedAt');
+        /** @var ?DateTime */
+        return $this->getValueObject(self::FIELD_STARTED_AT);
     }
 
     /**
@@ -253,6 +257,14 @@ class Job extends Entity
         }
 
         return $this->set('data', $data->getRaw());
+    }
+
+    /**
+     * @since 11.0.0
+     */
+    public function setStartedAt(?DateTime $startedAt): self
+    {
+        return $this->setValueObject(self::FIELD_STARTED_AT, $startedAt);
     }
 
     public function setExecuteTime(?DateTime $executeTime): self
