@@ -31,6 +31,9 @@
         "clientXFrameOptionsHeaderDisabled": {
             "readOnly": true
         },
+        "clientPermissionsPolicyHeaderDisabled": {
+            "readOnly": true
+        },
         "systemUserId": {
             "level": "admin",
             "readOnly": true

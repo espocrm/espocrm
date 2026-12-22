@@ -104,6 +104,20 @@ class ClientManager
 
         $this->writeContentSecurityPolicyHeader($response, $params);
         $this->writeStrictTransportSecurityHeader($response);
+        $this->writePermissionsPolicyHeader($response);
+    }
+
+    private function writePermissionsPolicyHeader(Response $response): void
+    {
+        if ($this->config->get('clientPermissionsPolicyHeaderDisabled')) {
+            return;
+        }
+
+        $response->setHeader(
+            'Permissions-Policy',
+            'accelerometer=(), camera=(), display-capture=(), geolocation=(), gyroscope=(), ' .
+            'magnetometer=(), microphone=(), payment=(), usb=()'
+        );
     }
 
     private function writeContentSecurityPolicyHeader(Response $response, SecurityParams $params): void
