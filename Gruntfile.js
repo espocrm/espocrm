@@ -523,11 +523,9 @@ module.exports = grunt => {
         const upgradesPath = buildPath + '/upgrades';
 
         const getChecksum = file => {
-            const hash = crypto.createHash('sha256')
+            return crypto.createHash('sha256')
                 .update(fs.readFileSync(file))
                 .digest('hex');
-
-            return 'sha256:' + hash;
         };
 
         const file = 'EspoCRM-' + version + '.zip';
@@ -540,20 +538,35 @@ module.exports = grunt => {
             [];
 
         const upgrades = upgradeFileList.map(name => ({
-            file: name,
-            checksum: getChecksum(upgradesPath + '/' + name),
+            name: name,
+            type: 'upgrade',
+            sha256: getChecksum(upgradesPath + '/' + name),
         }));
+
+        /**
+         * @type {{
+         *     name: string,
+         *     type: 'release' | 'upgrade',
+         *     sha256: string,
+         * }[]}
+         */
+        const files = [
+            {
+                name: file,
+                type: 'release',
+                sha256: getChecksum(buildPath + '/' + file),
+            },
+            ...upgrades,
+        ];
 
         const data = {
             version: version,
-            file: file,
-            checksum: getChecksum(buildPath + '/' + file),
-            upgrades: upgrades,
+            files: files,
         };
 
-        fs.writeFileSync(buildPath + '/release.json', JSON.stringify(data, null, 4) + '\n');
+        fs.writeFileSync(buildPath + '/files.json', JSON.stringify(data, null, 4) + '\n');
 
-        console.log("Release data has been written: build/release.json");
+        console.log("Created: build/files.json");
     });
 
     grunt.registerTask('npm-install', () => {
