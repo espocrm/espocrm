@@ -52,7 +52,7 @@
         "psr/clock": "^1.0",
         "react/child-process": "^0.6.6",
         "lasserafn/php-initial-avatar-generator": "dev-update-image-lib#a46ab8f1427f93c5b37957e739205da7fcca0290",
-        "directorytree/imapengine": "^1.25",
+        "directorytree/imapengine": "^1.29",
         "zbateson/mail-mime-parser": "^3.0",
         "guzzlehttp/guzzle": "^7.15",
         "devtheorem/php-handlebars": "^1.0",
