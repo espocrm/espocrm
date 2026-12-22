@@ -34,6 +34,7 @@ use Espo\Core\Job\Processing\Util\ExitSetup;
 use Espo\Core\Utils\Config;
 use Espo\Core\Utils\Log;
 
+use Symfony\Component\Process\Exception\ProcessTimedOutException;
 use Symfony\Component\Process\PhpExecutableFinder;
 use Symfony\Component\Process\Process;
 
@@ -81,6 +82,18 @@ class Daemon implements Runner
             $runningCount = 0;
 
             foreach ($processList as $i => $process) {
+                $pid = $process->getPid();
+
+                try {
+                    $process->checkTimeout();
+                } catch (ProcessTimedOutException) {
+                    $this->log->warning("Daemon: Process $pid exceeded timeout and was stopped.");
+
+                    unset($processList[$i]);
+
+                    continue;
+                }
+
                 if ($process->isRunning()) {
                     $runningCount++;
                 } else {
