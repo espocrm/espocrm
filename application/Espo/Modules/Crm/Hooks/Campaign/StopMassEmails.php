@@ -53,13 +53,7 @@ class StopMassEmails implements AfterRemove
 
     public function afterRemove(Entity $entity, RemoveOptions $options): void
     {
-        $massEmails = $this->entityManager
-            ->getRDBRepositoryByClass(MassEmail::class)
-            ->where([
-                MassEmail::ATTR_CAMPAIGN_ID => $entity->getId(),
-                MassEmail::FIELD_STATUS => self::ACTIVE_STATUS_LIST,
-            ])
-            ->find();
+        $massEmails = $this->getActiveMassEmails($entity);
 
         foreach ($massEmails as $massEmail) {
             $this->processMassEmail($massEmail);
@@ -85,5 +79,20 @@ class StopMassEmails implements AfterRemove
         $massEmail->setStatus($status);
 
         $this->entityManager->saveEntity($massEmail);
+    }
+
+    /**
+     * @return iterable<MassEmail>
+     */
+    private function getActiveMassEmails(Campaign|Entity $entity): iterable
+    {
+        return $this->entityManager
+            ->getRDBRepositoryByClass(MassEmail::class)
+            ->sth()
+            ->where([
+                MassEmail::ATTR_CAMPAIGN_ID => $entity->getId(),
+                MassEmail::FIELD_STATUS => self::ACTIVE_STATUS_LIST,
+            ])
+            ->find();
     }
 }
