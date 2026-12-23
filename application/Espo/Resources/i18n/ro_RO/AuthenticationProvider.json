@@ -1,1 +1,8 @@
-{}
+{
+    "fields": {
+        "method": "Metodă"
+    },
+    "labels": {
+        "Create AuthenticationProvider": "Creează furnizor"
+    }
+}

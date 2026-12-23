@@ -9,12 +9,15 @@
     },
     "labels": {
         "Today": "Astăzi",
-        "Create": "Crează",
+        "Create": "Creează",
         "Shared": "Partajat",
-        "Add User": "Adăugare utilizator",
-        "current": "actual",
-        "time": "timp",
-        "User List": "Listă Utiliziator",
-        "View Calendar": "Vizualizare Calendar"
+        "Add User": "Adaugă utilizator",
+        "current": "curent",
+        "time": "ora",
+        "User List": "Listă de utilizatori",
+        "View Calendar": "Vezi calendarul",
+        "Create Shared View": "Creează vizualizare partajată",
+        "Edit Shared View": "Editează vizualizarea partajată",
+        "Shared Mode Options": "Opțiuni pentru modul partajat"
     }
 }

@@ -1,21 +1,54 @@
 {
     "fields": {
         "name": "Nume",
-        "entityType": "Tip Entitate",
-        "footer": "Foorter",
-        "leftMargin": "Marginea Stângă",
-        "topMargin": "Marginea de Sus",
-        "rightMargin": "Marginea Dreaptă",
-        "bottomMargin": "Marginea de Jos",
-        "printFooter": "Imprimare Footer",
-        "footerPosition": "Poziție Footer",
-        "variables": "Substituenți disponibili"
+        "body": "Conținut",
+        "entityType": "Tip de entitate",
+        "header": "Antet",
+        "footer": "Subsol",
+        "leftMargin": "Margine stânga",
+        "topMargin": "Margine sus",
+        "rightMargin": "Margine dreapta",
+        "bottomMargin": "Margine jos",
+        "printFooter": "Tipărește subsolul",
+        "printHeader": "Tipărește antetul",
+        "footerPosition": "Poziția subsolului",
+        "headerPosition": "Poziția antetului",
+        "variables": "Substituenți disponibili",
+        "pageOrientation": "Orientarea paginii",
+        "pageFormat": "Formatul hârtiei",
+        "pageWidth": "Lățimea paginii (mm)",
+        "pageHeight": "Înălțimea paginii (mm)",
+        "fontFace": "Font",
+        "title": "Titlu",
+        "style": "Stil",
+        "status": "Stare",
+        "filename": "Nume fișier"
     },
     "labels": {
-        "Create Template": "Creați Șablon"
+        "Create Template": "Creează șablon"
+    },
+    "options": {
+        "status": {
+            "Active": "Activ",
+            "Inactive": "Inactiv"
+        },
+        "pageOrientation": {
+            "Portrait": "Portret",
+            "Landscape": "Peisaj"
+        },
+        "pageFormat": {
+            "Custom": "Personalizat"
+        },
+        "placeholders": {
+            "pagebreak": "Întrerupere de pagină",
+            "today": "Astăzi (dată)",
+            "now": "Acum (dată-oră)"
+        }
     },
     "tooltips": {
-        "footer": "Folosiți {pageNumber} pentru a imprima numărul paginii.",
-        "variables": "Copiere-lipire are nevoie de substituenți pentru Haeder, Body și Footer."
+        "body": "Consultați [documentația](https://docs.espocrm.com/user-guide/printing-to-pdf/#templates).\n\nFolosiți vizualizarea codului pentru editarea precisă a marcajului.\n\nAtribute de tag suplimentare:\n- `x-if`\n- `iterate`",
+        "filename": "Un nume de fișier opțional. Atributele entității pot fi folosite ca substituenți.\n\nSubstituent suplimentar:\n- `{{today}}`\n\nExemplu:\n`Document_{{today}}_{{name}}`",
+        "footer": "Folosiți {pageNumber} pentru a tipări numărul paginii.",
+        "variables": "Copiați și lipiți substituentul necesar în antet, conținut sau subsol."
     }
 }

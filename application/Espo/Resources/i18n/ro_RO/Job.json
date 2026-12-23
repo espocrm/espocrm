@@ -1,17 +1,29 @@
 {
     "fields": {
-        "executeTime": "Execută la",
+        "status": "Stare",
+        "executeTime": "Execuție la",
+        "executedAt": "Executat la",
+        "startedAt": "Început la",
         "attempts": "Încercări rămase",
         "failedAttempts": "Încercări nereușite",
-        "scheduledJob": "Activitate Planificată",
-        "scheduledJobJob": "Nume Activitate Planificată",
-        "data": "Date"
+        "scheduledJob": "Job planificat",
+        "scheduledJobJob": "Nume job planificat",
+        "data": "Date",
+        "targetType": "Tip țintă",
+        "targetId": "ID țintă",
+        "number": "Număr",
+        "queue": "Coadă",
+        "group": "Grup",
+        "className": "Numele clasei",
+        "targetGroup": "Grup țintă",
+        "job": "Job",
+        "pid": "PID"
     },
     "options": {
         "status": {
             "Pending": "În așteptare",
             "Success": "Succes",
-            "Running": "Rulează",
+            "Running": "În execuție",
             "Failed": "Eșuat"
         }
     }

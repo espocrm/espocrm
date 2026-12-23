@@ -1,5 +1,10 @@
 {
+    "links": {
+        "meetings": "Întâlniri",
+        "calls": "Apeluri",
+        "tasks": "Sarcini"
+    },
     "labels": {
-        "Create {entityType}": "Creare {entityTypeTranslated}"
+        "Create {entityType}": "Creează {entityTypeTranslated}"
     }
 }

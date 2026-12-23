@@ -1,1 +1,65 @@
-{}
+{
+    "fields": {
+        "name": "Nume",
+        "campaign": "Campanie",
+        "isActive": "Activ",
+        "subscribeToTargetList": "Abonează la lista de ținte",
+        "subscribeContactToTargetList": "Abonează contactul dacă există",
+        "targetList": "Listă de ținte",
+        "fieldList": "Câmpurile payloadului",
+        "optInConfirmation": "Confirmare dublă (double opt-in)",
+        "optInConfirmationEmailTemplate": "Șablon de email pentru confirmarea abonării",
+        "optInConfirmationLifetime": "Durata de valabilitate a confirmării abonării (ore)",
+        "optInConfirmationSuccessMessage": "Text afișat după confirmarea abonării",
+        "leadSource": "Sursă lead",
+        "apiKey": "Cheie API",
+        "targetTeam": "Echipă țintă",
+        "exampleRequestMethod": "Metodă",
+        "exampleRequestUrl": "URL",
+        "exampleRequestPayload": "Payload",
+        "exampleRequestHeaders": "Antete",
+        "createLeadBeforeOptInConfirmation": "Creează leadul înainte de confirmare",
+        "skipOptInConfirmationIfSubscribed": "Omite confirmarea dacă leadul este deja în lista de ținte",
+        "smtpAccount": "Cont SMTP",
+        "inboundEmail": "Cont de email de grup",
+        "duplicateCheck": "Verificarea duplicatelor",
+        "phoneNumberCountry": "Prefix telefonic de țară",
+        "fieldParams": "Parametrii câmpurilor",
+        "formId": "ID formular",
+        "formEnabled": "Formular web",
+        "formUrl": "URL formular",
+        "formTitle": "Titlul formularului",
+        "formTheme": "Tema formularului",
+        "formSuccessText": "Text afișat după trimiterea formularului",
+        "formText": "Text afișat în formular",
+        "formSuccessRedirectUrl": "URL de redirecționare după trimiterea formularului",
+        "formLanguage": "Limba folosită în formular",
+        "formFrameAncestors": "Gazde permise pentru încorporarea formularului",
+        "formCaptcha": "Folosește Captcha"
+    },
+    "links": {
+        "targetList": "Listă de ținte",
+        "campaign": "Campanie",
+        "optInConfirmationEmailTemplate": "Șablon de email pentru confirmarea abonării",
+        "targetTeam": "Echipă țintă",
+        "inboundEmail": "Cont de email de grup",
+        "logRecords": "Jurnal"
+    },
+    "labels": {
+        "Create LeadCapture": "Creează punct de intrare",
+        "Generate New API Key": "Generează o nouă cheie API",
+        "Request": "Cerere",
+        "Confirm Opt-In": "Confirmă abonarea",
+        "Generate New Form ID": "Generează un nou ID de formular",
+        "Web Form": "Formular web"
+    },
+    "messages": {
+        "generateApiKey": "Creează o nouă cheie API",
+        "optInConfirmationExpired": "Linkul de confirmare a abonării a expirat.",
+        "optInIsConfirmed": "Abonarea este confirmată."
+    },
+    "tooltips": {
+        "formCaptcha": "Pentru a putea folosi Captcha, trebuie să o configurați în **Administrare** > **Integrări**.",
+        "optInConfirmationSuccessMessage": "Este acceptat Markdown."
+    }
+}

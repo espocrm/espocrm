@@ -3,15 +3,15 @@
         "name": "Nume",
         "status": "Stare",
         "target": "Țintă",
-        "sentAt": "Dată Trimitere",
+        "sentAt": "Data trimiterii",
         "attemptCount": "Încercări",
-        "emailAddress": "Adresă Email",
-        "massEmail": "Email în Masă",
-        "isTest": "Este test"
+        "emailAddress": "Adresă de email",
+        "massEmail": "Email în masă",
+        "isTest": "Test"
     },
     "links": {
         "target": "Țintă",
-        "massEmail": "Email în Masă"
+        "massEmail": "Email în masă"
     },
     "options": {
         "status": {
@@ -23,7 +23,7 @@
     },
     "presetFilters": {
         "pending": "În așteptare",
-        "sent": "Trimis",
-        "failed": "Eșuat"
+        "sent": "Trimise",
+        "failed": "Eșuate"
     }
 }

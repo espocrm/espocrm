@@ -1,7 +1,7 @@
 {
     "fields": {
         "status": "Stare",
-        "executionTime": "Timp Execuție",
+        "executionTime": "Timp de execuție",
         "target": "Țintă"
     }
 }

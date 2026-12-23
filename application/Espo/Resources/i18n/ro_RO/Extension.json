@@ -3,13 +3,15 @@
         "name": "Nume",
         "version": "Versiune",
         "description": "Descriere",
-        "isInstalled": "Instalat"
+        "isInstalled": "Instalat",
+        "checkVersionUrl": "Un URL pentru verificarea versiunilor noi"
     },
     "labels": {
         "Uninstall": "Dezinstalează",
         "Install": "Instalează"
     },
     "messages": {
-        "uninstalled": "Extenisa {name} a fost dezinstalată"
+        "uninstalled": "Extensia {name} a fost dezinstalată",
+        "fileExceedsMaxUploadSize": "Dimensiunea fișierului depășește dimensiunea maximă de încărcare {maxSize}. Măriți valoarea `post_max_size` sau instalați extensia prin CLI."
     }
 }

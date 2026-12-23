@@ -1,1 +1,31 @@
-{}
+{
+    "labels": {
+        "Create WorkingTimeRange": "Creează excepție",
+        "Calendars": "Calendare"
+    },
+    "fields": {
+        "timeRanges": "Program",
+        "dateStart": "Data de început",
+        "dateEnd": "Data de încheiere",
+        "type": "Tip",
+        "calendars": "Calendare",
+        "users": "Utilizatori"
+    },
+    "links": {
+        "calendars": "Calendare",
+        "users": "Utilizatori"
+    },
+    "options": {
+        "type": {
+            "Non-working": "Nelucrător",
+            "Working": "Lucrător"
+        }
+    },
+    "presetFilters": {
+        "actual": "Actuale"
+    },
+    "tooltips": {
+        "calendars": "Calendarele cărora li se aplică excepția. Excepția va fi aplicată tuturor utilizatorilor calendarelor selectate.\n\nLăsați câmpul gol dacă trebuie să aplicați excepția doar anumitor utilizatori.",
+        "users": "Utilizatorii cărora li se aplică excepția."
+    }
+}

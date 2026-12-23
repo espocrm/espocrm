@@ -1,33 +1,45 @@
 {
     "fields": {
         "name": "Nume",
+        "logo": "Logo",
+        "companyLogo": "Logo",
+        "url": "URL",
         "portalRoles": "Roluri",
-        "isActive": "Este Activ",
-        "isDefault": "Este Implicit",
-        "tabList": "Listă filă",
-        "quickCreateList": "Crează listă rapidă",
+        "isActive": "Activ",
+        "isDefault": "Implicit",
+        "tabList": "Listă de file",
+        "applicationName": "Numele aplicației",
+        "quickCreateList": "Listă pentru creare rapidă",
         "theme": "Temă",
         "language": "Limbă",
-        "dashboardLayout": "Aspect bord",
+        "dashboardLayout": "Aspectul tabloului de bord",
         "dateFormat": "Format dată",
         "timeFormat": "Format oră",
         "timeZone": "Fus orar",
         "weekStart": "Prima zi a săptămânii",
-        "defaultCurrency": "Valută implicită",
-        "customUrl": "URL particularizat",
-        "customId": "ID particularizat"
+        "defaultCurrency": "Monedă implicită",
+        "layoutSet": "Set de aspecte",
+        "authenticationProvider": "Furnizor de autentificare",
+        "customUrl": "URL personalizat",
+        "customId": "ID personalizat",
+        "authTokenLifetime": "Durata de viață a tokenului de autentificare (ore)",
+        "authTokenMaxIdleTime": "Timpul maxim de inactivitate al tokenului de autentificare (ore)"
     },
     "links": {
         "users": "Utilizatori",
         "portalRoles": "Roluri",
+        "layoutSet": "Set de aspecte",
+        "authenticationProvider": "Furnizor de autentificare",
         "notes": "Note"
     },
     "tooltips": {
-        "portalRoles": "Rolurile specificate ale portalului o să fie aplicate la toți utilizatorii portalului."
+        "layoutSet": "Oferă posibilitatea de a avea aspecte diferite de cele standard.",
+        "portalRoles": "Rolurile de portal specificate vor fi aplicate tuturor utilizatorilor acestui portal."
     },
     "labels": {
-        "Create Portal": "Crați portal",
+        "Create Portal": "Creează portal",
         "User Interface": "Interfață utilizator",
+        "General": "General",
         "Settings": "Setări"
     }
 }

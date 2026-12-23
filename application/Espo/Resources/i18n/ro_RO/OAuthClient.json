@@ -1,0 +1,43 @@
+{
+    "labels": {
+        "Create OAuthClient": "Înregistrează client OAuth"
+    },
+    "fields": {
+        "status": "Stare",
+        "clientType": "Tip de client",
+        "identifier": "ID client",
+        "redirectUris": "URI-uri de redirecționare",
+        "scopes": "Domenii"
+    },
+    "links": {
+        "secrets": "Secrete client"
+    },
+    "options": {
+        "clientType": {
+            "Confidential": "Confidențial",
+            "Public": "Public"
+        },
+        "status": {
+            "Active": "Activ",
+            "Inactive": "Inactiv"
+        }
+    },
+    "strings": {
+        "allow": "Permite accesul",
+        "authorizationCodes": "Coduri de autorizare",
+        "accessTokens": "Tokenuri de acces",
+        "refreshTokens": "Tokenuri de reîmprospătare",
+        "revoke": "Revocă"
+    },
+    "scopeDescriptions": {
+        "Global": "Acces la tot.",
+        "GlobalAdmin": "Acces la tot (cu excepția funcțiilor administrative).",
+        "Admin": "Acces la funcțiile administrative."
+    },
+    "tooltips": {
+        "scopes": "Domenii speciale:\n\n- `Global` – acordă toate domeniile posibile, cu excepția Admin.\n- `Admin` – funcții administrative. Se aplică doar administratorilor. Dacă un administrator nu are acest domeniu, funcțiile administrative îi vor fi retrase."
+    },
+    "messages": {
+        "allowAccessInfo": "**{clientName}** dorește să acceseze **{applicationName}** ca *{username}*. Prin acordarea accesului, permiteți {clientName} să acceseze domeniile enumerate mai jos."
+    }
+}

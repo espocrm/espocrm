@@ -1,12 +1,25 @@
 {
     "fields": {
-        "urlToUse": "Cod pentru inserare, în locul URL",
+        "url": "URL",
+        "action": "Acțiune",
+        "urlToUse": "Cod de inserat în locul URL-ului",
+        "message": "Mesaj",
         "campaign": "Campanie"
     },
     "links": {
         "campaign": "Campanie"
     },
     "labels": {
-        "Create CampaignTrackingUrl": "Creați Urmărire URL"
+        "Create CampaignTrackingUrl": "Creează URL de urmărire"
+    },
+    "options": {
+        "action": {
+            "Redirect": "Redirecționare",
+            "Show Message": "Afișează mesajul"
+        }
+    },
+    "tooltips": {
+        "url": "Destinatarul va fi redirecționat către această locație după ce accesează linkul.",
+        "message": "Mesajul va fi afișat destinatarului după ce accesează linkul. Este acceptat Markdown."
     }
 }

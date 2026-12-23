@@ -1,1 +1,14 @@
-{}
+{
+    "fields": {
+        "number": "Număr",
+        "data": "Date",
+        "target": "Țintă",
+        "leadCapture": "Captare leaduri",
+        "createdAt": "Introdus la",
+        "isCreated": "Lead creat"
+    },
+    "links": {
+        "leadCapture": "Captare leaduri",
+        "target": "Țintă"
+    }
+}

@@ -1,1 +1,17 @@
-{}
+{
+    "fields": {
+        "status": "Stare",
+        "processedCount": "Număr procesate"
+    },
+    "options": {
+        "status": {
+            "Pending": "În așteptare",
+            "Running": "În execuție",
+            "Success": "Succes",
+            "Failed": "Eșuat"
+        }
+    },
+    "messages": {
+        "infoText": "Acțiunea în masă este procesată în fundal de cron. Finalizarea poate dura ceva timp. Închiderea acestei ferestre nu va afecta procesul de execuție."
+    }
+}

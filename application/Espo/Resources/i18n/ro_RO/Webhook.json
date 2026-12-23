@@ -1,1 +1,22 @@
-{}
+{
+    "labels": {
+        "Create Webhook": "Creează webhook"
+    },
+    "fields": {
+        "event": "Eveniment",
+        "url": "URL",
+        "isActive": "Activ",
+        "user": "Utilizator API",
+        "entityType": "Tip de entitate",
+        "field": "Câmp",
+        "secretKey": "Cheie secretă",
+        "skipOwn": "Omite proprii"
+    },
+    "links": {
+        "user": "Utilizator",
+        "queueItems": "Elemente din coadă"
+    },
+    "tooltips": {
+        "skipOwn": "Nu trimite dacă evenimentul a fost inițiat de utilizatorul care deține webhookul."
+    }
+}

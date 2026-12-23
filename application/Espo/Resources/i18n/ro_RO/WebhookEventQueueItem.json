@@ -1,0 +1,13 @@
+{
+    "fields": {
+        "event": "Eveniment",
+        "target": "Țintă",
+        "data": "Date",
+        "isProcessed": "Procesat",
+        "user": "Utilizator"
+    },
+    "links": {
+        "target": "Țintă",
+        "user": "Utilizator"
+    }
+}

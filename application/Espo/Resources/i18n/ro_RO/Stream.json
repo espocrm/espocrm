@@ -1,1 +1,16 @@
-{}
+{
+    "messages": {
+        "infoMention": "Tastați **@username** pentru a menționa un utilizator în postare.",
+        "infoSyntax": "Sintaxă Markdown disponibilă",
+        "couldNotAddFollowerUserHasNoAccessToStream": "Utilizatorul „{userName}” nu a putut fi adăugat la urmăritori. Utilizatorul nu are acces „flux” la înregistrare."
+    },
+    "syntaxItems": {
+        "code": "cod",
+        "multilineCode": "cod pe mai multe linii",
+        "strongText": "text aldin",
+        "emphasizedText": "text accentuat",
+        "deletedText": "text șters",
+        "blockquote": "citat",
+        "link": "text link"
+    }
+}

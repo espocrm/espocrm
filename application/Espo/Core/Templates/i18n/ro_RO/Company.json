@@ -1,5 +1,15 @@
 {
+    "fields": {
+        "billingAddress": "Adresă de facturare",
+        "shippingAddress": "Adresă de livrare",
+        "website": "Site web"
+    },
+    "links": {
+        "meetings": "Întâlniri",
+        "calls": "Apeluri",
+        "tasks": "Sarcini"
+    },
     "labels": {
-        "Create {entityType}": "Creare {entityTypeTranslated}"
+        "Create {entityType}": "Creează {entityTypeTranslated}"
     }
 }

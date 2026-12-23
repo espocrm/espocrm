@@ -1,1 +1,24 @@
-{}
+{
+    "labels": {
+        "Check Syntax": "Verifică sintaxa",
+        "Run": "Rulează"
+    },
+    "fields": {
+        "target": "Țintă",
+        "targetType": "Tip țintă",
+        "script": "Script",
+        "output": "Rezultat",
+        "error": "Eroare"
+    },
+    "messages": {
+        "runSuccess": "Executat cu succes.",
+        "runError": "Eroare.",
+        "checkSyntaxSuccess": "Sintaxa este corectă.",
+        "checkSyntaxError": "Eroare de sintaxă.",
+        "emptyScript": "Scriptul este gol.",
+        "checkSyntaxErrorPosition": "Linie: `{line}`\nColoană: `{column}`"
+    },
+    "tooltips": {
+        "output": "Afișați valori cu funcția `output\\printLine`."
+    }
+}

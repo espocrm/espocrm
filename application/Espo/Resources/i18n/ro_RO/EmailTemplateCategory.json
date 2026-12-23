@@ -1,1 +1,14 @@
-{}
+{
+    "labels": {
+        "Create EmailTemplateCategory": "Creează categorie",
+        "Manage Categories": "Gestionează categoriile",
+        "EmailTemplates": "Șabloane de email"
+    },
+    "fields": {
+        "order": "Ordine",
+        "childList": "Listă de copii"
+    },
+    "links": {
+        "emailTemplates": "Șabloane de email"
+    }
+}

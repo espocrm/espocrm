@@ -1,0 +1,27 @@
+{
+    "fields": {
+        "identifier": "Identificator",
+        "status": "Stare",
+        "client": "Client",
+        "user": "Utilizator",
+        "expiresAt": "Expiră la",
+        "scopes": "Domenii"
+    },
+    "links": {
+        "client": "Client",
+        "user": "Utilizator"
+    },
+    "options": {
+        "status": {
+            "Active": "Activ",
+            "Revoked": "Revocat",
+            "Expired": "Expirat"
+        }
+    },
+    "massActions": {
+        "revoke": "Revocă"
+    },
+    "messages": {
+        "massRevokeDone": "{count} revocate"
+    }
+}

@@ -1,14 +1,20 @@
 {
     "fields": {
-        "exportPermission": "Permisiune de exportare"
+        "exportPermission": "Permisiune de export",
+        "massUpdatePermission": "Permisiune de actualizare în masă",
+        "data": "Date",
+        "fieldData": "Date câmpuri"
     },
     "links": {
         "users": "Utilizatori"
     },
     "labels": {
         "Access": "Acces",
-        "Create PortalRole": "Creați Rolul Portalului",
-        "Scope Level": "Nivel Domeniu",
-        "Field Level": "Nivel câmp"
+        "Create PortalRole": "Creează rol de portal",
+        "Scope Level": "Nivel de domeniu",
+        "Field Level": "Nivel de câmp"
+    },
+    "messages": {
+        "cannotRemoveWithUsers": "Rolul nu poate fi eliminat, deoarece are utilizatori."
     }
 }

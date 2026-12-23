@@ -2,43 +2,75 @@
     "fields": {
         "name": "Nume",
         "roles": "Roluri",
-        "assignmentPermission": "Permisiuni Sarcină",
-        "userPermission": "Permisiuni Utilizator",
-        "portalPermission": "Permisiuni Portal"
+        "assignmentPermission": "Permisiune de alocare",
+        "userPermission": "Permisiune pentru utilizatori",
+        "messagePermission": "Permisiune pentru mesaje",
+        "portalPermission": "Permisiune pentru portal",
+        "groupEmailAccountPermission": "Permisiune pentru contul de email de grup",
+        "exportPermission": "Permisiune de export",
+        "massUpdatePermission": "Permisiune de actualizare în masă",
+        "followerManagementPermission": "Permisiune de gestionare a urmăritorilor",
+        "dataPrivacyPermission": "Permisiune pentru date cu caracter personal",
+        "auditPermission": "Permisiune de audit",
+        "mentionPermission": "Permisiune de menționare",
+        "userCalendarPermission": "Permisiune pentru calendarele utilizatorilor",
+        "lockPermission": "Permisiune de blocare",
+        "data": "Date",
+        "fieldData": "Date câmpuri"
     },
     "links": {
         "users": "Utilizatori",
         "teams": "Echipe"
     },
+    "tooltips": {
+        "lockPermission": "Permite blocarea și deblocarea înregistrărilor.",
+        "messagePermission": "Permite trimiterea de mesaje altor utilizatori.\n\n* toate – poate trimite tuturor\n* echipă – poate trimite doar colegilor de echipă\n* nu – nu poate trimite",
+        "assignmentPermission": "Permite alocarea înregistrărilor altor utilizatori.\n\n* toate – fără restricții\n* echipă – poate aloca doar colegilor de echipă\n* nu – poate aloca doar sieși",
+        "userPermission": "Permite vizualizarea fluxului altor utilizatori. Permite utilizatorilor să vadă nivelurile de acces pe care le au alți utilizatori la anumite înregistrări.",
+        "userCalendarPermission": "Permite vizualizarea calendarelor altor utilizatori.",
+        "portalPermission": "Acces la informațiile portalului și posibilitatea de a publica mesaje pentru utilizatorii de portal.",
+        "groupEmailAccountPermission": "Acces la conturile de email de grup și posibilitatea de a trimite emailuri prin SMTP-ul de grup.",
+        "exportPermission": "Permite exportul înregistrărilor.",
+        "massUpdatePermission": "Posibilitatea de a actualiza înregistrări în masă.",
+        "followerManagementPermission": "Permite gestionarea urmăritorilor anumitor înregistrări.",
+        "dataPrivacyPermission": "Permite vizualizarea și ștergerea datelor cu caracter personal.",
+        "auditPermission": "Permite vizualizarea jurnalului de audit.",
+        "mentionPermission": "Permite menționarea altor utilizatori în flux.\n\n* toate – poate menționa pe oricine\n* echipă – poate menționa doar colegii de echipă\n* nu – nu poate menționa"
+    },
     "labels": {
         "Access": "Acces",
-        "Create Role": "Creare Rol",
-        "Scope Level": "Nivel Domeniu",
-        "Field Level": "Nivel Câmp"
+        "Create Role": "Creează rol",
+        "Scope Level": "Nivel de domeniu",
+        "Field Level": "Nivel de câmp",
+        "Baseline": "De bază"
     },
     "options": {
         "accessList": {
-            "not-set": "nu a fost setat",
+            "not-set": "nesetat",
             "enabled": "activat",
             "disabled": "dezactivat"
         },
         "levelList": {
             "all": "toate",
-            "team": "echipa",
+            "team": "echipă",
             "account": "cont",
-            "own": "personal",
+            "contact": "contact",
+            "own": "proprii",
             "no": "nu",
             "yes": "da",
-            "not-set": "nu a fost setat"
+            "not-set": "nesetat"
         }
     },
     "actions": {
-        "read": "Citește",
+        "read": "Citire",
         "edit": "Editare",
-        "delete": "Șterge",
-        "create": "Creați"
+        "delete": "Ștergere",
+        "stream": "Flux",
+        "create": "Creare"
     },
     "messages": {
-        "changesAfterClearCache": "Toate schimbările din controlul de acces o să fie aplicate după ce memoria chache este ștearsă."
+        "changesAfterClearCache": "Toate modificările controlului accesului vor fi aplicate după golirea cache-ului.",
+        "cannotRemoveWithUsers": "Rolul nu poate fi eliminat, deoarece are utilizatori.",
+        "cannotRemoveWithTeams": "Rolul nu poate fi eliminat, deoarece are echipe."
     }
 }

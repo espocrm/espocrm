@@ -2,49 +2,52 @@
     "fields": {
         "name": "Nume",
         "account": "Cont",
-        "stage": "Stadiu",
-        "amount": "Sumă",
+        "stage": "Etapă",
+        "amount": "Valoare",
         "probability": "Probabilitate, %",
-        "leadSource": "Sursă Lead",
+        "leadSource": "Sursă lead",
         "doNotCall": "Nu sunați",
-        "closeDate": "Data Închiderii",
+        "closeDate": "Data închiderii",
         "contacts": "Contacte",
+        "contact": "Contact (principal)",
         "description": "Descriere",
-        "amountConverted": "Sumă (convertit)",
-        "amountWeightedConverted": "Suma ponderată",
+        "amountConverted": "Valoare (convertită)",
+        "amountWeightedConverted": "Valoare ponderată",
         "campaign": "Campanie",
-        "originalLead": "Lead Original",
-        "amountCurrency": "Sumă Valută",
-        "contactRole": "Rol Contact"
+        "originalLead": "Lead original",
+        "amountCurrency": "Moneda valorii",
+        "contactRole": "Rolul contactului",
+        "lastStage": "Ultima etapă"
     },
     "links": {
         "contacts": "Contacte",
+        "contact": "Contact (principal)",
         "documents": "Documente",
         "campaign": "Campanie",
-        "originalLead": "Lead Original"
+        "originalLead": "Lead original"
     },
     "options": {
         "stage": {
             "Prospecting": "Prospectare",
-            "Qualification": "Calificări",
+            "Qualification": "Calificare",
             "Proposal": "Propunere",
             "Negotiation": "Negociere",
-            "Needs Analysis": "Necesită Analiză",
-            "Value Proposition": "Propunere Valoare",
-            "Id. Decision Makers": "Id. Factori de Decizie",
-            "Perception Analysis": "Analiză Percepției",
-            "Proposal/Price Quote": "Propunere/Preț Ofertă",
-            "Negotiation/Review": "Negociere/Revizuire",
-            "Closed Won": "Închide Câștigat",
-            "Closed Lost": "Închide Pierdut"
+            "Needs Analysis": "Analiza nevoilor",
+            "Value Proposition": "Propunere de valoare",
+            "Id. Decision Makers": "Identificarea factorilor de decizie",
+            "Perception Analysis": "Analiza percepției",
+            "Proposal/Price Quote": "Propunere/ofertă de preț",
+            "Negotiation/Review": "Negociere/revizuire",
+            "Closed Won": "Închis câștigat",
+            "Closed Lost": "Închis pierdut"
         }
     },
     "labels": {
-        "Create Opportunity": "Creare Oportunitate"
+        "Create Opportunity": "Creează oportunitate"
     },
     "presetFilters": {
-        "open": "Deschide",
-        "won": "Câștigat",
-        "lost": "Pierdut"
+        "open": "Deschise",
+        "won": "Câștigate",
+        "lost": "Pierdute"
     }
 }

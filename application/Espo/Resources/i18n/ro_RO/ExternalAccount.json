@@ -1,6 +1,11 @@
 {
     "labels": {
-        "Connect": "Conectare",
+        "Connect": "Conectează",
+        "Disconnect": "Deconectează",
+        "Disconnected": "Deconectat",
         "Connected": "Conectat"
+    },
+    "messages": {
+        "externalAccountNoConnectDisabled": "Contul extern pentru integrarea „{integration}” a fost dezactivat, deoarece conexiunea nu s-a putut realiza."
     }
 }

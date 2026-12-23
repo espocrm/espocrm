@@ -1,1 +1,11 @@
-{}
+{
+    "fields": {
+        "layout": "Aspect",
+        "append": "Adaugă la final (nu elimină filele utilizatorului)"
+    },
+    "labels": {
+        "Create DashboardTemplate": "Creează șablon",
+        "Deploy to Users": "Implementează pentru utilizatori",
+        "Deploy to Team": "Implementează pentru echipă"
+    }
+}

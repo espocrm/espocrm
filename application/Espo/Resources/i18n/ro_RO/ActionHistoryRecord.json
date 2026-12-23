@@ -3,25 +3,28 @@
         "user": "Utilizator",
         "action": "Acțiune",
         "createdAt": "Dată",
+        "userType": "Tip de utilizator",
         "target": "Țintă",
-        "targetType": "Tipul Țintei",
-        "authToken": "Token Autentificare",
-        "ipAddress": "Adresă IP"
+        "targetType": "Tip țintă",
+        "authToken": "Token de autentificare",
+        "ipAddress": "Adresă IP",
+        "authLogRecord": "Înregistrare din jurnalul de autentificare"
     },
     "links": {
-        "authToken": "Token Autentificare",
+        "authToken": "Token de autentificare",
+        "authLogRecord": "Înregistrare din jurnalul de autentificare",
         "user": "Utilizator",
         "target": "Țintă"
     },
     "presetFilters": {
-        "onlyMy": "Doar Eu"
+        "onlyMy": "Doar ale mele"
     },
     "options": {
         "action": {
-            "read": "Citește",
+            "read": "Citire",
             "update": "Actualizare",
-            "delete": "Șterge",
-            "create": "Creează"
+            "delete": "Ștergere",
+            "create": "Creare"
         }
     }
 }

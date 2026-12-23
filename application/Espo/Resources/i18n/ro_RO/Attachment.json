@@ -1,5 +1,29 @@
 {
+    "fields": {
+        "role": "Rol",
+        "related": "Asociat",
+        "file": "Fișier",
+        "type": "Tip",
+        "field": "Câmp",
+        "sourceId": "ID sursă",
+        "storage": "Stocare",
+        "size": "Dimensiune (octeți)",
+        "isBeingUploaded": "În curs de încărcare"
+    },
+    "options": {
+        "role": {
+            "Attachment": "Atașament",
+            "Inline Attachment": "Atașament inline",
+            "Import File": "Fișier de import",
+            "Export File": "Fișier de export",
+            "Mail Merge": "Îmbinare corespondență",
+            "Mass Pdf": "PDF în masă"
+        }
+    },
     "insertFromSourceLabels": {
-        "Document": "Inserează Document"
+        "Document": "Inserează document"
+    },
+    "presetFilters": {
+        "orphan": "Orfane"
     }
 }

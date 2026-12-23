@@ -1,0 +1,22 @@
+{
+    "labels": {
+        "Create Pipeline": "Creează pipeline"
+    },
+    "fields": {
+        "order": "Ordine",
+        "status": "Stare",
+        "entityType": "Tip de entitate",
+        "field": "Câmp",
+        "isAvailableForAll": "Disponibil pentru toți",
+        "color": "Culoare"
+    },
+    "links": {
+        "stages": "Etape"
+    },
+    "options": {
+        "status": {
+            "Active": "Activ",
+            "Inactive": "Inactiv"
+        }
+    }
+}

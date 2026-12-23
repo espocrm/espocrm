@@ -1,1 +1,24 @@
-{}
+{
+    "fields": {
+        "type": "Tip",
+        "validationFailures": "Erori de validare",
+        "import": "Import",
+        "rowIndex": "Index rând",
+        "exportRowIndex": "Index rând în export",
+        "lineNumber": "Număr linie",
+        "exportLineNumber": "Număr linie în export",
+        "row": "Rând",
+        "entityType": "Tip de entitate"
+    },
+    "options": {
+        "type": {
+            "Validation": "Validare",
+            "Access": "Acces",
+            "Not-Found": "Negăsit"
+        }
+    },
+    "tooltips": {
+        "lineNumber": "Numărul liniei din fișierul CSV original.",
+        "exportLineNumber": "Numărul liniei din fișierul CSV exportat."
+    }
+}

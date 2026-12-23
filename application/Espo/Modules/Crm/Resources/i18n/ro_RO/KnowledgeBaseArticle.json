@@ -1,30 +1,32 @@
 {
     "labels": {
-        "Create KnowledgeBaseArticle": "Creați Articol",
+        "Create KnowledgeBaseArticle": "Creează articol",
         "Any": "Oricare",
-        "Send in Email": "Trimite în Email",
-        "Move Up": "Mută Sus",
-        "Move Down": "Mută Jos",
-        "Move to Top": "Mută la Început",
-        "Move to Bottom": "Mută la Sfârșit"
+        "Send in Email": "Trimite prin email",
+        "Move Up": "Mută în sus",
+        "Move Down": "Mută în jos",
+        "Move to Top": "Mută la început",
+        "Move to Bottom": "Mută la sfârșit"
     },
     "fields": {
         "name": "Nume",
         "status": "Stare",
         "type": "Tip",
         "attachments": "Atașamente",
-        "publishDate": "Publică Dată",
-        "expirationDate": "Data Expirării",
+        "publishDate": "Data publicării",
+        "expirationDate": "Data expirării",
         "description": "Descriere",
         "body": "Conținut",
         "categories": "Categorii",
         "language": "Limbă",
-        "portals": "Portaluri"
+        "portals": "Portaluri",
+        "bodyPlain": "Conținut (text simplu)",
+        "isHtml": "HTML"
     },
     "links": {
         "cases": "Cazuri",
         "opportunities": "Oportunități",
-        "categories": "Ctegorii",
+        "categories": "Categorii",
         "portals": "Portaluri"
     },
     "options": {
@@ -39,9 +41,9 @@
         }
     },
     "tooltips": {
-        "portals": "Articolul o să fie disponibil doar în portalurile specificate."
+        "portals": "Articolul va fi disponibil doar în portalurile specificate."
     },
     "presetFilters": {
-        "published": "Publicat"
+        "published": "Publicate"
     }
 }

@@ -1,0 +1,15 @@
+{
+    "fields": {
+        "message": "Mesaj",
+        "code": "Cod",
+        "level": "Nivel",
+        "exceptionClass": "Clasa excepției",
+        "file": "Fișier",
+        "line": "Linie",
+        "requestMethod": "Metoda cererii",
+        "requestResourcePath": "Calea resursei solicitate"
+    },
+    "presetFilters": {
+        "errors": "Erori"
+    }
+}

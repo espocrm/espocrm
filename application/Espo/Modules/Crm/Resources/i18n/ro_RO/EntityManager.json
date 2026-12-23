@@ -1,1 +1,14 @@
-{}
+{
+    "fields": {
+        "activityStatusList": "Stări pentru activități",
+        "historyStatusList": "Stări pentru istoric",
+        "completedStatusList": "Stări de finalizare",
+        "canceledStatusList": "Stări de anulare"
+    },
+    "tooltips": {
+        "activityStatusList": "Valorile de stare care determină afișarea unei înregistrări de activitate în panoul Activități și considerarea ei ca actuală.",
+        "historyStatusList": "Valorile de stare care determină afișarea unei înregistrări de activitate în panoul Istoric.",
+        "completedStatusList": "Valorile de stare care indică faptul că o activitate este finalizată.",
+        "canceledStatusList": "Valorile de stare care indică faptul că o activitate este anulată și nu va fi luată în considerare în intervalele liber/ocupat."
+    }
+}

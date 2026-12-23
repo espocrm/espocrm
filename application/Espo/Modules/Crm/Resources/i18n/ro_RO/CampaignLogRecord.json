@@ -7,13 +7,13 @@
         "parent": "Țintă",
         "object": "Obiect",
         "application": "Aplicație",
-        "queueItem": "Elementul de așteptare",
-        "stringData": "Șir Date",
-        "stringAdditionalData": "Șir de Date Adiționale",
-        "isTest": "Este Test"
+        "queueItem": "Element din coadă",
+        "stringData": "Date (șir)",
+        "stringAdditionalData": "Date suplimentare (șir)",
+        "isTest": "Test"
     },
     "links": {
-        "queueItem": "Elementul de așteptare",
+        "queueItem": "Element din coadă",
         "parent": "Părinte",
         "object": "Obiect",
         "campaign": "Campanie"
@@ -22,19 +22,23 @@
         "action": {
             "Sent": "Trimis",
             "Opened": "Deschis",
-            "Opted Out": "Ales să nu",
-            "Clicked": "Apăsat",
-            "Lead Created": "Lead-ul a fost creat"
+            "Opted Out": "Dezabonat",
+            "Bounced": "Nelivrat",
+            "Clicked": "Accesat",
+            "Lead Created": "Lead creat",
+            "Opted In": "Abonat"
         }
     },
     "labels": {
-        "All": "Tot"
+        "All": "Toate"
     },
     "presetFilters": {
-        "sent": "Trimis",
-        "opened": "Deschis",
-        "optedOut": "Ales să nu",
-        "clicked": "Apăsat",
-        "leadCreated": "Lead-ul a fost creat"
+        "sent": "Trimise",
+        "opened": "Deschise",
+        "optedOut": "Dezabonări",
+        "optedIn": "Abonări",
+        "bounced": "Nelivrate",
+        "clicked": "Accesate",
+        "leadCreated": "Leaduri create"
     }
 }

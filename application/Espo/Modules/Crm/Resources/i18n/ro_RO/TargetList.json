@@ -2,29 +2,43 @@
     "fields": {
         "name": "Nume",
         "description": "Descriere",
-        "entryCount": "Numără Intrări",
+        "entryCount": "Număr de intrări",
+        "optedOutCount": "Număr de dezabonați",
         "campaigns": "Campanii",
-        "endDate": "Dată Terminare",
-        "targetLists": "Liste Țintă",
+        "endDate": "Data de încheiere",
+        "targetLists": "Liste de ținte",
         "includingActionList": "Include",
-        "excludingActionList": "Exclude"
+        "excludingActionList": "Exclude",
+        "targetStatus": "Starea țintei",
+        "isOptedOut": "Dezabonat",
+        "sourceCampaign": "Campanie sursă",
+        "category": "Categorie"
     },
     "links": {
         "accounts": "Conturi",
         "contacts": "Contacte",
-        "leads": "Lead-uri",
+        "leads": "Leaduri",
         "campaigns": "Campanii",
-        "massEmails": "Email-uri în Masă"
+        "massEmails": "Emailuri în masă",
+        "category": "Categorie"
     },
     "options": {
         "type": {
-            "Television": "Televiziune"
+            "Email": "Email",
+            "Web": "Web",
+            "Television": "Televiziune",
+            "Radio": "Radio",
+            "Newsletter": "Buletin informativ"
+        },
+        "targetStatus": {
+            "Opted Out": "Dezabonat",
+            "Listed": "În listă"
         }
     },
     "labels": {
-        "Create TargetList": "Creați Listă Țintă",
-        "Opted Out": "Ales să nu",
-        "Cancel Opt-Out": "Anulează alegerea de ieșire",
-        "Opt-Out": "Aleg să nu"
+        "Create TargetList": "Creează listă de ținte",
+        "Opted Out": "Dezabonat",
+        "Cancel Opt-Out": "Anulează dezabonarea",
+        "Opt-Out": "Dezabonează"
     }
 }

@@ -1,7 +1,15 @@
 {
     "labels": {
-        "Primary": "Primar",
-        "Opted Out": "Renunțat la",
-        "Invalid": "Nu este valid"
+        "Primary": "Principal",
+        "Opted Out": "Dezabonat",
+        "Invalid": "Nevalid"
+    },
+    "fields": {
+        "optOut": "Dezabonat",
+        "invalid": "Nevalid",
+        "lower": "Nume cu litere mici"
+    },
+    "presetFilters": {
+        "orphan": "Orfane"
     }
 }
