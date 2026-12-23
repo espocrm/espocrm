@@ -4,7 +4,7 @@
         "campaign": "Campanha",
         "isActive": "Ativo",
         "subscribeToTargetList": "Inscrever-se na lista de alvos",
-        "subscribeContactToTargetList": "Inscrever contato se existir",
+        "subscribeContactToTargetList": "Inscrever contacto se existir",
         "targetList": "Público alvo",
         "optInConfirmation": "Duplo Opt-In",
         "optInConfirmationEmailTemplate": "Modelo de email de confirmação de opt-in",
