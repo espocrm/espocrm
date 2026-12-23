@@ -33,6 +33,7 @@ use Espo\Core\Acl;
 use Espo\Core\Exceptions\Error;
 use Espo\Core\Exceptions\Forbidden;
 use Espo\Core\Exceptions\NotFound;
+use Espo\Core\Record\ServiceContainer;
 use Espo\Core\Utils\Config\ApplicationConfig;
 use Espo\Core\Utils\Metadata;
 use Espo\Entities\ExternalAccount;
@@ -53,6 +54,7 @@ class Service
         private User $user,
         private ApplicationConfig $config,
         private OAuthService $oAuthService,
+        private ServiceContainer $serviceContainer,
     ) {}
 
     /**
@@ -142,6 +144,10 @@ class Service
         $entity->setMultiple($data);
 
         $this->entityManager->saveEntity($entity);
+
+        $this->serviceContainer
+            ->getByClass(ExternalAccount::class)
+            ->prepareEntityForOutput($entity);
 
         return $entity->getValueMap();
     }

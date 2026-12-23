@@ -40,6 +40,7 @@ use Espo\ORM\EntityManager;
 use Espo\Tools\Export\Params as ExportParams;
 use Espo\Tools\Export\Service as ExportService;
 use Espo\Tools\Export\ServiceParams as ExportServiceParams;
+use Espo\Tools\ExternalAccount\Service as ExternalAccountService;
 use tests\integration\Core\BaseTestCase;
 
 class AclTest extends BaseTestCase
@@ -155,6 +156,19 @@ class AclTest extends BaseTestCase
         $this->prepare();
 
         $values = $this->getRecordService()->read($this->ownId)->getValueMap();
+
+        $this->assertTrue($values->enabled);
+        $this->assertObjectNotHasProperty('accessToken', $values);
+        $this->assertObjectNotHasProperty('refreshToken', $values);
+    }
+
+    public function testUpdateOwnWithoutSecrets(): void
+    {
+        $this->prepare();
+
+        $service = $this->getInjectableFactory()->create(ExternalAccountService::class);
+
+        $values = $service->update($this->ownId, (object) []);
 
         $this->assertTrue($values->enabled);
         $this->assertObjectNotHasProperty('accessToken', $values);
