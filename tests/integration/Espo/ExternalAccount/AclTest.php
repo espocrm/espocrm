@@ -175,6 +175,29 @@ class AclTest extends BaseTestCase
         $this->assertObjectNotHasProperty('refreshToken', $values);
     }
 
+    public function testUpdateIgnoresId(): void
+    {
+        $this->prepare();
+
+        $service = $this->getInjectableFactory()->create(ExternalAccountService::class);
+
+        $service->update($this->ownId, (object) [
+            'id' => $this->foreignId,
+            'enabled' => false,
+        ]);
+
+        $repository = $this->getContainer()
+            ->getByClass(EntityManager::class)
+            ->getRDBRepositoryByClass(ExternalAccount::class);
+
+        $own = $repository->getById($this->ownId);
+        $foreign = $repository->getById($this->foreignId);
+
+        $this->assertFalse($own?->isEnabled());
+        $this->assertTrue($foreign?->isEnabled());
+        $this->assertSame('access-token', $foreign?->getAccessToken());
+    }
+
     public function testExportDisabledForAdmin(): void
     {
         $this->prepare();

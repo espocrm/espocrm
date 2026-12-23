@@ -40,6 +40,7 @@ use Espo\Entities\ExternalAccount;
 use Espo\Entities\Integration;
 use Espo\Entities\User;
 use Espo\ORM\EntityManager;
+use Espo\ORM\Name\Attribute;
 use stdClass;
 
 /**
@@ -130,6 +131,8 @@ class Service
         if ($this->user->getId() !== $userId && !$this->user->isEffectiveAdmin()) {
             throw new Forbidden();
         }
+
+        unset($data->{Attribute::ID});
 
         if (isset($data->enabled) && !$data->enabled) {
             $data->data = null;
