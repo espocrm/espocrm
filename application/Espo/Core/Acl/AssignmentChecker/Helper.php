@@ -70,10 +70,6 @@ class Helper
 
         $assignmentPermission = $this->aclManager->getPermissionLevel($user, Permission::ASSIGNMENT);
 
-        if ($assignmentPermission === Table::LEVEL_ALL) {
-            return true;
-        }
-
         $toProcess = false;
 
         if (!$entity->isNew()) {
@@ -96,6 +92,10 @@ class Helper
             }
 
             return true;
+        }
+
+        if ($assignmentPermission === Table::LEVEL_ALL) {
+            return $this->hasOnlyInternalUserIds($user, [$assignedUserId]);
         }
 
         if ($assignmentPermission === Table::LEVEL_NO) {
@@ -261,13 +261,24 @@ class Helper
 
     private function hasOnlyInternalUsers(User $user, CoreEntity $entity, string $field): bool
     {
-        $ids = array_diff($this->getAddedLinkMultipleIds($entity, $field), [$user->getId()]);
-        $ids = array_values($ids);
+        return $this->hasOnlyInternalUserIds($user, $this->getAddedLinkMultipleIds($entity, $field));
+    }
+
+    /**
+     * @param string[] $ids
+     */
+    private function hasOnlyInternalUserIds(User $user, array $ids): bool
+    {
+        $ids = array_values(array_diff($ids, [$user->getId()]));
+
+        if ($ids === []) {
+            return true;
+        }
 
         $count = $this->entityManager
             ->getRDBRepositoryByClass(User::class)
             ->where([
-                'type!=' => [
+                User::FIELD_TYPE . '!=' => [
                     User::TYPE_REGULAR,
                     User::TYPE_ADMIN,
                 ],

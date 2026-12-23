@@ -104,19 +104,23 @@ class AuthTokenControl implements JobDataLess
             ];
         }
 
+        $expireClause = [];
+
         if ($lifetime) {
             $dt = new DateTime();
             $dt->modify("-$lifetime minutes");
 
-            $whereClause['createdAt<'] = $dt->format(DateTimeUtil::SYSTEM_DATE_TIME_FORMAT);
+            $expireClause[] = ['createdAt<' => $dt->format(DateTimeUtil::SYSTEM_DATE_TIME_FORMAT)];
         }
 
         if ($maxIdleTime) {
             $dt = new DateTime();
             $dt->modify("-$maxIdleTime minutes");
 
-            $whereClause['lastAccess<'] = $dt->format(DateTimeUtil::SYSTEM_DATE_TIME_FORMAT);
+            $expireClause[] = ['lastAccess<' => $dt->format(DateTimeUtil::SYSTEM_DATE_TIME_FORMAT)];
         }
+
+        $whereClause[] = ['OR' => $expireClause];
 
         $tokenList = $this->entityManager
             ->getRDBRepository(AuthToken::ENTITY_TYPE)
