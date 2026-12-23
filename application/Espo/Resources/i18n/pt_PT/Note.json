@@ -1,6 +1,6 @@
 {
     "fields": {
-        "post": "Publicar",
+        "post": "Publicação",
         "attachments": "Anexos",
         "targetType": "Alvo",
         "teams": "Equipas",
@@ -9,6 +9,7 @@
         "type": "Tipo",
         "isGlobal": "Global",
         "isInternal": "Interno (para utilizadores internos)",
+        "isPinned": "Está afixado",
         "related": "Relacionado",
         "createdByGender": "Criado por género",
         "data": "Dados",
@@ -17,18 +18,50 @@
     "filters": {
         "all": "Todos",
         "posts": "Publicações",
-        "updates": "Atualizações"
+        "updates": "Atualizações",
+        "activity": "Atividade"
     },
     "options": {
+        "targetType": {
+            "self": "O próprio",
+            "users": "Utilizadores",
+            "teams": "Equipas",
+            "all": "Todos os utilizadores internos",
+            "portals": "Utilizadores do portal"
+        },
         "type": {
-            "Post": "Publicar"
+            "Post": "Publicação",
+            "Create": "Criar",
+            "CreateRelated": "Criar relacionado",
+            "Update": "Atualizar",
+            "Status": "Estado",
+            "Assign": "Atribuir",
+            "Relate": "Relacionar",
+            "Unrelate": "Remover relação",
+            "EmailReceived": "Email recebido",
+            "EmailSent": "Email enviado"
         }
     },
+    "labels": {
+        "View Posts": "Ver publicações",
+        "View Attachments": "Ver anexos",
+        "View Activity": "Ver atividade",
+        "Pin": "Afixar",
+        "Unpin": "Desafixar",
+        "Pinned": "Afixado",
+        "Quote Reply": "Responder com citação"
+    },
     "messages": {
-        "writeMessage": "Escreve a sua mensagem aqui"
+        "writeMessage": "Escreve a sua mensagem aqui",
+        "pinnedMaxCountExceeded": "Não é possível afixar mais notas. O número máximo permitido é {count}."
     },
     "links": {
+        "portals": "Portais",
+        "attachments": "Anexos",
         "superParent": "Super parent",
         "related": "Relacionado"
+    },
+    "otherFields": {
+        "to": "Para"
     }
 }

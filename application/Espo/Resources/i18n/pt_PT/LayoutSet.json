@@ -1,4 +1,7 @@
 {
+    "fields": {
+        "layoutList": "Layouts"
+    },
     "labels": {
         "Create LayoutSet": "Criar conjunto de layouts",
         "Edit Layouts": "Editar layouts"

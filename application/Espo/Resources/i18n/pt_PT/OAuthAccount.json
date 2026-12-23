@@ -1,1 +1,16 @@
-{}
+{
+    "labels": {
+        "Create OAuthAccount": "Criar conta OAuth",
+        "Connection": "Conexão"
+    },
+    "fields": {
+        "provider": "Fornecedor",
+        "hasAccessToken": "Tem token de acesso",
+        "user": "Utilizador",
+        "providerIsActive": "O fornecedor está ativo",
+        "data": "Dados"
+    },
+    "links": {
+        "provider": "Fornecedor"
+    }
+}

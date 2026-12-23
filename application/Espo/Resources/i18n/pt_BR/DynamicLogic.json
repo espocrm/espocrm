@@ -8,7 +8,7 @@
             "notEquals": "Não igual",
             "greaterThan": "Maior que",
             "lessThan": "Menor que",
-            "greaterThanOrEquals": "Maior que ou Igual",
+            "greaterThanOrEquals": "Maior ou igual",
             "lessThanOrEquals": "Menor ou igual",
             "in": "Em",
             "notIn": "Não em",
@@ -25,7 +25,12 @@
             "notHas": "Não contém",
             "startsWith": "Começa Com",
             "endsWith": "Termina Com",
-            "matches": "Correspondências (regex)"
+            "matches": "Corresponde a (regex)"
         }
+    },
+    "fields": {
+        "localField": "Campo local",
+        "foreignField": "Campo estrangeiro",
+        "matchRequired": "Correspondência obrigatória"
     }
 }

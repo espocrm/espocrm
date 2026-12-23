@@ -6,6 +6,10 @@
     },
     "fields": {
         "optOut": "Opted out",
-        "invalid": "Inválido"
+        "invalid": "Inválido",
+        "lower": "Nome em minúsculas"
+    },
+    "presetFilters": {
+        "orphan": "Órfão"
     }
 }

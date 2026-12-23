@@ -2,25 +2,30 @@
     "fields": {
         "name": "Nome",
         "number": "Número",
+        "status": "Status",
         "account": "Conta",
         "contact": "Contato",
         "contacts": "Contatos",
         "priority": "Prioridade",
         "type": "Tipo",
         "description": "Descrição",
-        "inboundEmail": "Conta de email do grupo",
+        "inboundEmail": "Conta de e-mail do grupo",
+        "lead": "Lead",
         "attachments": "Anexos",
-        "originalEmail": "Email Original"
+        "originalEmail": "E-mail Original",
+        "isInternal": "Oculto do portal"
     },
     "links": {
-        "inboundEmail": "Conta de email do grupo",
+        "inboundEmail": "Conta de e-mail do grupo",
         "account": "Conta",
         "contact": "Contato (Primário)",
         "Contacts": "Contatos",
         "meetings": "Reuniões",
         "calls": "Ligações",
         "tasks": "Tarefas",
+        "emails": "E-mails",
         "articles": "Artigos da Base de Conhecimento",
+        "lead": "Lead",
         "attachments": "Anexos"
     },
     "options": {
@@ -34,6 +39,7 @@
         },
         "priority": {
             "Low": "Baixa",
+            "Normal": "Normal",
             "High": "Alta",
             "Urgent": "Urgente"
         },

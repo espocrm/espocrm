@@ -2,6 +2,7 @@
     "fields": {
         "name": "Nome",
         "status": "Estado",
+        "host": "Host",
         "username": "Utilizador",
         "password": "Senha",
         "port": "Porta",
@@ -9,31 +10,62 @@
         "security": "Segurança",
         "fetchSince": "Buscar desde",
         "emailAddress": "Endereço de email",
-        "sentFolder": "Enviar viste",
+        "sentFolder": "Pasta de enviados",
         "storeSentEmails": "Armazenar emails enviados",
         "keepFetchedEmailsUnread": "Manter emails buscados não lidos",
         "emailFolder": "Colocar em pasta",
+        "connectedAt": "Conectado em",
         "useImap": "Buscar emails",
-        "useSmtp": "Usar SMTP"
+        "useSmtp": "Usar SMTP",
+        "smtpHost": "Host SMTP",
+        "smtpPort": "Porta SMTP",
+        "smtpAuth": "Autenticação SMTP",
+        "smtpSecurity": "Segurança SMTP",
+        "smtpAuthMechanism": "Mecanismo de autenticação SMTP",
+        "smtpUsername": "Nome de utilizador SMTP",
+        "smtpPassword": "Senha SMTP",
+        "folderMap": "Mapeamento de pastas"
     },
     "links": {
-        "filters": "Filtros"
+        "filters": "Filtros",
+        "emails": "Emails"
     },
     "options": {
         "status": {
             "Active": "Ativo",
             "Inactive": "Inativo"
+        },
+        "smtpAuthMechanism": {
+            "plain": "PLAIN",
+            "login": "LOGIN",
+            "crammd5": "CRAM-MD5"
+        },
+        "smtpSecurity": {
+            "SSL": "SSL/TLS",
+            "TLS": "STARTTLS"
+        },
+        "security": {
+            "SSL": "SSL/TLS",
+            "TLS": "STARTTLS"
         }
     },
     "labels": {
         "Create EmailAccount": "Criar conta de email",
+        "IMAP": "IMAP",
         "Main": "Principal",
         "Test Connection": "Teste de conexão",
-        "Send Test Email": "Enviar email de teste"
+        "Send Test Email": "Enviar email de teste",
+        "SMTP": "SMTP"
+    },
+    "presetFilters": {
+        "active": "Ativo"
     },
     "messages": {
+        "resetFetchData": "Os emails serão novamente obtidos a partir da data especificada. Os emails existentes não serão duplicados.",
+        "noFolder": "A pasta mapeada não existe.",
         "couldNotConnectToImap": "Não foi possível conectar-se ao servidor IMAP",
-        "connectionIsOk": "Conexão está ok"
+        "connectionIsOk": "Conexão está ok",
+        "imapNotConnected": "Não foi possível conectar à [conta IMAP](#EmailAccount/view/{id})."
     },
     "tooltips": {
         "useSmtp": "A capacidade de enviar emails.",

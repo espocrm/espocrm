@@ -8,15 +8,17 @@
         "action": "Ação",
         "isGlobal": "É Global",
         "emailFolder": "Pasta",
-        "groupEmailFolder": "Pasta de Email do Grupo",
-        "markAsRead": "Marcar como Lido"
+        "groupEmailFolder": "Pasta de E-mail do Grupo",
+        "markAsRead": "Marcar como Lido",
+        "skipNotification": "Pular Notificação"
     },
     "links": {
         "emailFolder": "Pasta",
-        "groupEmailFolder": "Pasta de Email do Grupo"
+        "groupEmailFolder": "Pasta de E-mail do Grupo"
     },
     "labels": {
-        "Create EmailFilter": "Criar filtro de email"
+        "Create EmailFilter": "Criar filtro de e-mail",
+        "Emails": "E-mails"
     },
     "options": {
         "action": {
@@ -28,8 +30,11 @@
     },
     "tooltips": {
         "name": "Dê ao filtro um nome descritivo.",
+        "subject": "Use um curinga (`*`): \n\n * `text*` – começa com o texto\n * `*text*` – contém o texto\n * `*text` – termina com o texto",
         "bodyContains": "O corpo do e-mail contém qualquer uma das palavras ou frases especificadas.",
         "bodyContainsAll": "Um corpo de e-mail contém todas as palavras ou frases especificadas.",
-        "isGlobal": "Aplica este filtro a todos os emails que chegam ao sistema."
+        "from": "Os e-mails enviados do endereço especificado serão filtrados. Deixe vazio se não for necessário. Você pode usar um curinga (`*`).",
+        "to": "Os e-mails enviados para o endereço especificado serão filtrados. Deixe vazio se não for necessário. Você pode usar um curinga (`*`).",
+        "isGlobal": "Aplica este filtro a todos os e-mails que chegam ao sistema."
     }
 }

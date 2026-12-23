@@ -15,38 +15,70 @@
         "receiveStreamEmailNotifications": "Notificações por email sobre publicações e atualizações de estados",
         "assignmentNotificationsIgnoreEntityTypeList": "Notificações de atribuição no aplicativo",
         "assignmentEmailNotificationsIgnoreEntityTypeList": "Notificações de atribuição via email",
+        "reactionNotifications": "Notificações na aplicação sobre reações",
+        "reactionNotificationsNotFollowed": "Notificações sobre reações em registos não seguidos",
+        "notificationGrouping": "Agrupar notificações",
+        "notificationSound": "Som de notificação",
         "autoFollowEntityTypeList": "Auto acompanhamento global",
         "signature": "Assinatura de email",
         "dashboardTabList": "Lista de abas",
         "tabList": "Lista de abas",
         "defaultReminders": "Lembretes padrão",
+        "defaultRemindersTask": "Lembretes padrão para tarefas",
         "theme": "Tema",
+        "pageContentWidth": "Largura do conteúdo",
+        "recordContentWidth": "Largura do conteúdo do registo",
         "useCustomTabList": "Lista de abas personalizadas",
-        "emailReplyToAllByDefault": "Responda por e-amil para todos por padrão",
+        "addCustomTabs": "Adicionar abas personalizadas",
+        "emailReplyToAllByDefault": "Responder a todos por email por padrão",
         "dashboardLayout": "Layout do Painel",
+        "dashboardLocked": "Bloquear painel",
         "emailReplyForceHtml": "Responder a email em HTML",
         "doNotFillAssignedUserIfNotRequired": "Não preencha previamente o utilizador atribuído na criação do registo",
         "followEntityOnStreamPost": "Seguir automaticamente o registo após publicar no Fluxo",
         "followCreatedEntities": "Siga automaticamente os registos criados",
         "followCreatedEntityTypeList": "Siga automaticamente os registos criados de tipos de entidade específicos",
-        "emailUseExternalClient": "Use um cliente de email externo"
+        "followAsCollaborator": "Seguir automaticamente ao ser adicionado como colaborador",
+        "emailUseExternalClient": "Use um cliente de email externo",
+        "textSearchStoringDisabled": "Desativar o armazenamento do filtro de texto",
+        "calendarSlotDuration": "Duração dos intervalos do calendário",
+        "calendarScrollHour": "Hora de posicionamento inicial do calendário"
     },
     "options": {
         "weekStart": {
             "0": "domingo",
             "1": "segunda"
+        },
+        "pageContentWidth": {
+            "": "Normal",
+            "Wide": "Largo",
+            "Full": "Total"
+        },
+        "recordContentWidth": {
+            "": "Normal",
+            "Wide": "Largo",
+            "Full": "Total"
         }
     },
     "labels": {
         "Notifications": "Notificações",
         "User Interface": "Interface de utilizador",
+        "Misc": "Diversos",
         "Locale": "Localidade",
         "Reset Dashboard to Default": "Redefinir o painel para o padrão"
     },
     "tooltips": {
+        "pageContentWidth": "A largura máxima da área de conteúdo. Normal facilita a leitura, enquanto Largo permite apresentar mais colunas nas listas.",
+        "recordContentWidth": "A largura máxima da área da vista de detalhe do registo. Total ocupa toda a área de conteúdo da página.",
+        "addCustomTabs": "Se marcado, as abas personalizadas serão acrescentadas às abas padrão. Caso contrário, as abas personalizadas serão utilizadas em vez das abas padrão.",
         "autoFollowEntityTypeList": "Seguir automaticamente TODOS os novos registos (criados por qualquer utilizador) dos tipos de entidade selecionados. Para poder ver informações no fluxo e receber notificações sobre todos os registos no sistema.",
         "doNotFillAssignedUserIfNotRequired": "Quando criar um registo, o utilizador atribuído não será preenchido com o próprio utilizador, a menos que o campo seja obrigatório.",
         "followCreatedEntities": "Quando criar novos registos, eles serão automaticamente seguidos, mesmo se atribuídos a outro utilizador.",
         "followCreatedEntityTypeList": "Quando criar novos registos de tipos de entidade selecionados, eles serão seguidos automaticamente, mesmo se atribuídos a outro utilizador."
+    },
+    "tabFields": {
+        "label": "Etiqueta",
+        "iconClass": "Ícone",
+        "color": "Cor"
     }
 }

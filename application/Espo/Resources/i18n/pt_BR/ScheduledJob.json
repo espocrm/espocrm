@@ -1,8 +1,12 @@
 {
     "fields": {
         "name": "Nome",
+        "status": "Status",
         "job": "Tarefa",
-        "scheduling": "Agendando (notação do crontab)"
+        "scheduling": "Agendamento"
+    },
+    "links": {
+        "log": "Log"
     },
     "labels": {
         "As often as possible": "O mais frequente possível",
@@ -10,20 +14,21 @@
     },
     "options": {
         "job": {
-            "Cleanup": "Limpar",
-            "CheckInboundEmails": "Verificar e-mails recebidos",
+            "Cleanup": "Limpeza",
+            "CheckInboundEmails": "Verificar contas de e-mail de grupo",
             "CheckEmailAccounts": "Verificar contas de e-mail pessoais",
             "SendEmailReminders": "Enviar lembretes por e-mail",
             "AuthTokenControl": "Controle de token de autenticação",
-            "SendEmailNotifications": "Enviar notificações por email",
-            "CheckNewVersion": "Verifique se há Nova Versão",
-            "ProcessWebhookQueue": "Processar Fila de Webhook"
+            "SendEmailNotifications": "Enviar notificações por e-mail",
+            "CheckNewVersion": "Verificar se há nova versão",
+            "ProcessWebhookQueue": "Processar Fila de Webhook",
+            "SendScheduledEmails": "Enviar e-mails agendados"
         },
         "cronSetup": {
             "linux": "Nota: Adicione esta linha ao arquivo de crontab para executar as tarefas agendadas do Espo:",
             "mac": "Nota: Adicione esta linha ao arquivo de crontab para executar as tarefas agendadas do Espo:",
             "windows": "Nota: Crie um arquivo em lote com os seguintes comandos para executar as tarefas agendadas do EspoCRM no agendador de tarefas do Windows:",
-            "default": "Nota: Adicione este comando Cron Job (Tarefa agendada):"
+            "default": "Nota: Adicione este comando ao Cron Job (Tarefa agendada):"
         },
         "status": {
             "Active": "Ativo",

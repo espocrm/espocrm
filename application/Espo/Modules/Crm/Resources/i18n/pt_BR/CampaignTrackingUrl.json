@@ -1,5 +1,6 @@
 {
     "fields": {
+        "url": "URL",
         "action": "Ação",
         "urlToUse": "Código para inserir em vez de URL",
         "message": "Mensagem",

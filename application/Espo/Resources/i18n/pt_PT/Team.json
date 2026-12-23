@@ -4,7 +4,8 @@
         "roles": "Cargos",
         "layoutSet": "Conjunto de layouts",
         "workingTimeCalendar": "Calendário de horário de trabalho",
-        "positionList": "Lista de posições"
+        "positionList": "Lista de posições",
+        "userRole": "Função do utilizador"
     },
     "links": {
         "users": "Utilizadores",
@@ -12,7 +13,8 @@
         "roles": "Cargos",
         "layoutSet": "Conjunto de layouts",
         "workingTimeCalendar": "Calendário de horário de trabalho",
-        "inboundEmails": "Contas de email do grupo"
+        "inboundEmails": "Contas de email do grupo",
+        "groupEmailFolders": "Pastas de email de grupo"
     },
     "tooltips": {
         "workingTimeCalendar": "Um calendário será aplicado aos utilizadores que têm esta equipa como equipa padrão.",
@@ -22,5 +24,8 @@
     },
     "labels": {
         "Create Team": "Criar equipa"
+    },
+    "messages": {
+        "cannotRemoveWithUsers": "Não é possível remover a equipa, pois tem utilizadores."
     }
 }

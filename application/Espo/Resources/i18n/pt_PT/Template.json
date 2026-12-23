@@ -19,12 +19,19 @@
         "pageWidth": "Largura da página (mm)",
         "pageHeight": "Altura da página (mm)",
         "fontFace": "Tipo de letra",
-        "title": "Título"
+        "title": "Título",
+        "style": "Estilo",
+        "status": "Estado",
+        "filename": "Nome do ficheiro"
     },
     "labels": {
         "Create Template": "Criar template"
     },
     "options": {
+        "status": {
+            "Active": "Ativo",
+            "Inactive": "Inativo"
+        },
         "pageOrientation": {
             "Portrait": "Vertical",
             "Landscape": "Horizontal"
@@ -39,6 +46,8 @@
         }
     },
     "tooltips": {
+        "body": "Consulte a [documentação](https://docs.espocrm.com/user-guide/printing-to-pdf/#templates).\n\nUtilize a vista de código para uma edição precisa da marcação.\n\nAtributos de tag adicionais:\n- `x-if`\n- `iterate`",
+        "filename": "Um nome de ficheiro opcional. Os atributos da entidade podem ser utilizados como placeholders.\n\nPlaceholder adicional:\n- `{{today}}`\n\nExemplo:\n`Document_{{today}}_{{name}}`",
         "footer": "Use {pageNumber} para imprimir o número da página",
         "variables": "Copie e cole o placeholder necessário para Cabeçalho, Corpo ou Rodapé."
     }

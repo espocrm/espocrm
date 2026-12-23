@@ -8,16 +8,16 @@
         "targetType": "Tipo de Alvo",
         "authToken": "Token de Autenticação",
         "ipAddress": "Endereço IP",
-        "authLogRecord": "Registro de Log de Autorização"
+        "authLogRecord": "Registro de Log de Autenticação"
     },
     "links": {
         "authToken": "Token de Autenticação",
-        "authLogRecord": "Registro de Log de Autorização",
+        "authLogRecord": "Registro de Log de Autenticação",
         "user": "Usuário",
         "target": "Alvo"
     },
     "presetFilters": {
-        "onlyMy": "Apenas Meu"
+        "onlyMy": "Apenas Meus"
     },
     "options": {
         "action": {

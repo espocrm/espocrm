@@ -1,11 +1,12 @@
 {
     "fields": {
-        "username": "nome de usuário",
+        "username": "Nome de Usuário",
         "ipAddress": "Endereço IP",
         "requestTime": "Hora da Solicitação",
         "createdAt": "Requisitado Em",
         "isDenied": "Negado",
         "denialReason": "Motivo da Negação",
+        "portal": "Portal",
         "user": "Usuário",
         "authToken": "Token de autenticação criado",
         "requestUrl": "URL de Solicitação",
@@ -16,6 +17,7 @@
     "links": {
         "authToken": "Token de Autenticação Criado",
         "user": "Usuário",
+        "portal": "Portal",
         "actionHistoryRecords": "Histórico de Ações"
     },
     "presetFilters": {
@@ -25,10 +27,13 @@
     "options": {
         "denialReason": {
             "CREDENTIALS": "Credenciais inválidas",
+            "WRONG_CODE": "Código errado",
             "INACTIVE_USER": "Usuário inativo",
             "IS_PORTAL_USER": "Usuário do Portal",
-            "IS_NOT_PORTAL_USER": "Não um Usuário do Portal",
-            "USER_IS_NOT_IN_PORTAL": "Usuário não está relacionado ao portal"
+            "IS_NOT_PORTAL_USER": "Não é um Usuário do Portal",
+            "USER_IS_NOT_IN_PORTAL": "Usuário não está relacionado ao portal",
+            "IS_SYSTEM_USER": "É usuário do sistema",
+            "FORBIDDEN": "Proibido"
         }
     }
 }

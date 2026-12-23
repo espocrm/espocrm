@@ -1,1 +1,14 @@
-{}
+{
+    "fields": {
+        "activityStatusList": "Estados de atividade",
+        "historyStatusList": "Estados de histórico",
+        "completedStatusList": "Estados de conclusão",
+        "canceledStatusList": "Estados de cancelamento"
+    },
+    "tooltips": {
+        "activityStatusList": "Valores de estado que determinam que um registo de atividade deve ser apresentado no painel Atividades e considerado atual.",
+        "historyStatusList": "Valores de estado que determinam que um registo de atividade deve ser apresentado no painel Histórico.",
+        "completedStatusList": "Valores de estado que determinam que uma atividade está concluída.",
+        "canceledStatusList": "Valores de estado que determinam que uma atividade está cancelada e não será tida em conta nos intervalos livre/ocupado."
+    }
+}

@@ -1,21 +1,26 @@
 {
     "links": {
-        "parent": "Retalivo a",
+        "parent": "Relativo a",
         "contacts": "Contactos",
         "opportunities": "Oportunidades",
+        "leads": "Leads",
         "meetings": "Reuniões",
         "calls": "Chamadas",
         "tasks": "Tarefas",
+        "emails": "Emails",
         "accounts": "Contas",
         "cases": "Casos",
         "documents": "Documentos",
         "account": "Conta",
         "opportunity": "Oportunidade",
-        "contact": "Contacto"
+        "contact": "Contacto",
+        "meetingsChildren": "Reuniões (filhos)",
+        "callsChildren": "Chamadas (filhos)"
     },
     "scopeNames": {
         "Account": "Conta",
         "Contact": "Contacto",
+        "Lead": "Lead",
         "Target": "Alvo",
         "Opportunity": "Oportunidade",
         "Meeting": "Reunião",
@@ -33,11 +38,13 @@
         "Activities": "Atividades",
         "KnowledgeBaseArticle": "Artigo da base de conhecimento",
         "KnowledgeBaseCategory": "Categoria da base de conhecimento",
-        "CampaignLogRecord": "Registo de log da campanha"
+        "CampaignLogRecord": "Registo de log da campanha",
+        "TargetListCategory": "Categoria de Público Alvo"
     },
     "scopeNamesPlural": {
         "Account": "Contas",
         "Contact": "Contactos",
+        "Lead": "Leads",
         "Target": "Alvos",
         "Opportunity": "Oportunidades",
         "Meeting": "Reuniões",
@@ -55,7 +62,8 @@
         "Activities": "Atividades",
         "KnowledgeBaseArticle": "Base de Conhecimento",
         "KnowledgeBaseCategory": "Categorias de Base de Conhecimento",
-        "CampaignLogRecord": "registos de Log da Campanha"
+        "CampaignLogRecord": "registos de Log da Campanha",
+        "TargetListCategory": "Categorias de Público Alvo"
     },
     "dashlets": {
         "Leads": "As minhas leads",
@@ -72,6 +80,8 @@
         "Activities": "As minhas atividades"
     },
     "labels": {
+        "Schedule": "Agendar",
+        "Log": "Registar",
         "Scheduler": "Agendador",
         "Create InboundEmail": "Criar email de entrada",
         "Activities": "Atividades",
@@ -108,7 +118,19 @@
     },
     "options": {
         "reminderTypes": {
-            "Popup": "Pop-up"
+            "Popup": "Pop-up",
+            "Email": "Email"
         }
+    },
+    "notificationMessages": {
+        "eventAttendee": "{user} adicionou-o a {entityType} {entity}"
+    },
+    "streamMessages": {
+        "eventConfirmationAccepted": "{invitee} aceitou a participação em {entityType} {entity}",
+        "eventConfirmationDeclined": "{invitee} recusou a participação em {entityType} {entity}",
+        "eventConfirmationTentative": "{invitee} marcou como provisória a participação em {entityType} {entity}",
+        "eventConfirmationAcceptedThis": "{invitee} aceitou a participação",
+        "eventConfirmationDeclinedThis": "{invitee} recusou a participação",
+        "eventConfirmationTentativeThis": "{invitee} marcou como provisória a participação"
     }
 }

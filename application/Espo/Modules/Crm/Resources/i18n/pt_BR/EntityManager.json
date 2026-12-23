@@ -6,9 +6,9 @@
         "canceledStatusList": "Status Cancelados"
     },
     "tooltips": {
-        "activityStatusList": "Valores de status que determinam que um registro de atividade deve ser exibido no painel Atividade e considerado como real.",
+        "activityStatusList": "Valores de status que determinam que um registro de atividade deve ser exibido no painel Atividades e considerado como atual.",
         "historyStatusList": "Valores de status que determinam que um registro de atividade deve ser exibido no painel Histórico.",
         "completedStatusList": "Valores de status que determinam que uma atividade foi concluída.",
-        "canceledStatusList": "Valores de status que determinam que uma atividade é cancelada e não serão consideradas nas faixas de livre/ocupado."
+        "canceledStatusList": "Valores de status que determinam que uma atividade está cancelada e não será considerada nas faixas de livre/ocupado."
     }
 }

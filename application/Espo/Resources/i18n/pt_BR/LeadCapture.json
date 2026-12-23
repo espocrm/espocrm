@@ -3,37 +3,63 @@
         "name": "Nome",
         "campaign": "Campanha",
         "isActive": "Está Ativo",
-        "subscribeToTargetList": "Inscrito na Lista de Alvo",
-        "subscribeContactToTargetList": "Inscrever Contato caso existir",
-        "targetList": "Lista de Alvo",
+        "subscribeToTargetList": "Inscrever na Lista de Alvos",
+        "subscribeContactToTargetList": "Inscrever Contato caso exista",
+        "targetList": "Lista de Alvos",
+        "fieldList": "Campos do payload",
+        "optInConfirmation": "Double Opt-In",
+        "optInConfirmationEmailTemplate": "Modelo de e-mail de confirmação de opt-in",
+        "optInConfirmationLifetime": "Validade da confirmação de opt-in (horas)",
+        "optInConfirmationSuccessMessage": "Texto a ser exibido após a confirmação de opt-in",
         "leadSource": "Origem do Lead",
         "apiKey": "Chave de API",
         "targetTeam": "Time Alvo",
         "exampleRequestMethod": "Método",
+        "exampleRequestUrl": "URL",
+        "exampleRequestPayload": "Payload",
         "exampleRequestHeaders": "Cabeçalhos",
         "createLeadBeforeOptInConfirmation": "Criar Lead antes da confirmação",
-        "skipOptInConfirmationIfSubscribed": "Pule a confirmação se o lead já estiver na lista de destino",
+        "skipOptInConfirmationIfSubscribed": "Pular a confirmação se o lead já estiver na lista de alvos",
         "smtpAccount": "Conta SMTP",
-        "inboundEmail": "Conta de Email do Grupo",
+        "inboundEmail": "Conta de E-mail do Grupo",
         "duplicateCheck": "Verificar Duplicados",
-        "phoneNumberCountry": "DDI"
+        "phoneNumberCountry": "DDI",
+        "fieldParams": "Parâmetros dos campos",
+        "formId": "ID do formulário",
+        "formEnabled": "Formulário web",
+        "formUrl": "URL do formulário",
+        "formTitle": "Título do formulário",
+        "formTheme": "Tema do formulário",
+        "formSuccessText": "Texto a ser exibido após o envio do formulário",
+        "formText": "Texto a ser exibido no formulário",
+        "formSuccessRedirectUrl": "URL de redirecionamento após o envio do formulário",
+        "formLanguage": "Idioma usado no formulário",
+        "formFrameAncestors": "Hosts permitidos para a incorporação do formulário",
+        "formCaptcha": "Usar Captcha"
     },
     "links": {
-        "targetList": "Lista de Alvo",
+        "targetList": "Lista de Alvos",
         "campaign": "Campanha",
+        "optInConfirmationEmailTemplate": "Modelo de e-mail de confirmação de opt-in",
         "targetTeam": "Time Alvo",
-        "inboundEmail": "Conta de Email do Grupo"
+        "inboundEmail": "Conta de E-mail do Grupo",
+        "logRecords": "Log"
     },
     "labels": {
         "Create LeadCapture": "Criar Ponto de Entrada",
         "Generate New API Key": "Gerar Nova Chave de API",
-        "Request": "Solicitação"
+        "Request": "Solicitação",
+        "Confirm Opt-In": "Confirmar Opt-In",
+        "Generate New Form ID": "Gerar novo ID do formulário",
+        "Web Form": "Formulário web"
     },
     "messages": {
         "generateApiKey": "Criar Nova Chave de API",
-        "optInIsConfirmed": "Inscrição confirmada"
+        "optInConfirmationExpired": "O link de confirmação de opt-in expirou.",
+        "optInIsConfirmed": "Inscrição confirmada."
     },
     "tooltips": {
+        "formCaptcha": "Para poder usar o Captcha, você precisa configurá-lo em **Administração** > **Integrações**.",
         "optInConfirmationSuccessMessage": "Markdown é suportado."
     }
 }

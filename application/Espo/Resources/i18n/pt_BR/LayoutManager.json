@@ -1,15 +1,22 @@
 {
     "fields": {
-        "width": "Comprimento",
+        "width": "Largura",
+        "link": "Link",
         "notSortable": "Não Classificável",
         "align": "Alinhar",
         "panelName": "Nome do Painel",
         "style": "Estilo",
+        "sticked": "Fixar no topo",
+        "isMuted": "Cor atenuada",
         "isLarge": "Tamanho de fonte grande",
         "hidden": "Oculto",
         "noLabel": "Sem Rótulo",
         "dynamicLogicVisible": "Condições que tornam o painel visível",
-        "dynamicLogicStyled": "Condições que fazem o estilo aplicado"
+        "dynamicLogicStyled": "Condições para a aplicação do estilo",
+        "tabLabel": "Rótulo da Aba",
+        "tabBreak": "Quebra de Aba",
+        "noteText": "Texto da nota",
+        "noteStyle": "Estilo da nota"
     },
     "options": {
         "align": {
@@ -20,20 +27,27 @@
             "default": "Padrão",
             "success": "Sucesso",
             "danger": "Perigo",
+            "info": "Informações",
             "warning": "Aviso",
             "primary": "Primário"
         }
     },
     "labels": {
-        "New panel": "Novo Painel"
+        "New panel": "Novo Painel",
+        "Layout": "Layout"
     },
     "messages": {
+        "alreadyExists": "O layout `{name}` já existe.",
+        "createInfo": "Os layouts de lista personalizados podem ser usados pelos painéis de relacionamento.",
         "cantBeEmpty": "O layout não pode estar vazio.",
         "fieldsIncompatible": "Os campos não podem estar juntos no layout: {fields}."
     },
     "tooltips": {
+        "noteText": "Um texto a ser exibido no painel. Markdown é suportado.",
+        "tabBreak": "Uma aba separada para o painel e todos os painéis seguintes, até a próxima quebra de aba.",
         "noLabel": "Não exiba um rótulo de coluna no cabeçalho.",
         "notSortable": "Desativa a capacidade de classificar pela coluna.",
+        "width": "A largura da coluna. Recomenda-se ter uma coluna sem largura especificada, que normalmente deve ser o campo *Nome*.",
         "sticked": "O painel será colado no painel acima. Sem folga entre os painéis.",
         "hiddenPanel": "Precisa clicar em 'mostrar mais' para ver o painel.",
         "panelStyle": "Uma cor do painel.",

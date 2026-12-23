@@ -1,8 +1,9 @@
 {
     "fields": {
         "name": "Nome",
+        "status": "Status",
         "target": "Alvo",
-        "sentAt": "Data enviada",
+        "sentAt": "Data de Envio",
         "attemptCount": "Tentativas",
         "emailAddress": "Endereço de E-mail",
         "massEmail": "E-mail em Massa",

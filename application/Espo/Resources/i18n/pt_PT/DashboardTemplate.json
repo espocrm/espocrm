@@ -1,5 +1,6 @@
 {
     "fields": {
+        "layout": "Layout",
         "append": "Anexar (não remover as guias do utilizador)"
     },
     "labels": {

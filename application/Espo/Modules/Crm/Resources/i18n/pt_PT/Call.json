@@ -10,9 +10,11 @@
         "description": "Descrição",
         "users": "Utilizadores",
         "contacts": "Contactos",
+        "leads": "Leads",
         "reminders": "Lembretes",
         "account": "Conta",
-        "acceptanceStatus": "Estado de aceitação"
+        "acceptanceStatus": "Estado de aceitação",
+        "uid": "UID"
     },
     "options": {
         "status": {

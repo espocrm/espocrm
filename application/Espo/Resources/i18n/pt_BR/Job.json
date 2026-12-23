@@ -1,14 +1,14 @@
 {
     "fields": {
-        "status": "Estado",
+        "status": "Status",
         "executeTime": "Executar Em",
         "executedAt": "Executado Em",
         "startedAt": "Iniciado Em",
         "attempts": "Tentativas Restantes",
         "failedAttempts": "Tentativas Falhas",
-        "scheduledJob": "Tarefas agendadas",
-        "scheduledJobJob": "Nome Tarefa Agendada",
-        "data": "Dado",
+        "scheduledJob": "Tarefa Agendada",
+        "scheduledJobJob": "Nome da Tarefa Agendada",
+        "data": "Dados",
         "targetType": "Tipo de Alvo",
         "targetId": "ID do Alvo",
         "number": "Número",
@@ -16,14 +16,15 @@
         "group": "Grupo",
         "className": "Nome da Classe",
         "targetGroup": "Grupo Alvo",
-        "job": "Trabalho (Job)"
+        "job": "Trabalho (Job)",
+        "pid": "PID"
     },
     "options": {
         "status": {
             "Pending": "Pendente",
             "Success": "Sucesso",
             "Running": "Executando",
-            "Failed": "Falhado"
+            "Failed": "Falhou"
         }
     }
 }

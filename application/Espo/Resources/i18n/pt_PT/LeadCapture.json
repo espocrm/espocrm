@@ -6,6 +6,7 @@
         "subscribeToTargetList": "Inscrever-se na lista de alvos",
         "subscribeContactToTargetList": "Inscrever contacto se existir",
         "targetList": "Público alvo",
+        "fieldList": "Campos do payload",
         "optInConfirmation": "Duplo Opt-In",
         "optInConfirmationEmailTemplate": "Modelo de email de confirmação de opt-in",
         "optInConfirmationLifetime": "Vida útil da confirmação de opt-in (horas)",
@@ -14,12 +15,27 @@
         "apiKey": "API key",
         "targetTeam": "Equipa alvo",
         "exampleRequestMethod": "Método",
+        "exampleRequestUrl": "URL",
+        "exampleRequestPayload": "Payload",
         "exampleRequestHeaders": "Cabeçalhos",
         "createLeadBeforeOptInConfirmation": "Criar lead antes de confirmar",
         "skipOptInConfirmationIfSubscribed": "Pular confirmação se a lead já estiver na lista de alvos.",
-        "smtpAccount": "AMTP Account",
+        "smtpAccount": "Conta SMTP",
         "inboundEmail": "Conta de email de grupo",
-        "duplicateCheck": "Duplicate check "
+        "duplicateCheck": "Duplicate check ",
+        "phoneNumberCountry": "Código telefónico do país",
+        "fieldParams": "Parâmetros dos campos",
+        "formId": "ID do formulário",
+        "formEnabled": "Formulário web",
+        "formUrl": "URL do formulário",
+        "formTitle": "Título do formulário",
+        "formTheme": "Tema do formulário",
+        "formSuccessText": "Texto a apresentar após a submissão do formulário",
+        "formText": "Texto a apresentar no formulário",
+        "formSuccessRedirectUrl": "URL de redirecionamento após a submissão do formulário",
+        "formLanguage": "Idioma utilizado no formulário",
+        "formFrameAncestors": "Hosts permitidos para a incorporação do formulário",
+        "formCaptcha": "Usar Captcha"
     },
     "links": {
         "targetList": "Público alvo",
@@ -33,7 +49,9 @@
         "Create LeadCapture": "Criar ponto de entrada",
         "Generate New API Key": "Gerar nova chave API",
         "Request": "Pedido",
-        "Confirm Opt-In": "Confirme Opt-In"
+        "Confirm Opt-In": "Confirme Opt-In",
+        "Generate New Form ID": "Gerar novo ID do formulário",
+        "Web Form": "Formulário web"
     },
     "messages": {
         "generateApiKey": "Criar nova chave API",
@@ -41,6 +59,7 @@
         "optInIsConfirmed": "O opt-in confirmado."
     },
     "tooltips": {
+        "formCaptcha": "Para poder usar o Captcha, precisa de o configurar em **Administração** > **Integrações**.",
         "optInConfirmationSuccessMessage": "Markdown é suportado"
     }
 }

@@ -19,7 +19,9 @@
         "body": "Corpo",
         "categories": "Categorias",
         "language": "Idioma",
-        "portals": "Portais"
+        "portals": "Portais",
+        "bodyPlain": "Corpo (simples)",
+        "isHtml": "HTML"
     },
     "links": {
         "cases": "Casos",

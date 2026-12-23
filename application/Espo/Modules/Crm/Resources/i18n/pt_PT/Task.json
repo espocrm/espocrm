@@ -14,12 +14,14 @@
         "dateCompleted": "Data de conclusão",
         "attachments": "Anexos",
         "reminders": "Lembretes",
-        "contact": "Contacto"
+        "contact": "Contacto",
+        "originalEmail": "Email original"
     },
     "links": {
         "attachments": "Anexos",
         "account": "Conta",
-        "contact": "Contacto"
+        "contact": "Contacto",
+        "email": "Email"
     },
     "options": {
         "status": {
@@ -31,6 +33,7 @@
         },
         "priority": {
             "Low": "Baixo",
+            "Normal": "Normal",
             "High": "Alto",
             "Urgent": "Urgente"
         }
@@ -41,6 +44,7 @@
         "overdue": "atrasado"
     },
     "presetFilters": {
+        "actual": "Aberto",
         "completed": "Completo",
         "deferred": "Diferido",
         "todays": "Hoje",

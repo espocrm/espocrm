@@ -1,0 +1,43 @@
+{
+    "labels": {
+        "Create OAuthClient": "Registar cliente OAuth"
+    },
+    "fields": {
+        "status": "Estado",
+        "clientType": "Tipo de cliente",
+        "identifier": "ID do cliente",
+        "redirectUris": "URIs de redirecionamento",
+        "scopes": "Âmbitos"
+    },
+    "links": {
+        "secrets": "Segredos do cliente"
+    },
+    "options": {
+        "clientType": {
+            "Confidential": "Confidencial",
+            "Public": "Público"
+        },
+        "status": {
+            "Active": "Ativo",
+            "Inactive": "Inativo"
+        }
+    },
+    "strings": {
+        "allow": "Permitir acesso",
+        "authorizationCodes": "Códigos de autorização",
+        "accessTokens": "Tokens de acesso",
+        "refreshTokens": "Tokens de atualização",
+        "revoke": "Revogar"
+    },
+    "scopeDescriptions": {
+        "Global": "Acesso a tudo.",
+        "GlobalAdmin": "Acesso a tudo (exceto às capacidades administrativas).",
+        "Admin": "Acesso às capacidades administrativas."
+    },
+    "tooltips": {
+        "scopes": "Âmbitos especiais:\n\n- `Global` – Concede todos os âmbitos possíveis, exceto Admin.\n- `Admin` – Capacidades administrativas. Aplicável apenas a utilizadores administradores. Se um utilizador administrador não tiver este âmbito, as suas capacidades de administrador serão removidas."
+    },
+    "messages": {
+        "allowAccessInfo": "**{clientName}** pretende aceder a **{applicationName}** como *{username}*. Ao conceder o acesso, permitirá que {clientName} aceda aos âmbitos listados abaixo."
+    }
+}

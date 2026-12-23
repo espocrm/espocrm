@@ -1,36 +1,48 @@
 {
     "fields": {
         "name": "Nome",
-        "roles": "Regras",
-        "assignmentPermission": "Atribuição de Permissões",
+        "roles": "Funções",
+        "assignmentPermission": "Permissão de Atribuição",
         "userPermission": "Permissão de Usuário",
         "messagePermission": "Permissão de Mensagem",
         "portalPermission": "Permissão de Portal",
-        "groupEmailAccountPermission": "Permissão da Conta de Email do Grupo",
-        "exportPermission": "Exportar Permissão",
+        "groupEmailAccountPermission": "Permissão da Conta de E-mail do Grupo",
+        "exportPermission": "Permissão de Exportação",
         "massUpdatePermission": "Permissão de Atualização em Massa",
         "followerManagementPermission": "Permissão de Gerenciamento de Seguidores",
-        "dataPrivacyPermission": "Permissão de Privacidade de Dados"
+        "dataPrivacyPermission": "Permissão de Privacidade de Dados",
+        "auditPermission": "Permissão de auditoria",
+        "mentionPermission": "Permissão de menção",
+        "userCalendarPermission": "Permissão de calendário de usuários",
+        "lockPermission": "Permissão de bloqueio",
+        "data": "Dados",
+        "fieldData": "Dados dos campos"
     },
     "links": {
         "users": "Usuários",
         "teams": "Times"
     },
     "tooltips": {
-        "messagePermission": "Permite enviar mensagens para outros usuários.\n\n* todos – pode enviar para todos\n* time – pode enviar apenas para companheiros de equipe\n* não – não pode enviar",
-        "assignmentPermission": "Permite atribuir registros a outros usuários.\n\n* todos – sem restrição\n* equipe – pode atribuir apenas a companheiros de equipe\n* não – pode atribuir apenas a si mesmo",
+        "lockPermission": "Permite bloquear e desbloquear registros.",
+        "messagePermission": "Permite enviar mensagens para outros usuários.\n\n* tudo – pode enviar para todos\n* time – pode enviar apenas para companheiros de time\n* nenhum – não pode enviar",
+        "assignmentPermission": "Permite atribuir registros a outros usuários.\n\n* tudo – sem restrição\n* time – pode atribuir apenas a companheiros de time\n* nenhum – pode atribuir apenas a si mesmo",
+        "userPermission": "Permite ver o fluxo de outros usuários. Permite aos usuários ver os níveis de acesso que outros usuários têm a registros específicos.",
+        "userCalendarPermission": "Permite ver os calendários de outros usuários.",
         "portalPermission": "Acesso a informações do portal, a capacidade de postar mensagens para os usuários do portal.",
-        "groupEmailAccountPermission": "Acesso a contas de e-mail de grupo, capacidade de enviar e-mails do grupo SMTP.",
+        "groupEmailAccountPermission": "Acesso a contas de e-mail de grupo, capacidade de enviar e-mails a partir do SMTP de grupo.",
         "exportPermission": "Permite exportar registros.",
         "massUpdatePermission": "A capacidade de executar atualização em massa de registros.",
         "followerManagementPermission": "Permite gerenciar seguidores de registros específicos.",
-        "dataPrivacyPermission": "Permite visualizar e apagar dados pessoais."
+        "dataPrivacyPermission": "Permite visualizar e apagar dados pessoais.",
+        "auditPermission": "Permite ver o log de auditoria.",
+        "mentionPermission": "Permite mencionar outros usuários no Fluxo.\n\n* tudo – pode mencionar todos\n* time – pode mencionar apenas companheiros de time\n* nenhum – não pode mencionar"
     },
     "labels": {
         "Access": "Acesso",
-        "Create Role": "Criar Regra",
+        "Create Role": "Criar Função",
         "Scope Level": "Nível do Escopo",
-        "Field Level": "Nível do Campo"
+        "Field Level": "Nível do Campo",
+        "Baseline": "Base"
     },
     "options": {
         "accessList": {
@@ -57,6 +69,8 @@
         "create": "Criar"
     },
     "messages": {
-        "changesAfterClearCache": "Todas as modificações no controle de acesso serão aplicadas após a limpeza do cache."
+        "changesAfterClearCache": "Todas as modificações no controle de acesso serão aplicadas após a limpeza do cache.",
+        "cannotRemoveWithUsers": "Não é possível remover a função, pois ela tem usuários.",
+        "cannotRemoveWithTeams": "Não é possível remover a função, pois ela tem times."
     }
 }

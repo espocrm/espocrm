@@ -16,7 +16,8 @@
         "group": "Grupo",
         "className": "Nome da classe",
         "targetGroup": "Grupo alvo",
-        "job": "Trabalho"
+        "job": "Trabalho",
+        "pid": "PID"
     },
     "options": {
         "status": {

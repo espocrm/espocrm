@@ -1,5 +1,6 @@
 {
     "labels": {
+        "Create WorkingTimeRange": "Criar exceção",
         "Calendars": "Calendários"
     },
     "fields": {
@@ -21,6 +22,10 @@
         }
     },
     "presetFilters": {
-        "actual": "Real"
+        "actual": "Atuais"
+    },
+    "tooltips": {
+        "calendars": "Calendários aos quais aplicar a exceção. A exceção será aplicada a todos os usuários dos calendários selecionados.\n\nDeixe o campo vazio se precisar aplicar a exceção somente a usuários específicos.",
+        "users": "Usuários específicos aos quais aplicar a exceção."
     }
 }

@@ -1,10 +1,11 @@
 {
     "fields": {
         "number": "Número",
+        "data": "Dados",
         "target": "Alvo",
         "leadCapture": "Captura de Lead",
         "createdAt": "Inserido Em",
-        "isCreated": "É Lead Criado"
+        "isCreated": "Lead Criado"
     },
     "links": {
         "leadCapture": "Captura de Lead",

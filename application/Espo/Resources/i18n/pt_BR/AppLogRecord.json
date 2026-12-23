@@ -1,1 +1,15 @@
-{}
+{
+    "fields": {
+        "message": "Mensagem",
+        "code": "Código",
+        "level": "Nível",
+        "exceptionClass": "Classe da exceção",
+        "file": "Arquivo",
+        "line": "Linha",
+        "requestMethod": "Método da Requisição",
+        "requestResourcePath": "Caminho do Recurso da Requisição"
+    },
+    "presetFilters": {
+        "errors": "Erros"
+    }
+}

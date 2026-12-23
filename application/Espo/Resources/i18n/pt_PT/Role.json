@@ -4,26 +4,45 @@
         "roles": "Perfis",
         "assignmentPermission": "Permissão de atribuição",
         "userPermission": "Permissão de utilizador",
+        "messagePermission": "Permissão de mensagens",
         "portalPermission": "Permissões de Portal",
         "groupEmailAccountPermission": "Permissão de conta de email em grupo",
         "exportPermission": "Permissão de Exportação",
         "massUpdatePermission": "Permissão de atualização em massa",
         "followerManagementPermission": "Permissões de gerenciador de seguidores",
-        "dataPrivacyPermission": "Permissão de privacidade de dados"
+        "dataPrivacyPermission": "Permissão de privacidade de dados",
+        "auditPermission": "Permissão de auditoria",
+        "mentionPermission": "Permissão de menção",
+        "userCalendarPermission": "Permissão de calendário de utilizadores",
+        "lockPermission": "Permissão de bloqueio",
+        "data": "Dados",
+        "fieldData": "Dados dos campos"
     },
     "links": {
         "users": "Utilizadores",
         "teams": "Equipas"
     },
     "tooltips": {
+        "lockPermission": "Permite bloquear e desbloquear registos.",
+        "messagePermission": "Permite enviar mensagens a outros utilizadores.\n\n* todos – pode enviar a todos\n* equipa – pode enviar apenas a colegas de equipa\n* não – não pode enviar",
+        "assignmentPermission": "Permite atribuir registos a outros utilizadores.\n\n* todos – sem restrições\n* equipa – pode atribuir apenas a colegas de equipa\n* não – pode atribuir apenas a si próprio",
+        "userPermission": "Permite ver o fluxo de outros utilizadores. Permite aos utilizadores ver os níveis de acesso que outros utilizadores têm a registos específicos.",
+        "userCalendarPermission": "Permite ver os calendários de outros utilizadores.",
+        "portalPermission": "Acesso a informações do portal, possibilidade de publicar mensagens para utilizadores do portal.",
+        "groupEmailAccountPermission": "Acesso a contas de email de grupo, possibilidade de enviar emails a partir do SMTP de grupo.",
+        "exportPermission": "Permite exportar registos.",
+        "massUpdatePermission": "A possibilidade de efetuar a atualização em massa de registos.",
         "followerManagementPermission": "Permite gerenciar seguidores de registos específicos",
-        "dataPrivacyPermission": "Permite visualizar e apagar dados pessoais."
+        "dataPrivacyPermission": "Permite visualizar e apagar dados pessoais.",
+        "auditPermission": "Permite ver o registo de auditoria.",
+        "mentionPermission": "Permite mencionar outros utilizadores no Fluxo.\n\n* todos – pode mencionar todos\n* equipa – pode mencionar apenas colegas de equipa\n* não – não pode mencionar"
     },
     "labels": {
         "Access": "Acesso",
         "Create Role": "Criar função",
         "Scope Level": "Nível de alcance",
-        "Field Level": "Nível de campo"
+        "Field Level": "Nível de campo",
+        "Baseline": "Base"
     },
     "options": {
         "accessList": {
@@ -50,6 +69,8 @@
         "create": "Criar"
     },
     "messages": {
-        "changesAfterClearCache": "Todas as alterações de um controlo de acesso serão aplicadas após o cache ser limpo."
+        "changesAfterClearCache": "Todas as alterações de um controlo de acesso serão aplicadas após o cache ser limpo.",
+        "cannotRemoveWithUsers": "Não é possível remover a função, pois tem utilizadores.",
+        "cannotRemoveWithTeams": "Não é possível remover a função, pois tem equipas."
     }
 }

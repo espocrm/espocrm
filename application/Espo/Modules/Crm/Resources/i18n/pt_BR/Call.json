@@ -2,6 +2,7 @@
     "fields": {
         "name": "Nome",
         "parent": "Relação",
+        "status": "Status",
         "dateStart": "Data de Início",
         "dateEnd": "Data Final",
         "direction": "Direção",
@@ -9,9 +10,11 @@
         "description": "Descrição",
         "users": "Usuários",
         "contacts": "Contatos",
+        "leads": "Leads",
         "reminders": "Lembretes",
         "account": "Conta",
-        "acceptanceStatus": "Status de Aceitação"
+        "acceptanceStatus": "Status de Aceitação",
+        "uid": "UID"
     },
     "options": {
         "status": {
@@ -31,8 +34,8 @@
         }
     },
     "massActions": {
-        "setHeld": "Marcar para Realizar",
-        "setNotHeld": "Marcar Não Realizado"
+        "setHeld": "Marcar como Realizada",
+        "setNotHeld": "Marcar como Não Realizada"
     },
     "labels": {
         "Create Call": "Criar Ligação",
@@ -42,7 +45,7 @@
     },
     "presetFilters": {
         "planned": "Planejado",
-        "held": "Realizado",
+        "held": "Realizada",
         "todays": "Hoje"
     }
 }

@@ -4,6 +4,7 @@
     },
     "labels": {
         "Create EmailFolder": "Criar pasta",
-        "Manage Folders": "Gerenciar Pastas"
+        "Manage Folders": "Gerenciar Pastas",
+        "Emails": "E-mails"
     }
 }

@@ -15,9 +15,16 @@
         "Congratulation! Welcome to EspoCRM": "Parabéns! EspoCRM configurado corretamente",
         "More Information": "Para mais informações, visite o nosso {BLOG}, siga-nos no {TWITTER}. <br> <br> Se tiver alguma sugestão ou dúvida, por favor, pergunte no {FORUM}.",
         "share": "Se gosta de EspoCRM, partilhe-a com os seus amigos. Deixe-os saber sobre este produto.",
+        "blog": "blog",
+        "twitter": "twitter",
+        "forum": "fórum",
         "Installation Guide": "Guia de Instalação",
+        "admin": "admin",
+        "localhost": "localhost",
+        "port": "3306",
         "Locale": "Localidade",
         "Outbound Email Configuration": "Configuração de email de saída",
+        "SMTP": "SMTP",
         "Start": "Começar",
         "Back": "Anterior",
         "Next": "Seguinte",
@@ -33,6 +40,9 @@
         "Permission Requirements": "Permissões",
         "Configuration Instructions": "Instruções de configuração",
         "phpVersion": "Versão PHP",
+        "requiredMysqlVersion": "Versão do MySQL",
+        "requiredMariadbVersion": "Versão do MariaDB",
+        "requiredPostgresqlVersion": "Versão do PostgreSQL",
         "dbHostName": "Nome do Host",
         "dbName": "Nome de base de dados",
         "dbUserName": "Utilizador de base de dados",
@@ -47,6 +57,7 @@
     "fields": {
         "Choose your language": "Escolha o idioma",
         "Database Name": "Nome da base de dados",
+        "Platform": "Plataforma",
         "Host Name": "Nome do host",
         "Port": "Porta",
         "smtpPort": "Porta",
@@ -72,7 +83,8 @@
         "smtpServer": "Servidor",
         "smtpAuth": "Autenticação",
         "smtpSecurity": "Segurança",
-        "smtpUsername": "Utilizador"
+        "smtpUsername": "Utilizador",
+        "emailAddress": "Email"
     },
     "messages": {
         "1045": "Acesso negado ao utilizador",
@@ -103,12 +115,16 @@
         "operationNotPermitted": "Operação não permitida? Tente esta: <br><br>{CSU}",
         "Can not save settings": "Não é possível salvar configurações",
         "Cannot save preferences": "Não é possível salvar as preferências",
-        "Thousand Separator and Decimal Mark equal": "Separados dos mulheres e a marca das casas decimais não pode ser igual",
+        "Thousand Separator and Decimal Mark equal": "O separador dos milhares e a marca decimal não podem ser iguais",
         "extension": "A extensão {0} está em falta",
         "option": "O valor recomendado é {0}",
         "mysqlSettingError": "EspoCRM precisa que o valor MySQL \"{NAME}\" esteja configurado para {VALUE}"
     },
     "options": {
+        "db driver": {
+            "mysqli": "MySQLi",
+            "pdo_mysql": "PDO MySQL"
+        },
         "modRewriteTitle": {
             "apache": "<h3>Erro API: EspoCRM API está indisponível.</h3><br> Faça os passos necessários. Depois de cada passo, verifique se o problema está resolvido.",
             "nginx": "<h3>Erro API: EspoCRM API está indisponível.</h3>",
@@ -132,6 +148,7 @@
         "host": "Nome do Host",
         "dbname": "Nome da Base de Dados",
         "user": "Utilizador",
+        "writable": "Com permissão de escrita",
         "readable": "Legível"
     }
 }

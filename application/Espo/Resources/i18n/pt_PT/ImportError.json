@@ -7,7 +7,8 @@
         "exportRowIndex": "Exportar índice de linha",
         "lineNumber": "Número de linha",
         "exportLineNumber": "Exportar número de linha",
-        "row": "Linha"
+        "row": "Linha",
+        "entityType": "Tipo de entidade"
     },
     "options": {
         "type": {

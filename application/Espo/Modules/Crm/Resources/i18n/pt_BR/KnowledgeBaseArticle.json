@@ -10,6 +10,7 @@
     },
     "fields": {
         "name": "Nome",
+        "status": "Status",
         "type": "Tipo",
         "attachments": "Anexos",
         "publishDate": "Data de publicação",
@@ -17,11 +18,13 @@
         "description": "Descrição",
         "body": "Corpo",
         "categories": "Categorias",
-        "language": "Linguagem",
-        "portals": "Portais"
+        "language": "Idioma",
+        "portals": "Portais",
+        "bodyPlain": "Corpo (Texto Simples)",
+        "isHtml": "HTML"
     },
     "links": {
-        "cases": "Casos",
+        "cases": "Atendimentos",
         "opportunities": "Oportunidades",
         "categories": "Categorias",
         "portals": "Portais"

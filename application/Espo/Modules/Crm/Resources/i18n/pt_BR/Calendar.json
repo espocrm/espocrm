@@ -14,8 +14,10 @@
         "Add User": "Adicionar Usuário",
         "current": "atual",
         "time": "tempo",
-        "User List": "Lista de Usuário",
+        "User List": "Lista de Usuários",
         "View Calendar": "Ver Calendário",
-        "Create Shared View": "Criar Visualização Compartilhada"
+        "Create Shared View": "Criar Visualização Compartilhada",
+        "Edit Shared View": "Editar visualização compartilhada",
+        "Shared Mode Options": "Opções do modo compartilhado"
     }
 }

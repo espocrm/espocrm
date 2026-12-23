@@ -18,6 +18,14 @@
         "weekday3TimeRanges": "Agenda Qua",
         "weekday4TimeRanges": "Agenda Qui",
         "weekday5TimeRanges": "Agenda Sex",
-        "weekday6TimeRanges": "Agenda Sab"
+        "weekday6TimeRanges": "Agenda Sab",
+        "isDefault": "É padrão"
+    },
+    "links": {
+        "users": "Utilizadores",
+        "ranges": "Exceções"
+    },
+    "tooltips": {
+        "isDefault": "Indica se este calendário é o padrão do sistema. O calendário de horário de trabalho padrão pode ser configurado em: Administração > Configurações > Calendário de horário de trabalho."
     }
 }

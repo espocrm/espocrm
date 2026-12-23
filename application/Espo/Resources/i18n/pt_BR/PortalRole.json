@@ -1,15 +1,20 @@
 {
     "fields": {
-        "exportPermission": "Exportar Permissão",
-        "massUpdatePermission": "Permissão de Atualização em Massa"
+        "exportPermission": "Permissão de Exportação",
+        "massUpdatePermission": "Permissão de Atualização em Massa",
+        "data": "Dados",
+        "fieldData": "Dados dos campos"
     },
     "links": {
         "users": "Usuários"
     },
     "labels": {
         "Access": "Acesso",
-        "Create PortalRole": "Criar Regra de Portal",
+        "Create PortalRole": "Criar Função de Portal",
         "Scope Level": "Nível do Escopo",
         "Field Level": "Nível do Campo"
+    },
+    "messages": {
+        "cannotRemoveWithUsers": "Não é possível remover a função, pois ela tem usuários."
     }
 }

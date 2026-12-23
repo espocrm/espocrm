@@ -1,1 +1,20 @@
-{}
+{
+    "labels": {
+        "Create AddressCountry": "Criar país de endereço",
+        "Populate": "Preencher"
+    },
+    "fields": {
+        "code": "Código",
+        "isPreferred": "É preferencial"
+    },
+    "tooltips": {
+        "code": "Código ISO 3166-1 alfa-2.",
+        "isPreferred": "Os países preferenciais aparecem em primeiro lugar na lista de seleção."
+    },
+    "messages": {
+        "confirmPopulateDefaults": "Todos os países existentes serão excluídos e será criada a lista de países padrão. Não será possível reverter a operação.\n\nTem certeza?"
+    },
+    "strings": {
+        "populateDefaults": "Preencher com a lista de países padrão"
+    }
+}

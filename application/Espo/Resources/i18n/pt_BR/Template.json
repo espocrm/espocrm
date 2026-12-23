@@ -10,23 +10,28 @@
         "rightMargin": "Margem Direita",
         "bottomMargin": "Margem Inferior",
         "printFooter": "Imprimir Rodapé",
-        "printHeader": "Cabeçalho de Impressão",
+        "printHeader": "Imprimir Cabeçalho",
         "footerPosition": "Posição do Rodapé",
         "headerPosition": "Posição do Cabeçalho",
         "variables": "Espaços Reservados Disponíveis",
         "pageOrientation": "Orientação de Página",
-        "pageFormat": "Formato do Papél",
+        "pageFormat": "Formato do Papel",
         "pageWidth": "Larg. da página (mm)",
         "pageHeight": "Altura da Página (mm)",
         "fontFace": "Fonte",
         "title": "Título",
         "style": "Estilo",
+        "status": "Status",
         "filename": "Nome do arquivo"
     },
     "labels": {
         "Create Template": "Criar template"
     },
     "options": {
+        "status": {
+            "Active": "Ativo",
+            "Inactive": "Inativo"
+        },
         "pageOrientation": {
             "Portrait": "Retrato",
             "Landscape": "Paisagem"
@@ -41,7 +46,9 @@
         }
     },
     "tooltips": {
+        "body": "Consulte a [documentação](https://docs.espocrm.com/user-guide/printing-to-pdf/#templates).\n\nUse a visualização de código para uma edição precisa da marcação.\n\nAtributos de tag adicionais:\n- `x-if`\n- `iterate`",
+        "filename": "Um nome de arquivo opcional. Os atributos da entidade podem ser usados como placeholders.\n\nPlaceholder adicional:\n- `{{today}}`\n\nExemplo:\n`Document_{{today}}_{{name}}`",
         "footer": "Use {pageNumber} para imprimir o número da página.",
-        "variables": "Necessário espaço reservado no Cabeçalho, Corpo ou Rodapé para copiar e colar."
+        "variables": "Copie e cole o espaço reservado necessário no Cabeçalho, Corpo ou Rodapé."
     }
 }

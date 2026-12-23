@@ -9,13 +9,17 @@
         "description": "Descrição",
         "users": "Utilizadores",
         "contacts": "Contactos",
+        "leads": "Leads",
         "reminders": "Lembretes",
         "account": "Conta",
         "acceptanceStatus": "Estado de aceitação",
         "dateStartDate": "Data de início (todo o dia)",
         "dateEndDate": "Data de fim (todo o dia)",
         "isAllDay": "Todo o dia",
-        "sourceEmail": "Email de origem"
+        "sourceEmail": "Email de origem",
+        "uid": "UID",
+        "joinUrl": "URL para participar",
+        "externalService": "Localização online"
     },
     "options": {
         "status": {
@@ -39,9 +43,11 @@
         "Set Held": "Configurar como Realizada",
         "Set Not Held": "Configurar como Não Realizada",
         "Send Invitations": "Enviar convites",
+        "Send Cancellation": "Enviar cancelamento",
         "on time": "na hora",
         "before": "antes",
-        "All-Day": "Todo o dia"
+        "All-Day": "Todo o dia",
+        "Acceptance": "Aceitação"
     },
     "presetFilters": {
         "planned": "Planeado",
@@ -49,7 +55,10 @@
         "todays": "Hoje"
     },
     "messages": {
+        "sendInvitationsToSelectedAttendees": "Serão enviados emails de convite aos participantes selecionados.",
+        "sendCancellationsToSelectedAttendees": "Serão enviados emails de cancelamento aos participantes selecionados.",
         "selectAcceptanceStatus": "Defina seu status de aceitação.",
-        "nothingHasBeenSent": "Nada foi enviado"
+        "nothingHasBeenSent": "Nada foi enviado",
+        "invitationsSentTo": "Os emails de convite foram enviados para: {recipients}.\n\nNão foi possível enviar para: {failedRecipients}."
     }
 }

@@ -4,7 +4,8 @@
         "ipAddress": "Endereço de IP",
         "lastAccess": "Último acesso",
         "createdAt": "Data do login",
-        "isActive": "Está Ativo"
+        "isActive": "Está Ativo",
+        "portal": "Portal"
     },
     "links": {
         "actionHistoryRecords": "Histórico de Ações"

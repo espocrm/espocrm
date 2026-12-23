@@ -6,6 +6,7 @@
         "createdAt": "Pedido a",
         "isDenied": "Negado",
         "denialReason": "Razão da Negação",
+        "portal": "Portal",
         "user": "Utilizador",
         "authToken": "Token de autenticação criado",
         "requestUrl": "Solicitar URL",
@@ -16,6 +17,7 @@
     "links": {
         "authToken": "Token de autenticação criado",
         "user": "Utilizador",
+        "portal": "Portal",
         "actionHistoryRecords": "Histórico de ações"
     },
     "presetFilters": {
@@ -25,10 +27,13 @@
     "options": {
         "denialReason": {
             "CREDENTIALS": "Credenciais inválidas",
+            "WRONG_CODE": "Código errado",
             "INACTIVE_USER": "Utilizador inativo",
             "IS_PORTAL_USER": "Utilizador do portal",
             "IS_NOT_PORTAL_USER": "Não é utilizador do portal",
-            "USER_IS_NOT_IN_PORTAL": "Utilizador não está relacionado com o portal"
+            "USER_IS_NOT_IN_PORTAL": "Utilizador não está relacionado com o portal",
+            "IS_SYSTEM_USER": "É utilizador do sistema",
+            "FORBIDDEN": "Proibido"
         }
     }
 }

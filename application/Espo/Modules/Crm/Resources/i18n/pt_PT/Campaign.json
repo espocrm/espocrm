@@ -33,6 +33,7 @@
         "excludingTargetLists": "Excluir dos Públicos Alvo",
         "accounts": "Contas",
         "contacts": "Contactos",
+        "leads": "Leads",
         "opportunities": "Oportunidades",
         "campaignLogRecords": "Registo",
         "massEmails": "Emails em massa",
@@ -44,8 +45,13 @@
     },
     "options": {
         "type": {
+            "Email": "Email",
+            "Informational Email": "Email informativo",
+            "Web": "Web",
             "Television": "Televisão",
-            "Radio": "Rádio"
+            "Radio": "Rádio",
+            "Newsletter": "Newsletter",
+            "Mail": "Correio"
         },
         "status": {
             "Planning": "Plano",
@@ -66,12 +72,14 @@
         "Unsubscribe again": "Cancelar subscrição outra vez",
         "Subscribe again": "Subscrever outra vez",
         "Create Target List": "Criar Público Alvo",
+        "Mail Merge": "Mail Merge",
         "Generate Mail Merge PDF": "Gerar Mail Merge PDF"
     },
     "presetFilters": {
         "active": "Ativo"
     },
     "messages": {
+        "cannotChangeType": "Não é possível alterar o tipo.",
         "unsubscribed": "Foi eliminado da nossa lista de distribuição.",
         "subscribedAgain": "Está subscrito novamente"
     },

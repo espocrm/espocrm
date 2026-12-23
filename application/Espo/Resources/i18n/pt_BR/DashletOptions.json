@@ -12,10 +12,15 @@
         "entityType": "Tipo da Entidade",
         "primaryFilter": "Filtro Primário",
         "boolFilterList": "Filtros Adicionais",
+        "sortBy": "Ordenar por",
+        "sortDirection": "Direção da ordenação",
+        "expandedLayout": "Layout",
         "skipOwn": "Não mostrar os próprios registros",
+        "url": "URL",
         "dateFilter": "Filtro por Data",
         "text": "Texto",
-        "folder": "Pasta"
+        "folder": "Pasta",
+        "includeShared": "Incluir compartilhados"
     },
     "options": {
         "mode": {
@@ -25,6 +30,10 @@
             "basicDay": "Dia",
             "agendaDay": "Dia (agenda)",
             "timeline": "Linha do Tempo"
+        },
+        "sortDirection": {
+            "asc": "Ascendente",
+            "desc": "Descendente"
         }
     },
     "messages": {
@@ -32,5 +41,9 @@
     },
     "tooltips": {
         "skipOwn": "As ações feitas pela sua conta de usuário não serão exibidas."
+    },
+    "otherFields": {
+        "soft": "Cor suave",
+        "small": "Fonte pequena"
     }
 }

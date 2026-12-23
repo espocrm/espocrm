@@ -1,9 +1,11 @@
 {
     "fields": {
-        "role": "Regra",
+        "role": "Função",
+        "related": "Relacionado",
         "file": "Arquivo",
         "type": "Tipo",
         "field": "Campo",
+        "sourceId": "ID de Origem",
         "storage": "Armazenamento",
         "size": "Tam. (bytes)",
         "isBeingUploaded": "Está sendo carregado"

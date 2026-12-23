@@ -1,0 +1,20 @@
+{
+    "fields": {
+        "code": "Código",
+        "status": "Estado",
+        "label": "Etiqueta",
+        "symbol": "Símbolo",
+        "isBase": "É base",
+        "rate": "Taxa",
+        "rateDate": "Data da taxa"
+    },
+    "links": {
+        "rates": "Taxas"
+    },
+    "options": {
+        "status": {
+            "Active": "Ativa",
+            "Inactive": "Inativa"
+        }
+    }
+}
