@@ -48,6 +48,20 @@ use stdClass;
  */
 class Service
 {
+    /**
+     * Attributes managed by the system, not settable via update.
+     */
+    private const array PROTECTED_ATTRIBUTE_LIST = [
+        Attribute::ID,
+        'data',
+        'isLocked',
+        'accessToken',
+        'refreshToken',
+        'tokenType',
+        'expiresAt',
+        'refreshTokenAttempts',
+    ];
+
     public function __construct(
         private Metadata $metadata,
         private EntityManager $entityManager,
@@ -126,13 +140,13 @@ class Service
      */
     public function update(string $id, stdClass $data): stdClass
     {
-        [, $userId] = explode('__', $id);
+        [$integration, $userId] = explode('__', $id);
 
         if ($this->user->getId() !== $userId && !$this->user->isEffectiveAdmin()) {
             throw new Forbidden();
         }
 
-        unset($data->{Attribute::ID});
+        $this->filterInput($integration, $data);
 
         if (isset($data->enabled) && !$data->enabled) {
             $data->data = null;
@@ -153,6 +167,17 @@ class Service
             ->prepareEntityForOutput($entity);
 
         return $entity->getValueMap();
+    }
+
+    private function filterInput(string $integration, stdClass $data): void
+    {
+        /** @var string[] $secretAttributeList */
+        $secretAttributeList =
+            $this->metadata->get("integrations.$integration.externalAccountSecretAttributeList") ?? [];
+
+        foreach ([...self::PROTECTED_ATTRIBUTE_LIST, ...$secretAttributeList] as $attribute) {
+            unset($data->$attribute);
+        }
     }
 
     /**

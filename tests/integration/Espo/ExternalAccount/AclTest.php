@@ -198,6 +198,28 @@ class AclTest extends BaseTestCase
         $this->assertSame('access-token', $foreign?->getAccessToken());
     }
 
+    public function testUpdateIgnoresProtectedAttributes(): void
+    {
+        $this->prepare();
+
+        $service = $this->getInjectableFactory()->create(ExternalAccountService::class);
+
+        $service->update($this->ownId, (object) [
+            'accessToken' => 'changed',
+            'isLocked' => true,
+            'data' => (object) ['refreshToken' => 'changed'],
+        ]);
+
+        $account = $this->getContainer()
+            ->getByClass(EntityManager::class)
+            ->getRDBRepositoryByClass(ExternalAccount::class)
+            ->getById($this->ownId);
+
+        $this->assertSame('access-token', $account?->getAccessToken());
+        $this->assertSame('refresh-token', $account?->getRefreshToken());
+        $this->assertFalse($account?->isLocked());
+    }
+
     public function testExportDisabledForAdmin(): void
     {
         $this->prepare();
