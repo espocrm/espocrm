@@ -24,8 +24,8 @@
     },
     "options": {
         "status": {
-            "Not Started": "Не почалося",
-            "Started": "Почалося",
+            "Not Started": "Не розпочато",
+            "Started": "Розпочато",
             "Completed": "Завершено",
             "Canceled": "Скасовано",
             "Deferred": "Відкладено"

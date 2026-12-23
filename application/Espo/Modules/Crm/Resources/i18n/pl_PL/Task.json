@@ -29,7 +29,7 @@
             "Started": "Rozpoczęte",
             "Completed": "Ukończone",
             "Canceled": "Anulowane",
-            "Deferred": "Opóźniony"
+            "Deferred": "Odroczone"
         },
         "priority": {
             "Low": "Niski",
@@ -46,7 +46,7 @@
     "presetFilters": {
         "actual": "Otwarte",
         "completed": "Ukończone",
-        "deferred": "Opóźniony",
+        "deferred": "Odroczone",
         "todays": "Dzisiaj",
         "overdue": "Przegrzane"
     },
