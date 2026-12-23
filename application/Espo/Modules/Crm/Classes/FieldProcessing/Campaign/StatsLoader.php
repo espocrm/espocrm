@@ -29,6 +29,7 @@
 
 namespace Espo\Modules\Crm\Classes\FieldProcessing\Campaign;
 
+use Espo\Modules\Crm\Classes\Select\Opportunity\Utils\StageListProvider;
 use Espo\Modules\Crm\Entities\Campaign;
 use Espo\Modules\Crm\Entities\CampaignLogRecord;
 use Espo\Modules\Crm\Entities\Lead;
@@ -61,7 +62,8 @@ class StatsLoader implements Loader
     public function __construct(
         EntityManager $entityManager,
         Acl $acl,
-        CurrencyConfigDataProvider $currencyDataProvider
+        CurrencyConfigDataProvider $currencyDataProvider,
+        private StageListProvider $stageListProvider,
     ) {
         $this->entityManager = $entityManager;
         $this->acl = $acl;
@@ -238,7 +240,7 @@ class StatsLoader implements Loader
                 ->from(Opportunity::ENTITY_TYPE)
                 ->select(['SUM:amountConverted'])
                 ->where([
-                    'stage' => Opportunity::STAGE_CLOSED_WON,
+                    'stage' => $this->stageListProvider->getWon(),
                     'campaignId' => $entity->getId(),
                 ])
                 ->group('opportunity.campaignId')
