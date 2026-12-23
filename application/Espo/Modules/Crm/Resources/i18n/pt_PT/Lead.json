@@ -18,7 +18,7 @@
         "opportunityAmountConverted": "Montante da oportunidade (convertido)",
         "description": "Descrição",
         "createdAccount": "Conta",
-        "createdContact": "Contato",
+        "createdContact": "Contacto",
         "createdOpportunity": "Oportunidade",
         "convertedAt": "Convertido em",
         "campaign": "Campanha",
@@ -35,7 +35,7 @@
         "campaignLogRecords": "Registo de campanha",
         "campaign": "Campanha",
         "createdAccount": "Conta",
-        "createdContact": "Contato",
+        "createdContact": "Contacto",
         "createdOpportunity": "Oportunidade",
         "cases": "Casos",
         "documents": "Documentos"
