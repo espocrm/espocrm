@@ -3,26 +3,38 @@
         "from": "De la",
         "to": "Către",
         "subject": "Subiect",
-        "bodyContains": "Conținutul Conține",
+        "bodyContains": "Conținutul include",
+        "bodyContainsAll": "Conținutul include toate",
         "action": "Acțiune",
-        "isGlobal": "Este Global",
-        "emailFolder": "Dosar"
+        "isGlobal": "Global",
+        "emailFolder": "Dosar",
+        "groupEmailFolder": "Dosar de email de grup",
+        "markAsRead": "Marchează ca citit",
+        "skipNotification": "Omite notificarea"
+    },
+    "links": {
+        "emailFolder": "Dosar",
+        "groupEmailFolder": "Dosar de email de grup"
     },
     "labels": {
-        "Create EmailFilter": "Creează Filtru Email",
-        "Emails": "Email-uri"
+        "Create EmailFilter": "Creează filtru de email",
+        "Emails": "Emailuri"
     },
     "options": {
         "action": {
+            "None": "Niciunul",
             "Skip": "Ignoră",
-            "Move to Folder": "Pune în Dosar"
+            "Move to Folder": "Pune în dosar",
+            "Move to Group Folder": "Pune în dosarul de grup"
         }
     },
     "tooltips": {
-        "name": "Dă-i filtrului un nume descriptiv.",
-        "bodyContains": "Conținutul email-ului conține unul dintre cuvintele sau frazele specificate.",
-        "from": "Email-urile trimise de la adresa specificată. Dacă nu este necesar, lasă gol. Poți folosi un wildcard *.",
-        "to": "Email-urile trimise de la adresa specificată. Dacă nu este necesar, lasă gol. Poți folosi un wildcard *.",
-        "isGlobal": "Aplică acest filtru la toate email-urile primite în sistem."
+        "name": "Dați filtrului un nume descriptiv.",
+        "subject": "Folosiți un metacaracter (`*`): \n\n * `text*` – începe cu text\n * `*text*` – conține text\n * `*text` – se termină cu text",
+        "bodyContains": "Conținutul emailului include oricare dintre cuvintele sau expresiile specificate.",
+        "bodyContainsAll": "Conținutul emailului include toate cuvintele sau expresiile specificate.",
+        "from": "Emailurile trimise de la adresa specificată vor fi filtrate. Lăsați gol dacă nu este necesar. Puteți folosi un metacaracter (`*`).",
+        "to": "Emailurile trimise la adresa specificată vor fi filtrate. Lăsați gol dacă nu este necesar. Puteți folosi un metacaracter (`*`).",
+        "isGlobal": "Aplică acest filtru tuturor emailurilor primite în sistem."
     }
 }

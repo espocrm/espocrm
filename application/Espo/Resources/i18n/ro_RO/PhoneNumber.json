@@ -1,1 +1,11 @@
-{}
+{
+    "fields": {
+        "type": "Tip",
+        "optOut": "Dezabonat",
+        "invalid": "Nevalid",
+        "numeric": "Valoare numerică"
+    },
+    "presetFilters": {
+        "orphan": "Orfane"
+    }
+}

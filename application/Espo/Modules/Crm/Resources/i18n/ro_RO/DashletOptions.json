@@ -1,5 +1,7 @@
 {
     "fields": {
-        "team": "Echipă"
+        "team": "Echipă",
+        "futureDays": "Următoarele X zile",
+        "useLastStage": "Grupează după ultima etapă atinsă"
     }
 }

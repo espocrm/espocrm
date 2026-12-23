@@ -4,63 +4,87 @@
         "description": "Descriere",
         "status": "Stare",
         "type": "Tip",
-        "startDate": "Dată începere",
-        "endDate": "Dată terminare",
-        "targetLists": "Liste țintă",
-        "excludingTargetLists": "Excluderea listelor țintă",
+        "startDate": "Data de început",
+        "endDate": "Data de încheiere",
+        "targetLists": "Liste de ținte",
+        "excludingTargetLists": "Liste de ținte excluse",
         "sentCount": "Trimis",
         "openedCount": "Deschis",
-        "clickedCount": "Apăsat",
-        "optedOutCount": "Ales să nu",
+        "clickedCount": "Accesat",
+        "optedOutCount": "Dezabonat",
+        "bouncedCount": "Nelivrat",
+        "optedInCount": "Abonat",
+        "hardBouncedCount": "Nelivrat (permanent)",
+        "softBouncedCount": "Nelivrat (temporar)",
+        "leadCreatedCount": "Leaduri create",
         "revenue": "Venituri",
-        "revenueConverted": "Venituri (convertit)",
+        "revenueConverted": "Venituri (convertite)",
         "budget": "Buget",
-        "budgetConverted": "Buget (convertit)"
+        "budgetConverted": "Buget (convertit)",
+        "budgetCurrency": "Moneda bugetului",
+        "contactsTemplate": "Șablon pentru contacte",
+        "leadsTemplate": "Șablon pentru leaduri",
+        "accountsTemplate": "Șablon pentru conturi",
+        "usersTemplate": "Șablon pentru utilizatori",
+        "mailMergeOnlyWithAddress": "Omite înregistrările fără adresă completată"
     },
     "links": {
-        "targetLists": "Liste Țintă",
-        "excludingTargetLists": "Excluderea listelor țintă",
+        "targetLists": "Liste de ținte",
+        "excludingTargetLists": "Liste de ținte excluse",
         "accounts": "Conturi",
         "contacts": "Contacte",
-        "leads": "Lead-uri",
+        "leads": "Leaduri",
         "opportunities": "Oportunități",
         "campaignLogRecords": "Jurnal",
-        "massEmails": "Email-uri în Masă",
-        "trackingUrls": "Urmărire URL-uri"
+        "massEmails": "Emailuri în masă",
+        "trackingUrls": "URL-uri de urmărire",
+        "contactsTemplate": "Șablon pentru contacte",
+        "leadsTemplate": "Șablon pentru leaduri",
+        "accountsTemplate": "Șablon pentru conturi",
+        "usersTemplate": "Șablon pentru utilizatori"
     },
     "options": {
         "type": {
-            "Television": "Televiziune"
+            "Email": "Email",
+            "Informational Email": "Email informativ",
+            "Web": "Web",
+            "Television": "Televiziune",
+            "Radio": "Radio",
+            "Newsletter": "Buletin informativ",
+            "Mail": "Poștă"
         },
         "status": {
             "Planning": "Planificare",
             "Active": "Activ",
             "Inactive": "Inactiv",
-            "Complete": "Complet"
+            "Complete": "Finalizat"
         }
     },
     "labels": {
-        "Create Campaign": "Crează Campanie",
-        "Target Lists": "Liste Țintă",
+        "Create Campaign": "Creează campanie",
+        "Target Lists": "Liste de ținte",
         "Statistics": "Statistici",
-        "hard": "tare",
-        "soft": "ușor",
+        "hard": "permanent",
+        "soft": "temporar",
         "Unsubscribe": "Dezabonare",
-        "Mass Emails": "Email-uri în Masă",
-        "Email Templates": "Șabloane Email",
-        "Unsubscribe again": "Dezabonare încă o dată",
-        "Subscribe again": "Abonare încă o dată",
-        "Create Target List": "Creați Listă Țintă"
+        "Mass Emails": "Emailuri în masă",
+        "Email Templates": "Șabloane de email",
+        "Unsubscribe again": "Dezabonare din nou",
+        "Subscribe again": "Abonare din nou",
+        "Create Target List": "Creează listă de ținte",
+        "Mail Merge": "Îmbinare corespondență",
+        "Generate Mail Merge PDF": "Generează PDF pentru îmbinarea corespondenței"
     },
     "presetFilters": {
-        "active": "Activ"
+        "active": "Active"
     },
     "messages": {
-        "unsubscribed": "V-ați dezabonat din lista noastră de mail-uri",
-        "subscribedAgain": "V-ați abonat încă o dată."
+        "cannotChangeType": "Tipul nu poate fi schimbat.",
+        "unsubscribed": "V-ați dezabonat de la lista noastră de corespondență.",
+        "subscribedAgain": "Sunteți din nou abonat."
     },
     "tooltips": {
-        "targetLists": "Țintele care ar trebui să primească mesaje.",
-        "excludingTargetLists": "Țintele care nu ar trebui să primească mesaje."
+        "targetLists": "Țintele care trebuie să primească mesaje.",
+        "excludingTargetLists": "Țintele care nu trebuie să primească mesaje."
     }
 }

@@ -3,43 +3,54 @@
         "name": "Nume",
         "parent": "Părinte",
         "status": "Stare",
-        "dateStart": "Dată Începere",
-        "dateEnd": "Dată Scadență",
-        "dateStartDate": "Dată Începere (toată ziua)",
-        "dateEndDate": "Dată Terminare (toată ziua)",
+        "dateStart": "Data de început",
+        "dateEnd": "Data scadentă",
+        "dateStartDate": "Data de început (toată ziua)",
+        "dateEndDate": "Data de încheiere (toată ziua)",
         "priority": "Prioritate",
         "description": "Descriere",
-        "isOverdue": "Este Restant",
+        "isOverdue": "Restant",
         "account": "Cont",
-        "dateCompleted": "Dată Terminare",
+        "dateCompleted": "Data finalizării",
         "attachments": "Atașamente",
-        "reminders": "Mementouri"
+        "reminders": "Mementouri",
+        "contact": "Contact",
+        "originalEmail": "Email original"
     },
     "links": {
         "attachments": "Atașamente",
-        "account": "Cont"
+        "account": "Cont",
+        "contact": "Contact",
+        "email": "Email"
     },
     "options": {
         "status": {
-            "Not Started": "Nu a început",
-            "Started": "Început",
-            "Completed": "Terminat",
-            "Canceled": "Anulat",
-            "Deferred": "Amânat"
+            "Not Started": "Neîncepută",
+            "Started": "Începută",
+            "Completed": "Finalizată",
+            "Canceled": "Anulată",
+            "Deferred": "Amânată"
         },
         "priority": {
-            "Low": "Scăzut",
-            "High": "Înalt"
+            "Low": "Scăzută",
+            "Normal": "Normală",
+            "High": "Ridicată",
+            "Urgent": "Urgentă"
         }
     },
     "labels": {
-        "Create Task": "Crează Sarcine",
-        "Complete": "Terminat"
+        "Create Task": "Creează sarcină",
+        "Complete": "Finalizează",
+        "overdue": "restant"
     },
     "presetFilters": {
-        "completed": "Terminat",
-        "deferred": "Amânat",
-        "todays": "Astăzi",
-        "overdue": "Restant"
+        "actual": "Deschise",
+        "completed": "Finalizate",
+        "deferred": "Amânate",
+        "todays": "De astăzi",
+        "overdue": "Restante"
+    },
+    "nameOptions": {
+        "replyToEmail": "Răspuns la email"
     }
 }

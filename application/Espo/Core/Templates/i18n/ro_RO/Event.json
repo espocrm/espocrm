@@ -1,5 +1,39 @@
 {
+    "fields": {
+        "parent": "Părinte",
+        "dateStart": "Data de început",
+        "dateEnd": "Data de încheiere",
+        "duration": "Durată",
+        "status": "Stare",
+        "reminders": "Mementouri",
+        "dateStartDate": "Data de început (toată ziua)",
+        "dateEndDate": "Data de încheiere (toată ziua)",
+        "isAllDay": "Toată ziua"
+    },
+    "links": {
+        "parent": "Părinte"
+    },
+    "options": {
+        "status": {
+            "Planned": "Planificat",
+            "Held": "Desfășurat",
+            "Not Held": "Nedesfășurat"
+        }
+    },
     "labels": {
-        "Create {entityType}": "Creare {entityTypeTranslated}"
+        "Create {entityType}": "Creează {entityTypeTranslated}",
+        "Schedule {entityType}": "Planifică {entityTypeTranslated}",
+        "Log {entityType}": "Înregistrează {entityTypeTranslated}",
+        "Set Held": "Marchează ca desfășurat",
+        "Set Not Held": "Marchează ca nedesfășurat"
+    },
+    "massActions": {
+        "setHeld": "Marchează ca desfășurat",
+        "setNotHeld": "Marchează ca nedesfășurat"
+    },
+    "presetFilters": {
+        "planned": "Planificate",
+        "held": "Desfășurate",
+        "todays": "De astăzi"
     }
 }

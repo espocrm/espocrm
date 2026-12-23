@@ -1,58 +1,72 @@
 {
     "fields": {
         "name": "Nume",
-        "emailAddress": "Adresă Email",
-        "team": "Echipa Țintă",
-        "assignToUser": "Atribuie utilizatorului",
+        "emailAddress": "Adresă de email",
+        "team": "Echipă țintă",
+        "status": "Stare",
+        "assignToUser": "Alocă utilizatorului",
         "host": "Gazdă",
-        "username": "Nume Utilizator",
+        "username": "Nume de utilizator",
         "password": "Parolă",
-        "monitoredFolders": "Directoare Monitorizate",
-        "trashFolder": "Coș de Gunoi",
-        "createCase": "Creare Caz",
-        "reply": "Răspunde",
-        "caseDistribution": "Distribuire Caz",
-        "replyEmailTemplate": "Șablon Răspuns Email ",
-        "replyFromAddress": "Răspunde din Adresa",
-        "replyToAddress": "Răspunde la Adresa",
-        "replyFromName": "Răspunde din Nume",
-        "targetUserPosition": "Poziția Țintă a Utiliztorului",
-        "fetchSince": "Fetch începând cu",
+        "port": "Port",
+        "monitoredFolders": "Dosare monitorizate",
+        "trashFolder": "Dosar Coș de gunoi",
+        "security": "Securitate",
+        "createCase": "Creează caz",
+        "reply": "Răspuns automat",
+        "caseDistribution": "Distribuirea cazurilor",
+        "replyEmailTemplate": "Șablon de email pentru răspuns",
+        "replyFromAddress": "Adresă expeditor pentru răspuns",
+        "replyToAddress": "Adresă de răspuns",
+        "replyFromName": "Nume expeditor pentru răspuns",
+        "targetUserPosition": "Poziția utilizatorului vizat",
+        "fetchSince": "Preia începând cu",
         "addAllTeamUsers": "Pentru toți utilizatorii echipei",
         "teams": "Echipe",
-        "sentFolder": "Trimite dosar",
-        "storeSentEmails": "Stochează Email-uri trimisw",
-        "useImap": "Fetch email-uri",
+        "sentFolder": "Dosar pentru emailuri trimise",
+        "storeSentEmails": "Stochează emailurile trimise",
+        "keepFetchedEmailsUnread": "Păstrează necitite emailurile preluate",
+        "connectedAt": "Conectat la",
+        "excludeFromReply": "Exclude din răspuns",
+        "useImap": "Preia emailuri",
         "useSmtp": "Folosește SMTP",
         "smtpHost": "Gazdă SMTP",
         "smtpPort": "Port SMTP",
         "smtpAuth": "Autentificare SMTP",
-        "smtpSecurity": "SEcuritate SMTP",
-        "smtpUsername": "Nume utilizator SMTP",
+        "smtpSecurity": "Securitate SMTP",
+        "smtpAuthMechanism": "Mecanism de autentificare SMTP",
+        "smtpUsername": "Nume de utilizator SMTP",
         "smtpPassword": "Parolă SMTP",
-        "fromName": "De la Nume",
-        "smtpIsShared": "SMTP este partajat",
-        "smtpIsForMassEmail": "SMTP este din Email-uri în Masă"
+        "fromName": "Nume expeditor",
+        "smtpIsShared": "SMTP partajat",
+        "smtpIsForMassEmail": "SMTP pentru emailuri în masă",
+        "groupEmailFolder": "Dosar de email de grup",
+        "isSystem": "De sistem"
     },
     "tooltips": {
-        "reply": "Notificați expeditorii că email-urile lor au fost primite.\n\n Doar un email va fi trimis unui anumit destinatar într-o anumită perioadă de timp pentru a preveni looping.",
-        "createCase": "Creați cazul automat din email-urile primite",
-        "replyToAddress": "Specificați adresa de email a acestei căsuțe poștale pentru a redirecționa răspunsurile aici.",
-        "caseDistribution": "Cum o să fie atribuite cazurile. Atribuite direct utilizatorului sau în rândul echipei.",
-        "assignToUser": "Cazurile utilizatorului o să fie atribuite.",
-        "team": "Cazurile echipei o să fie atribuite.",
-        "teams": "Email-urile echipei o să fie atribuite.",
-        "targetUserPosition": "Utilizatoriilor cu poziția specificată o să le fie distribuite cazurile.",
-        "addAllTeamUsers": "Email-urile o să apară în căsuța poștală a tuturor utilizatorilor din echipele specificate.",
-        "monitoredFolders": "Dosarele multiple ar trebui separate prin virgulă",
-        "smtpIsShared": "Dacă este bifat, utiliatorii o să poată trimite email-uri folosind SMTP. Disponibilitatea este controlată de Roluri prin intermediul permisiunilor din Grupul Contului Email.",
-        "smtpIsForMassEmail": "Dacă este bifat, SMTP o să fie disponibil pentru Email în Masă.",
-        "storeSentEmails": "Email-urile trimise o să fie stocate pe server-ul IMAP"
+        "isSystem": "Este contul de email al sistemului.",
+        "useSmtp": "Posibilitatea de a trimite emailuri.",
+        "reply": "Notifică expeditorii că emailurile lor au fost primite.\n\n Un anumit destinatar va primi un singur email într-un anumit interval de timp, pentru a preveni buclele.",
+        "createCase": "Creează automat cazuri din emailurile primite.",
+        "replyToAddress": "Pentru a direcționa răspunsurile către acest cont de email, specificați adresa de email a contului.",
+        "caseDistribution": "Modul în care vor fi alocate cazurile: direct utilizatorului sau în cadrul echipei.",
+        "assignToUser": "Utilizatorul căruia îi vor fi alocate cazurile.",
+        "team": "Echipa căreia îi vor fi alocate cazurile.",
+        "teams": "Echipele cărora le vor fi alocate emailurile.",
+        "targetUserPosition": "Cazurile vor fi distribuite utilizatorilor cu poziția specificată.",
+        "addAllTeamUsers": "Emailurile vor apărea în Mesaje primite pentru toți utilizatorii echipelor specificate.",
+        "monitoredFolders": "Dosarele multiple trebuie separate prin virgulă.",
+        "smtpIsShared": "Dacă este bifat, utilizatorii vor putea trimite emailuri folosind acest SMTP. Disponibilitatea este controlată prin roluri, cu permisiunea Cont de email de grup.",
+        "smtpIsForMassEmail": "Dacă este bifat, SMTP va fi disponibil pentru emailuri în masă.",
+        "storeSentEmails": "Emailurile trimise vor fi stocate pe serverul IMAP.",
+        "groupEmailFolder": "Pune emailurile primite într-un dosar de grup.",
+        "excludeFromReply": "Când se răspunde la emailuri trimise către adresa acestui cont, adresa de email a contului nu va fi adăugată în CC.\n\nRețineți că, prin activarea acestui parametru, adresa de email a contului va fi vizibilă utilizatorilor care au acces la trimiterea de emailuri."
     },
     "links": {
         "filters": "Filtre",
-        "emails": "Email-uri",
-        "assignToUser": "Atribuit Utilizatorului"
+        "emails": "Emailuri",
+        "assignToUser": "Alocă utilizatorului",
+        "groupEmailFolder": "Dosar de email de grup"
     },
     "options": {
         "status": {
@@ -60,17 +74,33 @@
             "Inactive": "Inactiv"
         },
         "caseDistribution": {
-            "": "Nici unul",
-            "Direct-Assignment": "Atribuire directă",
-            "Least-Busy": "Cel putin, Ocupat"
+            "": "Niciunul",
+            "Direct-Assignment": "Alocare directă",
+            "Round-Robin": "Round-robin",
+            "Least-Busy": "Cel mai puțin ocupat"
+        },
+        "smtpAuthMechanism": {
+            "plain": "PLAIN",
+            "login": "LOGIN",
+            "crammd5": "CRAM-MD5"
+        },
+        "smtpSecurity": {
+            "SSL": "SSL/TLS",
+            "TLS": "STARTTLS"
+        },
+        "security": {
+            "SSL": "SSL/TLS",
+            "TLS": "STARTTLS"
         }
     },
     "labels": {
-        "Create InboundEmail": "Creare Cont Email",
+        "Create InboundEmail": "Creează cont de email",
+        "IMAP": "IMAP",
         "Actions": "Acțiuni",
         "Main": "Principal"
     },
     "messages": {
-        "couldNotConnectToImap": "Nu s-a putut conecta la server-ul IMAP"
+        "couldNotConnectToImap": "Nu s-a putut stabili conexiunea la serverul IMAP",
+        "imapNotConnected": "Nu s-a putut stabili conexiunea la [contul IMAP](#InboundEmail/view/{id}) de grup."
     }
 }

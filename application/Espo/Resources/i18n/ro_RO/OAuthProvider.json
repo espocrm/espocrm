@@ -1,0 +1,25 @@
+{
+    "labels": {
+        "Create OAuthProvider": "Creează furnizor OAuth"
+    },
+    "fields": {
+        "isActive": "Activ",
+        "clientId": "ID client",
+        "clientSecret": "Secret client",
+        "authorizationEndpoint": "Endpoint de autorizare",
+        "tokenEndpoint": "Endpoint pentru tokenuri",
+        "authorizationRedirectUri": "URI de redirecționare la autorizare",
+        "scopes": "Domenii",
+        "scopeSeparator": "Separator de domenii",
+        "hasAccessToken": "Are token de acces",
+        "authorizationPrompt": "Solicitare de autorizare",
+        "authorizationParams": "Parametri de autorizare",
+        "authorizationPkce": "Folosește PKCE"
+    },
+    "links": {
+        "accounts": "Conturi"
+    },
+    "tooltips": {
+        "authorizationParams": "Parametri de interogare suplimentari trimiși către endpointul de autorizare. Specificați în format JSON."
+    }
+}

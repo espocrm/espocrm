@@ -1,13 +1,14 @@
 {
     "labels": {
-        "Dynamic Logic": "Logică Dinamică",
+        "Dynamic Logic": "Logică dinamică",
         "Name": "Nume",
         "Label": "Etichetă",
-        "Type": "Tip"
+        "Type": "Tip",
+        "View Details": "Vezi detaliile"
     },
     "options": {
         "dateTimeDefault": {
-            "": "Nici unul",
+            "": "Niciunul",
             "javascript: return this.dateTime.getNow(1);": "Acum",
             "javascript: return this.dateTime.getNow(5);": "Acum (5m)",
             "javascript: return this.dateTime.getNow(15);": "Acum (15m)",
@@ -21,7 +22,7 @@
             "javascript: return this.dateTime.getDateTimeShiftedFromNow(7, 'hours', 15);": "+7 ore",
             "javascript: return this.dateTime.getDateTimeShiftedFromNow(8, 'hours', 15);": "+8 ore",
             "javascript: return this.dateTime.getDateTimeShiftedFromNow(9, 'hours', 15);": "+9 ore",
-            "javascript: return this.dateTime.getDateTimeShiftedFromNow(10, 'hours', 15);": "+0 ore",
+            "javascript: return this.dateTime.getDateTimeShiftedFromNow(10, 'hours', 15);": "+10 ore",
             "javascript: return this.dateTime.getDateTimeShiftedFromNow(11, 'hours', 15);": "+11 ore",
             "javascript: return this.dateTime.getDateTimeShiftedFromNow(12, 'hours', 15);": "+12 ore",
             "javascript: return this.dateTime.getDateTimeShiftedFromNow(1, 'days', 15);": "+1 zi",
@@ -33,7 +34,7 @@
             "javascript: return this.dateTime.getDateTimeShiftedFromNow(1, 'week', 15);": "+1 săptămână"
         },
         "dateDefault": {
-            "": "Nici unul",
+            "": "Niciunul",
             "javascript: return this.dateTime.getToday();": "Astăzi",
             "javascript: return this.dateTime.getDateShiftedFromToday(1, 'days');": "+1 zi",
             "javascript: return this.dateTime.getDateShiftedFromToday(2, 'days');": "+2 zile",
@@ -45,7 +46,8 @@
             "javascript: return this.dateTime.getDateShiftedFromToday(8, 'days');": "+8 zile",
             "javascript: return this.dateTime.getDateShiftedFromToday(9, 'days');": "+9 zile",
             "javascript: return this.dateTime.getDateShiftedFromToday(10, 'days');": "+10 zile",
-            "javascript: return this.dateTime.getDateShiftedFromToday(1, 'weeks');": "+1 săptâmână",
+            "javascript: return this.dateTime.getDateShiftedFromToday(30, 'days');": "+30 de zile",
+            "javascript: return this.dateTime.getDateShiftedFromToday(1, 'weeks');": "+1 săptămână",
             "javascript: return this.dateTime.getDateShiftedFromToday(2, 'weeks');": "+2 săptămâni",
             "javascript: return this.dateTime.getDateShiftedFromToday(3, 'weeks');": "+3 săptămâni",
             "javascript: return this.dateTime.getDateShiftedFromToday(1, 'months');": "+1 lună",
@@ -60,46 +62,122 @@
             "javascript: return this.dateTime.getDateShiftedFromToday(10, 'months');": "+10 luni",
             "javascript: return this.dateTime.getDateShiftedFromToday(11, 'months');": "+11 luni",
             "javascript: return this.dateTime.getDateShiftedFromToday(1, 'year');": "+1 an"
+        },
+        "barcodeType": {
+            "EAN13": "EAN-13",
+            "EAN8": "EAN-8",
+            "EAN5": "EAN-5",
+            "EAN2": "EAN-2",
+            "UPC": "UPC (A)",
+            "UPCE": "UPC (E)",
+            "pharmacode": "Pharmacode",
+            "QRcode": "Cod QR"
+        },
+        "globalRestrictions": {
+            "forbidden": "Interzis",
+            "internal": "Intern",
+            "onlyAdmin": "Doar administrator",
+            "readOnly": "Doar citire",
+            "nonAdminReadOnly": "Doar citire pentru neadministratori"
         }
     },
     "tooltips": {
-        "audited": "Actualizătile o să fie autentificate în stream",
-        "required": "Câmpul o să fie obligatoriu. Nu poate fi lăsat necompletat.",
-        "default": "La creeare, valoarea o să fie setată la valoarea implicită.",
-        "min": "Valoarea min acceptată.",
-        "max": "Valoarea max acceptată",
-        "seeMoreDisabled": "Dacă nu este bifat, textele lungi o să fie scurtate.",
-        "lengthOfCut": "Cum o să fie textele înainte să fie tăiate",
-        "maxLength": "Lungimea max acceptată a textului.",
-        "before": "Valoarea datei ar trebui să fie înaintea valorii datei câmpului specificat.",
-        "after": "Valoarea datei ar trebui să fie după valorea datei câmpului specificat.",
-        "readOnly": "Valoare câmpului nu poate fi specificată de utilizator. Dar poate fi calculată cu ajutorul formulei.",
-        "maxFileSize": "Dacă este necompletat sau 0, atunci nici o limită."
+        "notLockable": "Dacă este activat, acest câmp rămâne editabil când înregistrarea este blocată.",
+        "imageCapture": "Specifică ce cameră se folosește pentru captarea imaginilor.",
+        "optionsReference": "Refolosește opțiunile dintr-un alt câmp.",
+        "currencyDecimal": "Folosește tipul Decimal din baza de date. În aplicație, valorile vor fi reprezentate ca șiruri. Bifați acest parametru dacă este necesară precizia.",
+        "cutHeight": "Un text mai înalt decât valoarea specificată va fi trunchiat și va fi afișat un buton „Afișează mai multe”.",
+        "urlStrip": "Elimină protocolul și bara oblică finală.",
+        "audited": "Actualizările vor fi înregistrate în flux.",
+        "required": "Câmpul va fi obligatoriu. Nu poate fi lăsat necompletat.",
+        "default": "Valoarea va fi setată implicit la creare.",
+        "min": "Valoarea minimă acceptată.",
+        "max": "Valoarea maximă acceptată.",
+        "seeMoreDisabled": "Dacă nu este bifat, textele lungi vor fi scurtate.",
+        "lengthOfCut": "Cât de lung poate fi textul înainte de a fi trunchiat.",
+        "maxLength": "Lungimea maximă acceptată a textului.",
+        "before": "Valoarea datei trebuie să fie anterioară valorii câmpului specificat.",
+        "after": "Valoarea datei trebuie să fie ulterioară valorii câmpului specificat.",
+        "readOnly": "Valoarea câmpului nu poate fi specificată de utilizator, dar poate fi calculată prin formulă.",
+        "readOnlyAfterCreate": "Valoarea câmpului poate fi specificată la crearea unei înregistrări noi. Ulterior, câmpul devine doar în citire. Poate fi calculat în continuare prin formulă.",
+        "preview": "Afișează butonul de previzualizare. Se aplică dacă Markdown este activat.",
+        "fileAccept": "Tipurile de fișiere acceptate. Se pot adăuga elemente personalizate.",
+        "barcodeLastChar": "Pentru tipul EAN-13.",
+        "maxFileSize": "Dacă este gol sau 0, nu există limită.",
+        "conversionDisabled": "Acțiunea de conversie a monedei nu va fi aplicată acestui câmp.",
+        "pattern": "O expresie regulată cu care se verifică valoarea câmpului. Definiți o expresie sau selectați una predefinită.",
+        "options": "O listă de valori posibile și etichetele lor.",
+        "itemsEditable": "Elementele pot fi editate. Se aplică doar dacă nu sunt specificate opțiuni.",
+        "optionsArray": "O listă de valori posibile și etichetele lor. Dacă este goală, câmpul va permite introducerea de valori personalizate.",
+        "maxCount": "Numărul maxim de elemente care pot fi selectate.",
+        "displayAsList": "Fiecare element pe un rând nou.",
+        "optionsVarchar": "O listă de valori pentru completarea automată.",
+        "linkReadOnly": "Valoarea câmpului nu poate fi specificată de utilizator, dar poate fi calculată prin formulă.\n\nDe asemenea, va dezactiva posibilitatea de a crea o înregistrare asociată din panourile de relații.",
+        "relateOnImport": "La importul cu acest câmp, înregistrarea va fi asociată automat cu o înregistrare externă corespunzătoare. Folosiți această funcționalitate doar dacă valoarea câmpului extern este considerată unică."
     },
     "fieldParts": {
         "address": {
             "street": "Stradă",
             "city": "Oraș",
-            "state": "Stat",
+            "state": "Județ",
             "country": "Țară",
-            "postalCode": "Cod Poștal",
+            "postalCode": "Cod poștal",
             "map": "Hartă"
         },
         "personName": {
-            "salutation": "Salutare"
+            "salutation": "Formulă de adresare",
+            "first": "Prenume",
+            "middle": "Al doilea prenume",
+            "last": "Nume de familie"
         },
         "currency": {
-            "converted": "(Convertit)"
+            "converted": "(convertită)",
+            "currency": "(Monedă)"
         },
         "datetimeOptional": {
             "date": "Dată"
         }
     },
     "fieldInfo": {
-        "datetime": "Data și ora",
+        "varchar": "Un text pe un singur rând.",
+        "decimal": "Un număr zecimal cu precizie fixă.",
+        "enum": "Casetă de selecție; poate fi selectată o singură valoare.",
+        "text": "Un text pe mai multe rânduri, cu suport pentru Markdown.",
+        "date": "Dată fără oră.",
+        "datetime": "Dată și oră",
+        "currency": "O valoare monetară. Un număr float cu un cod de monedă.",
         "int": "Un număr întreg.",
+        "float": "Un număr cu parte zecimală.",
+        "bool": "O casetă de bifat. Două valori posibile: adevărat și fals.",
+        "multiEnum": "O listă de valori; pot fi selectate mai multe valori. Lista este ordonată.",
+        "checklist": "O listă de casete de bifat.",
+        "array": "O listă de valori, similară cu câmpul Multi-enum.",
+        "address": "O adresă cu stradă, oraș, județ, cod poștal și țară.",
+        "url": "Pentru stocarea linkurilor.",
+        "urlMultiple": "Mai multe linkuri.",
+        "wysiwyg": "Un text cu suport HTML.",
         "file": "Pentru încărcarea fișierelor.",
-        "image": "Pentru încărarea imaginilor.",
-        "attachmentMultiple": "Permite încărcarea mai multor fișiere."
+        "image": "Pentru încărcarea imaginilor.",
+        "attachmentMultiple": "Permite încărcarea mai multor fișiere.",
+        "number": "Un număr de tip șir cu autoincrementare, cu un posibil prefix și o lungime specifică.",
+        "autoincrement": "Un număr întreg generat cu autoincrementare, doar în citire.",
+        "barcode": "Un cod de bare. Poate fi tipărit în PDF.",
+        "email": "Un set de adrese de email cu parametrii lor: Dezabonat, Nevalid, Principal.",
+        "phone": "Un set de numere de telefon cu parametrii lor: Tip, Dezabonat, Nevalid, Principal.",
+        "foreign": "Un câmp al unei înregistrări asociate. Doar citire.",
+        "link": "O înregistrare asociată printr-o relație Belongs-To (mulți-la-unu sau unu-la-unu).",
+        "linkParent": "O înregistrare asociată printr-o relație Belongs-To-Parent. Poate fi de diferite tipuri de entități.",
+        "linkMultiple": "Un set de înregistrări asociate printr-o relație Has-Many (mulți-la-mulți sau unu-la-mulți). Nu toate relațiile au câmpuri de legătură multiplă, ci doar cele la care este activat parametrul Legătură multiplă."
+    },
+    "messages": {
+        "fieldCreatedAddToLayouts": "Câmpul a fost creat. Acum îl puteți adăuga în [aspecte]({link})",
+        "confirmRemove": "Sigur doriți să eliminați câmpul *{field}*?\n\nEliminarea câmpului nu elimină datele din baza de date. Datele vor fi eliminate din baza de date dacă rulați o reconstruire completă (hard rebuild).",
+        "fieldNameIsNotAllowed": "Numele de câmp „{field}” nu este permis.",
+        "fieldAlreadyExists": "Câmpul „{field}” există deja în „{entityType}”.",
+        "linkWithSameNameAlreadyExists": "Legătura cu numele „{field}” există deja în „{entityType}”.",
+        "namingFieldLinkConflict": "Numele „{field}” intră în conflict cu o legătură."
+    },
+    "otherFields": {
+        "attributes": "Atribute"
     }
 }

@@ -1,10 +1,22 @@
 {
     "fields": {
-        "notSortable": "Nu se poate sorta",
+        "width": "Lățime",
+        "link": "Link",
+        "notSortable": "Nesortabil",
         "align": "Aliniere",
-        "panelName": "Nume Panou",
+        "panelName": "Nume panou",
         "style": "Stil",
-        "sticked": "Lipit"
+        "sticked": "Lipit de panoul de sus",
+        "isMuted": "Culoare estompată",
+        "isLarge": "Font mare",
+        "hidden": "Ascuns",
+        "noLabel": "Fără etichetă",
+        "dynamicLogicVisible": "Condiții pentru afișarea panoului",
+        "dynamicLogicStyled": "Condiții pentru aplicarea stilului",
+        "tabLabel": "Etichetă filă",
+        "tabBreak": "Separator de file",
+        "noteText": "Text notă",
+        "noteStyle": "Stil notă"
     },
     "options": {
         "align": {
@@ -15,12 +27,32 @@
             "default": "Implicit",
             "success": "Succes",
             "danger": "Pericol",
+            "info": "Informații",
             "warning": "Avertisment",
-            "primary": "Primar"
+            "primary": "Principal"
         }
     },
     "labels": {
         "New panel": "Panou nou",
         "Layout": "Aspect"
+    },
+    "messages": {
+        "alreadyExists": "Aspectul `{name}` există deja.",
+        "createInfo": "Aspectele de listă personalizate pot fi folosite de panourile de relații.",
+        "cantBeEmpty": "Aspectul nu poate fi gol.",
+        "fieldsIncompatible": "Câmpurile nu pot fi împreună în aspect: {fields}."
+    },
+    "tooltips": {
+        "noteText": "Un text afișat în panou. Este acceptat Markdown.",
+        "tabBreak": "O filă separată pentru acest panou și toate panourile următoare, până la următorul separator de file.",
+        "noLabel": "Nu afișa eticheta coloanei în antet.",
+        "notSortable": "Dezactivează posibilitatea de sortare după coloană.",
+        "width": "Lățimea coloanei. Se recomandă să existe o coloană fără lățime specificată, de obicei câmpul *Nume*.",
+        "sticked": "Panoul va fi lipit de panoul de deasupra. Fără spațiu între panouri.",
+        "hiddenPanel": "Este necesar clic pe „Afișează mai multe” pentru a vedea panoul.",
+        "panelStyle": "Culoarea panoului.",
+        "dynamicLogicVisible": "Dacă este setată, panoul va fi ascuns dacă nu este îndeplinită condiția.",
+        "dynamicLogicStyled": "O culoare va fi aplicată dacă este îndeplinită o anumită condiție. Culoarea este definită de parametrul *Stil*.",
+        "link": "Dacă este bifat, valoarea câmpului va fi afișată ca link către vizualizarea detaliată a înregistrării. De obicei, se folosește pentru câmpurile *Nume*."
     }
 }

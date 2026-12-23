@@ -4,25 +4,33 @@
     },
     "options": {
         "operators": {
-            "equals": "Egal",
-            "notEquals": "Nu este egal",
+            "equals": "Egal cu",
+            "notEquals": "Diferit de",
             "greaterThan": "Mai mare decât",
             "lessThan": "Mai mic decât",
-            "greaterThanOrEquals": "Mai mare sau egal",
-            "lessThanOrEquals": "Mai mic sau egal",
+            "greaterThanOrEquals": "Mai mare sau egal cu",
+            "lessThanOrEquals": "Mai mic sau egal cu",
             "in": "În",
             "notIn": "Nu în",
-            "inPast": "În Trecut",
-            "inFuture": "În Viitor",
-            "isToday": "Este Astăzi",
-            "isTrue": "Este Adevărat",
-            "isFalse": "Este Fals",
-            "isEmpty": "Este Gol",
-            "isNotEmpty": "Nu este Gol",
+            "inPast": "În trecut",
+            "inFuture": "În viitor",
+            "isToday": "Este astăzi",
+            "isTrue": "Este adevărat",
+            "isFalse": "Este fals",
+            "isEmpty": "Este gol",
+            "isNotEmpty": "Nu este gol",
             "contains": "Conține",
             "has": "Conține",
-            "notContains": "Nu Conține",
-            "notHas": "Nu Conține"
+            "notContains": "Nu conține",
+            "notHas": "Nu conține",
+            "startsWith": "Începe cu",
+            "endsWith": "Se termină cu",
+            "matches": "Corespunde (expresie regulată)"
         }
+    },
+    "fields": {
+        "localField": "Câmp local",
+        "foreignField": "Câmp extern",
+        "matchRequired": "Potrivire obligatorie"
     }
 }

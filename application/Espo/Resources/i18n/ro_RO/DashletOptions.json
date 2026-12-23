@@ -1,21 +1,26 @@
 {
     "fields": {
         "title": "Titlu",
-        "dateFrom": "Forma Datei",
-        "dateTo": "Dată către",
-        "autorefreshInterval": "Interval de auto-împrospătare",
-        "displayRecords": "Afișează Înregistrările",
+        "dateFrom": "Data de la",
+        "dateTo": "Data până la",
+        "autorefreshInterval": "Interval de reîmprospătare automată",
+        "displayRecords": "Înregistrări afișate",
         "isDoubleHeight": "Înălțime 2x",
         "mode": "Mod",
         "enabledScopeList": "Ce să se afișeze",
         "users": "Utilizatori",
-        "entityType": "Tipul Entității",
-        "primaryFilter": "Filtru Principal",
-        "boolFilterList": "Filtre Adiționale",
-        "sortBy": "Ordonare (câmp)",
-        "sortDirection": "Ordonare (direcție)",
+        "entityType": "Tip de entitate",
+        "primaryFilter": "Filtru principal",
+        "boolFilterList": "Filtre suplimentare",
+        "sortBy": "Sortare după",
+        "sortDirection": "Direcția sortării",
         "expandedLayout": "Aspect",
-        "dateFilter": "Filtru Dată"
+        "skipOwn": "Nu afișa înregistrările proprii",
+        "url": "URL",
+        "dateFilter": "Filtru de dată",
+        "text": "Text",
+        "folder": "Dosar",
+        "includeShared": "Include partajate"
     },
     "options": {
         "mode": {
@@ -25,9 +30,20 @@
             "basicDay": "Zi",
             "agendaDay": "Zi (agendă)",
             "timeline": "Cronologie"
+        },
+        "sortDirection": {
+            "asc": "Crescător",
+            "desc": "Descrescător"
         }
     },
     "messages": {
-        "selectEntityType": "Selectează Tipul Entității în opțiunile dashlet."
+        "selectEntityType": "Selectați tipul de entitate în opțiunile dashletului."
+    },
+    "tooltips": {
+        "skipOwn": "Acțiunile efectuate de contul dvs. de utilizator nu vor fi afișate."
+    },
+    "otherFields": {
+        "soft": "Culoare deschisă",
+        "small": "Font mic"
     }
 }

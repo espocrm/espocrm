@@ -1,41 +1,84 @@
 {
     "fields": {
-        "dateFormat": "Format Dată",
+        "dateFormat": "Format dată",
         "timeFormat": "Format oră",
         "timeZone": "Fus orar",
         "weekStart": "Prima zi a săptămânii",
-        "thousandSeparator": "Separator mii",
-        "decimalMark": "Marcaj zecimal",
-        "defaultCurrency": "Valută implicită",
-        "currencyList": "Listă valute",
+        "thousandSeparator": "Separator de mii",
+        "decimalMark": "Separator zecimal",
+        "defaultCurrency": "Monedă implicită",
+        "currencyList": "Listă de monede",
         "language": "Limbă",
-        "exportDelimiter": "Delimitator Exportare",
-        "receiveAssignmentEmailNotifications": "Notificări email pentru sarcină",
-        "receiveMentionEmailNotifications": "Notificări email despre mențiuni în postări",
-        "receiveStreamEmailNotifications": "Notificări email despre postări și actualizare statusului",
-        "autoFollowEntityTypeList": "Auto-urmărire globală",
-        "signature": "Semnătură Email",
-        "dashboardTabList": "Listă filă",
-        "tabList": "Listă filă",
+        "exportDelimiter": "Delimitator pentru export",
+        "receiveAssignmentEmailNotifications": "Notificări prin email la alocare",
+        "receiveMentionEmailNotifications": "Notificări prin email despre mențiunile din postări",
+        "receiveStreamEmailNotifications": "Notificări prin email despre postări și actualizări de stare",
+        "assignmentNotificationsIgnoreEntityTypeList": "Notificări în aplicație la alocare",
+        "assignmentEmailNotificationsIgnoreEntityTypeList": "Notificări prin email la alocare",
+        "reactionNotifications": "Notificări în aplicație despre reacții",
+        "reactionNotificationsNotFollowed": "Notificări despre reacții la înregistrările neurmărite",
+        "notificationGrouping": "Grupează notificările",
+        "notificationSound": "Sunet de notificare",
+        "autoFollowEntityTypeList": "Urmărire automată globală",
+        "signature": "Semnătură de email",
+        "dashboardTabList": "Listă de file",
+        "tabList": "Listă de file",
+        "defaultReminders": "Mementouri implicite",
+        "defaultRemindersTask": "Mementouri implicite pentru sarcini",
         "theme": "Temă",
-        "useCustomTabList": "Listă Personalizată Personalizată",
-        "emailReplyToAllByDefault": "Răspunde cu un email la tot, în mod implicit",
-        "dashboardLayout": "Aspect bord",
-        "emailReplyForceHtml": "Răspunde la email în HTML",
-        "followEntityOnStreamPost": "După publicare în Stream, auto-urmărește înregistrarea",
-        "followCreatedEntities": "Auto-urmărire înregistrări create",
-        "followCreatedEntityTypeList": "Auto-urmărire înregistrări create sau anumite tipuri de entitate"
+        "pageContentWidth": "Lățimea conținutului",
+        "recordContentWidth": "Lățimea conținutului înregistrării",
+        "useCustomTabList": "Listă de file personalizată",
+        "addCustomTabs": "Adaugă file personalizate",
+        "emailReplyToAllByDefault": "Răspunde implicit tuturor la emailuri",
+        "dashboardLayout": "Aspectul tabloului de bord",
+        "dashboardLocked": "Blochează tabloul de bord",
+        "emailReplyForceHtml": "Răspunde la emailuri în format HTML",
+        "doNotFillAssignedUserIfNotRequired": "Nu precompleta utilizatorul alocat la crearea înregistrării",
+        "followEntityOnStreamPost": "Urmărește automat înregistrarea după publicarea în flux",
+        "followCreatedEntities": "Urmărește automat înregistrările create",
+        "followCreatedEntityTypeList": "Urmărește automat înregistrările create de anumite tipuri de entități",
+        "followAsCollaborator": "Urmărește automat când sunt adăugat în calitate de colaborator",
+        "emailUseExternalClient": "Folosește un client de email extern",
+        "textSearchStoringDisabled": "Dezactivează stocarea filtrului de text",
+        "calendarSlotDuration": "Durata intervalului din calendar",
+        "calendarScrollHour": "Derulează calendarul la ora"
     },
     "options": {
         "weekStart": {
             "0": "Duminică",
             "1": "Luni"
+        },
+        "pageContentWidth": {
+            "": "Normală",
+            "Wide": "Largă",
+            "Full": "Completă"
+        },
+        "recordContentWidth": {
+            "": "Normală",
+            "Wide": "Largă",
+            "Full": "Completă"
         }
     },
     "labels": {
         "Notifications": "Notificări",
         "User Interface": "Interfață utilizator",
-        "Misc": "Amestecat",
-        "Locale": "Local"
+        "Misc": "Diverse",
+        "Locale": "Setări regionale",
+        "Reset Dashboard to Default": "Resetează tabloul de bord la valoarea implicită"
+    },
+    "tooltips": {
+        "pageContentWidth": "Lățimea maximă a zonei de conținut. Normală asigură o parcurgere mai ușoară, iar Largă permite afișarea mai multor coloane în liste.",
+        "recordContentWidth": "Lățimea maximă a zonei de vizualizare detaliată a înregistrării. Completă ocupă întreaga zonă de conținut a paginii.",
+        "addCustomTabs": "Dacă este bifat, filele personalizate vor fi adăugate la filele implicite. În caz contrar, filele personalizate vor fi folosite în locul celor implicite.",
+        "autoFollowEntityTypeList": "Urmărește automat TOATE înregistrările noi (create de orice utilizator) de tipurile de entități selectate, pentru a putea vedea informațiile în flux și a primi notificări despre toate înregistrările din sistem.",
+        "doNotFillAssignedUserIfNotRequired": "La crearea unei înregistrări noi, utilizatorul alocat nu va fi precompletat cu utilizatorul curent. Dacă utilizatorul alocat este un câmp obligatoriu, acest parametru nu are efect.",
+        "followCreatedEntities": "Înregistrările create vor fi urmărite automat, indiferent cui sunt alocate.",
+        "followCreatedEntityTypeList": "Înregistrările de tipurile de entități selectate vor fi urmărite automat, indiferent cui sunt alocate. Folosiți acest parametru pentru a urmări doar anumite tipuri de entități."
+    },
+    "tabFields": {
+        "label": "Etichetă",
+        "iconClass": "Pictogramă",
+        "color": "Culoare"
     }
 }

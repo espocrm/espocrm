@@ -1,0 +1,16 @@
+{
+    "labels": {
+        "Create OAuthAccount": "Creează cont OAuth",
+        "Connection": "Conexiune"
+    },
+    "fields": {
+        "provider": "Furnizor",
+        "hasAccessToken": "Are token de acces",
+        "user": "Utilizator",
+        "providerIsActive": "Furnizorul este activ",
+        "data": "Date"
+    },
+    "links": {
+        "provider": "Furnizor"
+    }
+}

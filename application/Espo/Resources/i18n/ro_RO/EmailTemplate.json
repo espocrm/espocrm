@@ -1,15 +1,40 @@
 {
     "fields": {
         "name": "Nume",
-        "body": "Conținutul",
+        "status": "Stare",
+        "isHtml": "HTML",
+        "body": "Conținut",
         "subject": "Subiect",
         "attachments": "Atașamente",
-        "oneOff": "Pornit-oprit"
+        "oneOff": "De unică folosință",
+        "category": "Categorie",
+        "insertField": "Substituenți"
     },
     "labels": {
-        "Create EmailTemplate": "Creează Șablon Email"
+        "Create EmailTemplate": "Creează șablon de email",
+        "Info": "Informații",
+        "Available placeholders": "Substituenți disponibili"
+    },
+    "options": {
+        "status": {
+            "Active": "Activ",
+            "Inactive": "Inactiv"
+        }
+    },
+    "messages": {
+        "infoText": "Substituenți disponibili:\n\n{optOutUrl} &#8211; URL-ul unui link de dezabonare;\n\n{optOutLink} &#8211; un link de dezabonare."
     },
     "tooltips": {
-        "oneOff": "Bifează dacă o să folosești acest șablon doar o dată. Ex. pentru Email-uri în masă."
+        "oneOff": "Bifați dacă veți folosi acest șablon o singură dată. De ex. pentru emailuri în masă."
+    },
+    "presetFilters": {
+        "actual": "Active"
+    },
+    "placeholderTexts": {
+        "today": "Data de astăzi",
+        "now": "Data și ora curente",
+        "currentYear": "Anul curent",
+        "optOutUrl": "URL-ul unui link de dezabonare",
+        "optOutLink": "un link de dezabonare"
     }
 }

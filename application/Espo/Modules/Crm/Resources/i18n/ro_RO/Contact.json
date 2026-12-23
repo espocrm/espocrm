@@ -1,50 +1,57 @@
 {
     "fields": {
         "name": "Nume",
+        "emailAddress": "Email",
+        "title": "Funcție în cadrul contului",
         "account": "Cont",
         "accounts": "Conturi",
         "phoneNumber": "Telefon",
-        "accountType": "Tip cont",
+        "accountType": "Tip de cont",
         "doNotCall": "Nu sunați",
         "address": "Adresă",
-        "opportunityRole": "Rol Oportunitate",
-        "accountRole": "Rol",
+        "opportunityRole": "Rol în oportunitate",
+        "accountRole": "Funcție",
         "description": "Descriere",
         "campaign": "Campanie",
-        "targetLists": "Liste Țintă",
-        "targetList": "Listă țintă",
-        "portalUser": "Utilizator Portal",
-        "originalLead": "Lead Original",
-        "acceptanceStatus": "Stare Acceptare",
-        "accountIsInactive": "Cont Inactiv",
-        "acceptanceStatusMeetings": "Stare Acceptare (Întâlniri)",
-        "acceptanceStatusCalls": "Stare Acceptare (Apeluri)"
+        "targetLists": "Liste de ținte",
+        "targetList": "Listă de ținte",
+        "portalUser": "Utilizator de portal",
+        "hasPortalUser": "Are utilizator de portal",
+        "originalLead": "Lead original",
+        "acceptanceStatus": "Stare de acceptare",
+        "accountIsInactive": "Cont inactiv",
+        "acceptanceStatusMeetings": "Stare de acceptare (întâlniri)",
+        "acceptanceStatusCalls": "Stare de acceptare (apeluri)",
+        "originalEmail": "Email original"
     },
     "links": {
         "opportunities": "Oportunități",
         "cases": "Cazuri",
-        "targetLists": "Liste Țintă",
-        "campaignLogRecords": "Jurnal Campanie",
+        "targetLists": "Liste de ținte",
+        "campaignLogRecords": "Jurnal campanie",
         "campaign": "Campanie",
-        "account": "Cont (Principal)",
+        "account": "Cont (principal)",
         "accounts": "Conturi",
-        "casesPrimary": "Cazuri (Principal)",
+        "casesPrimary": "Cazuri (principal)",
         "tasksPrimary": "Sarcini (extins)",
-        "portalUser": "Utilizator Portal",
-        "originalLead": "Lead Original",
+        "opportunitiesPrimary": "Oportunități (principal)",
+        "portalUser": "Utilizator de portal",
+        "originalLead": "Lead original",
         "documents": "Documente"
     },
     "labels": {
-        "Create Contact": "Creare Contact"
+        "Create Contact": "Creează contact"
     },
     "options": {
         "opportunityRole": {
-            "Decision Maker": "Factor de decizie"
+            "Decision Maker": "Factor de decizie",
+            "Evaluator": "Evaluator",
+            "Influencer": "Factor de influență"
         }
     },
     "presetFilters": {
-        "portalUsers": "Utilizatori Portal",
-        "notPortalUsers": "Nu sunt Utilizatori ai Portalului",
-        "accountActive": "Activ"
+        "portalUsers": "Utilizatori de portal",
+        "notPortalUsers": "Fără utilizatori de portal",
+        "accountActive": "Relație activă"
     }
 }

@@ -1,0 +1,20 @@
+{
+    "labels": {
+        "Create AddressCountry": "Creează țară pentru adrese",
+        "Populate": "Populează"
+    },
+    "fields": {
+        "code": "Cod",
+        "isPreferred": "Preferată"
+    },
+    "tooltips": {
+        "code": "Cod ISO 3166-1 alpha-2.",
+        "isPreferred": "Țările preferate apar primele în lista de selecție."
+    },
+    "messages": {
+        "confirmPopulateDefaults": "Toate țările existente vor fi șterse și va fi creată lista implicită de țări. Operațiunea nu poate fi anulată.\n\nConfirmați?"
+    },
+    "strings": {
+        "populateDefaults": "Populează cu lista implicită de țări"
+    }
+}

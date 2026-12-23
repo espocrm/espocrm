@@ -1,47 +1,76 @@
 {
     "fields": {
         "name": "Nume",
+        "status": "Stare",
         "host": "Gazdă",
-        "username": "Nume utilizator",
+        "username": "Nume de utilizator",
         "password": "Parolă",
+        "port": "Port",
         "monitoredFolders": "Dosare monitorizate",
-        "fetchSince": "Ia începând din",
-        "emailAddress": "Adresă Email",
-        "sentFolder": "Trimite Dosar",
-        "storeSentEmails": "Trimite Email-uri Magazin",
-        "keepFetchedEmailsUnread": "Păstrează Email-urile luate ca necitite",
-        "emailFolder": "Pune în Dosar",
-        "useImap": "Ia Email-uri",
+        "security": "Securitate",
+        "fetchSince": "Preia începând cu",
+        "emailAddress": "Adresă de email",
+        "sentFolder": "Dosar pentru emailuri trimise",
+        "storeSentEmails": "Stochează emailurile trimise",
+        "keepFetchedEmailsUnread": "Păstrează necitite emailurile preluate",
+        "emailFolder": "Pune în dosar",
+        "connectedAt": "Conectat la",
+        "useImap": "Preia emailuri",
         "useSmtp": "Folosește SMTP",
         "smtpHost": "Gazdă SMTP",
         "smtpPort": "Port SMTP",
         "smtpAuth": "Autentificare SMTP",
         "smtpSecurity": "Securitate SMTP",
-        "smtpUsername": "Nume Utilizator SMTP",
-        "smtpPassword": "Parolă SMTP"
+        "smtpAuthMechanism": "Mecanism de autentificare SMTP",
+        "smtpUsername": "Nume de utilizator SMTP",
+        "smtpPassword": "Parolă SMTP",
+        "folderMap": "Maparea dosarelor"
     },
     "links": {
         "filters": "Filtre",
-        "emails": "Email-uri"
+        "emails": "Emailuri"
     },
     "options": {
         "status": {
             "Active": "Activ",
             "Inactive": "Inactiv"
+        },
+        "smtpAuthMechanism": {
+            "plain": "PLAIN",
+            "login": "LOGIN",
+            "crammd5": "CRAM-MD5"
+        },
+        "smtpSecurity": {
+            "SSL": "SSL/TLS",
+            "TLS": "STARTTLS"
+        },
+        "security": {
+            "SSL": "SSL/TLS",
+            "TLS": "STARTTLS"
         }
     },
     "labels": {
-        "Create EmailAccount": "Creează Cont Email",
+        "Create EmailAccount": "Creează cont de email",
+        "IMAP": "IMAP",
         "Main": "Principal",
-        "Test Connection": "Conexiune Test",
-        "Send Test Email": "Trimite Email Test"
+        "Test Connection": "Testează conexiunea",
+        "Send Test Email": "Trimite email de test",
+        "SMTP": "SMTP"
+    },
+    "presetFilters": {
+        "active": "Active"
     },
     "messages": {
-        "couldNotConnectToImap": "Nu s-a putut conecta la server-ul IMAP",
-        "connectionIsOk": "Conexiunea este Ok"
+        "resetFetchData": "Emailurile vor fi preluate din nou începând cu data specificată. Emailurile existente nu vor fi duplicate.",
+        "noFolder": "Dosarul mapat nu există.",
+        "couldNotConnectToImap": "Nu s-a putut stabili conexiunea la serverul IMAP",
+        "connectionIsOk": "Conexiunea funcționează",
+        "imapNotConnected": "Nu s-a putut stabili conexiunea la [contul IMAP](#EmailAccount/view/{id})."
     },
     "tooltips": {
-        "monitoredFolders": "Dosarele multiple nu ar trebui separate prin virgulă. \n\nPoți trimite un dosar 'Trmis' pentru a sincroniza email-urile trimise dintr-un client extern de email-uri.",
-        "storeSentEmails": "Mesajele trmise o să fie stocate pe serverul IMAP. Câmpul adresei de email trebuie să se potrivească cu adresa de email de unde vor fi trimise email-urile."
+        "useSmtp": "Posibilitatea de a trimite emailuri.",
+        "emailAddress": "Înregistrarea utilizatorului (utilizatorul alocat) trebuie să aibă aceeași adresă de email pentru a putea folosi acest cont de email la trimitere.",
+        "monitoredFolders": "Selectați dosarele IMAP de importat. Opțional, asociați-le cu dosare Espo.\n\nPuteți adăuga dosarul „Trimise” pentru a sincroniza emailurile trimise dintr-un client de email extern.",
+        "storeSentEmails": "Emailurile trimise vor fi stocate pe serverul IMAP. Câmpul Adresă de email trebuie să corespundă adresei de la care vor fi trimise emailurile."
     }
 }

@@ -1,1 +1,39 @@
-{}
+{
+    "fields": {
+        "username": "Nume de utilizator",
+        "ipAddress": "Adresă IP",
+        "requestTime": "Ora cererii",
+        "createdAt": "Solicitat la",
+        "isDenied": "Refuzat",
+        "denialReason": "Motivul refuzului",
+        "portal": "Portal",
+        "user": "Utilizator",
+        "authToken": "Token de autentificare creat",
+        "requestUrl": "URL cerere",
+        "requestMethod": "Metoda cererii",
+        "authTokenIsActive": "Tokenul de autentificare este activ",
+        "authenticationMethod": "Metodă de autentificare"
+    },
+    "links": {
+        "authToken": "Token de autentificare creat",
+        "user": "Utilizator",
+        "portal": "Portal",
+        "actionHistoryRecords": "Istoric acțiuni"
+    },
+    "presetFilters": {
+        "denied": "Refuzate",
+        "accepted": "Acceptate"
+    },
+    "options": {
+        "denialReason": {
+            "CREDENTIALS": "Date de autentificare nevalide",
+            "WRONG_CODE": "Cod greșit",
+            "INACTIVE_USER": "Utilizator inactiv",
+            "IS_PORTAL_USER": "Utilizator de portal",
+            "IS_NOT_PORTAL_USER": "Nu este utilizator de portal",
+            "USER_IS_NOT_IN_PORTAL": "Utilizatorul nu este asociat cu portalul",
+            "IS_SYSTEM_USER": "Este utilizator de sistem",
+            "FORBIDDEN": "Interzis"
+        }
+    }
+}

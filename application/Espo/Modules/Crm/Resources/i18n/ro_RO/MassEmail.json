@@ -2,55 +2,57 @@
     "fields": {
         "name": "Nume",
         "status": "Stare",
-        "storeSentEmails": "Stocați email-urile trimise",
-        "startAt": "Data Începerii",
-        "fromAddress": "Din Adresă",
-        "fromName": "Din Nume",
-        "replyToAddress": "Răspundeți la Adresă",
-        "replyToName": "Răspundeți la Nume",
+        "storeSentEmails": "Stochează emailurile trimise",
+        "startAt": "Data de început",
+        "fromAddress": "Adresă expeditor",
+        "fromName": "Nume expeditor",
+        "replyToAddress": "Adresă pentru răspuns",
+        "replyToName": "Nume pentru răspuns",
         "campaign": "Campanie",
-        "emailTemplate": "Șablon Email",
-        "inboundEmail": "Cont Email",
-        "targetLists": "Liste Țintă",
-        "excludingTargetLists": "Excluderea listelor țintă",
+        "emailTemplate": "Șablon de email",
+        "inboundEmail": "Cont de email",
+        "targetLists": "Liste de ținte",
+        "excludingTargetLists": "Liste de ținte excluse",
+        "optOutEntirely": "Dezabonare completă",
         "smtpAccount": "Cont SMTP"
     },
     "links": {
-        "targetLists": "Liste Țintă",
-        "excludingTargetLists": "Excluderea listelor țintă",
-        "queueItems": "Elemente de Așteptare",
+        "targetLists": "Liste de ținte",
+        "excludingTargetLists": "Liste de ținte excluse",
+        "queueItems": "Elemente din coadă",
         "campaign": "Campanie",
-        "emailTemplate": "Șablon Email",
-        "inboundEmail": "Cont Email"
+        "emailTemplate": "Șablon de email",
+        "inboundEmail": "Cont de email"
     },
     "options": {
         "status": {
             "Draft": "Schiță",
             "Pending": "În așteptare",
-            "In Process": "În proces",
-            "Complete": "Terminat",
+            "In Process": "În desfășurare",
+            "Complete": "Finalizat",
             "Canceled": "Anulat",
             "Failed": "Eșuat"
         }
     },
     "labels": {
-        "Create MassEmail": "Creați Email în Masă",
-        "Send Test": "Trimite Test",
-        "System SMTP": "Sistem SMTP",
+        "Create MassEmail": "Creează email în masă",
+        "Send Test": "Trimite test",
+        "System SMTP": "SMTP de sistem",
         "system": "sistem",
         "group": "grup"
     },
     "messages": {
         "selectAtLeastOneTarget": "Selectați cel puțin o țintă.",
-        "testSent": "Email(uri) test care ar trebui să fie trimise"
+        "testSent": "Emailurile de test ar trebui să fie trimise"
     },
     "tooltips": {
-        "optOutEntirely": "Adresele de email ale destinatarilor care s-au dezabonat, vor fi marcate ca fiind oprite și nu vor mai primi email-uri în masă ",
-        "targetLists": "Țintele care ar trebui să primească mesaje.",
-        "excludingTargetLists": "Țintele care nu ar trebui să primească mesaje.",
-        "storeSentEmails": "Email-urile o să fie stocate în CRM."
+        "optOutEntirely": "Adresele de email ale destinatarilor care s-au dezabonat vor fi marcate ca dezabonate și nu vor mai primi emailuri în masă.",
+        "targetLists": "Țintele care trebuie să primească mesaje.",
+        "excludingTargetLists": "Țintele care nu trebuie să primească mesaje.",
+        "storeSentEmails": "Emailurile vor fi stocate în CRM."
     },
     "presetFilters": {
-        "complete": "Terminat"
+        "actual": "Active",
+        "complete": "Finalizate"
     }
 }

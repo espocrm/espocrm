@@ -1,0 +1,25 @@
+{
+    "fields": {
+        "hash": "Hash",
+        "status": "Stare",
+        "client": "Client",
+        "user": "Utilizator",
+        "accessToken": "Token de acces",
+        "expiresAt": "Expiră la"
+    },
+    "links": {
+        "accessToken": "Token de acces",
+        "client": "Client",
+        "user": "Utilizator"
+    },
+    "options": {
+        "status": {
+            "Active": "Activ",
+            "Revoked": "Revocat",
+            "Expired": "Expirat"
+        }
+    },
+    "massActions": {
+        "revoke": "Revocă"
+    }
+}

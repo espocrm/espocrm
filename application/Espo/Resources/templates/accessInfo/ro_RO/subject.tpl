@@ -1,1 +1,1 @@
-Informații Acces Utilizator EspoCRM
+Informații de acces pentru utilizatorul EspoCRM

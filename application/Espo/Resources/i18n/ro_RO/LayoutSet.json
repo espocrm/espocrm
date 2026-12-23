@@ -1,1 +1,9 @@
-{}
+{
+    "fields": {
+        "layoutList": "Aspecte"
+    },
+    "labels": {
+        "Create LayoutSet": "Creează set de aspecte",
+        "Edit Layouts": "Editează aspectele"
+    }
+}

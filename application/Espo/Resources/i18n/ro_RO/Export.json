@@ -1,6 +1,31 @@
 {
     "fields": {
         "exportAllFields": "Exportă toate câmpurile",
-        "fieldList": "Listă Câmp"
+        "fieldList": "Listă de câmpuri",
+        "format": "Format",
+        "status": "Stare",
+        "xlsxLite": "Simplificat",
+        "xlsxRecordLinks": "Linkuri către înregistrări",
+        "xlsxTitle": "Titlu"
+    },
+    "options": {
+        "format": {
+            "csv": "CSV",
+            "xlsx": "XLSX · Foaie de calcul"
+        },
+        "status": {
+            "Pending": "În așteptare",
+            "Running": "În execuție",
+            "Success": "Succes",
+            "Failed": "Eșuat"
+        }
+    },
+    "tooltips": {
+        "xlsxLite": "Consumă mult mai puțină memorie. Recomandat dacă se exportă un număr mare de înregistrări.",
+        "xlsxTitle": "Tipărește titlul și data curentă în antet."
+    },
+    "messages": {
+        "exportProcessed": "Exportul a fost procesat. Descărcați [fișierul]({url}).",
+        "infoText": "Exportul este procesat în fundal de cron. Finalizarea poate dura ceva timp. Închiderea acestei ferestre nu va afecta procesul de execuție."
     }
 }

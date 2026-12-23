@@ -1,11 +1,26 @@
 {
     "fields": {
         "enabled": "Activat",
-        "redirectUri": "Redirecționare URI",
-        "apiKey": "Cheie API"
+        "clientId": "ID client",
+        "clientSecret": "Secret client",
+        "redirectUri": "URI de redirecționare",
+        "apiKey": "Cheie API",
+        "siteKey": "Cheie site",
+        "secretKey": "Cheie secretă",
+        "scoreThreshold": "Prag de scor",
+        "mapId": "ID hartă"
+    },
+    "titles": {
+        "GoogleMaps": "Google Maps",
+        "GoogleReCaptcha": "Google reCAPTCHA"
     },
     "messages": {
-        "selectIntegration": "Selectați o integrare din meniu",
-        "noIntegrations": "Nu este disponibilă nici o integrare"
+        "selectIntegration": "Selectați o integrare din meniu.",
+        "noIntegrations": "Nicio integrare disponibilă."
+    },
+    "help": {
+        "GoogleReCaptcha": "Obțineți cheia site-ului și cheia secretă de la [Google](https://www.google.com/recaptcha/).",
+        "Google": "**Obțineți datele de autentificare OAuth 2.0 din Google Developers Console.**\n\nAccesați [Google Developers Console](https://console.developers.google.com/project) pentru a obține datele de autentificare OAuth 2.0, precum ID-ul de client și secretul de client, cunoscute atât de Google, cât și de aplicația EspoCRM.",
+        "GoogleMaps": "Obțineți cheia API [aici](https://developers.google.com/maps/documentation/javascript/get-api-key)."
     }
 }

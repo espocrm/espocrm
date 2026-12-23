@@ -1,0 +1,22 @@
+{
+    "fields": {
+        "event": "Eveniment",
+        "webhook": "Webhook",
+        "target": "Țintă",
+        "data": "Date",
+        "status": "Stare",
+        "processedAt": "Procesat la",
+        "attempts": "Încercări",
+        "processAt": "Procesare la"
+    },
+    "links": {
+        "webhook": "Webhook"
+    },
+    "options": {
+        "status": {
+            "Pending": "În așteptare",
+            "Success": "Succes",
+            "Failed": "Eșuat"
+        }
+    }
+}

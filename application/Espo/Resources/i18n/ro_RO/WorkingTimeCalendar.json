@@ -1,1 +1,31 @@
-{}
+{
+    "labels": {
+        "Create WorkingTimeCalendar": "Creează calendar"
+    },
+    "fields": {
+        "timeZone": "Fus orar",
+        "timeRanges": "Programul zilei de lucru",
+        "weekday0": "Dum",
+        "weekday1": "Lun",
+        "weekday2": "Mar",
+        "weekday3": "Mie",
+        "weekday4": "Joi",
+        "weekday5": "Vin",
+        "weekday6": "Sâm",
+        "weekday0TimeRanges": "Program duminică",
+        "weekday1TimeRanges": "Program luni",
+        "weekday2TimeRanges": "Program marți",
+        "weekday3TimeRanges": "Program miercuri",
+        "weekday4TimeRanges": "Program joi",
+        "weekday5TimeRanges": "Program vineri",
+        "weekday6TimeRanges": "Program sâmbătă",
+        "isDefault": "Implicit"
+    },
+    "links": {
+        "users": "Utilizatori",
+        "ranges": "Excepții"
+    },
+    "tooltips": {
+        "isDefault": "Indică dacă acest calendar este cel implicit al sistemului. Calendarul de lucru implicit poate fi configurat în: Administrare > Setări > Calendar de lucru."
+    }
+}

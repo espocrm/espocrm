@@ -1,6 +1,6 @@
 {
     "labels": {
-        "Create Document": "Creați Document",
+        "Create Document": "Creează document",
         "Details": "Detalii"
     },
     "fields": {
@@ -8,7 +8,7 @@
         "status": "Stare",
         "file": "Fișier",
         "type": "Tip",
-        "publishDate": "Publică Dată",
+        "publishDate": "Data publicării",
         "expirationDate": "Data expirării",
         "description": "Descriere",
         "accounts": "Conturi",
@@ -18,7 +18,7 @@
         "accounts": "Conturi",
         "opportunities": "Oportunități",
         "folder": "Dosar",
-        "leads": "Lead-uri",
+        "leads": "Leaduri",
         "contacts": "Contacte"
     },
     "options": {
@@ -29,11 +29,14 @@
             "Canceled": "Anulat"
         },
         "type": {
-            "License Agreement": "Acord de licențiere"
+            "Contract": "Contract",
+            "NDA": "NDA",
+            "EULA": "EULA",
+            "License Agreement": "Acord de licență"
         }
     },
     "presetFilters": {
-        "active": "Activ",
-        "draft": "Schiță"
+        "active": "Active",
+        "draft": "Schițe"
     }
 }

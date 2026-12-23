@@ -3,48 +3,62 @@
         "name": "Nume",
         "parent": "Părinte",
         "status": "Stare",
-        "dateStart": "Dată Început",
-        "dateEnd": "Dată Terminare",
+        "dateStart": "Data de început",
+        "dateEnd": "Data de încheiere",
         "duration": "Durată",
         "description": "Descriere",
         "users": "Utilizatori",
         "contacts": "Contacte",
-        "leads": "Lead-uri",
+        "leads": "Leaduri",
         "reminders": "Mementouri",
         "account": "Cont",
-        "acceptanceStatus": "Stare Acceptare"
+        "acceptanceStatus": "Stare de acceptare",
+        "dateStartDate": "Data de început (toată ziua)",
+        "dateEndDate": "Data de încheiere (toată ziua)",
+        "isAllDay": "Toată ziua",
+        "sourceEmail": "Email sursă",
+        "uid": "UID",
+        "joinUrl": "URL de participare",
+        "externalService": "Locație online"
     },
     "options": {
         "status": {
-            "Planned": "Planificat",
-            "Held": "Reținut",
-            "Not Held": "Nereținut"
+            "Planned": "Planificată",
+            "Held": "Desfășurată",
+            "Not Held": "Nedesfășurată"
         },
         "acceptanceStatus": {
-            "None": "Nici unul",
-            "Accepted": "Acceptat",
-            "Declined": "Respins",
-            "Tentative": "Tentativă"
+            "None": "Fără răspuns",
+            "Accepted": "Acceptată",
+            "Declined": "Refuzată",
+            "Tentative": "Provizorie"
         }
     },
     "massActions": {
-        "setHeld": "Setat ca reținut",
-        "setNotHeld": "Setat ca nereținut"
+        "setHeld": "Marchează ca desfășurată",
+        "setNotHeld": "Marchează ca nedesfășurată"
     },
     "labels": {
-        "Create Meeting": "Creare Întâlnire",
-        "Set Held": "Setat ca reținut",
-        "Set Not Held": "Setat ca nereținut",
-        "Send Invitations": "Trimite Invitații",
-        "on time": "la timp",
-        "before": "înainte"
+        "Create Meeting": "Creează întâlnire",
+        "Set Held": "Marchează ca desfășurată",
+        "Set Not Held": "Marchează ca nedesfășurată",
+        "Send Invitations": "Trimite invitații",
+        "Send Cancellation": "Trimite anularea",
+        "on time": "la ora de început",
+        "before": "înainte",
+        "All-Day": "Toată ziua",
+        "Acceptance": "Acceptare"
     },
     "presetFilters": {
-        "planned": "Planificat",
-        "held": "Reținut",
-        "todays": "Astăzi"
+        "planned": "Planificate",
+        "held": "Desfășurate",
+        "todays": "De astăzi"
     },
     "messages": {
-        "nothingHasBeenSent": "Nu a fost trimis nimic"
+        "sendInvitationsToSelectedAttendees": "Emailurile de invitație vor fi trimise participanților selectați.",
+        "sendCancellationsToSelectedAttendees": "Emailurile de anulare vor fi trimise participanților selectați.",
+        "selectAcceptanceStatus": "Setați starea de acceptare.",
+        "nothingHasBeenSent": "Nu a fost trimis nimic",
+        "invitationsSentTo": "Emailurile de invitație au fost trimise către: {recipients}.\n\nNu s-au putut trimite către: {failedRecipients}."
     }
 }

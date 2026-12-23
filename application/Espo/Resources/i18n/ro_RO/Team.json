@@ -2,19 +2,30 @@
     "fields": {
         "name": "Nume",
         "roles": "Roluri",
-        "positionList": "Listă Poziție"
+        "layoutSet": "Set de aspecte",
+        "workingTimeCalendar": "Calendar de lucru",
+        "positionList": "Listă de poziții",
+        "userRole": "Rol utilizator"
     },
     "links": {
         "users": "Utilizatori",
         "notes": "Note",
         "roles": "Roluri",
-        "inboundEmails": "Grup conturi Email"
+        "layoutSet": "Set de aspecte",
+        "workingTimeCalendar": "Calendar de lucru",
+        "inboundEmails": "Conturi de email de grup",
+        "groupEmailFolders": "Dosare de email de grup"
     },
     "tooltips": {
-        "roles": "Roluri Acces. Utilizatorii acestei echipe obțin nivel de control al accesului din rolurile selectate.",
-        "positionList": "Poziții disponibile în această echipă. Ex. Agent de vânzări, Manager."
+        "workingTimeCalendar": "Calendarul va fi aplicat utilizatorilor care au această echipă setată ca echipă implicită.",
+        "layoutSet": "Oferă posibilitatea de a avea aspecte diferite de cele standard. Setul de aspecte va fi aplicat utilizatorilor care au această echipă setată ca echipă implicită.",
+        "roles": "Roluri de acces. Utilizatorii acestei echipe obțin nivelul de control al accesului din rolurile selectate.",
+        "positionList": "Pozițiile disponibile în această echipă. De ex. Agent de vânzări, Manager."
     },
     "labels": {
-        "Create Team": "Creare Echipă"
+        "Create Team": "Creează echipă"
+    },
+    "messages": {
+        "cannotRemoveWithUsers": "Echipa nu poate fi eliminată, deoarece are utilizatori."
     }
 }

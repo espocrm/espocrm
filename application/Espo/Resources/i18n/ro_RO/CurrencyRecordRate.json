@@ -1,0 +1,15 @@
+{
+    "labels": {
+        "Create CurrencyRecordRate": "Creează curs de schimb"
+    },
+    "fields": {
+        "record": "Monedă",
+        "baseCode": "Monedă de bază",
+        "date": "Dată",
+        "rate": "Curs",
+        "number": "Număr"
+    },
+    "links": {
+        "record": "Monedă"
+    }
+}

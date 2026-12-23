@@ -1,64 +1,73 @@
 {
     "labels": {
-        "Converted To": "Convertit la",
-        "Create Lead": "Creare Lead",
+        "Converted To": "Convertit în",
+        "Create Lead": "Creează lead",
         "Convert": "Convertește",
         "convert": "convertește"
     },
     "fields": {
         "name": "Nume",
-        "title": "Titlu",
-        "website": "Site Web",
+        "emailAddress": "Email",
+        "title": "Funcție",
+        "website": "Site web",
         "phoneNumber": "Telefon",
-        "accountName": "Nume Cont",
+        "accountName": "Numele contului",
         "doNotCall": "Nu sunați",
-        "address": "Adresa",
+        "address": "Adresă",
         "status": "Stare",
-        "source": "Sursa",
-        "opportunityAmount": "Sumă Oportunitate",
-        "opportunityAmountConverted": "Sumă Oportunitate (convertită)",
+        "source": "Sursă",
+        "opportunityAmount": "Valoarea oportunității",
+        "opportunityAmountConverted": "Valoarea oportunității (convertită)",
         "description": "Descriere",
         "createdAccount": "Cont",
+        "createdContact": "Contact",
         "createdOpportunity": "Oportunitate",
+        "convertedAt": "Convertit la",
         "campaign": "Campanie",
-        "targetLists": "Liste Țintă",
-        "targetList": "Listă Țintă",
+        "targetLists": "Liste de ținte",
+        "targetList": "Listă de ținte",
         "industry": "Industrie",
-        "acceptanceStatus": "Stare Acceptare",
-        "opportunityAmountCurrency": "Valută Sumă Oportunitate",
-        "acceptanceStatusMeetings": "Stare Acceptare (Întâlniri)",
-        "acceptanceStatusCalls": "Stare Acceptare (Apeluri)"
+        "acceptanceStatus": "Stare de acceptare",
+        "opportunityAmountCurrency": "Moneda valorii oportunității",
+        "acceptanceStatusMeetings": "Stare de acceptare (întâlniri)",
+        "acceptanceStatusCalls": "Stare de acceptare (apeluri)",
+        "originalEmail": "Email original",
+        "pipeline": "Pipeline"
     },
     "links": {
-        "targetLists": "Liste Țintă",
-        "campaignLogRecords": "Jurnal Campanie",
+        "targetLists": "Liste de ținte",
+        "campaignLogRecords": "Jurnal campanie",
         "campaign": "Campanie",
         "createdAccount": "Cont",
+        "createdContact": "Contact",
         "createdOpportunity": "Oportunitate",
         "cases": "Cazuri",
-        "documents": "Documente"
+        "documents": "Documente",
+        "pipeline": "Pipeline"
     },
     "options": {
         "status": {
             "New": "Nou",
-            "Assigned": "Atribuit",
-            "In Process": "În Proces",
+            "Assigned": "Alocat",
+            "In Process": "În desfășurare",
             "Converted": "Convertit",
             "Recycled": "Reciclat",
-            "Dead": "Inactiv"
+            "Dead": "Pierdut"
         },
         "source": {
             "Call": "Apel",
-            "Existing Customer": "Client Existent",
+            "Email": "Email",
+            "Existing Customer": "Client existent",
             "Partner": "Partener",
-            "Public Relations": "Relații Publice",
-            "Web Site": "Site Web",
+            "Public Relations": "Relații publice",
+            "Web Site": "Site web",
             "Campaign": "Campanie",
             "Other": "Altele"
         }
     },
     "presetFilters": {
-        "active": "Activ",
-        "converted": "Convertit"
+        "active": "Active",
+        "actual": "Deschise",
+        "converted": "Convertite"
     }
 }

@@ -3,48 +3,49 @@
         "name": "Nume",
         "parent": "Părinte",
         "status": "Stare",
-        "dateStart": "Dată început",
-        "dateEnd": "Dată terminare",
+        "dateStart": "Data de început",
+        "dateEnd": "Data de încheiere",
         "direction": "Direcție",
         "duration": "Durată",
         "description": "Descriere",
         "users": "Utilizatori",
         "contacts": "Contacte",
-        "leads": "Lead-uri",
+        "leads": "Leaduri",
         "reminders": "Mementouri",
         "account": "Cont",
-        "acceptanceStatus": "Starea de acceptare"
+        "acceptanceStatus": "Stare de acceptare",
+        "uid": "UID"
     },
     "options": {
         "status": {
             "Planned": "Planificat",
-            "Held": "Reținut",
-            "Not Held": "Nereșinut"
+            "Held": "Efectuat",
+            "Not Held": "Neefectuat"
         },
         "direction": {
             "Outbound": "Ieșire",
             "Inbound": "Intrare"
         },
         "acceptanceStatus": {
-            "None": "Nici unul",
+            "None": "Fără răspuns",
             "Accepted": "Acceptat",
-            "Declined": "Respins",
-            "Tentative": "Tentativă"
+            "Declined": "Refuzat",
+            "Tentative": "Provizoriu"
         }
     },
     "massActions": {
-        "setHeld": "Setează ca reținut",
-        "setNotHeld": "Setează ca nereținut"
+        "setHeld": "Marchează ca efectuat",
+        "setNotHeld": "Marchează ca neefectuat"
     },
     "labels": {
-        "Create Call": "Creare Apelare",
-        "Set Held": "Setează ca reținut",
-        "Set Not Held": "Setează ca nereținut",
+        "Create Call": "Creează apel",
+        "Set Held": "Marchează ca efectuat",
+        "Set Not Held": "Marchează ca neefectuat",
         "Send Invitations": "Trimite invitații"
     },
     "presetFilters": {
-        "planned": "Planificat",
-        "held": "Reținut",
-        "todays": "Azi"
+        "planned": "Planificate",
+        "held": "Efectuate",
+        "todays": "De astăzi"
     }
 }

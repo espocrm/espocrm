@@ -1,1 +1,8 @@
-{}
+{
+    "links": {
+        "emails": "Emailuri"
+    },
+    "labels": {
+        "Create GroupEmailFolder": "Creează dosar"
+    }
+}

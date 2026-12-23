@@ -1,0 +1,20 @@
+{
+    "fields": {
+        "code": "Cod",
+        "status": "Stare",
+        "label": "Etichetă",
+        "symbol": "Simbol",
+        "isBase": "Monedă de bază",
+        "rate": "Curs",
+        "rateDate": "Data cursului"
+    },
+    "links": {
+        "rates": "Cursuri"
+    },
+    "options": {
+        "status": {
+            "Active": "Activ",
+            "Inactive": "Inactiv"
+        }
+    }
+}

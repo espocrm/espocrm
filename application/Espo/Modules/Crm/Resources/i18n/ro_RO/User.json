@@ -1,10 +1,10 @@
 {
     "fields": {
-        "acceptanceStatus": "Stare Acceptare",
-        "acceptanceStatusMeetings": "Stare Acceptare (Întâlniri)",
-        "acceptanceStatusCalls": "Stare Acceptare (Apeluri)"
+        "acceptanceStatus": "Stare de acceptare",
+        "acceptanceStatusMeetings": "Stare de acceptare (întâlniri)",
+        "acceptanceStatusCalls": "Stare de acceptare (apeluri)"
     },
     "links": {
-        "targetLists": "Liste Țintă"
+        "targetLists": "Liste de ținte"
     }
 }

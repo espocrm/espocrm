@@ -1,41 +1,67 @@
 {
     "fields": {
-        "post": "Publică",
+        "post": "Postare",
         "attachments": "Atașamente",
         "targetType": "Țintă",
         "teams": "Echipe",
         "users": "Utilizatori",
-        "portals": "Portale",
+        "portals": "Portaluri",
         "type": "Tip",
-        "isGlobal": "Este Global",
-        "isInternal": "Este Intern (nu pentru utilizatori interni)",
-        "related": "Legat",
-        "createdByGender": "Creat de genul",
+        "isGlobal": "Global",
+        "isInternal": "Intern (pentru utilizatorii interni)",
+        "isPinned": "Fixat",
+        "related": "Asociat",
+        "createdByGender": "Genul autorului",
         "data": "Date",
         "number": "Număr"
     },
     "filters": {
-        "all": "Tot",
+        "all": "Toate",
         "posts": "Postări",
-        "updates": "Actualizări"
+        "updates": "Actualizări",
+        "activity": "Activitate"
     },
     "options": {
         "targetType": {
             "self": "către mine",
-            "users": "către utilizatori anume",
-            "teams": "către echipe anume",
+            "users": "către anumiți utilizatori",
+            "teams": "către anumite echipe",
             "all": "către toți utilizatorii interni",
             "portals": "către utilizatorii portalului"
         },
         "type": {
-            "Post": "Postare"
+            "Post": "Postare",
+            "Create": "Creare",
+            "CreateRelated": "Creare înregistrare asociată",
+            "Update": "Actualizare",
+            "Status": "Stare",
+            "Assign": "Alocare",
+            "Relate": "Asociere",
+            "Unrelate": "Dezasociere",
+            "EmailReceived": "Email primit",
+            "EmailSent": "Email trimis"
         }
     },
+    "labels": {
+        "View Posts": "Vezi postările",
+        "View Attachments": "Vezi atașamentele",
+        "View Activity": "Vezi activitatea",
+        "Pin": "Fixează",
+        "Unpin": "Anulează fixarea",
+        "Pinned": "Fixat",
+        "Quote Reply": "Răspunde cu citat"
+    },
     "messages": {
-        "writeMessage": "Scrieți mesajul aici"
+        "writeMessage": "Scrieți mesajul aici",
+        "pinnedMaxCountExceeded": "Nu se pot fixa mai multe note. Numărul maxim permis este {count}."
     },
     "links": {
-        "superParent": "Super Părinte",
-        "related": "Legat"
+        "portals": "Portaluri",
+        "attachments": "Atașamente",
+        "superParent": "Superpărinte",
+        "related": "Asociat"
+    },
+    "otherFields": {
+        "to": "Către"
     }
 }
