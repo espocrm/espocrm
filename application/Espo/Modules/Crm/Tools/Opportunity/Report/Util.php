@@ -85,9 +85,10 @@ class Util
         $stageList = $this->metadata->get('entityDefs.Opportunity.fields.stage.options', []);
 
         foreach ($stageList as $stage) {
-            $value = $probabilityMap[$stage] ?? 0;
+            $value = $probabilityMap[$stage] ?? null;
 
-            if (!$value) {
+            // A stage with an empty probability is not lost.
+            if ($value === 0 || $value === 0.0) {
                 $list[] = $stage;
             }
         }
