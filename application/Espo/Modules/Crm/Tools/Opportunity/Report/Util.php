@@ -30,23 +30,17 @@
 namespace Espo\Modules\Crm\Tools\Opportunity\Report;
 
 use Espo\Core\Utils\Metadata;
-use Espo\Modules\Crm\Entities\Opportunity as OpportunityEntity;
+use Espo\Modules\Crm\Entities\Opportunity;
 use Espo\ORM\EntityManager;
 use Espo\ORM\Name\Attribute;
 use Espo\ORM\Query\SelectBuilder;
 
 class Util
 {
-    private Metadata $metadata;
-    private EntityManager $entityManager;
-
     public function __construct(
-        Metadata $metadata,
-        EntityManager $entityManager
-    ) {
-        $this->metadata = $metadata;
-        $this->entityManager = $entityManager;
-    }
+        private Metadata $metadata,
+        private EntityManager $entityManager,
+    ) {}
 
     /**
      * A grouping-by with distinct will give wrong results. Need to use sub-query.
@@ -62,13 +56,13 @@ class Util
         $subQuery = $this->entityManager
             ->getQueryBuilder()
             ->select()
-            ->from(OpportunityEntity::ENTITY_TYPE)
+            ->from(Opportunity::ENTITY_TYPE)
             ->select(Attribute::ID)
             ->where($whereClause)
             ->build();
 
         $queryBuilder->where([
-            'id=s' => $subQuery,
+            Attribute::ID . '=s' => $subQuery,
         ]);
     }
 
@@ -79,15 +73,13 @@ class Util
     {
         $list = [];
 
-        $probabilityMap =  $this->metadata
-            ->get(['entityDefs', OpportunityEntity::ENTITY_TYPE, 'fields', 'stage', 'probabilityMap']) ?? [];
+        $probabilityMap = $this->getProbabilityMap();
 
-        $stageList = $this->metadata->get('entityDefs.Opportunity.fields.stage.options', []);
+        $stageList = $this->getStageList();
 
         foreach ($stageList as $stage) {
             $value = $probabilityMap[$stage] ?? null;
 
-            // A stage with an empty probability is not lost.
             if ($value === 0 || $value === 0.0) {
                 $list[] = $stage;
             }
@@ -103,10 +95,9 @@ class Util
     {
         $list = [];
 
-        $probabilityMap =  $this->metadata
-            ->get(['entityDefs', OpportunityEntity::ENTITY_TYPE, 'fields', 'stage', 'probabilityMap']) ?? [];
+        $probabilityMap = $this->getProbabilityMap();
 
-        $stageList = $this->metadata->get('entityDefs.Opportunity.fields.stage.options', []);
+        $stageList = $this->getStageList();
 
         foreach ($stageList as $stage) {
             $value = $probabilityMap[$stage] ?? 0;
@@ -117,5 +108,22 @@ class Util
         }
 
         return $list;
+    }
+
+    /**
+     * @return array<string, int|float|null>
+     */
+    private function getProbabilityMap(): mixed
+    {
+        return $this->metadata
+            ->get(['entityDefs', Opportunity::ENTITY_TYPE, 'fields', 'stage', 'probabilityMap']) ?? [];
+    }
+
+    /**
+     * @return string[]
+     */
+    private function getStageList(): mixed
+    {
+        return $this->metadata->get('entityDefs.Opportunity.fields.stage.options', []);
     }
 }
