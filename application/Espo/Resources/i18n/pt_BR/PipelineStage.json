@@ -1,1 +1,13 @@
-{}
+{
+    "labels": {
+        "Create PipelineStage": "Criar estágio"
+    },
+    "fields": {
+        "order": "Ordem",
+        "pipeline": "Pipeline",
+        "mappedStatus": "Status mapeado"
+    },
+    "links": {
+        "pipeline": "Pipeline"
+    }
+}

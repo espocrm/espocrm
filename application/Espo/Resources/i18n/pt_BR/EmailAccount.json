@@ -1,6 +1,8 @@
 {
     "fields": {
         "name": "Nome",
+        "status": "Status",
+        "host": "Host",
         "username": "Usuário",
         "password": "Senha",
         "port": "Porta",
@@ -8,11 +10,12 @@
         "security": "Segurança",
         "fetchSince": "Recuperar desde",
         "emailAddress": "Endereço de E-mail",
-        "sentFolder": "Enviar pasta",
-        "storeSentEmails": "Armazenar emails enviados",
+        "sentFolder": "Pasta de Enviados",
+        "storeSentEmails": "Armazenar e-mails enviados",
         "keepFetchedEmailsUnread": "Manter e-mails buscados como não lidos",
         "emailFolder": "Colocar na Pasta",
-        "useImap": "Buscar emails",
+        "connectedAt": "Conectado em",
+        "useImap": "Buscar e-mails",
         "useSmtp": "Usar SMTP",
         "smtpHost": "Host SMTP",
         "smtpPort": "Porta SMTP",
@@ -20,30 +23,54 @@
         "smtpSecurity": "Segurança SMTP",
         "smtpAuthMechanism": "Mecanismo de Autenticação SMTP",
         "smtpUsername": "Usuário SMTP",
-        "smtpPassword": "Senha SMTP"
+        "smtpPassword": "Senha SMTP",
+        "folderMap": "Mapeamento de Pastas"
     },
     "links": {
-        "filters": "Filtros"
+        "filters": "Filtros",
+        "emails": "E-mails"
     },
     "options": {
         "status": {
             "Active": "Ativa",
             "Inactive": "Inativa"
+        },
+        "smtpAuthMechanism": {
+            "plain": "PLAIN",
+            "login": "LOGIN",
+            "crammd5": "CRAM-MD5"
+        },
+        "smtpSecurity": {
+            "SSL": "SSL/TLS",
+            "TLS": "STARTTLS"
+        },
+        "security": {
+            "SSL": "SSL/TLS",
+            "TLS": "STARTTLS"
         }
     },
     "labels": {
         "Create EmailAccount": "Criar conta de e-mail",
+        "IMAP": "IMAP",
         "Main": "Principal",
         "Test Connection": "Testar conexão",
-        "Send Test Email": "Enviar Email de Teste"
+        "Send Test Email": "Enviar E-mail de Teste",
+        "SMTP": "SMTP"
+    },
+    "presetFilters": {
+        "active": "Ativo"
     },
     "messages": {
+        "resetFetchData": "Os e-mails serão buscados novamente a partir da data especificada. Os e-mails existentes não serão duplicados.",
+        "noFolder": "A pasta mapeada não existe.",
         "couldNotConnectToImap": "Não foi possível conectar ao servidor IMAP",
-        "connectionIsOk": "Conexão está OK"
+        "connectionIsOk": "Conexão está OK",
+        "imapNotConnected": "Não foi possível conectar à [conta IMAP](#EmailAccount/view/{id})."
     },
     "tooltips": {
-        "useSmtp": "A capacidade de enviar emails.",
-        "emailAddress": "O registro do usuário (usuário designado) deve ter o mesmo endereço de email para poder usar esta conta de email para envio.",
-        "storeSentEmails": "Os emails enviados serão armazenados no servidor IMAP. O campo Endereço de email deve corresponder ao endereço de onde os emails serão enviados."
+        "useSmtp": "A capacidade de enviar e-mails.",
+        "emailAddress": "O registro do usuário (usuário designado) deve ter o mesmo endereço de e-mail para poder usar esta conta de e-mail para envio.",
+        "monitoredFolders": "Selecione as pastas IMAP a importar. Opcionalmente, mapeie-as para pastas do Espo.\n\nVocê pode adicionar a pasta 'Enviados' para sincronizar e-mails enviados a partir de um cliente de e-mail externo.",
+        "storeSentEmails": "Os e-mails enviados serão armazenados no servidor IMAP. O campo Endereço de e-mail deve corresponder ao endereço de onde os e-mails serão enviados."
     }
 }

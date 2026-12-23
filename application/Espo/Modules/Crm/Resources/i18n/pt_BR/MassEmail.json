@@ -1,27 +1,28 @@
 {
     "fields": {
         "name": "Nome",
-        "storeSentEmails": "Armazenar emails enviados",
+        "status": "Status",
+        "storeSentEmails": "Armazenar e-mails enviados",
         "startAt": "Data de Início",
-        "fromAddress": "Do Endereço",
-        "fromName": "De Nome",
+        "fromAddress": "Endereço do Remetente",
+        "fromName": "Nome do Remetente",
         "replyToAddress": "Endereço de Resposta",
-        "replyToName": "Responder para Nome",
+        "replyToName": "Nome para Resposta",
         "campaign": "Campanha",
-        "emailTemplate": "Template de email",
-        "inboundEmail": "Conta de Email",
-        "targetLists": "Listas de Alvo",
-        "excludingTargetLists": "Excluindo Listas de Alvo",
+        "emailTemplate": "Template de e-mail",
+        "inboundEmail": "Conta de E-mail",
+        "targetLists": "Listas de Alvos",
+        "excludingTargetLists": "Excluindo Listas de Alvos",
         "optOutEntirely": "Cancelado Completamente",
         "smtpAccount": "Conta SMTP"
     },
     "links": {
-        "targetLists": "Listas de Alvo",
+        "targetLists": "Listas de Alvos",
         "excludingTargetLists": "Excluindo Listas de Alvos",
         "queueItems": "Itens da Fila",
         "campaign": "Campanha",
-        "emailTemplate": "Modelo de Email",
-        "inboundEmail": "Conta de Email"
+        "emailTemplate": "Modelo de E-mail",
+        "inboundEmail": "Conta de E-mail"
     },
     "options": {
         "status": {
@@ -34,23 +35,24 @@
         }
     },
     "labels": {
-        "Create MassEmail": "Criar email em massa",
+        "Create MassEmail": "Criar e-mail em massa",
         "Send Test": "Enviar Teste",
         "System SMTP": "SMTP do sistema",
         "system": "sistema",
         "group": "grupo"
     },
     "messages": {
-        "selectAtLeastOneTarget": "Selecione pelo menos um destino.",
-        "testSent": "Email(s) de teste que devem ser enviados"
+        "selectAtLeastOneTarget": "Selecione pelo menos um alvo.",
+        "testSent": "Os e-mails de teste devem ter sido enviados"
     },
     "tooltips": {
         "optOutEntirely": "Os endereços de e-mail de destinatários que cancelaram a assinatura serão marcados como desativados e não receberão mais e-mails em massa.",
-        "targetLists": "Destinos que devem receber mensagens.",
-        "excludingTargetLists": "Destinos que não devem receber mensagens.",
-        "storeSentEmails": "Os emails serão armazenados no CRM."
+        "targetLists": "Alvos que devem receber mensagens.",
+        "excludingTargetLists": "Alvos que não devem receber mensagens.",
+        "storeSentEmails": "Os e-mails serão armazenados no CRM."
     },
     "presetFilters": {
+        "actual": "Ativo",
         "complete": "Completo"
     }
 }

@@ -1,10 +1,10 @@
 {
     "fields": {
         "name": "Nome",
-        "emailAddress": "Endereço de Email",
-        "team": "Time",
-        "status": "Estado",
-        "assignToUser": "Atribuir para Usuário",
+        "emailAddress": "Endereço de E-mail",
+        "team": "Time Alvo",
+        "status": "Status",
+        "assignToUser": "Atribuir ao Usuário",
         "host": "Servidor",
         "username": "Nome de Usuário",
         "password": "Senha",
@@ -24,9 +24,11 @@
         "addAllTeamUsers": "Para todos os usuários do time",
         "teams": "Times",
         "sentFolder": "Pasta Enviados",
-        "storeSentEmails": "Guardar Emails Enviados",
-        "keepFetchedEmailsUnread": "Manter Emails Buscados Não Lidos",
-        "useImap": "Buscar emails",
+        "storeSentEmails": "Guardar E-mails Enviados",
+        "keepFetchedEmailsUnread": "Manter E-mails Buscados Não Lidos",
+        "connectedAt": "Conectado em",
+        "excludeFromReply": "Excluir da resposta",
+        "useImap": "Buscar e-mails",
         "useSmtp": "Usar SMTP",
         "smtpHost": "Servidor SMTP",
         "smtpPort": "Porta SMTP",
@@ -35,28 +37,36 @@
         "smtpAuthMechanism": "Mecanismo de autenticação SMTP",
         "smtpUsername": "Nome de Usuário SMTP",
         "smtpPassword": "Senha SMTP",
-        "fromName": "De Nome",
+        "fromName": "Nome do Remetente",
         "smtpIsShared": "SMTP é Compartilhado",
-        "smtpIsForMassEmail": "SMTP é para email em massa",
-        "groupEmailFolder": "Pasta de Email do Grupo"
+        "smtpIsForMassEmail": "SMTP é para e-mail em massa",
+        "groupEmailFolder": "Pasta de E-mail do Grupo",
+        "isSystem": "É do sistema"
     },
     "tooltips": {
+        "isSystem": "É a conta de e-mail do sistema.",
         "useSmtp": "A capacidade de enviar e-mails.",
-        "reply": "Notificar rementente que seus e-mails foram recebidos.",
-        "caseDistribution": "Como os atendimentos serão distribuídos. Assinados diretamente ao usuário ou entregues ao time.",
+        "reply": "Notificar os remetentes de que seus e-mails foram recebidos.\n\n Apenas um e-mail será enviado a cada destinatário durante um determinado período de tempo, para evitar loops.",
+        "createCase": "Criar atendimentos automaticamente a partir dos e-mails recebidos.",
+        "replyToAddress": "Para direcionar as respostas para esta conta de e-mail, especifique o endereço de e-mail desta conta.",
+        "caseDistribution": "Como os atendimentos serão distribuídos. Atribuídos diretamente ao usuário ou entre os membros do time.",
         "assignToUser": "Usuário responsável pelos e-mails/atendimentos.",
         "team": "Time que será relacionado aos e-mails/atendimentos.",
-        "teams": "Os emails do Time serão atribuídos.",
+        "teams": "Times aos quais os e-mails serão atribuídos.",
         "targetUserPosition": "Define a posição dos usuários para quem serão distribuídos os atendimentos.",
-        "addAllTeamUsers": "Os emails aparecerão na caixa de entrada de todos os usuários dos times especificados.",
+        "addAllTeamUsers": "Os e-mails aparecerão na caixa de entrada de todos os usuários dos times especificados.",
         "monitoredFolders": "Várias pastas devem ser separadas por vírgula.",
-        "storeSentEmails": "Os emails enviados serão armazenados no servidor IMAP.",
-        "groupEmailFolder": "Coloque os e-mails recebidos em uma pasta de grupo."
+        "smtpIsShared": "Se marcado, os usuários poderão enviar e-mails usando este SMTP. A disponibilidade é controlada pelas Funções, através da Permissão da Conta de E-mail do Grupo.",
+        "smtpIsForMassEmail": "Se marcado, o SMTP estará disponível para e-mail em massa.",
+        "storeSentEmails": "Os e-mails enviados serão armazenados no servidor IMAP.",
+        "groupEmailFolder": "Coloque os e-mails recebidos em uma pasta de grupo.",
+        "excludeFromReply": "Ao responder a e-mails enviados para o endereço de e-mail desta conta, esse endereço não será adicionado ao CC.\n\nObserve que, ao ativar este parâmetro, o endereço de e-mail desta conta ficará exposto aos usuários que têm acesso ao envio de e-mails."
     },
     "links": {
         "filters": "Filtros",
+        "emails": "E-mails",
         "assignToUser": "Atribuir ao Usuário",
-        "groupEmailFolder": "Pasta de Email do Grupo"
+        "groupEmailFolder": "Pasta de E-mail do Grupo"
     },
     "options": {
         "status": {
@@ -68,14 +78,29 @@
             "Direct-Assignment": "Atribuição Direta",
             "Round-Robin": "Rodízio",
             "Least-Busy": "Menos Ocupado"
+        },
+        "smtpAuthMechanism": {
+            "plain": "PLAIN",
+            "login": "LOGIN",
+            "crammd5": "CRAM-MD5"
+        },
+        "smtpSecurity": {
+            "SSL": "SSL/TLS",
+            "TLS": "STARTTLS"
+        },
+        "security": {
+            "SSL": "SSL/TLS",
+            "TLS": "STARTTLS"
         }
     },
     "labels": {
-        "Create InboundEmail": "Criar E-mail de Entrada",
+        "Create InboundEmail": "Criar Conta de E-mail",
+        "IMAP": "IMAP",
         "Actions": "Ações",
         "Main": "Principal"
     },
     "messages": {
-        "couldNotConnectToImap": "Não foi possível conectar ao servidor IMAP"
+        "couldNotConnectToImap": "Não foi possível conectar ao servidor IMAP",
+        "imapNotConnected": "Não foi possível conectar à [conta IMAP](#InboundEmail/view/{id}) de grupo."
     }
 }

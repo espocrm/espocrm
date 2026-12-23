@@ -9,10 +9,12 @@
         "name": "Nome",
         "emailAddress": "E-mail",
         "title": "Cargo",
+        "website": "Website",
         "phoneNumber": "Telefone",
         "accountName": "Conta",
         "doNotCall": "Não Ligar",
         "address": "Endereço",
+        "status": "Status",
         "source": "Origem",
         "opportunityAmount": "Valor da Oportunidade",
         "opportunityAmountConverted": "Valor da Oportunidade (convertido)",
@@ -22,24 +24,26 @@
         "createdOpportunity": "Oportunidade",
         "convertedAt": "Convertido Em",
         "campaign": "Campanha",
-        "targetLists": "Listas de Alvo",
-        "targetList": "Lista Alvo",
+        "targetLists": "Listas de Alvos",
+        "targetList": "Lista de Alvos",
         "industry": "Ramo de Atividade",
         "acceptanceStatus": "Status de Aceitação",
         "opportunityAmountCurrency": "Moeda do Valor da Oportunidade",
         "acceptanceStatusMeetings": "Status de Aceitação (Reuniões)",
         "acceptanceStatusCalls": "Status de Aceitação (Ligações)",
-        "originalEmail": "Email Original"
+        "originalEmail": "E-mail Original",
+        "pipeline": "Pipeline"
     },
     "links": {
-        "targetLists": "Lista de Alvos",
+        "targetLists": "Listas de Alvos",
         "campaignLogRecords": "Logs das Campanhas",
         "campaign": "Campanha",
         "createdAccount": "Conta",
         "createdContact": "Contato",
         "createdOpportunity": "Oportunidade",
-        "cases": "Casos",
-        "documents": "Documentos"
+        "cases": "Atendimentos",
+        "documents": "Documentos",
+        "pipeline": "Pipeline"
     },
     "options": {
         "status": {
@@ -55,7 +59,7 @@
             "Email": "E-mail",
             "Existing Customer": "Cliente Existente",
             "Partner": "Parceiro",
-            "Public Relations": "Relacionamento",
+            "Public Relations": "Relações Públicas",
             "Web Site": "Website",
             "Campaign": "Campanha",
             "Other": "Outro"
@@ -63,6 +67,7 @@
     },
     "presetFilters": {
         "active": "Ativo",
+        "actual": "Aberto",
         "converted": "Convertido"
     }
 }

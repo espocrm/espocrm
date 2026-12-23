@@ -1,27 +1,31 @@
 {
     "fields": {
         "name": "Nome",
-        "roles": "Regras",
+        "roles": "Funções",
         "layoutSet": "Conjunto de Layout",
         "workingTimeCalendar": "Calendário de Horário de Trabalho",
-        "positionList": "Lista de Posições"
+        "positionList": "Lista de Posições",
+        "userRole": "Função do usuário"
     },
     "links": {
         "users": "Usuários",
         "notes": "Notas",
-        "roles": "Regras",
+        "roles": "Funções",
         "layoutSet": "Conjunto de Layout",
         "workingTimeCalendar": "Calendário de Horário de Trabalho",
-        "inboundEmails": "Contas de Email do Grupo",
-        "groupEmailFolders": "Pastas de Email de Grupo"
+        "inboundEmails": "Contas de E-mail do Grupo",
+        "groupEmailFolders": "Pastas de E-mail de Grupo"
     },
     "tooltips": {
-        "workingTimeCalendar": "Um calendário será aplicado aos usuários que têm essa equipe definida como uma equipe padrão.",
-        "layoutSet": "Permite definir layouts diferentes dos padrões. O conjunto de layouts será aplicado aos usuários que tiverem essa equipe definida como equipe padrão.",
-        "roles": "Funções de acesso. Os usuários desta equipe obtêm o nível de controle de acesso a partir das funções especificadas.",
-        "positionList": "Vagas disponíveis nesta equipe. Por exemplo, vendedor, gerente."
+        "workingTimeCalendar": "Um calendário será aplicado aos usuários que têm este time definido como Time Padrão.",
+        "layoutSet": "Permite definir layouts diferentes dos padrões. O conjunto de layouts será aplicado aos usuários que tiverem este time definido como Time Padrão.",
+        "roles": "Funções de acesso. Os usuários deste time obtêm o nível de controle de acesso a partir das funções especificadas.",
+        "positionList": "Posições disponíveis neste time. Por exemplo, vendedor, gerente."
     },
     "labels": {
         "Create Team": "Criar Time"
+    },
+    "messages": {
+        "cannotRemoveWithUsers": "Não é possível remover o time, pois ele tem usuários."
     }
 }

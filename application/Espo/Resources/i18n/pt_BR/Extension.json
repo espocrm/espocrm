@@ -11,6 +11,7 @@
         "Install": "Instalar"
     },
     "messages": {
-        "uninstalled": "A extensão {name} foi desinstalada"
+        "uninstalled": "A extensão {name} foi desinstalada",
+        "fileExceedsMaxUploadSize": "O tamanho do arquivo excede o tamanho máximo de upload {maxSize}. Considere aumentar o `post_max_size` ou instalar a extensão via CLI."
     }
 }

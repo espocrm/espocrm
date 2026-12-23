@@ -11,13 +11,21 @@
         "weekday3": "Qua",
         "weekday4": "Qui",
         "weekday5": "Sex",
-        "weekday6": "Sab",
+        "weekday6": "Sáb",
         "weekday0TimeRanges": "Programação de domingo",
         "weekday1TimeRanges": "Programação de segunda-feira",
         "weekday2TimeRanges": "Programação de terça-feira",
         "weekday3TimeRanges": "Programação de quarta-feira",
         "weekday4TimeRanges": "Programação de quinta-feira",
         "weekday5TimeRanges": "Programação de sexta-feira",
-        "weekday6TimeRanges": "Programação de sábado"
+        "weekday6TimeRanges": "Programação de sábado",
+        "isDefault": "É padrão"
+    },
+    "links": {
+        "users": "Usuários",
+        "ranges": "Exceções"
+    },
+    "tooltips": {
+        "isDefault": "Indica se este calendário é o padrão do sistema. O calendário de horário de trabalho padrão pode ser configurado em: Administração > Configurações > Calendário de horário de trabalho."
     }
 }

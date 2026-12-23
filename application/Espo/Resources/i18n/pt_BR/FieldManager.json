@@ -3,7 +3,8 @@
         "Dynamic Logic": "Lógica Dinâmica",
         "Name": "Nome",
         "Label": "Rótulo",
-        "Type": "Tipo"
+        "Type": "Tipo",
+        "View Details": "Ver detalhes"
     },
     "options": {
         "dateTimeDefault": {
@@ -45,6 +46,7 @@
             "javascript: return this.dateTime.getDateShiftedFromToday(8, 'days');": "+8 dias",
             "javascript: return this.dateTime.getDateShiftedFromToday(9, 'days');": "+9 dias",
             "javascript: return this.dateTime.getDateShiftedFromToday(10, 'days');": "+10 dias",
+            "javascript: return this.dateTime.getDateShiftedFromToday(30, 'days');": "+30 dias",
             "javascript: return this.dateTime.getDateShiftedFromToday(1, 'weeks');": "+1 semana",
             "javascript: return this.dateTime.getDateShiftedFromToday(2, 'weeks');": "+2 semanas",
             "javascript: return this.dateTime.getDateShiftedFromToday(3, 'weeks');": "+3 semanas",
@@ -62,40 +64,56 @@
             "javascript: return this.dateTime.getDateShiftedFromToday(1, 'year');": "+1 ano"
         },
         "barcodeType": {
-            "pharmacode": "Código Farmacêutico",
+            "EAN13": "EAN-13",
+            "EAN8": "EAN-8",
+            "EAN5": "EAN-5",
+            "EAN2": "EAN-2",
+            "UPC": "UPC (A)",
+            "UPCE": "UPC (E)",
+            "pharmacode": "Pharmacode",
             "QRcode": "Código QR"
         },
         "globalRestrictions": {
             "forbidden": "Proibido",
             "internal": "Interno",
             "onlyAdmin": "Somente Admin",
-            "readOnly": "Somente Leitura"
+            "readOnly": "Somente Leitura",
+            "nonAdminReadOnly": "Somente leitura para não administradores"
         }
     },
     "tooltips": {
+        "notLockable": "Se ativado, este campo permanece editável quando o registro está bloqueado.",
+        "imageCapture": "Especifica qual câmera usar para a captura de imagens.",
         "optionsReference": "Reutilize opções de outro campo.",
         "currencyDecimal": "Use o tipo DB decimal. No aplicativo, os valores serão representados como strings. Marque este parâmetro se a precisão for necessária.",
         "cutHeight": "Um texto maior que um valor especificado será cortado com um botão 'mostrar mais'.",
+        "urlStrip": "Remove o protocolo e a barra final.",
         "audited": "As atualizações serão registradas no stream.",
         "required": "Campo será obrigatório. Não pode ficar vazio.",
         "default": "O valor será definido por padrão na criação.",
         "min": "Valor mínimo aceitável.",
         "max": "Valor máximo aceitável.",
+        "seeMoreDisabled": "Se não estiver marcado, os textos longos serão encurtados.",
         "lengthOfCut": "Qual o tamanho do texto antes de ser cortado.",
         "maxLength": "Comprimento máximo aceitável do texto.",
         "before": "O valor de data deve ser anterior ao valor de data do campo especificado.",
         "after": "O valor de data deve ser posterior ao valor de data do campo especificado.",
         "readOnly": "O valor do campo não pode ser especificado pelo usuário. Mas pode ser calculado pela fórmula.",
+        "readOnlyAfterCreate": "O valor do campo pode ser especificado ao criar um novo registro. Depois disso, o campo passa a ser somente leitura. Ele ainda pode ser calculado por fórmula.",
+        "preview": "Mostra o botão de pré-visualização. Aplicável se o Markdown estiver ativado.",
         "fileAccept": "Quais tipos de arquivo aceitar. É possível adicionar itens personalizados.",
-        "barcodeLastChar": "Para o tipo EAN-13",
+        "barcodeLastChar": "Para o tipo EAN-13.",
         "maxFileSize": "Se vazio ou 0, não há limite.",
         "conversionDisabled": "A ação de conversão de moeda não será aplicada a este campo.",
         "pattern": "Uma expressão regular para verificar um valor de campo. Defina uma expressão ou selecione uma predefinida.",
         "options": "Uma lista de valores possíveis e seus rótulos.",
+        "itemsEditable": "Os itens podem ser editados. Aplicável somente se nenhuma opção for especificada.",
         "optionsArray": "Uma lista de valores possíveis e seus rótulos. Se for vazio, o campo permitirá a inserção de valores personalizados.",
         "maxCount": "Número máximo de itens permitidos para serem selecionados.",
         "displayAsList": "Cada item em uma nova linha.",
-        "optionsVarchar": "Uma lista de valores de preenchimento automático."
+        "optionsVarchar": "Uma lista de valores de preenchimento automático.",
+        "linkReadOnly": "O valor do campo não pode ser especificado pelo usuário. Mas pode ser calculado por fórmula.\n\nTambém desativa a possibilidade de criar um registro relacionado a partir dos painéis de relacionamento.",
+        "relateOnImport": "Ao importar com este campo, o registro será automaticamente relacionado ao registro estrangeiro correspondente. Use este recurso somente se o campo estrangeiro for considerado único."
     },
     "fieldParts": {
         "address": {
@@ -122,6 +140,7 @@
     },
     "fieldInfo": {
         "varchar": "Texto de linha única.",
+        "decimal": "Um número decimal com precisão de ponto fixo.",
         "enum": "Selectbox, só um valor pode ser selecionado.",
         "text": "Um texto de várias linhas com suporte a markdown.",
         "date": "Data sem hora.",
@@ -143,7 +162,22 @@
         "number": "Um número de incremento automático do tipo de string com um possível prefixo e comprimento determinado.",
         "autoincrement": "Um número inteiro de incremento automático gerado somente leitura.",
         "barcode": "Um código de barras. Pode ser impresso em PDF.",
+        "email": "Um conjunto de endereços de e-mail com seus parâmetros: Cancelado (opt-out), Inválido, Primário.",
+        "phone": "Um conjunto de números de telefone com seus parâmetros: Tipo, Cancelado (opt-out), Inválido, Primário.",
         "foreign": "Um campo de um registro relacionado. Somente leitura.",
-        "linkMultiple": "Um conjunto de registros relacionados por meio do relacionamento Has-Many (many-to-many ou one-to-manys). Nem todos os relacionamentos têm seus campos de links múltiplos. Somente aqueles fazem isso, onde o(s) parâmetro(s) Link-Multiple está(ão) habilitado(s)."
+        "link": "Um registro relacionado por meio do relacionamento Belongs-To (many-to-one ou one-to-one).",
+        "linkParent": "Um registro relacionado por meio do relacionamento Belongs-To-Parent. Pode ser de diferentes tipos de entidade.",
+        "linkMultiple": "Um conjunto de registros relacionados por meio do relacionamento Has-Many (many-to-many ou one-to-many). Nem todos os relacionamentos têm seus campos de links múltiplos. Somente aqueles em que o(s) parâmetro(s) Link-Multiple está(ão) habilitado(s)."
+    },
+    "messages": {
+        "fieldCreatedAddToLayouts": "O campo foi criado. Agora, você pode adicioná-lo aos [layouts]({link})",
+        "confirmRemove": "Tem certeza de que deseja remover o campo *{field}*?\n\nA remoção do campo não remove os dados do banco de dados. Os dados serão removidos do banco de dados se você executar uma reconstrução completa (hard rebuild).",
+        "fieldNameIsNotAllowed": "O nome de campo '{field}' não é permitido.",
+        "fieldAlreadyExists": "O campo '{field}' já existe em '{entityType}'.",
+        "linkWithSameNameAlreadyExists": "Já existe um link com o nome '{field}' em '{entityType}'.",
+        "namingFieldLinkConflict": "O nome '{field}' está em conflito com um link."
+    },
+    "otherFields": {
+        "attributes": "Atributos"
     }
 }

@@ -4,15 +4,16 @@
         "validationFailures": "Falhas de Validação",
         "import": "Importar",
         "rowIndex": "Índice de Linha",
-        "exportRowIndex": "Exportar índice de linha",
+        "exportRowIndex": "Índice de Linha na Exportação",
         "lineNumber": "Número da Linha",
-        "exportLineNumber": "Exportar Número da Linha",
+        "exportLineNumber": "Número da Linha na Exportação",
         "row": "Linha",
         "entityType": "Tipo de Entidade"
     },
     "options": {
         "type": {
             "Validation": "Validação",
+            "Access": "Acesso",
             "Not-Found": "Não encontrado"
         }
     },

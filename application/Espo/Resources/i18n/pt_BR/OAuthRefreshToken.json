@@ -1,0 +1,25 @@
+{
+    "fields": {
+        "hash": "Hash",
+        "status": "Status",
+        "client": "Cliente",
+        "user": "Usuário",
+        "accessToken": "Token de acesso",
+        "expiresAt": "Expira em"
+    },
+    "links": {
+        "accessToken": "Token de acesso",
+        "client": "Cliente",
+        "user": "Usuário"
+    },
+    "options": {
+        "status": {
+            "Active": "Ativo",
+            "Revoked": "Revogado",
+            "Expired": "Expirado"
+        }
+    },
+    "massActions": {
+        "revoke": "Revogar"
+    }
+}

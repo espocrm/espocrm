@@ -2,12 +2,13 @@
     "fields": {
         "name": "Nome",
         "description": "Descrição",
+        "status": "Status",
         "type": "Tipo",
         "startDate": "Data de início",
         "endDate": "Data de fim",
-        "targetLists": "Lista de Alvos",
-        "excludingTargetLists": "Excluindo Lista de Alvos",
-        "sentCount": "Enviar",
+        "targetLists": "Listas de Alvos",
+        "excludingTargetLists": "Excluindo Listas de Alvos",
+        "sentCount": "Enviados",
         "openedCount": "Abertos",
         "clickedCount": "Clicados",
         "optedOutCount": "Cancelamentos",
@@ -17,10 +18,10 @@
         "softBouncedCount": "Soft Bounce",
         "leadCreatedCount": "Leads Criados",
         "revenue": "Receita",
-        "revenueConverted": "Revenda (convertida)",
+        "revenueConverted": "Receita (convertida)",
         "budget": "Orçamento",
         "budgetConverted": "Orçamento (convertido)",
-        "budgetCurrency": "Moeda do Budget",
+        "budgetCurrency": "Moeda do Orçamento",
         "contactsTemplate": "Modelo de Contatos",
         "leadsTemplate": "Modelo de Leads",
         "accountsTemplate": "Modelo de Contas",
@@ -28,12 +29,14 @@
         "mailMergeOnlyWithAddress": "Pular registros sem endereço preenchido"
     },
     "links": {
-        "targetLists": "Lista de alvos",
-        "excludingTargetLists": "Excluindo Lista de Alvos",
+        "targetLists": "Listas de Alvos",
+        "excludingTargetLists": "Excluindo Listas de Alvos",
         "accounts": "Contas",
         "contacts": "Contatos",
+        "leads": "Leads",
         "opportunities": "Oportunidades",
-        "massEmails": "Email em Massa",
+        "campaignLogRecords": "Log",
+        "massEmails": "E-mails em Massa",
         "trackingUrls": "URLs de Rastreio",
         "contactsTemplate": "Modelo de Contatos",
         "leadsTemplate": "Modelo de Leads",
@@ -43,8 +46,11 @@
     "options": {
         "type": {
             "Email": "E-mail",
+            "Informational Email": "E-mail informativo",
+            "Web": "Web",
             "Television": "Televisão",
             "Radio": "Rádio",
+            "Newsletter": "Newsletter",
             "Mail": "Correio"
         },
         "status": {
@@ -56,14 +62,16 @@
     },
     "labels": {
         "Create Campaign": "Criar Campanha",
-        "Target Lists": "Lista de Alvos",
+        "Target Lists": "Listas de Alvos",
         "Statistics": "Estatísticas",
+        "hard": "hard",
+        "soft": "soft",
         "Unsubscribe": "Cancelar Subscrição",
-        "Mass Emails": "Emails em Massa",
-        "Email Templates": "Templates de email",
+        "Mass Emails": "E-mails em Massa",
+        "Email Templates": "Templates de e-mail",
         "Unsubscribe again": "Cancelar inscrição novamente",
         "Subscribe again": "Inscreva-se novamente",
-        "Create Target List": "Criar Lista de Alvo",
+        "Create Target List": "Criar Lista de Alvos",
         "Mail Merge": "Mala Direta",
         "Generate Mail Merge PDF": "Gerar PDF de mala direta"
     },
@@ -71,7 +79,8 @@
         "active": "Ativa"
     },
     "messages": {
-        "unsubscribed": "Você foi descadastrado de nossa lista de emails.",
+        "cannotChangeType": "Não é possível alterar o tipo.",
+        "unsubscribed": "Você foi descadastrado de nossa lista de e-mails.",
         "subscribedAgain": "Você está inscrito novamente."
     },
     "tooltips": {

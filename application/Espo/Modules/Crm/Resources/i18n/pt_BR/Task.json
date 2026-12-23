@@ -1,22 +1,27 @@
 {
     "fields": {
+        "name": "Nome",
         "parent": "Relação",
+        "status": "Status",
         "dateStart": "Data de Início",
-        "dateEnd": "Até a Data",
+        "dateEnd": "Data de Vencimento",
         "dateStartDate": "Data de Início (dia todo)",
         "dateEndDate": "Data Final (dia todo)",
         "priority": "Prioridade",
         "description": "Descrição",
         "isOverdue": "Atrasada",
         "account": "Conta",
+        "dateCompleted": "Data de conclusão",
         "attachments": "Anexos",
         "reminders": "Lembretes",
-        "contact": "Contato"
+        "contact": "Contato",
+        "originalEmail": "E-mail original"
     },
     "links": {
         "attachments": "Anexos",
         "account": "Conta",
-        "contact": "Contato"
+        "contact": "Contato",
+        "email": "E-mail"
     },
     "options": {
         "status": {
@@ -28,6 +33,7 @@
         },
         "priority": {
             "Low": "Baixa",
+            "Normal": "Normal",
             "High": "Alta",
             "Urgent": "Urgente"
         }
@@ -38,6 +44,7 @@
         "overdue": "atrasado"
     },
     "presetFilters": {
+        "actual": "Aberto",
         "completed": "Completa",
         "deferred": "Adiada",
         "todays": "Hoje",

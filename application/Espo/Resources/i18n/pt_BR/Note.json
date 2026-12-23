@@ -9,35 +9,59 @@
         "type": "Tipo",
         "isGlobal": "É Global",
         "isInternal": "É interno (para usuários internos)",
+        "isPinned": "Está fixado",
         "related": "Relacionado",
         "createdByGender": "Criado por Gênero",
-        "data": "Dado",
+        "data": "Dados",
         "number": "Número"
     },
     "filters": {
         "all": "Todos",
+        "posts": "Postagens",
         "updates": "Atualizações",
         "activity": "Atividade"
     },
     "options": {
+        "targetType": {
+            "self": "O próprio",
+            "users": "Usuários",
+            "teams": "Times",
+            "all": "Todos os usuários internos",
+            "portals": "Usuários do Portal"
+        },
         "type": {
             "Post": "Postagem",
             "Create": "Criar",
+            "CreateRelated": "Criar relacionado",
             "Update": "Atualizar",
-            "EmailReceived": "Email recebido",
-            "EmailSent": "Email enviado"
+            "Status": "Status",
+            "Assign": "Atribuir",
+            "Relate": "Relacionar",
+            "Unrelate": "Desvincular",
+            "EmailReceived": "E-mail recebido",
+            "EmailSent": "E-mail enviado"
         }
     },
     "labels": {
         "View Posts": "Ver Postagens",
-        "View Activity": "Ver atividade"
+        "View Attachments": "Ver anexos",
+        "View Activity": "Ver atividade",
+        "Pin": "Fixar",
+        "Unpin": "Desafixar",
+        "Pinned": "Fixado",
+        "Quote Reply": "Responder com citação"
     },
     "messages": {
-        "writeMessage": "Escreva sua mensagem aqui"
+        "writeMessage": "Escreva sua mensagem aqui",
+        "pinnedMaxCountExceeded": "Não é possível fixar mais notas. O número máximo permitido é {count}."
     },
     "links": {
         "portals": "Portais",
         "attachments": "Anexos",
+        "superParent": "Super Pai",
         "related": "Relacionado"
+    },
+    "otherFields": {
+        "to": "Para"
     }
 }

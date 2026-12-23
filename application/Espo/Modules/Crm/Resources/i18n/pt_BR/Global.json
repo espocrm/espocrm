@@ -3,6 +3,7 @@
         "parent": "Pai",
         "contacts": "Contatos",
         "opportunities": "Oportunidades",
+        "leads": "Leads",
         "meetings": "Reuniões",
         "calls": "Ligações",
         "tasks": "Tarefas",
@@ -12,11 +13,14 @@
         "documents": "Documentos",
         "account": "Conta",
         "opportunity": "Oportunidade",
-        "contact": "Contato"
+        "contact": "Contato",
+        "meetingsChildren": "Reuniões (filhos)",
+        "callsChildren": "Ligações (filhos)"
     },
     "scopeNames": {
         "Account": "Conta",
         "Contact": "Contato",
+        "Lead": "Lead",
         "Target": "Alvo",
         "Opportunity": "Oportunidade",
         "Meeting": "Reunião",
@@ -29,16 +33,18 @@
         "Campaign": "Campanha",
         "TargetList": "Lista de Alvos",
         "MassEmail": "E-mail em Massa",
-        "EmailQueueItem": "Item da Fila de Email",
+        "EmailQueueItem": "Item da Fila de E-mail",
         "CampaignTrackingUrl": "URL de Rastreamento",
         "Activities": "Atividades",
         "KnowledgeBaseArticle": "Artigo da Base de Conhecimento",
         "KnowledgeBaseCategory": "Categoria da Base de Conhecimento",
-        "CampaignLogRecord": "Registro de Log de Campanha"
+        "CampaignLogRecord": "Registro de Log de Campanha",
+        "TargetListCategory": "Categoria de Lista de Alvos"
     },
     "scopeNamesPlural": {
         "Account": "Contas",
         "Contact": "Contatos",
+        "Lead": "Leads",
         "Target": "Alvos",
         "Opportunity": "Oportunidades",
         "Meeting": "Reuniões",
@@ -47,16 +53,17 @@
         "Task": "Tarefas",
         "Case": "Atendimentos",
         "Document": "Documentos",
-        "DocumentFolder": "Pastas de Documentos ",
+        "DocumentFolder": "Pastas de Documentos",
         "Campaign": "Campanhas",
-        "TargetList": "Listas de Alvo",
+        "TargetList": "Listas de Alvos",
         "MassEmail": "E-mails em Massa",
-        "EmailQueueItem": "Itens da Fila de Email",
+        "EmailQueueItem": "Itens da Fila de E-mail",
         "CampaignTrackingUrl": "URLs de Rastreamento",
         "Activities": "Atividades",
-        "KnowledgeBaseArticle": "Base de Conhecimento ",
+        "KnowledgeBaseArticle": "Base de Conhecimento",
         "KnowledgeBaseCategory": "Categorias da base de conhecimento",
-        "CampaignLogRecord": "Registros de Log de Campanha"
+        "CampaignLogRecord": "Registros de Log de Campanha",
+        "TargetListCategory": "Categorias de Listas de Alvos"
     },
     "dashlets": {
         "Leads": "Meus Leads",
@@ -73,16 +80,18 @@
         "Activities": "Minhas Atividades"
     },
     "labels": {
+        "Schedule": "Agendar",
+        "Log": "Registrar",
         "Scheduler": "Agendador",
         "Create InboundEmail": "Criar E-mail de Entrada",
         "Activities": "Atividades",
         "History": "Histórico",
-        "Attendees": "participantes",
+        "Attendees": "Participantes",
         "Schedule Meeting": "Agendar Reunião",
         "Schedule Call": "Agendar Ligação",
         "Compose Email": "Compor E-mail",
-        "Log Meeting": "Logar Reunião",
-        "Log Call": "Logar Ligação",
+        "Log Meeting": "Registrar Reunião",
+        "Log Call": "Registrar Ligação",
         "Archive Email": "Arquivar E-mail",
         "Create Task": "Criar Tarefa",
         "Tasks": "Tarefas"
@@ -106,6 +115,12 @@
         "shippingAddressState": "Estado (Envio)",
         "shippingAddressPostalCode": "CEP (Envio)",
         "shippingAddressMap": "Mapa (Envio)"
+    },
+    "options": {
+        "reminderTypes": {
+            "Popup": "Popup",
+            "Email": "E-mail"
+        }
     },
     "notificationMessages": {
         "eventAttendee": "{user} adicionou você a {entityType} {entity}"

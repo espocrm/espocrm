@@ -1,4 +1,7 @@
 {
+    "links": {
+        "emails": "E-mails"
+    },
     "labels": {
         "Create GroupEmailFolder": "Criar Pasta"
     }

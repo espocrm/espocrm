@@ -12,11 +12,11 @@
         "contact": "Contato (Primário)",
         "description": "Descrição",
         "amountConverted": "Valor (convertido)",
-        "amountWeightedConverted": "Valor Quantificado",
+        "amountWeightedConverted": "Valor Ponderado",
         "campaign": "Campanha",
         "originalLead": "Lead Original",
-        "amountCurrency": "Valor em Moeda",
-        "contactRole": "Regra Contato",
+        "amountCurrency": "Moeda do Valor",
+        "contactRole": "Função do Contato",
         "lastStage": "Último Estágio"
     },
     "links": {
@@ -32,7 +32,7 @@
             "Qualification": "Qualificação",
             "Proposal": "Proposta",
             "Negotiation": "Negociação",
-            "Needs Analysis": "Necessita de Análise",
+            "Needs Analysis": "Análise de Necessidades",
             "Value Proposition": "Proposta de Valor",
             "Id. Decision Makers": "Identificação dos Decisores",
             "Perception Analysis": "Análise da Percepção",

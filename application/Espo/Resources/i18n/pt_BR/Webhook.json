@@ -4,13 +4,19 @@
     },
     "fields": {
         "event": "Evento",
+        "url": "URL",
         "isActive": "Está Ativo",
-        "user": "API de Usuário",
+        "user": "Usuário da API",
         "entityType": "Tipo de Entidade",
         "field": "Campo",
-        "secretKey": "Chave Secreta"
+        "secretKey": "Chave Secreta",
+        "skipOwn": "Ignorar próprios"
     },
     "links": {
-        "user": "Usuário"
+        "user": "Usuário",
+        "queueItems": "Itens da fila"
+    },
+    "tooltips": {
+        "skipOwn": "Não enviar se o evento tiver sido iniciado pelo usuário proprietário do webhook."
     }
 }

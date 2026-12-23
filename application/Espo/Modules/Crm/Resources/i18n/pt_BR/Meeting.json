@@ -2,19 +2,24 @@
     "fields": {
         "name": "Nome",
         "parent": "Relação",
+        "status": "Status",
         "dateStart": "Data de Início",
         "dateEnd": "Data Final",
         "duration": "Duração",
         "description": "Descrição",
         "users": "Usuários",
         "contacts": "Contatos",
+        "leads": "Leads",
         "reminders": "Lembretes",
         "account": "Conta",
         "acceptanceStatus": "Status de Aceitação",
         "dateStartDate": "Data de Início (dia todo)",
         "dateEndDate": "Data Final (dia todo)",
         "isAllDay": "É o Dia Todo",
-        "sourceEmail": "E-mail de origem"
+        "sourceEmail": "E-mail de origem",
+        "uid": "UID",
+        "joinUrl": "URL para participar",
+        "externalService": "Localização online"
     },
     "options": {
         "status": {
@@ -31,7 +36,7 @@
     },
     "massActions": {
         "setHeld": "Marcar Realizada",
-        "setNotHeld": "Marcar Não Realizada"
+        "setNotHeld": "Marcar como Não Realizada"
     },
     "labels": {
         "Create Meeting": "Criar Reunião",
@@ -41,7 +46,8 @@
         "Send Cancellation": "Enviar Cancelamento",
         "on time": "na hora",
         "before": "antes",
-        "All-Day": "Dia Todo"
+        "All-Day": "Dia Todo",
+        "Acceptance": "Aceitação"
     },
     "presetFilters": {
         "planned": "Planejada",
@@ -52,6 +58,7 @@
         "sendInvitationsToSelectedAttendees": "E-mails de convite serão enviados aos participantes selecionados.",
         "sendCancellationsToSelectedAttendees": "E-mails de cancelamento serão enviados aos participantes selecionados.",
         "selectAcceptanceStatus": "Defina seu status de aceitação.",
-        "nothingHasBeenSent": "Nada foi enviado"
+        "nothingHasBeenSent": "Nada foi enviado",
+        "invitationsSentTo": "Os e-mails de convite foram enviados para: {recipients}.\n\nNão foi possível enviar para: {failedRecipients}."
     }
 }

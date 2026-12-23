@@ -1,9 +1,16 @@
 {
     "fields": {
         "event": "Evento",
+        "webhook": "Webhook",
         "target": "Alvo",
-        "data": "Dado",
-        "attempts": "Tentativas"
+        "data": "Dados",
+        "status": "Status",
+        "processedAt": "Processado em",
+        "attempts": "Tentativas",
+        "processAt": "Processar em"
+    },
+    "links": {
+        "webhook": "Webhook"
     },
     "options": {
         "status": {

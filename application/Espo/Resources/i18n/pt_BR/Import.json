@@ -1,8 +1,8 @@
 {
     "labels": {
         "New import with same params": "Nova importação com os mesmos parâmetros",
-        "Revert Import": "Reverter Importar",
-        "Return to Import": "Retornar a Importação",
+        "Revert Import": "Reverter Importação",
+        "Return to Import": "Retornar à Importação",
         "Run Import": "Executar importação",
         "Back": "Voltar",
         "Field Mapping": "Mapeamento de Campos",
@@ -19,7 +19,7 @@
         "Create Only": "Criar Apenas",
         "Create and Update": "Criar & Atualizar",
         "Update Only": "Somente Atualizar",
-        "Update by": "Atualizado por",
+        "Update by": "Atualizar por",
         "Set as Not Duplicate": "Marcar como não duplicado",
         "File (CSV)": "Arquivo (CSV)",
         "First Row Value": "Valor Primeira Linha",
@@ -29,18 +29,19 @@
         "What to Import?": "O que Importar?",
         "Entity Type": "Tipo de Entidade",
         "What to do?": "O que fazer?",
+        "Parameters": "Parâmetros",
         "Header Row": "Linha do Cabeçalho",
         "Person Name Format": "Formato Nome da Pessoa",
         "John Smith": "João Silva",
         "Smith John": "Silva João",
         "Smith, John": "Silva, João",
-        "Field Delimiter": "Delimitar Campo",
+        "Field Delimiter": "Delimitador de Campo",
         "Date Format": "Formato da Data",
-        "Decimal Mark": "Ponto Decimal",
+        "Decimal Mark": "Separador Decimal",
         "Text Qualifier": "Qualificador de Texto",
-        "Time Format": "Formato de data",
+        "Time Format": "Formato da Hora",
         "Currency": "Moeda",
-        "Preview": "Anterior",
+        "Preview": "Pré-visualização",
         "Next": "Próximo",
         "Step 1": "Passo 1",
         "Step 2": "Passo 2",
@@ -58,7 +59,7 @@
         "Export": "Exportar"
     },
     "messages": {
-        "importRunning": "Importar em execução...",
+        "importRunning": "Importação em execução...",
         "noErrors": "Sem erros",
         "utf8": "Deve estar codificado com UTF-8",
         "duplicatesRemoved": "Duplicados removidos",
@@ -78,7 +79,8 @@
         "entityType": "Tipo de Entidade",
         "imported": "Registros Importados",
         "duplicates": "Registros Duplicados",
-        "updated": "Registros Atualizados"
+        "updated": "Registros Atualizados",
+        "status": "Status"
     },
     "links": {
         "errors": "Erros"
@@ -100,11 +102,11 @@
         }
     },
     "strings": {
-        "commandToRun": "Comando para executar (da CLI)",
+        "commandToRun": "Comando para executar (pela CLI)",
         "saveAsDefault": "Salvar como padrão"
     },
     "tooltips": {
-        "manualMode": "Se marcado, você precisará executar a importação manualmente da CLI. O comando será mostrado após configurar a importação.",
-        "silentMode": "A maioria dos scripts pós-salvamento será ignorada, as notas de transmissão não serão criadas. A importação será executada mais rapidamente."
+        "manualMode": "Se marcado, você precisará executar a importação manualmente pela CLI. O comando será mostrado após configurar a importação.",
+        "silentMode": "A maioria dos scripts pós-salvamento será ignorada, as notas do stream não serão criadas. A importação será executada mais rapidamente."
     }
 }

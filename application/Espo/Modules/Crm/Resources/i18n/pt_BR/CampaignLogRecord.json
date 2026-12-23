@@ -14,7 +14,8 @@
     },
     "links": {
         "queueItem": "Item da fila",
-        "object": "Assunto",
+        "parent": "Relação",
+        "object": "Objeto",
         "campaign": "Campanha"
     },
     "options": {
@@ -22,6 +23,7 @@
             "Sent": "Enviado",
             "Opened": "Aberto",
             "Opted Out": "Cancelado",
+            "Bounced": "Devolvido",
             "Clicked": "Clicado",
             "Lead Created": "Lead Criado",
             "Opted In": "Inscrito"
@@ -35,6 +37,7 @@
         "opened": "Aberto",
         "optedOut": "Cancelado",
         "optedIn": "Inscrito",
+        "bounced": "Devolvido",
         "clicked": "Clicado",
         "leadCreated": "Lead criado"
     }

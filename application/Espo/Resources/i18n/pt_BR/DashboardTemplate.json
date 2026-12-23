@@ -1,4 +1,8 @@
 {
+    "fields": {
+        "layout": "Layout",
+        "append": "Anexar (não remover as abas do usuário)"
+    },
     "labels": {
         "Create DashboardTemplate": "Criar Modelo",
         "Deploy to Users": "Distribuir para Usuários",

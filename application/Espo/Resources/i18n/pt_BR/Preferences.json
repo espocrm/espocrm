@@ -2,6 +2,7 @@
     "fields": {
         "dateFormat": "Formato da Data",
         "timeFormat": "Formato da Hora",
+        "timeZone": "Fuso horário",
         "weekStart": "Primeiro dia da Semana",
         "thousandSeparator": "Separador de milhar",
         "decimalMark": "Separador decimal",
@@ -10,45 +11,73 @@
         "language": "Idioma",
         "exportDelimiter": "Delimitador de Exportação",
         "receiveAssignmentEmailNotifications": "Receber e-mail de notificação quando designado",
-        "receiveMentionEmailNotifications": "Notificações por email sobre menções em postagens",
-        "receiveStreamEmailNotifications": "Notificações por email sobre postagens e atualizações de status",
+        "receiveMentionEmailNotifications": "Notificações por e-mail sobre menções em postagens",
+        "receiveStreamEmailNotifications": "Notificações por e-mail sobre postagens e atualizações de status",
         "assignmentNotificationsIgnoreEntityTypeList": "Notificações de Atribuição no Aplicativo",
-        "assignmentEmailNotificationsIgnoreEntityTypeList": "Notificações de atribuição de email",
+        "assignmentEmailNotificationsIgnoreEntityTypeList": "Notificações de atribuição por e-mail",
+        "reactionNotifications": "Notificações na aplicação sobre reações",
+        "reactionNotificationsNotFollowed": "Notificações sobre reações em registros não seguidos",
+        "notificationGrouping": "Agrupar notificações",
+        "notificationSound": "Som de notificação",
         "autoFollowEntityTypeList": "Auto-Seguir",
         "signature": "Assinatura do E-mail",
-        "dashboardTabList": "Lista de Aba",
-        "tabList": "Lista de Aba",
+        "dashboardTabList": "Lista de Abas",
+        "tabList": "Lista de Abas",
         "defaultReminders": "Lembretes Padrão",
+        "defaultRemindersTask": "Lembretes padrão para tarefas",
         "theme": "Tema",
-        "useCustomTabList": "Personalizar Lista de Aba",
+        "pageContentWidth": "Largura do conteúdo",
+        "recordContentWidth": "Largura do conteúdo do registro",
+        "useCustomTabList": "Lista de Abas Personalizadas",
         "addCustomTabs": "Adicionar guias personalizadas",
-        "emailReplyToAllByDefault": "Resposta por Email para todos por padrão",
+        "emailReplyToAllByDefault": "Responder e-mail a todos por padrão",
         "dashboardLayout": "Layout de Dashboard",
         "dashboardLocked": "Bloquear Dashboard",
-        "emailReplyForceHtml": "Resposta de Email em HTML",
+        "emailReplyForceHtml": "Responder e-mail em HTML",
         "doNotFillAssignedUserIfNotRequired": "Não preencha previamente o usuário designado na criação do registro",
-        "followEntityOnStreamPost": "Seguir automaticamente a publicação após postar no Stream",
+        "followEntityOnStreamPost": "Seguir automaticamente o registro após postar no Stream",
         "followCreatedEntities": "Seguir automaticamente registros criados",
         "followCreatedEntityTypeList": "Seguir automaticamente registros criados de tipos de entidade específicas",
-        "emailUseExternalClient": "Use um cliente de email externo",
-        "textSearchStoringDisabled": "Desativar armazenamento de filtro de texto"
+        "followAsCollaborator": "Seguir automaticamente ao ser adicionado como colaborador",
+        "emailUseExternalClient": "Use um cliente de e-mail externo",
+        "textSearchStoringDisabled": "Desativar armazenamento de filtro de texto",
+        "calendarSlotDuration": "Duração dos intervalos do calendário",
+        "calendarScrollHour": "Hora inicial de exibição do calendário"
     },
     "options": {
         "weekStart": {
             "0": "Domingo",
             "1": "Segunda"
+        },
+        "pageContentWidth": {
+            "": "Normal",
+            "Wide": "Largo",
+            "Full": "Total"
+        },
+        "recordContentWidth": {
+            "": "Normal",
+            "Wide": "Largo",
+            "Full": "Total"
         }
     },
     "labels": {
         "Notifications": "Notificações",
         "User Interface": "Interface de Usuário",
-        "Locale": "Local",
+        "Misc": "Diversos",
+        "Locale": "Localização",
         "Reset Dashboard to Default": "Redefinir Dashboard para o padrão"
     },
     "tooltips": {
-        "autoFollowEntityTypeList": "O usuário seguirá automaticamente todos os novos registros das entidades selecionadas, verá informações no fluxo e receberá notificações."
+        "pageContentWidth": "A largura máxima da área de conteúdo. Normal facilita a leitura, enquanto Largo permite exibir mais colunas nas listas.",
+        "recordContentWidth": "A largura máxima da área de visualização de detalhes do registro. Total ocupa toda a área de conteúdo da página.",
+        "addCustomTabs": "Se marcado, as abas personalizadas serão acrescentadas às abas padrão. Caso contrário, as abas personalizadas serão usadas no lugar das abas padrão.",
+        "autoFollowEntityTypeList": "O usuário seguirá automaticamente todos os novos registros das entidades selecionadas, verá informações no fluxo e receberá notificações.",
+        "doNotFillAssignedUserIfNotRequired": "Ao criar um novo registro, o usuário designado não será preenchido com o próprio usuário. Se o campo de usuário designado for obrigatório, este parâmetro não terá efeito.",
+        "followCreatedEntities": "Os registros criados serão seguidos automaticamente, independentemente de para quem foram atribuídos.",
+        "followCreatedEntityTypeList": "Os registros dos tipos de entidade selecionados serão seguidos automaticamente, independentemente de para quem foram atribuídos. Use este parâmetro para seguir somente tipos de entidade específicos."
     },
     "tabFields": {
+        "label": "Rótulo",
         "iconClass": "Ícone",
         "color": "Cor"
     }
