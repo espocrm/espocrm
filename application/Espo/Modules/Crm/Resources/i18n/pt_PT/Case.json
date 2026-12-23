@@ -10,7 +10,10 @@
         "type": "Tipo",
         "description": "Descrição",
         "inboundEmail": "Conta de email do grupo",
-        "attachments": "Anexos"
+        "lead": "Lead",
+        "attachments": "Anexos",
+        "originalEmail": "Email original",
+        "isInternal": "Oculto do portal"
     },
     "links": {
         "inboundEmail": "Conta de email do grupo",
@@ -22,6 +25,7 @@
         "tasks": "Tarefas",
         "emails": "emails",
         "articles": "Artigos da Base de Conhecimento",
+        "lead": "Lead",
         "attachments": "Anexos"
     },
     "options": {
@@ -35,6 +39,7 @@
         },
         "priority": {
             "Low": "Baixo",
+            "Normal": "Normal",
             "High": "Alto",
             "Urgent": "Urgente"
         },

@@ -18,6 +18,7 @@
         "accounts": "Contas",
         "opportunities": "Oportunidades",
         "folder": "Pasta",
+        "leads": "Leads",
         "contacts": "Contactos"
     },
     "options": {
@@ -29,6 +30,8 @@
         },
         "type": {
             "Contract": "Contrato",
+            "NDA": "NDA",
+            "EULA": "EULA",
             "License Agreement": "Contrato de licença"
         }
     },

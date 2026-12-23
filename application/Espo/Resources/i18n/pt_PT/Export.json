@@ -3,10 +3,14 @@
         "exportAllFields": "Exportar todos os campos",
         "fieldList": "Lista de campos",
         "format": "Formatação",
-        "status": "Estado"
+        "status": "Estado",
+        "xlsxLite": "Leve",
+        "xlsxRecordLinks": "Links dos registos",
+        "xlsxTitle": "Título"
     },
     "options": {
         "format": {
+            "csv": "CSV",
             "xlsx": "XLSX (excel)"
         },
         "status": {
@@ -15,6 +19,10 @@
             "Success": "Sucesso",
             "Failed": "Falhou"
         }
+    },
+    "tooltips": {
+        "xlsxLite": "Consome muito menos memória. Recomendado se for exportado um grande número de registos.",
+        "xlsxTitle": "Imprime um título e a data atual no cabeçalho."
     },
     "messages": {
         "exportProcessed": "A exportação foi processada. Baixe o [ficheiro]({url})",

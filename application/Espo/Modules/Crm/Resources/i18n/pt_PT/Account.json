@@ -1,6 +1,8 @@
 {
     "fields": {
         "name": "Nome",
+        "emailAddress": "Email",
+        "website": "Website",
         "phoneNumber": "Telemóvel",
         "billingAddress": "Endereço de faturação",
         "shippingAddress": "Endereço de envio",
@@ -71,6 +73,7 @@
             "Mass Media": "Mídia de Massa",
             "Mining": "Mineração",
             "Music": "Música",
+            "Marketing": "Marketing",
             "Publishing": "Publicação",
             "Petroleum": "Petróleo",
             "Real Estate": "Imobiliária",
@@ -79,6 +82,7 @@
             "Service": "Serviços",
             "Support": "Apoio",
             "Sports": "Desporto",
+            "Software": "Software",
             "Technology": "Tecnologia",
             "Telecommunications": "Telecomunicações",
             "Television": "Televisão",
@@ -99,5 +103,9 @@
         "customers": "Clientes",
         "partners": "Parceiros",
         "recentlyCreated": "Criados recentemente"
+    },
+    "tabs": {
+        "Account": "Conta",
+        "Support": "Apoio"
     }
 }

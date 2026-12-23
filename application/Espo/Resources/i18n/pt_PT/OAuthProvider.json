@@ -1,1 +1,25 @@
-{}
+{
+    "labels": {
+        "Create OAuthProvider": "Criar fornecedor OAuth"
+    },
+    "fields": {
+        "isActive": "Está ativo",
+        "clientId": "ID do cliente",
+        "clientSecret": "Segredo do cliente",
+        "authorizationEndpoint": "Endpoint de autorização",
+        "tokenEndpoint": "Endpoint de token",
+        "authorizationRedirectUri": "URI de redirecionamento da autorização",
+        "scopes": "Âmbitos",
+        "scopeSeparator": "Separador de âmbitos",
+        "hasAccessToken": "Tem token de acesso",
+        "authorizationPrompt": "Prompt de autorização",
+        "authorizationParams": "Parâmetros de autorização",
+        "authorizationPkce": "Usar PKCE"
+    },
+    "links": {
+        "accounts": "Contas"
+    },
+    "tooltips": {
+        "authorizationParams": "Parâmetros de consulta adicionais a enviar para o endpoint de autorização. Especificados em formato JSON."
+    }
+}

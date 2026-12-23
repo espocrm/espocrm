@@ -1,6 +1,7 @@
 {
     "fields": {
         "name": "Nome",
+        "emailAddress": "Email",
         "title": "Título da conta principal",
         "account": "Conta",
         "accounts": "Contas",
@@ -20,7 +21,8 @@
         "acceptanceStatus": "Estado de aceitação",
         "accountIsInactive": "Conta Inativa",
         "acceptanceStatusMeetings": "Estado de Aceitação (reuniões)",
-        "acceptanceStatusCalls": "Estado de Aceitação (chamadas)"
+        "acceptanceStatusCalls": "Estado de Aceitação (chamadas)",
+        "originalEmail": "Email original"
     },
     "links": {
         "opportunities": "Oportunidades",

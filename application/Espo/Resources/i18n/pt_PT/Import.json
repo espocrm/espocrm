@@ -29,8 +29,12 @@
         "What to Import?": "Importar o quê?",
         "Entity Type": "Tipo de entidade",
         "What to do?": "Fazer o quê?",
+        "Parameters": "Parâmetros",
         "Header Row": "Linha de cabeçalho",
         "Person Name Format": "Formato do nome da pessoa",
+        "John Smith": "João Silva",
+        "Smith John": "Silva João",
+        "Smith, John": "Silva, João",
         "Field Delimiter": "Delimitador",
         "Date Format": "Formato de data",
         "Decimal Mark": "Marca decimal",
@@ -55,6 +59,8 @@
         "Export": "Exportar"
     },
     "messages": {
+        "importRunning": "A importar...",
+        "noErrors": "Sem erros",
         "utf8": "Deve ser codificado em UTF-8",
         "duplicatesRemoved": "Duplicados removidos",
         "inIdle": "Executar em modo inativo (para grande volume de dados; via cron)",
@@ -64,6 +70,9 @@
         "confirmRemoveDuplicates": "A ação removerá permanentemente todos os registos importados que foram reconhecidos como duplicados. Tem a certeza?",
         "confirmRemoveImportLog": "A ação removerá o log de importação. Todos os registos importados serão mantidos. Não poderá reverter os resultados da importação. Tem a certeza?",
         "removeImportLog": "A ação removerá o log de importação. Todos os registos importados serão mantidos. Use-o se tiver certeza de que a importação está correta."
+    },
+    "params": {
+        "phoneNumberCountry": "Código telefónico do país"
     },
     "fields": {
         "file": "Ficheiro",
@@ -79,6 +88,7 @@
     "options": {
         "status": {
             "Failed": "Falhado",
+            "Standby": "Em espera",
             "Pending": "Pendente",
             "In Process": "Em progresso",
             "Complete": "Completo"

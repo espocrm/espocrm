@@ -6,6 +6,7 @@
         "type": "Tipo",
         "isAdmin": "Admin",
         "defaultTeam": "Equipa padrão",
+        "emailAddress": "Email",
         "phoneNumber": "Telefone",
         "roles": "Cargo",
         "portals": "Portais",
@@ -18,12 +19,14 @@
         "newPasswordConfirm": "Confirme nova senha",
         "yourPassword": "A sua senha atual",
         "avatar": "Foto",
+        "avatarColor": "Cor do avatar",
         "isActive": "Ativo",
         "isPortalUser": "Utilizador de portal",
         "contact": "Contacto",
         "accounts": "Contas",
         "account": "Conta (primária)",
         "sendAccessInfo": "Enviar email com informações de acesso ao utilizador",
+        "portal": "Portal",
         "gender": "Género",
         "position": "Posição na equipa",
         "ipAddress": "Endereço IP",
@@ -34,9 +37,12 @@
         "secretKey": "Chave secreta",
         "dashboardTemplate": "Template do dashboard",
         "workingTimeCalendar": "Calendário de horário de trabalho",
+        "auth2FA": "2FA",
         "authMethod": "Método de autenticação",
         "auth2FAEnable": "Ativar autenticação de 2 fatores",
-        "auth2FAMethod": "Método 2FA"
+        "auth2FAMethod": "Método 2FA",
+        "auth2FATotpSecret": "Segredo TOTP 2FA",
+        "layoutSet": "Conjunto de layouts"
     },
     "links": {
         "defaultTeam": "Equipa padrão",
@@ -51,7 +57,9 @@
         "tasks": "Tarefas",
         "userData": "Dados do utilizador",
         "dashboardTemplate": "Template do dashboard",
-        "workingTimeCalendar": "Calendário do horário de trabalho"
+        "workingTimeCalendar": "Calendário do horário de trabalho",
+        "workingTimeRanges": "Exceções do horário de trabalho",
+        "layoutSet": "Conjunto de layouts"
     },
     "labels": {
         "Create User": "Criar utilizador",
@@ -65,6 +73,7 @@
         "Email Address": "Endereço de email",
         "External Accounts": "Conta externa",
         "Email Accounts": "Contas de email",
+        "Portal": "Portal",
         "Create Portal User": "Criar utilizador do portal",
         "Proceed w/o Contact": "Continuar sem contacto",
         "Generate New API Key": "Gerar nova chave de API",
@@ -77,7 +86,8 @@
         "Code": "Código",
         "Secret": "Segredo",
         "Send Code": "Enviar código",
-        "Login Link": "Link de login"
+        "Login Link": "Link de login",
+        "Connected Apps": "Aplicações conectadas"
     },
     "tooltips": {
         "defaultTeam": "Todos os registos criados por esse utilizador serão relacionados a esta equipa por padrão.",
@@ -87,15 +97,18 @@
         "teams": "Equipas às quais este utilizador pertence. O nível de controlo de acesso é herdado das funções da equipa.",
         "roles": "Funções de acesso adicionais. Utilize se o utilizador não pertencer a nenhuma equipa ou se precisar de estender o nível de controlo de acesso exclusivamente para esse utilizador.",
         "portalRoles": "Funções adicionais do portal. Utilize para estender o nível de controlo de acesso exclusivamente para esse utilizador.",
-        "portals": "Portais aos quais o utilizador tem acesso."
+        "portals": "Portais aos quais o utilizador tem acesso.",
+        "layoutSet": "Os layouts do conjunto de layouts especificado serão aplicados ao utilizador. Os layouts padrão serão substituídos."
     },
     "messages": {
+        "2faMethodNotConfigured": "O método 2FA não está totalmente configurado no sistema.",
         "loginAs": "Abra o link de login em uma janela anônima para preservar sua sessão atual. Use suas credenciais de administrador para fazer login.",
         "sendPasswordChangeLinkConfirmation": "Um e-mail com um link exclusivo será enviado ao utilizador permitindo que ele altere sua senha. O link expirará após um determinado período de tempo.",
         "passwordRecoverySentIfMatched": "Supondo que os dados inseridos correspondam a qualquer conta de utilizador.",
         "passwordStrengthLength": "Deve ter, pelo menos, {length} caracteres.",
         "passwordStrengthLetterCount": "Deve conter, pelo menos, {count} letras.",
         "passwordStrengthNumberCount": "Deve contar, pelo menos, {count} digitos.",
+        "passwordStrengthSpecialCharacterCount": "Deve conter pelo menos {count} caracter(es) especial(ais).",
         "passwordStrengthBothCases": "Deve contar letras maiúsculas e minúsculas.",
         "passwordWillBeSent": "A senha será enviada para o endereço de email do utilizador.",
         "passwordChanged": "A senha foi alterada",
@@ -109,6 +122,7 @@
         "passwordChangedByRequest": "A senha foi alterada.",
         "setupSmtpBefore": "Precisa de configurar [as configurações de SMTP]({url}) para que o sistema possa enviar a senha por email.",
         "userNameExists": "O nome de utilizador já existe.",
+        "loginError": "Ocorreu um erro",
         "wrongCode": "Código errado.",
         "codeIsRequired": "O código é obrigatório.",
         "yourAuthenticationCode": "O seu código de autenticação: {code}",
@@ -123,7 +137,8 @@
         "auth2FARequiredHeader": "Autenticação de 2 fatores obrigatória.",
         "auth2FARequired": "Precisa de configurar a autenticação de 2 fatores. Use uma aplicação de autenticação no seu telemóvel (ex. Google Authenticator).",
         "ldapUserInEspoNotFound": "Utilizador não encontrado no EspoCRM. Contacte o seu administrador para criar o utilizador.",
-        "passwordChangeRequestNotFound": "O pedido de mudança de senha não foi encontrado. Talvez tenha expirado. Tente iniciar um novo pedido desde a [página de log in]({url})."
+        "passwordChangeRequestNotFound": "O pedido de mudança de senha não foi encontrado. Talvez tenha expirado. Tente iniciar um novo pedido desde a [página de log in]({url}).",
+        "defaultTeamIsNotUsers": "A equipa padrão deve ser uma das equipas do utilizador"
     },
     "options": {
         "gender": {
@@ -133,14 +148,31 @@
             "Neutral": "Neutro"
         },
         "type": {
-            "system": "Sistema"
+            "regular": "Regular",
+            "admin": "Administrador",
+            "portal": "Portal",
+            "system": "Sistema",
+            "super-admin": "Superadministrador",
+            "api": "API"
+        },
+        "authMethod": {
+            "ApiKey": "Chave API",
+            "Hmac": "HMAC"
         }
     },
     "boolFilters": {
-        "onlyMyTeam": "Apenas a minha equipa"
+        "onlyMyTeam": "Apenas a minha equipa",
+        "onlyMe": "Apenas eu"
     },
     "presetFilters": {
         "active": "Ativo",
-        "activePortal": "Portal Ativo"
+        "activePortal": "Portal Ativo",
+        "activeApi": "API ativo"
+    },
+    "actions": {
+        "changePosition": "Alterar posição"
+    },
+    "strings": {
+        "revokeAllAuthenticationTokens": "Revogar todos os tokens de autenticação"
     }
 }

@@ -6,9 +6,13 @@
         "dateSent": "Data de envio",
         "from": "De",
         "to": "Para",
+        "cc": "CC",
+        "bcc": "BCC",
         "replyTo": "Responder para",
         "replyToString": "Responder para (String)",
         "personStringData": "Dados pessoais",
+        "isHtml": "HTML",
+        "body": "Corpo",
         "bodyPlain": "Body (simples)",
         "subject": "Assunto",
         "attachments": "Anexos",
@@ -26,7 +30,9 @@
         "isReplied": "Respondido",
         "isNotReplied": "Não respondido",
         "isUsers": "É o utilizador",
+        "isUsersSent": "Enviado pelo utilizador",
         "inTrash": "No lixo",
+        "inArchive": "No arquivo",
         "folder": "Pasta",
         "folderString": "Pasta",
         "inboundEmails": "Grupo de contas",
@@ -34,7 +40,10 @@
         "hasAttachment": "Tem anexo",
         "assignedUsers": "Utilizadores atribuídos",
         "sentBy": "Enviado por",
+        "toEmailAddresses": "Endereços de email do destinatário",
         "ccEmailAddresses": "CC Endereços de email",
+        "bccEmailAddresses": "Endereços de email BCC",
+        "replyToEmailAddresses": "Endereços de email de resposta",
         "messageId": "Mensagem Id",
         "messageIdInternal": "Mensagem Id (interno)",
         "folderId": "Pasta ID",
@@ -44,7 +53,16 @@
         "replyToName": "Responder ao nome",
         "replyToAddress": "Responder ao endereço",
         "isSystem": "No sistema",
-        "createdEvent": "Created event"
+        "icsContents": "Conteúdo ICS",
+        "icsEventData": "Dados do evento ICS",
+        "icsEventUid": "UID do evento ICS",
+        "createdEvent": "Created event",
+        "event": "Evento",
+        "icsEventDateStart": "Data de início do evento ICS",
+        "groupFolder": "Pasta de grupo",
+        "groupStatusFolder": "Pasta de estado do grupo",
+        "sendAt": "Enviar em",
+        "isAutoReply": "É resposta automática"
     },
     "links": {
         "replied": "Respondido",
@@ -54,20 +72,32 @@
         "assignedUsers": "Utilizadores atribuídos",
         "sentBy": "Enviado de",
         "attachments": "Anexos",
-        "fromEmailAddress": "A partir do endereço"
+        "fromEmailAddress": "A partir do endereço",
+        "toEmailAddresses": "Endereços de email do destinatário",
+        "ccEmailAddresses": "Endereços de email CC",
+        "bccEmailAddresses": "Endereços de email BCC",
+        "replyToEmailAddresses": "Endereços de email de resposta",
+        "createdEvent": "Evento criado",
+        "groupFolder": "Pasta de grupo"
     },
     "options": {
         "status": {
             "Draft": "Rascunho",
             "Sending": "A enviar",
             "Sent": "Enviado",
+            "Archived": "Importado",
             "Received": "Recebido",
             "Failed": "Falhado"
+        },
+        "groupStatusFolder": {
+            "Archive": "Arquivo",
+            "Trash": "Lixo"
         }
     },
     "labels": {
         "Create Email": "Arquivo de email",
         "Archive Email": "Arquivo de email",
+        "Import EML": "Importar EML",
         "Compose": "Composto",
         "Reply": "Responder",
         "Reply to All": "Responder a todos",
@@ -91,18 +121,37 @@
         "Move to Trash": "Mover para o lixo",
         "Retrieve from Trash": "Recuperar do lixo",
         "Move to Folder": "Mover para pasta",
+        "Moved to Archive": "Movido para o arquivo",
+        "No Records Moved": "Nenhum registo movido",
         "Filters": "Filtros",
         "Folders": "Pastas",
+        "Group Folders": "Pastas de grupo",
         "No Subject": "Sem assunto",
         "View Users": "Ver utilizadores",
-        "Event": "Evento"
+        "Event": "Evento",
+        "View Attachments": "Ver anexos",
+        "Moved to Trash": "Movido para o lixo",
+        "Retrieved from Trash": "Recuperado do lixo",
+        "Schedule Send": "Agendar envio"
     },
     "strings": {
-        "sendingFailed": "Envio de email falhou"
+        "sendingFailed": "Envio de email falhou",
+        "group": "Grupo"
     },
     "messages": {
         "confirmSend": "Enviar email?",
         "sendConfirm": "Enviar email?",
+        "couldNotSentScheduledEmail": "Não foi possível enviar o [email]({link}) agendado",
+        "notEditAccess": "Sem acesso de edição ao email.",
+        "groupFolderNoAccess": "Sem acesso à pasta de grupo.",
+        "groupMoveOutNoEditAccess": "Não é possível mover para fora da pasta de grupo. Sem acesso de edição ao email.",
+        "groupMoveToNoEditAccess": "Não é possível mover para a pasta de grupo. Sem acesso de edição ao email.",
+        "groupMoveToTrashNoEditAccess": "Não é possível mover o email da pasta de grupo para o lixo. Sem acesso de edição ao email.",
+        "groupMoveToArchiveNoEditAccess": "Não é possível mover da pasta de grupo para o arquivo. Sem acesso de edição ao email.",
+        "alreadyImported": "O [email]({link}) já existe no sistema.",
+        "invalidCredentials": "Credenciais inválidas.",
+        "unknownError": "Erro desconhecido.",
+        "recipientAddressRejected": "Endereço do destinatário rejeitado.",
         "noSmtpSetup": "Nenhuma configuração de SMTP. {link}.",
         "testEmailSent": "O email de teste foi enviado",
         "emailSent": "O email foi enviado",
@@ -113,10 +162,15 @@
     },
     "presetFilters": {
         "sent": "Enviado",
+        "archived": "Importado",
         "inbox": "Caixa de Entrada",
         "drafts": "Rascunhos",
         "trash": "Lixeira",
+        "archive": "Arquivo",
         "important": "Importante"
+    },
+    "actions": {
+        "moveToArchive": "Arquivar"
     },
     "massActions": {
         "markAsRead": "Marcar como lido",
@@ -125,6 +179,10 @@
         "markAsNotImportant": "Desmarcar como importante",
         "moveToTrash": "Mover para lixo",
         "moveToFolder": "Mover para pasta",
+        "moveToArchive": "Arquivar",
         "retrieveFromTrash": "Recuperar do lixo"
+    },
+    "otherFields": {
+        "file": "Ficheiro"
     }
 }

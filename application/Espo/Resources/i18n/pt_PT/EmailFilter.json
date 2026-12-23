@@ -4,23 +4,35 @@
         "to": "Para",
         "subject": "Assunto",
         "bodyContains": "O corpo contém",
+        "bodyContainsAll": "O corpo contém tudo",
         "action": "Ação",
         "isGlobal": "Global",
-        "emailFolder": "Pasta"
+        "emailFolder": "Pasta",
+        "groupEmailFolder": "Pasta de email de grupo",
+        "markAsRead": "Marcar como lido",
+        "skipNotification": "Ignorar notificação"
+    },
+    "links": {
+        "emailFolder": "Pasta",
+        "groupEmailFolder": "Pasta de email de grupo"
     },
     "labels": {
-        "Create EmailFilter": "Criar filtro de email"
+        "Create EmailFilter": "Criar filtro de email",
+        "Emails": "Emails"
     },
     "options": {
         "action": {
+            "None": "Nenhuma",
             "Skip": "Ignorar",
-            "Move to Folder": "Coloque na pasta"
+            "Move to Folder": "Coloque na pasta",
+            "Move to Group Folder": "Colocar na pasta de grupo"
         }
     },
     "tooltips": {
         "name": "Dê ao filtro um nome descritivo.",
         "subject": "Utilize wildcard *:\n\ntext* - começa com o texto,\n*text* - contém o texto. \n *termina com o texto",
         "bodyContains": "O corpo do email contém qualquer uma das palavras ou frases especificadas.",
+        "bodyContainsAll": "O corpo do email contém todas as palavras ou frases especificadas.",
         "from": "A enviar emails a partir do endereços especificados. Deixe vazio se não for necessário. Você pode usar wildcard *.",
         "to": "A enviar emails para o endereço especificado. Deixe vazio se não for necessário. Você pode usar wildcard.",
         "isGlobal": "Aplica esse filtro a todos os emails recebidos no sistema."

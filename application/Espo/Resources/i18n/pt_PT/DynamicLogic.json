@@ -24,7 +24,13 @@
             "notContains": "Não contém",
             "notHas": "Não contém",
             "startsWith": "Começa com",
-            "endsWith": "Acaba com"
+            "endsWith": "Acaba com",
+            "matches": "Corresponde a (expressão regular)"
         }
+    },
+    "fields": {
+        "localField": "Campo local",
+        "foreignField": "Campo estrangeiro",
+        "matchRequired": "Correspondência obrigatória"
     }
 }

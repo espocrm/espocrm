@@ -3,7 +3,8 @@
         "Dynamic Logic": "Lógica Dinâmica",
         "Name": "Nome",
         "Label": "Etiqueta",
-        "Type": "Tipo"
+        "Type": "Tipo",
+        "View Details": "Ver detalhes"
     },
     "options": {
         "dateTimeDefault": {
@@ -45,6 +46,7 @@
             "javascript: return this.dateTime.getDateShiftedFromToday(8, 'days');": "+8 dias",
             "javascript: return this.dateTime.getDateShiftedFromToday(9, 'days');": "+9 dias",
             "javascript: return this.dateTime.getDateShiftedFromToday(10, 'days');": "+10 dias",
+            "javascript: return this.dateTime.getDateShiftedFromToday(30, 'days');": "+30 dias",
             "javascript: return this.dateTime.getDateShiftedFromToday(1, 'weeks');": "+1 semana",
             "javascript: return this.dateTime.getDateShiftedFromToday(2, 'weeks');": "+2 semanas",
             "javascript: return this.dateTime.getDateShiftedFromToday(3, 'weeks');": "+3 semanas",
@@ -61,6 +63,16 @@
             "javascript: return this.dateTime.getDateShiftedFromToday(11, 'months');": "+11 meses",
             "javascript: return this.dateTime.getDateShiftedFromToday(1, 'year');": "+1 ano"
         },
+        "barcodeType": {
+            "EAN13": "EAN-13",
+            "EAN8": "EAN-8",
+            "EAN5": "EAN-5",
+            "EAN2": "EAN-2",
+            "UPC": "UPC (A)",
+            "UPCE": "UPC (E)",
+            "pharmacode": "Pharmacode",
+            "QRcode": "Código QR"
+        },
         "globalRestrictions": {
             "forbidden": "Proibido",
             "internal": "Interno",
@@ -70,7 +82,12 @@
         }
     },
     "tooltips": {
+        "notLockable": "Se ativado, este campo permanece editável quando o registo está bloqueado.",
+        "imageCapture": "Especifica que câmara utilizar para a captura de imagens.",
+        "optionsReference": "Reutilizar opções de outro campo.",
+        "currencyDecimal": "Utilizar o tipo Decimal da base de dados. Na aplicação, os valores serão representados como strings. Marque este parâmetro se for necessária precisão.",
         "cutHeight": "Texto maior que o valor especificado será cortado com um botão \"ver mais\".",
+        "urlStrip": "Remover o protocolo e a barra final.",
         "audited": "Atualizações serão registradas no fluxo.",
         "required": "Campo será obrigatório. Não pode ser deixado vazio.",
         "default": "O valor será definido por padrão ao criar.",
@@ -82,16 +99,21 @@
         "before": "O valor de data deve ser anterior ao valor de data do campo especificado.",
         "after": "O valor de data deve ser posterior ao valor de data do campo especificado.",
         "readOnly": "O valor do campo não pode ser especificado pelo utilizador. Mas pode ser calculado por fórmula.",
+        "readOnlyAfterCreate": "O valor do campo pode ser especificado ao criar um novo registo. Depois disso, o campo passa a ser apenas de leitura. Ainda pode ser calculado por fórmula.",
+        "preview": "Mostrar o botão de pré-visualização. Aplicável se o Markdown estiver ativado.",
         "fileAccept": "Quais tipos de arquivo aceitar. É possível adicionar itens personalizados.",
         "barcodeLastChar": "Para o tipo EAN-13.",
         "maxFileSize": "Se vazio ou 0, então não tem limite.",
         "conversionDisabled": "A conversão de moeda não será aplicada neste campo.",
         "pattern": "Uma expressão regular para verificar um valor de campo. Defina uma expressão ou selecione uma predefinida.",
         "options": "Uma lista de valores possíveis e as suas etiquetas.",
+        "itemsEditable": "Os itens podem ser editados. Aplicável apenas se não forem especificadas opções.",
         "optionsArray": "Uma lista de valores possíveis e as suas etiquetas. Se vazio, o campo irá permitir a entrada de valores personalizados.",
         "maxCount": "Número máximo de itens a ser selecionado. ",
         "displayAsList": "Cada item numa nova linha.",
-        "optionsVarchar": "Uma lista de valores de preenchimento automático."
+        "optionsVarchar": "Uma lista de valores de preenchimento automático.",
+        "linkReadOnly": "O valor do campo não pode ser especificado pelo utilizador. Mas pode ser calculado por fórmula.\n\nTambém desativa a possibilidade de criar um registo relacionado a partir dos painéis de relacionamentos.",
+        "relateOnImport": "Ao importar com este campo, o registo será automaticamente relacionado com o registo estrangeiro correspondente. Utilize esta funcionalidade apenas se o campo estrangeiro for considerado único."
     },
     "fieldParts": {
         "address": {
@@ -118,6 +140,7 @@
     },
     "fieldInfo": {
         "varchar": "Um texto de uma linha.",
+        "decimal": "Um número decimal com precisão de ponto fixo.",
         "enum": "Caixa de seleção, apenas um valor pode ser selecionado.",
         "text": "Um texto de múltiplas linhas, com suporte markdown.",
         "date": "Data sem hora",
@@ -131,6 +154,7 @@
         "array": "Uma lista de valores, similar a um campo Multi-Enum. ",
         "address": "Uma morada com rua, cidade, distrito, código postal e país.",
         "url": "Para armazenamento de links.",
+        "urlMultiple": "Múltiplos links.",
         "wysiwyg": "Um texto com suporte HTML.",
         "file": "Para o carregamento de ficheiros.",
         "image": "Para o carregamento de imagens.",
@@ -144,5 +168,16 @@
         "link": "Um registo relacionado com uma relação  Belongs-To (many-to-one or one-to-one)",
         "linkParent": "Um registo relacionado com uma relação Belongs-To-Parent. Pode ter diferentes tipos de entidades.",
         "linkMultiple": "Um registo relacionado com uma relação Has-Many (many-to-many or one-to-many). Nem todas as relações têm campos com links múltiplos. Apenas esses têm, onde o parâmetro está ativo."
+    },
+    "messages": {
+        "fieldCreatedAddToLayouts": "O campo foi criado. Agora, pode adicioná-lo aos [layouts]({link})",
+        "confirmRemove": "Tem a certeza que deseja remover o campo *{field}*?\n\nA remoção do campo não remove os dados da base de dados. Os dados serão removidos da base de dados se executar uma reconstrução completa (hard rebuild).",
+        "fieldNameIsNotAllowed": "O nome de campo '{field}' não é permitido.",
+        "fieldAlreadyExists": "O campo '{field}' já existe em '{entityType}'.",
+        "linkWithSameNameAlreadyExists": "Já existe um link com o nome '{field}' em '{entityType}'.",
+        "namingFieldLinkConflict": "O nome '{field}' está em conflito com um link."
+    },
+    "otherFields": {
+        "attributes": "Atributos"
     }
 }

@@ -5,6 +5,7 @@
         "team": "Equipa alvo",
         "status": "Estado",
         "assignToUser": "Atribuído ao utilizador",
+        "host": "Host",
         "username": "Utilizador",
         "password": "Senha",
         "port": "Porta",
@@ -25,14 +26,25 @@
         "sentFolder": "Enviados",
         "storeSentEmails": "Armazenar emails enviados",
         "keepFetchedEmailsUnread": "Mantenha os emails encontrados como não lidos",
+        "connectedAt": "Conectado em",
+        "excludeFromReply": "Excluir da resposta",
         "useImap": "Procurar emails",
         "useSmtp": "Usar SMTP",
-        "smtpPort": "SMTP Post",
+        "smtpHost": "Host SMTP",
+        "smtpPort": "Porta SMTP",
+        "smtpAuth": "Autenticação SMTP",
+        "smtpSecurity": "Segurança SMTP",
+        "smtpAuthMechanism": "Mecanismo de autenticação SMTP",
+        "smtpUsername": "Nome de utilizador SMTP",
+        "smtpPassword": "Senha SMTP",
         "fromName": "Do Nome",
         "smtpIsShared": "SMTP is shared",
-        "smtpIsForMassEmail": "SMTP Is for Mass Email "
+        "smtpIsForMassEmail": "SMTP Is for Mass Email ",
+        "groupEmailFolder": "Pasta de email de grupo",
+        "isSystem": "É do sistema"
     },
     "tooltips": {
+        "isSystem": "É a conta de email do sistema.",
         "useSmtp": "A capacidade de enviar emails.",
         "reply": "Notifique os remetentes de email que seus emails foram recebidos.\n\nSomente um email será enviado para um determinado destinatário durante algum período de tempo para evitar o loop.",
         "createCase": "Criar casos automaticamente a partir de emails recebidos.",
@@ -46,11 +58,15 @@
         "monitoredFolders": "Várias pastas devem ser separadas por vírgula.",
         "smtpIsShared": "Se marcado, os utilizadores poderão enviar emails usando o seu serviço SMTP. A disponibilidade é controlada por funções através da permissão de conta de email do grupo.",
         "smtpIsForMassEmail": "Se marcado, o SMTP estará disponível para email em massa.",
-        "storeSentEmails": "Os emails enviados serão armazenados no servidor IMAP."
+        "storeSentEmails": "Os emails enviados serão armazenados no servidor IMAP.",
+        "groupEmailFolder": "Colocar os emails recebidos numa pasta de grupo.",
+        "excludeFromReply": "Ao responder a emails enviados para o endereço de email desta conta, este endereço não será adicionado ao CC.\n\nNote que, ao ativar este parâmetro, o endereço de email desta conta ficará exposto aos utilizadores que têm acesso ao envio de emails."
     },
     "links": {
         "filters": "Filtros",
-        "assignToUser": "Atribuído ao utilizador"
+        "emails": "Emails",
+        "assignToUser": "Atribuído ao utilizador",
+        "groupEmailFolder": "Pasta de email de grupo"
     },
     "options": {
         "status": {
@@ -60,15 +76,31 @@
         "caseDistribution": {
             "": "Nenhum",
             "Direct-Assignment": "Atribuição direta",
+            "Round-Robin": "Round-Robin",
             "Least-Busy": "Menos ocupado"
+        },
+        "smtpAuthMechanism": {
+            "plain": "PLAIN",
+            "login": "LOGIN",
+            "crammd5": "CRAM-MD5"
+        },
+        "smtpSecurity": {
+            "SSL": "SSL/TLS",
+            "TLS": "STARTTLS"
+        },
+        "security": {
+            "SSL": "SSL/TLS",
+            "TLS": "STARTTLS"
         }
     },
     "labels": {
         "Create InboundEmail": "Crie uma conta de email",
+        "IMAP": "IMAP",
         "Actions": "Ações",
         "Main": "Principal"
     },
     "messages": {
-        "couldNotConnectToImap": "Não foi possível conectar-se ao servidor IMAP"
+        "couldNotConnectToImap": "Não foi possível conectar-se ao servidor IMAP",
+        "imapNotConnected": "Não foi possível conectar à [conta IMAP](#InboundEmail/view/{id}) de grupo."
     }
 }

@@ -7,7 +7,9 @@
     },
     "fields": {
         "name": "Nome",
+        "emailAddress": "Email",
         "title": "Título",
+        "website": "Website",
         "phoneNumber": "Telemóvel",
         "accountName": "Nome de conta",
         "doNotCall": "Não contactar",
@@ -28,7 +30,9 @@
         "acceptanceStatus": "Estado de aceitação",
         "opportunityAmountCurrency": "Moeda da quantidade de oportunidade",
         "acceptanceStatusMeetings": "Estados de Aceitação (reuniões)",
-        "acceptanceStatusCalls": "Estado de Aceitação (chamadas)"
+        "acceptanceStatusCalls": "Estado de Aceitação (chamadas)",
+        "originalEmail": "Email original",
+        "pipeline": "Pipeline"
     },
     "links": {
         "targetLists": "Públicos Alvo",
@@ -38,7 +42,8 @@
         "createdContact": "Contacto",
         "createdOpportunity": "Oportunidade",
         "cases": "Casos",
-        "documents": "Documentos"
+        "documents": "Documentos",
+        "pipeline": "Pipeline"
     },
     "options": {
         "status": {
@@ -51,6 +56,7 @@
         },
         "source": {
             "Call": "Chamada",
+            "Email": "Email",
             "Existing Customer": "Cliente existente",
             "Partner": "Parceiro",
             "Public Relations": "Relações públicas",
@@ -61,6 +67,7 @@
     },
     "presetFilters": {
         "active": "Ativo",
+        "actual": "Aberto",
         "converted": "Convertido"
     }
 }

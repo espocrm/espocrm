@@ -2,6 +2,7 @@
     "fields": {
         "name": "Nome",
         "status": "Estado",
+        "isHtml": "HTML",
         "body": "Corpo",
         "subject": "Assunto",
         "attachments": "Anexos",
@@ -13,6 +14,12 @@
         "Create EmailTemplate": "Criar template de email",
         "Info": "Informação",
         "Available placeholders": "Espaços reservados disponíveis"
+    },
+    "options": {
+        "status": {
+            "Active": "Ativo",
+            "Inactive": "Inativo"
+        }
     },
     "messages": {
         "infoText": "Espaços reservados disponíveis:\n\n{optOutUrl} &#8211;URL para um link de cancelamento de inscrição;\n\n{optOutLink} &#8211; um link de cancelamento de inscrição."

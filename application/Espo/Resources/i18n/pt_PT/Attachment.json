@@ -16,10 +16,14 @@
             "Inline Attachment": "Anexo inline",
             "Import File": "Importar ficheiro",
             "Export File": "Exportar ficheiro",
+            "Mail Merge": "Mail Merge",
             "Mass Pdf": "Mass PDF"
         }
     },
     "insertFromSourceLabels": {
         "Document": "Inserir documento"
+    },
+    "presetFilters": {
+        "orphan": "Órfão"
     }
 }

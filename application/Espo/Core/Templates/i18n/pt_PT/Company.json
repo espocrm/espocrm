@@ -1,7 +1,8 @@
 {
     "fields": {
         "billingAddress": "Endereço de faturação",
-        "shippingAddress": "Endereço de envio"
+        "shippingAddress": "Endereço de envio",
+        "website": "Website"
     },
     "links": {
         "meetings": "Reuniões",

@@ -1,10 +1,14 @@
 {
     "fields": {
         "name": "Nome",
+        "logo": "Logótipo",
+        "companyLogo": "Logótipo",
+        "url": "URL",
         "portalRoles": "Perfis",
         "isActive": "Ativo",
         "isDefault": "Por defeito",
         "tabList": "Lista de abas",
+        "applicationName": "Nome da aplicação",
         "quickCreateList": "Lista de criação rápida",
         "theme": "Tema",
         "language": "Idioma",
@@ -15,13 +19,17 @@
         "weekStart": "Primeiro dia da semana",
         "defaultCurrency": "Moeda padrão",
         "layoutSet": "Conjunto de layouts",
+        "authenticationProvider": "Fornecedor de autenticação",
         "customUrl": "URL personalizado",
-        "customId": "ID personalizado"
+        "customId": "ID personalizado",
+        "authTokenLifetime": "Vida útil do token de autenticação (horas)",
+        "authTokenMaxIdleTime": "Tempo máximo de inatividade do token de autenticação (horas)"
     },
     "links": {
         "users": "Utilizadores",
         "portalRoles": "Perfis",
         "layoutSet": "Conjunto de layouts",
+        "authenticationProvider": "Fornecedor de autenticação",
         "notes": "Notas"
     },
     "tooltips": {

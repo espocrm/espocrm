@@ -1,10 +1,13 @@
 {
     "labels": {
-        "Check Syntax": "Verificar sintaxe."
+        "Check Syntax": "Verificar sintaxe.",
+        "Run": "Executar"
     },
     "fields": {
         "target": "Alvo",
         "targetType": "Tipo do Alvo",
+        "script": "Script",
+        "output": "Saída",
         "error": "Erro"
     },
     "messages": {
@@ -12,7 +15,8 @@
         "runError": "Erro.",
         "checkSyntaxSuccess": "Sintaxe está correta.",
         "checkSyntaxError": "Erro de sintaxe.",
-        "emptyScript": "O script está vazio."
+        "emptyScript": "O script está vazio.",
+        "checkSyntaxErrorPosition": "Linha: `{line}`\nColuna: `{column}`"
     },
     "tooltips": {
         "output": "Os valores de impressão com a função `output\\printLine`. "

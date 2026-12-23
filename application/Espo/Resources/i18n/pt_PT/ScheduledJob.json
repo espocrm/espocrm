@@ -21,7 +21,8 @@
             "AuthTokenControl": "Controle de token de autenticação",
             "SendEmailNotifications": "Enviar notificações por email",
             "CheckNewVersion": "Verificar se há nova versão",
-            "ProcessWebhookQueue": "Processar fila de webhook"
+            "ProcessWebhookQueue": "Processar fila de webhook",
+            "SendScheduledEmails": "Enviar emails agendados"
         },
         "cronSetup": {
             "linux": "Nota: Adicione esta linha ao arquivo crontab para executar o Espo Scheduled Jobs:",

@@ -1,1 +1,8 @@
-{}
+{
+    "labels": {
+        "Create TargetListCategory": "Criar categoria"
+    },
+    "links": {
+        "targetLists": "Públicos Alvo"
+    }
+}

@@ -9,6 +9,8 @@
         "multilineCode": "código multilinha",
         "strongText": "texto forte",
         "emphasizedText": "texto enfatizado",
-        "deletedText": "texto apagado"
+        "deletedText": "texto apagado",
+        "blockquote": "citação",
+        "link": "texto do link"
     }
 }

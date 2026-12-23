@@ -2,8 +2,11 @@
     "labels": {
         "Fields": "Campos",
         "Relationships": "Relações",
+        "Layouts": "Layouts",
         "Schedule": "Agendamento",
-        "Formula": "Fórmula"
+        "Log": "Registo",
+        "Formula": "Fórmula",
+        "Parameters": "Parâmetros"
     },
     "fields": {
         "name": "Nome",
@@ -16,7 +19,10 @@
         "entity": "Entidade",
         "entityForeign": "Entidade estrangeira",
         "linkForeign": "Link estrangeiro",
+        "link": "Link",
         "labelForeign": "Label estrangeira",
+        "sortBy": "Campo de ordenação padrão",
+        "sortDirection": "Direção de ordenação padrão",
         "relationName": "Nome da tabela intermédia",
         "linkMultipleField": "Link múltiplo campo",
         "linkMultipleFieldForeign": "Link estrangeiro múltiplo campo",
@@ -24,20 +30,41 @@
         "textFilterFields": "Filtro de texto - campos ",
         "audited": "Auditado",
         "auditedForeign": "Estrangeiro auditado",
-        "statusField": "Estado do campo",
-        "beforeSaveCustomScript": "Depois de salvar - script customizado",
+        "statusField": "Campo de estado",
+        "beforeSaveCustomScript": "Script personalizado antes de guardar",
+        "beforeSaveApiScript": "Script da API antes de guardar",
         "color": "Cor",
         "kanbanViewMode": "Vista kanban",
         "kanbanStatusIgnoreList": "Ignorar grupos na vista kanban",
+        "iconClass": "Ícone",
         "countDisabled": "Desativar contagem de registos",
         "fullTextSearch": "Pesquisa de texto completo",
         "parentEntityTypeList": "Tipo de Entity Parents",
         "foreignLinkEntityTypeList": "Links estrangeiros",
-        "optimisticConcurrencyControl": "Controle de simultaneidade otimista"
+        "optimisticConcurrencyControl": "Controle de simultaneidade otimista",
+        "preserveAuditLog": "Preservar registo de auditoria",
+        "updateDuplicateCheck": "Verificação de duplicados ao atualizar",
+        "duplicateCheckFieldList": "Campos da verificação de duplicados",
+        "stars": "Estrelas",
+        "layout": "Layout",
+        "selectFilter": "Filtro de seleção",
+        "author": "Autor",
+        "module": "Módulo",
+        "version": "Versão",
+        "primaryFilters": "Filtros primários",
+        "assignedUsers": "Múltiplos utilizadores atribuídos",
+        "collaborators": "Colaboradores",
+        "aclContactLink": "Link de contacto ACL",
+        "aclAccountLink": "Link de conta ACL",
+        "categories": "Categorias",
+        "lockable": "Bloqueável",
+        "transactionalSave": "Gravação transacional",
+        "pipelines": "Pipelines"
     },
     "options": {
         "type": {
             "": "Nenhum",
+            "Base": "Base",
             "Person": "Pessoa",
             "CategoryTree": "Árvore de categorias",
             "Event": "Evento",
@@ -56,23 +83,57 @@
         "sortDirection": {
             "asc": "Ascendente",
             "desc": "Descendente"
+        },
+        "module": {
+            "Custom": "Personalizado"
         }
     },
     "messages": {
+        "urlHashCopiedToClipboard": "Um fragmento de URL para o filtro *{name}* foi copiado para a área de transferência. Pode adicioná-lo à barra de navegação.",
+        "confirmRemoveLink": "Tem a certeza que deseja remover a relação *{link}*?",
+        "nameIsAlreadyUsed": "O nome '{name}' já está a ser utilizado.",
+        "nameIsNotAllowed": "O nome '{name}' não é permitido.",
+        "nameIsTooLong": "O nome é demasiado longo.",
         "confirmRemove": "Tem a certeza que quer remover o tipo de entidade do sistema?",
         "entityCreated": "A entidade foi criada.",
         "linkAlreadyExists": "Conflito de nome de link.",
-        "linkConflict": "Conflito de nome: link ou campo com o mesmo nome já existe."
+        "linkConflict": "Conflito de nome: link ou campo com o mesmo nome já existe.",
+        "beforeSaveCustomScript": "Um script executado sempre antes de uma entidade ser guardada. Utilize para definir campos calculados.",
+        "beforeSaveApiScript": "Um script executado nos pedidos de criação e atualização da API, antes de uma entidade ser guardada. Utilize para validação personalizada e verificação de duplicados.",
+        "cannotEnablePipelinesWithNoStatusField": "Não é possível ativar os pipelines, pois o tipo de entidade não tem um campo de estado. Se necessário, crie um campo Enum para o estado e selecione-o no parâmetro Campo de estado.",
+        "cannotEnableCategoriesWithKanbanViewMode": "As categorias não são compatíveis com a vista kanban. Desative uma das duas."
     },
     "tooltips": {
+        "pipelines": "Ativa múltiplos pipelines. Os pipelines podem ser configurados em Administração > Pipelines.",
+        "transactionalSave": "As operações de guardar e remover registos serão executadas dentro de transações da base de dados.",
+        "lockable": "Ativa a possibilidade de bloquear registos.",
+        "categories": "Ativa a funcionalidade de árvore de categorias. Os registos podem ser colocados em categorias.",
+        "aclContactLink": "O link com Contacto a utilizar na aplicação do controlo de acesso para utilizadores do portal.",
+        "aclAccountLink": "O link com Conta a utilizar na aplicação do controlo de acesso para utilizadores do portal.",
+        "collaborators": "A possibilidade de partilhar registos com utilizadores específicos.",
+        "assignedUsers": "A possibilidade de atribuir múltiplos utilizadores a um registo.\n\nNote que, após ativar o parâmetro, os utilizadores atribuídos existentes não serão transferidos para o novo campo *Utilizadores atribuídos*.",
+        "duplicateCheckFieldList": "Que campos verificar na verificação de duplicados.",
+        "updateDuplicateCheck": "Efetuar a verificação de duplicados ao atualizar um registo.",
         "optimisticConcurrencyControl": "Previne conflitos de escrita.",
+        "preserveAuditLog": "Desativa a limpeza do registo de auditoria. Este parâmetro só é aplicável se o Fluxo estiver desativado, pois com o Fluxo ativado os registos de auditoria não são eliminados.",
+        "stars": "A possibilidade de marcar registos com estrela. Os utilizadores podem usar as estrelas para assinalar registos.",
         "statusField": "Atualizações desse campo são registradas no fluxo.",
         "textFilterFields": "Campos usados pela pesquisa de texto.",
+        "stream": "Se a entidade tem o Fluxo.",
         "disabled": "Verifique se não precisa dessa entidade no sistema.",
         "linkAudited": "A criação de registos e links relacionados com registos existentes será registrada no fluxo.",
         "linkMultipleField": "Link Multiple field fornece uma maneira prática de editar relações. Não use se tem um grande número de registos relacionados.",
+        "linkSelectFilter": "Um filtro primário a aplicar por padrão ao selecionar um registo.",
         "entityType": "Base Plus - possui painéis Atividades, Histórico e Tarefas.\n\nEvento - disponível no painel Calendário e Atividades.",
         "countDisabled": "O nome total não será mostrado na vista de lista. Pode diminuir o tempo de carregamento quando a tabela da base de dados é grande.",
-        "fullTextSearch": "A reconstrução em execução é necessária."
+        "fullTextSearch": "A reconstrução em execução é necessária.",
+        "linkParamReadOnly": "Um link apenas de leitura não pode ser editado através dos pedidos *link* e *unlink* da API. Não será possível relacionar nem remover a relação de registos através do painel de relacionamentos. Continua a ser possível editar links apenas de leitura através dos campos link e link-multiple.",
+        "linkParamCascadeRemoval": "Se ativado, quando um registo principal é removido, os registos relacionados associados também serão removidos."
+    },
+    "entityNameParts": {
+        "Category": "Categoria"
+    },
+    "entityNamePartsPlural": {
+        "Category": "Categorias"
     }
 }
