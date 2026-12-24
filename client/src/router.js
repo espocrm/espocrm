@@ -30,6 +30,7 @@ import Backbone from 'backbone';
 import {Events} from 'bullbone';
 import _ from 'underscore';
 import Ui from 'ui';
+import Utils from 'utils';
 
 /**
  * On route.
@@ -90,6 +91,14 @@ const splatParam = /\*\w+/g;
 // noinspection RegExpRedundantEscape
 const escapeRegExp = /[\-{}\[\]+?.,\\\^$|#\s]/g;
 
+/**
+ * @typedef {Object} Router~Options
+ * @property {Record<string, {
+ *     resolution?: string,
+ *     order?: number,
+ *     params?: Object,
+ * }>} routes
+ */
 
 /**
  * A router.
@@ -100,6 +109,11 @@ export default class Router {
 
     /**
      * @private
+     * @type {{
+     *    route: string,
+     *    resolution?: string,
+     *    order?: number,
+     * }[]}
      */
     routeList = [
         {
@@ -152,14 +166,25 @@ export default class Router {
         },
     ]
 
-    constructor(options) {
-        options || (options = {});
+    /**
+     * @private
+     * @type {Record<string, Object>}
+     */
+    routeParams
 
-        if (options.routes) {
-            this.routes = options.routes;
-        }
+    /**
+     * @private
+     * @type {Router~Options}
+     */
+    options
 
-        this.initialize(options);
+    /**
+     * @param {Router~Options} [options]
+     */
+    constructor(options = {}) {
+        this.options = options;
+
+        this.initialize();
     }
 
     /**
@@ -200,31 +225,27 @@ export default class Router {
     setupRoutes() {
         this.routeParams = {};
 
-        if (this.options.routes) {
-            const routeList = [];
+        const routeList = [];
 
-            Object.keys(this.options.routes).forEach(route => {
-                const item = this.options.routes[route];
+        Object.keys(this.options.routes ?? {}).forEach(route => {
+            const item = this.options.routes[route];
 
-                routeList.push({
-                    route: route,
-                    resolution: item.resolution || 'defaultRoute',
-                    order: item.order || 0
-                });
-
-                this.routeParams[route] = item.params || {};
+            routeList.push({
+                route: route,
+                resolution: item.resolution || 'defaultRoute',
+                order: item.order || 0
             });
 
-            this.routeList = Espo.Utils.clone(this.routeList);
+            this.routeParams[route] = item.params || {};
+        });
 
-            routeList.forEach(item => {
-                this.routeList.push(item);
-            });
+        this.routeList = Utils.clone(this.routeList);
 
-            this.routeList = this.routeList.sort((v1, v2) => {
-                return (v1.order || 0) - (v2.order || 0);
-            });
-        }
+        routeList.forEach(item => this.routeList.push(item));
+
+        this.routeList = this.routeList.sort((v1, v2) => {
+            return (v1.order || 0) - (v2.order || 0);
+        });
 
         this.routeList.reverse().forEach(item => {
             this.route(item.route, item.resolution);
@@ -273,8 +294,7 @@ export default class Router {
     /**
      * @private
      */
-    initialize(options) {
-        this.options = options || {};
+    initialize() {
         this.setupRoutes();
 
         this._isReturn = false;
