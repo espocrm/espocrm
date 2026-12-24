@@ -6,7 +6,7 @@
         "align": "Alinear",
         "panelName": "Nombre del Panel",
         "style": "Estilo",
-        "sticked": "Quédate arriba",
+        "sticked": "Pegar arriba",
         "isMuted": "Color apagado",
         "isLarge": "Tamaño de fuente grande",
         "hidden": "Oculto",
@@ -24,8 +24,8 @@
             "right": "Derecha"
         },
         "style": {
-            "default": "Borrador",
-            "success": "Exito",
+            "default": "Por defecto",
+            "success": "Éxito",
             "danger": "Peligro",
             "info": "Información",
             "warning": "Advertencia",
@@ -53,6 +53,6 @@
         "panelStyle": "Un color del panel.",
         "dynamicLogicVisible": "Si se configura, el panel se ocultará a menos que se cumpla la condición.",
         "dynamicLogicStyled": "Se aplicará un color si se cumple una condición específica. El color se define mediante el parámetro *Estilo*.",
-        "link": "Si se marca, se mostrará un valor de campo como un enlace que apunta a la vista detallada del registro. Por lo general, se usa para los campos *Name*."
+        "link": "Si se marca, se mostrará un valor de campo como un enlace que apunta a la vista detallada del registro. Por lo general, se usa para los campos *Nombre*."
     }
 }

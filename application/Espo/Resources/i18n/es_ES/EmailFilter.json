@@ -30,7 +30,7 @@
     },
     "tooltips": {
         "name": "Dé al filtro un nombre descriptivo.",
-        "subject": "Utilice un comodín *:\n\n * `texto *` - comienza con texto,\n * `* texto *` - contiene texto,\n * `* texto` - termina con texto.",
+        "subject": "Utilice un comodín (`*`): \n\n * `texto*` – comienza con texto\n * `*texto*` – contiene texto\n * `*texto` – termina con texto",
         "bodyContains": "Filtra los correos que en el cuerpo contengan cualquiera de estas palabras o frases.",
         "bodyContainsAll": "El cuerpo de un correo electrónico contiene todas las palabras o frases especificadas.",
         "from": "Filtra los correos enviados desde esta dirección. Dejar en blanco si no es necesario. Puede usar el comodín *.",

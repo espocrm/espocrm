@@ -1,25 +1,28 @@
 {
     "fields": {
         "name": "Nombre",
-        "status": "Estátus",
+        "status": "Estatus",
         "job": "Trabajo",
-        "scheduling": "Agendar"
+        "scheduling": "Programación"
     },
     "links": {
         "log": "Historial"
     },
     "labels": {
+        "As often as possible": "Tan seguido como sea posible",
         "Create ScheduledJob": "Crear Tarea Agendada"
     },
     "options": {
         "job": {
             "Cleanup": "Limpiar",
-            "CheckInboundEmails": "Comprobar Correos Entrantes",
-            "CheckEmailAccounts": "Compruebe cuentas de correo personales",
+            "CheckInboundEmails": "Comprobar Cuentas de Correo de Grupo",
+            "CheckEmailAccounts": "Comprobar cuentas de correo personales",
             "SendEmailReminders": "Enviar Recordatorios por Correo",
             "AuthTokenControl": "Control de la Clave de Autorización",
             "SendEmailNotifications": "Enviar Notificaciones por Correo",
-            "CheckNewVersion": "Verificar Nueva Versión"
+            "CheckNewVersion": "Verificar Nueva Versión",
+            "ProcessWebhookQueue": "Procesar cola de webhook",
+            "SendScheduledEmails": "Enviar correos programados"
         },
         "cronSetup": {
             "linux": "<b>Nota</b>: Agregue esta línea al archivo crontab de su servidor para que ejecute los trabajos agendados de EspoCRM:",

@@ -10,7 +10,7 @@
     },
     "fields": {
         "name": "Nombre",
-        "status": "Estátus",
+        "status": "Estatus",
         "type": "Tipo",
         "attachments": "Datos adjuntos",
         "publishDate": "Fecha de Publicación",
@@ -19,7 +19,9 @@
         "body": "Cuerpo",
         "categories": "Categorías",
         "language": "Idioma",
-        "portals": "Portales"
+        "portals": "Portales",
+        "bodyPlain": "Cuerpo plano",
+        "isHtml": "HTML"
     },
     "links": {
         "cases": "Casos",
@@ -31,7 +33,7 @@
         "status": {
             "In Review": "En Revisión",
             "Draft": "Borrador",
-            "Archived": "Arcivado",
+            "Archived": "Archivado",
             "Published": "Publicado"
         },
         "type": {

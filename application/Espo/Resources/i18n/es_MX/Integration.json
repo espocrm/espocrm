@@ -2,19 +2,25 @@
     "fields": {
         "enabled": "Activado",
         "clientId": "ID Cliente",
-        "clientSecret": "Secreto Cliente",
-        "redirectUri": "Redireccionar URI",
-        "apiKey": "Llave API"
+        "clientSecret": "Secreto del Cliente",
+        "redirectUri": "URI de redirección",
+        "apiKey": "Llave API",
+        "siteKey": "Llave del sitio",
+        "secretKey": "Llave Secreta",
+        "scoreThreshold": "Umbral de puntuación",
+        "mapId": "ID del mapa"
     },
     "titles": {
-        "GoogleMaps": "Mapas de Google"
+        "GoogleMaps": "Mapas de Google",
+        "GoogleReCaptcha": "Google reCAPTCHA"
     },
     "messages": {
-        "selectIntegration": "Seleccionar una integración en menú",
+        "selectIntegration": "Seleccione una integración en el menú.",
         "noIntegrations": "No hay integraciones disponibles"
     },
     "help": {
-        "Google": "<p><b>Obtener las credenciales de  OAuth 2.0 desde la Consola de Google Developers.</b></p><p>Visita <a href=\"https://console.developers.google.com/project\">Consola Google Developers</a> para obtener las credenciales de  OAuth 2.0 tales como  ID Cliente y Secreto de Cliente que son conocidos por ambos Google y la aplicación EspoCRM.</p>",
-        "GoogleMaps": "\n <p>Obtenga la llave API <a href=\"https://developers.google.com/maps/documentation/javascript/get-api-key\">aquí</a>.</p> "
+        "GoogleReCaptcha": "Obtenga la Llave del sitio y la Llave Secreta en [Google](https://www.google.com/recaptcha/).",
+        "Google": "**Obtenga las credenciales de OAuth 2.0 desde la Consola de Google Developers.**\n\nVisite la [Consola de Google Developers](https://console.developers.google.com/project) para obtener las credenciales de OAuth 2.0, tales como ID de cliente y Secreto del cliente, que son conocidas tanto por Google como por la aplicación EspoCRM.",
+        "GoogleMaps": "Obtenga la llave API [aquí](https://developers.google.com/maps/documentation/javascript/get-api-key)."
     }
 }

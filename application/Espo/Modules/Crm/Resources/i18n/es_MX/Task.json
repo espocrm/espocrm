@@ -2,7 +2,7 @@
     "fields": {
         "name": "Nombre",
         "parent": "Padre",
-        "status": "Estátus",
+        "status": "Estatus",
         "dateStart": "Fecha de Comienzo",
         "dateEnd": "Fecha de vencimiento",
         "dateStartDate": "Fecha de Inicio (todo el día)",
@@ -14,12 +14,14 @@
         "dateCompleted": "Fecha de completado",
         "attachments": "Adjuntos",
         "reminders": "Recordatorios",
-        "contact": "Contacto"
+        "contact": "Contacto",
+        "originalEmail": "Correo original"
     },
     "links": {
         "attachments": "Adjuntos",
         "account": "Cuenta",
-        "contact": "Contacto"
+        "contact": "Contacto",
+        "email": "Correo"
     },
     "options": {
         "status": {
@@ -31,19 +33,24 @@
         },
         "priority": {
             "Low": "Baja",
+            "Normal": "Normal",
             "High": "Alta",
             "Urgent": "Urgente"
         }
     },
     "labels": {
         "Create Task": "Crear Tarea",
-        "Complete": "Completada"
+        "Complete": "Completada",
+        "overdue": "atrasado"
     },
     "presetFilters": {
         "actual": "Actuales",
         "completed": "Completado",
         "deferred": "Diferida",
         "todays": "De Hoy",
-        "overdue": "Atrazadas"
+        "overdue": "Atrasadas"
+    },
+    "nameOptions": {
+        "replyToEmail": "Responder al correo"
     }
 }

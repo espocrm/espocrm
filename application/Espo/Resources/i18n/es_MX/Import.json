@@ -1,24 +1,25 @@
 {
     "labels": {
+        "New import with same params": "Nueva importación con los mismos parámetros",
         "Revert Import": "Revertir Importación",
         "Return to Import": "Regresar a Importación",
         "Run Import": "Ejecutar Importación",
         "Back": "Anterior",
-        "Field Mapping": "Mapeo de Campo",
+        "Field Mapping": "Mapeo de Campos",
         "Default Values": "Valores Default",
         "Add Field": "Agregar Campo",
         "Created": "Creado(a)",
         "Updated": "Actualizado",
         "Result": "Resultado",
         "Show records": "Mostrar registros",
-        "Remove Duplicates": "Eliminar Duplicados\t",
+        "Remove Duplicates": "Eliminar Duplicados",
         "importedCount": "Importado (recuento)",
         "duplicateCount": "Duplicados (recuento)",
         "updatedCount": "Actualizado (recuento)",
         "Create Only": "Sólo Crear",
         "Create and Update": "Crear y Actualizar",
         "Update Only": "Sólo Actualizar",
-        "Update by": "Actualizado por",
+        "Update by": "Actualizar por",
         "Set as Not Duplicate": "Establecer como No Duplicado",
         "File (CSV)": "Archivo (CSV)",
         "First Row Value": "Valor del Primer Renglón",
@@ -28,12 +29,13 @@
         "What to Import?": "¿Qué va a importar?",
         "Entity Type": "Tipo de Entidad",
         "What to do?": "¿Qué hacer?",
+        "Parameters": "Parámetros",
         "Header Row": "Renglón de Encabezado",
         "Person Name Format": "Formato del Nombre de la Persona",
         "John Smith": "Pedro Pérez",
         "Smith John": "Pérez Pedro",
-        "Smith, John": "Perez, Pedro",
-        "Field Delimiter": "Delimitante del Campo",
+        "Smith, John": "Pérez, Pedro",
+        "Field Delimiter": "Delimitador de Campo",
         "Date Format": "Formato de la Fecha",
         "Decimal Mark": "Separador Decimal",
         "Text Qualifier": "Calificador del Texto",
@@ -52,9 +54,13 @@
         "Remove Import Log": "Eliminar Historial de Importaciones",
         "New Import": "Nueva Importación",
         "Import Results": "Resultados de la Importación",
-        "Silent Mode": "Modo silencioso"
+        "Run Manually": "Ejecutar manualmente",
+        "Silent Mode": "Modo silencioso",
+        "Export": "Exportar"
     },
     "messages": {
+        "importRunning": "Importación en ejecución...",
+        "noErrors": "Sin errores",
         "utf8": "Debe ser codificado en UTF-8",
         "duplicatesRemoved": "Duplicados removidos",
         "inIdle": "Ejecutar fuera de la sesión (para grandes volúmenes de datos, vía cron-job)",
@@ -65,19 +71,42 @@
         "confirmRemoveImportLog": "Esta acción eliminará el historial de importación. Todos los registros importados se conservarán, pero ya no podrá deshacer la importación. ¿Realmente desea hacerlo?",
         "removeImportLog": "Esta acción eliminará el historial de importación. Todos los registros importados se conservarán.  Hágalo sólo si la importación fue correcta."
     },
+    "params": {
+        "phoneNumberCountry": "Código telefónico del país"
+    },
     "fields": {
         "file": "Archivo",
         "entityType": "Tipo de Entidad",
         "imported": "Registros Importados",
-        "duplicates": "registros Duplicados",
-        "updated": "registros Actualizados",
-        "status": "Estátus"
+        "duplicates": "Registros Duplicados",
+        "updated": "Registros Actualizados",
+        "status": "Estatus"
+    },
+    "links": {
+        "errors": "Errores"
     },
     "options": {
         "status": {
             "Failed": "Falló",
+            "Standby": "En espera",
+            "Pending": "Pendiente",
             "In Process": "En Proceso",
             "Complete": "Terminó"
+        },
+        "personNameFormat": {
+            "f l": "Nombre Apellido",
+            "l f": "Apellido Nombre",
+            "f m l": "Nombre Segundo-nombre Apellido",
+            "l f m": "Apellido Nombre Segundo-nombre",
+            "l, f": "Apellido, Nombre"
         }
+    },
+    "strings": {
+        "commandToRun": "Comando para ejecutar (desde CLI)",
+        "saveAsDefault": "Guardar como predeterminado"
+    },
+    "tooltips": {
+        "manualMode": "Si se marca, deberá ejecutar la importación manualmente desde la CLI. El comando se mostrará después de configurar la importación.",
+        "silentMode": "Se omitirá la mayoría de los scripts posteriores al guardado y no se crearán notas en el Flujo. La importación se ejecutará más rápido."
     }
 }

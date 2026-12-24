@@ -11,7 +11,7 @@
         "authorizationRedirectUri": "URI de redirección de autorización",
         "scopes": "Ámbitos",
         "scopeSeparator": "Separador de alcance",
-        "hasAccessToken": "Crear proveedor de OAuth",
+        "hasAccessToken": "Tiene token de acceso",
         "authorizationPrompt": "Solicitud de autorización",
         "authorizationParams": "Parámetros de autorización",
         "authorizationPkce": "Usar PKCE"

@@ -1,0 +1,15 @@
+{
+    "labels": {
+        "Create CurrencyRecordRate": "Crear tipo de cambio"
+    },
+    "fields": {
+        "record": "Moneda",
+        "baseCode": "Base",
+        "date": "Fecha",
+        "rate": "Tipo de cambio",
+        "number": "Número"
+    },
+    "links": {
+        "record": "Moneda"
+    }
+}

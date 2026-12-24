@@ -1,0 +1,24 @@
+{
+    "labels": {
+        "Check Syntax": "Comprobar sintaxis",
+        "Run": "Ejecutar"
+    },
+    "fields": {
+        "target": "Objetivo",
+        "targetType": "Tipo de objetivo",
+        "script": "Script",
+        "output": "Salida",
+        "error": "Error"
+    },
+    "messages": {
+        "runSuccess": "Ejecutado exitosamente.",
+        "runError": "Error.",
+        "checkSyntaxSuccess": "La sintaxis es correcta.",
+        "checkSyntaxError": "Error de sintaxis.",
+        "emptyScript": "El script está vacío.",
+        "checkSyntaxErrorPosition": "Línea: `{line}`\nColumna: `{column}`"
+    },
+    "tooltips": {
+        "output": "Imprima valores con la función `output\\printLine`."
+    }
+}

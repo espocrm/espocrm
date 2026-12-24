@@ -1,9 +1,9 @@
 {
     "fields": {
         "status": "Estado",
-        "executeTime": "Ejecutar a",
+        "executeTime": "Ejecutar el",
         "executedAt": "Ejecutado en",
-        "startedAt": "Empezó a las",
+        "startedAt": "Iniciado el",
         "attempts": "Intentos restantes",
         "failedAttempts": "Intentos Fallidos",
         "scheduledJob": "Tarea Programada",
@@ -11,7 +11,7 @@
         "data": "Datos",
         "targetType": "Tipo de objetivo",
         "targetId": "ID Objetivo",
-        "number": "Numero",
+        "number": "Número",
         "queue": "Cola",
         "group": "Grupo",
         "className": "Nombre de la clase",

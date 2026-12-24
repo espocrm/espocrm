@@ -3,8 +3,9 @@
         "user": "Usuario",
         "action": "Acción",
         "createdAt": "Fecha",
-        "target": "Interés",
-        "targetType": "Tipo de Interés",
+        "userType": "Tipo de usuario",
+        "target": "Objetivo",
+        "targetType": "Tipo de objetivo",
         "authToken": "Clave de Autorización",
         "ipAddress": "Dirección IP",
         "authLogRecord": "Registro en Hist. de Aut."
@@ -13,10 +14,10 @@
         "authToken": "Clave de Autorización",
         "authLogRecord": "Registro en Hist. de Aut.",
         "user": "Usuario",
-        "target": "Interés"
+        "target": "Objetivo"
     },
     "presetFilters": {
-        "onlyMy": "Sólo para Mi"
+        "onlyMy": "Sólo míos"
     },
     "options": {
         "action": {

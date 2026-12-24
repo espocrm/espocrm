@@ -1,6 +1,11 @@
 {
     "labels": {
         "Connect": "Conectar",
+        "Disconnect": "Desconectar",
+        "Disconnected": "Desconectado",
         "Connected": "Conectado"
+    },
+    "messages": {
+        "externalAccountNoConnectDisabled": "La cuenta externa para la integración '{integration}' ha sido deshabilitada debido a que no se puede conectar."
     }
 }

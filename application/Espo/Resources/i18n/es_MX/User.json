@@ -1,13 +1,14 @@
 {
     "fields": {
         "name": "Nombre",
-        "userName": "Nombre Usuario",
+        "userName": "Nombre de Usuario",
         "title": "Título",
         "type": "Tipo",
         "isAdmin": "Es Administrador",
         "defaultTeam": "Equipo Default",
         "emailAddress": "Correo electrónico",
         "phoneNumber": "Teléfono",
+        "roles": "Roles",
         "portals": "Portales",
         "portalRoles": "Roles del Portal",
         "teamRole": "Posición",
@@ -16,32 +17,49 @@
         "passwordConfirm": "Confirmar Contraseña",
         "newPassword": "Nueva Contraseña",
         "newPasswordConfirm": "Confirmar Contraseña Nueva",
+        "yourPassword": "Su contraseña actual",
+        "avatar": "Avatar",
+        "avatarColor": "Color del avatar",
         "isActive": "Está Activo",
         "isPortalUser": "Es Usuario del Portal",
         "contact": "Contacto",
         "accounts": "Cuentas",
         "account": "Cuenta (principal)",
         "sendAccessInfo": "Enviar al Usuario un correo con su Información de Acceso",
+        "portal": "Portal",
         "gender": "Género",
         "position": "Puesto en el equipo",
         "ipAddress": "Dirección IP",
-        "passwordPreview": "Contraseña Generada:",
+        "passwordPreview": "Vista Previa de la Contraseña",
         "isSuperAdmin": "Es Super-Administrador",
         "lastAccess": "Último Acceso",
         "apiKey": "Llave API",
         "secretKey": "Llave Secreta",
-        "authMethod": "Método de Autenticación"
+        "dashboardTemplate": "Plantilla de tablero",
+        "workingTimeCalendar": "Calendario de jornada laboral",
+        "auth2FA": "2FA",
+        "authMethod": "Método de Autenticación",
+        "auth2FAEnable": "Habilitar autenticación de 2 factores",
+        "auth2FAMethod": "Método 2FA",
+        "auth2FATotpSecret": "Secreto TOTP de 2FA",
+        "layoutSet": "Conjunto de diseño"
     },
     "links": {
         "defaultTeam": "Equipo default",
         "teams": "Equipos",
+        "roles": "Roles",
         "notes": "Notas",
         "portals": "Portales",
         "portalRoles": "Roles del Portal",
         "contact": "Contacto",
         "accounts": "Cuentas",
         "account": "Cuenta (principal)",
-        "tasks": "Tareas"
+        "tasks": "Tareas",
+        "userData": "Datos del usuario",
+        "dashboardTemplate": "Plantilla de tablero",
+        "workingTimeCalendar": "Calendario de jornada laboral",
+        "workingTimeRanges": "Excepciones de jornada laboral",
+        "layoutSet": "Conjunto de diseño"
     },
     "labels": {
         "Create User": "Crear Usuario",
@@ -51,57 +69,110 @@
         "Change Password": "Cambiar Contraseña",
         "Teams and Access Control": "Equipos y Control de Acceso",
         "Forgot Password?": "¿Olvidó la Contraseña?",
-        "Password Change Request": "Solicitar Cambio de Contraseña",
+        "Password Change Request": "Solicitud de Cambio de Contraseña",
         "Email Address": "Correo Electrónico",
         "External Accounts": "Cuentas Externas",
         "Email Accounts": "Cuentas de Correo",
+        "Portal": "Portal",
         "Create Portal User": "Crear Usuario del Portal",
         "Proceed w/o Contact": "Proceder sin Contacto",
-        "Generate New API Key": "Generar Nueva Llave API"
+        "Generate New API Key": "Generar Nueva Llave API",
+        "Generate New Password": "Generar nueva contraseña",
+        "Send Password Change Link": "Enviar enlace de cambio de contraseña",
+        "Back to login form": "Volver al formulario de inicio de sesión",
+        "Requirements": "Requisitos",
+        "Security": "Seguridad",
+        "Reset 2FA": "Restablecer 2FA",
+        "Code": "Código",
+        "Secret": "Secreto",
+        "Send Code": "Enviar código",
+        "Login Link": "Enlace de inicio de sesión",
+        "Connected Apps": "Aplicaciones conectadas"
     },
     "tooltips": {
         "defaultTeam": "Todos los registros creados por este usuario serán relacionados a este equipo default.",
-        "userName": "Letras a-z, números 0-9 y guiones bajos están permitidos",
+        "userName": "Caracteres permitidos: `a-z`, `0-9`, `-_@.`.",
         "isAdmin": "El usuario administrador puede tener acceso a todo.",
         "isActive": "Si lo desmarca, el usuario no podrá iniciar sesión.",
         "teams": "Equipos a los que este usuario pertenece. Nivel de control de acceso se hereda de los roles de equipo.",
         "roles": "Roles de acceso adicionales. Úselo si el usuario no pertenece a ningún equipo o si necesita ampliar el nivel de control de acceso sólo para este usuario.",
         "portalRoles": "Roles adicionales del portal.  Utilícelos para extender el nivel de acceso exclusivamente para este Usuario",
-        "portals": "Portales a los que este Usuario tiene acceso"
+        "portals": "Portales a los que este Usuario tiene acceso",
+        "layoutSet": "Se aplicarán al usuario los diseños del conjunto de diseño especificado. Se reemplazarán los diseños predeterminados."
     },
     "messages": {
+        "2faMethodNotConfigured": "El método 2FA no está completamente configurado en el sistema.",
+        "loginAs": "Abra el enlace de inicio de sesión en una ventana de incógnito para conservar su sesión actual. Use sus credenciales de administrador para iniciar sesión.",
+        "sendPasswordChangeLinkConfirmation": "Se enviará un correo con un enlace único al usuario para que pueda cambiar su contraseña. El enlace expirará después de un tiempo determinado.",
+        "passwordRecoverySentIfMatched": "Suponiendo que los datos ingresados coincidan con alguna cuenta de usuario.",
+        "passwordStrengthLength": "Debe tener al menos {length} caracteres de longitud.",
+        "passwordStrengthLetterCount": "Debe contener al menos {count} letra(s).",
+        "passwordStrengthNumberCount": "Debe contener al menos {count} dígito(s).",
+        "passwordStrengthSpecialCharacterCount": "Debe contener al menos {count} carácter(es) especial(es).",
+        "passwordStrengthBothCases": "Debe contener letras en mayúscula y minúscula.",
         "passwordWillBeSent": "La Contraseña será enviada al correo electrónico del usuario",
         "passwordChanged": "La Contraseña ha sido cambiada",
         "userCantBeEmpty": "El nombre de usuario no puede estar vacío",
         "wrongUsernamePassword": "Nombre de usuario/contraseña incorrectos",
+        "failedToLogIn": "No se pudo iniciar sesión",
         "emailAddressCantBeEmpty": "La dirección de correo no puede estar vacía",
         "userNameEmailAddressNotFound": "Nombre de Usuario/Correo no encontrado",
         "forbidden": "Prohibido, por favor intente después",
         "uniqueLinkHasBeenSent": "El enlace único ha sido enviado a la dirección de correo electrónico especificada.",
         "passwordChangedByRequest": "La contraseña ha sido cambiada.",
-        "setupSmtpBefore": "Necesita configurar correctamente su <a href=\"{url}\">Servicio SMTP</a> para que el sistema pueda enviarle su contraseña por correo.",
-        "userNameExists": "Ese Usuario ya existe"
+        "setupSmtpBefore": "Necesita configurar los [parámetros SMTP]({url}) para que el sistema pueda enviar la contraseña por correo.",
+        "userNameExists": "Ese Usuario ya existe",
+        "loginError": "Se produjo un error",
+        "wrongCode": "Código incorrecto",
+        "codeIsRequired": "El código es obligatorio",
+        "yourAuthenticationCode": "Su código de autenticación: {code}.",
+        "choose2FaSmsPhoneNumber": "Seleccione un número de teléfono que se utilizará para 2FA.",
+        "choose2FaEmailAddress": "Seleccione una dirección de correo para la autenticación de dos factores (2FA). Se recomienda usar una dirección de correo que no sea la principal.",
+        "enterCodeSentInEmail": "Ingrese el código enviado a su dirección de correo.",
+        "enterCodeSentBySms": "Ingrese el código enviado por SMS a su número de teléfono.",
+        "enterTotpCode": "Ingrese el código de su aplicación de autenticación.",
+        "verifyTotpCode": "Escanee el código QR con su aplicación de autenticación móvil. Si tiene problemas para escanear, puede ingresar el secreto manualmente. Después de eso, verá un código de 6 dígitos en su aplicación. Ingrese este código en el campo de abajo.",
+        "generateAndSendNewPassword": "Se generará una nueva contraseña y se enviará a la dirección de correo del usuario.",
+        "security2FaResetConfirmation": "¿Está seguro de que desea restablecer la configuración actual de 2FA?",
+        "auth2FARequiredHeader": "Se requiere autenticación de 2 factores",
+        "auth2FARequired": "Debe configurar la autenticación de 2 factores. Utilice una aplicación de autenticación en su teléfono móvil (por ejemplo, Google Authenticator).",
+        "ldapUserInEspoNotFound": "El usuario no se encuentra en EspoCRM. Póngase en contacto con su administrador para crear el usuario.",
+        "passwordChangeRequestNotFound": "No se encuentra la solicitud de cambio de contraseña. Podría haber expirado. Intente iniciar una nueva recuperación de contraseña desde la [página de inicio de sesión]({url}).",
+        "defaultTeamIsNotUsers": "El equipo predeterminado debe ser uno de los equipos del usuario"
     },
     "options": {
         "gender": {
             "": "No Definido",
             "Male": "Masculino",
-            "Female": "Femenino"
+            "Female": "Femenino",
+            "Neutral": "Neutro"
         },
         "type": {
+            "regular": "Normal",
             "admin": "Administrador",
+            "portal": "Portal",
             "system": "Sistema",
-            "super-admin": "Super-Administrador"
+            "super-admin": "Super-Administrador",
+            "api": "API"
         },
         "authMethod": {
-            "ApiKey": "Llave API"
+            "ApiKey": "Llave API",
+            "Hmac": "HMAC"
         }
     },
     "boolFilters": {
-        "onlyMyTeam": "Sólo mi equipo"
+        "onlyMyTeam": "Sólo mi equipo",
+        "onlyMe": "Solo yo"
     },
     "presetFilters": {
         "active": "Activo",
-        "activePortal": "Portal Activo"
+        "activePortal": "Portal Activo",
+        "activeApi": "API activa"
+    },
+    "actions": {
+        "changePosition": "Cambiar de posición"
+    },
+    "strings": {
+        "revokeAllAuthenticationTokens": "Revocar todas las claves de autorización"
     }
 }

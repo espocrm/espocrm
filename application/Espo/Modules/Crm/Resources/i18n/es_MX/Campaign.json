@@ -2,7 +2,7 @@
     "fields": {
         "name": "Nombre",
         "description": "Descripción",
-        "status": "Estátus",
+        "status": "Estatus",
         "type": "Tipo",
         "startDate": "Fecha de Inicio",
         "endDate": "Fecha de Fin",
@@ -10,21 +10,22 @@
         "excludingTargetLists": "Listas de Intereses Excluidas",
         "sentCount": "Enviado",
         "openedCount": "Abierto",
-        "clickedCount": "Leídos",
-        "optedOutCount": "Rechazado",
+        "clickedCount": "Cliqueados",
+        "optedOutCount": "Excluido",
         "bouncedCount": "Rebotados",
         "optedInCount": "Opt-In aceptado",
-        "hardBouncedCount": "No Existen",
-        "softBouncedCount": "No Aceptados",
+        "hardBouncedCount": "Rebote Duro",
+        "softBouncedCount": "Rebote Suave",
         "leadCreatedCount": "Referencias Creadas",
         "revenue": "Ingresos",
-        "revenueConverted": "ingresos (convertido)",
+        "revenueConverted": "Ingresos (convertido)",
         "budget": "Presupuesto",
         "budgetConverted": "Presupuesto (convertido)",
-        "contactsTemplate": "Formato de Contactos",
-        "leadsTemplate": "Formato de Referencias",
-        "accountsTemplate": "Formato de Cuentas",
-        "usersTemplate": "Formato de Usuarios",
+        "budgetCurrency": "Moneda del presupuesto",
+        "contactsTemplate": "Plantilla de Contactos",
+        "leadsTemplate": "Plantilla de Referencias",
+        "accountsTemplate": "Plantilla de Cuentas",
+        "usersTemplate": "Plantilla de Usuarios",
         "mailMergeOnlyWithAddress": "Saltar registros sin dirección capturada"
     },
     "links": {
@@ -36,17 +37,20 @@
         "opportunities": "Oportunidades",
         "campaignLogRecords": "Historial",
         "massEmails": "Correos Masivos",
-        "trackingUrls": "Seguimiento a URLs",
-        "contactsTemplate": "Formato de Contactos",
-        "leadsTemplate": "Formato de Referencias",
-        "accountsTemplate": "Formato de Cuentas",
-        "usersTemplate": "Formato de Usuarios"
+        "trackingUrls": "URLs de Seguimiento",
+        "contactsTemplate": "Plantilla de Contactos",
+        "leadsTemplate": "Plantilla de Referencias",
+        "accountsTemplate": "Plantilla de Cuentas",
+        "usersTemplate": "Plantilla de Usuarios"
     },
     "options": {
         "type": {
             "Email": "Correo electrónico",
+            "Informational Email": "Correo informativo",
+            "Web": "Web",
             "Television": "Televisión",
-            "Newsletter": "Periódico",
+            "Radio": "Radio",
+            "Newsletter": "Boletín",
             "Mail": "Correo"
         },
         "status": {
@@ -64,17 +68,18 @@
         "soft": "suave",
         "Unsubscribe": "Cancelar suscripción",
         "Mass Emails": "Correos Masivos",
-        "Email Templates": "Correo Modelo",
+        "Email Templates": "Plantillas de Correo",
         "Unsubscribe again": "Cancelar otra vez la suscripción",
         "Subscribe again": "Volverse a suscribir",
-        "Create Target List": "Crear Lista de Obejtivos",
-        "Mail Merge": "Generar Correos",
-        "Generate Mail Merge PDF": "Generar PDF para Correos"
+        "Create Target List": "Crear Lista de Intereses",
+        "Mail Merge": "Combinar correspondencia",
+        "Generate Mail Merge PDF": "Generar PDF de combinación de correspondencia"
     },
     "presetFilters": {
         "active": "Activo"
     },
     "messages": {
+        "cannotChangeType": "No se puede cambiar el tipo.",
         "unsubscribed": "Usted ha cancelado la suscripción a nuestra lista de correo.",
         "subscribedAgain": "Usted se ha vuelto a suscribir."
     },

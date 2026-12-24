@@ -1,0 +1,17 @@
+{
+    "fields": {
+        "status": "Estatus",
+        "processedCount": "Cantidad procesada"
+    },
+    "options": {
+        "status": {
+            "Pending": "Pendiente",
+            "Running": "En ejecución",
+            "Success": "Correcto",
+            "Failed": "Falló"
+        }
+    },
+    "messages": {
+        "infoText": "La acción masiva se está procesando en modo inactivo por cron. Puede tardar un tiempo en completarse. Cerrar este cuadro de diálogo modal no afectará el proceso de ejecución."
+    }
+}

@@ -5,7 +5,7 @@
     },
     "labels": {
         "Create DashboardTemplate": "Crear plantilla",
-        "Deploy to Users": "Implementar a los usuarios",
+        "Deploy to Users": "Implementar para los usuarios",
         "Deploy to Team": "Implementar en equipo"
     }
 }

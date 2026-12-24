@@ -13,7 +13,9 @@
         "documents": "Documentos",
         "account": "Cuenta",
         "opportunity": "Oportunidad",
-        "contact": "Contacto"
+        "contact": "Contacto",
+        "meetingsChildren": "Presentaciones hijas",
+        "callsChildren": "Llamadas hijas"
     },
     "scopeNames": {
         "Account": "Cuenta",
@@ -31,12 +33,13 @@
         "Campaign": "Campaña",
         "TargetList": "Lista de Intereses",
         "MassEmail": "Correo Masivo",
-        "EmailQueueItem": "Item en Cola de Correo",
-        "CampaignTrackingUrl": "Seguimiento de URLs",
+        "EmailQueueItem": "Ítem en Cola de Correo",
+        "CampaignTrackingUrl": "URL de Seguimiento",
         "Activities": "Actividades",
         "KnowledgeBaseArticle": "Artículo de la Base de Conocimientos",
         "KnowledgeBaseCategory": "Categoría de la Base de Conocimientos",
-        "CampaignLogRecord": "Historial de Campañas"
+        "CampaignLogRecord": "Historial de Campañas",
+        "TargetListCategory": "Categoría de Listas de Intereses"
     },
     "scopeNamesPlural": {
         "Account": "Cuentas",
@@ -54,12 +57,13 @@
         "Campaign": "Campañas",
         "TargetList": "Listas de Intereses",
         "MassEmail": "Correos Masivos",
-        "EmailQueueItem": "Items en Cola de Correo",
+        "EmailQueueItem": "Ítems en Cola de Correo",
         "CampaignTrackingUrl": "URLs de Seguimiento",
         "Activities": "Actividades",
         "KnowledgeBaseArticle": "Base de Conocimientos",
         "KnowledgeBaseCategory": "Categorías de la Base de Conocimientos",
-        "CampaignLogRecord": "Historial de Campañas"
+        "CampaignLogRecord": "Historial de Campañas",
+        "TargetListCategory": "Categorías de Listas de Intereses"
     },
     "dashlets": {
         "Leads": "Mis Referencias",
@@ -70,18 +74,21 @@
         "Calls": "Mis Llamadas",
         "Meetings": "Mis Presentaciones",
         "OpportunitiesByStage": "Oportunidades por Etapa",
-        "OpportunitiesByLeadSource": "Oportunidades de Fuente de Referencias",
+        "OpportunitiesByLeadSource": "Oportunidades por Fuente de Referencia",
         "SalesByMonth": "Ventas por Mes",
         "SalesPipeline": "Canalización de Ventas",
         "Activities": "Mis Actividades"
     },
     "labels": {
+        "Schedule": "Agenda",
+        "Log": "Historial",
+        "Scheduler": "Programador",
         "Create InboundEmail": "Crear Correo Entrante",
         "Activities": "Actividades",
         "History": "Historial",
         "Attendees": "Asistentes",
         "Schedule Meeting": "Agendar Presentación",
-        "Schedule Call": "Agendar LLamada",
+        "Schedule Call": "Agendar Llamada",
         "Compose Email": "Escribir Correo",
         "Log Meeting": "Registrar Presentación",
         "Log Call": "Registrar Llamada",
@@ -114,5 +121,16 @@
             "Popup": "Ventana emergente",
             "Email": "Correo electrónico"
         }
+    },
+    "notificationMessages": {
+        "eventAttendee": "{user} le agregó a {entityType} {entity}"
+    },
+    "streamMessages": {
+        "eventConfirmationAccepted": "{invitee} aceptó participar en {entityType} {entity}",
+        "eventConfirmationDeclined": "{invitee} rechazó participar en {entityType} {entity}",
+        "eventConfirmationTentative": "{invitee} respondió tentativamente sobre su participación en {entityType} {entity}",
+        "eventConfirmationAcceptedThis": "{invitee} aceptó participar",
+        "eventConfirmationDeclinedThis": "{invitee} rechazó participar",
+        "eventConfirmationTentativeThis": "{invitee} respondió tentativamente sobre su participación"
     }
 }

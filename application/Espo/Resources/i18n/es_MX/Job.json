@@ -1,12 +1,23 @@
 {
     "fields": {
         "status": "Estado",
-        "executeTime": "Ejecutar a",
-        "attempts": "Intentos Izquierda",
+        "executeTime": "Ejecutar el",
+        "executedAt": "Ejecutado el",
+        "startedAt": "Iniciado el",
+        "attempts": "Intentos Restantes",
         "failedAttempts": "Intentos Fallidos",
         "scheduledJob": "Tarea Agendada",
         "scheduledJobJob": "Nombre del Trabajo Agendado",
-        "data": "Datos"
+        "data": "Datos",
+        "targetType": "Tipo de objetivo",
+        "targetId": "ID del objetivo",
+        "number": "Número",
+        "queue": "Cola",
+        "group": "Grupo",
+        "className": "Nombre de la clase",
+        "targetGroup": "Grupo objetivo",
+        "job": "Trabajo",
+        "pid": "PID"
     },
     "options": {
         "status": {

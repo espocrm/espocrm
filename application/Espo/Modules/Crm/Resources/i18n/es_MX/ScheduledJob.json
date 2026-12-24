@@ -2,7 +2,7 @@
     "options": {
         "job": {
             "ProcessMassEmail": "Enviar Correo Masivo",
-            "ControlKnowledgeBaseArticleStatus": "Controlar Estátus de la Base de Conocimientos"
+            "ControlKnowledgeBaseArticleStatus": "Controlar Estatus de la Base de Conocimientos"
         }
     }
 }

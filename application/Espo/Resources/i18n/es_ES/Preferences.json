@@ -13,13 +13,13 @@
         "receiveAssignmentEmailNotifications": "Recibir notificaciones por correo al ser asignado",
         "receiveMentionEmailNotifications": "Notificaciones por correo acerca de menciones en los mensajes",
         "receiveStreamEmailNotifications": "Notificaciones por correo sobre los mensajes y actualizaciones de estado",
-        "assignmentNotificationsIgnoreEntityTypeList": "Asignación de notificaciones del sistema",
-        "assignmentEmailNotificationsIgnoreEntityTypeList": "Notificaciones de asignación de correo",
+        "assignmentNotificationsIgnoreEntityTypeList": "Notificaciones de asignación en la aplicación",
+        "assignmentEmailNotificationsIgnoreEntityTypeList": "Notificaciones de asignación por correo",
         "reactionNotifications": "Notificaciones en la aplicación sobre reacciones",
         "reactionNotificationsNotFollowed": "Notificaciones sobre reacciones en registros no seguidos",
         "notificationGrouping": "Agrupar notificaciones",
         "notificationSound": "Sonido de notificación",
-        "autoFollowEntityTypeList": "Seguir automaticamente (global)",
+        "autoFollowEntityTypeList": "Seguir automáticamente (global)",
         "signature": "Firma de correo",
         "dashboardTabList": "Lista de pestañas",
         "tabList": "Lista de pestañas",
@@ -42,7 +42,7 @@
         "emailUseExternalClient": "Use un cliente de correo externo",
         "textSearchStoringDisabled": "Deshabilitar el almacenamiento del filtro de texto",
         "calendarSlotDuration": "Duración del espacio del calendario",
-        "calendarScrollHour": "Calendario desplazarse hasta la hora"
+        "calendarScrollHour": "Desplazar el calendario a la hora"
     },
     "options": {
         "weekStart": {
@@ -71,7 +71,7 @@
         "pageContentWidth": "El ancho máximo del área de contenido. Normal facilita la lectura, mientras que Amplio permite mostrar más columnas en las listas.",
         "recordContentWidth": "El ancho máximo del área de la vista de detalle del registro. Completo ocupa toda el área de contenido de la página.",
         "addCustomTabs": "Si se marca esta opción, las pestañas personalizadas se añadirán a las predeterminadas. De lo contrario, se usarán en lugar de las predeterminadas.",
-        "autoFollowEntityTypeList": "Siguirá automáticamente todos los registros nuevos (creados por cualquier usuario) de los tipos de entidad seleccionados. Para poder ver información en la historia y recibir notificaciones sobre todos los registros en el sistema.",
+        "autoFollowEntityTypeList": "Seguirá automáticamente todos los registros nuevos (creados por cualquier usuario) de los tipos de entidad seleccionados. Para poder ver información en la historia y recibir notificaciones sobre todos los registros en el sistema.",
         "doNotFillAssignedUserIfNotRequired": "Cuando cree un registro, el usuario asignado no se completará con su propio usuario a menos que el campo sea obligatorio.",
         "followCreatedEntities": "Al crear nuevos registros, se seguirán automáticamente incluso si se asignan a otro usuario.",
         "followCreatedEntityTypeList": "Al crear nuevos registros de los tipos de entidades seleccionados, se seguirán automáticamente incluso si se asignan a otro usuario."

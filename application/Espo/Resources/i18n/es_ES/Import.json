@@ -2,7 +2,7 @@
     "labels": {
         "New import with same params": "Nueva importación con los mismos parámetros",
         "Revert Import": "Revertir Importación",
-        "Return to Import": "Regreso a Importar",
+        "Return to Import": "Volver a Importar",
         "Run Import": "Ejecutar importación",
         "Back": "Anterior",
         "Field Mapping": "Mapeo de Campos",
@@ -19,7 +19,7 @@
         "Create Only": "Solo crear",
         "Create and Update": "Crear y actualizar",
         "Update Only": "Solo actualizar",
-        "Update by": "Actualizado por",
+        "Update by": "Actualizar por",
         "Set as Not Duplicate": "Establecer como No Duplicado",
         "File (CSV)": "Archivo (CSV)",
         "First Row Value": "Valor de la primera fila",
@@ -53,7 +53,7 @@
         "Timezone": "Zona horaria",
         "Remove Import Log": "Eliminar registro de importación",
         "New Import": "Nueva importación",
-        "Import Results": "Importar resultados",
+        "Import Results": "Resultados de la importación",
         "Run Manually": "Ejecutar manualmente",
         "Silent Mode": "Modo silencioso",
         "Export": "Exportar"
@@ -78,8 +78,8 @@
         "file": "Archivo",
         "entityType": "Tipo de entidad",
         "imported": "Registros Importados",
-        "duplicates": "registros Duplicados",
-        "updated": "registros Actualizados",
+        "duplicates": "Registros duplicados",
+        "updated": "Registros actualizados",
         "status": "Estado"
     },
     "links": {
@@ -88,25 +88,25 @@
     "options": {
         "status": {
             "Failed": "Falló",
-            "Standby": "Apoyar",
+            "Standby": "En espera",
             "Pending": "Pendiente",
             "In Process": "En proceso",
             "Complete": "Completo"
         },
         "personNameFormat": {
-            "f l": "Primero último",
-            "l f": "Último primero",
-            "f m l": "Primero Segundo Nombre Apellido",
-            "l f m": "Último primero medio",
-            "l, f": "Último primero"
+            "f l": "Nombre Apellido",
+            "l f": "Apellido Nombre",
+            "f m l": "Nombre Segundo-nombre Apellido",
+            "l f m": "Apellido Nombre Segundo-nombre",
+            "l, f": "Apellido, Nombre"
         }
     },
     "strings": {
         "commandToRun": "Comando para ejecutar (desde CLI)",
-        "saveAsDefault": "Guardar por defecto"
+        "saveAsDefault": "Guardar como predeterminado"
     },
     "tooltips": {
         "manualMode": "Si está marcado, deberá ejecutar la importación manualmente desde CLI. El comando se mostrará después de configurar la importación.",
-        "silentMode": "Se omitirá la mayoría de los scripts posteriores a guardar, no se crearán notas de transmisión. La importación se ejecutará más rápido."
+        "silentMode": "Se omitirá la mayoría de los scripts posteriores a guardar, no se crearán notas en la historia. La importación se ejecutará más rápido."
     }
 }

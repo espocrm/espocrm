@@ -2,7 +2,7 @@
     "fields": {
         "name": "Nombre",
         "number": "Número",
-        "status": "Estátus",
+        "status": "Estatus",
         "account": "Cuenta",
         "contact": "Contacto",
         "contacts": "Contactos",
@@ -11,7 +11,9 @@
         "description": "Descripción",
         "inboundEmail": "Cuenta de Correo de Grupo",
         "lead": "Referencia",
-        "attachments": "Adjuntos"
+        "attachments": "Adjuntos",
+        "originalEmail": "Correo original",
+        "isInternal": "Oculto del portal"
     },
     "links": {
         "inboundEmail": "Cuenta de Correo de Grupo",
@@ -33,10 +35,11 @@
             "Pending": "Pendiente",
             "Closed": "Cerrados",
             "Rejected": "Rechazado",
-            "Duplicate": "Duplicar"
+            "Duplicate": "Duplicado"
         },
         "priority": {
             "Low": "Baja",
+            "Normal": "Normal",
             "High": "Alta",
             "Urgent": "Urgente"
         },

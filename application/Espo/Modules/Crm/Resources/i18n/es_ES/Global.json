@@ -38,7 +38,7 @@
         "Activities": "Actividades",
         "KnowledgeBaseArticle": "Artículo de la base de conocimiento",
         "KnowledgeBaseCategory": "Categoría de la base de conocimiento",
-        "CampaignLogRecord": "Registro del registro de la campaña",
+        "CampaignLogRecord": "Entrada del registro de campaña",
         "TargetListCategory": "Categoría de la lista de objetivos"
     },
     "scopeNamesPlural": {
@@ -62,7 +62,7 @@
         "Activities": "Actividades",
         "KnowledgeBaseArticle": "Base de conocimiento",
         "KnowledgeBaseCategory": "Categorías de la base de conocimiento",
-        "CampaignLogRecord": "Registros del registro de la campaña",
+        "CampaignLogRecord": "Entradas del registro de campaña",
         "TargetListCategory": "Categorías de la lista de objetivos"
     },
     "dashlets": {
@@ -128,9 +128,9 @@
     "streamMessages": {
         "eventConfirmationAccepted": "{invitee} aceptó participar en {entityType} {entity}",
         "eventConfirmationDeclined": "{invitee} rechazó participar en {entityType} {entity}",
-        "eventConfirmationTentative": "{invitee} tiene intenciones de participar en {entityType} {entity}",
-        "eventConfirmationAcceptedThis": "{invitado} aceptó participar",
+        "eventConfirmationTentative": "{invitee} respondió tentativamente sobre su participación en {entityType} {entity}",
+        "eventConfirmationAcceptedThis": "{invitee} aceptó participar",
         "eventConfirmationDeclinedThis": "{invitee} declinó participar",
-        "eventConfirmationTentativeThis": "{invitee} tiene intenciones de participar"
+        "eventConfirmationTentativeThis": "{invitee} respondió tentativamente sobre su participación"
     }
 }

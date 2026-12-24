@@ -1,0 +1,13 @@
+{
+    "labels": {
+        "Create PipelineStage": "Crear etapa"
+    },
+    "fields": {
+        "order": "Orden",
+        "pipeline": "Pipeline",
+        "mappedStatus": "Estatus asignado"
+    },
+    "links": {
+        "pipeline": "Pipeline"
+    }
+}

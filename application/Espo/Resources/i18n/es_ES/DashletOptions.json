@@ -5,7 +5,7 @@
         "dateTo": "Fecha hasta",
         "autorefreshInterval": "Actualizar cada:",
         "displayRecords": "Mostrar Registros",
-        "isDoubleHeight": "Altitud 2x",
+        "isDoubleHeight": "Altura 2x",
         "mode": "Modo",
         "enabledScopeList": "Qué mostrar",
         "users": "Usuarios",
@@ -24,7 +24,7 @@
     },
     "options": {
         "mode": {
-            "agendaWeek": "Semana (orden del día)",
+            "agendaWeek": "Semana (agenda)",
             "basicWeek": "Semana",
             "month": "Mes",
             "basicDay": "Día",
@@ -33,7 +33,7 @@
         },
         "sortDirection": {
             "asc": "Ascendente",
-            "desc": "Descendiendo"
+            "desc": "Descendente"
         }
     },
     "messages": {

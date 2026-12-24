@@ -22,7 +22,15 @@
             "contains": "Contiene",
             "has": "Contiene",
             "notContains": "No Contiene",
-            "notHas": "No Contiene"
+            "notHas": "No Contiene",
+            "startsWith": "Comienza con",
+            "endsWith": "Termina Con",
+            "matches": "Coincide con (expresión regular)"
         }
+    },
+    "fields": {
+        "localField": "Campo local",
+        "foreignField": "Campo externo",
+        "matchRequired": "Coincidencia obligatoria"
     }
 }

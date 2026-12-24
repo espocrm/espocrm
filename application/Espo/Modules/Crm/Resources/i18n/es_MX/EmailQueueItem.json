@@ -1,9 +1,9 @@
 {
     "fields": {
         "name": "Nombre",
-        "status": "Estátus",
+        "status": "Estatus",
         "target": "Interés",
-        "sentAt": "Enviado",
+        "sentAt": "Fecha de envío",
         "attemptCount": "Intentos",
         "emailAddress": "Correo Electrónico",
         "massEmail": "Correo Masivo",

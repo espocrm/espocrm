@@ -1,18 +1,31 @@
 {
     "fields": {
         "name": "Nombre",
-        "positionList": "Lista de Posiciones"
+        "roles": "Roles",
+        "layoutSet": "Conjunto de diseño",
+        "workingTimeCalendar": "Calendario de jornada laboral",
+        "positionList": "Lista de Posiciones",
+        "userRole": "Rol de usuario"
     },
     "links": {
         "users": "Usuarios",
         "notes": "Notas",
-        "inboundEmails": "Agrupar Cuentas de Correo"
+        "roles": "Roles",
+        "layoutSet": "Conjunto de diseño",
+        "workingTimeCalendar": "Calendario de jornada laboral",
+        "inboundEmails": "Cuentas de Correo de Grupo",
+        "groupEmailFolders": "Carpetas de correo grupales"
     },
     "tooltips": {
+        "workingTimeCalendar": "Se aplicará un calendario a los usuarios que tengan este equipo configurado como Equipo predeterminado.",
+        "layoutSet": "Proporciona la capacidad de tener diseños que difieran de los estándar. El Conjunto de diseño se aplicará a los usuarios que tengan este equipo configurado como Equipo predeterminado.",
         "roles": "Todos los usuarios de este equipo tendrán acceso a la configuración desde los roles seleccionados",
         "positionList": "Posiciones disponibles en este equipo. Por ejemplo Vendedor, Gerente."
     },
     "labels": {
         "Create Team": "Crear Equipo"
+    },
+    "messages": {
+        "cannotRemoveWithUsers": "No se puede eliminar el equipo porque tiene usuarios."
     }
 }

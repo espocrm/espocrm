@@ -1,32 +1,48 @@
 {
     "fields": {
         "name": "Nombre",
-        "assignmentPermission": "Asignación de permisos",
+        "roles": "Roles",
+        "assignmentPermission": "Permiso de Asignación",
         "userPermission": "Permisos de Usuario",
+        "messagePermission": "Permiso de mensaje",
         "portalPermission": "Permisos del Portal",
-        "groupEmailAccountPermission": "Permisos de Grupos de Cuentas de Correo",
+        "groupEmailAccountPermission": "Permiso de Cuentas de Correo de Grupo",
         "exportPermission": "Permisos de exportación",
         "massUpdatePermission": "Permiso de Actualización Masiva",
-        "dataPrivacyPermission": "Permiso de Datos Privados"
+        "followerManagementPermission": "Permiso de gestión de seguidores",
+        "dataPrivacyPermission": "Permiso de Datos Privados",
+        "auditPermission": "Permiso de auditoría",
+        "mentionPermission": "Permiso de mención",
+        "userCalendarPermission": "Permiso de calendario de usuario",
+        "lockPermission": "Permiso de bloqueo",
+        "data": "Datos",
+        "fieldData": "Datos de campos"
     },
     "links": {
         "users": "Usuarios",
         "teams": "Equipos"
     },
     "tooltips": {
-        "assignmentPermission": "Permite restringir la habilidad para asignar registros y enviar mensajes a otros usuarios.\n\ntodos - sin restricción\n\nequipo - sólo a sus compañeros\n\nno - sólo a sí mismo",
-        "userPermission": "Permite restringir la capacidad de los usuarios para ver tareas, calendarios y el flujo de otros usuarios.\n\ntodos  - pueden ver todo\n\nequipo - pueden ver las actividades de su equipo\n\nno - sólo las propias",
-        "portalPermission": "Define un acceso a la información del portal, permitiendo enviar mensajes a los usuarios del portal",
-        "groupEmailAccountPermission": "Define el acceso a los grupos de cuentas de corros, la capacida de enviar correos desde grupos SMTP.",
+        "lockPermission": "Permite bloquear y desbloquear registros.",
+        "messagePermission": "Permite enviar mensajes a otros usuarios.\n\n* todos – puede enviar a todos\n* equipo – puede enviar solo a compañeros de equipo\n* no – no puede enviar",
+        "assignmentPermission": "Permite asignar registros a otros usuarios.\n\n* todos – sin restricción\n* equipo – puede asignar solo a compañeros de equipo\n* no – puede asignar solo a sí mismo",
+        "userPermission": "Permite ver el flujo de otros usuarios. Permite a los usuarios ver los niveles de acceso que otros usuarios tienen a registros específicos.",
+        "userCalendarPermission": "Permite ver calendarios de otros usuarios.",
+        "portalPermission": "Acceso a la información del portal, permite publicar mensajes para los usuarios del portal.",
+        "groupEmailAccountPermission": "Acceso a las cuentas de correo de grupo, la capacidad de enviar correos desde el SMTP de grupo.",
         "exportPermission": "Define si los usuarios pueden exportar registros.",
         "massUpdatePermission": "Define si los usuarios pueden hacer actualizaciones masivas de registros.",
-        "dataPrivacyPermission": "Permite ver y borrar datos personales."
+        "followerManagementPermission": "Permite gestionar seguidores de registros específicos.",
+        "dataPrivacyPermission": "Permite ver y borrar datos personales.",
+        "auditPermission": "Permite ver el registro de auditoría.",
+        "mentionPermission": "Permite mencionar a otros usuarios en el Flujo.\n\n* todos – puede mencionar a todos\n* equipo – puede mencionar solo a compañeros de equipo\n* no – no puede mencionar"
     },
     "labels": {
         "Access": "Acceso",
         "Create Role": "Crear Rol",
         "Scope Level": "Alcance",
-        "Field Level": "Nivel del Campo"
+        "Field Level": "Nivel del Campo",
+        "Baseline": "Base"
     },
     "options": {
         "accessList": {
@@ -40,7 +56,8 @@
             "account": "cuenta",
             "contact": "contacto",
             "own": "propio",
-            "yes": "si",
+            "no": "no",
+            "yes": "sí",
             "not-set": "sin definir"
         }
     },
@@ -52,6 +69,8 @@
         "create": "Crear"
     },
     "messages": {
-        "changesAfterClearCache": "Los cambios al Control de Acceso serán aplicados después de borrar el Cache"
+        "changesAfterClearCache": "Los cambios al Control de Acceso serán aplicados después de borrar el Caché",
+        "cannotRemoveWithUsers": "No se puede eliminar el rol porque tiene usuarios.",
+        "cannotRemoveWithTeams": "No se puede eliminar el rol porque tiene equipos."
     }
 }

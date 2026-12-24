@@ -2,7 +2,7 @@
     "fields": {
         "type": "Tipo",
         "validationFailures": "Fallos de validación",
-        "import": "Importar",
+        "import": "Importación",
         "rowIndex": "Índice de fila",
         "exportRowIndex": "Índice de fila de exportación",
         "lineNumber": "Número de línea",

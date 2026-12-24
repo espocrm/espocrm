@@ -16,7 +16,7 @@
     "options": {
         "status": {
             "Planned": "Planeado",
-            "Held": "Agarrado",
+            "Held": "Celebrado",
             "Not Held": "Sin celebrar"
         }
     },

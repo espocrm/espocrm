@@ -15,7 +15,7 @@
         "amountWeightedConverted": "Cantidad Ponderada",
         "campaign": "Campaña",
         "originalLead": "Posible cliente de origen",
-        "amountCurrency": "Monto de la Moneda",
+        "amountCurrency": "Moneda del importe",
         "contactRole": "Rol de contacto",
         "lastStage": "Última etapa"
     },
@@ -35,7 +35,7 @@
             "Needs Analysis": "Análisis de necesidades",
             "Value Proposition": "Propuesta de valor",
             "Id. Decision Makers": "Identificar tomador de decisiones",
-            "Perception Analysis": "Análisis de percepcion",
+            "Perception Analysis": "Análisis de percepción",
             "Proposal/Price Quote": "Propuesta/Presupuesto",
             "Negotiation/Review": "Negociación/Revisión",
             "Closed Won": "Cerrado ganado",

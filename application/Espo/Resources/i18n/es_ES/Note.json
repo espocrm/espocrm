@@ -11,7 +11,7 @@
         "isInternal": "Es Interno (para usuarios internos)",
         "isPinned": "Está fijado",
         "related": "Relacionado",
-        "createdByGender": "Creado por género",
+        "createdByGender": "Género del creador",
         "data": "Datos",
         "number": "Número"
     },
@@ -36,8 +36,8 @@
             "Update": "Actualizar",
             "Status": "Estado",
             "Assign": "Asignar",
-            "Relate": "Relatar",
-            "Unrelate": "Desvincularse",
+            "Relate": "Relacionar",
+            "Unrelate": "Desvincular",
             "EmailReceived": "Correo recibido",
             "EmailSent": "Correo enviado"
         }
@@ -49,7 +49,7 @@
         "Pin": "Fijar",
         "Unpin": "Desfijar",
         "Pinned": "Fijado",
-        "Quote Reply": "Citar Responder"
+        "Quote Reply": "Responder citando"
     },
     "messages": {
         "writeMessage": "Escriba su mensaje aquí",

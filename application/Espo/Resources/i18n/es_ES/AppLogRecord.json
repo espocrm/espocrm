@@ -7,7 +7,7 @@
         "file": "Archivo",
         "line": "Línea",
         "requestMethod": "Método de solicitud",
-        "requestResourcePath": "Ruta de solicitud de recursos"
+        "requestResourcePath": "Ruta del recurso solicitado"
     },
     "presetFilters": {
         "errors": "Errores"

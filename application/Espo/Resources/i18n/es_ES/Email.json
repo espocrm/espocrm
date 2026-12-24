@@ -17,7 +17,7 @@
         "subject": "Asunto",
         "attachments": "Adjuntos",
         "selectTemplate": "Seleccione una plantilla",
-        "fromEmailAddress": "De dirección (enlace)",
+        "fromEmailAddress": "Dirección De (enlace)",
         "emailAddress": "Dirección de correo",
         "deliveryDate": "Fecha de entrega",
         "account": "Cuenta",
@@ -28,7 +28,7 @@
         "isNotRead": "No leído",
         "isImportant": "Es importante",
         "isReplied": "Tiene respuesta",
-        "isNotReplied": "No se respondieron",
+        "isNotReplied": "No tiene respuesta",
         "isUsers": "Es del usuario",
         "isUsersSent": "¿Es envío del usuario?",
         "inTrash": "En papelera",
@@ -40,18 +40,18 @@
         "hasAttachment": "Tiene adjunto",
         "assignedUsers": "Usuarios asignados",
         "sentBy": "Enviado por",
-        "toEmailAddresses": "A direcciones de correo",
+        "toEmailAddresses": "Direcciones de correo (Para)",
         "ccEmailAddresses": "Correos CC",
         "bccEmailAddresses": "Direcciones de correo CCO",
         "replyToEmailAddresses": "Direcciones de correo de respuesta",
         "messageId": "ID del mensaje",
         "messageIdInternal": "ID del mensaje (interno)",
         "folderId": "ID de carpeta",
-        "fromName": "De Nombre",
-        "fromString": "De cadena",
+        "fromName": "De (nombre)",
+        "fromString": "De (cadena)",
         "fromAddress": "De (email)",
-        "replyToName": "Responder a nombre",
-        "replyToAddress": "Responder a la dirección",
+        "replyToName": "Responder a (nombre)",
+        "replyToAddress": "Responder a (dirección)",
         "isSystem": "¿Es sistema?",
         "icsContents": "Contenido del ICS",
         "icsEventData": "Datos de eventos del ICS",
@@ -61,7 +61,7 @@
         "icsEventDateStart": "Fecha de inicio del evento ICS",
         "groupFolder": "Carpeta de grupo",
         "groupStatusFolder": "Carpeta de estado del grupo",
-        "sendAt": "Enviar a",
+        "sendAt": "Enviar el",
         "isAutoReply": "Es respuesta automática"
     },
     "links": {
@@ -72,8 +72,8 @@
         "assignedUsers": "Usuarios asignados",
         "sentBy": "Enviado por",
         "attachments": "Adjuntos",
-        "fromEmailAddress": "De correo",
-        "toEmailAddresses": "A direcciones de correo",
+        "fromEmailAddress": "Dirección de correo (De)",
+        "toEmailAddresses": "Direcciones de correo (Para)",
         "ccEmailAddresses": "Direcciones de correo CC",
         "bccEmailAddresses": "Direcciones de correo CCO",
         "replyToEmailAddresses": "Direcciones de correo de respuesta",
@@ -145,7 +145,7 @@
         "notEditAccess": "Sin acceso de edición al correo.",
         "groupFolderNoAccess": "Sin acceso a la carpeta del grupo.",
         "groupMoveOutNoEditAccess": "No se puede sacar de la carpeta del grupo. No se puede editar el correo.",
-        "groupMoveToNoEditAccess": "No se puede acceder a la carpeta del grupo. No se puede editar el correo.",
+        "groupMoveToNoEditAccess": "No se puede mover a la carpeta del grupo. No se puede editar el correo.",
         "groupMoveToTrashNoEditAccess": "No se puede mover el correo de la carpeta de grupo a la papelera. No se puede editar el correo.",
         "groupMoveToArchiveNoEditAccess": "No se puede mover de la carpeta de grupo al archivo. No se puede editar el correo.",
         "alreadyImported": "El [correo]({link}) ya existe en el sistema.",
@@ -170,7 +170,7 @@
         "important": "Importante"
     },
     "actions": {
-        "moveToArchive": "Archivo"
+        "moveToArchive": "Archivar"
     },
     "massActions": {
         "markAsRead": "Marcar como leído",
@@ -179,7 +179,7 @@
         "markAsNotImportant": "Marcar como No importante",
         "moveToTrash": "Mover a la papelera",
         "moveToFolder": "Mover a la carpeta",
-        "moveToArchive": "Archivo",
+        "moveToArchive": "Archivar",
         "retrieveFromTrash": "Recuperar de la papelera"
     },
     "otherFields": {

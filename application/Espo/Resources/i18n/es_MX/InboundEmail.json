@@ -2,7 +2,7 @@
     "fields": {
         "name": "Nombre",
         "emailAddress": "Correo Electrónico",
-        "team": "Equipo del Interés",
+        "team": "Equipo objetivo",
         "status": "Estado",
         "assignToUser": "Asignar al Usuario",
         "host": "Servidor",
@@ -11,50 +11,62 @@
         "port": "Puerto",
         "monitoredFolders": "Carpetas supervisadas",
         "trashFolder": "Carpeta del Basurero",
+        "security": "Seguridad",
         "createCase": "Crear Caso",
         "reply": "Respuesta Automática",
-        "caseDistribution": "Distribución de Caso",
+        "caseDistribution": "Distribución de Casos",
         "replyEmailTemplate": "Plantilla de Respuesta de Correo",
-        "replyFromAddress": "Respuesta de la Dirección",
+        "replyFromAddress": "Responder de (Dirección)",
         "replyToAddress": "Responder a la Dirección",
-        "replyFromName": "Respuesta de Nombre",
-        "targetUserPosition": "Interés Posición Usuario",
+        "replyFromName": "Responder de (Nombre)",
+        "targetUserPosition": "Posición del Usuario objetivo",
         "fetchSince": "Obtener Desde",
         "addAllTeamUsers": "Para todos los usuarios del equipo",
         "teams": "Equipos",
-        "sentFolder": "Carpeta Enviada",
+        "sentFolder": "Carpeta de Enviados",
         "storeSentEmails": "Guardar correos enviados",
+        "keepFetchedEmailsUnread": "Mantener los correos obtenidos sin leer",
+        "connectedAt": "Conectado el",
+        "excludeFromReply": "Excluir de la respuesta",
         "useImap": "Obtener Correos",
         "useSmtp": "Usar SMTP",
         "smtpHost": "Servidor SMTP",
         "smtpPort": "Puerto SMTP",
-        "smtpAuth": "Configuración SMTP",
+        "smtpAuth": "Autenticación SMTP",
         "smtpSecurity": "Seguridad SMTP",
-        "smtpUsername": "Nombre SMTP",
+        "smtpAuthMechanism": "Mecanismo de autenticación SMTP",
+        "smtpUsername": "Usuario SMTP",
         "smtpPassword": "Contraseña SMTP",
         "fromName": "Remitente",
         "smtpIsShared": "SMTP es compartido",
-        "smtpIsForMassEmail": "SMTP es para correo masivo"
+        "smtpIsForMassEmail": "SMTP es para correo masivo",
+        "groupEmailFolder": "Carpeta de correo grupal",
+        "isSystem": "Es del Sistema"
     },
     "tooltips": {
-        "reply": "Notifique a los remitentes de correo que han recibido sus mensajes.\n\n Sólo un correo será enviado a un destinatario particular durante un período de tiempo para evitar bucles.",
-        "createCase": "Crear un caso automaticamente, al recibir correos entrantes.",
-        "replyToAddress": "Especifique la dirección de correo de este buzón para hacer que las respuestas vegan aquí.",
-        "caseDistribution": "¿Cómo serán asignados a los casos? Asignados directamente a un usuario o al equipo.",
-        "assignToUser": "Los casos del usuario serán reasignados.",
-        "team": "Los casos del equipo serán reasignados.",
-        "teams": "Los correos del equipo serán reasignados.",
-        "targetUserPosition": "Los Usuarios con una posición específica serán distribuidos en los casos.",
+        "isSystem": "Es la cuenta de correo del sistema.",
+        "useSmtp": "La capacidad de enviar correos.",
+        "reply": "Notifique a los remitentes de correo que se han recibido sus mensajes.\n\n Sólo un correo será enviado a un destinatario particular durante un período de tiempo para evitar bucles.",
+        "createCase": "Crear un caso automáticamente, al recibir correos entrantes.",
+        "replyToAddress": "Especifique la dirección de correo de este buzón para hacer que las respuestas vengan aquí.",
+        "caseDistribution": "Cómo se asignarán los casos. Asignados directamente a un usuario o entre el equipo.",
+        "assignToUser": "Usuario al que se asignarán los casos.",
+        "team": "Equipo al que se asignarán los casos.",
+        "teams": "Equipos a los que se asignarán los correos.",
+        "targetUserPosition": "Los casos se distribuirán entre los usuarios con la posición especificada.",
         "addAllTeamUsers": "Los correos aparecerán en el buzón de entrada de todos los usuarios de los equipos especificados.",
         "monitoredFolders": "Si usa varias carpetas, sepárelas con coma",
-        "smtpIsShared": "Si está marcado, los usuarios podrán enviar correos usando este servicio de SMTP.  La disponibilidad se controla con los Roles, a través de los permisos de Grupos de Cuentas de Correo.",
+        "smtpIsShared": "Si está marcado, los usuarios podrán enviar correos usando este servicio de SMTP. La disponibilidad se controla con los Roles, a través del permiso de Cuentas de Correo de Grupo.",
         "smtpIsForMassEmail": "Si lo marca, el SMTP estará disponible para envíos masivos de correo.",
-        "storeSentEmails": "Los correos enviados serán guardados en el servidor IMAP."
+        "storeSentEmails": "Los correos enviados serán guardados en el servidor IMAP.",
+        "groupEmailFolder": "Coloque los correos entrantes en una carpeta grupal.",
+        "excludeFromReply": "Al responder correos enviados a la dirección de esta cuenta, esta no se agregará a CC.\n\nTenga en cuenta que, al habilitar este parámetro, la dirección de esta cuenta quedará expuesta a los usuarios con acceso para enviar correos."
     },
     "links": {
         "filters": "Filtros",
         "emails": "Correos",
-        "assignToUser": "Asignar a Usuario"
+        "assignToUser": "Asignar a Usuario",
+        "groupEmailFolder": "Carpeta de correo grupal"
     },
     "options": {
         "status": {
@@ -64,15 +76,31 @@
         "caseDistribution": {
             "": "Ninguno",
             "Direct-Assignment": "Asignación directa",
+            "Round-Robin": "Por turnos",
             "Least-Busy": "Menos Ocupado"
+        },
+        "smtpAuthMechanism": {
+            "plain": "PLAIN",
+            "login": "LOGIN",
+            "crammd5": "CRAM-MD5"
+        },
+        "smtpSecurity": {
+            "SSL": "SSL/TLS",
+            "TLS": "STARTTLS"
+        },
+        "security": {
+            "SSL": "SSL/TLS",
+            "TLS": "STARTTLS"
         }
     },
     "labels": {
         "Create InboundEmail": "Crear Cuenta de Correo",
+        "IMAP": "IMAP",
         "Actions": "Acciones",
         "Main": "Principal"
     },
     "messages": {
-        "couldNotConnectToImap": "No se pudo conectar con el servidor IMAP"
+        "couldNotConnectToImap": "No se pudo conectar con el servidor IMAP",
+        "imapNotConnected": "No se pudo conectar a la [cuenta IMAP](#InboundEmail/view/{id}) de grupo."
     }
 }

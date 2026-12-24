@@ -22,7 +22,7 @@
     },
     "tooltips": {
         "xlsxLite": "Consume mucha menos memoria. Recomendado si se exporta una gran cantidad de registros.",
-        "xlsxTitle": "Imprima un título y una fecha actual en el encabezado."
+        "xlsxTitle": "Imprimir un título y la fecha actual en el encabezado."
     },
     "messages": {
         "exportProcessed": "Se ha procesado la exportación. Descargue el [archivo]({url}).",

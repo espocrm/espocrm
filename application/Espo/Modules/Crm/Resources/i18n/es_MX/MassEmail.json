@@ -12,14 +12,14 @@
         "emailTemplate": "Plantilla de Correo",
         "inboundEmail": "Cuenta de correo",
         "targetLists": "Lista de Intereses",
-        "excludingTargetLists": "Listas de Intereses Excluídos",
-        "optOutEntirely": "Confirmación Completada",
+        "excludingTargetLists": "Listas de Intereses Excluidas",
+        "optOutEntirely": "Excluir por Completo",
         "smtpAccount": "Cuenta SMTP"
     },
     "links": {
         "targetLists": "Listas de Intereses",
-        "excludingTargetLists": "Listas de Intereses Excluídos",
-        "queueItems": "Items en cola",
+        "excludingTargetLists": "Listas de Intereses Excluidas",
+        "queueItems": "Ítems en cola",
         "campaign": "Campaña",
         "emailTemplate": "Plantilla de Correo",
         "inboundEmail": "Cuenta de correo"
@@ -37,7 +37,7 @@
     "labels": {
         "Create MassEmail": "Crear correo masivo",
         "Send Test": "Enviar prueba",
-        "System SMTP": "Sistema SMTP",
+        "System SMTP": "SMTP del Sistema",
         "system": "sistema",
         "group": "grupo"
     },
@@ -46,12 +46,13 @@
         "testSent": "Correo(s) de prueba que se enviarán"
     },
     "tooltips": {
-        "optOutEntirely": "Los correos de destinatarios que cancelaron su suscripción serán marcados como rechazados y ya no recibirán correos masivos.",
+        "optOutEntirely": "Los correos de destinatarios que cancelaron su suscripción serán marcados como excluidos y ya no recibirán correos masivos.",
         "targetLists": "Los intereses que deben recibir los mensajes.",
         "excludingTargetLists": "Los intereses que no deben recibir mensajes.",
         "storeSentEmails": "Los correos se guardarán en el CRM."
     },
     "presetFilters": {
+        "actual": "Actuales",
         "complete": "Completo"
     }
 }

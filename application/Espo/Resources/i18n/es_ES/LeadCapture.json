@@ -3,12 +3,12 @@
         "name": "Nombre",
         "campaign": "Campaña",
         "isActive": "Está activo",
-        "subscribeToTargetList": "Suscríbase a la lista de objetivos",
+        "subscribeToTargetList": "Suscribir a la lista de objetivos",
         "subscribeContactToTargetList": "Suscribir contacto si existe",
         "targetList": "Lista de objetivos",
         "fieldList": "Campos de carga útil",
         "optInConfirmation": "Doble confirmación de suscripción",
-        "optInConfirmationEmailTemplate": "Plantilla de email de cofirmación de suscripción",
+        "optInConfirmationEmailTemplate": "Plantilla de email de confirmación de suscripción",
         "optInConfirmationLifetime": "Tiempo de vida del enlace de confirmación de suscripción (horas)",
         "optInConfirmationSuccessMessage": "Texto para mostrar después de la confirmación de correo",
         "leadSource": "Toma de contacto del posible cliente",
@@ -22,7 +22,7 @@
         "skipOptInConfirmationIfSubscribed": "Omitir confirmación si el cliente potencial ya está en la lista de objetivos",
         "smtpAccount": "Cuenta SMTP",
         "inboundEmail": "Cuenta de correo grupal",
-        "duplicateCheck": "Duplicar verificación",
+        "duplicateCheck": "Comprobación de duplicados",
         "phoneNumberCountry": "Código telefónico del país",
         "fieldParams": "Parámetros de campo",
         "formId": "ID del formulario",
@@ -33,14 +33,14 @@
         "formSuccessText": "Texto a mostrar después de enviar el formulario",
         "formText": "Texto para mostrar en el formulario",
         "formSuccessRedirectUrl": "URL a la que redirigir después de enviar el formulario",
-        "formLanguage": "Lenguaje utilizado en el formulario",
+        "formLanguage": "Idioma utilizado en el formulario",
         "formFrameAncestors": "Hosts permitidos para incrustar formularios",
         "formCaptcha": "Utilice Captcha"
     },
     "links": {
         "targetList": "Lista de objetivos",
         "campaign": "Campaña",
-        "optInConfirmationEmailTemplate": "Plantilla de email de cofirmación de suscripción",
+        "optInConfirmationEmailTemplate": "Plantilla de email de confirmación de suscripción",
         "targetTeam": "Equipo objetivo",
         "inboundEmail": "Cuenta de correo grupal",
         "logRecords": "Registro"
@@ -56,7 +56,7 @@
     "messages": {
         "generateApiKey": "Crear nueva clave de API",
         "optInConfirmationExpired": "El enlace de confirmación de suscripción ha caducado.",
-        "optInIsConfirmed": "Correo está confirmado."
+        "optInIsConfirmed": "La suscripción está confirmada."
     },
     "tooltips": {
         "formCaptcha": "Para poder utilizar Captcha, debes configurarlo en **Administración** > **Integraciones**.",

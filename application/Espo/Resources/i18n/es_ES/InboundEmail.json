@@ -46,10 +46,10 @@
     "tooltips": {
         "isSystem": "Es la cuenta de correo del sistema.",
         "useSmtp": "La capacidad de enviar correos.",
-        "reply": "Notifique a los remitentes de correo que han recibido sus mensajes.\n\nSolo un correo será enviado a un destinatario particular durante un período de tiempo para evitar bucles.",
-        "createCase": "Automaticamente crear un ticket de los correos entrantes.",
-        "replyToAddress": "Especifique la dirección de correo de este buzón para hacer que las respuestas vegan aquí.",
-        "caseDistribution": "¿Cómo serán asignados a los tickets? Asignados directamente a un usuario o al equipo.",
+        "reply": "Notifique a los remitentes de correo que se han recibido sus mensajes.\n\nSolo un correo será enviado a un destinatario particular durante un período de tiempo para evitar bucles.",
+        "createCase": "Crear automáticamente un ticket a partir de los correos entrantes.",
+        "replyToAddress": "Especifique la dirección de correo de este buzón para hacer que las respuestas vengan aquí.",
+        "caseDistribution": "Cómo se asignarán los tickets. Asignados directamente a un usuario o al equipo.",
         "assignToUser": "Los tickets serán asignados al usuario:",
         "team": "Los tickets serán asignados al siguiente equipo:",
         "teams": "Los correos serán asignados a estos equipos:",
@@ -76,12 +76,12 @@
         "caseDistribution": {
             "": "Ninguno",
             "Direct-Assignment": "Asignación directa",
-            "Round-Robin": "Todos contra todos",
+            "Round-Robin": "Por turnos",
             "Least-Busy": "Menos ocupado"
         },
         "smtpAuthMechanism": {
             "plain": "PLAIN",
-            "login": "Entrar",
+            "login": "LOGIN",
             "crammd5": "CRAM-MD5"
         },
         "smtpSecurity": {
@@ -101,6 +101,6 @@
     },
     "messages": {
         "couldNotConnectToImap": "No se pudo conectar con el servidor IMAP",
-        "imapNotConnected": "No se pudo conectar al grupo [cuenta IMAP](#InboundEmail/view/{id})."
+        "imapNotConnected": "No se pudo conectar a la [cuenta IMAP](#InboundEmail/view/{id}) grupal."
     }
 }

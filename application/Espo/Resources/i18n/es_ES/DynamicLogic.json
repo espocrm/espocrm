@@ -25,7 +25,7 @@
             "notHas": "No Contiene",
             "startsWith": "Comienza con",
             "endsWith": "Termina con",
-            "matches": "Coincidencias (expresiones regulares)"
+            "matches": "Coincide con (expresión regular)"
         }
     },
     "fields": {

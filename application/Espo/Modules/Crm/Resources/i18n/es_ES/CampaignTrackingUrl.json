@@ -20,6 +20,6 @@
     },
     "tooltips": {
         "url": "El destinatario será redirigido a esta ubicación después de seguir el enlace.",
-        "message": "El mensaje se mostrará al destinatario después de que sigan el enlace. Se admite Markdown."
+        "message": "El mensaje se mostrará al destinatario después de que siga el enlace. Se admite Markdown."
     }
 }

@@ -6,8 +6,8 @@
         "campaign": "Campaña",
         "parent": "Interés",
         "object": "Objeto",
-        "application": "Aplicacion",
-        "queueItem": "Item de la Lista",
+        "application": "Aplicación",
+        "queueItem": "Elemento de la Cola",
         "stringData": "Datos Alfanuméricos",
         "stringAdditionalData": "Datos Alfanuméricos Adicionales",
         "isTest": "Es una prueba"
@@ -22,10 +22,10 @@
         "action": {
             "Sent": "Enviado",
             "Opened": "Abierto",
-            "Opted Out": "Rechazado",
+            "Opted Out": "Excluido",
             "Bounced": "Rebotados",
-            "Clicked": "Leído",
-            "Lead Created": "Referencias Creadas",
+            "Clicked": "Cliqueado",
+            "Lead Created": "Referencia Creada",
             "Opted In": "Opt-In aceptado"
         }
     },
@@ -35,10 +35,10 @@
     "presetFilters": {
         "sent": "Enviado",
         "opened": "Abierto",
-        "optedOut": "Rechazado",
+        "optedOut": "Excluido",
         "optedIn": "Opt-In aceptado",
         "bounced": "Rebotados",
-        "clicked": "Leído",
+        "clicked": "Cliqueado",
         "leadCreated": "Referencia Creada"
     }
 }
