@@ -26,35 +26,13 @@
  * these Appropriate Legal Notices must retain the display of the "EspoCRM" word.
  ************************************************************************/
 
-const fs = require('fs');
-const {globSync} = require('glob');
+import renderItem, {type ItemDefs} from 'layout-types/render-item';
 
-class LayoutTemplateBundler {
-
-    /**
-     * @return {string}
-     */
-    bundle() {
-        const path = 'client/res/layout-types';
-
-        /** @var {string[]} */
-        const files = globSync(path + '/*.tpl')
-            .map(file => file.replaceAll('\\', '/'));
-
-        const map = {};
-
-        files.forEach(file => {
-            const name = file
-                .substring(path.length + 1)
-                .slice(0, -4);
-
-            map[name] = fs.readFileSync(file, 'utf8');
-        });
-
-        const mapPart = JSON.stringify(map);
-
-        return `\nEspo.layoutTemplates = ${mapPart};\n`;
-    }
+/**
+ * @internal
+ */
+export default function defaultType(data: {layout: ItemDefs[]}): string {
+    return data.layout
+        .map(defs => renderItem(defs, 'div'))
+        .join('');
 }
-
-module.exports = LayoutTemplateBundler;

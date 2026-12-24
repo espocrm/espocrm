@@ -59,6 +59,7 @@ import BroadcastChannel from 'broadcast-channel';
 import uiAppInit from 'ui/app-init';
 import AppParams from 'app-params';
 import {container} from 'di';
+import layoutTypes from 'layout-types';
 
 /**
  * A main application class.
@@ -873,8 +874,10 @@ class App {
                         this.loader.require('res!' + path, callback);
                     },
                     layoutTemplate: (name, callback) => {
-                        if (Espo.layoutTemplates && name in Espo.layoutTemplates) {
-                            callback(Espo.layoutTemplates[name]);
+                        const func = layoutTypes[name];
+
+                        if (func) {
+                            callback(func);
 
                             return;
                         }

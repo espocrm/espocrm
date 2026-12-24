@@ -44,7 +44,6 @@ const cp = require('child_process');
 const path = require('path');
 const buildUtils = require('./js/build-utils');
 const {TemplateBundler, Bundler} = require('espo-frontend-build-tools');
-const LayoutTypeBundler = require('./js/layout-template-bundler');
 
 const bundleConfig = require('./frontend/bundle-config.json');
 const libs = require('./frontend/libs.json');
@@ -324,15 +323,9 @@ module.exports = grunt => {
         const result = bundler.bundle();
 
         for (const name in result) {
-            let contents = result[name];
-
             const key = 'espo-' + name;
 
-            if (name === 'main') {
-                contents += '\n' + (new LayoutTypeBundler()).bundle();
-            }
-
-            writeOriginalLib(key, contents);
+            writeOriginalLib(key, result[name]);
         }
     });
 
