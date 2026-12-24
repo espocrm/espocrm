@@ -3,8 +3,9 @@
         "user": "Usuario",
         "ipAddress": "Dirección IP",
         "lastAccess": "Fecha Último Acceso",
-        "createdAt": "Fecha de Creación",
-        "isActive": "Está Activo"
+        "createdAt": "Fecha de Ingreso",
+        "isActive": "Está Activo",
+        "portal": "Portal"
     },
     "links": {
         "actionHistoryRecords": "Historial"
@@ -14,7 +15,7 @@
         "inactive": "Inactivo"
     },
     "labels": {
-        "Set Inactive": "Activar"
+        "Set Inactive": "Desactivar"
     },
     "massActions": {
         "setInactive": "Desactivar"

@@ -4,33 +4,51 @@
         "body": "Cuerpo",
         "entityType": "Tipo de Entidad",
         "header": "Encabezado",
-        "footer": "Pié",
+        "footer": "Pie",
         "leftMargin": "Margen Izquierdo",
         "topMargin": "Margen Superior",
         "rightMargin": "Margen Derecho",
         "bottomMargin": "Margen Inferior",
-        "printFooter": "Imprimir Pié",
-        "footerPosition": "Posición del Pié",
+        "printFooter": "Imprimir Pie",
+        "printHeader": "Imprimir Encabezado",
+        "footerPosition": "Posición del Pie",
+        "headerPosition": "Posición del encabezado",
         "variables": "Marcadores Disponibles",
         "pageOrientation": "Orientación de la Página",
         "pageFormat": "Formato de Papel",
-        "fontFace": "Fuente"
+        "pageWidth": "Ancho de página (mm)",
+        "pageHeight": "Altura de página (mm)",
+        "fontFace": "Fuente",
+        "title": "Título",
+        "style": "Estilo",
+        "status": "Estatus",
+        "filename": "Nombre de archivo"
     },
     "labels": {
         "Create Template": "Crear Plantilla"
     },
     "options": {
+        "status": {
+            "Active": "Activa",
+            "Inactive": "Inactiva"
+        },
         "pageOrientation": {
             "Portrait": "Vertical",
             "Landscape": "Horizontal"
         },
+        "pageFormat": {
+            "Custom": "Personalizado"
+        },
         "placeholders": {
+            "pagebreak": "Salto de página",
             "today": "Hoy (fecha)",
             "now": "Ahora (fecha-hr)"
         }
     },
     "tooltips": {
+        "body": "Consulte la [documentación](https://docs.espocrm.com/user-guide/printing-to-pdf/#templates).\n\nUse la vista de código para editar el marcado con precisión.\n\nAtributos de etiqueta adicionales:\n- `x-if`\n- `iterate`",
+        "filename": "Nombre de archivo opcional. Los atributos de la entidad se pueden usar como marcadores de posición.\n\nMarcador de posición adicional:\n- `{{today}}`\n\nEjemplo:\n`Documento_{{today}}_{{name}}`",
         "footer": "Use {pageNumber} para imprimir el número de página.",
-        "variables": "Copiar/Pegar necesita un marcador para el Encabezado, Cuerpo o Pie."
+        "variables": "Copie y pegue el marcador necesario en el Encabezado, Cuerpo o Pie."
     }
 }

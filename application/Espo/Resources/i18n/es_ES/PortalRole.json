@@ -3,13 +3,13 @@
         "exportPermission": "Permisos de exportación",
         "massUpdatePermission": "Permiso de actualización masiva",
         "data": "Datos",
-        "fieldData": "Campo de datos"
+        "fieldData": "Datos de campos"
     },
     "links": {
         "users": "Usuarios"
     },
     "labels": {
-        "Access": "Acceder",
+        "Access": "Acceso",
         "Create PortalRole": "Crear rol del portal",
         "Scope Level": "Nivel de acceso a entidades",
         "Field Level": "Nivel de acceso a campos"

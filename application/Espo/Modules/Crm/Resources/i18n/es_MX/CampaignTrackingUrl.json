@@ -1,12 +1,25 @@
 {
     "fields": {
+        "url": "URL",
+        "action": "Acción",
         "urlToUse": "Código para insertar en lugar de la URL",
+        "message": "Mensaje",
         "campaign": "Campaña"
     },
     "links": {
         "campaign": "Campaña"
     },
     "labels": {
-        "Create CampaignTrackingUrl": "Crear Seguimiento a URLs"
+        "Create CampaignTrackingUrl": "Crear URL de Seguimiento"
+    },
+    "options": {
+        "action": {
+            "Redirect": "Redirigir",
+            "Show Message": "Mostrar mensaje"
+        }
+    },
+    "tooltips": {
+        "url": "El destinatario será redirigido a esta ubicación después de seguir el enlace.",
+        "message": "El mensaje se mostrará al destinatario después de que siga el enlace. Se admite Markdown."
     }
 }

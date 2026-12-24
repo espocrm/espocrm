@@ -7,19 +7,24 @@
         "password": "Contraseña",
         "port": "Puerto",
         "monitoredFolders": "Carpetas Supervisadas",
+        "security": "Seguridad",
         "fetchSince": "Obtener Desde",
         "emailAddress": "Dirección de Correo",
         "sentFolder": "Carpeta de Enviados",
         "storeSentEmails": "Almacenar Correos Enviados",
         "keepFetchedEmailsUnread": "Mantener los correos obtenidos sin leer",
         "emailFolder": "Poner en la Carpeta",
+        "connectedAt": "Conectado el",
         "useImap": "Obtener Correos",
+        "useSmtp": "Usar SMTP",
         "smtpHost": "Servidor SMTP",
         "smtpPort": "Puerto SMTP",
-        "smtpAuth": "Cuenta SMTP",
+        "smtpAuth": "Autenticación SMTP",
         "smtpSecurity": "Seguridad SMTP",
+        "smtpAuthMechanism": "Mecanismo de autenticación SMTP",
         "smtpUsername": "Usuario SMTP",
-        "smtpPassword": "Contraseña SMTP"
+        "smtpPassword": "Contraseña SMTP",
+        "folderMap": "Asignación de carpetas"
     },
     "links": {
         "filters": "Filtros",
@@ -29,20 +34,43 @@
         "status": {
             "Active": "Activo",
             "Inactive": "Inactivo"
+        },
+        "smtpAuthMechanism": {
+            "plain": "PLAIN",
+            "login": "LOGIN",
+            "crammd5": "CRAM-MD5"
+        },
+        "smtpSecurity": {
+            "SSL": "SSL/TLS",
+            "TLS": "STARTTLS"
+        },
+        "security": {
+            "SSL": "SSL/TLS",
+            "TLS": "STARTTLS"
         }
     },
     "labels": {
         "Create EmailAccount": "Crear Cuenta de Correo",
+        "IMAP": "IMAP",
         "Main": "Principal",
         "Test Connection": "Probar conexión",
-        "Send Test Email": "Enviar Correo de Prueba"
+        "Send Test Email": "Enviar Correo de Prueba",
+        "SMTP": "SMTP"
+    },
+    "presetFilters": {
+        "active": "Activo"
     },
     "messages": {
+        "resetFetchData": "Los correos se volverán a obtener a partir de la fecha indicada. Los correos existentes no se duplicarán.",
+        "noFolder": "La carpeta asignada no existe.",
         "couldNotConnectToImap": "No se pudo conectar con el servidor IMAP",
-        "connectionIsOk": "Conexión correcta"
+        "connectionIsOk": "Conexión correcta",
+        "imapNotConnected": "No se pudo conectar a la [cuenta IMAP](#EmailAccount/view/{id})."
     },
     "tooltips": {
-        "monitoredFolders": "Si usa varias carpetas, debe separarlas con coma",
-        "storeSentEmails": "Los correos enviados serán guardados en el servidor IMAP.  El campo de  dirección del correo deberá coincidir con las direcciones de los correos que serán enviados."
+        "useSmtp": "La capacidad de enviar correos.",
+        "emailAddress": "El registro del usuario (usuario asignado) debe tener la misma dirección de correo para poder usar esta cuenta de correo para envíos.",
+        "monitoredFolders": "Seleccione las carpetas IMAP a importar. Opcionalmente, asígnelas a carpetas de Espo.\n\nPuede agregar la carpeta 'Enviados' para sincronizar los correos enviados desde un cliente de correo externo.",
+        "storeSentEmails": "Los correos enviados serán guardados en el servidor IMAP. El campo Dirección de Correo deberá coincidir con la dirección desde la que se enviarán los correos."
     }
 }

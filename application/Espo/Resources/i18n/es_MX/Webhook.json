@@ -1,0 +1,22 @@
+{
+    "labels": {
+        "Create Webhook": "Crear webhook"
+    },
+    "fields": {
+        "event": "Evento",
+        "url": "URL",
+        "isActive": "Está Activo",
+        "user": "Usuario de la API",
+        "entityType": "Tipo de Entidad",
+        "field": "Campo",
+        "secretKey": "Llave Secreta",
+        "skipOwn": "Omitir propios"
+    },
+    "links": {
+        "user": "Usuario",
+        "queueItems": "Ítems en cola"
+    },
+    "tooltips": {
+        "skipOwn": "No enviar si el evento lo inició el usuario propietario del webhook."
+    }
+}

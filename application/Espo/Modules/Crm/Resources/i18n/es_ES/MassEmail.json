@@ -12,13 +12,13 @@
         "emailTemplate": "Plantilla de correo",
         "inboundEmail": "Cuenta de correo",
         "targetLists": "Lista de objetivos",
-        "excludingTargetLists": "Lista de objetivos excluídos",
+        "excludingTargetLists": "Lista de objetivos excluidos",
         "optOutEntirely": "Dar de baja completamente",
         "smtpAccount": "Cuenta SMTP"
     },
     "links": {
         "targetLists": "Lista de objetivos",
-        "excludingTargetLists": "Lista de objetivos excluídos",
+        "excludingTargetLists": "Lista de objetivos excluidos",
         "queueItems": "Elementos en cola",
         "campaign": "Campaña",
         "emailTemplate": "Plantilla de correo",
@@ -37,13 +37,13 @@
     "labels": {
         "Create MassEmail": "Crear correo masivo",
         "Send Test": "Enviar prueba",
-        "System SMTP": "Sistema SMTP",
+        "System SMTP": "SMTP del sistema",
         "system": "sistema",
         "group": "grupo"
     },
     "messages": {
         "selectAtLeastOneTarget": "Seleccione al menos un objetivo.",
-        "testSent": "Se supone que el/los email/s de preuebas fueron enviados"
+        "testSent": "Se supone que los correos de prueba fueron enviados"
     },
     "tooltips": {
         "optOutEntirely": "Las direcciones de correo de los destinatarios que se desuscriban serán marcadas como dadas de baja y no van a recibir ningún correo masivo.",

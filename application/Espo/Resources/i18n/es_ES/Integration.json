@@ -3,7 +3,7 @@
         "enabled": "Activado",
         "clientId": "ID Cliente",
         "clientSecret": "Secreto del cliente",
-        "redirectUri": "Redireccionar URI",
+        "redirectUri": "URI de redirección",
         "apiKey": "Clave de API",
         "siteKey": "Clave del sitio",
         "secretKey": "Clave secreta",
@@ -15,7 +15,7 @@
         "GoogleReCaptcha": "Google reCAPTCHA"
     },
     "messages": {
-        "selectIntegration": "Seleccionar una integración en menú",
+        "selectIntegration": "Seleccionar una integración en el menú.",
         "noIntegrations": "No hay integraciones disponibles"
     },
     "help": {

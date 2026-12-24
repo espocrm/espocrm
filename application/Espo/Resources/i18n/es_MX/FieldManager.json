@@ -3,15 +3,16 @@
         "Dynamic Logic": "Lógica Dinámica",
         "Name": "Nombre",
         "Label": "Etiqueta",
-        "Type": "Tipo"
+        "Type": "Tipo",
+        "View Details": "Ver detalles"
     },
     "options": {
         "dateTimeDefault": {
             "": "Ninguno",
-            "javascript: return this.dateTime.getNow(1);": "Hoy",
-            "javascript: return this.dateTime.getNow(5);": "Hoy (5m)",
-            "javascript: return this.dateTime.getNow(15);": "Hoy (15 m)",
-            "javascript: return this.dateTime.getNow(30);": "Hoy (30 m)",
+            "javascript: return this.dateTime.getNow(1);": "Ahora",
+            "javascript: return this.dateTime.getNow(5);": "Ahora (5m)",
+            "javascript: return this.dateTime.getNow(15);": "Ahora (15m)",
+            "javascript: return this.dateTime.getNow(30);": "Ahora (30m)",
             "javascript: return this.dateTime.getDateTimeShiftedFromNow(1, 'hours', 15);": "+1 hora",
             "javascript: return this.dateTime.getDateTimeShiftedFromNow(2, 'hours', 15);": "+2 horas",
             "javascript: return this.dateTime.getDateTimeShiftedFromNow(3, 'hours', 15);": "+3 horas",
@@ -45,6 +46,7 @@
             "javascript: return this.dateTime.getDateShiftedFromToday(8, 'days');": "+8 días",
             "javascript: return this.dateTime.getDateShiftedFromToday(9, 'days');": "+9 días",
             "javascript: return this.dateTime.getDateShiftedFromToday(10, 'days');": "+10 días",
+            "javascript: return this.dateTime.getDateShiftedFromToday(30, 'days');": "+30 días",
             "javascript: return this.dateTime.getDateShiftedFromToday(1, 'weeks');": "+1 semana",
             "javascript: return this.dateTime.getDateShiftedFromToday(2, 'weeks');": "+2 semanas",
             "javascript: return this.dateTime.getDateShiftedFromToday(3, 'weeks');": "+3 semanas",
@@ -60,21 +62,58 @@
             "javascript: return this.dateTime.getDateShiftedFromToday(10, 'months');": "+10 meses",
             "javascript: return this.dateTime.getDateShiftedFromToday(11, 'months');": "+11 meses",
             "javascript: return this.dateTime.getDateShiftedFromToday(1, 'year');": "+1 año"
+        },
+        "barcodeType": {
+            "EAN13": "EAN-13",
+            "EAN8": "EAN-8",
+            "EAN5": "EAN-5",
+            "EAN2": "EAN-2",
+            "UPC": "UPC (A)",
+            "UPCE": "UPC (E)",
+            "pharmacode": "Pharmacode",
+            "QRcode": "Código QR"
+        },
+        "globalRestrictions": {
+            "forbidden": "Prohibido",
+            "internal": "Interno",
+            "onlyAdmin": "Solo para administradores",
+            "readOnly": "Solo lectura",
+            "nonAdminReadOnly": "Solo lectura para no administradores"
         }
     },
     "tooltips": {
+        "notLockable": "Si está habilitado, este campo seguirá siendo editable cuando el registro esté bloqueado.",
+        "imageCapture": "Especifica qué cámara se utiliza para capturar imágenes.",
+        "optionsReference": "Reutilizar opciones de otro campo.",
+        "currencyDecimal": "Utilice el tipo decimal en la base de datos. En la aplicación, los valores se representarán como cadenas. Marque este parámetro si se requiere precisión.",
+        "cutHeight": "Un texto más alto que el valor especificado se cortará y se mostrará un botón 'mostrar más'.",
+        "urlStrip": "Quitar el protocolo y la barra diagonal final.",
         "audited": "Las actualizaciones se registrarán en el Flujo",
         "required": "El campo será obligatorio.  No puede ir vacío.",
         "default": "Se asignará el valor default al crearlo.",
         "min": "Valor mínimo permitido.",
         "max": "Valor máximo permitido.",
         "seeMoreDisabled": "Si no se marca, los textos largos serán recortados.",
-        "lengthOfCut": "Que tan largo puede ser el texto antes de ser recortado.",
-        "maxLength": "Tamaño máximo acepable del texto.",
+        "lengthOfCut": "Qué tan largo puede ser el texto antes de ser recortado.",
+        "maxLength": "Tamaño máximo aceptable del texto.",
         "before": "La fecha capturada debe ser anterior a la del campo que indique aquí.",
         "after": "La fecha capturada debe ser posterior a la del campo que indique aquí",
-        "readOnly": "El valor del campo no puede ser especificado por el usuario.  Pero puede ser calculado por formula.",
-        "maxFileSize": "Vacío o es 0, ilimitado."
+        "readOnly": "El valor del campo no puede ser especificado por el usuario. Pero puede ser calculado por fórmula.",
+        "readOnlyAfterCreate": "El valor del campo se puede especificar al crear un nuevo registro. Después, el campo pasa a ser de solo lectura. Aún se puede calcular mediante fórmulas.",
+        "preview": "Mostrar el botón de vista previa. Aplicable si Markdown está habilitado.",
+        "fileAccept": "Qué tipos de archivos aceptar. Es posible agregar elementos personalizados.",
+        "barcodeLastChar": "Para el tipo EAN-13.",
+        "maxFileSize": "Si está vacío o es 0, no hay límite.",
+        "conversionDisabled": "La acción de conversión de moneda no se aplicará a este campo.",
+        "pattern": "Una expresión regular para comprobar el valor de un campo. Defina una expresión o seleccione una predefinida.",
+        "options": "Una lista de posibles valores y sus etiquetas.",
+        "itemsEditable": "Los elementos se pueden editar. Solo se aplica si no se especifican opciones.",
+        "optionsArray": "Una lista de posibles valores y sus etiquetas. Si está vacío, el campo permitirá ingresar valores personalizados.",
+        "maxCount": "Número máximo de elementos que se pueden seleccionar.",
+        "displayAsList": "Cada elemento en una nueva línea.",
+        "optionsVarchar": "Una lista de valores de autocompletar.",
+        "linkReadOnly": "El usuario no puede especificar el valor del campo, pero sí puede calcularse mediante una fórmula.\n\nTambién deshabilitará la posibilidad de crear un registro relacionado desde los paneles de relaciones.",
+        "relateOnImport": "Al importar con este campo, se relacionará automáticamente un registro con un registro externo coincidente. Utilice esta función solo si el campo externo se considera único."
     },
     "fieldParts": {
         "address": {
@@ -88,6 +127,7 @@
         "personName": {
             "salutation": "Saludo",
             "first": "Nombre",
+            "middle": "Segundo nombre",
             "last": "Apellido"
         },
         "currency": {
@@ -97,5 +137,47 @@
         "datetimeOptional": {
             "date": "Fecha"
         }
+    },
+    "fieldInfo": {
+        "varchar": "Un texto de una sola línea.",
+        "decimal": "Un número decimal con precisión de punto fijo.",
+        "enum": "Lista de selección, solo se puede seleccionar un valor.",
+        "text": "Un texto de varias líneas con soporte de Markdown.",
+        "date": "Fecha sin hora.",
+        "datetime": "Fecha y hora",
+        "currency": "Un valor de moneda. Un número decimal con un código de moneda.",
+        "int": "Un número entero.",
+        "float": "Un número con una parte decimal.",
+        "bool": "Una casilla de verificación. Dos valores posibles: verdadero y falso.",
+        "multiEnum": "Una lista de valores, se pueden seleccionar varios. La lista está ordenada.",
+        "checklist": "Una lista de casillas de verificación.",
+        "array": "Una lista de valores, similar al campo Multi-Enum.",
+        "address": "Una dirección con calle, ciudad, estado, código postal y país.",
+        "url": "Para almacenar enlaces.",
+        "urlMultiple": "Enlaces múltiples.",
+        "wysiwyg": "Un texto con soporte HTML.",
+        "file": "Para cargar archivos.",
+        "image": "Para cargar imágenes.",
+        "attachmentMultiple": "Permite cargar varios archivos.",
+        "number": "Un número autoincremental de tipo cadena con un posible prefijo y una longitud específica.",
+        "autoincrement": "Un número entero autoincremental generado, de solo lectura.",
+        "barcode": "Un código de barras. Puede imprimirse en PDF.",
+        "email": "Un conjunto de direcciones de correo con sus parámetros: Excluido, Inválido, Principal.",
+        "phone": "Un conjunto de números de teléfono con sus parámetros: Tipo, Excluido, Inválido, Principal.",
+        "foreign": "Un campo de un registro relacionado. Solo lectura.",
+        "link": "Un registro relacionado a través de la relación Pertenece-a (muchos-a-uno o uno-a-uno).",
+        "linkParent": "Un registro relacionado a través de la relación Pertenece-a-Padre. Puede ser de diferentes tipos de entidad.",
+        "linkMultiple": "Un conjunto de registros relacionados mediante la relación Tiene-Muchos (muchos-a-muchos o uno-a-muchos). No todas las relaciones tienen campos de enlace múltiple. Solo los tienen aquellas donde el parámetro de enlace múltiple está habilitado."
+    },
+    "messages": {
+        "fieldCreatedAddToLayouts": "Se ha creado el campo. Ahora puede agregarlo a los [diseños]({link})",
+        "confirmRemove": "¿Está seguro de que desea eliminar el campo *{field}*?\n\nLa eliminación del campo no elimina los datos de la base de datos. Los datos se eliminarán si realiza una reconstrucción completa.",
+        "fieldNameIsNotAllowed": "El nombre de campo '{field}' no está permitido.",
+        "fieldAlreadyExists": "El campo '{field}' ya existe en '{entityType}'.",
+        "linkWithSameNameAlreadyExists": "El enlace con el nombre '{field}' ya existe en '{entityType}'.",
+        "namingFieldLinkConflict": "El nombre '{field}' entra en conflicto con el enlace."
+    },
+    "otherFields": {
+        "attributes": "Atributos"
     }
 }

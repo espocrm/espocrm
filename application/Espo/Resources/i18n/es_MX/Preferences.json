@@ -1,38 +1,63 @@
 {
     "fields": {
         "dateFormat": "Formato de fecha",
-        "timeFormat": "Formato de tiempo",
+        "timeFormat": "Formato de Hora",
         "timeZone": "Zona Horaria",
         "weekStart": "Primer día de la semana",
         "thousandSeparator": "Separador de miles",
         "decimalMark": "Separador decimal",
         "defaultCurrency": "Moneda Default",
-        "currencyList": "Lista de Moneda",
+        "currencyList": "Lista de Monedas",
         "language": "Idioma",
-        "exportDelimiter": "Exportar Delimitador",
+        "exportDelimiter": "Delimitador de Exportación",
         "receiveAssignmentEmailNotifications": "Notificaciones por correo sobre asignaciones",
         "receiveMentionEmailNotifications": "Notificaciones por correo sobre menciones en publicaciones",
-        "receiveStreamEmailNotifications": "Notificar por correo las publicaciones y actualizaciones de estátus",
+        "receiveStreamEmailNotifications": "Notificar por correo las publicaciones y actualizaciones de estatus",
+        "assignmentNotificationsIgnoreEntityTypeList": "Notificaciones de asignación en la aplicación",
+        "assignmentEmailNotificationsIgnoreEntityTypeList": "Notificaciones de asignación por correo",
+        "reactionNotifications": "Notificaciones en la aplicación sobre reacciones",
+        "reactionNotificationsNotFollowed": "Notificaciones sobre reacciones en registros no seguidos",
+        "notificationGrouping": "Agrupar notificaciones",
+        "notificationSound": "Sonido de notificación",
         "autoFollowEntityTypeList": "Seguimiento-automático Global",
         "signature": "Firma de correo",
         "dashboardTabList": "Lista de Pestañas",
         "tabList": "Lista de Pestañas",
         "defaultReminders": "Recordatorios Default",
+        "defaultRemindersTask": "Recordatorios predeterminados para tareas",
         "theme": "Tema",
+        "pageContentWidth": "Ancho del contenido",
+        "recordContentWidth": "Ancho del contenido del registro",
         "useCustomTabList": "Lista de Pestañas Personalizada",
+        "addCustomTabs": "Agregar pestañas personalizadas",
         "emailReplyToAllByDefault": "Responder a todos por default",
         "dashboardLayout": "Formato del Tablero",
+        "dashboardLocked": "Bloquear el tablero",
         "emailReplyForceHtml": "Responder correo en HTML",
-        "doNotFillAssignedUserIfNotRequired": "No pre-llenar el campo de usuario al crear un registro",
+        "doNotFillAssignedUserIfNotRequired": "No pre-llenar el usuario asignado al crear un registro",
         "followEntityOnStreamPost": "Seguimiento-automático del registro al publicarlo en el Flujo",
         "followCreatedEntities": "Seguimiento-automático de los registros creados",
         "followCreatedEntityTypeList": "Seguimiento-automático de los registros de tipos de entidad específicos",
-        "emailUseExternalClient": "Use un cliente externo de correo"
+        "followAsCollaborator": "Seguir automáticamente al ser agregado como colaborador",
+        "emailUseExternalClient": "Use un cliente externo de correo",
+        "textSearchStoringDisabled": "Deshabilitar el almacenamiento del filtro de texto",
+        "calendarSlotDuration": "Duración de los intervalos del calendario",
+        "calendarScrollHour": "Desplazar el calendario a la hora"
     },
     "options": {
         "weekStart": {
             "0": "Domingo",
             "1": "Lunes"
+        },
+        "pageContentWidth": {
+            "": "Normal",
+            "Wide": "Amplio",
+            "Full": "Completo"
+        },
+        "recordContentWidth": {
+            "": "Normal",
+            "Wide": "Amplio",
+            "Full": "Completo"
         }
     },
     "labels": {
@@ -43,9 +68,17 @@
         "Reset Dashboard to Default": "Restaurar el Tablero default"
     },
     "tooltips": {
+        "pageContentWidth": "El ancho máximo del área de contenido. Normal facilita la lectura, mientras que Amplio permite mostrar más columnas en las listas.",
+        "recordContentWidth": "El ancho máximo del área de la vista de detalle del registro. Completo ocupa toda el área de contenido de la página.",
+        "addCustomTabs": "Si se marca esta opción, las pestañas personalizadas se agregarán a las predeterminadas. De lo contrario, se usarán en lugar de las predeterminadas.",
         "autoFollowEntityTypeList": "Seguir automáticamente TODOS los nuevos registros (de cualquier usuario) de los tipos de entidad seleccionados.  Así podrá ver información del flujo y recibir notificaciones sobre todo lo registrado en el sistema.",
-        "doNotFillAssignedUserIfNotRequired": "El registro creado por el usuario asignado no será llenado con el propio usuario, a menos que el campo sea requerido.",
+        "doNotFillAssignedUserIfNotRequired": "Al crear un registro, el usuario asignado no se llenará con el propio usuario. Si el campo de usuario asignado es obligatorio, este parámetro no tiene efecto.",
         "followCreatedEntities": "Cuando se creen nuevos registros, se seguirán automáticamente, aunque sean asignados a otro usuario.",
         "followCreatedEntityTypeList": "Cuando se creen nuevos registros de cierto tipo de entidades, se seguirán automáticamente, aunque sean asignados a otro usuario."
+    },
+    "tabFields": {
+        "label": "Etiqueta",
+        "iconClass": "Icono",
+        "color": "Color"
     }
 }

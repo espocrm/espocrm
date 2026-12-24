@@ -16,6 +16,8 @@
         "time": "hora",
         "User List": "Lista de Usuarios",
         "View Calendar": "Ver Calendario",
-        "Create Shared View": "Crear Vista Compartida"
+        "Create Shared View": "Crear Vista Compartida",
+        "Edit Shared View": "Editar vista compartida",
+        "Shared Mode Options": "Opciones del modo compartido"
     }
 }

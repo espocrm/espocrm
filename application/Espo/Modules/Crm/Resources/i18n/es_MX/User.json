@@ -2,7 +2,7 @@
     "fields": {
         "acceptanceStatus": "Estatus de Aprobación",
         "acceptanceStatusMeetings": "Estatus de Aceptación (Presentaciones)",
-        "acceptanceStatusCalls": "Estátus de Aceptación (Llamadas)"
+        "acceptanceStatusCalls": "Estatus de Aceptación (Llamadas)"
     },
     "links": {
         "targetLists": "Listas de Intereses"

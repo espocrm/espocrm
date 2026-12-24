@@ -1,0 +1,43 @@
+{
+    "labels": {
+        "Create OAuthClient": "Registrar cliente OAuth"
+    },
+    "fields": {
+        "status": "Estatus",
+        "clientType": "Tipo de cliente",
+        "identifier": "ID de cliente",
+        "redirectUris": "URI de redirección",
+        "scopes": "Alcances"
+    },
+    "links": {
+        "secrets": "Secretos del cliente"
+    },
+    "options": {
+        "clientType": {
+            "Confidential": "Confidencial",
+            "Public": "Público"
+        },
+        "status": {
+            "Active": "Activo",
+            "Inactive": "Inactivo"
+        }
+    },
+    "strings": {
+        "allow": "Permitir acceso",
+        "authorizationCodes": "Códigos de autorización",
+        "accessTokens": "Tokens de acceso",
+        "refreshTokens": "Tokens de actualización",
+        "revoke": "Revocar"
+    },
+    "scopeDescriptions": {
+        "Global": "Acceso a todo.",
+        "GlobalAdmin": "Acceso a todo (excepto a las funciones de administración).",
+        "Admin": "Acceso a las funciones de administración."
+    },
+    "tooltips": {
+        "scopes": "Alcances especiales:\n\n- `Global` – Concede todos los alcances posibles excepto Admin.\n- `Admin` – Funciones de administración. Solo se aplica a usuarios administradores. Si un usuario administrador no tiene este alcance, perderá sus funciones de administración."
+    },
+    "messages": {
+        "allowAccessInfo": "**{clientName}** quiere acceder a **{applicationName}** como *{username}*. Al conceder el acceso, permitirá que {clientName} acceda a los alcances que se indican a continuación."
+    }
+}

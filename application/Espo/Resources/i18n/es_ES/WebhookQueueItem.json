@@ -7,7 +7,7 @@
         "status": "Estado",
         "processedAt": "Procesado en",
         "attempts": "Intentos",
-        "processAt": "Proceso en"
+        "processAt": "Procesar el"
     },
     "links": {
         "webhook": "Webhook"

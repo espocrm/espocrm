@@ -36,6 +36,6 @@
         }
     },
     "tooltips": {
-        "scheduling": "Notación crontab. Define la frecuencia de ejecución de trabajos.\n\n`* / 5 * * * *` - cada 5 minutos\n\n`0 * / 2 * * *` - cada 2 horas\n\n`30 1 * * *` - a las 01:30 una vez al día\n\n`0 0 1 * *` - el primer día del mes"
+        "scheduling": "Notación crontab. Define la frecuencia de ejecución de trabajos.\n\n`*/5 * * * *` - cada 5 minutos\n\n`0 */2 * * *` - cada 2 horas\n\n`30 1 * * *` - a las 01:30 una vez al día\n\n`0 0 1 * *` - el primer día del mes"
     }
 }

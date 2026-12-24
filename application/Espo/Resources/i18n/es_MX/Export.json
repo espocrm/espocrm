@@ -2,6 +2,30 @@
     "fields": {
         "exportAllFields": "Exportar todos los campos",
         "fieldList": "Lista de Campos",
-        "format": "Formato"
+        "format": "Formato",
+        "status": "Estatus",
+        "xlsxLite": "Ligero",
+        "xlsxRecordLinks": "Enlaces de registros",
+        "xlsxTitle": "Título"
+    },
+    "options": {
+        "format": {
+            "csv": "CSV",
+            "xlsx": "XLSX · Hoja de cálculo"
+        },
+        "status": {
+            "Pending": "Pendiente",
+            "Running": "En ejecución",
+            "Success": "Correcto",
+            "Failed": "Falló"
+        }
+    },
+    "tooltips": {
+        "xlsxLite": "Consume mucha menos memoria. Recomendado si se exporta una gran cantidad de registros.",
+        "xlsxTitle": "Imprimir un título y la fecha actual en el encabezado."
+    },
+    "messages": {
+        "exportProcessed": "Se ha procesado la exportación. Descargue el [archivo]({url}).",
+        "infoText": "La exportación se está procesando en modo inactivo por cron. Puede tardar un tiempo en completarse. Cerrar este cuadro de diálogo modal no afectará la ejecución."
     }
 }

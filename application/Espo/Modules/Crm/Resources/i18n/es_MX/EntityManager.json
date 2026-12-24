@@ -1,0 +1,14 @@
+{
+    "fields": {
+        "activityStatusList": "Estatus de actividad",
+        "historyStatusList": "Estatus del historial",
+        "completedStatusList": "Estatus de completado",
+        "canceledStatusList": "Estatus de cancelado"
+    },
+    "tooltips": {
+        "activityStatusList": "Valores de estatus que determinan que un registro de actividad debe mostrarse en el panel Actividades y considerarse vigente.",
+        "historyStatusList": "Valores de estatus que determinan que un registro de actividad debe mostrarse en el panel Historial.",
+        "completedStatusList": "Valores de estatus que determinan que una actividad se ha completado.",
+        "canceledStatusList": "Valores de estatus que determinan que una actividad está cancelada y no se tendrá en cuenta en los rangos de libre/ocupado."
+    }
+}

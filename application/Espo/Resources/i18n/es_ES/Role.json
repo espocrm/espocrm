@@ -2,7 +2,7 @@
     "fields": {
         "name": "Nombre",
         "roles": "Roles",
-        "assignmentPermission": "Asignación de permisos",
+        "assignmentPermission": "Permiso de asignación",
         "userPermission": "Permisos de Usuario",
         "messagePermission": "Permiso de mensaje",
         "portalPermission": "Permisos del portal",
@@ -12,11 +12,11 @@
         "followerManagementPermission": "Permiso de gestión de seguidores",
         "dataPrivacyPermission": "Permiso de privacidad de datos",
         "auditPermission": "Permiso de auditoría",
-        "mentionPermission": "Permiso de mencionar",
+        "mentionPermission": "Permiso de mención",
         "userCalendarPermission": "Permiso de calendario de usuario",
         "lockPermission": "Permiso de bloqueo",
         "data": "Datos",
-        "fieldData": "Campo de datos"
+        "fieldData": "Datos de campos"
     },
     "links": {
         "users": "Usuarios",
@@ -26,7 +26,7 @@
         "lockPermission": "Permite bloquear y desbloquear registros.",
         "messagePermission": "Permite enviar mensajes a otros usuarios.\n\n* Todos: permite enviar mensajes a todos.\n* Equipo: permite enviar mensajes solo a compañeros.\n* No: no permite enviar mensajes.",
         "assignmentPermission": "Permite asignar registros a otros usuarios.\n\n* Todos: sin restricciones\n* Equipo: solo se puede asignar a compañeros\n* No: solo se puede asignar a uno mismo",
-        "userPermission": "Permite ver el historial de otros usuarios. Permite a los usuarios ver los niveles de acceso que tienen otros usuarios para registros específicos.",
+        "userPermission": "Permite ver la historia de otros usuarios. Permite a los usuarios ver los niveles de acceso que tienen otros usuarios para registros específicos.",
         "userCalendarPermission": "Permite ver calendarios de otros usuarios.",
         "portalPermission": "Acceso a la información del portal, capacidad de publicar mensajes para los usuarios del portal.",
         "groupEmailAccountPermission": "Acceso a cuentas de correo grupales, capacidad de enviar correos desde el SMTP grupal.",
@@ -57,7 +57,7 @@
             "contact": "Contacto",
             "own": "Propio",
             "no": "No",
-            "yes": "Si",
+            "yes": "Sí",
             "not-set": "Sin establecer"
         }
     },
@@ -69,6 +69,6 @@
         "create": "Crear"
     },
     "messages": {
-        "changesAfterClearCache": "Todos los cambios en el control de acceso serán aplicacados después de limpiar la caché"
+        "changesAfterClearCache": "Todos los cambios en el control de acceso serán aplicados después de limpiar la caché"
     }
 }

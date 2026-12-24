@@ -1,41 +1,67 @@
 {
     "fields": {
-        "post": "Guardar",
+        "post": "Publicación",
         "attachments": "Adjuntos",
-        "targetType": "Interés",
+        "targetType": "Objetivo",
         "teams": "Equipos",
         "users": "Usuarios",
         "portals": "Portales",
         "type": "Tipo",
         "isGlobal": "Es Global",
         "isInternal": "Es interno (para usuarios internos)",
+        "isPinned": "Está fijado",
         "related": "Relacionada",
-        "createdByGender": "Creado(a) por Género",
+        "createdByGender": "Género del Creador",
         "data": "Datos",
         "number": "Número"
     },
     "filters": {
         "all": "Todos",
         "posts": "Entradas",
-        "updates": "Actualizaciones"
+        "updates": "Actualizaciones",
+        "activity": "Actividad"
     },
     "options": {
         "targetType": {
-            "self": "a mi mismo",
+            "self": "a mí mismo",
             "users": "a usuario(s) en particular",
             "teams": "a equipo(s) en particular",
             "all": "a todos los usuarios internos",
             "portals": "a los usuarios del portal"
         },
         "type": {
-            "Post": "Publicar"
+            "Post": "Publicación",
+            "Create": "Crear",
+            "CreateRelated": "Crear relacionado",
+            "Update": "Actualizar",
+            "Status": "Estatus",
+            "Assign": "Asignar",
+            "Relate": "Relacionar",
+            "Unrelate": "Desvincular",
+            "EmailReceived": "Correo recibido",
+            "EmailSent": "Correo enviado"
         }
     },
+    "labels": {
+        "View Posts": "Ver publicaciones",
+        "View Attachments": "Ver archivos adjuntos",
+        "View Activity": "Ver actividad",
+        "Pin": "Fijar",
+        "Unpin": "Desfijar",
+        "Pinned": "Fijado",
+        "Quote Reply": "Responder citando"
+    },
     "messages": {
-        "writeMessage": "Escriba su mensaje aquí"
+        "writeMessage": "Escriba su mensaje aquí",
+        "pinnedMaxCountExceeded": "No se pueden fijar más notas. El número máximo permitido es {count}."
     },
     "links": {
+        "portals": "Portales",
+        "attachments": "Adjuntos",
         "superParent": "Super Padre",
         "related": "Relacionado"
+    },
+    "otherFields": {
+        "to": "Para"
     }
 }

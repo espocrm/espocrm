@@ -48,7 +48,7 @@
         "completed": "Completado",
         "deferred": "Diferido",
         "todays": "De hoy",
-        "overdue": "Atrazadas"
+        "overdue": "Atrasadas"
     },
     "nameOptions": {
         "replyToEmail": "Responder al correo"

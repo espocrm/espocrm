@@ -5,10 +5,10 @@
     },
     "fields": {
         "name": "Nombre",
-        "status": "Estátus",
+        "status": "Estatus",
         "file": "Archivo",
         "type": "Tipo",
-        "publishDate": "Publicar Fecha",
+        "publishDate": "Fecha de Publicación",
         "expirationDate": "Fecha de Expiración",
         "description": "Descripción",
         "accounts": "Cuentas",
@@ -31,6 +31,7 @@
         "type": {
             "Contract": "Contrato",
             "NDA": "AdC",
+            "EULA": "EULA",
             "License Agreement": "Contrato de Licencia"
         }
     },

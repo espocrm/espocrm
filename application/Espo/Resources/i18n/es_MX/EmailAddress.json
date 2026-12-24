@@ -1,7 +1,15 @@
 {
     "labels": {
         "Primary": "Primario",
-        "Opted Out": "Rechazado",
+        "Opted Out": "Excluido",
         "Invalid": "Inválido"
+    },
+    "fields": {
+        "optOut": "Excluido",
+        "invalid": "Inválido",
+        "lower": "Nombre en minúsculas"
+    },
+    "presetFilters": {
+        "orphan": "Huérfano"
     }
 }

@@ -1,7 +1,7 @@
 {
     "fields": {
         "number": "Número",
-        "data": "Dato",
+        "data": "Datos",
         "target": "Interés",
         "leadCapture": "Capturar Referencia",
         "createdAt": "Ingresado el",

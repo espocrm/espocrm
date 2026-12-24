@@ -1,15 +1,20 @@
 {
     "fields": {
         "exportPermission": "Permisos de Exportación",
-        "massUpdatePermission": "Permiso de Actualización Masiva"
+        "massUpdatePermission": "Permiso de Actualización Masiva",
+        "data": "Datos",
+        "fieldData": "Datos de campos"
     },
     "links": {
         "users": "Usuarios"
     },
     "labels": {
-        "Access": "Acceder",
+        "Access": "Acceso",
         "Create PortalRole": "Crear Rol del Portal",
         "Scope Level": "Alcance",
         "Field Level": "Nivel del Campo"
+    },
+    "messages": {
+        "cannotRemoveWithUsers": "No se puede eliminar el rol porque tiene usuarios."
     }
 }

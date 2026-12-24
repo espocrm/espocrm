@@ -1,0 +1,11 @@
+{
+    "fields": {
+        "layout": "Diseño",
+        "append": "Agregar (no eliminar las pestañas del usuario)"
+    },
+    "labels": {
+        "Create DashboardTemplate": "Crear Plantilla",
+        "Deploy to Users": "Implementar para usuarios",
+        "Deploy to Team": "Implementar para equipo"
+    }
+}

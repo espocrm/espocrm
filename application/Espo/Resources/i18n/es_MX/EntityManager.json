@@ -2,9 +2,11 @@
     "labels": {
         "Fields": "Campos",
         "Relationships": "Relaciones",
+        "Layouts": "Diseños",
         "Schedule": "Agenda",
         "Log": "Historial",
-        "Formula": "Fórmula"
+        "Formula": "Fórmula",
+        "Parameters": "Parámetros"
     },
     "fields": {
         "name": "Nombre",
@@ -14,6 +16,7 @@
         "stream": "Flujo",
         "label": "Etiqueta",
         "linkType": "Tipo de enlace",
+        "entity": "Entidad",
         "entityForeign": "Entidad Foránea",
         "linkForeign": "Enlace Foráneo",
         "link": "Enlace",
@@ -21,52 +24,116 @@
         "sortBy": "Orden Default (campo)",
         "sortDirection": "Orden Default (dirección)",
         "relationName": "Nombre de la Tabla Intermedia",
-        "linkMultipleField": "Ligar Varios Campos",
-        "linkMultipleFieldForeign": "Ligar Varios Campos Foráneos",
+        "linkMultipleField": "Campo de Enlace Múltiple",
+        "linkMultipleFieldForeign": "Campo de Enlace Múltiple Foráneo",
         "disabled": "Desactivado",
         "textFilterFields": "Campos de Filtros de Texto",
         "audited": "Auditado",
         "auditedForeign": "Auditado Externamente",
-        "statusField": "Campo de Estátus",
-        "beforeSaveCustomScript": "Antes de Guardar el Código Personalizado",
+        "statusField": "Campo de Estatus",
+        "beforeSaveCustomScript": "Script personalizado antes de guardar",
+        "beforeSaveApiScript": "Script de API antes de guardar",
+        "color": "Color",
         "kanbanViewMode": "Vista por Tarjetas",
         "kanbanStatusIgnoreList": "Grupos ignorados en la vista por Tarjetas",
         "iconClass": "Icono",
-        "fullTextSearch": "Búsqueda por Texto"
+        "countDisabled": "Deshabilitar recuento de registros",
+        "fullTextSearch": "Búsqueda por Texto",
+        "parentEntityTypeList": "Tipos de entidad principal",
+        "foreignLinkEntityTypeList": "Enlaces foráneos",
+        "optimisticConcurrencyControl": "Control de concurrencia optimista",
+        "preserveAuditLog": "Conservar el registro de auditoría",
+        "updateDuplicateCheck": "Comprobar duplicados al actualizar",
+        "duplicateCheckFieldList": "Campos de verificación de duplicados",
+        "stars": "Marcados",
+        "layout": "Diseño",
+        "selectFilter": "Seleccionar filtro",
+        "author": "Autor",
+        "module": "Módulo",
+        "version": "Versión",
+        "primaryFilters": "Filtros primarios",
+        "assignedUsers": "Múltiples usuarios asignados",
+        "collaborators": "Colaboradores",
+        "aclContactLink": "Enlace de contacto ACL",
+        "aclAccountLink": "Enlace de cuenta ACL",
+        "categories": "Categorías",
+        "lockable": "Bloqueable",
+        "transactionalSave": "Guardado transaccional",
+        "pipelines": "Pipelines"
     },
     "options": {
         "type": {
             "": "(vacío)",
+            "Base": "Base",
             "Person": "Persona",
             "CategoryTree": "Árbol de Categorías",
             "Event": "Evento",
+            "BasePlus": "Base Plus",
             "Company": "Empresa"
         },
         "linkType": {
             "manyToMany": "Muchos-a-Muchos",
             "oneToMany": "Uno-a-Muchos",
             "manyToOne": "Muchos-a-uno",
+            "oneToOneRight": "Uno a uno a la derecha",
+            "oneToOneLeft": "Uno a uno a la izquierda",
             "parentToChildren": "Padres-a-Hijos",
             "childrenToParent": "Hijos-a-Padres"
         },
         "sortDirection": {
             "asc": "Ascendente",
             "desc": "Descendente"
+        },
+        "module": {
+            "Custom": "Personalizado"
         }
     },
     "messages": {
+        "urlHashCopiedToClipboard": "Se copió al portapapeles un fragmento de URL del filtro *{name}*. Puede agregarlo a la barra de navegación.",
+        "confirmRemoveLink": "¿Está seguro de que desea eliminar la relación *{link}*?",
+        "nameIsAlreadyUsed": "El nombre '{name}' ya está en uso.",
+        "nameIsNotAllowed": "El nombre '{name}' no está permitido.",
+        "nameIsTooLong": "El nombre es demasiado largo.",
+        "confirmRemove": "¿Está seguro de que desea eliminar el tipo de entidad del sistema?",
         "entityCreated": "La entidad ha sido creada",
         "linkAlreadyExists": "Conflicto de nombres en el enlace.",
-        "linkConflict": "Ya existe un enlace con el mismo nombra."
+        "linkConflict": "Conflicto de nombres: ya existe un enlace o campo con el mismo nombre.",
+        "beforeSaveCustomScript": "Un script que se ejecuta cada vez que se guarda una entidad. Se utiliza para configurar campos calculados.",
+        "beforeSaveApiScript": "Un script que se ejecuta al crear y actualizar solicitudes de API antes de guardar una entidad. Se utiliza para validación personalizada y comprobación de duplicados.",
+        "cannotEnablePipelinesWithNoStatusField": "No se pueden habilitar los pipelines porque el tipo de entidad no tiene un campo de estatus. Si es necesario, cree un campo Enum para el estatus y selecciónelo en el parámetro Campo de Estatus.",
+        "cannotEnableCategoriesWithKanbanViewMode": "Las categorías no son compatibles con la vista por Tarjetas. Desactive una de las dos."
     },
     "tooltips": {
+        "pipelines": "Habilita varios pipelines. Los pipelines se pueden configurar en Administración > Pipelines.",
+        "transactionalSave": "El guardado y la eliminación de registros se realizarán dentro de transacciones de la base de datos.",
+        "lockable": "Habilita la posibilidad de bloquear registros.",
+        "categories": "Habilita el árbol de categorías. Los registros se pueden clasificar en categorías.",
+        "aclContactLink": "El enlace con Contacto que se utilizará al aplicar el control de acceso para los usuarios del portal.",
+        "aclAccountLink": "El enlace con Cuenta que se utilizará al aplicar el control de acceso para los usuarios del portal.",
+        "collaborators": "La capacidad de compartir registros con usuarios específicos.",
+        "assignedUsers": "La capacidad de asignar varios usuarios a un registro.\n\nTenga en cuenta que, tras habilitar el parámetro, los usuarios asignados existentes no se transferirán al nuevo campo *Usuarios Asignados*.",
+        "duplicateCheckFieldList": "Qué campos comprobar al realizar la comprobación de duplicados.",
+        "updateDuplicateCheck": "Realizar una comprobación de duplicados al actualizar un registro.",
+        "optimisticConcurrencyControl": "Previene conflictos de escritura.",
+        "preserveAuditLog": "Desactiva la limpieza del registro de auditoría. Este parámetro solo se aplica si el Flujo está desactivado. Si el Flujo está activado, los registros de auditoría no se eliminan.",
+        "stars": "Posibilidad de marcar registros con estrellas. Los usuarios pueden usar las estrellas para marcar registros como favoritos.",
         "statusField": "Los cambios en este campo serán registrados en su flujo",
         "textFilterFields": "Campos usados por la búsqueda de texto",
         "stream": "Si la entidad tiene Flujo.",
-        "disabled": "Verifique si ya no necesita esta entidad en su sistema.",
-        "linkAudited": "La creación de registros relacionados y su liga con con registros existentes se registrará en su flujo.",
-        "linkMultipleField": "El campo 'Multi-Ligas' es una forma fácil de editar relaciones.  No lo uses si tienes muchos registros.",
-        "entityType": "Base Plus - tiene páneles de Actividades, Historial y Tareas.\n\nEvento - disponible en los páneles de Calendario y Actividades",
-        "fullTextSearch": "Se requiere regenerar"
+        "disabled": "Marque si no necesita esta entidad en su sistema.",
+        "linkAudited": "La creación de registros relacionados y su enlace con registros existentes se registrará en el Flujo.",
+        "linkMultipleField": "El campo de Enlace Múltiple es una forma práctica de editar relaciones. No lo use si puede tener un gran número de registros relacionados.",
+        "linkSelectFilter": "Un filtro principal que se aplicará de forma predeterminada al seleccionar un registro.",
+        "entityType": "Base Plus - tiene paneles de Actividades, Historial y Tareas.\n\nEvento - disponible en los paneles de Calendario y Actividades",
+        "countDisabled": "El número total no se mostrará en la vista de lista. Puede disminuir el tiempo de carga cuando la tabla de la base de datos es grande.",
+        "fullTextSearch": "Se requiere regenerar",
+        "linkParamReadOnly": "Un enlace de solo lectura no se puede editar mediante las solicitudes de API *link* y *unlink*. No será posible relacionar ni desvincular registros mediante el panel de relaciones. Sin embargo, sí es posible editar enlaces de solo lectura mediante los campos de enlace y de enlace múltiple.",
+        "linkParamCascadeRemoval": "Si está habilitado, al eliminar un registro principal también se eliminarán los registros relacionados asociados."
+    },
+    "entityNameParts": {
+        "Category": "Categoría"
+    },
+    "entityNamePartsPlural": {
+        "Category": "Categorías"
     }
 }

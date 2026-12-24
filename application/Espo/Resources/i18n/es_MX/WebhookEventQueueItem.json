@@ -1,0 +1,13 @@
+{
+    "fields": {
+        "event": "Evento",
+        "target": "Objetivo",
+        "data": "Datos",
+        "isProcessed": "Procesado",
+        "user": "Usuario"
+    },
+    "links": {
+        "target": "Objetivo",
+        "user": "Usuario"
+    }
+}

@@ -5,7 +5,7 @@
         "dateTo": "Fecha hasta",
         "autorefreshInterval": "Intervalo de actualización",
         "displayRecords": "Mostrar Registros",
-        "isDoubleHeight": "Altitud 2x",
+        "isDoubleHeight": "Altura 2x",
         "mode": "Modo",
         "enabledScopeList": "Qué mostrar",
         "users": "Usuarios",
@@ -15,7 +15,12 @@
         "sortBy": "Campo para Ordenar",
         "sortDirection": "Ordenar (dirección)",
         "expandedLayout": "Formato",
-        "dateFilter": "Filtro de Fecha"
+        "skipOwn": "No mostrar registros propios",
+        "url": "URL",
+        "dateFilter": "Filtro de Fecha",
+        "text": "Texto",
+        "folder": "Carpeta",
+        "includeShared": "Incluir compartidos"
     },
     "options": {
         "mode": {
@@ -25,9 +30,20 @@
             "basicDay": "Día",
             "agendaDay": "Día (agenda)",
             "timeline": "Cronograma"
+        },
+        "sortDirection": {
+            "asc": "Ascendente",
+            "desc": "Descendente"
         }
     },
     "messages": {
         "selectEntityType": "Seleccionar el Tipo de Entidad en las opciones del panel."
+    },
+    "tooltips": {
+        "skipOwn": "Las acciones realizadas por su cuenta de usuario no se mostrarán."
+    },
+    "otherFields": {
+        "soft": "Color suave",
+        "small": "Fuente pequeña"
     }
 }

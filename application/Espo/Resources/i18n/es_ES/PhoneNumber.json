@@ -1,6 +1,6 @@
 {
     "fields": {
-        "type": "Escribe",
+        "type": "Tipo",
         "optOut": "Se dio de baja",
         "invalid": "Inválido",
         "numeric": "Valor numérico"

@@ -9,7 +9,7 @@
         "user": "Usuario de API",
         "entityType": "Tipo de entidad",
         "field": "Campo",
-        "secretKey": "Clave de secreto",
+        "secretKey": "Clave secreta",
         "skipOwn": "Omitir propios"
     },
     "links": {

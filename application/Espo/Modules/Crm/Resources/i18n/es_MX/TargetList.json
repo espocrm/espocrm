@@ -9,20 +9,26 @@
         "targetLists": "Listas de Intereses",
         "includingActionList": "Incluyendo",
         "excludingActionList": "Excluyendo",
-        "targetStatus": "Status del Interés",
-        "isOptedOut": "Se ha Excluido"
+        "targetStatus": "Estatus del Interés",
+        "isOptedOut": "Se ha Excluido",
+        "sourceCampaign": "Campaña de origen",
+        "category": "Categoría"
     },
     "links": {
         "accounts": "Cuentas",
         "contacts": "Contactos",
         "leads": "Referencias",
         "campaigns": "Campañas",
-        "massEmails": "Correos Masivos"
+        "massEmails": "Correos Masivos",
+        "category": "Categoría"
     },
     "options": {
         "type": {
             "Email": "Correo electrónico",
-            "Television": "Televisión"
+            "Web": "Web",
+            "Television": "Televisión",
+            "Radio": "Radio",
+            "Newsletter": "Boletín"
         },
         "targetStatus": {
             "Opted Out": "Excluido",
@@ -31,8 +37,8 @@
     },
     "labels": {
         "Create TargetList": "Crear lista de Intereses",
-        "Opted Out": "Rechazado",
-        "Cancel Opt-Out": "Cancelar Confirmación",
-        "Opt-Out": "Confirmar"
+        "Opted Out": "Excluido",
+        "Cancel Opt-Out": "Cancelar Exclusión",
+        "Opt-Out": "Excluir"
     }
 }

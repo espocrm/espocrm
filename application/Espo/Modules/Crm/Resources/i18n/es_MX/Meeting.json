@@ -12,13 +12,20 @@
         "leads": "Referencias",
         "reminders": "Recordatorios",
         "account": "Cuenta",
-        "acceptanceStatus": "Estátus de aprobación"
+        "acceptanceStatus": "Estatus de aprobación",
+        "dateStartDate": "Fecha de Inicio (todo el día)",
+        "dateEndDate": "Fecha de fin (todo el día)",
+        "isAllDay": "Es todo el día",
+        "sourceEmail": "Correo de origen",
+        "uid": "UID",
+        "joinUrl": "URL para unirse",
+        "externalService": "Ubicación en línea"
     },
     "options": {
         "status": {
             "Planned": "Planeadas",
-            "Held": "Retenida",
-            "Not Held": "Pendiente"
+            "Held": "Realizada",
+            "Not Held": "No Realizada"
         },
         "acceptanceStatus": {
             "None": "Ninguno",
@@ -28,23 +35,30 @@
         }
     },
     "massActions": {
-        "setHeld": "Marcar como Retenida",
-        "setNotHeld": "Marcar como Pendiente"
+        "setHeld": "Marcar como Realizada",
+        "setNotHeld": "Marcar como No Realizada"
     },
     "labels": {
         "Create Meeting": "Crear Presentación",
-        "Set Held": "Marcar como Retenida",
-        "Set Not Held": "Marcar como Pendiente",
+        "Set Held": "Marcar como Realizada",
+        "Set Not Held": "Marcar como No Realizada",
         "Send Invitations": "Enviar Invitaciones",
+        "Send Cancellation": "Enviar cancelación",
         "on time": "a tiempo",
-        "before": "antes"
+        "before": "antes",
+        "All-Day": "Todo el día",
+        "Acceptance": "Aceptación"
     },
     "presetFilters": {
         "planned": "Planeadas",
-        "held": "Retenidas",
+        "held": "Realizadas",
         "todays": "De Hoy"
     },
     "messages": {
-        "nothingHasBeenSent": "No se ha enviado nada"
+        "sendInvitationsToSelectedAttendees": "Se enviarán correos de invitación a los asistentes seleccionados.",
+        "sendCancellationsToSelectedAttendees": "Se enviarán correos de cancelación a los asistentes seleccionados.",
+        "selectAcceptanceStatus": "Establezca su estatus de aceptación.",
+        "nothingHasBeenSent": "No se ha enviado nada",
+        "invitationsSentTo": "Se han enviado correos de invitación a: {recipients}.\n\nNo se pudo enviar a: {failedRecipients}."
     }
 }

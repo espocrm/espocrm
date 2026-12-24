@@ -36,7 +36,7 @@
         "dateDefault": {
             "": "Nada",
             "javascript: return this.dateTime.getToday();": "Hoy",
-            "javascript: return this.dateTime.getDateShiftedFromToday(1, 'days');": "+1 días",
+            "javascript: return this.dateTime.getDateShiftedFromToday(1, 'days');": "+1 día",
             "javascript: return this.dateTime.getDateShiftedFromToday(2, 'days');": "+2 días",
             "javascript: return this.dateTime.getDateShiftedFromToday(3, 'days');": "+3 días",
             "javascript: return this.dateTime.getDateShiftedFromToday(4, 'days');": "+4 días",
@@ -86,7 +86,7 @@
         "imageCapture": "Especifica qué cámara se utiliza para capturar imágenes.",
         "optionsReference": "Reutilizar opciones de otro campo.",
         "currencyDecimal": "Utilice el tipo decimal en la base de datos. En la aplicación, los valores se representarán como cadenas. Marque este parámetro si se requiere precisión.",
-        "cutHeight": "Un texto con un valor superior a un valor especificado se cortará y se mostrará un botón 'mostrar más'.",
+        "cutHeight": "Un texto más alto que el valor especificado se cortará y se mostrará un botón 'mostrar más'.",
         "urlStrip": "Quitar el protocolo y la barra diagonal final.",
         "audited": "Las actualizaciones se registrarán en la historia.",
         "required": "El campo será obligatorio. No se puede dejar vacío.",
@@ -94,7 +94,7 @@
         "min": "Valor mínimo aceptado.",
         "max": "Valor máximo aceptado.",
         "seeMoreDisabled": "Si no se marca, los textos largos se cortarán.",
-        "lengthOfCut": "Que largo tendrán los textos antes de ser cortados.",
+        "lengthOfCut": "Qué largo tendrán los textos antes de ser cortados.",
         "maxLength": "Longitud máxima aceptable del texto.",
         "before": "El valor de fecha debe ser anterior al valor de fecha del campo especificado.",
         "after": "El valor de fecha debe ser posterior al valor de fecha del campo especificado.",
@@ -112,7 +112,7 @@
         "maxCount": "Número máximo de elementos que se pueden seleccionar.",
         "displayAsList": "Cada elemento en una nueva línea.",
         "optionsVarchar": "Una lista de valores de autocompletar.",
-        "linkReadOnly": "El usuario no puede especificar el valor del campo, pero sí puede calcularlo mediante una fórmula.\n\nTambién deshabilitará la posibilidad de crear un registro relacionado desde los paneles de relaciones.",
+        "linkReadOnly": "El usuario no puede especificar el valor del campo, pero sí puede calcularse mediante una fórmula.\n\nTambién deshabilitará la posibilidad de crear un registro relacionado desde los paneles de relaciones.",
         "relateOnImport": "Al importar con este campo, se relacionará automáticamente un registro con un registro externo coincidente. Utilice esta función solo si el campo externo se considera único."
     },
     "fieldParts": {
@@ -127,7 +127,7 @@
         "personName": {
             "salutation": "Saludo",
             "first": "Nombre",
-            "middle": "Medio",
+            "middle": "Segundo nombre",
             "last": "Apellido"
         },
         "currency": {
@@ -141,15 +141,15 @@
     "fieldInfo": {
         "varchar": "Un texto de una sola línea.",
         "decimal": "Un número decimal con precisión de coma fija.",
-        "enum": "En la casilla de selección, solo se puede seleccionar un valor.",
-        "text": "Un texto de varias líneas con soporte de rebajas.",
+        "enum": "Lista desplegable, solo se puede seleccionar un valor.",
+        "text": "Un texto de varias líneas con soporte de Markdown.",
         "date": "Fecha sin hora.",
         "datetime": "Fecha y hora",
         "currency": "Un valor de moneda. Un número flotante con un código de moneda.",
         "int": "Un número entero.",
         "float": "Un número con una parte decimal.",
         "bool": "Una casilla de verificación. Dos valores posibles: verdadero y falso.",
-        "multiEnum": "Se puede seleccionar una lista de valores, múltiples valores. La lista está ordenada.",
+        "multiEnum": "Una lista de valores, se pueden seleccionar varios. La lista está ordenada.",
         "checklist": "Una lista de casillas de verificación.",
         "array": "Una lista de valores, similar al campo Multi-Enum.",
         "address": "Una dirección con calle, ciudad, estado, código postal y país.",
@@ -166,8 +166,8 @@
         "phone": "Un conjunto de números de teléfono con sus parámetros: tipo, inhabilitado, no válido, principal.",
         "foreign": "Un campo de un registro relacionado. Solo lectura.",
         "link": "Un registro relacionado a través de la relación Pertenece a (varios a uno o uno a uno).",
-        "linkParent": "Un registro relacionado a través de la relación Pertenece a los padres. Puede ser de diferentes tipos de entidad.",
-        "linkMultiple": "Un conjunto de registros relacionados mediante una relación Has-Many varios (many-to-many o one-to-many). No todas las relaciones tienen campos de enlace múltiple. Solo los tienen aquellas donde el parámetro de enlace múltiple está habilitado."
+        "linkParent": "Un registro relacionado a través de la relación Pertenece a padre. Puede ser de diferentes tipos de entidad.",
+        "linkMultiple": "Un conjunto de registros relacionados mediante una relación Has-Many (many-to-many o one-to-many). No todas las relaciones tienen campos de enlace múltiple. Solo los tienen aquellas donde el parámetro de enlace múltiple está habilitado."
     },
     "messages": {
         "fieldCreatedAddToLayouts": "Se ha creado el campo. Ahora puedes añadirlo a [Diseño]({link})",

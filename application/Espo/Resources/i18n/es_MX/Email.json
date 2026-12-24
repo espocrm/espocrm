@@ -1,19 +1,23 @@
 {
     "fields": {
-        "name": "Nombre (Sujeto)",
+        "name": "Nombre (Asunto)",
         "parent": "Padre",
-        "status": "Estátus",
-        "dateSent": "Enviado",
+        "status": "Estatus",
+        "dateSent": "Fecha de envío",
         "from": "De",
         "to": "Para",
+        "cc": "CC",
+        "bcc": "CCO",
         "replyTo": "Responder a",
         "replyToString": "Responder a (String)",
-        "isHtml": "Es Html",
+        "personStringData": "Datos de cadena de persona",
+        "isHtml": "HTML",
         "body": "Cuerpo",
         "bodyPlain": "Cuerpo (plano)",
         "subject": "Asunto",
         "attachments": "Adjuntos",
         "selectTemplate": "Seleccione una Plantilla",
+        "fromEmailAddress": "Dirección De (enlace)",
         "emailAddress": "Dirección de Correo",
         "deliveryDate": "Fecha Entrega",
         "account": "Cuenta",
@@ -26,7 +30,9 @@
         "isReplied": "Tiene Respuesta",
         "isNotReplied": "No Tiene Respuesta",
         "isUsers": "Es del Usuario",
+        "isUsersSent": "Es envío del usuario",
         "inTrash": "En el Basurero",
+        "inArchive": "En archivo",
         "folder": "Carpeta",
         "folderString": "Carpeta",
         "inboundEmails": "Cuentas de Grupo",
@@ -43,8 +49,20 @@
         "folderId": "Id de la Carpeta",
         "fromName": "Nombre (De)",
         "fromString": "String (De)",
-        "fromAddress": "De la dirección",
-        "isSystem": "Es del Sistema"
+        "fromAddress": "De (Dirección)",
+        "replyToName": "Nombre (Responder a)",
+        "replyToAddress": "Dirección (Responder a)",
+        "isSystem": "Es del Sistema",
+        "icsContents": "Contenido del ICS",
+        "icsEventData": "Datos de eventos del ICS",
+        "icsEventUid": "UID del evento ICS",
+        "createdEvent": "Evento creado",
+        "event": "Evento",
+        "icsEventDateStart": "Fecha de inicio del evento ICS",
+        "groupFolder": "Carpeta de grupo",
+        "groupStatusFolder": "Carpeta de estatus del grupo",
+        "sendAt": "Enviar el",
+        "isAutoReply": "Es respuesta automática"
     },
     "links": {
         "replied": "Respondió",
@@ -58,29 +76,37 @@
         "toEmailAddresses": "Cuentas de Correo (Para)",
         "ccEmailAddresses": "Cuentas de Correo (CC)",
         "bccEmailAddresses": "Cuentas de Correo (CCO)",
-        "replyToEmailAddresses": "Direcciones (Responder)"
+        "replyToEmailAddresses": "Direcciones (Responder)",
+        "createdEvent": "Evento creado",
+        "groupFolder": "Carpeta de grupo"
     },
     "options": {
         "status": {
             "Draft": "Borrador",
             "Sending": "Enviando",
             "Sent": "Enviado",
-            "Archived": "Archivado",
+            "Archived": "Importado",
             "Received": "Recibido",
             "Failed": "Falló"
+        },
+        "groupStatusFolder": {
+            "Archive": "Archivo",
+            "Trash": "Basurero"
         }
     },
     "labels": {
         "Create Email": "Archivar Correo",
         "Archive Email": "Archivar Correo",
+        "Import EML": "Importar EML",
         "Compose": "Nuevo",
         "Reply": "Responder",
         "Reply to All": "Responder a Todos",
         "Forward": "Reenviar",
+        "Insert Field": "Insertar campo",
         "Original message": "Mensaje Original",
         "Forwarded message": "Mensaje reenviado",
         "Email Accounts": "Cuentas de Correo Personales",
-        "Inbound Emails": "Agrupar Cuentas de Correo",
+        "Inbound Emails": "Cuentas de Correo de Grupo",
         "Email Templates": "Plantillas de Correo",
         "Send Test Email": "Enviar Correo de Prueba",
         "Send": "Enviar",
@@ -95,30 +121,68 @@
         "Move to Trash": "Mover al Basurero",
         "Retrieve from Trash": "Recuperar del Basurero",
         "Move to Folder": "Mover a la Carpeta",
+        "Moved to Archive": "Movido al archivo",
+        "No Records Moved": "No se movieron registros",
         "Filters": "Filtros",
-        "Folders": "Carpetas"
+        "Folders": "Carpetas",
+        "Group Folders": "Carpetas de grupo",
+        "No Subject": "Sin asunto",
+        "View Users": "Ver usuarios",
+        "Event": "Evento",
+        "View Attachments": "Ver archivos adjuntos",
+        "Moved to Trash": "Movido al basurero",
+        "Retrieved from Trash": "Recuperado del basurero",
+        "Schedule Send": "Programar envío"
+    },
+    "strings": {
+        "sendingFailed": "Error al enviar el correo",
+        "group": "Grupo"
     },
     "messages": {
+        "confirmSend": "¿Enviar el correo?",
+        "sendConfirm": "¿Enviar el correo?",
+        "couldNotSentScheduledEmail": "No se pudo enviar el [correo]({link}) programado",
+        "notEditAccess": "Sin acceso de edición al correo.",
+        "groupFolderNoAccess": "Sin acceso a la carpeta de grupo.",
+        "groupMoveOutNoEditAccess": "No se puede sacar de la carpeta de grupo. Sin acceso de edición al correo.",
+        "groupMoveToNoEditAccess": "No se puede mover a la carpeta de grupo. Sin acceso de edición al correo.",
+        "groupMoveToTrashNoEditAccess": "No se puede mover el correo de la carpeta de grupo al basurero. Sin acceso de edición al correo.",
+        "groupMoveToArchiveNoEditAccess": "No se puede mover de la carpeta de grupo al archivo. Sin acceso de edición al correo.",
+        "alreadyImported": "El [correo]({link}) ya existe en el sistema.",
+        "invalidCredentials": "Credenciales inválidas.",
+        "unknownError": "Error desconocido.",
+        "recipientAddressRejected": "Dirección del destinatario rechazada.",
         "noSmtpSetup": "No está configurado el SMTP. {link}.",
         "testEmailSent": "Correo de prueba enviado",
         "emailSent": "Correo enviado",
         "savedAsDraft": "Guardado como borrador",
+        "removeSelectedRecordsConfirmation": "¿Está seguro de que desea eliminar los correos seleccionados?\n\nTambién se eliminarán para otros usuarios.",
+        "removeRecordConfirmation": "¿Está seguro de que desea eliminar el correo?\n\nTambién se eliminará para otros usuarios.",
         "confirmInsertTemplate": "El cuerpo del correo se perderá. ¿Realmente desea insertar la plantilla?"
     },
     "presetFilters": {
         "sent": "Enviado",
-        "archived": "Archivado",
+        "archived": "Importado",
         "inbox": "Bandeja de Entrada",
         "drafts": "Borradores",
         "trash": "Basurero",
+        "archive": "Archivo",
         "important": "Importante"
     },
+    "actions": {
+        "moveToArchive": "Archivar"
+    },
     "massActions": {
+        "markAsRead": "Marcar como leído",
         "markAsNotRead": "Marcar como No Leído",
         "markAsImportant": "Marcar como Importante",
         "markAsNotImportant": "Marcar como No Importante",
         "moveToTrash": "Mover al Basurero",
         "moveToFolder": "Mover a la Carpeta",
+        "moveToArchive": "Archivar",
         "retrieveFromTrash": "Recuperar del Basurero"
+    },
+    "otherFields": {
+        "file": "Archivo"
     }
 }

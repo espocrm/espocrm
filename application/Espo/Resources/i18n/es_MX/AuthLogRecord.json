@@ -6,6 +6,7 @@
         "createdAt": "Fecha de la Solicitud",
         "isDenied": "Fue denegado",
         "denialReason": "Razón de denegación",
+        "portal": "Portal",
         "user": "Usuario",
         "authToken": "Clave de Aut. creada",
         "requestUrl": "URL de la Solicitud",
@@ -16,6 +17,7 @@
     "links": {
         "authToken": "Clave de aut. creada",
         "user": "Usuario",
+        "portal": "Portal",
         "actionHistoryRecords": "Historial de Acciones"
     },
     "presetFilters": {
@@ -25,10 +27,13 @@
     "options": {
         "denialReason": {
             "CREDENTIALS": "Credenciales inválidas",
+            "WRONG_CODE": "Código incorrecto",
             "INACTIVE_USER": "Usuario inactivo",
             "IS_PORTAL_USER": "Usuario del Portal",
             "IS_NOT_PORTAL_USER": "No es un usuario del portal",
-            "USER_IS_NOT_IN_PORTAL": "El usuario no se relaciona con el portal"
+            "USER_IS_NOT_IN_PORTAL": "El usuario no se relaciona con el portal",
+            "IS_SYSTEM_USER": "Es usuario del sistema",
+            "FORBIDDEN": "Prohibido"
         }
     }
 }

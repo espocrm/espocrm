@@ -2,7 +2,7 @@
     "fields": {
         "name": "Nombre",
         "emailAddress": "Correo",
-        "title": "Titulo de cuenta",
+        "title": "Título de cuenta",
         "account": "Cuenta",
         "accounts": "Cuentas",
         "phoneNumber": "Teléfono",
@@ -30,7 +30,7 @@
         "targetLists": "Lista de objetivos",
         "campaignLogRecords": "Registro de Campaña",
         "campaign": "Campaña",
-        "account": "Cuentas (principal)",
+        "account": "Cuenta (principal)",
         "accounts": "Cuentas",
         "casesPrimary": "Tickets (principal)",
         "tasksPrimary": "Tareas (ampliadas)",
@@ -46,7 +46,7 @@
         "opportunityRole": {
             "Decision Maker": "Tomador de decisiones",
             "Evaluator": "Evaluador",
-            "Influencer": "Factor de influencia"
+            "Influencer": "Persona influyente"
         }
     },
     "presetFilters": {

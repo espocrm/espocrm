@@ -6,5 +6,8 @@
         "Add to Lead": "Agregar a Referencias",
         "Create Task": "Crear Tarea",
         "Create Case": "Crear Caso"
+    },
+    "fields": {
+        "tasks": "Tareas"
     }
 }

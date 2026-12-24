@@ -18,7 +18,7 @@
     "links": {
         "inboundEmail": "Cuenta de correo grupal",
         "account": "Cuenta",
-        "contact": "Contratos (principal)",
+        "contact": "Contacto (principal)",
         "Contacts": "Contactos",
         "meetings": "Reuniones",
         "calls": "Llamadas",
@@ -35,7 +35,7 @@
             "Pending": "Pendiente",
             "Closed": "Cerrados",
             "Rejected": "Rechazado",
-            "Duplicate": "Duplicar"
+            "Duplicate": "Duplicado"
         },
         "priority": {
             "Low": "Baja",

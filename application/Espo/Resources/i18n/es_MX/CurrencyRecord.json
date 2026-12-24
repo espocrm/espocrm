@@ -1,0 +1,20 @@
+{
+    "fields": {
+        "code": "Código",
+        "status": "Estatus",
+        "label": "Etiqueta",
+        "symbol": "Símbolo",
+        "isBase": "Es base",
+        "rate": "Tipo de cambio",
+        "rateDate": "Fecha del tipo de cambio"
+    },
+    "links": {
+        "rates": "Tipos de cambio"
+    },
+    "options": {
+        "status": {
+            "Active": "Activa",
+            "Inactive": "Inactiva"
+        }
+    }
+}

@@ -2,7 +2,7 @@
     "fields": {
         "name": "Nombre",
         "emailAddress": "Correo electrónico",
-        "website": "Sito Web",
+        "website": "Sitio Web",
         "phoneNumber": "Teléfono",
         "billingAddress": "Dirección de Facturación",
         "shippingAddress": "Dirección de Entrega",
@@ -19,6 +19,7 @@
     },
     "links": {
         "contacts": "Contactos",
+        "contactsPrimary": "Contactos (primarios)",
         "opportunities": "Oportunidades",
         "cases": "Casos",
         "documents": "Documentos",
@@ -47,7 +48,7 @@
             "Architecture": "Arquitectura",
             "Automotive": "Automotriz",
             "Banking": "Banca",
-            "Biotechnology": "Biotecnolodía",
+            "Biotechnology": "Biotecnología",
             "Building Materials & Equipment": "Materiales de construcción y equipamiento",
             "Chemical": "Química",
             "Construction": "Construcción",
@@ -55,7 +56,7 @@
             "Defense": "Defensa",
             "Creative": "Creativo",
             "Culture": "Cultura",
-            "Consulting": "Consultando",
+            "Consulting": "Consultoría",
             "Education": "Educación",
             "Electronics": "Electrónicos",
             "Electric Power": "Energía eléctrica",
@@ -64,7 +65,7 @@
             "Finance": "Finanzas",
             "Food & Beverage": "Alimentación y bebidas",
             "Grocery": "Comestibles",
-            "Hospitality": "Hospitalidad",
+            "Hospitality": "Hotelería",
             "Healthcare": "Cuidado de la Salud",
             "Insurance": "Seguros",
             "Legal": "Jurídico",
@@ -72,14 +73,16 @@
             "Mass Media": "Medios masivos",
             "Mining": "Minería",
             "Music": "Música",
+            "Marketing": "Marketing",
             "Publishing": "Publicaciones",
             "Petroleum": "Petróleo",
-            "Real Estate": "Bienes Raices",
+            "Real Estate": "Bienes Raíces",
             "Retail": "Menudeo",
-            "Shipping": "Entrega",
+            "Shipping": "Envíos",
             "Service": "Servicio",
             "Support": "Soporte",
             "Sports": "Deportes",
+            "Software": "Software",
             "Technology": "Tecnología",
             "Telecommunications": "Telecomunicaciones",
             "Television": "Televisión",
@@ -87,18 +90,22 @@
             "Transportation": "Transporte",
             "Travel": "Viaje",
             "Venture Capital": "Capital de Riesgo",
-            "Wholesale": "Compra Total",
+            "Wholesale": "Mayoreo",
             "Water": "Agua"
         }
     },
     "labels": {
         "Create Account": "Crear Cuenta",
-        "Copy Billing": "Copia Facturación",
-        "Set Primary": "Es Primario"
+        "Copy Billing": "Copiar Facturación",
+        "Set Primary": "Establecer como Primario"
     },
     "presetFilters": {
         "customers": "Clientes",
         "partners": "Socios",
         "recentlyCreated": "Recientemente Creado(a)"
+    },
+    "tabs": {
+        "Account": "Cuenta",
+        "Support": "Soporte"
     }
 }

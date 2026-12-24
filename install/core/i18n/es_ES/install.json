@@ -14,7 +14,7 @@
         "Finish page title": "La instalación ha finalizado",
         "Congratulation! Welcome to EspoCRM": "¡Felicitaciones! EspoCRM (en Español) se ha instalado correctamente.",
         "More Information": "Para más información, por favor visite nuestro {BLOG} y síguenos en {TWITTER}.<br><br>Si tienes alguna sugerencia o pregunta, por favor realízala en el {FORUM}.",
-        "share": "Si te gusta EspoCRM, compartelo con tus amigos. Deja que sepan de este genial producto.",
+        "share": "Si te gusta EspoCRM, compártelo con tus amigos. Deja que sepan de este genial producto.",
         "blog": "blog",
         "twitter": "twitter",
         "forum": "foro",
@@ -49,7 +49,7 @@
         "OK": "Aceptar",
         "Success": "Éxito",
         "Fail": "Falló",
-        "is recommended": "¿Es recomendado?",
+        "is recommended": "es recomendado",
         "extension is missing": "falta la extensión",
         "Crontab setup instructions": "Sin ejecutar trabajos programados, los correos entrantes, las notificaciones y los recordatorios no funcionarán. Aquí puede leer {SETUP_INSTRUCTIONS}.",
         "Setup instructions": "instrucciones de configuración"
@@ -92,11 +92,11 @@
         "2005": "Servidor MySQL Desconocido",
         "Bad init Permission": "Permiso denegado para el directorio \"{*}\". Configure 775 para \"{*}\" o simplemente ejecute este comando en el terminal <pre><b>{C}</b> </pre> ¿No se permite la operación? Pruebe este: {CSU}",
         "Some errors occurred!": "¡Algunos errores ocurrieron!",
-        "phpVersion": "Su versión de PHP no está soportada por EspoCRM,por favor actualizar  a PHP{minVersion} por lo menos",
-        "requiredMysqlVersion": "Su versión de MySQL no está soportada por EspoCRM,por favor actualizar  a MySQL{minVersion} por lo menos",
+        "phpVersion": "Su versión de PHP no está soportada por EspoCRM, por favor actualice al menos a PHP {minVersion}",
+        "requiredMysqlVersion": "Su versión de MySQL no está soportada por EspoCRM, por favor actualice al menos a MySQL {minVersion}",
         "requiredMariadbVersion": "EspoCRM no admite su versión de MariaDB, actualice al menos a MariaDB {minVersion}",
         "The PHP extension was not found...": "PHP Error: Extensión <b>{extName}</b> no encontrada.",
-        "All Settings correct": "Todas los ajustes son correctos",
+        "All Settings correct": "Todos los ajustes son correctos",
         "Failed to connect to database": "Fallo al conectar a la base de datos",
         "PHP version": "Versión PHP",
         "You must agree to the license agreement": "Usted debe aceptar el acuerdo de licencia",
@@ -116,9 +116,9 @@
         "Can not save settings": "No se pueden guardar los ajustes",
         "Cannot save preferences": "No se puede grabar preferencias",
         "Thousand Separator and Decimal Mark equal": "El separador de miles y el separador decimal no pueden ser iguales",
-        "extension": "{0} extensión está perdida",
+        "extension": "Falta la extensión {0}",
         "option": "El valor recomendado es {0}",
-        "mysqlSettingError": "EspoCRM requiere que la configuración de MySQL \"{NAME}\" sea establecido a {VALUE}"
+        "mysqlSettingError": "EspoCRM requiere que la configuración de MySQL \"{NAME}\" sea establecida a {VALUE}"
     },
     "options": {
         "db driver": {
@@ -133,7 +133,7 @@
         },
         "modRewriteInstruction": {
             "apache": {
-                "linux": "<br><br><h4>1. Habilite \"mod_rewrite\".</h4>Para habilitar <i>mod_rewrite</i>, ejecute estos comandos en una terminal:<br><br><pre>{APACHE1}</pre><hr><h4>2. Si el paso anterior no funcionó, intente habilitar la compatibilidad con .htaccess.</h4> Agregue o edite la configuración del servidor <code>{APACHE2_PATH1}</code> o <code>{APACHE2_PATH2}</code> (o <code>{APACHE2_PATH3}</code>):<br><br><pre>{APACHE2}</pre>\nDespués, ejecute este comando en una terminal:<br><br><pre>{APACHE3}</pre><hr><h4>3. Si el paso anterior no ayudó, intente agregar la ruta RewriteBase.</h4> Abra un archivo <code>{API_PATH}.htaccess</code> y reemplace la siguiente línea:<br><br><pre>{APACHE4}</pre>Para<br><br><pre>{APACHE5}</pre><hr>Para obtener más información, visite la guía <a href=\"{APACHE_LINK}\" target=\"_blank\">Configuración del servidor Apache para EspoCRM</a>.<br><br>",
+                "linux": "<br><br><h4>1. Habilite \"mod_rewrite\".</h4>Para habilitar <i>mod_rewrite</i>, ejecute estos comandos en una terminal:<br><br><pre>{APACHE1}</pre><hr><h4>2. Si el paso anterior no funcionó, intente habilitar la compatibilidad con .htaccess.</h4> Agregue o edite la configuración del servidor <code>{APACHE2_PATH1}</code> o <code>{APACHE2_PATH2}</code> (o <code>{APACHE2_PATH3}</code>):<br><br><pre>{APACHE2}</pre>\nDespués, ejecute este comando en una terminal:<br><br><pre>{APACHE3}</pre><hr><h4>3. Si el paso anterior no ayudó, intente agregar la ruta RewriteBase.</h4> Abra un archivo <code>{API_PATH}.htaccess</code> y reemplace la siguiente línea:<br><br><pre>{APACHE4}</pre>por<br><br><pre>{APACHE5}</pre><hr>Para obtener más información, visite la guía <a href=\"{APACHE_LINK}\" target=\"_blank\">Configuración del servidor Apache para EspoCRM</a>.<br><br>",
                 "windows": "<br><br><h4>1. Busque el archivo httpd.conf.</h4> Normalmente se encuentra en una carpeta llamada \"conf\", \"config\" o similar.<br><br><h4>2. Edite el archivo httpd.conf.</h4> Dentro del archivo httpd.conf, descomente la línea <code>{WINDOWS_APACHE1}</code> (elimine el signo almohadilla '#' de delante de la línea).<br><br><h4>3. Verifique los demás parámetros.</h4> También verifique que la línea <code>ClearModuleList</code> no esté comentada y asegúrese de que la línea <code>AddModule mod_rewrite.c</code> no esté comentada.\n"
             },
             "nginx": {
@@ -144,7 +144,7 @@
     "systemRequirements": {
         "requiredPhpVersion": "Versión de PHP",
         "requiredMysqlVersion": "Versión de MySQL",
-        "requiredMariadbVersion": "Version de MariaDB",
+        "requiredMariadbVersion": "Versión de MariaDB",
         "host": "Nombre de host",
         "dbname": "Nombre de la Base de Datos",
         "user": "Nombre de usuario",
