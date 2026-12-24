@@ -1575,6 +1575,8 @@ class Import
             $output->$attribute = $value;
         }
 
+        unset($output->{Attribute::ID});
+
         return $output;
     }
 

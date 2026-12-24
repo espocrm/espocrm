@@ -39,6 +39,7 @@ use Espo\Entities\Integration as IntegrationEntity;
 use Espo\Entities\User;
 use Espo\ORM\Entity;
 use Espo\ORM\EntityManager;
+use Espo\ORM\Name\Attribute;
 
 use stdClass;
 
@@ -97,6 +98,8 @@ class Integration
         if (!$entity) {
             throw new NotFound();
         }
+
+        unset($data->{Attribute::ID});
 
         $entity->set($data);
 
