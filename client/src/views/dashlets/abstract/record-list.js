@@ -86,6 +86,19 @@ class RecordListDashletView extends BaseDashletView {
         super.init();
     }
 
+    prepareStoredOptions(options) {
+        if (!options.expandedLayout) {
+            return options;
+        }
+
+        // Only what the layout editor can set. Other parameters (view, type, options) are not safe.
+        const rows = (options.expandedLayout.rows || []).map(row => {
+            return row.map(({name, link, soft, small}) => ({name, link, soft, small}));
+        });
+
+        return {...options, expandedLayout: {rows}};
+    }
+
     checkAccess() {
         return this.getAcl().check(this.scope, 'read');
     }

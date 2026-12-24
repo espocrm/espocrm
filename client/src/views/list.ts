@@ -733,8 +733,7 @@ class ListView<S extends ListViewSchema = ListViewSchema> extends MainView<S> {
         if (this._primaryFilter) {
             const label = this.translate(this._primaryFilter, 'presetFilters', this.entityType);
 
-            // noinspection SpellCheckingInspection
-            root.insertAdjacentHTML('beforeend', ' · ' + label);
+            root.append(' · ' + label);
         }
 
         return this.buildHeaderHtml([root]);

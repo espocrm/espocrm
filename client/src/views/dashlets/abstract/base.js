@@ -174,7 +174,7 @@ class BaseDashletView extends View {
             storedOptions = allOptions[this.id] || {};
         }
 
-        this.optionsData = _.extend(options, storedOptions);
+        this.optionsData = _.extend(options, this.prepareStoredOptions(storedOptions));
 
         if (this.optionsData.autorefreshInterval) {
             const interval = this.optionsData.autorefreshInterval * 60000;
@@ -216,6 +216,19 @@ class BaseDashletView extends View {
 
         this.setupActionList();
         this.setupButtonList();
+    }
+
+    /**
+     * Prepare stored options. Called before stored options are merged with defaults.
+     * Stored options should not be trusted.
+     *
+     * @protected
+     * @param {Object.<string, *>} options
+     * @return {Object.<string, *>}
+     * @since 10.1.9
+     */
+    prepareStoredOptions(options) {
+        return options;
     }
 
     /**

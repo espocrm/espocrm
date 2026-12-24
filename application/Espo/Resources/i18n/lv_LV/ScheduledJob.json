@@ -36,6 +36,6 @@
         }
     },
     "tooltips": {
-        "scheduling": "Crontab pieraksts. Nosaka uzdevumu izpildes biežumu.\n\n`*/5 * * * * *` - ik pēc 5 minūtēm\n\n`0 */2 * * * *` - ik pēc 2 stundām\n\n`30 1 * * * *` - reizi dienā pulksten 01:30\n\n`0 0 0 1 * * *` - mēneša pirmajā dienā"
+        "scheduling": "Crontab pieraksts. Nosaka uzdevumu izpildes biežumu.\n\n`*/5 * * * *` - ik pēc 5 minūtēm\n\n`0 */2 * * *` - ik pēc 2 stundām\n\n`30 1 * * *` - reizi dienā pulksten 01:30\n\n`0 0 1 * *` - mēneša pirmajā dienā"
     }
 }

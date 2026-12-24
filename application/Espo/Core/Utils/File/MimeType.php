@@ -77,6 +77,14 @@ class MimeType
     }
 
     /**
+     * @since 10.1.9
+     */
+    public static function isScript(string $mimeType): bool
+    {
+        return preg_match('/javascript|ecmascript|jscript|livescript/i', $mimeType) === 1;
+    }
+
+    /**
      * @return string[]
      */
     private function getImageTypeList(): array

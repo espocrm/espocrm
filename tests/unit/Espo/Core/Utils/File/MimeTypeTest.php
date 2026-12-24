@@ -62,4 +62,15 @@ class MimeTypeTest extends \PHPUnit\Framework\TestCase
         $this->assertTrue(MimeType::matchMimeTypeToAcceptToken('video/mpeg', 'video/*'));
         $this->assertFalse(MimeType::matchMimeTypeToAcceptToken('video/mpeg', 'image/*'));
     }
+
+    public function testIsScript(): void
+    {
+        $this->assertTrue(MimeType::isScript('text/javascript'));
+        $this->assertTrue(MimeType::isScript('Application/X-JavaScript; charset=utf-8'));
+        $this->assertTrue(MimeType::isScript('text/ecmascript'));
+        $this->assertTrue(MimeType::isScript('text/jscript'));
+        $this->assertTrue(MimeType::isScript('text/livescript'));
+        $this->assertFalse(MimeType::isScript('text/plain'));
+        $this->assertFalse(MimeType::isScript('application/json'));
+    }
 }

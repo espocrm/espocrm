@@ -36,6 +36,6 @@
         }
     },
     "tooltips": {
-        "scheduling": "Crontab-Notation. Definiert die Häufigkeit der Jobläufe.\n\n`*/5 * * * *` - alle 5 Minuten\n\n`0 */2 * * *` - alle 2 Stunden\n\n`30 1 * * *` - einmal täglich um 01:30\n\n`0 0 1 1 * *` - am ersten Tag des Monats"
+        "scheduling": "Crontab-Notation. Definiert die Häufigkeit der Jobläufe.\n\n`*/5 * * * *` - alle 5 Minuten\n\n`0 */2 * * *` - alle 2 Stunden\n\n`30 1 * * *` - einmal täglich um 01:30\n\n`0 0 1 * *` - am ersten Tag des Monats"
     }
 }

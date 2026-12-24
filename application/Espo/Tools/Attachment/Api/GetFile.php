@@ -34,6 +34,7 @@ use Espo\Core\Api\Request;
 use Espo\Core\Api\Response;
 use Espo\Core\Api\ResponseComposer;
 use Espo\Core\Exceptions\BadRequest;
+use Espo\Core\Utils\File\MimeType;
 use Espo\Tools\Attachment\Service;
 
 /**
@@ -56,12 +57,19 @@ class GetFile implements ActionAlias
         $fileName = str_replace("\"", "\\\"", $fileData->getName() ?? '');
 
         $response = ResponseComposer::empty()
+            ->setHeader('X-Content-Type-Options', 'nosniff')
             ->setHeader('Content-Disposition', 'attachment; filename="' . $fileName . '"')
             ->setHeader('Content-Length', (string) $fileData->getSize())
             ->setBody($fileData->getStream());
 
-        if ($fileData->getType()) {
-            $response->setHeader('Content-Type', $fileData->getType());
+        $type = $fileData->getType();
+
+        if ($type && MimeType::isScript($type)) {
+            $type = 'application/octet-stream';
+        }
+
+        if ($type) {
+            $response->setHeader('Content-Type', $type);
         }
 
         return $response;

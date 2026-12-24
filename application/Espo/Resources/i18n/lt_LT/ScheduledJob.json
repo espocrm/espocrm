@@ -33,6 +33,6 @@
         }
     },
     "tooltips": {
-        "scheduling": "Crontab užrašas. Apibrėžia užduočių vykdymo dažnumą.\n\n`*/5 * * * *` - kas 5 minutes\n\n`0 */2 * * * *` - kas 2 valandas\n\n`30 1 * * * *` - kartą per dieną 01:30 val.\n\n`0 0 0 1 * * *` - pirmąją mėnesio dieną"
+        "scheduling": "Crontab užrašas. Apibrėžia užduočių vykdymo dažnumą.\n\n`*/5 * * * *` - kas 5 minutes\n\n`0 */2 * * *` - kas 2 valandas\n\n`30 1 * * *` - kartą per dieną 01:30 val.\n\n`0 0 1 * *` - pirmąją mėnesio dieną"
     }
 }
