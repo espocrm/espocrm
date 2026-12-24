@@ -39,6 +39,7 @@ use Espo\Core\Exceptions\Forbidden;
 use Espo\Core\Exceptions\NotFoundSilent;
 use Espo\Core\FileStorage\Manager as FileStorageManager;
 use Espo\Core\ORM\EntityManager;
+use Espo\Core\Utils\File\MimeType;
 use Espo\Core\Utils\Metadata;
 
 class Download implements EntryPoint
@@ -92,6 +93,10 @@ class Download implements EntryPoint
 
         $response->setHeader('Content-Description', 'File Transfer');
 
+        if ($type && MimeType::isScript($type)) {
+            $type = 'application/octet-stream';
+        }
+
         if ($type) {
             $response->setHeader('Content-Type', $type);
         }
@@ -99,6 +104,7 @@ class Download implements EntryPoint
         $size = $stream->getSize() ?? $this->fileStorageManager->getSize($attachment);
 
         $response
+            ->setHeader('X-Content-Type-Options', 'nosniff')
             ->setHeader('Content-Disposition', $disposition . ";filename=\"" . $outputFileName . "\"")
             ->setHeader('Expires', '0')
             ->setHeader('Cache-Control', 'must-revalidate')
