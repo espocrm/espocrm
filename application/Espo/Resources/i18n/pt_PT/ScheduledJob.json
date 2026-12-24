@@ -36,6 +36,6 @@
         }
     },
     "tooltips": {
-        "scheduling": "Notação Crontab. Define a frequência de execuções de trabalho.\n\n*/5 * * * * - todos os 5 minutos\n\n`0 */2 * * * - todas as 2 horas\n\n`30 1 * * * - uma vez por dia às 01:30\n\n0 0 1 * * - no primeiro dia do mês"
+        "scheduling": "Notação Crontab. Define a frequência de execuções de trabalho.\n\n`*/5 * * * *` - todos os 5 minutos\n\n`0 */2 * * *` - todas as 2 horas\n\n`30 1 * * *` - uma vez por dia às 01:30\n\n`0 0 1 * *` - no primeiro dia do mês"
     }
 }
