@@ -49,7 +49,10 @@ class MessageNotificationItemView extends BaseNotificationItemView {
 
         const message = this.getHelper().transformMarkdownText(messageRaw);
 
-        this.messageTemplate = DOMPurify.sanitize(message, {}).toString();
+        // Important. The message is compiled as a template. Prevent Handlebars expressions in it.
+        this.messageTemplate = DOMPurify.sanitize(message, {})
+            .toString()
+            .replace(/\{\{/g, '&#123;&#123;');
 
         this.userId = data.userId;
         this.style = data.style || 'text-muted';
