@@ -52,8 +52,7 @@
             <a role="button" tabindex="0" data-action="plusCell" class="add-cell"><i class="fas fa-plus"></i></a>
         </div>
         <ul class="cells" data-cell-count="{{columnCount}}">
-            <% for (var i = 0; i < {{columnCount}}; i++) { %>
-                <li class="empty cell">
+            <li class="empty cell">
                 <div class="right" style="width: 14px;">
                     <a
                         role="button"
@@ -62,8 +61,7 @@
                         class="remove-field"
                     ><i class="fas fa-minus"></i></a>
                 </div>
-                </li>
-            <% } %>
+            </li>
         </ul>
     </li>
 </div>

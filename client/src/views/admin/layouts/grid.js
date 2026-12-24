@@ -94,10 +94,15 @@ class LayoutGridView extends LayoutBaseView {
         },
         /** @this LayoutGridView */
         'click #layout a[data-action="addRow"]': function (e) {
-            const tpl = this.unescape($("#layout-row-tpl").html());
-            const html = _.template(tpl);
+            const row = this.element.querySelector('#layout-row-tpl > li').cloneNode(true);
+            const cells = row.querySelector('ul.cells');
+            const cell = cells.querySelector('li');
 
-            $(e.target).closest('ul.panels > li').find('ul.rows').append(html);
+            for (let i = 1; i < this.columnCount; i++) {
+                cells.append(cell.cloneNode(true));
+            }
+
+            e.target.closest('ul.panels > li').querySelector('ul.rows').append(row);
 
             this.setIsChanged();
             this.makeDraggable();
