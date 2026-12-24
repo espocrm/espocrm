@@ -28,6 +28,7 @@
 
 import View from 'view';
 import Model from 'model';
+import ModalView from 'views/modal';
 
 class EntityManagerEditView extends View {
 
@@ -747,10 +748,7 @@ class EntityManagerEditView extends View {
                 this.broadcastUpdate();
 
                 if (rebuildRequired) {
-                    this.createView('dialog', 'views/modal', {
-                        templateContent:
-                            "{{complexText viewObject.options.msg}}" +
-                            "{{complexText viewObject.options.msgRebuild}}",
+                    const view = new RebuildRequiredModalView({
                         headerText: this.translate('rebuildRequired', 'strings', 'Admin'),
                         backdrop: 'static',
                         msg: this.translate('rebuildRequired', 'messages', 'Admin'),
@@ -761,8 +759,9 @@ class EntityManagerEditView extends View {
                                 label: this.translate('Close'),
                             },
                         ],
-                    })
-                    .then(view => view.render());
+                    });
+
+                    this.assignView('dialog', view).then(() => view.render());
                 }
 
                 this.enableButtons();
@@ -938,6 +937,15 @@ class EntityManagerEditView extends View {
         this.getHelper().broadcastChannel.postMessage('update:language');
         this.getHelper().broadcastChannel.postMessage('update:config');
     }
+}
+
+class RebuildRequiredModalView extends ModalView {
+
+    // language=Handlebars
+    templateContent = `
+        {{complexText viewObject.options.msg}}
+        {{complexText viewObject.options.msgRebuild}}
+    `
 }
 
 export default EntityManagerEditView;

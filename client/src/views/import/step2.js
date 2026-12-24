@@ -28,6 +28,7 @@
 
 import View from 'view';
 import Select from 'ui/select';
+import ModalView from 'views/modal';
 
 class Step2ImportView extends View {
 
@@ -754,8 +755,7 @@ class Step2ImportView extends View {
                     return;
                 }
 
-                this.createView('dialog', 'views/modal', {
-                    templateContent: "{{complexText viewObject.options.msg}}",
+                const view = new RunCommandModalView({
                     headerText: ' ',
                     backdrop: 'static',
                     msg:
@@ -767,7 +767,9 @@ class Step2ImportView extends View {
                             label: this.translate('Close'),
                         }
                     ],
-                }, view => {
+                });
+
+                this.assignView('dialog', view).then(() => {
                     view.render();
 
                     this.listenToOnce(view, 'close', () => {
@@ -779,6 +781,12 @@ class Step2ImportView extends View {
             })
             .catch(() => this.enableButtons());
     }
+}
+
+class RunCommandModalView extends ModalView {
+
+    // language=Handlebars
+    templateContent = `{{complexText viewObject.options.msg}}`
 }
 
 export default Step2ImportView;

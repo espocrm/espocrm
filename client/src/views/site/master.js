@@ -29,6 +29,7 @@
 /** @module views/site/master */
 
 import View from 'view';
+import ModalView from 'views/modal';
 import $ from 'jquery';
 import CollapsedModalBarView from 'views/collapsed-modal-bar';
 import {inject} from 'di';
@@ -152,8 +153,7 @@ class MasterSiteView extends View {
         const extensions = this.getHelper().getAppParam('extensions') || [];
 
         if (this.getConfig().get('maintenanceMode')) {
-            this.createView('dialog', 'views/modal', {
-                templateContent: '<div class="text-danger">{{complexText viewObject.options.message}}</div>',
+            const view = new MaintenanceModeModalView({
                 headerText: this.translate('maintenanceMode', 'fields', 'Settings'),
                 backdrop: true,
                 message: this.translate('maintenanceMode', 'messages'),
@@ -163,9 +163,9 @@ class MasterSiteView extends View {
                         label: this.translate('Close'),
                     }
                 ],
-            }, view => {
-                view.render();
             });
+
+            this.assignView('dialog', view).then(() => view.render());
         }
         else if (this.getHelper().getAppParam('auth2FARequired')) {
             this.createView('dialog', 'views/modals/auth2fa-required', {}, (view) => {
@@ -267,6 +267,12 @@ class MasterSiteView extends View {
 
         dialog.show();
     }
+}
+
+class MaintenanceModeModalView extends ModalView {
+
+    // language=Handlebars
+    templateContent = `<div class="text-danger">{{complexText viewObject.options.message}}</div>`
 }
 
 export default MasterSiteView;
