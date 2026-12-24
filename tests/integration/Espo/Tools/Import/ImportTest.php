@@ -418,4 +418,57 @@ class ImportTest extends BaseTestCase
             ->where([Field::NAME => $name])
             ->findOne();
     }
+
+    /**
+     * @noinspection PhpUnhandledExceptionInspection
+     */
+    public function testUpdateIgnoresDefaultId(): void
+    {
+        $user = $this->createUser('test', [
+            Role::FIELD_DATA => [
+                'Import' => true,
+                Account::ENTITY_TYPE => [
+                    Table::ACTION_CREATE => Table::LEVEL_YES,
+                    Table::ACTION_READ => Table::LEVEL_ALL,
+                    Table::ACTION_EDIT => Table::LEVEL_OWN,
+                ],
+            ],
+        ]);
+
+        $em = $this->getEntityManager();
+
+        $own = $em->createEntity(Account::ENTITY_TYPE, ['name' => 'Own', 'assignedUserId' => $user->getId()]);
+        $foreign = $em->createEntity(Account::ENTITY_TYPE, ['name' => 'Foreign']);
+
+        $this->authenticate('test');
+
+        $em = $this->getEntityManager();
+
+        $attachment = $em->getRDBRepositoryByClass(Attachment::class)->getNew();
+        $attachment
+            ->setName('test.csv')
+            ->setType('text/csv')
+            ->setRole(Import::FILE_ROLE)
+            ->setContents('Own,Changed');
+        $em->saveEntity($attachment);
+
+        $this->getInjectableFactory()
+            ->create(Import::class)
+            ->setUser($this->getContainer()->getByClass(User::class))
+            ->setEntityType(Account::ENTITY_TYPE)
+            ->setParams(
+                Params::create()
+                    ->withAction(Params::ACTION_UPDATE)
+                    ->withUpdateBy([0])
+                    ->withDefaultValues(['id' => $foreign->getId()])
+            )
+            ->setAttachmentId($attachment->getId())
+            ->setAttributeList(['name', 'description'])
+            ->run();
+
+        $repository = $em->getRDBRepositoryByClass(Account::class);
+
+        $this->assertSame('Changed', $repository->getById($own->getId())?->get('description'));
+        $this->assertNull($repository->getById($foreign->getId())?->get('description'));
+    }
 }
