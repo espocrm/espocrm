@@ -566,6 +566,12 @@
                 return;
             }
 
+            if (/[?#%]/.test(id)) {
+                this._rejectId(id, errorCallback);
+
+                return;
+            }
+
             let dataType, type, path, exportsTo, exportsAs;
 
             let realName = id;
@@ -617,6 +623,15 @@
 
                 if (typeof obj !== 'undefined') {
                     callback(obj);
+
+                    return;
+                }
+
+                if (
+                    !isDefinedLib &&
+                    (!realName.startsWith('client/') || realName.includes('..'))
+                ) {
+                    this._rejectId(id, errorCallback);
 
                     return;
                 }
@@ -786,6 +801,25 @@
                     response.text()
                         .then(text => this._handleResponseText(dto, text));
                 });
+        }
+
+        /**
+         * @private
+         * @param {string} id
+         * @param {function|null} [errorCallback]
+         */
+        _rejectId(id, errorCallback) {
+            const msg = `Not allowed module ID '${id}'.`;
+
+            console.error(msg);
+
+            if (errorCallback) {
+                errorCallback();
+
+                return;
+            }
+
+            throw new Error(msg);
         }
 
         /**
