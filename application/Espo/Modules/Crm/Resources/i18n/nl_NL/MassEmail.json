@@ -3,14 +3,14 @@
         "name": "Naam",
         "status": "Status",
         "storeSentEmails": "Opslaan verzonden E-mails",
-        "startAt": "Start Datum",
+        "startAt": "Startdatum",
         "fromAddress": "Van Adres",
         "fromName": "Van naam",
         "replyToAddress": "Antwoord Aan adres",
         "replyToName": "Antwoord Aan naam",
         "campaign": "Campagne",
-        "emailTemplate": "E-mail Template",
-        "inboundEmail": "E-mail Account",
+        "emailTemplate": "E-mailsjabloon",
+        "inboundEmail": "E-mailaccount",
         "targetLists": "Doellijsten",
         "excludingTargetLists": "Doellijsten uitgesloten",
         "optOutEntirely": "Volledig afgemeld",
@@ -19,40 +19,40 @@
     "links": {
         "targetLists": "Doellijsten",
         "excludingTargetLists": "Doellijsten uitgesloten",
-        "queueItems": "Wachtrij items",
+        "queueItems": "Wachtrijitems",
         "campaign": "Campagne",
-        "emailTemplate": "E-mail Template",
-        "inboundEmail": "E-mail Account"
+        "emailTemplate": "E-mailsjabloon",
+        "inboundEmail": "E-mailaccount"
     },
     "options": {
         "status": {
             "Draft": "Concept",
             "Pending": "In behandeling",
             "In Process": "In behandeling",
-            "Complete": "Voltooi",
+            "Complete": "Voltooid",
             "Canceled": "Geannuleerd",
             "Failed": "Mislukt"
         }
     },
     "labels": {
-        "Create MassEmail": "Creëer verzamel e-mail",
-        "Send Test": "Verzend test e-mail",
-        "System SMTP": "Systeem SMTP",
+        "Create MassEmail": "Creëer verzamel-e-mail",
+        "Send Test": "Verzend test-e-mail",
+        "System SMTP": "Systeem-SMTP",
         "system": "systeem",
         "group": "groep"
     },
     "messages": {
         "selectAtLeastOneTarget": "Kies ten minste één doel.",
-        "testSent": "Test e-mail(s)zouden verzonden moeten worden"
+        "testSent": "Test-e-mail(s) zouden verzonden moeten worden"
     },
     "tooltips": {
-        "optOutEntirely": "E-mailadressen van ontvangers die zich hebben uitgeschreven, zullen worden gemarkeerd als \"afgemeld\" en zij zullen geen verzamel e-mail meer ontvangen.",
+        "optOutEntirely": "E-mailadressen van ontvangers die zich hebben uitgeschreven, zullen worden gemarkeerd als \"afgemeld\" en zij zullen geen verzamel-e-mail meer ontvangen.",
         "targetLists": "Doelen die berichten zouden moeten ontvangen.",
         "excludingTargetLists": "Doelen die geen berichten mogen ontvangen.",
         "storeSentEmails": "E-mails worden opgeslagen in CRM."
     },
     "presetFilters": {
         "actual": "Actief",
-        "complete": "Voltooi"
+        "complete": "Voltooid"
     }
 }

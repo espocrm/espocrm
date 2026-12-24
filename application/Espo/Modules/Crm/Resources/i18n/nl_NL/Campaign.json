@@ -4,8 +4,8 @@
         "description": "Beschrijving",
         "status": "Status",
         "type": "Type",
-        "startDate": "Start datum",
-        "endDate": "Eind datum",
+        "startDate": "Startdatum",
+        "endDate": "Einddatum",
         "targetLists": "Doellijsten",
         "excludingTargetLists": "Doellijsten uitgesloten",
         "sentCount": "Verzonden",
@@ -15,7 +15,7 @@
         "bouncedCount": "Bounced",
         "optedInCount": "Aangemeld",
         "hardBouncedCount": "Harde bounce",
-        "softBouncedCount": "Soft Bounced",
+        "softBouncedCount": "Zachte bounce",
         "leadCreatedCount": "Lead gecreëerd",
         "revenue": "Omzet",
         "revenueConverted": "Omzet (geconverteerd)",
@@ -23,9 +23,9 @@
         "budgetConverted": "Budget (geconverteerd)",
         "budgetCurrency": "Budgetvaluta",
         "contactsTemplate": "Contacten-sjabloon",
-        "leadsTemplate": "Leads sjabloon",
+        "leadsTemplate": "Leads-sjabloon",
         "accountsTemplate": "Relaties-sjabloon",
-        "usersTemplate": "Gebruikers Sjabloon",
+        "usersTemplate": "Gebruikers-sjabloon",
         "mailMergeOnlyWithAddress": "Records overslaan zonder ingevuld adres"
     },
     "links": {
@@ -36,12 +36,12 @@
         "leads": "Leads",
         "opportunities": "Kansen",
         "campaignLogRecords": "Log",
-        "massEmails": "Verzamel e-mails",
+        "massEmails": "Verzamel-e-mails",
         "trackingUrls": "Tracking URLs",
         "contactsTemplate": "Contacten-sjabloon",
-        "leadsTemplate": "Leads sjabloon",
+        "leadsTemplate": "Leads-sjabloon",
         "accountsTemplate": "Relaties-sjabloon",
-        "usersTemplate": "Gebruikers Sjabloon"
+        "usersTemplate": "Gebruikers-sjabloon"
     },
     "options": {
         "type": {
@@ -57,7 +57,7 @@
             "Planning": "Planning",
             "Active": "Actief",
             "Inactive": "Inactief",
-            "Complete": "Voltooi"
+            "Complete": "Voltooid"
         }
     },
     "labels": {
@@ -67,8 +67,8 @@
         "hard": "hard",
         "soft": "soft",
         "Unsubscribe": "Uitschrijven",
-        "Mass Emails": "Verzamel e-mails",
-        "Email Templates": "E-mail sjablonen",
+        "Mass Emails": "Verzamel-e-mails",
+        "Email Templates": "E-mailsjablonen",
         "Unsubscribe again": "Weer uitschrijven",
         "Subscribe again": "Abonneer opnieuw",
         "Create Target List": "Creëer Doellijst",

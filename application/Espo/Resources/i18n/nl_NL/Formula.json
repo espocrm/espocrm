@@ -5,9 +5,9 @@
     },
     "fields": {
         "target": "Doel",
-        "targetType": "Doel type",
+        "targetType": "Doeltype",
         "script": "Script",
-        "output": "Uitgang",
+        "output": "Uitvoer",
         "error": "Fout"
     },
     "messages": {
@@ -18,6 +18,6 @@
         "emptyScript": "Script is leeg."
     },
     "tooltips": {
-        "output": "Druk de waarden af met de functie `output#printLine`."
+        "output": "Druk de waarden af met de functie `output\\printLine`."
     }
 }

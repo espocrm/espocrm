@@ -5,19 +5,19 @@
         "entityType": "Type entiteit",
         "header": "Koptekst",
         "footer": "Voettekst",
-        "leftMargin": "Linker marge",
-        "topMargin": "Boven marge",
-        "rightMargin": "Rechter marge",
-        "bottomMargin": "Onderste marge",
+        "leftMargin": "Linkermarge",
+        "topMargin": "Bovenmarge",
+        "rightMargin": "Rechtermarge",
+        "bottomMargin": "Ondermarge",
         "printFooter": "Print voettekst",
         "printHeader": "Kop afdrukken",
-        "footerPosition": "Voettekst positie",
-        "headerPosition": "Koptekst Positie",
+        "footerPosition": "Voettekstpositie",
+        "headerPosition": "Koptekstpositie",
         "variables": "Beschikbare aanduidingen",
         "pageOrientation": "Paginaoriëntatie",
         "pageFormat": "Papierformaat",
         "pageWidth": "Paginabreedte (mm)",
-        "pageHeight": "Pagina Hoogte (mm)",
+        "pageHeight": "Paginahoogte (mm)",
         "fontFace": "Lettertype",
         "title": "Titel",
         "style": "Stijl",
@@ -33,8 +33,8 @@
             "Inactive": "Inactief"
         },
         "pageOrientation": {
-            "Portrait": "Portret",
-            "Landscape": "Landschap"
+            "Portrait": "Staand",
+            "Landscape": "Liggend"
         },
         "pageFormat": {
             "Custom": "Aangepast"

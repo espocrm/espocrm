@@ -1,13 +1,13 @@
 {
     "labels": {
-        "Create PipelineStage": "Podium aanmaken"
+        "Create PipelineStage": "Fase aanmaken"
     },
     "fields": {
-        "order": "Bestelling",
-        "pipeline": "Pijpleiding",
+        "order": "Volgorde",
+        "pipeline": "Pijplijn",
         "mappedStatus": "Status in kaart gebracht"
     },
     "links": {
-        "pipeline": "Pijpleiding"
+        "pipeline": "Pijplijn"
     }
 }

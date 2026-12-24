@@ -8,16 +8,16 @@
         "action": "Actie",
         "isGlobal": "Is globaal",
         "emailFolder": "Map",
-        "groupEmailFolder": "Groep e-mail map",
+        "groupEmailFolder": "Groeps-e-mailmap",
         "markAsRead": "Markeer als gelezen",
         "skipNotification": "Melding overslaan"
     },
     "links": {
         "emailFolder": "Map",
-        "groupEmailFolder": "Groep e-mail map"
+        "groupEmailFolder": "Groeps-e-mailmap"
     },
     "labels": {
-        "Create EmailFilter": "Creëer E-mail Filter",
+        "Create EmailFilter": "Creëer E-mailfilter",
         "Emails": "E-mails"
     },
     "options": {
@@ -33,8 +33,8 @@
         "subject": "Gebruik een wildcard *: \n\n * `tekst*` - begint met tekst,\n * `*tekst*` - bevat tekst,\n * `*tekst` - eindigt met tekst.",
         "bodyContains": "De inhoud van de e-mail bevat een van de opgegeven woorden of zinnen.",
         "bodyContainsAll": "De inhoud van een e-mail bevat alle opgegeven woorden of zinsdelen.",
-        "from": "E-mails worden van het opgegeven adres gestuurd. Leeg laten indien niet nodig. Je kan een wildcard * gebruiken.",
-        "to": "E-mails worden naar het opgegeven adres gestuurd. Leeg laten indien niet nodig. Je kan een wildcard * gebruiken.",
+        "from": "E-mails verzonden van het opgegeven adres worden gefilterd. Leeg laten indien niet nodig. U kunt een wildcard (`*`) gebruiken.",
+        "to": "E-mails verzonden naar het opgegeven adres worden gefilterd. Leeg laten indien niet nodig. U kunt een wildcard (`*`) gebruiken.",
         "isGlobal": "Past dit filter toe op alle e-mails die binnenkomen op het systeem."
     }
 }

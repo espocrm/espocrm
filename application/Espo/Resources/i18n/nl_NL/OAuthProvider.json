@@ -1,14 +1,14 @@
 {
     "labels": {
-        "Create OAuthProvider": "Create OAuth Provider"
+        "Create OAuthProvider": "Creëer OAuth-provider"
     },
     "fields": {
         "isActive": "Is actief",
-        "clientId": "Klant ID",
+        "clientId": "Client-ID",
         "clientSecret": "Geheime Code",
-        "authorizationEndpoint": "Autorisatie Eindpunt",
-        "tokenEndpoint": "Token Eindpunt",
-        "authorizationRedirectUri": "Autorisatie omleiding URI",
+        "authorizationEndpoint": "Autorisatie-eindpunt",
+        "tokenEndpoint": "Tokeneindpunt",
+        "authorizationRedirectUri": "Omleidings-URI voor autorisatie",
         "scopes": "Scopen",
         "scopeSeparator": "Scope Separator",
         "hasAccessToken": "Heeft toegangstoken",

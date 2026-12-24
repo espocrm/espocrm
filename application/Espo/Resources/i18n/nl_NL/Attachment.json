@@ -5,7 +5,7 @@
         "file": "Bestand",
         "type": "Type",
         "field": "Veld",
-        "sourceId": "Bron ID",
+        "sourceId": "Bron-ID",
         "storage": "Opslagruimte",
         "size": "Grootte (bytes)",
         "isBeingUploaded": "Wordt geüpload"
@@ -15,7 +15,7 @@
             "Attachment": "Bijlage",
             "Inline Attachment": "Inline bijlage",
             "Import File": "Importeer bestand",
-            "Export File": "Export bestand",
+            "Export File": "Exportbestand",
             "Mail Merge": "Mailmerge",
             "Mass Pdf": "Mass Pdf"
         }

@@ -14,8 +14,8 @@
         "account": "Relatie",
         "opportunity": "Kans",
         "contact": "Contact",
-        "meetingsChildren": "Bijeenkomsten voor kinderen",
-        "callsChildren": "Bel kinderen"
+        "meetingsChildren": "Vergaderingen (onderliggend)",
+        "callsChildren": "Gesprekken (onderliggend)"
     },
     "scopeNames": {
         "Account": "Relatie",
@@ -29,17 +29,17 @@
         "Task": "Taak",
         "Case": "Ticket",
         "Document": "Document",
-        "DocumentFolder": "Document map",
+        "DocumentFolder": "Documentmap",
         "Campaign": "Campagne",
-        "TargetList": "Target List",
-        "MassEmail": "Verzamel e-mail",
-        "EmailQueueItem": "E-mail wachtrij item",
+        "TargetList": "Doellijst",
+        "MassEmail": "Verzamel-e-mail",
+        "EmailQueueItem": "E-mailwachtrijitem",
         "CampaignTrackingUrl": "Tracking URL",
         "Activities": "Activiteiten",
-        "KnowledgeBaseArticle": "Kennisbank artikel",
-        "KnowledgeBaseCategory": "Kennisbank categorie",
-        "CampaignLogRecord": "Campagne log record",
-        "TargetListCategory": "Doellijst Categorie"
+        "KnowledgeBaseArticle": "Kennisbankartikel",
+        "KnowledgeBaseCategory": "Kennisbankcategorie",
+        "CampaignLogRecord": "Campagnelogrecord",
+        "TargetListCategory": "Doellijstcategorie"
     },
     "scopeNamesPlural": {
         "Account": "Relaties",
@@ -53,17 +53,17 @@
         "Task": "Taken",
         "Case": "Tickets",
         "Document": "Documenten",
-        "DocumentFolder": "Document mappen",
+        "DocumentFolder": "Documentmappen",
         "Campaign": "Campagnes",
         "TargetList": "Doellijsten",
-        "MassEmail": "Verzamel e-mails",
-        "EmailQueueItem": "E-mail wachtrij items",
+        "MassEmail": "Verzamel-e-mails",
+        "EmailQueueItem": "E-mailwachtrijitems",
         "CampaignTrackingUrl": "Tracking URLs",
         "Activities": "Activiteiten",
         "KnowledgeBaseArticle": "Kennisbank",
-        "KnowledgeBaseCategory": "Kennisbank categorieën",
-        "CampaignLogRecord": "Campagne log record",
-        "TargetListCategory": "Doellijst Categorieën"
+        "KnowledgeBaseCategory": "Kennisbankcategorieën",
+        "CampaignLogRecord": "Campagnelogrecords",
+        "TargetListCategory": "Doellijstcategorieën"
     },
     "dashlets": {
         "Leads": "Mijn Leads",
@@ -74,9 +74,9 @@
         "Calls": "Mijn gesprekken",
         "Meetings": "Mijn vergaderingen",
         "OpportunitiesByStage": "Kansen per fase",
-        "OpportunitiesByLeadSource": "Kansen per lead bron",
+        "OpportunitiesByLeadSource": "Kansen per leadbron",
         "SalesByMonth": "Verkopen per maand",
-        "SalesPipeline": "Verkoop mogelijkheden",
+        "SalesPipeline": "Verkooppijplijn",
         "Activities": "Mijn activiteiten"
     },
     "labels": {
@@ -88,7 +88,7 @@
         "History": "Historie",
         "Attendees": "Genodigden",
         "Schedule Meeting": "Vergadering plannen",
-        "Schedule Call": "Geplande Oproep",
+        "Schedule Call": "Gesprek plannen",
         "Compose Email": "E-mail aanmaken",
         "Log Meeting": "Log vergadering",
         "Log Call": "Gesprek Vastleggen",
@@ -123,7 +123,7 @@
         }
     },
     "notificationMessages": {
-        "eventAttendee": "{user} heeft je toegevoegd aan {entityType} {entity}"
+        "eventAttendee": "{user} heeft u toegevoegd aan {entityType} {entity}"
     },
     "streamMessages": {
         "eventConfirmationAccepted": "{invitee} accepteerde deelname aan {entityType} {entity}",

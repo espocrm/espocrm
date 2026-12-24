@@ -5,14 +5,14 @@
         "createdAt": "Datum",
         "userType": "Type gebruiker",
         "target": "Doel",
-        "targetType": "Doel type",
-        "authToken": "Auth sleutel",
-        "ipAddress": "IP adres",
-        "authLogRecord": "Auth log record"
+        "targetType": "Doeltype",
+        "authToken": "Auth-sleutel",
+        "ipAddress": "IP-adres",
+        "authLogRecord": "Auth-logrecord"
     },
     "links": {
-        "authToken": "Auth sleutel",
-        "authLogRecord": "Auth log record",
+        "authToken": "Auth-sleutel",
+        "authLogRecord": "Auth-logrecord",
         "user": "Gebruiker",
         "target": "Doel"
     },

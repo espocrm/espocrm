@@ -7,13 +7,13 @@
         "parent": "Doel",
         "object": "Object",
         "application": "Applicatie",
-        "queueItem": "Wachtrij item",
+        "queueItem": "Wachtrijitem",
         "stringData": "Stringgegevens",
         "stringAdditionalData": "Extra stringgegevens",
         "isTest": "Is Test"
     },
     "links": {
-        "queueItem": "Wachtrij item",
+        "queueItem": "Wachtrijitem",
         "parent": "Behorende bij",
         "object": "Object",
         "campaign": "Campagne"

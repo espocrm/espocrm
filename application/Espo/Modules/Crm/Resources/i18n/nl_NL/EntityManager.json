@@ -1,7 +1,7 @@
 {
     "fields": {
-        "activityStatusList": "Activiteit statussen",
-        "historyStatusList": "Geschiedenis statussens",
+        "activityStatusList": "Activiteitstatussen",
+        "historyStatusList": "Geschiedenisstatussen",
         "completedStatusList": "Voltooide statussen",
         "canceledStatusList": "Geannuleerde statussen"
     },

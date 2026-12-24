@@ -1,6 +1,6 @@
 {
     "fields": {
-        "exportPermission": "Exporteer rechten",
+        "exportPermission": "Exportrechten",
         "massUpdatePermission": "Rechten voor massale update",
         "data": "Gegevens",
         "fieldData": "Veldgegevens"

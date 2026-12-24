@@ -5,13 +5,13 @@
         "entryCount": "Invoer aantal",
         "optedOutCount": "Afgemeld aantal",
         "campaigns": "Campagnes",
-        "endDate": "Eind datum",
+        "endDate": "Einddatum",
         "targetLists": "Doellijsten",
         "includingActionList": "Inclusief",
         "excludingActionList": "Exclusief",
-        "targetStatus": "Doel status",
+        "targetStatus": "Doelstatus",
         "isOptedOut": "Is afgemeld",
-        "sourceCampaign": "Bron Campagne",
+        "sourceCampaign": "Broncampagne",
         "category": "Categorie"
     },
     "links": {
@@ -19,7 +19,7 @@
         "contacts": "Contacten",
         "leads": "Leads",
         "campaigns": "Campagnes",
-        "massEmails": "Verzamel e-mails",
+        "massEmails": "Verzamel-e-mails",
         "category": "Categorie"
     },
     "options": {

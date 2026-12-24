@@ -3,7 +3,7 @@
         "Create Pipeline": "Pijplijn aanmaken"
     },
     "fields": {
-        "order": "Bestelling",
+        "order": "Volgorde",
         "status": "Status",
         "entityType": "Entiteitstype",
         "field": "Veld",

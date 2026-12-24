@@ -6,7 +6,7 @@
         "symbol": "Symbool",
         "isBase": "Is Base",
         "rate": "Tarief",
-        "rateDate": "Rentevoet Datum"
+        "rateDate": "Koersdatum"
     },
     "links": {
         "rates": "Tarieven"
