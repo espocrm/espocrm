@@ -31,6 +31,7 @@ namespace Espo\Tools\App;
 
 use Espo\Core\Name\Field;
 use Espo\ORM\EntityManager;
+use Espo\ORM\Name\Attribute;
 
 use Espo\Repositories\Preferences as Repository;
 use Espo\Entities\Preferences;
@@ -136,6 +137,8 @@ class PreferencesService
         foreach ($forbiddenAttributeList as $attribute) {
             unset($data->$attribute);
         }
+
+        unset($data->{Attribute::ID});
 
         /** @var ?User $user */
         $user = $this->entityManager->getEntityById(User::ENTITY_TYPE, $userId);
