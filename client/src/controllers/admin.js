@@ -83,7 +83,11 @@ class AdminController extends Controller {
         }
 
         if (defs.view && !defs.recordView) {
-            this.main(defs.view, options);
+            // Important. Do not pass `options` as it is.
+            this.main(defs.view, {
+                page: page,
+                params: options,
+            });
 
             return;
         }
