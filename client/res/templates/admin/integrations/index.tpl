@@ -17,7 +17,7 @@
                 tabindex="0"
                 class="integration-link {{#if active}} disabled text-muted {{/if}}"
                 data-name="{{name}}"
-            >{{{translate name scope='Integration' category='titles'}}}</a></li>
+            >{{translate name scope='Integration' category='titles'}}</a></li>
         {{/each}}
         </ul>
     </div>

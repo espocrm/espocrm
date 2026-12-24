@@ -40,6 +40,12 @@ export default class IntegrationsIndexView extends View {
 
     integration = null
 
+    /**
+     * @private
+     * @type {HTMLElement}
+     */
+    headerElement
+
     data() {
         return {
             integrationDataList: this.getIntegrationDataList(),
@@ -119,11 +125,12 @@ export default class IntegrationsIndexView extends View {
     }
 
     afterRender() {
-        this.$header = $('#integration-header');
+        this.headerElement = this.element.querySelector('#integration-header');
     }
 
     renderDefaultPage() {
-        this.$header.html('').hide();
+        this.headerElement.textContent = '';
+        this.headerElement.style.display = 'none';
 
         let msg;
 
@@ -138,12 +145,13 @@ export default class IntegrationsIndexView extends View {
 
     renderHeader() {
         if (!this.integration) {
-            this.$header.html('');
+            this.headerElement.textContent = '';
 
             return;
         }
 
-        this.$header.show().html(this.translate(this.integration, 'titles', 'Integration'));
+        this.headerElement.style.display = '';
+        this.headerElement.textContent = this.translate(this.integration, 'titles', 'Integration');
     }
 
     updatePageTitle() {
