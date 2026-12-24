@@ -30,7 +30,12 @@ import ModalView from 'views/modal';
 
 export default class extends ModalView {
 
-    template ='admin/upgrade/done'
+    // language=Handlebars
+    templateContent = `
+        <p class="text-success">
+            {{complexText text inline=true}}
+        </p>
+    `
 
     cssName = 'done-modal'
 

@@ -30,7 +30,11 @@ import DynamicLogicConditionsStringItemBaseView from 'views/admin/dynamic-logic/
 
 export default class extends DynamicLogicConditionsStringItemBaseView {
 
-    template = 'admin/dynamic-logic/conditions-string/item-multiple-values-base'
+    // language=Handlebars
+    templateContent = `
+        {{translate field category='fields' scope=scope}} {{{operatorString}}}
+        ({{#each valueViewDataList}}<span data-name="{{key}}">{{{var key ../this}}}</span>{{#unless isEnd}}, {{/unless}}{{/each}})
+    `
 
     data() {
         return {

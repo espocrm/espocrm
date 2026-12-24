@@ -30,8 +30,6 @@ import DynamicLogicConditionsStringItemBaseView from 'views/admin/dynamic-logic/
 
 export default class extends DynamicLogicConditionsStringItemBaseView {
 
-    template = 'admin/dynamic-logic/conditions-string/item-base'
-
     createValueFieldView() {
         const key = this.getValueViewKey();
 

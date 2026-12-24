@@ -30,7 +30,10 @@ import ItemOperatorOnlyBase from 'views/admin/dynamic-logic/conditions-string/it
 
 export default class extends ItemOperatorOnlyBase {
 
-    template = 'admin/dynamic-logic/conditions-string/item-operator-only-date'
+    // language=Handlebars
+    templateContent = `
+        {{translate field category='fields' scope=scope}} {{{operatorString}}} {{translateOption dateValue field='dateSearchRanges'}}
+    `
 
     dateValue
 

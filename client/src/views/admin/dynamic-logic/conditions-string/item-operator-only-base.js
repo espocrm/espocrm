@@ -30,7 +30,10 @@ import DynamicLogicConditionsStringItemBaseView from 'views/admin/dynamic-logic/
 
 export default class extends DynamicLogicConditionsStringItemBaseView {
 
-    template = 'admin/dynamic-logic/conditions-string/item-operator-only-base'
+    // language=Handlebars
+    templateContent = `
+        {{translate field category='fields' scope=scope}} {{{operatorString}}}
+    `
 
     createValueFieldView() {}
 }

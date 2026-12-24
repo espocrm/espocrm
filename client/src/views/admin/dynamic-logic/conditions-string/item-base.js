@@ -30,7 +30,10 @@ import View from 'view';
 
 export default class DynamicLogicConditionsStringItemBaseView extends View {
 
-    template = 'admin/dynamic-logic/conditions-string/item-base'
+    // language=Handlebars
+    templateContent = `
+        {{leftString}} {{{operatorString}}} <span data-name="{{valueViewKey}}">{{{value}}}</span>
+    `
 
     /**
      * @type {number}

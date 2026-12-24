@@ -30,7 +30,14 @@ import ModalView from 'views/modal';
 
 export default class extends ModalView {
 
-    template = 'admin/dynamic-logic/modals/edit'
+    // language=Handlebars
+    templateContent = `
+        <div class="panel panel-default no-side-margin"><div class="panel-body">
+
+        <div class="top-group-container dynamic-logic-expression-container">{{{conditionGroup}}}</div>
+
+        </div></div>
+    `
 
     className = 'dialog dialog-record'
 

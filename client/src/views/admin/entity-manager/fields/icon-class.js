@@ -30,7 +30,23 @@ import BaseFieldView from 'views/fields/base';
 
 export default class extends BaseFieldView {
 
-    editTemplate = 'admin/entity-manager/fields/icon-class/edit'
+    // language=Handlebars
+    editTemplateContent = `
+        <div>
+            <button
+                class="btn btn-default pull-right btn-icon"
+                data-action="selectIcon"
+                title="{{translate 'Select'}}"
+            ><span class="fas fa-angle-up"></span></button>
+            <span style="vertical-align: middle;">
+                {{#if value}}
+                <span class="{{value}}"></span>
+                {{else}}
+                {{translate 'None'}}
+                {{/if}}
+            </span>
+        </div>
+    `
 
     setup() {
         super.setup();
