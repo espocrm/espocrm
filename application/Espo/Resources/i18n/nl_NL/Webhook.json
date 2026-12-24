@@ -6,7 +6,7 @@
         "event": "Actie",
         "url": "URL",
         "isActive": "Is actief",
-        "user": "API gebruiker",
+        "user": "API-gebruiker",
         "entityType": "Type entiteit",
         "field": "Veld",
         "secretKey": "Geheime sleutel",
@@ -14,7 +14,7 @@
     },
     "links": {
         "user": "Gebruiker",
-        "queueItems": "Wachtrij items"
+        "queueItems": "Wachtrijitems"
     },
     "tooltips": {
         "skipOwn": "Niet verzenden als het evenement is geïnitieerd door de gebruiker die eigenaar is van de webhook."

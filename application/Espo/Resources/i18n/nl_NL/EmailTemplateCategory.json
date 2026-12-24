@@ -2,13 +2,13 @@
     "labels": {
         "Create EmailTemplateCategory": "Creëer Categorie",
         "Manage Categories": "Beheer categorieën",
-        "EmailTemplates": "E-mail sjablonen"
+        "EmailTemplates": "E-mailsjablonen"
     },
     "fields": {
         "order": "Sortering",
         "childList": "Sublijst"
     },
     "links": {
-        "emailTemplates": "E-mail sjablonen"
+        "emailTemplates": "E-mailsjablonen"
     }
 }

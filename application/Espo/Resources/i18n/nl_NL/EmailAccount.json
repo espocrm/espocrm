@@ -17,13 +17,13 @@
         "connectedAt": "Verbonden op",
         "useImap": "Ophalen van e-mails",
         "useSmtp": "Gebruik SMTP",
-        "smtpHost": "SMTP host",
-        "smtpPort": "SMTP poort",
+        "smtpHost": "SMTP-host",
+        "smtpPort": "SMTP-poort",
         "smtpAuth": "SMTP Auth",
-        "smtpSecurity": "SMTP beveiliging",
-        "smtpAuthMechanism": "SMTP Auth Mechanisme",
-        "smtpUsername": "SMTP gebruikersnaam",
-        "smtpPassword": "SMTP wachtwoord",
+        "smtpSecurity": "SMTP-beveiliging",
+        "smtpAuthMechanism": "SMTP Auth-mechanisme",
+        "smtpUsername": "SMTP-gebruikersnaam",
+        "smtpPassword": "SMTP-wachtwoord",
         "folderMap": "Maptoewijzing"
     },
     "links": {
@@ -50,11 +50,11 @@
         }
     },
     "labels": {
-        "Create EmailAccount": "Creëer E-mail Account",
+        "Create EmailAccount": "Creëer E-mailaccount",
         "IMAP": "IMAP",
         "Main": "Hoofd",
         "Test Connection": "Test verbinding",
-        "Send Test Email": "Verzend test e-mail",
+        "Send Test Email": "Verzend test-e-mail",
         "SMTP": "SMTP"
     },
     "presetFilters": {
@@ -63,7 +63,7 @@
     "messages": {
         "resetFetchData": "E-mails worden vanaf de opgegeven datum opnieuw opgehaald. Bestaande e-mails worden niet gedupliceerd.",
         "noFolder": "De toegewezen map bestaat niet.",
-        "couldNotConnectToImap": "Kan geen verbinding maken met IMAP server",
+        "couldNotConnectToImap": "Kan geen verbinding maken met IMAP-server",
         "connectionIsOk": "Verbinding is Ok",
         "imapNotConnected": "Kan geen verbinding maken met [IMAP-account](#EmailAccount/view/{id})."
     },
@@ -71,6 +71,6 @@
         "useSmtp": "De mogelijkheid om e-mails te verzenden.",
         "emailAddress": "Het gebruikersrecord (toegewezen gebruiker) moet hetzelfde e-mailadres hebben om dit e-mailaccount te kunnen gebruiken voor verzending.",
         "monitoredFolders": "Selecteer IMAP-mappen om te importeren. U kunt ze optioneel toewijzen aan Espo-mappen.\n\nU kunt de map 'Verzonden' toevoegen om e-mails te synchroniseren die zijn verzonden vanuit een externe e-mailclient.",
-        "storeSentEmails": "Verzonden E-mails worden opgeslagen op de IMAP server. E-mailadres veld moet overeenkomen met het E-mailadres waarvan verzonden wordt."
+        "storeSentEmails": "Verzonden E-mails worden opgeslagen op de IMAP-server. E-mailadresveld moet overeenkomen met het E-mailadres waarvan verzonden wordt."
     }
 }

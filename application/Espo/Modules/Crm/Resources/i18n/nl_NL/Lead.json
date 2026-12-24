@@ -11,13 +11,13 @@
         "title": "Titel",
         "website": "Website",
         "phoneNumber": "Telefoon",
-        "accountName": "Relatie naam",
+        "accountName": "Relatienaam",
         "doNotCall": "Niet Bellen",
         "address": "Adres",
         "status": "Status",
         "source": "Bron",
-        "opportunityAmount": "Kans bedrag",
-        "opportunityAmountConverted": "Kans bedrag (geconverteerd)",
+        "opportunityAmount": "Kansbedrag",
+        "opportunityAmountConverted": "Kansbedrag (geconverteerd)",
         "description": "Beschrijving",
         "createdAccount": "Relatie",
         "createdContact": "Contact",
@@ -28,22 +28,22 @@
         "targetList": "Doellijst",
         "industry": "Industrie",
         "acceptanceStatus": "Acceptatiestatus",
-        "opportunityAmountCurrency": "Kans bedrag valuta",
+        "opportunityAmountCurrency": "Kansbedragvaluta",
         "acceptanceStatusMeetings": "Acceptatiestatus (vergaderingen)",
         "acceptanceStatusCalls": "Acceptatiestatus (oproepen)",
         "originalEmail": "Originele e-mail",
-        "pipeline": "Pijpleiding"
+        "pipeline": "Pijplijn"
     },
     "links": {
         "targetLists": "Doellijsten",
-        "campaignLogRecords": "Campagne log",
+        "campaignLogRecords": "Campagnelog",
         "campaign": "Campagne",
         "createdAccount": "Relatie",
         "createdContact": "Contact",
         "createdOpportunity": "Kans",
         "cases": "Tickets",
         "documents": "Documenten",
-        "pipeline": "Pijpleiding"
+        "pipeline": "Pijplijn"
     },
     "options": {
         "status": {

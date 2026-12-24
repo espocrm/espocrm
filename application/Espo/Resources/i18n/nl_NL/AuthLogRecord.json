@@ -1,21 +1,21 @@
 {
     "fields": {
         "username": "Gebruikersnaam",
-        "ipAddress": "IP adres",
+        "ipAddress": "IP-adres",
         "requestTime": "Verzoektijd",
-        "createdAt": "Gevraagd om",
+        "createdAt": "Aangevraagd op",
         "isDenied": "Is geweigerd",
         "denialReason": "Reden weigering",
         "portal": "Portaal",
         "user": "Gebruiker",
-        "authToken": "Auth sleutel aangemaakt",
-        "requestUrl": "Verzoek om URL",
-        "requestMethod": "Verzoek methode",
-        "authTokenIsActive": "Auth sleutel is actief",
-        "authenticationMethod": "Authenticatie methode"
+        "authToken": "Auth-sleutel aangemaakt",
+        "requestUrl": "Verzoek-URL",
+        "requestMethod": "Verzoekmethode",
+        "authTokenIsActive": "Auth-sleutel is actief",
+        "authenticationMethod": "Authenticatiemethode"
     },
     "links": {
-        "authToken": "Auth sleutel aangemaakt",
+        "authToken": "Auth-sleutel aangemaakt",
         "user": "Gebruiker",
         "portal": "Portaal",
         "actionHistoryRecords": "Actiegeschiedenis"

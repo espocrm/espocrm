@@ -16,7 +16,7 @@
             "inFuture": "Toekomst",
             "isToday": "Is vandaag",
             "isTrue": "Is waar",
-            "isFalse": "Is fout",
+            "isFalse": "Is onwaar",
             "isEmpty": "Is leeg",
             "isNotEmpty": "Is niet leeg",
             "contains": "Bevat",
@@ -30,7 +30,7 @@
     },
     "fields": {
         "localField": "Lokaal veld",
-        "foreignField": "Buitenland",
+        "foreignField": "Extern veld",
         "matchRequired": "Overeenkomst vereist"
     }
 }

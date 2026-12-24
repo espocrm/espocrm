@@ -3,11 +3,11 @@
         "message": "Bericht",
         "code": "Code",
         "level": "Niveau",
-        "exceptionClass": "Uitzonderings klasse",
+        "exceptionClass": "Uitzonderingsklasse",
         "file": "Bestand",
         "line": "Regel",
-        "requestMethod": "Aanvraag Methode",
-        "requestResourcePath": "Bron Pad aanvragen"
+        "requestMethod": "Aanvraagmethode",
+        "requestResourcePath": "Aangevraagd bronpad"
     },
     "presetFilters": {
         "errors": "Fouten"

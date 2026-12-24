@@ -4,7 +4,7 @@
     },
     "fields": {
         "timeZone": "Tijdzone",
-        "timeRanges": "Werkdag schema",
+        "timeRanges": "Werkdagschema",
         "weekday0": "Zon",
         "weekday1": "Ma",
         "weekday2": "Di",

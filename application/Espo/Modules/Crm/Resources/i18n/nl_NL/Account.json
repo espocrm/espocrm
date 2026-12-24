@@ -24,11 +24,11 @@
         "cases": "Tickets",
         "documents": "Documenten",
         "meetingsPrimary": "Vergaderingen (uitgebreid)",
-        "callsPrimary": "Gesprekken (expanded)",
+        "callsPrimary": "Gesprekken (uitgebreid)",
         "tasksPrimary": "Taken (uitgebreid)",
         "emailsPrimary": "E-mails (uitgebreid)",
         "targetLists": "Doellijsten",
-        "campaignLogRecords": "Campagne log",
+        "campaignLogRecords": "Campagnelog",
         "campaign": "Campagne",
         "portalUsers": "Portaalgebruikers",
         "originalLead": "Oorspronkelijke lead"
@@ -65,7 +65,7 @@
             "Finance": "Financiën",
             "Food & Beverage": "Eten & Drinken",
             "Grocery": "Kruidenier",
-            "Hospitality": "Gastvrijheid",
+            "Hospitality": "Horeca",
             "Healthcare": "Gezondheidszorg",
             "Insurance": "Verzekeringen",
             "Legal": "Juridisch",
@@ -96,7 +96,7 @@
     },
     "labels": {
         "Create Account": "Creëer Relatie",
-        "Copy Billing": "Kopie factuur",
+        "Copy Billing": "Factuuradres kopiëren",
         "Set Primary": "Primair instellen"
     },
     "presetFilters": {

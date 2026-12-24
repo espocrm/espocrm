@@ -9,14 +9,14 @@
         "priority": "Prioriteit",
         "type": "Type",
         "description": "Beschrijving",
-        "inboundEmail": "Groep e-mailaccount",
+        "inboundEmail": "Groeps-e-mailaccount",
         "lead": "Lead",
         "attachments": "Bijlagen",
         "originalEmail": "Originele e-mail",
         "isInternal": "Verborgen voor portaal"
     },
     "links": {
-        "inboundEmail": "Groep e-mailaccount",
+        "inboundEmail": "Groeps-e-mailaccount",
         "account": "Relatie",
         "contact": "Contact (Primair)",
         "Contacts": "Contacten",
@@ -24,7 +24,7 @@
         "calls": "Gesprekken",
         "tasks": "Taken",
         "emails": "E-mails",
-        "articles": "Kennisbank artikelen",
+        "articles": "Kennisbankartikelen",
         "lead": "Lead",
         "attachments": "Bijlagen"
     },
@@ -35,7 +35,7 @@
             "Pending": "In behandeling",
             "Closed": "Gesloten",
             "Rejected": "Afgewezen",
-            "Duplicate": "Dupliceer"
+            "Duplicate": "Duplicaat"
         },
         "priority": {
             "Low": "Laag",

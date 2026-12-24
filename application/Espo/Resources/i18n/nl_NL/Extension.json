@@ -7,11 +7,11 @@
         "checkVersionUrl": "Een URL voor het controleren van nieuwe versies"
     },
     "labels": {
-        "Uninstall": "Deinstalleren",
+        "Uninstall": "Deïnstalleren",
         "Install": "Installeren"
     },
     "messages": {
         "uninstalled": "Extensie {name} is gedeïnstalleerd",
-        "fileExceedsMaxUploadSize": "Het bestands overschrijdt de maximale upload {maxSize}. Overweeg om `post_max_size` te verhogen of installeer de via CLI."
+        "fileExceedsMaxUploadSize": "Het bestand overschrijdt de maximale uploadgrootte {maxSize}. Overweeg om `post_max_size` te verhogen of installeer de extensie via CLI."
     }
 }

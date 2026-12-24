@@ -11,7 +11,7 @@
         "insertField": "Positiehouders"
     },
     "labels": {
-        "Create EmailTemplate": "Creëer E-mail Template",
+        "Create EmailTemplate": "Creëer E-mailsjabloon",
         "Info": "Info",
         "Available placeholders": "Beschikbare aanduidingen"
     },
@@ -25,7 +25,7 @@
         "infoText": "Beschikbare plaatshouders:\n\n{optOutUrl} &#8211; URL voor een afmeldlink;\n\n{optOutLink} &#8211; een afmeldlink."
     },
     "tooltips": {
-        "oneOff": "Controleer of u deze sjabloon maar één keer gaat gebruiken. Bijv. voor verzamel e-mail."
+        "oneOff": "Vink aan als u deze sjabloon maar één keer gaat gebruiken. Bijv. voor verzamel-e-mail."
     },
     "presetFilters": {
         "actual": "Actief"

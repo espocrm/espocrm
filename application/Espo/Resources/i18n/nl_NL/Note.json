@@ -27,19 +27,19 @@
             "users": "Gebruikers",
             "teams": "Teams",
             "all": "Alle interne gebruikers",
-            "portals": "Portaal Gebruikers"
+            "portals": "Portaalgebruikers"
         },
         "type": {
             "Post": "Post",
-            "Create": "Creër",
+            "Create": "Creëer",
             "CreateRelated": "Gerelateerde creëren",
             "Update": "Update",
             "Status": "Status",
             "Assign": "Toewijzen",
             "Relate": "Koppel",
             "Unrelate": "Ontkoppel",
-            "EmailReceived": "Email ontvangen",
-            "EmailSent": "Email verstuurd"
+            "EmailReceived": "E-mail ontvangen",
+            "EmailSent": "E-mail verstuurd"
         }
     },
     "labels": {
@@ -52,7 +52,7 @@
         "Quote Reply": "Quote Beantwoorden"
     },
     "messages": {
-        "writeMessage": "Schrijf je bericht hier",
+        "writeMessage": "Schrijf uw bericht hier",
         "pinnedMaxCountExceeded": "Kan geen notities meer vastpinnen. Het maximaal toegestane aantal is {count}."
     },
     "links": {

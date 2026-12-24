@@ -1,9 +1,9 @@
 {
     "fields": {
         "status": "Status",
-        "executeTime": "Uitgevoerd op",
-        "executedAt": "Uitgevoerd bij",
-        "startedAt": "Begonnen bij",
+        "executeTime": "Uitvoeren op",
+        "executedAt": "Uitgevoerd op",
+        "startedAt": "Begonnen op",
         "attempts": "Pogingen over",
         "failedAttempts": "Mislukte pogingen",
         "scheduledJob": "Geplande Opdracht",
@@ -14,9 +14,9 @@
         "number": "Nummer",
         "queue": "Wachtrij",
         "group": "Groep",
-        "className": "Class Naam",
+        "className": "Classnaam",
         "targetGroup": "Doelgroep",
-        "job": "Baan"
+        "job": "Taak"
     },
     "options": {
         "status": {

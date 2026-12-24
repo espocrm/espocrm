@@ -1,4 +1,4 @@
-{{assignerUserName}} heeft {{entityTypeLowerFirst}} toegewezen aan jou.
+{{assignerUserName}} heeft {{entityTypeLowerFirst}} toegewezen aan u.
 <br>
 <br>
 <strong>{{name}}</strong>

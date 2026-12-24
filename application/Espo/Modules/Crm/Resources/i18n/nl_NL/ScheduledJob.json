@@ -1,8 +1,8 @@
 {
     "options": {
         "job": {
-            "ProcessMassEmail": "Verzend verzamel e-mail",
-            "ControlKnowledgeBaseArticleStatus": "Controle kennisbank artikel status"
+            "ProcessMassEmail": "Verzend verzamel-e-mail",
+            "ControlKnowledgeBaseArticleStatus": "Controle status kennisbankartikel"
         }
     }
 }

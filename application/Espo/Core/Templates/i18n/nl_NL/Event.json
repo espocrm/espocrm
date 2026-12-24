@@ -1,8 +1,8 @@
 {
     "fields": {
         "parent": "Behorende bij",
-        "dateStart": "Start datum",
-        "dateEnd": "Eind datum",
+        "dateStart": "Startdatum",
+        "dateEnd": "Einddatum",
         "duration": "Duur",
         "status": "Status",
         "reminders": "Herinneringen",

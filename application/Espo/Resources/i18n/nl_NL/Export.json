@@ -5,7 +5,7 @@
         "format": "Formaat",
         "status": "Status",
         "xlsxLite": "Lite",
-        "xlsxRecordLinks": "Record links",
+        "xlsxRecordLinks": "Recordlinks",
         "xlsxTitle": "Titel"
     },
     "options": {
@@ -25,7 +25,7 @@
         "xlsxTitle": "Print een titel en de huidige datum in de kopregel."
     },
     "messages": {
-        "exportProcessed": "Export is verwerkt. Download het [file]({url}).",
+        "exportProcessed": "Export is verwerkt. Download het [bestand]({url}).",
         "infoText": "De export wordt in idle door cron verwerkt. Het kan enige tijd duren voordat het klaar is. Het sluiten van dit modale dialoogvenster heeft geen invloed op het uitvoeringsproces."
     }
 }

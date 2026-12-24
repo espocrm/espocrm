@@ -1,6 +1,6 @@
 {
     "labels": {
-        "Create AddressCountry": "Creëer land adres",
+        "Create AddressCountry": "Creëer adresland",
         "Populate": "Invullen"
     },
     "fields": {
@@ -8,13 +8,13 @@
         "isPreferred": "Heeft voorkeur"
     },
     "tooltips": {
-        "code": "ISO 3166-1 land code.",
+        "code": "ISO 3166-1 landcode.",
         "isPreferred": "Voorkeurslanden verschijnen als eerste in lijst."
     },
     "messages": {
-        "confirmPopulateDefaults": "Alle bestaande landen worden verwijderd, de standaard land lijst wordt aangemaakt. Het is niet mogelijk om de actie terug te draaien.\n\nWeet je het zeker?"
+        "confirmPopulateDefaults": "Alle bestaande landen worden verwijderd, de standaardlandenlijst wordt aangemaakt. Het is niet mogelijk om de actie terug te draaien.\n\nWeet u het zeker?"
     },
     "strings": {
-        "populateDefaults": "Invullen met standaard landenlijst"
+        "populateDefaults": "Invullen met standaardlandenlijst"
     }
 }

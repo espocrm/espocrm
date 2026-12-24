@@ -1,19 +1,19 @@
 {
     "fields": {
         "name": "Naam",
-        "roles": "Functies",
-        "assignmentPermission": "Toewijzing rechten",
-        "userPermission": "Gebruikers rechten",
+        "roles": "Rollen",
+        "assignmentPermission": "Toewijzingsrechten",
+        "userPermission": "Gebruikersrechten",
         "messagePermission": "Toestemming voor berichten",
-        "portalPermission": "Portaal rechten",
-        "groupEmailAccountPermission": "Groep e-mailaccount rechten",
-        "exportPermission": "Exporteer rechten",
+        "portalPermission": "Portaalrechten",
+        "groupEmailAccountPermission": "Rechten voor groeps-e-mailaccounts",
+        "exportPermission": "Exportrechten",
         "massUpdatePermission": "Rechten voor massale update",
-        "followerManagementPermission": "Volgersbeheer Toestemming",
-        "dataPrivacyPermission": "Data privacy rechten",
-        "auditPermission": "Controle Toestemming",
-        "mentionPermission": "Vermeld toestemming",
-        "userCalendarPermission": "Gebruiker Kalendermachtiging",
+        "followerManagementPermission": "Volgersbeheertoestemming",
+        "dataPrivacyPermission": "Dataprivacyrechten",
+        "auditPermission": "Controletoestemming",
+        "mentionPermission": "Vermeldingstoestemming",
+        "userCalendarPermission": "Gebruikerskalendermachtiging",
         "lockPermission": "Vergrendelingsrechten",
         "data": "Gegevens",
         "fieldData": "Veldgegevens"
@@ -23,9 +23,9 @@
         "teams": "Groepen"
     },
     "tooltips": {
-        "lockPermission": "Hiermee kun je records vergrendelen en ontgrendelen.",
-        "messagePermission": "Berichten naar andere gebruikers sturen.\n\n* all - naar iedereen sturen\n* team - alleen naar teamleden sturen\n* nee - niet sturen",
-        "assignmentPermission": "Records aan andere gebruikers toewijzen.\n\n* alle - geen beperking\n* team - alleen aan teamgenoten toewijzen\n* no - alleen aan zichzelf toewijzen",
+        "lockPermission": "Hiermee kunt u records vergrendelen en ontgrendelen.",
+        "messagePermission": "Berichten naar andere gebruikers sturen.\n\n* alle - naar iedereen sturen\n* groep - alleen naar groepsleden sturen\n* nee - niet sturen",
+        "assignmentPermission": "Records aan andere gebruikers toewijzen.\n\n* alle - geen beperking\n* groep - alleen aan groepsgenoten toewijzen\n* nee - alleen aan zichzelf toewijzen",
         "userPermission": "Bekijken van streams van andere gebruikers. Stelt gebruikers in staat rechten te bekijken van  gebruikers  voor specifieke records.",
         "userCalendarPermission": "Sta toe om agenda's van andere gebruikers te bekijken.",
         "portalPermission": "Toegang tot portaalinformatie, de mogelijkheid om berichten te posten voor portaalgebruikers.",
@@ -33,20 +33,20 @@
         "exportPermission": "Het kunnen exporteren van records.",
         "massUpdatePermission": "Het uitvoeren van massale updates van records.",
         "followerManagementPermission": "Maakt het mogelijk om volgers van specifieke records te beheren.",
-        "dataPrivacyPermission": "Toestaan ​​om persoonlijke gegevens te bekijken en te wissen.",
+        "dataPrivacyPermission": "Toestaan om persoonlijke gegevens te bekijken en te wissen.",
         "auditPermission": "Hiermee kan het auditlogboek worden bekeken.",
-        "mentionPermission": "Hiermee kunnen andere gebruikers in de stream worden genoemd.\n\n* all - kan iedereen vermelden\n* team - kan alleen teamgenoten noemen\n* nee - kan niet vermelden"
+        "mentionPermission": "Hiermee kunnen andere gebruikers in de stream worden genoemd.\n\n* alle - kan iedereen vermelden\n* groep - kan alleen groepsgenoten noemen\n* nee - kan niet vermelden"
     },
     "labels": {
         "Access": "Toegang",
-        "Create Role": "Creëer Functie",
+        "Create Role": "Creëer Rol",
         "Scope Level": "Toepassingsniveau",
         "Field Level": "Veldniveau",
         "Baseline": "Basislijn"
     },
     "options": {
         "accessList": {
-            "not-set": "niet-actief",
+            "not-set": "niet ingesteld",
             "enabled": "ingeschakeld",
             "disabled": "uitgeschakeld"
         },
@@ -58,7 +58,7 @@
             "own": "eigen",
             "no": "nee",
             "yes": "ja",
-            "not-set": "niet-actief"
+            "not-set": "niet ingesteld"
         }
     },
     "actions": {
