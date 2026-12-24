@@ -389,7 +389,7 @@ class App {
     async init(options) {
         this.appParams = new AppParams();
 
-        this.controllers = {};
+        this.controllers = Object.create(null);
 
         /**
          * @type {Espo.loader}
