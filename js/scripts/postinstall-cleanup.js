@@ -53,6 +53,16 @@ function rmFile(path) {
     fs.unlinkSync(path);
 }
 
+function replaceInFile(path, search, replacement) {
+    if (!fs.existsSync(path)) {
+        return;
+    }
+
+    const contents = fs.readFileSync(path, 'utf-8');
+
+    fs.writeFileSync(path, contents.replace(search, replacement));
+}
+
 
 // Can't be ignored by IntelliJ IDE, resort to removing.
 rmDir('./node_modules/vis/examples');
@@ -64,3 +74,6 @@ rmFile('./node_modules/vis/index.js');
 rmFile('./node_modules/vis/index-graph3d.js');
 rmFile('./node_modules/vis/index-network.js');
 rmFile('./node_modules/vis/index-timeline-graph2d.js');
+
+// The global `hbs` namespace prevents IntelliJ IDE from auto-importing `hbs` from `util/template`.
+replaceInFile('./node_modules/handlebars/types/index.d.ts', /\bhbs\b/g, 'HandlebarsTypes');

@@ -27,11 +27,12 @@
  ************************************************************************/
 
 import View from 'view';
+import {hbs} from 'util/template';
 
 class AdminIndexView extends View {
 
     // language=Handlebars
-    templateContent = `
+    template = hbs`
         <div class="page-header"><h3>{{translate 'Administration' scope='Admin'}}</h3></div>
 
         <div class="admin-content">

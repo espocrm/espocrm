@@ -30,11 +30,12 @@ import View from 'view';
 import StreamListView from 'views/stream/record/list';
 import SearchView from 'views/record/search';
 import SearchManager from 'search-manager';
+import {hbs} from 'util/template';
 
 class GlobalStreamView extends View {
 
     // language=Handlebars
-    templateContent = `
+    template = hbs`
         <div class="page-header">
             <div class="row">
                 <div class="col-sm-7 col-xs-5">
