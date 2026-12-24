@@ -586,10 +586,33 @@ export default class Router {
 
     /**
      * @private
+     * @param {{
+     *     action?: string | null,
+     *     controller?: string | null,
+     * }} params
+     * @param {{
+     *     action?: string | null,
+     *     controller?: string | null,
+     * }} options
      */
     _defaultRoute(params, options) {
-        const controller = params.controller || options.controller;
         const action = params.action || options.action;
+
+        if (
+            params.controller &&
+            /[a-z]/.test(params.controller[0]) &&
+            !params.controller.includes('!')
+        ) {
+            this._processDispatch({
+                controllerClassName: params.controller,
+                action: action,
+                options: options,
+            });
+
+            return;
+        }
+
+        const controller = params.controller || options.controller;
 
         this.dispatch(controller, action, options);
     }
@@ -692,27 +715,32 @@ export default class Router {
      * @fires Router#routed
      */
     dispatch(controller, action, options) {
+        this._processDispatch({
+            controller: controller,
+            action: action,
+            options: options,
+        });
+    }
+
+    /**
+     * @private
+     * @param {{
+     *     controller?: string | null,
+     *     controllerClassName?: string,
+     *     action?: string | null,
+     *     options?: Object,
+     * }} data
+     */
+    _processDispatch(data) {
         if (this._isReturn) {
-            options = {...options};
-            options.isReturn = true;
+            data.options = {...data.options, isReturn: true};
 
             this._isReturn = false;
         }
 
-        const o = {
-            controller: controller,
-            action: action,
-            options: options,
-        };
+        this._last = data;
 
-        if (controller && /[a-z]/.test(controller[0])) {
-            o.controllerClassName = controller;
-            delete o.controller;
-        }
-
-        this._last = o;
-
-        this.trigger('routed', o);
+        this.trigger('routed', data);
     }
 
     /**
