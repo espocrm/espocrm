@@ -220,10 +220,6 @@ class LinkManagerIndexView extends View {
         this.scope = this.options.scope || null;
 
         this.setupLinkData();
-
-        this.on('after:render', () => {
-            this.renderHeader();
-        });
     }
 
     afterRender() {
@@ -294,20 +290,6 @@ class LinkManagerIndexView extends View {
                     this.reRender();
                 });
             });
-    }
-
-    renderHeader() {
-        const $header = $('#scope-header');
-
-        if (!this.scope) {
-            $header.html('');
-
-            return;
-        }
-
-        $header
-            .show()
-            .html(this.getLanguage().translate(this.scope, 'scopeNames'));
     }
 
     updatePageTitle() {

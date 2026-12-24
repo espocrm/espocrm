@@ -1,5 +1,5 @@
 <div class="page-header">
-    <h4>{{{title}}}</h4>
+    <h4>{{title}}</h4>
 </div>
 
 <div class="button-container">

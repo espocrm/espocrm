@@ -45,7 +45,11 @@ define('crm:views/dashlets/abstract/chart', ['views/dashlets/abstract/base','lib
         legendColumnNumber: 6,
 
         labelFormatter: function (v) {
-            return '<span style="color:'+this.textColor+'">' + v + '</span>';
+            const span = document.createElement('span');
+            span.style.color = this.textColor;
+            span.textContent = v;
+
+            return span.outerHTML;
         },
 
         init: function () {

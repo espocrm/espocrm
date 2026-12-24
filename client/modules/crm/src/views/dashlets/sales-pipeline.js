@@ -117,8 +117,9 @@ function (Dep) {
                     callbacks: {
                         tooltipHtml: (i) => {
                             let value = this.chartData[i].value;
+                            let stageTranslated = this.getHelper().escapeString(this.chartData[i].stageTranslated);
 
-                            return this.chartData[i].stageTranslated +
+                            return stageTranslated +
                                 '<br>' + this.currencySymbol +
                                 '<span class="numeric-text">' +
                                 this.formatNumber(value, true) +

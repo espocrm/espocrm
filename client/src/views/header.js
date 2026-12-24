@@ -169,26 +169,25 @@ class HeaderView extends View {
 
             $container.addClass('overlapped');
 
-            this.$el.find('.title').each((i, el) => {
-                const $el = $(el);
-                const text = $(el).text();
+            this.element.querySelectorAll('.title').forEach(/** HTMLElement */el => {
+                const text = el.textContent;
 
-                $el.attr('title', text);
+                el.title = text;
 
                 let isInitialized = false;
 
-                $el.on('touchstart', () => {
+                el.addEventListener('touchstart', () => {
                     if (!isInitialized) {
-                        $el.attr('title', '');
+                        el.title = '';
                         isInitialized = true;
 
-                        Espo.Ui.popover($el, {
-                            content: text,
+                        Espo.Ui.popover(el, {
+                            text: text,
                             noToggleInit: true,
                         }, this);
                     }
 
-                    $el.popover('toggle');
+                    $(el).popover('toggle');
                 });
             });
 
