@@ -37,8 +37,6 @@ jobs:
           MESSAGE: |
 
             It's the weekend.
-
-            *This is an automated message.*
         run: |
           day=$(date -d "$CREATED_AT" +%u)
           hour=$(date -d "$CREATED_AT" +%-H)
