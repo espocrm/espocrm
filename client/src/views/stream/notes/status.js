@@ -27,38 +27,14 @@
  ************************************************************************/
 
 import NoteStreamView from 'views/stream/note';
-import {hbs} from 'util/template';
+import statusNoteTemplate from 'templates/stream/notes/status';
 
 /**
  * Legacy as of v9.2.0.
  */
 class StatusNoteStreamView extends NoteStreamView {
 
-    // language=Handlebars
-    template = hbs`
-        {{#unless noEdit}}
-        <div class="pull-right right-container">
-            {{{right}}}
-        </div>
-        {{/unless}}
-
-        <div class="stream-head-container">
-            <div class="avatar-container">
-                {{{avatar}}}
-            </div>
-            <div class="stream-head-text-container">
-                {{#if iconHtml}}{{{iconHtml}}}{{/if}}<span class="message">{{{message}}}</span>
-            </div>
-        </div>
-
-        <div class="stream-post-container">
-            <span class="label label-state label-{{style}}">{{statusText}}</span>
-        </div>
-
-        <div class="stream-date-container">
-            <a class="small" href="#Note/view/{{model.id}}">{{{createdAt}}}</a>
-        </div>
-    `
+    template = statusNoteTemplate
 
     messageName = 'status'
 

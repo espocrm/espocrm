@@ -30,19 +30,11 @@
 
 import View from 'view';
 import HeaderButtonsView from 'views/main/header-buttons';
-import {hbs} from 'util/template';
+import headerTemplate from 'templates/header';
 
 class HeaderView extends View {
 
-    // language=Handlebars
-    template = hbs`
-        <div class="page-header-row">
-            <div class="{{#if noBreakWords}} no-break-words{{/if}} page-header-column-1">
-                <h3 class="header-title">{{{header}}}</h3>
-            </div>
-            <div class="page-header-column-2">{{{buttons}}}</div>
-        </div>
-    `
+    template = headerTemplate
 
     /**
      * @type {string}

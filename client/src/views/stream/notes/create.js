@@ -27,39 +27,13 @@
  ************************************************************************/
 
 import NoteStreamView from 'views/stream/note';
-import {hbs} from 'util/template';
+import createNoteTemplate from 'templates/stream/notes/create';
 
 /** @module views/stream/notes/create */
 
 class CreateNoteStreamView extends NoteStreamView {
 
-    // language=Handlebars
-    template = hbs`
-        {{#unless noEdit}}
-        <div class="pull-right right-container cell-buttons">
-        {{{right}}}
-        </div>
-        {{/unless}}
-
-        <div class="stream-head-container">
-            <div class="avatar-container">
-                {{{avatar}}}
-            </div>
-            <div class="stream-head-text-container">
-                {{#if iconHtml}}{{{iconHtml}}}{{/if}}<span class="message">{{{message}}}</span>
-            </div>
-        </div>
-
-        {{#if statusText}}
-            <div class="stream-post-container">
-                <span class="label label-state label-{{statusStyle}}">{{statusText}}</span>
-            </div>
-        {{/if}}
-
-        <div class="stream-date-container">
-            <a class="small" href="#Note/view/{{model.id}}">{{{createdAt}}}</a>
-        </div>
-    `
+    template = createNoteTemplate
 
     assigned = false
     messageName = 'create'

@@ -36,7 +36,7 @@ import SelectRelatedHelper from 'helpers/record/select-related';
 import {inject} from 'di';
 import WebSocketManager from 'web-socket-manager';
 import Ajax from 'ajax';
-import {hbs} from 'util/template';
+import relationshipPanelTemplate from 'templates/record/panels/relationship';
 
 /**
  * A relationship panel.
@@ -46,8 +46,7 @@ import {hbs} from 'util/template';
 class RelationshipPanelView extends BottomPanelView {
 
     /** @inheritDoc */
-    // language=Handlebars
-    template = hbs`<div class="list-container">{{{list}}}</div>`
+    template = relationshipPanelTemplate
 
     /**
      * A row-actions view.
