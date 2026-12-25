@@ -26,20 +26,19 @@
  * these Appropriate Legal Notices must retain the display of the "EspoCRM" word.
  ************************************************************************/
 
-define('crm:views/opportunity/record/kanban', ['views/record/kanban'], function (Dep) {
+import KanbanRecordView from 'views/record/kanban';
 
-    return Dep.extend({
+export default class OpportunityKanbanRecordView extends KanbanRecordView {
 
-        handleAttributesOnGroupChange: function (model, attributes, group) {
-            if (this.statusField !== 'stage') {
-                return;
-            }
+    handleAttributesOnGroupChange(model, attributes, group) {
+        if (this.statusField !== 'stage') {
+            return;
+        }
 
-            var probability = this.getMetadata()
-                .get(['entityDefs', 'Opportunity', 'fields', 'stage', 'probabilityMap', group]);
+        let probability = this.getMetadata()
+            .get(['entityDefs', 'Opportunity', 'fields', 'stage', 'probabilityMap', group]);
 
-            probability = parseInt(probability);
-            attributes['probability'] = probability;
-        },
-    });
-});
+        probability = parseInt(probability);
+        attributes['probability'] = probability;
+    }
+}

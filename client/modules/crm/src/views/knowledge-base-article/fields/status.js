@@ -26,28 +26,27 @@
  * these Appropriate Legal Notices must retain the display of the "EspoCRM" word.
  ************************************************************************/
 
-define('crm:views/knowledge-base-article/fields/status', ['views/fields/enum'], function (Dep) {
+import EnumFieldView from 'views/fields/enum';
 
-    return Dep.extend({
+export default class KnowledgeBaseArticleStatusFieldView extends EnumFieldView {
 
-        setup: function () {
-            Dep.prototype.setup.call(this);
+    setup() {
+        super.setup();
 
-            var publishDateWasSet = false;
+        let publishDateWasSet = false;
 
-            this.on('change', () => {
-                if (this.model.get('status') === 'Published') {
-                    if (!this.model.get('publishDate')) {
-                        publishDateWasSet = true;
+        this.on('change', () => {
+            if (this.model.get('status') === 'Published') {
+                if (!this.model.get('publishDate')) {
+                    publishDateWasSet = true;
 
-                        this.model.set('publishDate', this.getDateTime().getToday());
-                    }
-                } else {
-                    if (publishDateWasSet) {
-                        this.model.set('publishDate', null);
-                    }
+                    this.model.set('publishDate', this.getDateTime().getToday());
                 }
-            });
-        },
-    });
-});
+            } else {
+                if (publishDateWasSet) {
+                    this.model.set('publishDate', null);
+                }
+            }
+        });
+    }
+}

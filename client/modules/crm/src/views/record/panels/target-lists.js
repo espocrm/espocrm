@@ -26,32 +26,31 @@
  * these Appropriate Legal Notices must retain the display of the "EspoCRM" word.
  ************************************************************************/
 
-define('crm:views/record/panels/target-lists', ['views/record/panels/relationship'], function (Dep) {
+import RelationshipPanelView from 'views/record/panels/relationship';
 
-    return Dep.extend({
+export default class TargetListsPanelView extends RelationshipPanelView {
 
-        actionOptOut: function (data) {
-            this.confirm(this.translate('confirmation', 'messages'), () => {
-                Espo.Ajax
-                    .putRequest(`TargetList/${data.id}/optedOut/${this.model.entityType}/${this.model.id}`)
-                    .then(() => {
-                        this.collection.fetch();
-                        Espo.Ui.success(this.translate('Done'));
-                        this.model.trigger('opt-out');
-                    });
-            });
-        },
+    actionOptOut(data) {
+        this.confirm(this.translate('confirmation', 'messages'), () => {
+            Espo.Ajax
+                .putRequest(`TargetList/${data.id}/optedOut/${this.model.entityType}/${this.model.id}`)
+                .then(() => {
+                    this.collection.fetch();
+                    Espo.Ui.success(this.translate('Done'));
+                    this.model.trigger('opt-out');
+                });
+        });
+    }
 
-        actionCancelOptOut: function (data) {
-            this.confirm(this.translate('confirmation', 'messages'), () => {
-                Espo.Ajax
-                    .deleteRequest(`TargetList/${data.id}/optedOut/${this.model.entityType}/${this.model.id}`)
-                    .then(() => {
-                        this.collection.fetch();
-                        Espo.Ui.success(this.translate('Done'));
-                        this.model.trigger('cancel-opt-out');
-                    });
-            });
-        },
-    });
-});
+    actionCancelOptOut(data) {
+        this.confirm(this.translate('confirmation', 'messages'), () => {
+            Espo.Ajax
+                .deleteRequest(`TargetList/${data.id}/optedOut/${this.model.entityType}/${this.model.id}`)
+                .then(() => {
+                    this.collection.fetch();
+                    Espo.Ui.success(this.translate('Done'));
+                    this.model.trigger('cancel-opt-out');
+                });
+        });
+    }
+}

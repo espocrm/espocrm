@@ -26,26 +26,25 @@
  * these Appropriate Legal Notices must retain the display of the "EspoCRM" word.
  ************************************************************************/
 
-define('crm:views/contact/fields/account', ['views/fields/link'], function (Dep) {
+import LinkFieldView from 'views/fields/link';
 
-    return Dep.extend({
+export default class ContactAccountFieldView extends LinkFieldView {
 
-        getAttributeList: function () {
-            var list = Dep.prototype.getAttributeList.call(this);
+    getAttributeList() {
+        const list = super.getAttributeList();
 
-            list.push('accountIsInactive');
+        list.push('accountIsInactive');
 
-            return list;
-        },
+        return list;
+    }
 
-        afterRender: function () {
-            Dep.prototype.afterRender.call(this);
+    afterRender() {
+        super.afterRender();
 
-            if (this.mode === 'list' || this.mode === 'detail') {
-                if (this.model.get('accountIsInactive')) {
-                    this.$el.find('a').css('textDecoration', 'line-through');
-                }
+        if (this.mode === 'list' || this.mode === 'detail') {
+            if (this.model.get('accountIsInactive')) {
+                this.$el.find('a').css('textDecoration', 'line-through');
             }
-        },
-    });
-});
+        }
+    }
+}

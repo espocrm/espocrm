@@ -26,31 +26,30 @@
  * these Appropriate Legal Notices must retain the display of the "EspoCRM" word.
  ************************************************************************/
 
-define('crm:views/dashlets/options/activities', ['views/dashlets/options/base'], function (Dep) {
+import BaseDashletOptionsModalView from 'views/dashlets/options/base';
 
-    return Dep.extend({
+export default class ActivitiesDashletOptionsModalView extends BaseDashletOptionsModalView {
 
-        init: function () {
-            Dep.prototype.init.call(this);
+    init() {
+        super.init();
 
-            var entityTypeList = [];
-            var activitiesEntityList = Espo.Utils.clone(this.getConfig().get('activitiesEntityList') || []);
+        const entityTypeList = [];
+        const activitiesEntityList = Espo.Utils.clone(this.getConfig().get('activitiesEntityList') || []);
 
-            activitiesEntityList.push('Task');
+        activitiesEntityList.push('Task');
 
-            activitiesEntityList.forEach(item => {
-                if (this.getMetadata().get(['scopes', item, 'disabled'])) {
-                    return;
-                }
+        activitiesEntityList.forEach(item => {
+            if (this.getMetadata().get(['scopes', item, 'disabled'])) {
+                return;
+            }
 
-                if (!this.getAcl().checkScope(item)) {
-                    return;
-                }
+            if (!this.getAcl().checkScope(item)) {
+                return;
+            }
 
-                entityTypeList.push(item);
-            });
+            entityTypeList.push(item);
+        });
 
-            this.fields.enabledScopeList.options = entityTypeList;
-        },
-    });
-});
+        this.fields.enabledScopeList.options = entityTypeList;
+    }
+}

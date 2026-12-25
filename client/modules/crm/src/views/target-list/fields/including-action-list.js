@@ -26,17 +26,16 @@
  * these Appropriate Legal Notices must retain the display of the "EspoCRM" word.
  ************************************************************************/
 
-define('crm:views/target-list/fields/including-action-list', ['views/fields/multi-enum'], function (Dep) {
+import MultiEnumFieldView from 'views/fields/multi-enum';
 
-    return Dep.extend({
+export default class TargetListIncludingActionListFieldView extends MultiEnumFieldView {
 
-        setupOptions: function () {
-            this.params.options = this.getMetadata().get('entityDefs.CampaignLogRecord.fields.action.options') || [];
-            this.translatedOptions = {};
+    setupOptions() {
+        this.params.options = this.getMetadata().get('entityDefs.CampaignLogRecord.fields.action.options') || [];
+        this.translatedOptions = {};
 
-            this.params.options.forEach(item => {
-                this.translatedOptions[item] = this.getLanguage().translateOption(item, 'action', 'CampaignLogRecord');
-            });
-        },
-    });
-});
+        this.params.options.forEach(item => {
+            this.translatedOptions[item] = this.getLanguage().translateOption(item, 'action', 'CampaignLogRecord');
+        });
+    }
+}

@@ -26,121 +26,120 @@
  * these Appropriate Legal Notices must retain the display of the "EspoCRM" word.
  ************************************************************************/
 
-define('crm:views/target-list/record/panels/opted-out',  ['views/record/panels/relationship', 'multi-collection'],
-function (Dep, MultiCollection) {
+import RelationshipPanelView from 'views/record/panels/relationship';
+import MultiCollection from 'multi-collection';
 
-    return Dep.extend({
+export default class TargetListOptedOutPanelView extends RelationshipPanelView {
 
-        name: 'optedOut',
+    name = 'optedOut'
 
-        template: 'crm:target-list/record/panels/opted-out',
+    template = 'crm:target-list/record/panels/opted-out'
 
-        scopeList: ['Contact', 'Lead', 'User', 'Account'],
+    scopeList = ['Contact', 'Lead', 'User', 'Account']
 
-        data: function () {
-            return {
-                currentTab: this.currentTab,
-                scopeList: this.scopeList,
+    data() {
+        return {
+            currentTab: this.currentTab,
+            scopeList: this.scopeList,
+        };
+    }
+
+    getStorageKey() {
+        return 'target-list-opted-out-' + this.model.entityType + '-' + this.name;
+    }
+
+    setup() {
+        this.seeds = {};
+
+        let linkList = this.getMetadata().get(['scopes', 'TargetList', 'targetLinkList']) || [];
+
+        this.scopeList = [];
+
+        linkList.forEach(link => {
+            let entityType = this.getMetadata().get(['entityDefs', 'TargetList', 'links', link, 'entity']);
+
+            if (entityType) {
+                this.scopeList.push(entityType);
+            }
+        });
+
+        this.listLayout = {};
+
+        this.scopeList.forEach(scope => {
+            this.listLayout[scope] = {
+                rows: [
+                    [
+                        {
+                            name: 'name',
+                            link: true,
+                        }
+                    ]
+                ]
             };
-        },
+        });
 
-        getStorageKey: function () {
-            return 'target-list-opted-out-' + this.model.entityType + '-' + this.name;
-        },
+        if (this.scopeList.length) {
+            this.wait(true);
 
-        setup: function () {
-            this.seeds = {};
-
-            let linkList = this.getMetadata().get(['scopes', 'TargetList', 'targetLinkList']) || [];
-
-            this.scopeList = [];
-
-            linkList.forEach(link => {
-                let entityType = this.getMetadata().get(['entityDefs', 'TargetList', 'links', link, 'entity']);
-
-                if (entityType) {
-                    this.scopeList.push(entityType);
-                }
-            });
-
-            this.listLayout = {};
+            let i = 0;
 
             this.scopeList.forEach(scope => {
-                this.listLayout[scope] = {
-                    rows: [
-                        [
-                            {
-                                name: 'name',
-                                link: true,
-                            }
-                        ]
-                    ]
-                };
-            });
+                this.getModelFactory().create(scope, seed => {
+                    this.seeds[scope] = seed;
 
-            if (this.scopeList.length) {
-                this.wait(true);
+                    i++;
 
-                var i = 0;
-
-                this.scopeList.forEach(scope => {
-                    this.getModelFactory().create(scope, seed => {
-                        this.seeds[scope] = seed;
-
-                        i++;
-
-                        if (i === this.scopeList.length) {
-                            this.wait(false);
-                        }
-                    });
-                });
-            }
-
-            this.listenTo(this.model, 'opt-out', () => {
-                this.actionRefresh();
-            });
-
-            this.listenTo(this.model, 'cancel-opt-out', () => {
-                this.actionRefresh();
-            });
-        },
-
-        afterRender: function () {
-            var url = 'TargetList/' + this.model.id + '/' + this.name;
-
-            this.collection = new MultiCollection();
-            this.collection.seeds = this.seeds;
-            this.collection.url = url;
-
-            this.collection.maxSize = this.getConfig().get('recordsPerPageSmall') || 5;
-
-            this.listenToOnce(this.collection, 'sync', () => {
-                this.createView('list', 'views/record/list-expanded', {
-                    selector: '> .list-container',
-                    pagination: false,
-                    type: 'listRelationship',
-                    rowActionsView: 'crm:views/target-list/record/row-actions/opted-out',
-                    checkboxes: false,
-                    collection: this.collection,
-                    multiListLayout: this.listLayout,
-                }, view => {
-                    view.render();
+                    if (i === this.scopeList.length) {
+                        this.wait(false);
+                    }
                 });
             });
+        }
 
-            this.collection.fetch();
-        },
+        this.listenTo(this.model, 'opt-out', () => {
+            this.actionRefresh();
+        });
 
-        actionRefresh: function () {
-            this.collection.fetch();
-        },
+        this.listenTo(this.model, 'cancel-opt-out', () => {
+            this.actionRefresh();
+        });
+    }
 
-        actionCancelOptOut: function (data) {
-            this.confirm(this.translate('confirmation', 'messages'), () => {
-                Espo.Ajax.deleteRequest(`TargetList/${this.model.id}/optedOut/${data.type}/${data.id}`).then(() => {
-                    this.collection.fetch();
-                });
+    afterRender() {
+        const url = 'TargetList/' + this.model.id + '/' + this.name;
+
+        this.collection = new MultiCollection();
+        this.collection.seeds = this.seeds;
+        this.collection.url = url;
+
+        this.collection.maxSize = this.getConfig().get('recordsPerPageSmall') || 5;
+
+        this.listenToOnce(this.collection, 'sync', () => {
+            this.createView('list', 'views/record/list-expanded', {
+                selector: '> .list-container',
+                pagination: false,
+                type: 'listRelationship',
+                rowActionsView: 'crm:views/target-list/record/row-actions/opted-out',
+                checkboxes: false,
+                collection: this.collection,
+                multiListLayout: this.listLayout,
+            }, view => {
+                view.render();
             });
-        },
-    });
-});
+        });
+
+        this.collection.fetch();
+    }
+
+    actionRefresh() {
+        this.collection.fetch();
+    }
+
+    actionCancelOptOut(data) {
+        this.confirm(this.translate('confirmation', 'messages'), () => {
+            Espo.Ajax.deleteRequest(`TargetList/${this.model.id}/optedOut/${data.type}/${data.id}`).then(() => {
+                this.collection.fetch();
+            });
+        });
+    }
+}

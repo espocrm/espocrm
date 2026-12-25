@@ -26,40 +26,39 @@
  * these Appropriate Legal Notices must retain the display of the "EspoCRM" word.
  ************************************************************************/
 
-define('crm:views/target-list/record/row-actions/default', ['views/record/row-actions/relationship'], function (Dep) {
+import RelationshipRowActionsView from 'views/record/row-actions/relationship';
 
-    return Dep.extend({
+export default class TargetListDefaultRowActionsView extends RelationshipRowActionsView {
 
-        getActionList: function () {
-            const list = Dep.prototype.getActionList.call(this);
+    getActionList() {
+        const list = super.getActionList();
 
-            if (
-                this.model.collection &&
-                this.model.collection.parentModel &&
-                this.getAcl().checkModel(this.model.collection.parentModel, 'edit')
-            ) {
-                if (this.model.get('targetListIsOptedOut')) {
-                    list.push({
-                        action: 'cancelOptOut',
-                        text: this.translate('Cancel Opt-Out', 'labels', 'TargetList'),
-                        data: {
-                            id: this.model.id,
-                            type: this.model.entityType,
-                        },
-                    });
-                } else {
-                    list.push({
-                        action: 'optOut',
-                        text: this.translate('Opt-Out', 'labels', 'TargetList'),
-                        data: {
-                            id: this.model.id,
-                            type: this.model.entityType,
-                        },
-                    });
-                }
+        if (
+            this.model.collection &&
+            this.model.collection.parentModel &&
+            this.getAcl().checkModel(this.model.collection.parentModel, 'edit')
+        ) {
+            if (this.model.get('targetListIsOptedOut')) {
+                list.push({
+                    action: 'cancelOptOut',
+                    text: this.translate('Cancel Opt-Out', 'labels', 'TargetList'),
+                    data: {
+                        id: this.model.id,
+                        type: this.model.entityType,
+                    },
+                });
+            } else {
+                list.push({
+                    action: 'optOut',
+                    text: this.translate('Opt-Out', 'labels', 'TargetList'),
+                    data: {
+                        id: this.model.id,
+                        type: this.model.entityType,
+                    },
+                });
             }
+        }
 
-            return list;
-        },
-    });
-});
+        return list;
+    }
+}

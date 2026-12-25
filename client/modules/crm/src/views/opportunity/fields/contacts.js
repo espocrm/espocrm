@@ -26,9 +26,7 @@
  * these Appropriate Legal Notices must retain the display of the "EspoCRM" word.
  ************************************************************************/
 
-define('crm:views/opportunity/fields/contacts',
-['views/fields/link-multiple-with-columns-with-primary'], function (Dep) {
+import LinkMultipleWithColumnsWithPrimaryFieldView from 'views/fields/link-multiple-with-columns-with-primary';
 
-    /** Left for bc. */
-    return Dep.extend({});
-});
+/** Left for bc. */
+export default class OpportunityContactsFieldView extends LinkMultipleWithColumnsWithPrimaryFieldView {}

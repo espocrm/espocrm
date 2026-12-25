@@ -26,9 +26,6 @@
  * these Appropriate Legal Notices must retain the display of the "EspoCRM" word.
  ************************************************************************/
 
-define('crm:views/campaign-tracking-url/record/edit-small', ['views/record/edit-small'], function (Dep) {
+import EditSmallRecordView from 'views/record/edit-small';
 
-    return Dep.extend({
-    });
-});
-
+export default class CampaignTrackingUrlEditSmallRecordView extends EditSmallRecordView {}

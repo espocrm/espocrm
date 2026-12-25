@@ -26,17 +26,16 @@
  * these Appropriate Legal Notices must retain the display of the "EspoCRM" word.
  ************************************************************************/
 
-define('crm:views/lead/fields/acceptance-status', ['views/fields/enum-column'], function (Dep) {
+import EnumColumnFieldView from 'views/fields/enum-column';
 
-    return Dep.extend({
+export default class LeadAcceptanceStatusFieldView extends EnumColumnFieldView {
 
-        searchTypeList: ['anyOf', 'noneOf'],
+    searchTypeList = ['anyOf', 'noneOf']
 
-        setup: function () {
-            this.params.options = this.getMetadata().get('entityDefs.Meeting.fields.acceptanceStatus.options');
-            this.params.translation = 'Meeting.options.acceptanceStatus';
+    setup() {
+        this.params.options = this.getMetadata().get('entityDefs.Meeting.fields.acceptanceStatus.options');
+        this.params.translation = 'Meeting.options.acceptanceStatus';
 
-            Dep.prototype.setup.call(this);
-        },
-    });
-});
+        super.setup();
+    }
+}

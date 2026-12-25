@@ -26,22 +26,21 @@
  * these Appropriate Legal Notices must retain the display of the "EspoCRM" word.
  ************************************************************************/
 
-define('crm:views/record/list-activities-dashlet',
-['views/record/list-expanded', 'crm:views/meeting/record/list', 'crm:views/task/record/list'],
-function (Dep, MeetingList, TaskList) {
+import ListExpandedRecordView from 'views/record/list-expanded';
+import MeetingListRecordView from 'crm:views/meeting/record/list';
+import TaskListRecordView from 'crm:views/task/record/list';
 
-    return Dep.extend({
+export default class ActivitiesDashletListRecordView extends ListExpandedRecordView {
 
-        actionSetHeld: function (data) {
-            MeetingList.prototype.actionSetHeld.call(this, data);
-        },
+    actionSetHeld(data) {
+        MeetingListRecordView.prototype.actionSetHeld.call(this, data);
+    }
 
-        actionSetNotHeld: function (data) {
-            MeetingList.prototype.actionSetNotHeld.call(this, data);
-        },
+    actionSetNotHeld(data) {
+        MeetingListRecordView.prototype.actionSetNotHeld.call(this, data);
+    }
 
-        actionSetCompleted: function (data) {
-            TaskList.prototype.actionSetCompleted.call(this, data);
-        },
-    });
-});
+    actionSetCompleted(data) {
+        TaskListRecordView.prototype.actionSetCompleted.call(this, data);
+    }
+}

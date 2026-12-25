@@ -26,22 +26,21 @@
  * these Appropriate Legal Notices must retain the display of the "EspoCRM" word.
  ************************************************************************/
 
-define('crm:views/meeting/record/panels/attendees', ['views/record/panels/side'], function (Dep) {
+import SidePanelView from 'views/record/panels/side';
 
-    return Dep.extend({
+export default class MeetingAttendeesPanelView extends SidePanelView {
 
-        setupFields: function () {
-            this.fieldList = [];
+    setupFields() {
+        this.fieldList = [];
 
-            this.fieldList.push('users');
+        this.fieldList.push('users');
 
-            if (this.getAcl().check('Contact') && !this.getMetadata().get('scopes.Contact.disabled')) {
-                this.fieldList.push('contacts');
-            }
+        if (this.getAcl().check('Contact') && !this.getMetadata().get('scopes.Contact.disabled')) {
+            this.fieldList.push('contacts');
+        }
 
-            if (this.getAcl().check('Lead') && !this.getMetadata().get('scopes.Lead.disabled')) {
-                this.fieldList.push('leads');
-            }
-        },
-    });
-});
+        if (this.getAcl().check('Lead') && !this.getMetadata().get('scopes.Lead.disabled')) {
+            this.fieldList.push('leads');
+        }
+    }
+}

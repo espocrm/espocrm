@@ -26,16 +26,15 @@
  * these Appropriate Legal Notices must retain the display of the "EspoCRM" word.
  ************************************************************************/
 
-define('crm:views/dashlets/options/sales-pipeline', ['crm:views/dashlets/options/chart'], function (Dep) {
+import ChartDashletOptionsModalView from 'crm:views/dashlets/options/chart';
 
-    return Dep.extend({
+export default class SalesPipelineDashletOptionsModalView extends ChartDashletOptionsModalView {
 
-        setup: function () {
-            Dep.prototype.setup.call(this);
+    setup() {
+        super.setup();
 
-            if (this.getAcl().getLevel('Opportunity', 'read') === 'own') {
-                this.hideField('team');
-            }
-        },
-    });
-});
+        if (this.getAcl().getLevel('Opportunity', 'read') === 'own') {
+            this.hideField('team');
+        }
+    }
+}

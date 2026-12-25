@@ -26,38 +26,37 @@
  * these Appropriate Legal Notices must retain the display of the "EspoCRM" word.
  ************************************************************************/
 
-define('crm:views/contact/fields/account-role', ['views/fields/varchar'], function (Dep) {
+import VarcharFieldView from 'views/fields/varchar';
 
-    return Dep.extend({
+export default class ContactAccountRoleFieldView extends VarcharFieldView {
 
-        detailTemplate: 'crm:contact/fields/account-role/detail',
-        listTemplate: 'crm:contact/fields/account-role/detail',
+    detailTemplate = 'crm:contact/fields/account-role/detail'
+    listTemplate = 'crm:contact/fields/account-role/detail'
 
-        setup: function () {
-            Dep.prototype.setup.call(this);
+    setup() {
+        super.setup();
 
-            this.listenTo(this.model, 'change:title', () => {
-                this.model.set('accountRole', this.model.get('title'));
-            });
-        },
+        this.listenTo(this.model, 'change:title', () => {
+            this.model.set('accountRole', this.model.get('title'));
+        });
+    }
 
-        getAttributeList: function () {
-            var list = Dep.prototype.getAttributeList.call(this);
+    getAttributeList() {
+        const list = super.getAttributeList();
 
-            list.push('title');
-            list.push('accountIsInactive');
+        list.push('title');
+        list.push('accountIsInactive');
 
-            return list;
-        },
+        return list;
+    }
 
-        data: function () {
-            var data = Dep.prototype.data.call(this);
+    data() {
+        const data = super.data();
 
-            if (this.model.has('accountIsInactive')) {
-                data.accountIsInactive = this.model.get('accountIsInactive');
-            }
-
-            return data;
+        if (this.model.has('accountIsInactive')) {
+            data.accountIsInactive = this.model.get('accountIsInactive');
         }
-    });
-});
+
+        return data;
+    }
+}

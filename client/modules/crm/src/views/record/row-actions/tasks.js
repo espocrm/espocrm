@@ -26,61 +26,60 @@
  * these Appropriate Legal Notices must retain the display of the "EspoCRM" word.
  ************************************************************************/
 
-define('crm:views/record/row-actions/tasks', ['views/record/row-actions/relationship-no-unlink'], function (Dep) {
+import RelationshipNoUnlinkActionsView from 'views/record/row-actions/relationship-no-unlink';
 
-    return Dep.extend({
+export default class TasksRowActionsView extends RelationshipNoUnlinkActionsView {
 
-        getActionList: function () {
-            var list = [{
-                action: 'quickView',
-                label: 'View',
+    getActionList() {
+        const list = [{
+            action: 'quickView',
+            label: 'View',
+            data: {
+                id: this.model.id
+            },
+            link: '#' + this.model.entityType + '/view/' + this.model.id,
+            groupIndex: 0,
+            iconClass: RelationshipNoUnlinkActionsView.ICON_CLASS_VIEW,
+        }];
+
+        if (this.options.acl.edit) {
+            list.push({
+                action: 'quickEdit',
+                label: 'Edit',
                 data: {
                     id: this.model.id
                 },
-                link: '#' + this.model.entityType + '/view/' + this.model.id,
+                link: '#' + this.model.entityType + '/edit/' + this.model.id,
                 groupIndex: 0,
-                iconClass: Dep.ICON_CLASS_VIEW,
-            }];
+                iconClass: RelationshipNoUnlinkActionsView.ICON_CLASS_EDIT,
+            });
 
-            if (this.options.acl.edit) {
+            // @todo Refactor.
+            if (!['Completed', 'Canceled'].includes(this.model.get('status'))) {
                 list.push({
-                    action: 'quickEdit',
-                    label: 'Edit',
+                    action: 'Complete',
+                    text: this.translate('Complete', 'labels', 'Task'),
                     data: {
                         id: this.model.id
                     },
-                    link: '#' + this.model.entityType + '/edit/' + this.model.id,
-                    groupIndex: 0,
-                    iconClass: Dep.ICON_CLASS_EDIT,
-                });
-
-                // @todo Refactor.
-                if (!['Completed', 'Canceled'].includes(this.model.get('status'))) {
-                    list.push({
-                        action: 'Complete',
-                        text: this.translate('Complete', 'labels', 'Task'),
-                        data: {
-                            id: this.model.id
-                        },
-                        groupIndex: 1,
-                        iconClass: 'fas fa-check',
-                    });
-                }
-            }
-
-            if (this.options.acl.delete) {
-                list.push({
-                    action: 'removeRelated',
-                    label: 'Remove',
-                    data: {
-                        id: this.model.id
-                    },
-                    groupIndex: 0,
-                    iconClass: Dep.ICON_CLASS_REMOVE,
+                    groupIndex: 1,
+                    iconClass: 'fas fa-check',
                 });
             }
+        }
 
-            return list;
-        },
-    });
-});
+        if (this.options.acl.delete) {
+            list.push({
+                action: 'removeRelated',
+                label: 'Remove',
+                data: {
+                    id: this.model.id
+                },
+                groupIndex: 0,
+                iconClass: RelationshipNoUnlinkActionsView.ICON_CLASS_REMOVE,
+            });
+        }
+
+        return list;
+    }
+}

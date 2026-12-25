@@ -26,55 +26,54 @@
  * these Appropriate Legal Notices must retain the display of the "EspoCRM" word.
  ************************************************************************/
 
-define('crm:views/target-list/record/panels/relationship', ['views/record/panels/relationship'], function (Dep) {
+import RelationshipPanelView from 'views/record/panels/relationship';
 
-    return Dep.extend({
+export default class TargetListRelationshipPanelView extends RelationshipPanelView {
 
-        fetchOnModelAfterRelate: true,
+    fetchOnModelAfterRelate = true
 
-        actionOptOut: function (data) {
-            this.confirm(this.translate('confirmation', 'messages'), () => {
-                Espo.Ajax
-                    .putRequest(`TargetList/${this.model.id}/optedOut/${data.type}/${data.id}`)
-                    .then(() => {
-                        this.collection.fetch();
-                        Espo.Ui.success(this.translate('Done'));
-                        this.model.trigger('opt-out');
-                    });
-            });
-        },
+    actionOptOut(data) {
+        this.confirm(this.translate('confirmation', 'messages'), () => {
+            Espo.Ajax
+                .putRequest(`TargetList/${this.model.id}/optedOut/${data.type}/${data.id}`)
+                .then(() => {
+                    this.collection.fetch();
+                    Espo.Ui.success(this.translate('Done'));
+                    this.model.trigger('opt-out');
+                });
+        });
+    }
 
-        actionCancelOptOut: function (data) {
-            this.confirm(this.translate('confirmation', 'messages'), () => {
-                Espo.Ajax
-                    .deleteRequest(`TargetList/${this.model.id}/optedOut/${data.type}/${data.id}`)
-                    .then(() => {
-                        this.collection.fetch();
-                        Espo.Ui.success(this.translate('Done'));
+    actionCancelOptOut(data) {
+        this.confirm(this.translate('confirmation', 'messages'), () => {
+            Espo.Ajax
+                .deleteRequest(`TargetList/${this.model.id}/optedOut/${data.type}/${data.id}`)
+                .then(() => {
+                    this.collection.fetch();
+                    Espo.Ui.success(this.translate('Done'));
 
-                        this.collection.fetch();
-                        this.model.trigger('cancel-opt-out');
-                    });
-            });
-        },
+                    this.collection.fetch();
+                    this.model.trigger('cancel-opt-out');
+                });
+        });
+    }
 
-        actionUnlinkAllRelated: function (data) {
-            this.confirm(this.translate('unlinkAllConfirmation', 'messages'), () => {
-                Espo.Ui.notifyWait();
+    actionUnlinkAllRelated(data) {
+        this.confirm(this.translate('unlinkAllConfirmation', 'messages'), () => {
+            Espo.Ui.notifyWait();
 
-                Espo.Ajax
-                    .postRequest(`TargetList/${this.model.id}/${data.link}/unlinkAll`)
-                    .then(() => {
-                        Espo.Ui.success(this.translate('Unlinked'));
+            Espo.Ajax
+                .postRequest(`TargetList/${this.model.id}/${data.link}/unlinkAll`)
+                .then(() => {
+                    Espo.Ui.success(this.translate('Unlinked'));
 
-                        this.collection.fetch();
+                    this.collection.fetch();
 
-                        this.model.trigger('after:unrelate');
-                        this.model.trigger('after:unrelate:' + this.link);
+                    this.model.trigger('after:unrelate');
+                    this.model.trigger('after:unrelate:' + this.link);
 
-                        this.processSyncBack();
-                    });
-            });
-        },
-    });
-});
+                    this.processSyncBack();
+                });
+        });
+    }
+}

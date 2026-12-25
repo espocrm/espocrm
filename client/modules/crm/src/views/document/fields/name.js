@@ -26,18 +26,17 @@
  * these Appropriate Legal Notices must retain the display of the "EspoCRM" word.
  ************************************************************************/
 
-define('crm:views/document/fields/name', ['views/fields/varchar'], function (Dep) {
+import VarcharFieldView from 'views/fields/varchar';
 
-    return Dep.extend({
+export default class DocumentNameFieldView extends VarcharFieldView {
 
-        setup: function () {
-            Dep.prototype.setup.call(this);
+    setup() {
+        super.setup();
 
-            if (this.model.isNew()) {
-                this.listenTo(this.model, 'change:fileName', () => {
-                    this.model.set('name', this.model.get('fileName'));
-                });
-            }
-        },
-    });
-});
+        if (this.model.isNew()) {
+            this.listenTo(this.model, 'change:fileName', () => {
+                this.model.set('name', this.model.get('fileName'));
+            });
+        }
+    }
+}

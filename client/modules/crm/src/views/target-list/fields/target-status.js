@@ -26,16 +26,15 @@
  * these Appropriate Legal Notices must retain the display of the "EspoCRM" word.
  ************************************************************************/
 
-define('crm:views/target-list/fields/target-status', ['views/fields/base'], function (Dep) {
+import BaseFieldView from 'views/fields/base';
 
-    return Dep.extend({
+export default class TargetListTargetStatusFieldView extends BaseFieldView {
 
-        getValueForDisplay: function () {
-            if (this.model.get('isOptedOut')) {
-                return this.getLanguage().translateOption('Opted Out', 'targetStatus', 'TargetList');
-            }
-
-            return this.getLanguage().translateOption('Listed', 'targetStatus', 'TargetList');
+    getValueForDisplay() {
+        if (this.model.get('isOptedOut')) {
+            return this.getLanguage().translateOption('Opted Out', 'targetStatus', 'TargetList');
         }
-    });
-});
+
+        return this.getLanguage().translateOption('Listed', 'targetStatus', 'TargetList');
+    }
+}

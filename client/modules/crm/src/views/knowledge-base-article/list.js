@@ -26,10 +26,9 @@
  * these Appropriate Legal Notices must retain the display of the "EspoCRM" word.
  ************************************************************************/
 
-define('crm:views/knowledge-base-article/list', ['views/list-with-categories'], function (Dep) {
+import ListWithCategories from 'views/list-with-categories';
 
-    return Dep.extend({
+export default class KnowledgeBaseArticleListView extends ListWithCategories {
 
-        categoryScope: 'KnowledgeBaseCategory',
-    });
-});
+    categoryScope = 'KnowledgeBaseCategory'
+}

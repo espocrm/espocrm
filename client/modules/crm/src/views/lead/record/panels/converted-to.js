@@ -26,24 +26,23 @@
  * these Appropriate Legal Notices must retain the display of the "EspoCRM" word.
  ************************************************************************/
 
-define('crm:views/lead/record/panels/converted-to', ['views/record/panels/side'], function (Dep) {
+import SidePanelView from 'views/record/panels/side';
 
-    return Dep.extend({
+export default class LeadConvertedToPanelView extends SidePanelView {
 
-        setupFields: function () {
-            this.fieldList = [];
+    setupFields() {
+        this.fieldList = [];
 
-            if (this.getAcl().check('Account') && !this.getMetadata().get('scopes.Account.disabled')) {
-                this.fieldList.push('createdAccount');
-            }
+        if (this.getAcl().check('Account') && !this.getMetadata().get('scopes.Account.disabled')) {
+            this.fieldList.push('createdAccount');
+        }
 
-            if (this.getAcl().check('Contact') && !this.getMetadata().get('scopes.Contact.disabled')) {
-                this.fieldList.push('createdContact');
-            }
+        if (this.getAcl().check('Contact') && !this.getMetadata().get('scopes.Contact.disabled')) {
+            this.fieldList.push('createdContact');
+        }
 
-            if (this.getAcl().check('Opportunity') && !this.getMetadata().get('scopes.Opportunity.disabled')) {
-                this.fieldList.push('createdOpportunity');
-            }
-        },
-    });
-});
+        if (this.getAcl().check('Opportunity') && !this.getMetadata().get('scopes.Opportunity.disabled')) {
+            this.fieldList.push('createdOpportunity');
+        }
+    }
+}

@@ -26,20 +26,19 @@
  * these Appropriate Legal Notices must retain the display of the "EspoCRM" word.
  ************************************************************************/
 
-define('crm:views/mass-email/fields/from-address', ['views/fields/varchar'], function (Dep) {
+import VarcharFieldView from 'views/fields/varchar';
 
-    return Dep.extend({
+export default class MassEmailFromAddressFieldView extends VarcharFieldView {
 
-        setup: function () {
-            Dep.prototype.setup.call(this);
+    setup() {
+        super.setup();
 
-            if (this.model.isNew() && !this.model.has('fromAddress')) {
-                this.model.set('fromAddress', this.getConfig().get('outboundEmailFromAddress'));
-            }
+        if (this.model.isNew() && !this.model.has('fromAddress')) {
+            this.model.set('fromAddress', this.getConfig().get('outboundEmailFromAddress'));
+        }
 
-            if (this.model.isNew() && !this.model.has('fromName')) {
-                this.model.set('fromName', this.getConfig().get('outboundEmailFromName'));
-            }
-        },
-    });
-});
+        if (this.model.isNew() && !this.model.has('fromName')) {
+            this.model.set('fromName', this.getConfig().get('outboundEmailFromName'));
+        }
+    }
+}

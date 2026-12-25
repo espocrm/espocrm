@@ -26,62 +26,61 @@
  * these Appropriate Legal Notices must retain the display of the "EspoCRM" word.
  ************************************************************************/
 
-define('crm:views/campaign/modals/mail-merge-pdf', ['views/modal', 'ui/select'],
-function (Dep, /** module:ui/select */ Select) {
+import ModalView from 'views/modal';
+import Select from 'ui/select';
 
-    return Dep.extend({
+export default class MailMergePdfModalView extends ModalView {
 
-        template: 'crm:campaign/modals/mail-merge-pdf',
+    template = 'crm:campaign/modals/mail-merge-pdf'
 
-        data: function () {
-            return {
-                linkList: this.linkList,
-            };
-        },
+    data() {
+        return {
+            linkList: this.linkList,
+        };
+    }
 
-        setup: function () {
-            Dep.prototype.setup.call(this);
+    setup() {
+        super.setup();
 
-            this.headerText = this.translate('Generate Mail Merge PDF', 'labels', 'Campaign');
+        this.headerText = this.translate('Generate Mail Merge PDF', 'labels', 'Campaign');
 
-            var linkList = ['contacts', 'leads', 'accounts', 'users'];
-            this.linkList = [];
+        const linkList = ['contacts', 'leads', 'accounts', 'users'];
+        this.linkList = [];
 
-            linkList.forEach(link => {
-                if (!this.model.get(link + 'TemplateId')) {
-                    return;
-                }
+        linkList.forEach(link => {
+            if (!this.model.get(link + 'TemplateId')) {
+                return;
+            }
 
-                let targetEntityType = this.getMetadata()
-                    .get(['entityDefs', 'TargetList', 'links', link, 'entity']);
+            let targetEntityType = this.getMetadata()
+                .get(['entityDefs', 'TargetList', 'links', link, 'entity']);
 
-                if (!this.getAcl().checkScope(targetEntityType)) {
-                    return;
-                }
+            if (!this.getAcl().checkScope(targetEntityType)) {
+                return;
+            }
 
-                this.linkList.push(link);
-            });
+            this.linkList.push(link);
+        });
 
-            this.buttonList.push({
-                name: 'proceed',
-                label: 'Proceed',
-                style: 'danger'
-            });
+        this.buttonList.push({
+            name: 'proceed',
+            label: 'Proceed',
+            style: 'danger'
+        });
 
-            this.buttonList.push({
-                name: 'cancel',
-                label: 'Cancel'
-            });
-        },
+        this.buttonList.push({
+            name: 'cancel',
+            label: 'Cancel'
+        });
+    }
 
-        afterRender: function () {
-            Select.init(this.$el.find('.field[data-name="link"] select'));
-        },
+    afterRender() {
+        Select.init(this.$el.find('.field[data-name="link"] select'));
+    }
 
-        actionProceed: function () {
-            let link = this.$el.find('.field[data-name="link"] select').val();
+    actionProceed() {
+        let link = this.$el.find('.field[data-name="link"] select').val();
 
-            this.trigger('proceed', link);
-        },
-    });
-});
+        this.trigger('proceed', link);
+    }
+}

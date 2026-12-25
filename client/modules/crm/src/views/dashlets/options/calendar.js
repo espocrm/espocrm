@@ -26,44 +26,43 @@
  * these Appropriate Legal Notices must retain the display of the "EspoCRM" word.
  ************************************************************************/
 
-define('crm:views/dashlets/options/calendar', ['views/dashlets/options/base'], function (Dep) {
+import BaseDashletOptionsModalView from 'views/dashlets/options/base';
 
-    return Dep.extend({
+export default class CalendarDashletOptionsModalView extends BaseDashletOptionsModalView {
 
-        setup: function () {
-            Dep.prototype.setup.call(this);
+    setup() {
+        super.setup();
 
-            this.manageFields();
-            this.listenTo(this.model, 'change:mode', this.manageFields, this);
-        },
+        this.manageFields();
+        this.listenTo(this.model, 'change:mode', this.manageFields, this);
+    }
 
 
-        init: function () {
-            Dep.prototype.init.call(this);
+    init() {
+        super.init();
 
-            this.fields.enabledScopeList.options = this.getConfig().get('calendarEntityList') || [];
-        },
+        this.fields.enabledScopeList.options = this.getConfig().get('calendarEntityList') || [];
+    }
 
-        manageFields: function (model, value, o) {
-            if (this.model.get('mode') === 'timeline') {
-                this.showField('users');
-            } else {
-                this.hideField('users');
+    manageFields(model, value, o) {
+        if (this.model.get('mode') === 'timeline') {
+            this.showField('users');
+        } else {
+            this.hideField('users');
+        }
+
+        if (
+            this.getAcl().getPermissionLevel('userCalendar') !== 'no'
+            &&
+            ~['basicWeek', 'month', 'basicDay'].indexOf(this.model.get('mode'))
+        ) {
+            this.showField('teams');
+        } else {
+            if (o && o.ui) {
+                this.model.set('teamsIds', []);
             }
 
-            if (
-                this.getAcl().getPermissionLevel('userCalendar') !== 'no'
-                &&
-                ~['basicWeek', 'month', 'basicDay'].indexOf(this.model.get('mode'))
-            ) {
-                this.showField('teams');
-            } else {
-                if (o && o.ui) {
-                    this.model.set('teamsIds', []);
-                }
-
-                this.hideField('teams');
-            }
-        },
-    });
-});
+            this.hideField('teams');
+        }
+    }
+}

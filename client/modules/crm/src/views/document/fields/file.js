@@ -26,30 +26,29 @@
  * these Appropriate Legal Notices must retain the display of the "EspoCRM" word.
  ************************************************************************/
 
-define('crm:views/document/fields/file', ['views/fields/file'], function (Dep) {
+import FileFieldView from 'views/fields/file';
 
-    return Dep.extend({
+export default class DocumentFileFieldView extends FileFieldView {
 
-        getValueForDisplay: function () {
-            if (this.isListMode()) {
-                let name = this.model.get(this.nameName);
-                let id = this.model.get(this.idName);
+    getValueForDisplay() {
+        if (this.isListMode()) {
+            let name = this.model.get(this.nameName);
+            let id = this.model.get(this.idName);
 
-                if (!id) {
-                    return '';
-                }
-
-                return $('<a>')
-                    .attr('title', name)
-                    .attr('href', this.getBasePath() + '?entryPoint=download&id=' + id)
-                    .attr('target', '_BLANK')
-                    .append(
-                        $('<span>').addClass('fas fa-paperclip small')
-                    )
-                    .get(0).outerHTML;
+            if (!id) {
+                return '';
             }
 
-            return Dep.prototype.getValueForDisplay.call(this);
-        },
-    });
-});
+            return $('<a>')
+                .attr('title', name)
+                .attr('href', this.getBasePath() + '?entryPoint=download&id=' + id)
+                .attr('target', '_BLANK')
+                .append(
+                    $('<span>').addClass('fas fa-paperclip small')
+                )
+                .get(0).outerHTML;
+        }
+
+        return super.getValueForDisplay();
+    }
+}

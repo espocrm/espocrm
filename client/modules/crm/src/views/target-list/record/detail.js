@@ -26,20 +26,19 @@
  * these Appropriate Legal Notices must retain the display of the "EspoCRM" word.
  ************************************************************************/
 
-define('crm:views/target-list/record/detail', ['views/record/detail'], function (Dep) {
+import DetailRecordView from 'views/record/detail';
 
-    return Dep.extend({
+export default class TargetListDetailRecordView extends DetailRecordView {
 
-        setup: function () {
-            Dep.prototype.setup.call(this);
+    setup() {
+        super.setup();
 
-            this.listenTo(this.model, 'after:relate', () => {
-                this.model.fetch();
-            });
+        this.listenTo(this.model, 'after:relate', () => {
+            this.model.fetch();
+        });
 
-            this.listenTo(this.model, 'after:unrelate', () => {
-                this.model.fetch();
-            });
-        },
-    });
-});
+        this.listenTo(this.model, 'after:unrelate', () => {
+            this.model.fetch();
+        });
+    }
+}

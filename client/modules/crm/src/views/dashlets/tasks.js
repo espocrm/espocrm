@@ -26,12 +26,10 @@
  * these Appropriate Legal Notices must retain the display of the "EspoCRM" word.
  ************************************************************************/
 
-define('crm:views/dashlets/tasks', ['views/dashlets/abstract/record-list'], function (Dep) {
+import RecordListDashletView from 'views/dashlets/abstract/record-list';
 
-    return Dep.extend({
+export default class TasksDashletView extends RecordListDashletView {
 
-        listView: 'crm:views/task/record/list-expanded',
-        rowActionsView: 'crm:views/task/record/row-actions/dashlet',
-    });
-});
-
+    listView = 'crm:views/task/record/list-expanded'
+    rowActionsView = 'crm:views/task/record/row-actions/dashlet'
+}

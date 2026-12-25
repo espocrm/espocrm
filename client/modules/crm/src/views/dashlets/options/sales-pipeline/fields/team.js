@@ -26,15 +26,13 @@
  * these Appropriate Legal Notices must retain the display of the "EspoCRM" word.
  ************************************************************************/
 
-define('crm:views/dashlets/options/sales-pipeline/fields/team', ['views/fields/link'], function (Dep) {
+import LinkFieldView from 'views/fields/link';
 
-    return Dep.extend({
+export default class SalesPipelineTeamFieldView extends LinkFieldView {
 
-        getSelectBoolFilterList: function () {
-            if (this.getAcl().getLevel('Opportunity', 'read') === 'team') {
-                return ['onlyMy'];
-            }
-        },
-    });
-
-});
+    getSelectBoolFilterList() {
+        if (this.getAcl().getLevel('Opportunity', 'read') === 'team') {
+            return ['onlyMy'];
+        }
+    }
+}

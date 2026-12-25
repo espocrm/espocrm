@@ -26,10 +26,9 @@
  * these Appropriate Legal Notices must retain the display of the "EspoCRM" word.
  ************************************************************************/
 
-define('crm:views/opportunity/fields/contact-role', ['views/fields/enum'], function (Dep) {
+import EnumFieldView from 'views/fields/enum';
 
-    return Dep.extend({
+export default class OpportunityContactRoleFieldView extends EnumFieldView {
 
-        searchTypeList: ['anyOf', 'noneOf'],
-    });
-});
+    searchTypeList = ['anyOf', 'noneOf']
+}

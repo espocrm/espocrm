@@ -26,21 +26,20 @@
  * these Appropriate Legal Notices must retain the display of the "EspoCRM" word.
  ************************************************************************/
 
-define('crm:views/target-list/record/row-actions/opted-out', ['views/record/row-actions/default'], function (Dep) {
+import DefaultRowActionsView from 'views/record/row-actions/default';
 
-    return Dep.extend({
+export default class TargetListOptedOutRowActionsView extends DefaultRowActionsView {
 
-        getActionList: function () {
-            return [
-                {
-                    action: 'cancelOptOut',
-                    text: this.translate('Cancel Opt-Out', 'labels', 'TargetList'),
-                    data: {
-                        id: this.model.id,
-                        type: this.model.entityType,
-                    },
+    getActionList() {
+        return [
+            {
+                action: 'cancelOptOut',
+                text: this.translate('Cancel Opt-Out', 'labels', 'TargetList'),
+                data: {
+                    id: this.model.id,
+                    type: this.model.entityType,
                 },
-            ];
-        },
-    });
-});
+            },
+        ];
+    }
+}

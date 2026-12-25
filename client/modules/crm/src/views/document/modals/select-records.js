@@ -26,10 +26,9 @@
  * these Appropriate Legal Notices must retain the display of the "EspoCRM" word.
  ************************************************************************/
 
-define('crm:views/document/modals/select-records', ['views/modals/select-records-with-categories'], function (Dep) {
+import SelectRecordsWithCategoriesModalView from 'views/modals/select-records-with-categories';
 
-    return Dep.extend({
+export default class DocumentSelectRecordsModalView extends SelectRecordsWithCategoriesModalView {
 
-        categoryScope: 'DocumentFolder',
-    });
-});
+    categoryScope = 'DocumentFolder'
+}

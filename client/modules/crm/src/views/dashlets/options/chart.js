@@ -26,23 +26,22 @@
  * these Appropriate Legal Notices must retain the display of the "EspoCRM" word.
  ************************************************************************/
 
-define('crm:views/dashlets/options/chart', ['views/dashlets/options/base'], function (Dep) {
+import BaseDashletOptionsModalView from 'views/dashlets/options/base';
 
-    return Dep.extend({
+export default class ChartDashletOptionsModalView extends BaseDashletOptionsModalView {
 
-        setupBeforeFinal: function () {
-            this.listenTo(this.model, 'change:dateFilter', this.controlDateFilter);
-            this.controlDateFilter();
-        },
+    setupBeforeFinal() {
+        this.listenTo(this.model, 'change:dateFilter', this.controlDateFilter);
+        this.controlDateFilter();
+    }
 
-        controlDateFilter: function () {
-            if (this.model.get('dateFilter') === 'between') {
-                this.showField('dateFrom');
-                this.showField('dateTo');
-            } else {
-                this.hideField('dateFrom');
-                this.hideField('dateTo');
-            }
-        },
-    });
-});
+    controlDateFilter() {
+        if (this.model.get('dateFilter') === 'between') {
+            this.showField('dateFrom');
+            this.showField('dateTo');
+        } else {
+            this.hideField('dateFrom');
+            this.hideField('dateTo');
+        }
+    }
+}

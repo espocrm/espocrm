@@ -26,46 +26,45 @@
  * these Appropriate Legal Notices must retain the display of the "EspoCRM" word.
  ************************************************************************/
 
-define('crm:views/mass-email/record/edit', ['views/record/edit'], function (Dep) {
+import EditRecordView from 'views/record/edit';
 
-    return Dep.extend({
+export default class MassEmailEditRecordView extends EditRecordView {
 
-        setup: function () {
-            Dep.prototype.setup.call(this);
+    setup() {
+        super.setup();
 
-            this.initFieldsControl();
-        },
+        this.initFieldsControl();
+    }
 
-        initFieldsControl: function () {
-            this.listenTo(this.model, 'change:smtpAccount', (model, value, o) => {
-                if (!o.ui) {
-                    return;
-                }
+    initFieldsControl() {
+        this.listenTo(this.model, 'change:smtpAccount', (model, value, o) => {
+            if (!o.ui) {
+                return;
+            }
 
-                if (!value || value === 'system') {
-                    this.model.set('fromAddress', this.getConfig().get('outboundEmailFromAddress') || '');
-                    this.model.set('fromName', this.getConfig().get('outboundEmailFromName') || '');
+            if (!value || value === 'system') {
+                this.model.set('fromAddress', this.getConfig().get('outboundEmailFromAddress') || '');
+                this.model.set('fromName', this.getConfig().get('outboundEmailFromName') || '');
 
-                    return;
-                }
+                return;
+            }
 
-                var smtpAccountView = this.getFieldView('smtpAccount');
+            const smtpAccountView = this.getFieldView('smtpAccount');
 
-                if (!smtpAccountView) {
-                    return;
-                }
+            if (!smtpAccountView) {
+                return;
+            }
 
-                if (!smtpAccountView.loadedOptionAddresses) {
-                    return;
-                }
+            if (!smtpAccountView.loadedOptionAddresses) {
+                return;
+            }
 
-                if (!smtpAccountView.loadedOptionAddresses[value]) {
-                    return;
-                }
+            if (!smtpAccountView.loadedOptionAddresses[value]) {
+                return;
+            }
 
-                this.model.set('fromAddress', smtpAccountView.loadedOptionAddresses[value]);
-                this.model.set('fromName', smtpAccountView.loadedOptionFromNames[value]);
-            });
-        },
-    });
-});
+            this.model.set('fromAddress', smtpAccountView.loadedOptionAddresses[value]);
+            this.model.set('fromName', smtpAccountView.loadedOptionFromNames[value]);
+        });
+    }
+}

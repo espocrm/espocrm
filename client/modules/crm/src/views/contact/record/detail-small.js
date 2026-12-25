@@ -26,9 +26,6 @@
  * these Appropriate Legal Notices must retain the display of the "EspoCRM" word.
  ************************************************************************/
 
-define('crm:views/contact/record/detail-small', ['views/record/detail-small', 'crm:views/contact/record/detail'], function (Dep, Detail) {
+import DetailSmallRecordView from 'views/record/detail-small';
 
-    return Dep.extend({
-
-    });
-});
+export default class ContactDetailSmallRecordView extends DetailSmallRecordView {}

@@ -26,10 +26,9 @@
  * these Appropriate Legal Notices must retain the display of the "EspoCRM" word.
  ************************************************************************/
 
-define('crm:views/mass-email/fields/smtp-account', ['views/lead-capture/fields/smtp-account'], function (Dep) {
+import LeadCaptureSmtpAccountFieldView from 'views/lead-capture/fields/smtp-account';
 
-    return Dep.extend({
+export default class MassEmailSmtpAccountFieldView extends LeadCaptureSmtpAccountFieldView {
 
-        dataUrl: 'MassEmail/smtpAccountDataList',
-    });
-});
+    dataUrl = 'MassEmail/smtpAccountDataList'
+}

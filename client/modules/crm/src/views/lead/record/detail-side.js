@@ -26,11 +26,9 @@
  * these Appropriate Legal Notices must retain the display of the "EspoCRM" word.
  ************************************************************************/
 
-define('crm:views/lead/record/detail-side', ['views/record/detail-side'], function (Dep) {
+import DetailSideRecordView from 'views/record/detail-side';
 
-    return Dep.extend({
+export default class LeadDetailSideRecordView extends DetailSideRecordView {
 
-        setupPanels: function () {},
-    });
-});
-
+    setupPanels() {}
+}

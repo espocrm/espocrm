@@ -26,10 +26,9 @@
  * these Appropriate Legal Notices must retain the display of the "EspoCRM" word.
  ************************************************************************/
 
-define('crm:views/document/list', ['views/list-with-categories'], function (Dep) {
+import ListWithCategories from 'views/list-with-categories';
 
-    return Dep.extend({
+export default class DocumentListView extends ListWithCategories {
 
-        categoryScope: 'DocumentFolder',
-    });
-});
+    categoryScope = 'DocumentFolder'
+}

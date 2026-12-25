@@ -26,14 +26,13 @@
  * these Appropriate Legal Notices must retain the display of the "EspoCRM" word.
  ************************************************************************/
 
-define('crm:views/mass-email/record/edit-small',
-['views/record/edit-small', 'crm:views/mass-email/record/edit'], function (Dep, Edit) {
+import EditSmallRecordView from 'views/record/edit-small';
+import MassEmailEditRecordView from 'crm:views/mass-email/record/edit';
 
-    return Dep.extend({
+export default class MassEmailEditSmallRecordView extends EditSmallRecordView {
 
-        setup: function () {
-            Dep.prototype.setup.call(this);
-            Edit.prototype.initFieldsControl.call(this);
-        },
-    });
-});
+    setup() {
+        super.setup();
+        MassEmailEditRecordView.prototype.initFieldsControl.call(this);
+    }
+}

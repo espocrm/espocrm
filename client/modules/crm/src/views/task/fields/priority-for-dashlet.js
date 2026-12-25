@@ -26,18 +26,17 @@
  * these Appropriate Legal Notices must retain the display of the "EspoCRM" word.
  ************************************************************************/
 
-define('crm:views/task/fields/priority-for-dashlet', ['views/fields/enum'], function (Dep) {
+import EnumFieldView from 'views/fields/enum';
 
-    return Dep.extend({
+export default class TaskPriorityForDashletFieldView extends EnumFieldView {
 
-        data: function () {
-            var data = Dep.prototype.data.call(this);
+    data() {
+        const data = super.data();
 
-            if (!data.style || data.style === 'default') {
-                data.isNotEmpty = false;
-            }
+        if (!data.style || data.style === 'default') {
+            data.isNotEmpty = false;
+        }
 
-            return data;
-        },
-    });
-});
+        return data;
+    }
+}

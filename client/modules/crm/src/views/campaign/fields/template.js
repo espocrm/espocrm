@@ -26,22 +26,21 @@
  * these Appropriate Legal Notices must retain the display of the "EspoCRM" word.
  ************************************************************************/
 
-define('crm:views/campaign/fields/template', ['views/fields/link'], function (Dep) {
+import LinkFieldView from 'views/fields/link';
 
-    return Dep.extend({
+export default class CampaignTemplateFieldView extends LinkFieldView {
 
-        createDisabled: true,
+    createDisabled = true
 
-        getSelectFilters: function () {
-            return {
-                entityType: {
-                    type: 'in',
-                    attribute: 'entityType',
-                    value: [
-                        this.getMetadata().get(['entityDefs', 'Campaign', 'fields', this.name, 'targetEntityType'])
-                    ],
-                }
-            };
-        }
-    });
-});
+    getSelectFilters() {
+        return {
+            entityType: {
+                type: 'in',
+                attribute: 'entityType',
+                value: [
+                    this.getMetadata().get(['entityDefs', 'Campaign', 'fields', this.name, 'targetEntityType'])
+                ],
+            }
+        };
+    }
+}

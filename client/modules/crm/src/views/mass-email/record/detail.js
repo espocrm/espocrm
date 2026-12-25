@@ -26,13 +26,11 @@
  * these Appropriate Legal Notices must retain the display of the "EspoCRM" word.
  ************************************************************************/
 
-define('crm:views/mass-email/record/detail', ['views/record/detail'], function (Dep) {
+import DetailRecordView from 'views/record/detail';
 
-    return Dep.extend({
+export default class MassEmailDetailRecordView extends DetailRecordView {
 
-        duplicateAction: true,
+    duplicateAction = true
 
-        bottomView: 'crm:views/mass-email/record/detail-bottom',
-    });
-});
-
+    bottomView = 'crm:views/mass-email/record/detail-bottom'
+}

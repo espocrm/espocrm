@@ -26,24 +26,23 @@
  * these Appropriate Legal Notices must retain the display of the "EspoCRM" word.
  ************************************************************************/
 
-define('crm:views/lead/fields/created-contact', ['views/fields/link'], function (Dep) {
+import LinkFieldView from 'views/fields/link';
 
-    return Dep.extend({
+export default class LeadCreatedContactFieldView extends LinkFieldView {
 
-        getSelectFilters: function () {
-            if (this.model.get('createdAccountId')) {
-                return {
-                    'account': {
-                        type: 'equals',
-                        attribute: 'accountId',
-                        value: this.model.get('createdAccountId'),
-                        data: {
-                            type: 'is',
-                            nameValue: this.model.get('createdAccountName')
-                        }
+    getSelectFilters() {
+        if (this.model.get('createdAccountId')) {
+            return {
+                'account': {
+                    type: 'equals',
+                    attribute: 'accountId',
+                    value: this.model.get('createdAccountId'),
+                    data: {
+                        type: 'is',
+                        nameValue: this.model.get('createdAccountName')
                     }
-                };
-            }
-        },
-    });
-});
+                }
+            };
+        }
+    }
+}

@@ -26,24 +26,23 @@
  * these Appropriate Legal Notices must retain the display of the "EspoCRM" word.
  ************************************************************************/
 
-define('crm:views/opportunity/fields/stage', ['views/fields/enum'], function (Dep) {
+import EnumFieldView from 'views/fields/enum';
 
-    return Dep.extend({
+export default class OpportunityStageFieldView extends EnumFieldView {
 
-        setup: function () {
-            Dep.prototype.setup.call(this);
+    setup() {
+        super.setup();
 
-            this.probabilityMap = this.getMetadata().get('entityDefs.Opportunity.fields.stage.probabilityMap') || {};
+        this.probabilityMap = this.getMetadata().get('entityDefs.Opportunity.fields.stage.probabilityMap') || {};
 
-            if (this.mode !== 'list') {
-                this.on('change', () => {
-                    var probability = this.probabilityMap[this.model.get(this.name)];
+        if (this.mode !== 'list') {
+            this.on('change', () => {
+                const probability = this.probabilityMap[this.model.get(this.name)];
 
-                    if (probability !== null && probability !== undefined) {
-                        this.model.set('probability', probability);
-                    }
-                });
-            }
-        },
-    });
-});
+                if (probability !== null && probability !== undefined) {
+                    this.model.set('probability', probability);
+                }
+            });
+        }
+    }
+}

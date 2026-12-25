@@ -26,17 +26,16 @@
  * these Appropriate Legal Notices must retain the display of the "EspoCRM" word.
  ************************************************************************/
 
-define('crm:views/call/record/list-expanded', ['views/record/list-expanded', 'crm:views/call/record/list'],
-function (Dep, List) {
+import ListExpandedRecordView from 'views/record/list-expanded';
+import CallListRecordView from 'crm:views/call/record/list';
 
-    return Dep.extend({
+export default class CallListExpandedRecordView extends ListExpandedRecordView {
 
-        actionSetHeld: function (data) {
-            List.prototype.actionSetHeld.call(this, data);
-        },
+    actionSetHeld(data) {
+        CallListRecordView.prototype.actionSetHeld.call(this, data);
+    }
 
-        actionSetNotHeld: function (data) {
-            List.prototype.actionSetNotHeld.call(this, data);
-        },
-    });
-});
+    actionSetNotHeld(data) {
+        CallListRecordView.prototype.actionSetNotHeld.call(this, data);
+    }
+}

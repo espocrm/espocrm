@@ -26,15 +26,14 @@
  * these Appropriate Legal Notices must retain the display of the "EspoCRM" word.
  ************************************************************************/
 
-define('crm:views/knowledge-base-article/fields/language', ['views/fields/enum'], function (Dep) {
+import EnumFieldView from 'views/fields/enum';
 
-    return Dep.extend({
+export default class KnowledgeBaseArticleLanguageFieldView extends EnumFieldView {
 
-        setupOptions: function () {
-            this.params.options = Espo.Utils.clone(this.getMetadata().get(['app', 'language', 'list']) || []);
-            this.params.options.unshift('');
-            this.translatedOptions = Espo.Utils.clone(this.getLanguage().translate('language', 'options') || {});
-            this.translatedOptions[''] = this.translate('Any', 'labels', 'KnowledgeBaseArticle')
-        },
-    });
-});
+    setupOptions() {
+        this.params.options = Espo.Utils.clone(this.getMetadata().get(['app', 'language', 'list']) || []);
+        this.params.options.unshift('');
+        this.translatedOptions = Espo.Utils.clone(this.getLanguage().translate('language', 'options') || {});
+        this.translatedOptions[''] = this.translate('Any', 'labels', 'KnowledgeBaseArticle')
+    }
+}

@@ -26,14 +26,13 @@
  * these Appropriate Legal Notices must retain the display of the "EspoCRM" word.
  ************************************************************************/
 
-define('crm:views/contact/fields/title', ['views/fields/varchar'], function (Dep) {
+import VarcharFieldView from 'views/fields/varchar';
 
-    return Dep.extend({
+export default class ContactTitleFieldView extends VarcharFieldView {
 
-        setupOptions: function () {
-            this.params.options = Espo.Utils.clone(
-                this.getMetadata().get('entityDefs.Account.fields.contactRole.options') || []
-            );
-        },
-    });
-});
+    setupOptions() {
+        this.params.options = Espo.Utils.clone(
+            this.getMetadata().get('entityDefs.Account.fields.contactRole.options') || []
+        );
+    }
+}
