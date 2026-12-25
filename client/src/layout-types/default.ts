@@ -26,13 +26,13 @@
  * these Appropriate Legal Notices must retain the display of the "EspoCRM" word.
  ************************************************************************/
 
-import renderItem, {type ItemDefs} from 'layout-types/render-item';
+import renderItem, {type ItemDefs, type RenderContext} from 'layout-types/render-item';
 
 /**
  * @internal
  */
-export default function defaultType(data: {layout: ItemDefs[]}): string {
-    return data.layout
-        .map(defs => renderItem(defs, 'div'))
+export default function defaultType(data: {layout: ItemDefs[]}): (context: RenderContext) => string {
+    return context => data.layout
+        .map(defs => renderItem(defs, context, 'div'))
         .join('');
 }

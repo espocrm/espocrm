@@ -34,12 +34,24 @@ export interface ItemDefs {
 }
 
 /**
+ * View data a template is rendered with. Includes placeholders of nested views.
+ *
+ * @internal
+ */
+export type RenderContext = Record<string, any>;
+
+/**
  * Render an item placeholder, wrapped in a tag if it's specified.
  *
  * @internal
  */
-export default function renderItem(defs: ItemDefs, defaultTag?: string): string {
-    const content = `{{{this.${defs.name}}}}`;
+export default function renderItem(
+    defs: ItemDefs,
+    context: RenderContext,
+    defaultTag?: string,
+): string {
+
+    const content = context[defs.name] ?? '';
     const tag = defs.tag ?? defaultTag;
 
     if (!tag) {

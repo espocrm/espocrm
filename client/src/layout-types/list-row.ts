@@ -26,7 +26,7 @@
  * these Appropriate Legal Notices must retain the display of the "EspoCRM" word.
  ************************************************************************/
 
-import renderItem, {type ItemDefs} from 'layout-types/render-item';
+import renderItem, {type ItemDefs, type RenderContext} from 'layout-types/render-item';
 
 interface CellParams {
     width?: number | string;
@@ -44,17 +44,17 @@ interface CellDefs extends ItemDefs {
 /**
  * @internal
  */
-export default function listRow(data: {layout: CellDefs[]}): string {
-    return data.layout
-        .map(defs => renderCell(defs))
+export default function listRow(data: {layout: CellDefs[]}): (context: RenderContext) => string {
+    return context => data.layout
+        .map(defs => renderCell(defs, context))
         .join('');
 }
 
-function renderCell(defs: CellDefs): string {
+function renderCell(defs: CellDefs, context: RenderContext): string {
     const style = composeStyle(defs.options?.defs ?? {});
     const stylePart = style ? ` style="${style}"` : '';
 
-    return `<td class="cell" data-name="${defs.columnName ?? ''}"${stylePart}>${renderItem(defs)}</td>`;
+    return `<td class="cell" data-name="${defs.columnName ?? ''}"${stylePart}>${renderItem(defs, context)}</td>`;
 }
 
 function composeStyle(params: CellParams): string {

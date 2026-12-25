@@ -27,7 +27,10 @@
  ************************************************************************/
 
 import Handlebars from 'handlebars';
+import Language from 'language';
+import {container} from 'di';
 import type Model from 'model';
+import type {RenderContext} from 'layout-types/render-item';
 
 interface CellDefs {
     name: string;
@@ -62,11 +65,13 @@ interface PanelDefs {
 /**
  * @internal
  */
-export default function record(data: {layout: PanelDefs[], model: Model}): string {
-    const {layout, model} = data;
+export default function record(data: {layout: PanelDefs[], model: Model}): (context: RenderContext) => string {
+    return context => renderLayout(data.layout, data.model, context);
+}
 
+function renderLayout(layout: PanelDefs[], model: Model, context: RenderContext): string {
     const panels = layout
-        .map(panel => renderPanel(panel, model))
+        .map(panel => renderPanel(panel, model, context))
         .join('');
 
     const hasHiddenPanel = layout.some(panel => panel.hidden);
@@ -74,16 +79,16 @@ export default function record(data: {layout: PanelDefs[], model: Model}): strin
     return panels + (hasHiddenPanel ? renderShowMoreDelimiter() : '');
 }
 
-function renderPanel(panel: PanelDefs, model: Model): string {
+function renderPanel(panel: PanelDefs, model: Model, context: RenderContext): string {
     const {name, style, label} = panel;
 
     const headingPart = label ?
-        `<div class="panel-heading"><h4 class="panel-title">${escapeText(label)}</h4></div>` :
+        `<div class="panel-heading"><h4 class="panel-title">${Handlebars.Utils.escapeExpression(label)}</h4></div>` :
         '';
 
     return `
         <div
-            class="${composePanelClass(panel)}"
+            class="${composePanelClass(panel, context)}"
             ${name ? `data-name="${name}"` : ''}
             ${style ? `data-style="${style}"` : ''}
             data-tab="${panel.tabNumber ?? ''}"
@@ -91,14 +96,14 @@ function renderPanel(panel: PanelDefs, model: Model): string {
             ${headingPart}
             <div class="panel-body panel-body-form">
                 ${renderNote(panel)}
-                ${renderRows(panel.rows ?? [], model)}
-                ${renderColumns(panel.columns ?? [], model)}
+                ${renderRows(panel.rows ?? [], model, context)}
+                ${renderColumns(panel.columns ?? [], model, context)}
             </div>
         </div>
     `;
 }
 
-function composePanelClass(panel: PanelDefs): string {
+function composePanelClass(panel: PanelDefs, context: RenderContext): string {
     let output = `panel panel-${panel.style ?? ''}`;
 
     if (panel.label) {
@@ -109,8 +114,8 @@ function composePanelClass(panel: PanelDefs): string {
         output += ' tab-hidden';
     }
 
-    if (panel.name) {
-        output += `{{#if hiddenPanels.${panel.name}}} hidden{{/if}}`;
+    if (panel.name && context.hiddenPanels?.[panel.name]) {
+        output += ' hidden';
     }
 
     return output;
@@ -122,20 +127,20 @@ function renderNote(panel: PanelDefs): string {
     }
 
     // Already sanitized HTML.
-    const html = neutralizeDoubleBraces(panel.noteText.toString());
+    const html = panel.noteText.toString();
 
     return `<div class="alert alert-${panel.noteStyle ?? ''}">${html}</div>`;
 }
 
-function renderRows(rows: Cell[][], model: Model): string {
+function renderRows(rows: Cell[][], model: Model, context: RenderContext): string {
     return rows
-        .map(row => `<div class="row">${renderRow(row, model)}</div>`)
+        .map(row => `<div class="row">${renderRow(row, model, context)}</div>`)
         .join('');
 }
 
-function renderRow(row: Cell[], model: Model): string {
+function renderRow(row: Cell[], model: Model, context: RenderContext): string {
     return row
-        .map(cell => renderRowCell(cell, row.length, model))
+        .map(cell => renderRowCell(cell, row.length, model, context))
         .join('');
 }
 
@@ -143,6 +148,7 @@ function renderRowCell(
     cell: Cell,
     count: number,
     model: Model,
+    context: RenderContext,
 ): string {
 
     if (!cell) {
@@ -154,39 +160,45 @@ function renderRowCell(
 
     return `
         <div
-            class="cell ${spanClass} form-group${composeHiddenPart(cell, 'hidden-cell')}"
+            class="cell ${spanClass} form-group${composeHiddenPart(cell, 'hidden-cell', context)}"
             data-name="${cell.field ?? ''}"
             tabindex="-1"
-        >${renderCellContent(cell, label, model)}</div>
+        >${renderCellContent(cell, label, model, context)}</div>
     `;
 }
 
-function renderColumns(columns: Column[], model: Model): string {
+function renderColumns(columns: Column[], model: Model, context: RenderContext): string {
     if (!columns.length) {
         return '';
     }
 
     const content = columns
-        .map(column => renderColumn(column, columns.length, model))
+        .map(column => renderColumn(column, columns.length, model, context))
         .join('');
 
     return `<div class="row">${content}</div>`;
 }
 
-function renderColumn(column: Column, count: number, model: Model): string {
+function renderColumn(
+    column: Column,
+    count: number,
+    model: Model,
+    context: RenderContext,
+): string {
+
     const cells = column
-        .map(cell => renderColumnCell(cell, model))
+        .map(cell => renderColumnCell(cell, model, context))
         .join('');
 
     return `<div class="column ${getSpanClass(count, column)}">${cells}</div>`;
 }
 
-function renderColumnCell(cell: CellDefs, model: Model): string {
+function renderColumnCell(cell: CellDefs, model: Model, context: RenderContext): string {
     return `
         <div
-            class="cell form-group${composeHiddenPart(cell, 'hidden-cell')}"
+            class="cell form-group${composeHiddenPart(cell, 'hidden-cell', context)}"
             data-name="${cell.field ?? ''}"
-        >${renderCellContent(cell, cell.field, model)}</div>
+        >${renderCellContent(cell, cell.field, model, context)}</div>
     `;
 }
 
@@ -194,10 +206,11 @@ function renderCellContent(
     cell: CellDefs,
     label: string | undefined,
     model: Model,
+    context: RenderContext,
 ): string {
 
     const name = cell.field ?? '';
-    const hiddenPart = composeHiddenPart(cell, 'hidden');
+    const hiddenPart = composeHiddenPart(cell, 'hidden', context);
 
     const labelPart = cell.noLabel ?
         '' :
@@ -207,7 +220,7 @@ function renderCellContent(
 
     const content = 'customCode' in cell ?
         cell.customCode ?? '' :
-        `{{{this.${cell.name}}}}`;
+        context[cell.name] ?? '';
 
     return `
         ${labelPart}
@@ -222,30 +235,25 @@ function renderLabelText(
 ): string {
 
     if ('customLabel' in cell) {
-        return escapeText(cell.customLabel ?? '');
+        return Handlebars.Utils.escapeExpression(cell.customLabel ?? '');
     }
 
-    const escaped = (label ?? '')
-        .replace(/\\+$/, '')
-        .replace(/"/g, '\\"');
-
-    return `{{translate "${escaped}" scope="${model.name}" category='fields'}}`;
+    return translate(label ?? '', 'fields', model.name);
 }
 
-function escapeText(text: string): string {
-    return neutralizeDoubleBraces(Handlebars.Utils.escapeExpression(text));
+function translate(name: string, category: string, scope?: string | null): string {
+    const language = container.get(Language) as Language;
+    const text = language.translate(name, category, scope);
+
+    return Handlebars.Utils.escapeExpression(text);
 }
 
-function neutralizeDoubleBraces(html: string): string {
-    return html.replace(/\{\{/g, '&#123;&#123;');
-}
-
-function composeHiddenPart(cell: CellDefs, className: string): string {
-    if (!cell.field) {
+function composeHiddenPart(cell: CellDefs, className: string, context: RenderContext): string {
+    if (!cell.field || !context.hiddenFields?.[cell.field]) {
         return '';
     }
 
-    return `{{#if hiddenFields.${cell.field}}} ${className}{{/if}}`;
+    return ` ${className}`;
 }
 
 function getSpanClass(
@@ -300,7 +308,7 @@ function renderShowMoreDelimiter(): string {
                 role="button"
                 tabindex="0"
                 data-action="showMoreDetailPanels"
-                title="{{translate 'Show more'}}"
+                title="${translate('Show more', 'labels')}"
             ><span class="fas fa-ellipsis-h fa-lg"></span></a>
         </div>
     `;

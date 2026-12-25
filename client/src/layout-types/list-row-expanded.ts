@@ -26,7 +26,7 @@
  * these Appropriate Legal Notices must retain the display of the "EspoCRM" word.
  ************************************************************************/
 
-import renderItem, {type ItemDefs} from 'layout-types/render-item';
+import renderItem, {type ItemDefs, type RenderContext} from 'layout-types/render-item';
 
 interface CellDefs extends ItemDefs {
     field?: string;
@@ -43,25 +43,29 @@ interface Layout {
 /**
  * @internal
  */
-export default function listRowExpanded(data: {layout: Layout}): string {
-    const {rows, right} = data.layout;
-
-    const rightPart = right ?
-        `<div class="pull-right right cell" data-name="buttons">{{{${right.name}}}}</div>` :
-        '';
-
-    return rightPart + rows.map(row => renderRow(row)).join('');
+export default function listRowExpanded(data: {layout: Layout}): (context: RenderContext) => string {
+    return context => renderLayout(data.layout, context);
 }
 
-function renderRow(row: CellDefs[]): string {
+function renderLayout(layout: Layout, context: RenderContext): string {
+    const {rows, right} = layout;
+
+    const rightPart = right ?
+        `<div class="pull-right right cell" data-name="buttons">${context[right.name] ?? ''}</div>` :
+        '';
+
+    return rightPart + rows.map(row => renderRow(row, context)).join('');
+}
+
+function renderRow(row: CellDefs[], context: RenderContext): string {
     const cells = row
-        .map(defs => renderCell(defs))
+        .map(defs => renderCell(defs, context))
         .join('');
 
     return `<div class="expanded-row">${cells}</div>`;
 }
 
-function renderCell(defs: CellDefs): string {
+function renderCell(defs: CellDefs, context: RenderContext): string {
     const classList = ['cell'];
 
     if (defs.align) {
@@ -76,5 +80,5 @@ function renderCell(defs: CellDefs): string {
         classList.push('text-soft');
     }
 
-    return `<span class="${classList.join(' ')}" data-name="${defs.field ?? ''}">${renderItem(defs)}</span>`;
+    return `<span class="${classList.join(' ')}" data-name="${defs.field ?? ''}">${renderItem(defs, context)}</span>`;
 }
