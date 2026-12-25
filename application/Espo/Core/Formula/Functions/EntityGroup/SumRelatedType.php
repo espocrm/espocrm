@@ -133,15 +133,19 @@ class SumRelatedType implements Func
         ]);
 
         if ($entity->getRelationType($link) === 'hasChildren') {
+            $conditions = [
+                $foreignLinkAlias . '.id:' => $foreignLink . 'Id',
+            ];
+
+            if ($entity->hasAttribute(Attribute::DELETED)) {
+                $conditions[Attribute::DELETED] = false;
+            }
+
             $queryBuilder
                 ->join(
                     $entity->getEntityType(),
                     $foreignLinkAlias,
-                    [
-                         $foreignLinkAlias . '.id:' => $foreignLink . 'Id',
-                        Attribute::DELETED => false,
-                        $foreignLinkAlias . '.id!=' => null,
-                    ]
+                    $conditions
                 )
                 ->where([
                     $foreignLink . 'Type'  => $entity->getEntityType(),

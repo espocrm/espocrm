@@ -604,7 +604,7 @@ abstract class BaseQueryComposer implements QueryComposer
 
         $entity = $this->getSeed($entityType);
 
-        if (!$params['withDeleted'] && $entity->hasAttribute(Attribute::DELETED)) {
+        if (!$params['withDeleted'] && $entityType && $this->hasDeletedAttribute($entityType)) {
             $whereClause = $whereClause + [Attribute::DELETED => false];
         }
 
@@ -1967,24 +1967,31 @@ abstract class BaseQueryComposer implements QueryComposer
         $leftColumnPart = $this->quoteColumn("$fromAlias." . $this->toDb($key));
         $rightColumnPart = $this->quoteColumn("$alias." . $this->toDb($foreignKey));
 
-        $hasDeleted = $this->metadata
-            ->getDefs()
-            ->tryGetEntity($foreignEntityType)
-            ?->hasAttribute(Attribute::DELETED);
-
         $tablePart = $this->quoteIdentifier($table);
         $aliasPart = $this->quoteIdentifier($alias);
 
-        $part = "JOIN $tablePart AS $aliasPart ON $leftColumnPart = $rightColumnPart";
+        return "JOIN $tablePart AS $aliasPart ON $leftColumnPart = $rightColumnPart" .
+            $this->getJoinDeletedConditionPart($foreignEntityType, $alias);
+    }
 
-        if ($hasDeleted) {
-            $deletedColumnPart = $this->quoteColumn("$alias." . Attribute::DELETED);
-            $deletedValuePart = $this->quote(false);
-
-            $part .= " AND $deletedColumnPart = $deletedValuePart";
+    private function getJoinDeletedConditionPart(string $entityType, string $alias): string
+    {
+        if (!$this->hasDeletedAttribute($entityType)) {
+            return '';
         }
 
-        return $part;
+        $deletedColumnPart = $this->quoteColumn("$alias." . Attribute::DELETED);
+        $deletedValuePart = $this->quote(false);
+
+        return " AND $deletedColumnPart = $deletedValuePart";
+    }
+
+    private function hasDeletedAttribute(string $entityType): bool
+    {
+        return $this->metadata
+            ->getDefs()
+            ->tryGetEntity($entityType)
+            ?->hasAttribute(Attribute::DELETED) ?? false;
     }
 
     /**
@@ -3281,9 +3288,11 @@ abstract class BaseQueryComposer implements QueryComposer
                     throw new RuntimeException("Bad relation key.");
                 }
 
-                $relTable = $this->toDb(
+                $middleEntityType = ucfirst(
                     $this->getRelationParam($entity, $relationName, RelationParam::RELATION_NAME)
                 );
+
+                $relTable = $this->toDb($middleEntityType);
 
                 $distantTable = $this->toDb($foreignEntityType);
 
@@ -3331,14 +3340,12 @@ abstract class BaseQueryComposer implements QueryComposer
 
                 $leftKeyColumn = $this->quoteColumn("$fromAlias." . $this->toDb($key));
                 $middleKeyColumn = $this->quoteColumn("$midAlias." . $this->toDb($nearKey));
-                $middleDeletedColumn = $this->quoteColumn("$midAlias.deleted");
 
                 $sql =
                     "{$prefixPart}JOIN ".$this->quoteIdentifier($relTable)." AS " .
                     $this->quoteIdentifier($midAlias) . "$indexPart " .
                     "ON $leftKeyColumn = $middleKeyColumn" .
-                    " AND " .
-                    "$middleDeletedColumn = " . $this->quote(false);
+                    $this->getJoinDeletedConditionPart($middleEntityType, $midAlias);
 
                 $conditionParts = [];
 
@@ -3359,13 +3366,11 @@ abstract class BaseQueryComposer implements QueryComposer
                 if (!$onlyMiddle) {
                     $rightKeyColumn = $this->quoteColumn("$alias." . $this->toDb($foreignKey));
                     $middleDistantKeyColumn = $this->quoteColumn("$midAlias." . $this->toDb($distantKey));
-                    $rightDeletedColumn = $this->quoteColumn("$alias.deleted");
 
                     $sql .= " {$prefixPart}JOIN " . $this->quoteIdentifier($distantTable) . " AS " .
                         $this->quoteIdentifier($alias)
                         . " ON $rightKeyColumn = $middleDistantKeyColumn"
-                        . " AND "
-                        . "$rightDeletedColumn = " . $this->quote(false);
+                        . $this->getJoinDeletedConditionPart($foreignEntityType, $alias);
                 }
 
                 return $sql;
@@ -3377,13 +3382,12 @@ abstract class BaseQueryComposer implements QueryComposer
 
                 $leftIdColumn = $this->quoteColumn("$fromAlias." . $this->toDb(Attribute::ID));
                 $rightIdColumn = $this->quoteColumn("$alias." . $this->toDb($foreignKey));
-                $leftDeletedColumn = $this->quoteColumn("$alias.deleted");
 
                 $sql =
                     "{$prefixPart}JOIN " . $this->quoteIdentifier($distantTable) . " AS "
                     . $this->quoteIdentifier($alias) . " ON "
-                    . "$leftIdColumn = $rightIdColumn AND "
-                    . "$leftDeletedColumn = " . $this->quote(false);
+                    . "$leftIdColumn = $rightIdColumn"
+                    . $this->getJoinDeletedConditionPart($foreignEntityType, $alias);
 
                 $conditionParts = [];
 
@@ -3410,15 +3414,14 @@ abstract class BaseQueryComposer implements QueryComposer
                 $leftIdColumn = $this->quoteColumn("$fromAlias." . $this->toDb(Attribute::ID));
                 $rightIdColumn = $this->quoteColumn("$alias." . $this->toDb($foreignKey));
                 $leftTypeColumn = $this->quoteColumn("$alias." . $this->toDb($foreignType));
-                $leftDeletedColumn = $this->quoteColumn("$alias.deleted");
 
                 $sql =
                     "{$prefixPart}JOIN " . $this->quoteIdentifier($distantTable)
                     . " AS "
                     . $this->quoteIdentifier($alias) . " ON "
                     . "$leftIdColumn = $rightIdColumn AND "
-                    . "$leftTypeColumn = " . $this->quote($entity->getEntityType()) . " AND "
-                    . "$leftDeletedColumn = " . $this->quote(false);
+                    . "$leftTypeColumn = " . $this->quote($entity->getEntityType())
+                    . $this->getJoinDeletedConditionPart($foreignEntityType, $alias);
 
                 $conditionParts = [];
 
