@@ -32,7 +32,7 @@ import {hbs} from 'util/template';
 export default class EmailAccountTestSendFieldView extends BaseFieldView {
 
     // language=Handlebars
-    templateContent = hbs`
+    template = hbs`
         <button
             class="btn btn-default hidden"
             data-action="sendTestEmail"

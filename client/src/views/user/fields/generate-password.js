@@ -32,7 +32,7 @@ import {hbs} from 'util/template';
 class UserGeneratePasswordFieldView extends BaseFieldView {
 
     // language=Handlebars
-    templateContent = hbs`
+    template = hbs`
         <button
             type="button"
             class="btn btn-default"

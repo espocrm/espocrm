@@ -32,7 +32,7 @@ import {hbs} from 'util/template';
 export default class LastViewedTargetTypeFieldView extends BaseFieldView {
 
     // language=Handlebars
-    templateContent = hbs`
+    template = hbs`
         {{~null~}}
         <span class="text-soft small">{{value}}</span>
         {{~null~}}

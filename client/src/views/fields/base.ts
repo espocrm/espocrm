@@ -358,7 +358,7 @@ export default class BaseFieldView<
 
     protected searchData: Record<string, any>
 
-    private _hasTemplateContent: boolean
+    private _hasOwnTemplate: boolean
 
     protected searchTypeList: string[]
 
@@ -647,13 +647,13 @@ export default class BaseFieldView<
 
         const self = this as any;
 
-        if (!this._hasTemplateContent) {
+        if (!this._hasOwnTemplate) {
             this.setTemplate(self[property]);
         }
 
         const contentProperty = mode + 'TemplateContent';
 
-        if (!this._hasTemplateContent) {
+        if (!this._hasOwnTemplate) {
             if (contentProperty in self && self[contentProperty] != null) {
                 this.setTemplateContent(self[contentProperty] as string);
             }
@@ -728,7 +728,7 @@ export default class BaseFieldView<
         this.validations = Espo.Utils.clone(this.validations);
         this.searchTypeList = Espo.Utils.clone(this.searchTypeList);
 
-        this._hasTemplateContent = !!this.templateContent;
+        this._hasOwnTemplate = !!this.templateContent || typeof this.template === 'function';
 
         this.defs = this.options.defs || {};
         this.name = this.options.name || this.defs.name;

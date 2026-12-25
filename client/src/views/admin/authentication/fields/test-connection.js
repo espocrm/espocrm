@@ -29,10 +29,10 @@
 import BaseFieldView from 'views/fields/base';
 import {hbs} from 'util/template';
 
-export default class extends BaseFieldView {
+export default class TestConnectionView extends BaseFieldView {
 
     // language=Handlebars
-    templateContent = hbs`
+    template = hbs`
         <button
             class="btn btn-default"
             data-action="testConnection"

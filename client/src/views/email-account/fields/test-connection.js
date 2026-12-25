@@ -34,7 +34,7 @@ export default class extends BaseFieldView {
     readOnly = true
 
     // language=Handlebars
-    templateContent = hbs`
+    template = hbs`
         <button class="btn btn-default disabled" data-action="testConnection"
         >{{translate 'Test Connection' scope='EmailAccount'}}</button>
     `

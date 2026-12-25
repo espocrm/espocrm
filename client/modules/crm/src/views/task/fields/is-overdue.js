@@ -36,7 +36,7 @@ export default class extends BaseFieldView {
     readOnly = true
 
     // language=Handlebars
-    templateContent = hbs`
+    template = hbs`
         {{~#if isOverdue~}}
         <span class="label label-danger">{{translate "overdue" scope="Task"}}</span>
         {{~/if~}}

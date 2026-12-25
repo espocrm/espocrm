@@ -29,10 +29,11 @@
 import BaseFieldView from 'views/fields/base';
 import {hbs} from 'util/template';
 
+// noinspection JSUnusedGlobalSymbols
 export default class IcoFieldView extends BaseFieldView {
 
     // language=Handlebars
-    templateContent = hbs`
+    template = hbs`
         {{~null~}}
         <span
             class="{{iconClass}} text-muted action icon"
