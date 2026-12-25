@@ -27,10 +27,25 @@
  ************************************************************************/
 
 import View from 'view';
+import {hbs} from 'util/template';
 
 class IndexFieldManagerView extends View {
 
-    template = 'admin/field-manager/index'
+    // language=Handlebars
+    template = hbs`
+        <div class="page-header">
+            {{{header}}}
+        </div>
+
+        <div class="row">
+            <div id="fields-panel" class="col-sm-9">
+                <div id="fields-content">
+                    {{{content}}}
+                </div>
+            </div>
+        </div>
+    `
+
     scopeList = null
     scope = null
     type = null

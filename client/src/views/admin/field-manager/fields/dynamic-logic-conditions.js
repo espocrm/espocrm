@@ -27,14 +27,41 @@
  ************************************************************************/
 
 import BaseFieldView from 'views/fields/base';
+import {hbs} from 'util/template';
 
 /**
  * Important. Extended in extensions.
  */
 export default class extends BaseFieldView {
 
-    detailTemplate = 'admin/field-manager/fields/dynamic-logic-conditions/detail'
-    editTemplate = 'admin/field-manager/fields/dynamic-logic-conditions/edit'
+    // language=Handlebars
+    detailTemplate = hbs`
+        {{#if isNotEmpty}}
+            <div>
+                <div class="top-group-string-container">
+                    {{{conditionGroup}}}
+                </div>
+            </div>
+        {{else}}
+            {{#if isSet}}
+                <span class="none-value">{{translate 'None'}}</span>
+            {{else}}
+                <span class="loading-value"></span>
+            {{/if}}
+        {{/if}}
+    `
+
+    // language=Handlebars
+    editTemplate = hbs`
+        <div>
+            <div class="pull-right">
+                <a role="button" tabindex="0" data-action="editConditions">{{translate 'Edit'}}</a>
+            </div>
+            <div class="top-group-string-container">
+                {{{conditionGroup}}}
+            </div>
+        </div>
+    `
 
     data() {
         return {
