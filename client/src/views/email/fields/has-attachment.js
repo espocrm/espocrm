@@ -27,11 +27,26 @@
  ************************************************************************/
 
 import BaseFieldView from 'views/fields/base';
+import {hbs} from 'util/template';
 
 export default class extends BaseFieldView {
 
-    listTemplate = 'email/fields/has-attachment/detail'
-    detailTemplate = 'email/fields/has-attachment/detail'
+    // language=Handlebars
+    listTemplate = hbs`
+        {{~#if value~}}
+        <a
+            role="button"
+            tabindex="0"
+            data-action="show"
+            class="text-soft"
+        ><span
+            class="fas fa-paperclip{{#if isSmall}} small{{/if}}"
+            title="{{translate 'View Attachments' scope='Email'}}"
+        ></span></a>
+        {{~/if~}}
+    `
+
+    detailTemplate = this.listTemplate
 
     data() {
         const data = super.data();

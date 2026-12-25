@@ -34,13 +34,15 @@ import Backbone from 'backbone';
 import RecordModal from 'helpers/record-modal';
 import Utils from 'utils';
 import _ from 'underscore';
+import {hbs} from 'util/template';
 
 /**
  * A quick view modal.
  */
 class DetailModalView extends ModalView {
 
-    template = 'modals/detail'
+    // language=Handlebars
+    template = hbs`<div class="record-container record no-side-margin">{{{record}}}</div>`
 
     cssName = 'detail-modal'
     className = 'dialog dialog-record'

@@ -28,10 +28,30 @@
 
 import View from 'view';
 import Model from 'model';
+import {hbs} from 'util/template';
 
 class OptInConfirmationSuccessView extends View {
 
-    template = 'lead-capture/opt-in-confirmation-success'
+    // language=Handlebars
+    template = hbs`
+        <div class="container content">
+            <div class="block-center-md">
+                <div class="panel panel-success">
+                    <div class="panel-body">
+                        {{#if messageField}}
+                        <div class="field" data-name="message">
+                            {{{messageField}}}
+                        </div>
+                        {{else}}
+                        <p>
+                            {{defaultMessage}}
+                        </p>
+                        {{/if}}
+                    </div>
+                </div>
+            </div>
+        </div>
+    `
 
     setup() {
         const model = new Model();

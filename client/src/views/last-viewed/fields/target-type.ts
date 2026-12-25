@@ -33,7 +33,9 @@ export default class LastViewedTargetTypeFieldView extends BaseFieldView {
 
     // language=Handlebars
     templateContent = hbs`
+        {{~null~}}
         <span class="text-soft small">{{value}}</span>
+        {{~null~}}
     `
 
     protected data(): Record<string, any> {

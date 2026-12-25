@@ -36,7 +36,9 @@ class EmailFromAddressVarchar extends BaseFieldView {
 
     // language=Handlebars
     listTemplate = hbs`
-        {{#if value}}{{{value}}}{{/if}}
+        {{~#if value~}}
+            {{{value}}}
+        {{~/if~}}
     `
 
     detailTemplate = 'email/fields/email-address-varchar/detail'

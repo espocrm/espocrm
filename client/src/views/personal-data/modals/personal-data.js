@@ -27,10 +27,12 @@
  ************************************************************************/
 
 import ModalView from 'views/modal';
+import {hbs} from 'util/template';
 
 export default class extends ModalView {
 
-    template = 'personal-data/modals/personal-data'
+    // language=Handlebars
+    template = hbs`<div class="record no-side-margin">{{{record}}}</div>`
 
     className = 'dialog dialog-record'
     backdrop = true

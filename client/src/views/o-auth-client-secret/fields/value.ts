@@ -54,6 +54,7 @@ export default class OAuthClientSecretValueField extends VarcharFieldView<{
             data-id="{{model.id}}"
             title="{{value}}"
         >{{#if value}}{{value}}{{else}}{{translate 'None'}}{{/if}}</a>
+        {{~null~}}
     `
     protected getAttributeList(): string[] {
         return [

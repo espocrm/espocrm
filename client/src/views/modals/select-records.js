@@ -31,13 +31,18 @@
 import ModalView from 'views/modal';
 import SearchManager from 'search-manager';
 import RecordModal from 'helpers/record-modal';
+import {hbs} from 'util/template';
 
 /**
  * A select-records modal.
  */
 class SelectRecordsModalView extends ModalView {
 
-    template = 'modals/select-records'
+    // language=Handlebars
+    template = hbs`
+        <div class="search-container margin-bottom">{{{search}}}</div>
+        <div class="list-container">{{{list}}}</div>
+    `
 
     cssName = 'select-modal'
     className = 'dialog dialog-record'

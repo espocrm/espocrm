@@ -31,10 +31,19 @@ import {inject} from 'di';
 import WebSocketManager from 'web-socket-manager';
 import WindowPanelHelper from 'helpers/site/window-panel-helper';
 import ModalBarProvider from 'helpers/site/modal-bar-provider';
+import {hbs} from 'util/template';
 
 class NotificationBadgeView extends View {
 
-    template = 'notification/badge'
+    // language=Handlebars
+    template = hbs`
+        {{~null~}}
+        <a role="button" tabindex="0" class="notifications-button" data-action="showNotifications">
+            <span class="far fa-bell icon bell"></span>
+            <span class="badge number-badge hidden"></span>
+        </a>
+        <div class="notifications-panel-container"></div>
+    `
 
     /**
      * @private

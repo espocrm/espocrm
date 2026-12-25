@@ -28,10 +28,24 @@
 
 import ModalView from 'views/modal';
 import Select from 'ui/select';
+import {hbs} from 'util/template';
 
 export default class MailMergePdfModalView extends ModalView {
 
-    template = 'crm:campaign/modals/mail-merge-pdf'
+    // language=Handlebars
+    template = hbs`
+        <div class="row">
+            <div class="cell col-md-6">
+                <div class="field" data-name="link">
+                    <select class="form-control" data-name="link">
+                        {{#each linkList}}
+                        <option value="{{./this}}">{{translate this category='links' scope='TargetList'}}</option>
+                        {{/each}}
+                    </select>
+                </div>
+            </div>
+        </div>
+    `
 
     data() {
         return {

@@ -31,6 +31,7 @@ import {StyleMap} from 'views/fields/enum';
 import RegExpPattern from 'helpers/reg-exp-pattern';
 import MultiSelect from 'ui/multi-select';
 import {BaseViewSchema} from 'views/fields/base';
+import {hbs} from 'util/template';
 
 export interface MultiEnumParams extends ArrayParams {
     /**
@@ -106,7 +107,15 @@ class MultiEnumFieldView<
 
     protected listTemplate = 'fields/array/list'
     protected detailTemplate = 'fields/array/detail'
-    protected editTemplate = 'fields/multi-enum/edit'
+
+    // language=Handlebars
+    protected editTemplate = hbs`
+        <input
+            data-name="{{name}}"
+            type="text"
+            class="{{#if viewObject.params.displayAsList}}as-list{{/if}}"
+        >
+    `
 
     readonly MAX_ITEM_LENGTH = 100
 

@@ -27,10 +27,21 @@
  ************************************************************************/
 
 import BaseNotificationItemView from 'views/notification/items/base';
+import {hbs} from 'util/template';
 
 class SystemNotificationItemView extends BaseNotificationItemView {
 
-    template = 'notification/items/system'
+    // language=Handlebars
+    template = hbs`
+        <div class="stream-head-container">
+            <div class="stream-head-text-container text-danger">
+                {{complexText message}}
+            </div>
+        </div>
+        <div class="stream-date-container">
+            <span class="small">{{{createdAt}}}</span>
+        </div>
+    `
 
     data() {
         return {

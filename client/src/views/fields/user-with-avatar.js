@@ -27,11 +27,25 @@
  ************************************************************************/
 
 import UserFieldView from 'views/fields/user';
+import {hbs} from 'util/template';
 
 class UserWithAvatarFieldView extends UserFieldView {
 
-    listTemplate = 'fields/user-with-avatar/list'
-    detailTemplate = 'fields/user-with-avatar/detail'
+    // language=Handlebars
+    listTemplate = hbs`
+        {{~#if idValue~}}
+        {{{avatar}}}<a href="#{{foreignScope}}/view/{{idValue}}" title="{{nameValue}}" class="text-default">{{nameValue}}</a>
+        {{~/if~}}
+    `
+
+    // language=Handlebars
+    detailTemplate = hbs`
+        {{#if idValue}}
+        {{{avatar}}}<a href="#{{foreignScope}}/view/{{idValue}}" class="{{#if linkClass}}{{linkClass}}{{/if}}">{{nameValue}}</a>
+        {{else}}
+            <span class="none-value">{{translate 'None'}}</span>
+        {{/if}}
+    `
 
     data() {
         const data = super.data();

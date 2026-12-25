@@ -27,8 +27,13 @@
  ************************************************************************/
 
 import SidePanelView from 'views/record/panels/side';
+import {hbs} from 'util/template';
 
 export default class extends SidePanelView {
 
-    template = 'role/record/panels/side'
+    // language=Handlebars
+    template = hbs`
+        {{~null~}}
+        <span class="text-danger">{{translate 'changesAfterClearCache' scope='Role' category='messages'}}</span>
+    `
 }

@@ -36,12 +36,12 @@ export default class PipelineFieldView extends LinkFieldView {
 
     // language=Handlebars
     listTemplate = hbs`
-        {{#if stringValue}}
+        {{~#if stringValue~}}
             <span
                 class="label label-md label-state label-{{style}}"
                 title="{{stringValue}}"
             >{{stringValue}}</span>
-        {{/if}}
+        {{~/if~}}
     `
 
     // language=Handlebars

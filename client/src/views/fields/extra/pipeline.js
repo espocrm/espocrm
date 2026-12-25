@@ -48,7 +48,7 @@ export default class PipelineFieldView extends LinkFieldView {
                 class=""
                 title="{{stringValue}}"
             >{{stringValue}}</span>
-        {{/if}}
+        {{~/if~}}
     `
 
     // language=Handlebars

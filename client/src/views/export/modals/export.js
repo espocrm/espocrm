@@ -28,12 +28,14 @@
 
 import ModalView from 'views/modal';
 import Model from 'model';
+import {hbs} from 'util/template';
 
 class ExportModalView extends ModalView {
 
     cssName = 'export-modal'
     className = 'dialog dialog-record'
-    template = 'export/modals/export'
+    // language=Handlebars
+    template = hbs`<div class="record no-side-margin">{{{record}}}</div>`
 
     shortcutKeys = {
         'Control+Enter': 'export'

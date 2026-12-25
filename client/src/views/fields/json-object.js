@@ -27,13 +27,28 @@
  ************************************************************************/
 
 import BaseFieldView from 'views/fields/base';
+import {hbs} from 'util/template';
 
 class JsonObjectFieldView extends BaseFieldView {
 
     type = 'jsonObject'
 
-    listTemplate = 'fields/json-object/detail'
-    detailTemplate = 'fields/json-object/detail'
+    // language=Handlebars
+    listTemplate = hbs`
+        {{~#if isNotEmpty~}}
+            <div class="complex-text">
+                {{complexText displayValue}}
+            </div>
+        {{~else~}}
+            {{#if valueIsSet~}}
+                <span class="none-value">{{translate 'None'}}</span>
+            {{~else~}}
+                <span class="loading-value"></span>
+            {{~/if}}
+        {{~/if~}}
+    `
+
+    detailTemplate = this.listTemplate
 
     data() {
         const data = super.data();

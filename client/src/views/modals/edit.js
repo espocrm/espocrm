@@ -32,13 +32,15 @@ import ModalView from 'views/modal';
 import Backbone from 'backbone';
 import DefaultsPopulator from 'helpers/model/defaults-populator';
 import ActionItemSetup from 'helpers/action-item-setup';
+import {hbs} from 'util/template';
 
 /**
  * A quick edit modal.
  */
 class EditModalView extends ModalView {
 
-    template = 'modals/edit'
+    // language=Handlebars
+    template = hbs`<div class="edit-container record no-side-margin">{{{edit}}}</div>`
 
     cssName = 'edit-modal'
     /** @protected */

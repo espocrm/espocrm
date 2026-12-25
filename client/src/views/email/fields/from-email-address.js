@@ -27,9 +27,14 @@
  ************************************************************************/
 
 import LinkFieldView from 'views/fields/link';
+import {hbs} from 'util/template';
 
 export default class extends LinkFieldView {
 
-    listTemplate = 'email/fields/from-email-address/detail'
-    detailTemplate = 'email/fields/from-email-address/detail'
+    // language=Handlebars
+    listTemplate = hbs`
+        {{~nameValue~}}
+    `
+
+    detailTemplate = this.listTemplate
 }

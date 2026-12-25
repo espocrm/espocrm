@@ -29,14 +29,39 @@
 import BaseFieldView from 'views/fields/base';
 import IntFieldView from 'views/fields/int';
 import AutoNumeric from 'autonumeric';
+import {hbs} from 'util/template';
 
 class RangeIntFieldView extends BaseFieldView {
 
     type = 'rangeInt'
 
-    listTemplate = 'fields/range-int/detail'
-    detailTemplate = 'fields/range-int/detail'
-    editTemplate = 'fields/range-int/edit'
+    // language=Handlebars
+    listTemplate = hbs`{{{value}}}`
+    detailTemplate = this.listTemplate
+
+    // language=Handlebars
+    editTemplate = hbs`
+        <div class="row">
+            <div class="col-sm-6 col-xs-6">
+                <input
+                    type="text"
+                    class="form-control"
+                    data-name="from{{ucName}}"
+                    value="{{fromValue}}"
+                    placeholder="{{translate 'From' scope=scope}}"
+                >
+            </div>
+            <div class="col-sm-6 col-xs-6">
+                <input
+                    type="text"
+                    class="form-control"
+                    data-name="to{{ucName}}"
+                    value="{{toValue}}"
+                    placeholder="{{translate 'To' scope=scope}}"
+                >
+            </div>
+        </div>
+    `
 
     validations = ['required', 'int', 'range', 'order']
 

@@ -29,10 +29,25 @@
 import ModalView from 'views/modal';
 import OptionsProvider from 'helpers/field/options-provider';
 import PipelinesHelper from 'helpers/misc/pipelines';
+import {hbs} from 'util/template';
 
 class KanbanMoveOverModalView extends ModalView {
 
-    template = 'modals/kanban-move-over'
+    // language=Handlebars
+    template = hbs`
+        <ul class="list-group no-side-margin">
+        {{#each optionDataList}}
+            <li class="list-group-item">
+                <a
+                    role="button"
+                    tabindex="0"
+                    data-action="move"
+                    data-value="{{value}}"
+                >{{label}}</a>
+            </li>
+        {{/each}}
+        </ul>
+    `
 
     /** @inheritDoc */
     backdrop = true

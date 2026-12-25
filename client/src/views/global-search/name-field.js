@@ -28,10 +28,15 @@
 
 import BaseFieldView from 'views/fields/base';
 import RecordModal from 'helpers/record-modal';
+import {hbs} from 'util/template';
 
 class GlobalSearchNameFieldView extends BaseFieldView {
 
-    listTemplate = 'global-search/name-field'
+    // language=Handlebars
+    listTemplate = hbs`
+        {{~{iconHtml}}}<a href="#{{scope}}/view/{{id}}" class="text-record">{{name}}</a>
+        {{~null~}}
+    `
 
     data() {
         const scope = this.model.attributes._scope;

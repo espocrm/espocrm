@@ -61,26 +61,26 @@ class AddressFieldView<
 
     // language=Handlebars
     protected detailTemplate = hbs`
-        {{#if formattedAddress}}
-        {{breaklines formattedAddress}}
-        {{/if}}
+        {{~#if formattedAddress~}}
+            {{breaklines formattedAddress}}
+        {{~/if~}}
 
-        {{#if isNone}}
-        <span class="none-value">{{translate 'None'}}</span>
-        {{/if}}
+        {{~#if isNone~}}
+            <span class="none-value">{{translate 'None'}}</span>
+        {{~/if~}}
 
-        {{#if isLoading}}
-        <span class="loading-value"></span>
-        {{/if}}
+        {{~#if isLoading~}}
+            <span class="loading-value"></span>
+        {{~/if~}}
 
-        {{#if viewMap}}
-        <div><a
-            href="{{viewMapLink}}"
-            data-action="viewMap"
-            class="small"
-            style="user-select: none;"
-        >{{translate 'View on Map'}}</a></div>
-        {{/if}}
+        {{~#if viewMap~}}
+            <div><a
+                href="{{viewMapLink}}"
+                data-action="viewMap"
+                class="small"
+                style="user-select: none;"
+            >{{translate 'View on Map'}}</a></div>
+        {{~/if~}}
     `
 
     protected listTemplate = this.detailTemplate
@@ -338,13 +338,13 @@ class AddressFieldView<
 
     // language=Handlebars
     protected listLinkTemplate = hbs`
-        {{#if formattedAddress}}
+        {{~#if formattedAddress~}}
             <a
                 href="#{{scope}}/view/{{model.id}}"
                 class="link"
                 data-id="{{model.id}}"
             >{{breaklines formattedAddress}}</a>
-        {{/if}}
+        {{~/if~}}
     `
 
     protected postalCodeField: string

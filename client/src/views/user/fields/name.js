@@ -27,11 +27,22 @@
  ************************************************************************/
 
 import PersonNameFieldView from 'views/fields/person-name';
+import {hbs} from 'util/template';
 
 export default class extends PersonNameFieldView {
 
-    listTemplate = 'user/fields/name/list-link'
-    listLinkTemplate = 'user/fields/name/list-link'
+    // language=Handlebars
+    listTemplate = hbs`
+        {{~{avatar}}}<a
+            href="#{{frontScope}}/view/{{model.id}}"
+            class="link{{#if isOwn}} text-warning{{/if}}"
+            data-id="{{model.id}}"
+            title="{{value}}"
+        >{{value}}</a>
+        {{~null~}}
+    `
+
+    listLinkTemplate = this.listTemplate
 
     data() {
         const model = /** @type {import('models/user').default} */this.model;

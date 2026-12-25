@@ -134,9 +134,9 @@ class CurrencyFieldView<
 
     // language=Handlebars
     protected listTemplate = hbs`
-        {{#if isNotEmpty}}
+        {{~#if isNotEmpty~}}
             <span title="{{value}} {{currencyValue}}"><span class="numeric-text">{{value}}</span> {{currencyValue}}</span>
-        {{/if}}
+        {{~/if~}}
     `
 
     // noinspection JSUnusedGlobalSymbols
@@ -170,27 +170,30 @@ class CurrencyFieldView<
     // noinspection JSUnusedGlobalSymbols
     // language=Handlebars
     protected listTemplate2 = hbs`
-        {{#if isNotEmpty}}
+        {{~#if isNotEmpty~}}
             <span title="{{currencySymbol}}{{value}}">{{currencySymbol}}<span class="numeric-text">{{value}}</span></span>
-        {{/if}}
+        {{~/if~}}
     `
 
     // noinspection JSUnusedGlobalSymbols
     // language=Handlebars
     protected listTemplate3 = hbs`
-        {{#if isNotEmpty}}
+        {{~#if isNotEmpty~}}
             <span title="{{currencySymbol}}{{value}}"><span class="numeric-text">{{value}}</span> {{currencySymbol}}</span>
-        {{/if}}
+        {{~/if~}}
     `
 
     // language=Handlebars
     protected detailTemplateNoCurrency = hbs`
-        {{#if isNotEmpty}}
+        {{~#if isNotEmpty~}}
             <span class="numeric-text">{{value}}</span>
-        {{else}}
-            {{#if valueIsSet}}<span class="none-value">{{translate 'None'}}</span>{{else}}
-            <span class="loading-value"></span>{{/if}}
-        {{/if}}
+        {{~else~}}
+            {{#if valueIsSet~}}
+                <span class="none-value">{{translate 'None'}}</span>
+            {{~else~}}
+                <span class="loading-value"></span>
+            {{~/if}}
+        {{~/if~}}
     `
 
     protected maxDecimalPlaces: number = 3

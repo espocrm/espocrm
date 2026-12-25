@@ -35,9 +35,9 @@ import {hbs} from 'util/template';
 class ColorFieldView extends BaseFieldView {
     // language=Handlebars
     listTemplate = hbs`
-        {{#if isNotNull}}
+        {{~#if isNotNull~}}
             <span class="fas fa-square" style="color: {{color}}"></span>
-        {{/if}}
+        {{~/if~}}
     `
 
     // language=Handlebars

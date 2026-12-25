@@ -30,6 +30,7 @@ import VarcharFieldView from 'views/fields/varchar';
 import Select from 'ui/select';
 import {BaseOptions, BaseParams, BaseViewSchema, FieldValidator} from 'views/fields/base';
 import intlTelInput from 'intl-tel-input';
+import {hbs} from 'util/template';
 
 /**
  * Parameters.
@@ -61,9 +62,169 @@ class PhoneFieldView<
 
     readonly type: string = 'phone'
 
-    protected editTemplate = 'fields/phone/edit'
-    protected detailTemplate = 'fields/phone/detail'
-    protected listTemplate = 'fields/phone/list'
+    // language=Handlebars
+    protected editTemplate = hbs`
+        <div class="phone-number-block-container">
+        {{#each phoneNumberData}}
+            <div class="input-group phone-number-block {{#if ../onlyPrimary}} only-primary {{/if}}">
+                {{#unless ../onlyPrimary}}
+                <span class="input-group-item">
+                    <select
+                        data-property-type="type"
+                        class="form-control radius-left"
+                    >{{options ../params.typeList type scope=../scope field=../name}}</select>
+                </span>
+                {{/unless}}
+                <span class="input-group-item input-group-item-middle input-phone-number-item">
+                    <input
+                        type="text"
+                        class="form-control phone-number numeric-text no-margin-shifting {{#if optOut}} text-strikethrough {{/if}} {{#if invalid}} text-danger {{/if}}"
+                        value="{{phoneNumber}}"
+                        autocomplete="espo-{{../name}}"
+                        maxlength={{../itemMaxLength}}
+                        spellcheck="false"
+                    >
+                </span>
+                {{#unless ../onlyPrimary}}
+                <span class="input-group-btn">
+                    <button
+                        class="btn btn-default btn-icon phone-property{{#if primary}} active{{/if}} hidden"
+                        type="button"
+                        data-action="switchPhoneProperty"
+                        data-property-type="primary"
+                        data-toggle="tooltip"
+                        data-placement="top"
+                        title="{{translate 'Primary' scope='PhoneNumber'}}"
+                    >
+                        <span class="fas fa-star fa-sm{{#unless primary}} text-muted{{/unless}}"></span>
+                    </button>
+                    <button
+                        class="btn btn-default btn-icon phone-property{{#if optOut}} active{{/if}}"
+                        type="button"
+                        data-action="switchPhoneProperty"
+                        data-property-type="optOut"
+                        data-toggle="tooltip"
+                        data-placement="top"
+                        title="{{translate 'Opted Out' scope='EmailAddress'}}"
+                    >
+                        <span class="fas fa-ban{{#unless optOut}} text-muted{{/unless}}"></span>
+                    </button>
+                    <button
+                        class="btn btn-default btn-icon radius-right phone-property{{#if invalid}} active{{/if}}"
+                        type="button"
+                        data-action="switchPhoneProperty"
+                        data-property-type="invalid"
+                        data-toggle="tooltip"
+                        data-placement="top"
+                        title="{{translate 'Invalid' scope='EmailAddress'}}"
+                    >
+                        <span class="fas fa-exclamation-circle{{#unless invalid}} text-muted{{/unless}}"></span>
+                    </button>
+                    <button
+                        class="btn btn-link btn-icon hidden"
+                        type="button"
+                        tabindex="-1"
+                        data-action="removePhoneNumber"
+                        data-toggle="tooltip"
+                        data-placement="top"
+                        title="{{translate 'Remove'}}"
+                    >
+                        <span class="fas fa-times"></span>
+                    </button>
+                </span>
+                {{/unless}}
+            </div>
+        {{/each}}
+        </div>
+
+        {{#unless onlyPrimary}}
+            <button
+                class="btn btn-default btn-icon"
+                type="button"
+                data-action="addPhoneNumber"
+            ><span class="fas fa-plus"></span></button>
+        {{/unless}}
+    `
+
+    // language=Handlebars
+    protected detailTemplate = hbs`
+        {{#if phoneNumberData}}
+            {{#each phoneNumberData}}
+                <div>
+                    {{~#if invalid~}}
+                        <span
+                            class="fas fa-exclamation-circle fa-sm text-muted"
+                            title="{{translate 'Invalid' scope='EmailAddress'}}"
+                        ></span>
+                        {{~null~}}<span style="user-select: none">&nbsp;</span>{{~null~}}
+                    {{/if~}}
+                    {{~#unless invalid~}}
+                    {{~#unless erased~}}
+                    <a
+                        href="tel:{{valueForLink}}"
+                        data-phone-number="{{valueForLink}}"
+                        data-action="dial"
+                        style="display: inline-block;"
+                        class="selectable"
+                    >
+                    {{~/unless~}}
+                    {{~/unless~}}
+                    <span
+                        class="{{#if optOut}} text-strikethrough {{/if}}"
+                    >{{phoneNumber}}</span>
+                    {{#unless invalid}}
+                    {{#unless erased}}
+                    </a>
+                    {{/unless}}
+                    {{/unless}}
+                    {{#if type}}
+                    <span class="text-muted small">{{translateOption type scope=../scope field=../name}}</span>
+                    {{/if}}
+                </div>
+            {{/each}}
+        {{else}}
+            {{#if value}}
+            {{#if lineThrough}}<s>{{/if}}<a
+                    href="tel:{{valueForLink}}"
+                    data-phone-number="{{valueForLink}}"
+                    data-action="dial"
+                    class="selectable"
+                >{{value}}</a>{{#if lineThrough}}</s>{{/if}}
+            {{else}}
+                {{#if valueIsSet}}<span class="none-value">{{translate 'None'}}</span>{{else}}
+                <span class="loading-value"></span>{{/if}}
+            {{/if}}
+        {{/if}}
+    `
+
+    // language=Handlebars
+    protected listTemplate = hbs`
+        {{~#if isErased~}}
+            {{value}}
+        {{~else~}}
+        {{#unless isInvalid~}}
+            <a
+                href="tel:{{valueForLink}}"
+                data-phone-number="{{valueForLink}}"
+                data-action="dial"
+                title="{{value}}"
+                class="selectable text-default"
+            ><span
+                class="{{#if isOptedOut}} text-strikethrough {{/if}}"
+            >{{value}}</span></a>
+        {{~else~}}
+            <span
+                class="fas fa-exclamation-circle fa-sm text-muted"
+                title="{{translate 'Invalid' scope='EmailAddress'}}"
+            ></span>
+            {{~null~}}<span style="user-select: none">&nbsp;</span>{{~null~}}
+            <span
+                title="{{value}}"
+                class="text-soft {{#if isOptedOut}} text-strikethrough {{/if}}"
+            >{{value}}</span>
+        {{~/unless}}
+        {{~/if~}}
+    `
 
     protected validations: (FieldValidator | string)[] = [
         'required',

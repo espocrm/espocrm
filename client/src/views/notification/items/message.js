@@ -30,10 +30,27 @@ import BaseNotificationItemView from 'views/notification/items/base';
 import DOMPurify from 'dompurify';
 import MailtoHelper from 'helpers/misc/mailto';
 import Ui from 'ui';
+import {hbs} from 'util/template';
 
 class MessageNotificationItemView extends BaseNotificationItemView {
 
-    template = 'notification/items/message'
+    // language=Handlebars
+    template = hbs`
+        <div class="stream-head-container">
+            <div class="avatar-container">
+                {{{avatar}}}
+            </div>
+            <div class="stream-head-text-container">
+                <span class="{{style}} message">
+                    {{{message}}}
+                </span>
+            </div>
+        </div>
+
+        <div class="stream-date-container">
+            <span class="small">{{{createdAt}}}</span>
+        </div>
+    `
 
     data() {
         return {

@@ -28,12 +28,18 @@
 
 import RelationshipPanelView from 'views/record/panels/relationship';
 import MultiCollection from 'multi-collection';
+import {hbs} from 'util/template';
 
 export default class TargetListOptedOutPanelView extends RelationshipPanelView {
 
     name = 'optedOut'
 
-    template = 'crm:target-list/record/panels/opted-out'
+    // language=Handlebars
+    template = hbs`
+        <div class="list-container">
+            {{{list}}}
+        </div>
+    `
 
     scopeList = ['Contact', 'Lead', 'User', 'Account']
 

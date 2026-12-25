@@ -27,13 +27,29 @@
  ************************************************************************/
 
 import BaseFieldView from 'views/fields/base';
+import {hbs} from 'util/template';
 
 class PasswordFieldView extends BaseFieldView {
 
     type = 'password'
 
-    detailTemplate = 'fields/password/detail'
-    editTemplate = 'fields/password/edit'
+    // language=Handlebars
+    detailTemplate = hbs`**********`
+
+    // language=Handlebars
+    editTemplate = hbs`
+        {{#unless isNew}}
+        <a role="button" tabindex="0" data-action="change">{{translate 'change'}}</a>
+        {{/unless}}
+        <input
+            type="password"
+            class="main-element form-control{{#unless isNew}} hidden{{/unless}}"
+            data-name="{{name}}"
+            value="{{value}}"
+            autocomplete="new-password"
+            {{#if params.maxLength}} maxlength="{{params.maxLength}}"{{/if}}
+        >
+    `
 
     validations = ['required', 'confirm']
 

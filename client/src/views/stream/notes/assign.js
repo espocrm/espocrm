@@ -27,12 +27,33 @@
  ************************************************************************/
 
 import NoteStreamView from 'views/stream/note';
+import {hbs} from 'util/template';
 
 /** @module views/stream/notes/assign */
 
 class AssignNoteStreamView extends NoteStreamView {
 
-    template = 'stream/notes/assign'
+    // language=Handlebars
+    template = hbs`
+        {{#unless noEdit}}
+        <div class="pull-right right-container">
+        {{{right}}}
+        </div>
+        {{/unless}}
+
+        <div class="stream-head-container">
+            <div class="avatar-container">
+                {{{avatar}}}
+            </div>
+            <div class="stream-head-text-container">
+                {{#if iconHtml}}{{{iconHtml}}}{{/if}}<span class="message">{{{message}}}</span>
+            </div>
+        </div>
+        <div class="stream-date-container">
+            <a class="small" href="#Note/view/{{model.id}}">{{{createdAt}}}</a>
+        </div>
+    `
+
     messageName = 'assign'
 
     init() {

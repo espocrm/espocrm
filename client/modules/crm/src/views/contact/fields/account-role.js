@@ -27,11 +27,16 @@
  ************************************************************************/
 
 import VarcharFieldView from 'views/fields/varchar';
+import {hbs} from 'util/template';
 
 export default class ContactAccountRoleFieldView extends VarcharFieldView {
 
-    detailTemplate = 'crm:contact/fields/account-role/detail'
-    listTemplate = 'crm:contact/fields/account-role/detail'
+    // language=Handlebars
+    detailTemplate = hbs`
+        {{~#if accountIsInactive}}<del>{{/if}}<span title="{{value}}">{{value}}</span>{{#if accountIsInactive}}</del>{{/if~}}
+    `
+
+    listTemplate = this.detailTemplate
 
     setup() {
         super.setup();

@@ -27,12 +27,26 @@
  ************************************************************************/
 
 import BaseNotificationItemView from 'views/notification/items/base';
+import {hbs} from 'util/template';
 
 class AssignNotificationItemView extends BaseNotificationItemView {
 
     messageName = 'assign'
 
-    template = 'notification/items/assign'
+    // language=Handlebars
+    template = hbs`
+        <div class="stream-head-container">
+            <div class="avatar-container">
+                {{{avatar}}}
+            </div>
+            <div class="stream-head-text-container message">
+                {{{message}}}
+            </div>
+        </div>
+        <div class="stream-date-container">
+            <span class="small">{{{createdAt}}}</span>
+        </div>
+    `
 
     setup() {
         const data = this.model.get('data') || {};

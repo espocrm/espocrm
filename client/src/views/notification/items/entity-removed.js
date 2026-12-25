@@ -27,12 +27,27 @@
  ************************************************************************/
 
 import BaseNotificationItemView from 'views/notification/items/base';
+import {hbs} from 'util/template';
 
 class EntityRemovedNotificationItemView extends BaseNotificationItemView {
 
     messageName = 'entityRemoved'
 
-    template = 'notification/items/entity-removed'
+    // language=Handlebars
+    template = hbs`
+        <div class="stream-head-container">
+            <div class="avatar-container">
+                {{{avatar}}}
+            </div>
+            <div class="stream-head-text-container">
+                <span class="message">{{{message}}}</span>
+            </div>
+        </div>
+
+        <div class="stream-date-container">
+            <span class="small">{{{createdAt}}}</span>
+        </div>
+    `
 
     setup() {
         const data = /** @type {Object.<string, *>} */this.model.get('data') || {};

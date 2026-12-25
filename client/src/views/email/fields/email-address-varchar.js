@@ -30,11 +30,45 @@ import BaseFieldView from 'views/fields/base';
 import EmailFromAddressFieldView from 'views/email/fields/from-address-varchar';
 import EmailEmailAddressFieldView from 'views/email/fields/email-address';
 import Autocomplete from 'ui/autocomplete';
+import {hbs} from 'util/template';
 
 class EmailAddressVarcharFieldView extends BaseFieldView {
 
     detailTemplate = 'email/fields/email-address-varchar/detail'
-    editTemplate = 'email/fields/email-address-varchar/edit'
+
+    // language=Handlebars
+    editTemplate = hbs`
+        <div class="link-container list-group"></div>
+        {{#if hasSelectAddress}}
+            <div class="input-group">
+                <input
+                    class="form-control"
+                    type="email"
+                    autocomplete="espo-{{name}}"
+                    spellcheck="false"
+                    maxlength="{{maxLength}}"
+                >
+                <div class="input-group-btn">
+                    <button
+                        data-action="selectAddress"
+                        class="btn btn-default btn-icon"
+                        type="button"
+                        tabindex="-1"
+                        title="{{translate 'Select'}}"
+                    ><i class="fas fa-angle-up"></i></button>
+                </div>
+            </div>
+        {{else}}
+            <input
+                class="form-control"
+                type="email"
+                autocomplete="espo-{{name}}"
+                spellcheck="false"
+                maxlength="{{maxLength}}"
+                title="{{translate 'Select'}}"
+            >
+        {{/if}}
+    `
 
     emailAddressRegExp = new RegExp(
         /^[-!#$%&'*+/=?^_`{|}~A-Za-z0-9]+(?:\.[-!#$%&'*+/=?^_`{|}~A-Za-z0-9]+)*/.source +

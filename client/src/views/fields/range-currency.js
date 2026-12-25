@@ -29,12 +29,40 @@
 import RangeFloatFieldView from 'views/fields/range-float';
 import CurrencyFieldView from 'views/fields/currency';
 import Select from 'ui/select';
+import {hbs} from 'util/template';
 
 class RangeCurrencyFieldView extends RangeFloatFieldView {
 
     type = 'rangeCurrency'
 
-    editTemplate = 'fields/range-currency/edit'
+    // language=Handlebars
+    editTemplate = hbs`
+        <div class="row">
+            <div class="col-sm-6 col-xs-6">
+                <input
+                    type="text"
+                    class="form-control"
+                    data-name="from{{ucName}}"
+                    value="{{fromValue}}"
+                    placeholder="{{translate 'From' scope=scope}}"
+                >
+            </div>
+            <div class="col-sm-6 col-xs-6">
+                <input
+                    type="text"
+                    class="form-control"
+                    data-name="to{{ucName}}"
+                    value="{{toValue}}"
+                    placeholder="{{translate 'To' scope=scope}}"
+                >
+            </div>
+            <div class="col-sm-12 col-xs-12">
+                <select data-name="{{currencyField}}" class="form-control">
+                    {{{options currencyList currencyValue}}}
+                </select>
+            </div>
+        </div>
+    `
 
     data() {
         return {

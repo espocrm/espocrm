@@ -35,7 +35,9 @@ export default class extends BaseFieldView {
 
     // language=Handlebars
     listTemplate = hbs`
+        {{~null~}}
         <span>{{{subField}}}</span>
+        {{~null~}}
     `
 
     prepare() {

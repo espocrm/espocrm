@@ -125,13 +125,13 @@ class LinkMultipleFieldView<
     // noinspection JSUnusedGlobalSymbols
     // language=Handlebars
     protected listLinkTemplate = hbs`
-        {{#if value}}
+        {{~#if value~}}
             <a
                 href="#{{scope}}/view/{{model.id}}"
                 class="link"
                 data-id="{{model.id}}"
             >{{{value}}}</a>
-        {{/if}}
+        {{~/if~}}
     `
 
     protected validations: (FieldValidator | string)[] = [

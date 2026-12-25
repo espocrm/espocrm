@@ -28,13 +28,33 @@
 
 import BaseFieldView from 'views/fields/base';
 import Select from 'ui/select';
+import {hbs} from 'util/template';
 
 export default class extends BaseFieldView {
 
     inlineEditDisabled = true
 
-    detailTemplate = 'email-template/fields/insert-field/detail'
-    editTemplate = 'email-template/fields/insert-field/edit'
+    // language=Handlebars
+    detailTemplate = hbs``
+
+    // language=Handlebars
+    editTemplate = hbs`
+        <div class="row">
+            <div class="col-sm-4 col-xs-6">
+                <select class="form-control" data-name="entityType"></select>
+            </div>
+            <div class="col-sm-6 col-xs-6">
+                <select class="form-control" data-name="field"></select>
+            </div>
+            <div class="col-sm-2 col-xs-6">
+                <button
+                    class="btn btn-default"
+                    type="button"
+                    data-action="insert"
+                >{{translate 'Insert'}}</button>
+            </div>
+        </div>
+    `
 
     data() {
         return {};

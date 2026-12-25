@@ -33,10 +33,16 @@ import ShortcutManager from 'helpers/site/shortcut-manager';
 import DebounceHelper from 'helpers/util/debounce';
 import WebSocketManager from 'web-socket-manager';
 import Utils from 'utils';
+import {hbs} from 'util/template';
 
 class CalendarPage extends View {
 
-    template = 'crm:calendar/calendar-page'
+    // language=Handlebars
+    template = hbs`
+        <div class="calendar-container no-window-scroll">
+            {{{calendar}}}
+        </div>
+    `
 
     //el = '#main'
 

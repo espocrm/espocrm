@@ -30,6 +30,7 @@
 
 import BaseFieldView, {BaseOptions, BaseParams, BaseViewSchema, FieldValidator} from 'views/fields/base';
 import AutoNumeric from 'autonumeric';
+import {hbs} from 'util/template';
 
 /**
  * Parameters.
@@ -70,10 +71,62 @@ class IntFieldView<
 
     readonly type: string = 'int'
 
-    protected listTemplate = 'fields/int/list'
-    protected detailTemplate = 'fields/int/detail'
-    protected editTemplate = 'fields/int/edit'
-    protected searchTemplate = 'fields/int/search'
+    // language=Handlebars
+    protected listTemplate = hbs`
+        {{~#if isNotEmpty~}}
+            <span title="{{value}}" class="numeric-text">{{value}}</span>
+        {{~/if~}}
+    `
+
+    // language=Handlebars
+    protected detailTemplate = hbs`
+        {{#if isNotEmpty}}<span class="numeric-text">{{value}}</span>{{else}}
+            {{#if valueIsSet}}<span class="none-value">{{translate 'None'}}</span>
+            {{else}}<span class="loading-value"></span>{{/if}}
+        {{/if}}
+    `
+
+    // language=Handlebars
+    protected editTemplate = hbs`
+        <input
+            type="text"
+            class="main-element form-control numeric-text"
+            data-name="{{name}}"
+            value="{{value}}"
+            autocomplete="espo-{{name}}"
+            pattern="[\\-]?[0-9]*"
+            {{#if params.maxLength}}maxlength="{{params.maxLength}}"{{/if}}
+        >
+    `
+
+    // language=Handlebars
+    protected searchTemplate = hbs`
+        <select class="form-control search-type input-sm">
+            {{options searchTypeList searchType field='intSearchRanges'}}
+        </select>
+        <input
+            type="text"
+            class="form-control input-sm hidden numeric-text"
+            data-name="{{name}}"
+            value="{{value}}"
+            pattern="[\\-]?[0-9]*"
+            {{#if params.maxLength}} maxlength="{{params.maxLength}}"{{/if}}
+            placeholder="{{translate 'Value'}}"
+            autocomplete="espo-{{name}}"
+            spellcheck="false"
+        >
+        <input
+            type="text"
+            class="form-control{{#ifNotEqual searchType 'between'}} hidden{{/ifNotEqual}} additional input-sm numeric-text"
+            data-name="{{name}}-additional"
+            value="{{value2}}"
+            pattern="[\\-]?[0-9]*"
+            {{#if params.maxLength}} maxlength="{{params.maxLength}}"{{/if}}
+            placeholder="{{translate 'Value'}}"
+            autocomplete="espo-{{name}}-additional"
+            spellcheck="false"
+        >
+    `
 
     protected validations: (FieldValidator | string)[] = [
         'required',

@@ -32,6 +32,7 @@ import {BaseOptions, BaseParams, BaseViewSchema} from 'views/fields/base';
 import Model from 'model';
 import Ui from 'ui';
 import Utils from 'utils';
+import {hbs} from 'util/template';
 
 let summernote: any;
 
@@ -92,9 +93,49 @@ class WysiwygFieldView <
 
     readonly type: string = 'wysiwyg'
 
-    protected listTemplate = 'fields/wysiwyg/detail'
-    protected detailTemplate = 'fields/wysiwyg/detail'
-    protected editTemplate = 'fields/wysiwyg/edit'
+    // language=Handlebars
+    protected listTemplate = hbs`
+        {{~#unless isPlain~}}
+            {{#if useIframe~}}
+                <div class="wysiwyg-iframe-container">
+                    <iframe
+                        frameborder="0"
+                        style="width: 100%; overflow-x: hidden; overflow-y: hidden;"
+                        class="hidden wysiwyg"
+                    ></iframe>
+                </div>
+            {{~else~}}
+                <div class="html-container">{{{value}}}</div>
+            {{~/if}}
+        {{~else~}}
+            <div class="plain complex-text hidden">{{complexText value}}</div>
+        {{~/unless~}}
+        {{#if isNone}}<span class="none-value">{{translate 'None'}}</span>{{/if~}}
+    `
+
+    protected detailTemplate = this.listTemplate
+
+    // language=Handlebars
+    protected editTemplate = hbs`
+        <textarea
+            class="main-element form-control hidden auto-height"
+            data-name="{{name}}"
+            {{#if params.maxLength}} maxlength="{{params.maxLength}}"{{/if}}
+            rows="{{rows}}"
+            style="resize: none;"
+        ></textarea>
+        <div class="summernote hidden"></div>
+        {{#if preview}}
+            <div class="preview-container{{#unless isPlain}} hidden{{/unless}}">
+                <a
+                    role="button"
+                    class="text-muted pull-right stream-post-preview{{#unless isNotEmpty}} hidden{{/unless}}"
+                    data-action="previewText"
+                    title="{{translate 'Preview'}}"
+                ><span class="fas fa-eye"></span></a>
+            </div>
+        {{/if}}
+    `
 
     protected height: number = 250
 

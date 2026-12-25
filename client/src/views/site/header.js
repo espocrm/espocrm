@@ -27,10 +27,12 @@
  ************************************************************************/
 
 import View from 'view';
+import {hbs} from 'util/template';
 
 class HeaderSiteView extends View {
 
-    template = 'site/header'
+    // language=Handlebars
+    template = hbs`<div id="navbar">{{{navbar}}}</div>`
 
     title = 'EspoCRM'
     navbarView = 'views/site/navbar'

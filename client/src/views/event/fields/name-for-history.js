@@ -27,10 +27,22 @@
  ************************************************************************/
 
 import VarcharFieldView from 'views/fields/varchar';
+import {hbs} from 'util/template';
 
 export default class extends VarcharFieldView {
 
-    listLinkTemplate = 'event/fields/name-for-history/list-link'
+    // language=Handlebars
+    listLinkTemplate = hbs`
+        {{~null~}}
+        <a
+            href="#{{model.entityType}}/view/{{model.id}}"
+            class="link"
+            data-id="{{model.id}}"
+            title="{{value}}"
+            {{#if strikethrough}}style="text-decoration: line-through;"{{/if}}
+        >{{#if value}}{{value}}{{else}}{{translate 'None'}}{{/if}}</a>
+        {{~null~}}
+    `
 
     data () {
         const data = super.data();

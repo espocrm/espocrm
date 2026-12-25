@@ -27,13 +27,22 @@
  ************************************************************************/
 
 import BaseFieldView from 'views/fields/base';
+import {hbs} from 'util/template';
 
 class MapFieldView extends BaseFieldView {
 
     type = 'map'
 
-    detailTemplate = 'fields/map/detail'
-    listTemplate = 'fields/map/detail'
+    // language=Handlebars
+    detailTemplate = hbs`
+        {{~#if hasAddress~}}
+            <div class="map"></div>
+        {{~else~}}
+            <span class="none-value">{{translate 'None'}}</span>
+        {{~/if~}}
+    `
+
+    listTemplate = this.detailTemplate
 
     /** @type {string} */
     addressField

@@ -28,10 +28,15 @@
 
 import ModalView from 'views/modal';
 import SearchManager from 'search-manager';
+import {hbs} from 'util/template';
 
 class ActionHistoryModalView extends ModalView {
 
-    template = 'modals/action-history'
+    // language=Handlebars
+    template = hbs`
+        <div class="search-container">{{{search}}}</div>
+        <div class="list-container">{{{list}}}</div>
+    `
 
     scope = 'ActionHistoryRecord'
     className = 'dialog dialog-record'

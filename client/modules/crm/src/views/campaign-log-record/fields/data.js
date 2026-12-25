@@ -27,10 +27,12 @@
  ************************************************************************/
 
 import BaseFieldView from 'views/fields/base';
+import {hbs} from 'util/template';
 
 export default class CampaignLogRecordDataFieldView extends BaseFieldView {
 
-    listTemplate = 'crm:campaign-log-record/fields/data/detail'
+    // language=Handlebars
+    listTemplate = hbs`{{{value}}}`
 
     getValueForDisplay() {
         let action = this.model.get('action');

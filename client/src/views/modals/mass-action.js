@@ -28,10 +28,16 @@
 
 import ModalView from 'views/modal';
 import Model from 'model';
+import {hbs} from 'util/template';
 
 class MassActionModalView extends ModalView {
 
-    template = 'modals/mass-action'
+    // language=Handlebars
+    template = hbs`
+        <div class="record no-side-margin">{{{record}}}</div>
+
+        <div class="well info-text">{{complexText infoText}}</div>
+    `
 
     className = 'dialog dialog-record'
     checkInterval = 4000

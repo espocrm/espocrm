@@ -27,12 +27,14 @@
  ************************************************************************/
 
 import ModalView from 'views/modal';
+import {hbs} from 'util/template';
 
 class LastViewedModalView extends ModalView {
 
     scope = 'ActionHistoryRecord'
     className = 'dialog dialog-record'
-    template = 'modals/last-viewed'
+    // language=Handlebars
+    template = hbs`<div class="list-container">{{{list}}}</div>`
     backdrop = true
 
     setup() {

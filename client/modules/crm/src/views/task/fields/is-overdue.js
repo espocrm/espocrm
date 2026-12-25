@@ -37,9 +37,9 @@ export default class extends BaseFieldView {
 
     // language=Handlebars
     templateContent = hbs`
-        {{~#if isOverdue}}
+        {{~#if isOverdue~}}
         <span class="label label-danger">{{translate "overdue" scope="Task"}}</span>
-        {{/if~}}
+        {{~/if~}}
     `
 
     data() {

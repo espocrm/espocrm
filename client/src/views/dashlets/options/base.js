@@ -29,10 +29,20 @@
 import ModalView from 'views/modal';
 import Model from 'model';
 import EditForModalRecordView from 'views/record/edit-for-modal';
+import {hbs} from 'util/template';
 
 class BaseDashletOptionsModalView extends ModalView {
 
-    template = 'dashlets/options/base'
+    // language=Handlebars
+    template = hbs`
+        <div class="no-side-margin">
+
+        <form id="dashlet-options">
+            <div class="middle record no-side-margin">{{{record}}}</div>
+        </form>
+
+        </div>
+    `
 
     cssName = 'options-modal'
     className = 'dialog dialog-record'

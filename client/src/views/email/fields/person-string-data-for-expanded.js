@@ -27,9 +27,21 @@
  ************************************************************************/
 
 import PersonStringData from 'views/email/fields/person-string-data';
+import {hbs} from 'util/template';
 
 // noinspection JSUnusedGlobalSymbols
 export default class extends PersonStringData {
 
-    listTemplate = 'email/fields/person-string-data/list-for-expanded'
+    // language=Handlebars
+    listTemplate = hbs`
+        {{~null~}}
+        <span title="{{value}}">{{value}}</span>
+        <span class="list-icon-container"{{#unless isReplied}} style="display: none;"{{/unless}}>
+            <span
+                class="fas icon-is-replied fa-sm text-muted icon-flip-horizontal"
+                title="{{translate 'isReplied' category='fields' scope='Email'}}"
+            ></span>
+        </span>
+        {{~null~}}
+    `
 }

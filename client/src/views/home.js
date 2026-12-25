@@ -27,10 +27,12 @@
  ************************************************************************/
 
 import View from 'view';
+import {hbs} from 'util/template';
 
 class HomeView extends View {
 
-    template = 'home'
+    // language=Handlebars
+    template = hbs`<div class="home-content">{{{content}}}</div>`
 
     setup() {
         const viewName = this.getMetadata().get(['clientDefs', 'Home', 'view']) ||

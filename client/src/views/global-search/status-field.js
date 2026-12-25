@@ -33,9 +33,9 @@ export default class extends BaseFieldView {
 
     // language=Handlebars
     listTemplate = hbs`
-        {{~#if stringValue}}
+        {{~#if stringValue~}}
             <span class="label label-sm label-state label-{{style}}">{{stringValue}}</span>
-        {{/if~}}
+        {{~/if~}}
     `
 
     data() {

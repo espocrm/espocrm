@@ -27,12 +27,27 @@
  ************************************************************************/
 
 import ModalView from 'views/modal';
+import {hbs} from 'util/template';
 
 export default class extends ModalView {
 
     cssName = 'select-folder-modal'
 
-    template = 'email-account/modals/select-folder'
+    // language=Handlebars
+    template = hbs`
+        {{#unless folders}}
+            {{translate 'No Data'}}
+        {{/unless}}
+        <ul class="list-group no-side-margin array-add-list-group">
+        {{#each folders}}
+            <li class="list-group-item">
+                <a role="button" data-value="{{./this}}" data-action="select" class="text-bold">
+                {{./this}}
+                </a>
+            </li>
+        {{/each}}
+        </ul>
+    `
 
     data() {
         return {

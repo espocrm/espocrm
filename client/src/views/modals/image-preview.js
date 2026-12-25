@@ -27,12 +27,18 @@
  ************************************************************************/
 
 import ModalView from 'views/modal';
+import {hbs} from 'util/template';
 
 let Exif;
 
 class ImagePreviewModalView extends ModalView {
 
-    template = 'modals/image-preview'
+    // language=Handlebars
+    template = hbs`
+        <div style="text-align: center;" class="image-container">
+            <img src="{{url}}" style="max-width: 100%;">
+        </div>
+    `
 
     cssName = 'image-preview'
     size = ''

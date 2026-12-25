@@ -27,10 +27,15 @@
  ************************************************************************/
 
 import MainView from 'views/main';
+import {hbs} from 'util/template';
 
 class MergeView extends MainView {
 
-    template = 'merge'
+    // language=Handlebars
+    template = hbs`
+        <div class="page-header">{{{header}}}</div>
+        <div class="body">{{{body}}}</div>
+    `
 
     name = 'Merge'
 

@@ -28,10 +28,24 @@
 
 import ModalView from 'views/modal';
 import Model from 'model';
+import {hbs} from 'util/template';
 
 class ExportIdleModalView extends ModalView {
 
-    template = 'export/modals/idle'
+    // language=Handlebars
+    template = hbs`
+        <div class="record no-side-margin">{{{record}}}</div>
+
+        <div class="well info-text">{{complexText infoText}}</div>
+
+        <div class="margin-top download-container hidden">
+            <button
+                type="button"
+                class="btn btn-default download-button"
+                data-action="download"
+            >{{translate 'Download'}}</button>
+        </div>
+    `
 
     className = 'dialog dialog-record'
     checkInterval = 4000

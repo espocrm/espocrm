@@ -33,7 +33,7 @@ export default class CurrencyRecordRateRateFieldView extends DecimalFieldView {
 
     // language=Handlebars
     listTemplate = hbs`
-        {{#if isNotEmpty~}}
+        {{~#if isNotEmpty~}}
             <span class="text-soft">{{targetCode}} = </span>
             <span class="numeric-text">{{value}}</span>
             <span class="text-soft">{{baseCode}}</span>

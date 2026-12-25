@@ -30,12 +30,34 @@ import Autocomplete from 'ui/autocomplete';
 import TabsHelper from 'helpers/site/tabs';
 import SiteNavbarItemView from 'views/site/navbar/item';
 import WindowPanelHelper from 'helpers/site/window-panel-helper';
+import {hbs} from 'util/template';
 
 /** @module views/global-search/global-search */
 
 class GlobalSearchView extends SiteNavbarItemView {
 
-    template = 'global-search/global-search'
+    // language=Handlebars
+    template = hbs`
+        <div class="input-group has-feedback">
+            <input
+                type="search"
+                class="form-control global-search-input"
+                placeholder="{{translate 'Search'}}"
+                autocomplete="espo-global-search"
+                spellcheck="false"
+            >
+            {{#if hasSearchButton}}
+            <div class="input-group-btn">
+                <a
+                    class="btn btn-link global-search-button"
+                    data-action="search"
+                    title="{{translate 'Search'}}"
+                ><span class="fas fa-search fa-sm icon"></span></a>
+            </div>
+            {{/if}}
+        </div>
+        <div class="global-search-panel-container"></div>
+    `
 
     /**
      * @private

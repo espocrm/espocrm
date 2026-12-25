@@ -27,10 +27,24 @@
  ************************************************************************/
 
 import View from 'view';
+import {hbs} from 'util/template';
 
 class OptInConfirmationExpiredView extends View {
 
-    template = 'lead-capture/opt-in-confirmation-expired'
+    // language=Handlebars
+    template = hbs`
+        <div class="container content">
+            <div class="block-center-md">
+                <div class="panel panel-success">
+                    <div class="panel-body">
+                        <p>
+                            {{defaultMessage}}
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    `
 
     setup() {
         this.resultData = this.options.resultData;

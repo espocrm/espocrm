@@ -27,9 +27,22 @@
  ************************************************************************/
 
 import BaseFieldView from 'views/fields/base';
+import {hbs} from 'util/template';
 
 export default class extends BaseFieldView {
 
-    listTemplate = 'email/fields/icon/detail'
-    detailTemplate = 'email/fields/icon/detail'
+    // language=Handlebars
+    listTemplate = hbs`
+        {{~null~}}
+        <span
+            class="fas fa-envelope action text-muted"
+            data-action="quickView"
+            data-id="{{model.id}}"
+            style="cursor: pointer; margin-left: -7px; top: 2px;"
+            title="{{translate 'View'}}"
+        ></span>
+        {{~null~}}
+    `
+
+    detailTemplate = this.listTemplate
 }

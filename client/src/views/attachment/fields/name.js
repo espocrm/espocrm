@@ -27,10 +27,14 @@
  ************************************************************************/
 
 import VarcharFieldView from 'views/fields/varchar';
+import {hbs} from 'util/template';
 
 export default class extends VarcharFieldView {
 
-    detailTemplate = 'attachment/fields/name/detail'
+    // language=Handlebars
+    detailTemplate = hbs`
+        <span class="fas fa-paperclip small"></span> <a href="{{url}}" target="_blank">{{value}}</a>
+    `
 
     data() {
         const data = super.data();

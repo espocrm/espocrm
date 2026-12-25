@@ -34,6 +34,7 @@ import $ from 'jquery';
 import SelectRelatedHelper from 'helpers/record/select-related';
 import CreateRelatedHelper from 'helpers/record/create-related';
 import Utils from 'utils';
+import {hbs} from 'util/template';
 
 /**
  * A related-list modal.
@@ -42,7 +43,11 @@ import Utils from 'utils';
  */
 class RelatedListModalView extends ModalView {
 
-    template = 'modals/related-list'
+    // language=Handlebars
+    template = hbs`
+        <div class="search-container">{{{search}}}</div>
+        <div class="list-container">{{{list}}}</div>
+    `
 
     className = 'dialog dialog-record'
     searchPanel = true

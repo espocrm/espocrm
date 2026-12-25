@@ -29,10 +29,26 @@
 /** @module views/search/filter */
 
 import View from 'view';
+import {hbs} from 'util/template';
 
 class FilterView extends View {
 
-    template = 'search/filter'
+    // language=Handlebars
+    template = hbs`
+        <div class="form-group">
+            <a
+                role="button"
+                tabindex="0"
+                class="remove-filter pull-right"
+                data-name="{{name}}"
+            >{{#unless notRemovable}}<i class="fas fa-times"></i>{{/unless}}</a>
+            <label
+                class="control-label"
+                data-name="{{name}}"
+            >{{translate name category='fields' scope=scope}}</label>
+            <div class="field" data-name="{{name}}">{{{field}}}</div>
+        </div>
+    `
 
     data() {
         return {

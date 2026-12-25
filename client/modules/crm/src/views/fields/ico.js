@@ -32,7 +32,8 @@ import {hbs} from 'util/template';
 export default class IcoFieldView extends BaseFieldView {
 
     // language=Handlebars
-    templateContent = hbs`{{! ~}}
+    templateContent = hbs`
+        {{~null~}}
         <span
             class="{{iconClass}} text-muted action icon"
             style="cursor: pointer"
@@ -41,7 +42,8 @@ export default class IcoFieldView extends BaseFieldView {
             data-id="{{id}}"
             {{#if notRelationship}}data-scope="{{scope}}"{{/if}}
         ></span>
-    {{~!}}`
+        {{~null~}}
+    `
 
     data() {
         return {

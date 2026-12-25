@@ -30,6 +30,7 @@ import BaseFieldView, {BaseOptions, BaseParams, BaseViewSchema} from 'views/fiel
 import MailtoHelper from 'helpers/misc/mailto';
 import TextPreviewModalView from 'views/modals/text-preview';
 import Ui from 'ui';
+import {hbs} from 'util/template';
 
 /**
  * Parameters.
@@ -110,10 +111,87 @@ class TextFieldView<
 
     readonly type: string = 'text'
 
-    protected listTemplate = 'fields/text/list'
-    protected detailTemplate = 'fields/text/detail'
-    protected editTemplate = 'fields/text/edit'
-    protected searchTemplate = 'fields/text/search'
+    // language=Handlebars
+    protected listTemplate = hbs`
+        {{~#if isNotEmpty~}}
+        <div
+            class="complex-text-container{{#if isCut}} cut{{/if}}"
+            {{#if cutHeight}} style="max-height: {{cutHeight}}px;"{{/if}}
+        ><div
+            class="complex-text"
+        >{{#unless displayRawText}}{{#if htmlValue}}{{{htmlValue}}}{{else}}{{complexText value}}{{/if}}{{else}}{{breaklines value}}{{/unless}}</div></div>
+        {{~#if isCut}}<div
+            class="see-more-container hidden"
+        ><a
+            role="button"
+            tabindex="0"
+            data-action="seeMoreText"
+        ><span class="fas fa-sm fa-chevron-down"></span> <span class="text">{{translate 'See more'}}</span></a></div>{{/if}}
+        {{~/if~}}
+    `
+
+    // language=Handlebars
+    protected detailTemplate = hbs`
+        {{#if isNotEmpty}}
+        <div
+            class="complex-text-container{{#if isCut}} cut{{/if}}"
+            {{#if cutHeight}} style="max-height: {{cutHeight}}px;"{{/if}}
+        >
+            <div class="complex-text">{{#unless displayRawText}}{{#if htmlValue}}{{{htmlValue}}}{{else}}{{complexText value}}{{/if}}{{else}}{{breaklines value}}{{/unless}}</div>
+        </div>
+        {{#if isCut}}
+        <div class="see-more-container hidden">
+            <a
+                role="button"
+                tabindex="0"
+                data-action="seeMoreText"
+            ><span class="fas fa-sm fa-chevron-down"></span> <span class="text">{{translate 'See more'}}</span></a>
+        </div>
+        {{/if}}
+        {{else}}
+            {{#if valueIsSet}}<span class="none-value">{{translate 'None'}}</span>{{else}}
+            <span class="loading-value"></span>{{/if}}
+        {{/if}}
+    `
+
+    // language=Handlebars
+    protected editTemplate = hbs`
+        <textarea
+            class="main-element form-control auto-height"
+            data-name="{{name}}"
+            {{#if params.maxLength}}maxlength="{{params.maxLength}}"{{/if}}
+            rows="{{rows}}"
+            autocomplete="espo-{{name}}"
+            style="resize: {{#unless noResize}} vertical{{else}}none{{/unless}};"
+        >{{value}}</textarea>
+        {{#if preview}}
+            <div>
+                <a
+                    role="button"
+                    class="text-muted pull-right stream-post-preview{{#unless isNotEmpty}} hidden{{/unless}}"
+                    data-action="previewText"
+                    title="{{translate 'Preview'}}"
+                ><span class="fas fa-eye"></span></a>
+            </div>
+        {{/if}}
+    `
+
+    // language=Handlebars
+    protected searchTemplate = hbs`
+        <select class="form-control search-type input-sm">
+            {{options searchTypeList searchType field='varcharSearchRanges'}}
+        </select>
+        <input
+            type="text"
+            class="main-element form-control input-sm"
+            data-name="{{name}}"
+            value="{{searchData.value}}"
+            {{#if params.maxLength}}maxlength="{{params.maxLength}}"{{/if}}
+            {{#if params.size}} size="{{params.size}}"{{/if}}
+            autocomplete="espo-{{name}}"
+            placeholder="{{translate 'Value'}}"
+        >
+    `
 
     /**
      * Show-more is applied.

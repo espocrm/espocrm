@@ -28,10 +28,17 @@
 
 import BaseFieldView from 'views/fields/base';
 import RecordModal from 'helpers/record-modal';
+import {hbs} from 'util/template';
 
 export default class extends BaseFieldView {
 
-    detailTemplate = 'email/fields/create-event/detail'
+    // language=Handlebars
+    detailTemplate = hbs`
+        <button
+            class="btn btn-default"
+            data-action="createEvent"
+        >{{translate 'Create Meeting' scope='Meeting'}}</button>
+    `
 
     eventEntityType = 'Meeting'
 

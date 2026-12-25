@@ -29,12 +29,30 @@
 import Select from 'ui/select';
 import moment from 'moment';
 import BaseFieldView from 'views/fields/base';
+import {hbs} from 'util/template';
 
 class MeetingRemindersField extends BaseFieldView {
 
-    detailTemplate = 'crm:meeting/fields/reminders/detail'
-    listTemplate = 'crm:meeting/fields/reminders/detail'
-    editTemplate = 'crm:meeting/fields/reminders/edit'
+    // language=Handlebars
+    detailTemplate = hbs`
+        {{~#if value~}}
+            {{{value}}}
+        {{~else~}}
+            <span class="none-value">{{translate 'None'}}</span>
+        {{~/if~}}
+    `
+
+    listTemplate = this.detailTemplate
+
+    // language=Handlebars
+    editTemplate = hbs`
+        <div class="reminders-container"></div>
+        <button
+            data-action="addReminder"
+            class="btn btn-default"
+            type="button"
+        ><span class="fas fa-plus"></span></button>
+    `
 
     /**
      * @private

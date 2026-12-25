@@ -28,11 +28,24 @@
 
 import BaseFieldView from 'views/fields/base';
 import Select from 'ui/select';
+import {hbs} from 'util/template';
 
 export default class extends BaseFieldView {
 
     detailTemplate = 'email/fields/email-address-varchar/detail'
-    editTemplate = 'email/fields/compose-from-address/edit'
+
+    // language=Handlebars
+    editTemplate = hbs`
+        {{#if list.length}}
+            <select data-name="{{name}}" class="form-control main-element">
+            {{#each list}}
+                <option value="{{./this}}"{{#ifEqual ../value this}} selected{{/ifEqual}}>{{./this}}</option>
+            {{/each}}
+        </select>
+        {{else}}
+            {{{noSmtpMessage}}}
+        {{/if}}
+    `
 
     data() {
         let noSmtpMessage = this.translate('noSmtpSetup', 'messages', 'Email');

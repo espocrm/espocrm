@@ -27,10 +27,15 @@
  ************************************************************************/
 
 import View from 'view';
+import {hbs} from 'util/template';
 
 class GlobalSearchScopeBadgeView extends View {
 
-    template = 'global-search/scope-badge'
+    // language=Handlebars
+    template = hbs`
+        {{~null~}}
+        <span class="text-muted">{{{label}}}</span>
+    `
 
     data() {
         return {
