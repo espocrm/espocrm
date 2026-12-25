@@ -862,43 +862,6 @@ class App {
             return 'client/custom/modules/' + mod + '/' + getResourceInnerPath(type, path);
         };
 
-        /**
-         * @param {string} name
-         * @return {boolean}
-         */
-        const isTemplateModule = (name) => {
-            return templateModulePaths.some(path => {
-                return name === path || path.endsWith('/') && name.startsWith(path);
-            });
-        };
-
-        const templatePromises = {};
-
-        /**
-         * @param {string} name
-         * @return {Promise}
-         */
-        const loadTemplateModule = (name) => {
-            if (name in templatePromises) {
-                return templatePromises[name];
-            }
-
-            const promise = new Promise(resolve => {
-                const loadFromFile = () => {
-                    const path = getResourcePath('template', name);
-
-                    this.loader.require('res!' + path, resolve);
-                };
-
-                // Falls back to the file if the template is not yet moved to a module.
-                this.loader.require('templates/' + name, resolve, loadFromFile);
-            });
-
-            templatePromises[name] = promise;
-
-            return promise;
-        };
-
         this.viewFactory = new BullFactory({
             defaultViewName: 'views/base',
             helper: helper,
@@ -906,8 +869,17 @@ class App {
             resources: {
                 loaders: {
                     template: (name, callback) => {
-                        if (isTemplateModule(name)) {
-                            loadTemplateModule(name).then(callback);
+                        // All core templates are in ES modules.
+                        if (!name.includes(':')) {
+                            let path = name;
+
+                            if (name.includes('.')) {
+                                console.warn(`${name}: template name should use slashes for a directory separator.`);
+
+                                path = name.split('.').join('/');
+                            }
+
+                            this.loader.require('templates/' + path, callback);
 
                             return;
                         }
@@ -1683,19 +1655,3 @@ Object.assign(App.prototype, Events);
 App.extend = BullView.extend;
 
 export default App;
-
-/**
- * Core templates stored as ES modules (in `templates`) that can be referenced by name for backward compatibility.
- * A path with a trailing slash is a directory, one without is a specific template.
- */
-const templateModulePaths = [
-    'detail',
-    'edit',
-    'email/fields/',
-    'errors/',
-    'fields/',
-    'list',
-    'logout-wait',
-    'record/',
-    'stream/notes/',
-];
