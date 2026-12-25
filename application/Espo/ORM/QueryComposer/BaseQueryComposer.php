@@ -1967,10 +1967,7 @@ abstract class BaseQueryComposer implements QueryComposer
         $leftColumnPart = $this->quoteColumn("$fromAlias." . $this->toDb($key));
         $rightColumnPart = $this->quoteColumn("$alias." . $this->toDb($foreignKey));
 
-        $hasDeleted = $this->metadata
-            ->getDefs()
-            ->tryGetEntity($foreignEntityType)
-            ?->hasAttribute(Attribute::DELETED);
+        $hasDeleted = $this->hasDeleted($foreignEntityType);
 
         $tablePart = $this->quoteIdentifier($table);
         $aliasPart = $this->quoteIdentifier($alias);
@@ -1978,10 +1975,9 @@ abstract class BaseQueryComposer implements QueryComposer
         $part = "JOIN $tablePart AS $aliasPart ON $leftColumnPart = $rightColumnPart";
 
         if ($hasDeleted) {
-            $deletedColumnPart = $this->quoteColumn("$alias." . Attribute::DELETED);
-            $deletedValuePart = $this->quote(false);
+            $notDeletedPart = $this->composeNotDeletedPart($alias);
 
-            $part .= " AND $deletedColumnPart = $deletedValuePart";
+            $part .= " AND $notDeletedPart";
         }
 
         return $part;
@@ -3359,13 +3355,18 @@ abstract class BaseQueryComposer implements QueryComposer
                 if (!$onlyMiddle) {
                     $rightKeyColumn = $this->quoteColumn("$alias." . $this->toDb($foreignKey));
                     $middleDistantKeyColumn = $this->quoteColumn("$midAlias." . $this->toDb($distantKey));
-                    $rightDeletedColumn = $this->quoteColumn("$alias.deleted");
 
-                    $sql .= " {$prefixPart}JOIN " . $this->quoteIdentifier($distantTable) . " AS " .
-                        $this->quoteIdentifier($alias)
-                        . " ON $rightKeyColumn = $middleDistantKeyColumn"
-                        . " AND "
-                        . "$rightDeletedColumn = " . $this->quote(false);
+                    $joinTargetPart = $this->quoteIdentifier($distantTable);
+                    $aliasPart = $this->quoteIdentifier($alias);
+
+                    $sql .=
+                        " {$prefixPart}JOIN $joinTargetPart AS $aliasPart ON $rightKeyColumn = $middleDistantKeyColumn";
+
+                    if ($this->hasDeleted($foreignEntityType)) {
+                        $notDeletedPart = $this->composeNotDeletedPart($alias);
+
+                        $sql .= " AND $notDeletedPart";
+                    }
                 }
 
                 return $sql;
@@ -3377,13 +3378,17 @@ abstract class BaseQueryComposer implements QueryComposer
 
                 $leftIdColumn = $this->quoteColumn("$fromAlias." . $this->toDb(Attribute::ID));
                 $rightIdColumn = $this->quoteColumn("$alias." . $this->toDb($foreignKey));
-                $leftDeletedColumn = $this->quoteColumn("$alias.deleted");
 
-                $sql =
-                    "{$prefixPart}JOIN " . $this->quoteIdentifier($distantTable) . " AS "
-                    . $this->quoteIdentifier($alias) . " ON "
-                    . "$leftIdColumn = $rightIdColumn AND "
-                    . "$leftDeletedColumn = " . $this->quote(false);
+                $joinTargetPart = $this->quoteIdentifier($distantTable);
+                $aliasPart = $this->quoteIdentifier($alias);
+
+                $sql = "{$prefixPart}JOIN $joinTargetPart AS $aliasPart ON $leftIdColumn = $rightIdColumn";
+
+                if ($this->hasDeleted($foreignEntityType)) {
+                    $notDeletedPart = $this->composeNotDeletedPart($alias);
+
+                    $sql .= " AND $notDeletedPart";
+                }
 
                 $conditionParts = [];
 
@@ -3410,15 +3415,21 @@ abstract class BaseQueryComposer implements QueryComposer
                 $leftIdColumn = $this->quoteColumn("$fromAlias." . $this->toDb(Attribute::ID));
                 $rightIdColumn = $this->quoteColumn("$alias." . $this->toDb($foreignKey));
                 $leftTypeColumn = $this->quoteColumn("$alias." . $this->toDb($foreignType));
-                $leftDeletedColumn = $this->quoteColumn("$alias.deleted");
+
+                $joinTargetPart = $this->quoteIdentifier($distantTable);
+                $aliasPart = $this->quoteIdentifier($alias);
+
+                $typeValuePart = $this->quote($entity->getEntityType());
 
                 $sql =
-                    "{$prefixPart}JOIN " . $this->quoteIdentifier($distantTable)
-                    . " AS "
-                    . $this->quoteIdentifier($alias) . " ON "
-                    . "$leftIdColumn = $rightIdColumn AND "
-                    . "$leftTypeColumn = " . $this->quote($entity->getEntityType()) . " AND "
-                    . "$leftDeletedColumn = " . $this->quote(false);
+                    "{$prefixPart}JOIN $joinTargetPart AS $aliasPart ON " .
+                    "$leftIdColumn = $rightIdColumn AND $leftTypeColumn = $typeValuePart";
+
+                if ($this->hasDeleted($foreignEntityType)) {
+                    $notDeletedPart = $this->composeNotDeletedPart($alias);
+
+                    $sql .= " AND $notDeletedPart";
+                }
 
                 $conditionParts = [];
 
@@ -3782,5 +3793,21 @@ abstract class BaseQueryComposer implements QueryComposer
         $namePart = $this->quoteIdentifier($this->toDb($name));
 
         return "$namePart AS ($unionPart)";
+    }
+
+    private function hasDeleted(string $foreignEntityType): bool
+    {
+        return (bool) $this->metadata
+            ->getDefs()
+            ->tryGetEntity($foreignEntityType)
+            ?->hasAttribute(Attribute::DELETED);
+    }
+
+    private function composeNotDeletedPart(string $alias): string
+    {
+        $deletedColumnPart = $this->quoteColumn("$alias." . Attribute::DELETED);
+        $deletedValuePart = $this->quote(false);
+
+        return "$deletedColumnPart = $deletedValuePart";
     }
 }

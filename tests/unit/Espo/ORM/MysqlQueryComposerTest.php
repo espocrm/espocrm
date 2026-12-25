@@ -980,6 +980,79 @@ class MysqlQueryComposerTest extends TestCase
         );
     }
 
+    public function testJoinBelongsToNoDeletedAttribute(): void
+    {
+        $this->removeDeletedAttribute('Post');
+
+        $query = SelectBuilder::create()
+            ->select('id')
+            ->from('Comment')
+            ->leftJoin('post')
+            ->build();
+
+        $expectedSql =
+            "SELECT comment.id AS `id` FROM `comment` " .
+            "LEFT JOIN `post` AS `post` ON comment.post_id = post.id " .
+            "WHERE comment.deleted = 0";
+
+        $this->assertEquals($expectedSql, $this->query->composeSelect($query));
+    }
+
+    public function testJoinHasManyNoDeletedAttribute(): void
+    {
+        $this->removeDeletedAttribute('Comment');
+
+        $query = SelectBuilder::create()
+            ->select('id')
+            ->from('Post')
+            ->leftJoin('comments')
+            ->build();
+
+        $expectedSql =
+            "SELECT post.id AS `id` FROM `post` " .
+            "LEFT JOIN `comment` AS `comments` ON post.id = comments.post_id " .
+            "WHERE post.deleted = 0";
+
+        $this->assertEquals($expectedSql, $this->query->composeSelect($query));
+    }
+
+    public function testJoinHasChildrenNoDeletedAttribute(): void
+    {
+        $this->removeDeletedAttribute('Note');
+
+        $query = SelectBuilder::create()
+            ->select('id')
+            ->from('Post')
+            ->leftJoin('notes')
+            ->build();
+
+        $expectedSql =
+            "SELECT post.id AS `id` FROM `post` " .
+            "LEFT JOIN `note` AS `notes` ON post.id = notes.parent_id AND notes.parent_type = 'Post' " .
+            "WHERE post.deleted = 0";
+
+        $this->assertEquals($expectedSql, $this->query->composeSelect($query));
+    }
+
+    public function testJoinManyManyNoDeletedAttribute(): void
+    {
+        $this->removeDeletedAttribute('Tag');
+
+        $query = SelectBuilder::create()
+            ->select('id')
+            ->from('Post')
+            ->leftJoin('tags')
+            ->build();
+
+        $expectedSql =
+            "SELECT post.id AS `id` FROM `post` " .
+            "LEFT JOIN `post_tag` AS `tagsMiddle` ON post.id = tagsMiddle.post_id AND tagsMiddle.deleted = 0 " .
+            "LEFT JOIN `tag` AS `tags` ON tags.id = tagsMiddle.tag_id " .
+            "WHERE post.deleted = 0";
+
+        $this->assertEquals($expectedSql, $this->query->composeSelect($query));
+    }
+
     public function testJoinSubQuery1(): void
     {
         $sql =
@@ -3797,5 +3870,22 @@ class MysqlQueryComposerTest extends TestCase
             "JOIN `common_table` AS `comTab` ON comTab.id = test.category_id";
 
         $this->assertEquals($expected, $sql);
+    }
+
+    private function removeDeletedAttribute(string $entityType): void
+    {
+        $ormMetadata = include('tests/unit/testData/DB/ormMetadata.php');
+
+        unset($ormMetadata[$entityType]['attributes']['deleted']);
+
+        $metadataDataProvider = $this->createMock(MetadataDataProvider::class);
+
+        $metadataDataProvider
+            ->expects($this->any())
+            ->method('get')
+            ->willReturn($ormMetadata);
+
+        $this->metadata = new Metadata($metadataDataProvider);
+        $this->query = new QueryComposer($this->pdo, $this->entityFactory, $this->metadata);
     }
 }
