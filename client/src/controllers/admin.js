@@ -118,7 +118,6 @@ class AdminController extends Controller {
 
         const editView = new ViewClass({
             model: model,
-            headerTemplate: 'admin/settings/headers/page',
             recordView: defs.recordView,
             page: page,
             label: label,

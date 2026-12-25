@@ -27,8 +27,9 @@
  ************************************************************************/
 
 import EditView from 'views/edit';
+import {hbs} from 'util/template';
 
-class SettingsEditView extends EditView {
+export default class SettingsEditView extends EditView {
 
     scope = 'Settings'
 
@@ -36,10 +37,15 @@ class SettingsEditView extends EditView {
         this.createView('header', this.headerView, {
             model: this.model,
             fullSelector: '#main > .header',
-            template: this.options.headerTemplate,
+            template: headerTemplate,
             label: this.options.label,
         });
     }
 }
 
-export default SettingsEditView;
+const headerTemplate = hbs`
+    <h3><a href="#Admin">{{translate 'Administration'}}</a>
+    <span class="breadcrumb-separator"><span></span></span>
+    {{translate viewObject.options.label category='labels' scope='Admin'~}}
+    </h3>
+`;
