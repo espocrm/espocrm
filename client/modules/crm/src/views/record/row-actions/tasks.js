@@ -54,8 +54,16 @@ export default class TasksRowActionsView extends RelationshipNoUnlinkActionsView
                 iconClass: RelationshipNoUnlinkActionsView.ICON_CLASS_EDIT,
             });
 
-            // @todo Refactor.
-            if (!['Completed', 'Canceled'].includes(this.model.get('status'))) {
+            /** @type {string[]} */
+            const completedStatusList = this.getMetadata()
+                .get(`scopes.${this.model.entityType}.completedStatusList`, []);
+
+            const notActualStatuses = [
+                ...completedStatusList,
+                ...this.getMetadata().get(`scopes.${this.model.entityType}.canceledStatusList`, []),
+            ];
+
+            if (completedStatusList.length && !notActualStatuses.includes(this.model.attributes.status)) {
                 list.push({
                     action: 'Complete',
                     text: this.translate('Complete', 'labels', 'Task'),

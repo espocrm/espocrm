@@ -31,6 +31,7 @@ namespace Espo\Modules\Crm\Hooks\Task;
 
 use Espo\Core\Field\DateTime;
 use Espo\Core\ORM\Repository\Option\SaveOption;
+use Espo\Core\Utils\Metadata;
 use Espo\Modules\Crm\Entities\Task;
 use Espo\ORM\Entity;
 
@@ -39,7 +40,9 @@ class DateCompleted
     private const FIELD_DATE_COMPLETED = 'dateCompleted';
     private const FIELD_STATUS = 'status';
 
-    public function __construct() {}
+    public function __construct(
+        private Metadata $metadata,
+    ) {}
 
     /**
      * @param Task $entity
@@ -58,7 +61,9 @@ class DateCompleted
             return;
         }
 
-        if ($entity->getStatus() !== Task::STATUS_COMPLETED) {
+        $completedStatusList = $this->metadata->get('scopes.Task.completedStatusList') ?? [];
+
+        if (!in_array($entity->getStatus(), $completedStatusList)) {
             $entity->set(self::FIELD_DATE_COMPLETED, null);
 
             return;

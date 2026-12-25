@@ -33,17 +33,18 @@ export default class TaskDefaultRowActionsView extends DefaultRowActionsView {
     getActionList() {
         const actionList =  super.getActionList();
 
+        /** @type {string[]} */
+        const completedStatusList = this.getMetadata()
+            .get(`scopes.${this.model.entityType}.completedStatusList`, []);
+
         const historyStatusList = [
-            ...this.getMetadata().get(`scopes.${this.model.entityType}.completedStatusList`, []),
+            ...completedStatusList,
             ...this.getMetadata().get(`scopes.${this.model.entityType}.canceledStatusList`, []),
         ];
 
-        /** @type {string[]} */
-        const options = this.model.getFieldParam('status', 'options') ?? [];
-
         if (
             this.options.acl.edit &&
-            options.includes('Completed') &&
+            completedStatusList.length &&
             !historyStatusList.includes(this.model.attributes.status)
         ) {
             actionList.push({

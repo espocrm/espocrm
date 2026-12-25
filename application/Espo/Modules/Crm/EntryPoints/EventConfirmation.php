@@ -134,13 +134,18 @@ class EventConfirmation implements EntryPoint
             ->getRelation($event, $link)
             ->isRelated($invitee);
 
+        /** @var string[] $completedStatusList */
+        $completedStatusList = $this->metadata->get("scopes.$eventType.completedStatusList") ?? [];
+        /** @var string[] $canceledStatusList */
+        $canceledStatusList = $this->metadata->get("scopes.$eventType.canceledStatusList") ?? [];
+
         $eventStatus = $event->get('status');
 
         if (!$isRelated) {
-            $eventStatus = Meeting::STATUS_NOT_HELD;
+            $eventStatus = $canceledStatusList[0] ?? Meeting::STATUS_NOT_HELD;
         }
 
-        if (in_array($eventStatus, [Meeting::STATUS_HELD, Meeting::STATUS_NOT_HELD])) {
+        if (!$isRelated || in_array($eventStatus, [...$completedStatusList, ...$canceledStatusList])) {
             $actionData = [
                 'eventName' => $event->get(Field::NAME),
                 'translatedEntityType' => $this->language->translateLabel($eventType, 'scopeNames'),

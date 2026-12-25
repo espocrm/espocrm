@@ -40,7 +40,6 @@ export default class MeetingDefaultRowActionsView extends DefaultRowActionsView 
 
         if (
             this.options.acl.edit &&
-            !['Held', 'Not Held'].includes(this.model.attributes.status) &&
             this.getAcl().checkField(this.model.entityType, 'status', 'edit')
         ) {
             /** @type {string[]} */

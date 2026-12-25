@@ -30,6 +30,7 @@
 namespace Espo\Modules\Crm\Classes\Select\Task\BoolFilters;
 
 use Espo\Core\Select\Bool\Filter;
+use Espo\Core\Utils\Metadata;
 
 use Espo\ORM\Query\SelectBuilder;
 use Espo\ORM\Query\Part\Where\OrGroupBuilder;
@@ -37,12 +38,18 @@ use Espo\ORM\Query\Part\Condition as Cond;
 
 class Completed implements Filter
 {
+    public function __construct(
+        private Metadata $metadata,
+    ) {}
+
     public function apply(SelectBuilder $queryBuilder, OrGroupBuilder $orGroupBuilder): void
     {
+        $statusList = $this->metadata->get('scopes.Task.completedStatusList') ?? [];
+
         $orGroupBuilder->add(
-            Cond::equal(
+            Cond::in(
                 Cond::column('status'),
-                'Completed'
+                $statusList
             )
         );
     }

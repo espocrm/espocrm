@@ -82,9 +82,14 @@ export default class extends DetailRecordView {
      * @private
      */
     controlHeldButtons() {
+        const notActualStatuses = [
+            ...this.getMetadata().get(`scopes.${this.entityType}.completedStatusList`, []),
+            ...this.getMetadata().get(`scopes.${this.entityType}.canceledStatusList`, []),
+        ];
+
         if (
-            this.getAcl().checkModel(this.model, 'edit') &&
-            ['Held', 'Not Held'].includes(this.model.attributes.status)
+            !this.getAcl().checkModel(this.model, 'edit') ||
+            notActualStatuses.includes(this.model.attributes.status)
         ) {
             this.hideActionItem('setHeld');
             this.hideActionItem('setNotHeld');

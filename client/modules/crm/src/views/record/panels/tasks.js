@@ -220,7 +220,12 @@ export default class TasksRelationshipPanelView extends RelationshipPanelView {
 
         const model = this.collection.get(id);
 
-        model.save({status: 'Completed'}, {patch: true})
+        /** @type {string[]} */
+        const completedStatusList = this.getMetadata().get(`scopes.Task.completedStatusList`, []);
+
+        const status = completedStatusList[0] ?? null;
+
+        model.save({status: status}, {patch: true})
             .then(() => this.collection.fetch());
     }
 

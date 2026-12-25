@@ -35,6 +35,12 @@ export default class extends BaseFieldView {
 
     readOnly = true
 
+    /**
+     * @private
+     * @type {string[]}
+     */
+    notActualStatusList
+
     // language=Handlebars
     template = hbs`
         {{~#if isOverdue~}}
@@ -45,7 +51,7 @@ export default class extends BaseFieldView {
     data() {
         let isOverdue = false;
 
-        if (['Completed', 'Canceled'].indexOf(this.model.get('status')) === -1) {
+        if (!this.notActualStatusList.includes(this.model.get('status'))) {
             if (this.model.has('dateEnd')) {
                 if (!this.isDate()) {
                     const value = this.model.get('dateEnd');
@@ -80,10 +86,15 @@ export default class extends BaseFieldView {
 
     setup() {
         this.mode = 'detail';
+
+        this.notActualStatusList = [
+            ...(this.getMetadata().get(`scopes.${this.entityType}.completedStatusList`) || []),
+            ...(this.getMetadata().get(`scopes.${this.entityType}.canceledStatusList`) || []),
+        ];
     }
 
     isDate() {
-        const dateValue = this.model.get('dateEnd');
+        const dateValue = this.model.get('dateEndDate');
 
         if (dateValue) {
             return true;

@@ -39,10 +39,7 @@ class MeetingDetailRecordView extends DetailRecordView {
             return;
         }
 
-        if (
-            ['Held', 'Not Held'].includes(this.model.get('status')) ||
-            !this.getAcl().checkField(this.entityType, 'status', 'edit')
-        ) {
+        if (!this.getAcl().checkField(this.entityType, 'status', 'edit')) {
             return;
         }
 

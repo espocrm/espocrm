@@ -38,15 +38,19 @@ export default class ActivitiesDashletRowActionsView extends DefaultRowActionsVi
         /** @type {string[]} */
         const options = this.model.getFieldParam('status', 'options') ?? [];
 
+        /** @type {string[]} */
+        const completedStatusList = this.getMetadata()
+            .get(`scopes.${this.model.entityType}.completedStatusList`, []);
+
         const notActualStatuses = [
-            ...this.getMetadata().get(`scopes.${this.model.entityType}.completedStatusList`, []),
+            ...completedStatusList,
             ...this.getMetadata().get(`scopes.${this.model.entityType}.canceledStatusList`, []),
         ];
 
         if (entityType === 'Task') {
             if (
                 this.options.acl.edit &&
-                options.includes('Completed') &&
+                completedStatusList.length &&
                 !notActualStatuses.includes(this.model.attributes.status)
             ) {
                 actionList.push({
