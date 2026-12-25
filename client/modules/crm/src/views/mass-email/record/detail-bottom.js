@@ -44,8 +44,4 @@ export default class MassEmailDetailBottomRecordView extends DetailBottomRecordV
             filterList: ['all', 'pending', 'sent', 'failed'],
         });
     }
-
-    afterRender() {
-        super.setupPanels();
-    }
 }
