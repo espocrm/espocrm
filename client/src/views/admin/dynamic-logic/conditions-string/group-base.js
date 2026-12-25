@@ -27,11 +27,12 @@
  ************************************************************************/
 
 import View from 'view';
+import {hbs} from 'util/template';
 
 export default class DynamicLogicConditionsStringGroupBaseView extends View {
 
     // language=Handlebars
-    templateContent = `
+    template = hbs`
         {{#if isEmpty}}
             {{translate 'None'}}
         {{else}}

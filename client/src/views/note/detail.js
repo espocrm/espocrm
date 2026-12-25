@@ -30,10 +30,12 @@ import MainView from 'views/main';
 import DebounceHelper from 'helpers/util/debounce';
 import {inject} from 'di';
 import WebSocketManager from 'web-socket-manager';
+import {hbs} from 'util/template';
 
 export default class NoteDetailView extends MainView {
 
-    templateContent = `
+    // language=Handlebars
+    template = hbs`
         <div class="header page-header">{{{header}}}</div>
         <div class="record list-container list-container-panel block-center">{{{record}}}</div>
     `

@@ -27,11 +27,12 @@
  ************************************************************************/
 
 import BaseFieldView from 'views/fields/base';
+import {hbs} from 'util/template';
 
 class EmailFolderStringFieldView extends BaseFieldView {
 
     // language=Handlebars
-    detailTemplateContent = `
+    detailTemplate = hbs`
         {{#if valueIsSet}}
             {{#if value}}
                 {{#if isList}}

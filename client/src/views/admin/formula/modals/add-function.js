@@ -26,11 +26,12 @@
  * these Appropriate Legal Notices must retain the display of the "EspoCRM" word.
  ************************************************************************/
 import ModalView from 'views/modal';
+import {hbs} from 'util/template';
 
 export default class extends ModalView {
 
     // language=Handlebars
-    templateContent = `
+    template = hbs`
         <div class="complex-text margin-bottom-2x">{{{text}}}</div>
 
         <ul class="list-group no-side-margin array-add-list-group">

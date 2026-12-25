@@ -27,10 +27,12 @@
  ************************************************************************/
 
 import ModalView from 'views/modal';
+import {hbs} from 'util/template';
 
 class CreatePostModalView extends ModalView {
 
-    templateContent = `
+    // language=Handlebars
+    template = hbs`
         <div class="record no-side-margin">{{{record}}}</div>
     `
 

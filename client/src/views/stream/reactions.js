@@ -29,11 +29,12 @@
 import View from 'view';
 import ListRecordView from 'views/record/list';
 import ReactionsHelper from 'helpers/misc/reactions';
+import {hbs} from 'util/template';
 
 export default class NoteReactionsView extends View {
 
     // language=Handlebars
-    templateContent = `
+    template = hbs`
         {{#each dataList}}
             <a
                 class="reaction-count small text-soft"

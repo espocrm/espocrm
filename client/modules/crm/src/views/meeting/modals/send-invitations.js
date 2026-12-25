@@ -31,12 +31,14 @@ import ModalView from 'views/modal';
 import Collection from 'collection';
 import Ajax from 'ajax';
 import Ui from 'ui';
+import {hbs} from 'util/template';
 
 export default class SendInvitationsModalView extends ModalView {
 
     backdrop = true
 
-    templateContent = `
+    // language=Handlebars
+    template = hbs`
         <div class="margin-bottom">
             <p>{{message}}</p>
         </div>

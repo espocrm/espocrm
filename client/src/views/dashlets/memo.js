@@ -27,12 +27,14 @@
  ************************************************************************/
 
 import BaseDashletView from 'views/dashlets/abstract/base';
+import {hbs} from 'util/template';
 
 class MemoDashletView extends BaseDashletView {
 
     name = 'Memo'
 
-    templateContent = `
+    // language=Handlebars
+    template = hbs`
         {{#if text}}
         <div class="complex-text complex-text-memo">{{complexText text}}</div>
         {{/if}}

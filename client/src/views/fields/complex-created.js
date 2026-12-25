@@ -27,11 +27,12 @@
  ************************************************************************/
 
 import BaseFieldView from 'views/fields/base';
+import {hbs} from 'util/template';
 
 class ComplexCreatedFieldView extends BaseFieldView {
 
     // language=Handlebars
-    detailTemplateContent =  `
+    detailTemplate = hbs`
         {{~#if hasAt~}}
             <span data-name="{{baseName}}At" class="field">{{{atField}}}</span>
         {{~/if~}}

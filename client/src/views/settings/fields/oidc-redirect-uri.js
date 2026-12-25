@@ -27,11 +27,13 @@
  ************************************************************************/
 
 import VarcharFieldView from 'views/fields/varchar';
+import {hbs} from 'util/template';
 
 // noinspection JSUnusedGlobalSymbols
 export default class extends VarcharFieldView {
 
-    detailTemplateContent = `
+    // language=Handlebars
+    detailTemplate = hbs`
         {{#if isNotEmpty}}
             <a
                 role="button"

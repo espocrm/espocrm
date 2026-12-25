@@ -28,10 +28,12 @@
 
 import ModalView from 'views/modal';
 import Model from 'model';
+import {hbs} from 'util/template';
 
 export default class LayoutPanelAttributesView extends ModalView {
 
-    templateContent = `
+    // language=Handlebars
+    template = hbs`
         <div class="panel panel-default no-side-margin">
             <div class="panel-body">
                 <div class="edit-container">{{{edit}}}</div>

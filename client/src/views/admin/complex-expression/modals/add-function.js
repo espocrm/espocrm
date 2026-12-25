@@ -27,11 +27,12 @@
  ************************************************************************/
 
 import ModalView from 'views/modal';
+import {hbs} from 'util/template';
 
 export default class ComplexExpressionAddFunctionModalView extends ModalView {
 
     // language=Handlebars
-    templateContent = `
+    template = hbs`
         <div class="complex-text margin-bottom-2x">{{{text}}}</div>
 
         <ul class="list-group no-side-margin array-add-list-group">

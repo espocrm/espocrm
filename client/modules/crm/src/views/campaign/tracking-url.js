@@ -27,11 +27,12 @@
  ************************************************************************/
 
 import View from 'view';
+import {hbs} from 'util/template';
 
 export default class extends View {
 
     // language=Handlebars
-    templateContent = `
+    template = hbs`
         <div class="container content">
             <div class="block-center-md">
                 <div class="panel panel-default">

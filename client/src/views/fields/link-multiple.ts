@@ -37,6 +37,7 @@ import Ajax from 'ajax';
 import Ui from 'ui';
 import {SelectRelatedHandler} from 'contracts/relation';
 import CreateRelatedHandler from 'handlers/create-related';
+import {hbs} from 'util/template';
 
 
 interface LinkMultipleParams extends BaseParams{
@@ -122,7 +123,8 @@ class LinkMultipleFieldView<
     protected searchTemplate = 'fields/link-multiple/search'
 
     // noinspection JSUnusedGlobalSymbols
-    protected listLinkTemplateContent = `
+    // language=Handlebars
+    protected listLinkTemplate = hbs`
         {{#if value}}
             <a
                 href="#{{scope}}/view/{{model.id}}"

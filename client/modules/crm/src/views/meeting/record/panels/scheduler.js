@@ -26,43 +26,44 @@
  * these Appropriate Legal Notices must retain the display of the "EspoCRM" word.
  ************************************************************************/
 
-define('crm:views/meeting/record/panels/scheduler', ['views/record/panels/bottom'], function (Dep) {
+import BottomPanelView from 'views/record/panels/bottom';
+import {hbs} from 'util/template';
 
-    return Dep.extend({
+export default class SchedulerPanelView extends BottomPanelView {
 
-        templateContent: '<div class="scheduler-container no-margin">{{{scheduler}}}</div>',
+    // language=Handlebars
+    template = hbs`<div class="scheduler-container no-margin">{{{scheduler}}}</div>`
 
-        setup: function () {
-            Dep.prototype.setup.call(this);
+    setup() {
+        super.setup();
 
-            var viewName = this.getMetadata().get(['clientDefs', this.scope, 'schedulerView']) ||
-                'crm:views/scheduler/scheduler';
+        const viewName = this.getMetadata().get(['clientDefs', this.scope, 'schedulerView']) ||
+            'crm:views/scheduler/scheduler';
 
-            this.createView('scheduler', viewName, {
-                selector: '.scheduler-container',
-                notToRender: true,
-                model: this.model,
-            });
+        this.createView('scheduler', viewName, {
+            selector: '.scheduler-container',
+            notToRender: true,
+            model: this.model,
+        });
 
-            this.once('after:render', () => {
-                if (this.disabled) {
-                    return;
-                }
+        this.once('after:render', () => {
+            if (this.disabled) {
+                return;
+            }
 
+            this.getView('scheduler').render();
+            this.getView('scheduler').notToRender = false;
+        });
+
+        if (this.defs.disabled) {
+            this.once('show', () => {
                 this.getView('scheduler').render();
                 this.getView('scheduler').notToRender = false;
             });
+        }
+    }
 
-            if (this.defs.disabled) {
-                this.once('show', () => {
-                    this.getView('scheduler').render();
-                    this.getView('scheduler').notToRender = false;
-                });
-            }
-        },
-
-        actionRefresh: function () {
-            this.getView('scheduler').reRender();
-        },
-    });
-});
+    actionRefresh() {
+        this.getView('scheduler').reRender();
+    }
+}

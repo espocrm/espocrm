@@ -30,11 +30,12 @@ import LinkFieldView from 'views/fields/link';
 import Model from 'model';
 import EnumFieldView from 'views/fields/enum';
 import PipelinesHelper from 'helpers/misc/pipelines';
+import {hbs} from 'util/template';
 
 export default class PipelineFieldView extends LinkFieldView {
 
     // language=Handlebars
-    listTemplateContent = `
+    listTemplate = hbs`
         {{#if stringValue}}
             <span
                 class="label label-md label-state label-{{style}}"
@@ -44,7 +45,7 @@ export default class PipelineFieldView extends LinkFieldView {
     `
 
     // language=Handlebars
-    detailTemplateContent = `
+    detailTemplate = hbs`
         {{#if stringValue}}
             <span
                 class="label label-md label-state label-{{style}}"
@@ -59,7 +60,7 @@ export default class PipelineFieldView extends LinkFieldView {
     `
 
     // language=Handlebars
-    editTemplateContent = `
+    editTemplate = hbs`
         <div data-sub-field="stage">{{{stageField}}}</div>
     `
 

@@ -33,11 +33,12 @@ import EditForModalRecordView from 'views/record/edit-for-modal';
 import Model from 'model';
 import EnumFieldView from 'views/fields/enum';
 import VarcharFieldView from 'views/fields/varchar';
+import {hbs} from 'util/template';
 
 class LayoutCreateModalView extends ModalView {
 
     // language=Handlebars
-    templateContent = `
+    template = hbs`
         <div class="complex-text-container">{{complexText info}}</div>
         <div class="record no-side-margin">{{{record}}}</div>
     `

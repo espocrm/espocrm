@@ -30,11 +30,12 @@ import ModalView from 'views/modal';
 import EditForModalRecordView from 'views/record/edit-for-modal';
 import Model from 'model';
 import FileFieldView from 'views/fields/file';
+import {hbs} from 'util/template';
 
 class ImportEmlModal extends ModalView {
 
     // language=Handlebars
-    templateContent = `
+    template = hbs`
         <div class="record no-side-margin">{{{record}}}</div>
     `
 

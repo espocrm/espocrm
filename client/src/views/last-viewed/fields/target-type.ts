@@ -27,11 +27,12 @@
  ************************************************************************/
 
 import BaseFieldView from 'views/fields/base';
+import {hbs} from 'util/template';
 
 export default class LastViewedTargetTypeFieldView extends BaseFieldView {
 
     // language=Handlebars
-    templateContent = `
+    templateContent = hbs`
         <span class="text-soft small">{{value}}</span>
     `
 

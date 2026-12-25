@@ -28,11 +28,12 @@
 
 import View from 'view';
 import Model from 'model';
+import {hbs} from 'util/template';
 
 export default class IntegrationsEditView extends View {
 
     // language=Handlebars
-    templateContent = `
+    template = hbs`
         <div class="button-container">
             <div class="btn-group">
                 <button class="btn btn-primary btn-xs-wide" data-action="save">{{translate 'Save'}}</button>

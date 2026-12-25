@@ -27,11 +27,12 @@
  ************************************************************************/
 
 import BaseFieldView from 'views/fields/base';
+import {hbs} from 'util/template';
 
 export default class extends BaseFieldView {
 
     // language=Handlebars
-    listTemplateContent = `
+    listTemplate = hbs`
         <div class="item-list">
         {{#each itemDataList}}
             <span class="item" data-key="{{key}}"
@@ -44,7 +45,7 @@ export default class extends BaseFieldView {
     `
 
     // language=Handlebars
-    detailTemplateContent = `
+    detailTemplate = hbs`
         <div class="item-list">
         {{#each itemDataList}}
             <div class="item" data-key="{{key}}">
@@ -58,7 +59,7 @@ export default class extends BaseFieldView {
     `
 
     // language=Handlebars
-    editTemplateContent = `
+    editTemplate = hbs`
         <div class="item-list">
         {{#each itemDataList}}
             <div class="item" data-key="{{key}}">

@@ -34,12 +34,13 @@ import ModalView from 'views/modal';
 import EditForModalRecordView from 'views/record/edit-for-modal';
 import EnumFieldView from 'views/fields/enum';
 import BoolFieldView from 'views/fields/bool';
+import {hbs} from 'util/template';
 
 // noinspection JSUnusedGlobalSymbols
 export default class DynamicLogicCascadingFieldView extends BaseFieldView {
 
     // language=Handlebars
-    detailTemplateContent = `
+    detailTemplate = hbs`
         {{#if ids.length}}
             <table class="table" data-role="cascading-items-list">
                 {{#each ids}}
@@ -58,7 +59,7 @@ export default class DynamicLogicCascadingFieldView extends BaseFieldView {
     `
 
     // language=Handlebars
-    editTemplateContent = `
+    editTemplate = hbs`
         <style>
             table[data-role="cascading-items-list"] {
                 border-top: 0;
@@ -325,7 +326,7 @@ export default class DynamicLogicCascadingFieldView extends BaseFieldView {
 class ItemView extends View {
 
     // language=Handlebars
-    templateContent = `
+    template = hbs`
         <style></style>
         <div class="row">
             <div class=" {{columnClassName}} ">{{localField}}</div>
@@ -390,7 +391,8 @@ class ItemView extends View {
 
 class AddItemView extends ModalView {
 
-    templateContent = `
+    // language=Handlebars
+    template = hbs`
         <div class="record no-side-margin">{{{record}}}</div>
     `
 

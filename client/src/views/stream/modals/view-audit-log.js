@@ -29,10 +29,11 @@
 import ModalView from 'views/modal';
 import ListStreamRecordView from 'views/stream/record/list';
 import $ from 'jquery';
+import {hbs} from 'util/template';
 
 class StreamViewAuditLogModalView extends ModalView {
 
-    templateContent = '<div class="record list-container">{{{record}}}</div>'
+    template = hbs`<div class="record list-container">{{{record}}}</div>`
 
     backdrop = true
 

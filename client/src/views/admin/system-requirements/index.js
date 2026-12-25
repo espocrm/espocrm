@@ -28,11 +28,12 @@
 
 import View from 'view';
 import Ajax from 'ajax';
+import {hbs} from 'util/template';
 
 export default class extends View {
 
     // language=Handlebars
-    templateContent = `
+    template = hbs`
         <div class="page-header"><h3><a href="#Admin">{{translate 'Administration'}}</a>
         <span class="breadcrumb-separator"><span></span></span>
         {{translate 'System Requirements' scope='Admin'}}</h3></div>

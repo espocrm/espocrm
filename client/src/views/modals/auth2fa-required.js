@@ -27,6 +27,7 @@
  ************************************************************************/
 
 import ModalView from 'views/modal';
+import {hbs} from 'util/template';
 
 class Auth2faRequiredModalView extends ModalView {
 
@@ -39,7 +40,7 @@ class Auth2faRequiredModalView extends ModalView {
     }
 
     // language=Handlebars
-    templateContent = `
+    template = hbs`
         <div class="complex-text">{{complexText viewObject.messageText}}</div>
         <div class="button-container btn-group" style="margin-top: 30px">
         <button class="btn btn-primary" data-action="proceed">{{translate 'Proceed'}}</button>

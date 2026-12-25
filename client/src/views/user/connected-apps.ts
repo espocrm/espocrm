@@ -29,6 +29,7 @@
 import View from 'view';
 import Ajax from 'ajax';
 import Ui from 'ui';
+import {hbs} from 'util/template';
 
 interface Item {
     id: string;
@@ -42,7 +43,7 @@ export default class UserConnectedAppsView extends View<{
 }> {
 
     // language=Handlebars
-    protected templateContent = `
+    protected template = hbs`
         <div class="header page-header">
             <h3>
                 <a href="#User">{{translate 'User' category='scopeNamesPlural'}}</a>
@@ -120,7 +121,7 @@ class RecordView extends View<{
 }> {
 
     // language=Handlebars
-    protected templateContent = `
+    protected template = hbs`
         {{#if list.length}}
             <ul class="list-group list-group-panel" style="max-width: var(--600px)">
                 {{#each list}}

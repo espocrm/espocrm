@@ -28,12 +28,13 @@
 
 import ModalView from 'views/modal';
 import Model from 'model';
+import {hbs} from 'util/template';
 
 class EditTabDividerSettingsModalView extends ModalView {
 
     className = 'dialog dialog-record'
 
-    templateContent = '<div class="record no-side-margin">{{{record}}}</div>'
+    template = hbs`<div class="record no-side-margin">{{{record}}}</div>`
 
     setup() {
         super.setup();

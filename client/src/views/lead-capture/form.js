@@ -29,11 +29,12 @@
 import View from 'view';
 import EditRecordView from 'views/record/edit';
 import Model from 'model';
+import {hbs} from 'util/template';
 
 export default class LeadCaptureFormView extends View {
 
     // language=Handlebars
-    templateContent = `
+    template = hbs`
         <div class="block-center-5 margin-top">
             {{#if isPosted}}
                 <div class="panel paned-default">

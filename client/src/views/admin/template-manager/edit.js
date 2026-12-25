@@ -28,11 +28,12 @@
 
 import View from 'view';
 import Model from 'model';
+import {hbs} from 'util/template';
 
 export default class TemplateManagerEditView extends View {
 
     // language=Handlebars
-    templateContent = `
+    template = hbs`
         <div class="page-header">
             <h4>{{title}}</h4>
         </div>

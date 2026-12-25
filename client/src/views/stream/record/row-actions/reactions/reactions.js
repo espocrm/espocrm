@@ -27,11 +27,12 @@
  ************************************************************************/
 
 import View from 'view';
+import {hbs} from 'util/template';
 
 export default class ReactionsRowActionView extends View {
 
     // language=Handlebars
-    templateContent = `
+    template = hbs`
         <div class="item-icon-grid">
             {{#each reactions}}
                 <a

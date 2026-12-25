@@ -29,11 +29,12 @@
 import View from 'view';
 import CollapsedModalView from 'views/collapsed-modal';
 import PopupNotificationView from 'views/popup-notification';
+import {hbs} from 'util/template';
 
 class CollapsedModalBarView extends View {
 
     // language=Handlebars
-    templateContent = `
+    template = hbs`
         {{#each dataList}}
             <div class="collapsed-modal" data-number="{{number}}">{{var key ../this}}</div>
         {{/each}}

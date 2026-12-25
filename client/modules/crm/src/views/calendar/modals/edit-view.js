@@ -34,11 +34,12 @@ import VarcharFieldView from 'views/fields/varchar';
 import CalendarSharedViewTeamsFieldView from 'crm:views/calendar/fields/teams';
 import Ui from 'ui';
 import Utils from 'utils';
+import {hbs} from 'util/template';
 
 export default class CalendarEditViewModal extends ModalView {
 
     // language=Handlebars
-    templateContent = `
+    template = hbs`
         <div class="record-container no-side-margin">{{{record}}}</div>
     `
 

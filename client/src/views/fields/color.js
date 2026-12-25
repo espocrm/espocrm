@@ -27,20 +27,21 @@
  ************************************************************************/
 
 import BaseFieldView from 'views/fields/base';
+import {hbs} from 'util/template';
 
 /**
  * @since 10.0.0
  */
 class ColorFieldView extends BaseFieldView {
     // language=Handlebars
-    listTemplateContent = `
+    listTemplate = hbs`
         {{#if isNotNull}}
             <span class="fas fa-square" style="color: {{color}}"></span>
         {{/if}}
     `
 
     // language=Handlebars
-    detailTemplateContent = `
+    detailTemplate = hbs`
         {{#if isNotNull}}
             <span class="fas fa-square" style="color: {{color}}"></span>
         {{else}}
@@ -53,7 +54,7 @@ class ColorFieldView extends BaseFieldView {
     `
 
     // language=Handlebars
-    editTemplateContent = `
+    editTemplate = hbs`
         <div class="btn-group">
             <button class="btn btn-default dropdown-toggle" data-toggle="dropdown">
                 <span class="fas fa-square" style="color: {{color}}"></span>

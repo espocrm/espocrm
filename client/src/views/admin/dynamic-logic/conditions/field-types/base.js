@@ -29,11 +29,12 @@
 import View from 'view';
 import Select from 'ui/select';
 import Model from 'model';
+import {hbs} from 'util/template';
 
 export default class DynamicLogicConditionFieldTypeBaseView extends View {
 
     // language=Handlebars
-    templateContent = `
+    template = hbs`
         <div class="row dynamic-logic-edit-item-row">
             <div class="col-sm-2">{{leftString}}</div>
             <div class="col-sm-3">

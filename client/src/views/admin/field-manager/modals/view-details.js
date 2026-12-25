@@ -32,10 +32,12 @@ import VarcharFieldView from 'views/fields/varchar';
 import FieldAttributesFieldView from 'views/admin/field-manager/detail-fields/attributes';
 import DetailRecordView from 'views/record/detail';
 import BoolFieldView from 'views/fields/bool';
+import {hbs} from 'util/template';
 
 export default class ViewDetailsModalView extends ModalView {
 
-    templateContent = `
+    // language=Handlebars
+    template = hbs`
         <div class="record-container no-side-margin">{{{record}}}</div>
     `
 

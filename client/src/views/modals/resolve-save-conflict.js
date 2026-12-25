@@ -28,11 +28,12 @@
 
 import ModalView from 'views/modal';
 import Select from 'ui/select';
+import {hbs} from 'util/template';
 
 class ResolveSaveConflictModalView extends ModalView {
 
     // language=Handlebars
-    templateContent = `
+    template = hbs`
         <div class="margin-bottom-3x">
             <p>{{translate 'resolveSaveConflict' category='messages'}}</p>
         </div>

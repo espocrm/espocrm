@@ -28,10 +28,12 @@
 
 import View from 'view';
 import moment from 'moment';
+import {hbs} from 'util/template';
 
 export default class extends View {
 
-    templateContent = `
+    // language=Handlebars
+    template = hbs`
         {{start}}
         &nbsp;–&nbsp;
         {{end}}

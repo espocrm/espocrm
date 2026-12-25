@@ -29,10 +29,11 @@
 import BaseDashletView from 'views/dashlets/abstract/base';
 import SearchManager from 'search-manager';
 import RecordModal from 'helpers/record-modal';
+import {hbs} from 'util/template';
 
 class RecordListDashletView extends BaseDashletView {
 
-    templateContent = '<div class="list-container">{{{list}}}</div>'
+    template = hbs`<div class="list-container">{{{list}}}</div>`
 
     /**
      * @protected

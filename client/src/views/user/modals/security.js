@@ -32,11 +32,12 @@ import Model from 'model';
 import Utils from 'utils';
 import Ajax from 'ajax';
 import Ui from 'ui';
+import {hbs} from 'util/template';
 
 class UserSecurityModalView extends ModalView {
 
     // language=Handlebars
-    templateContent = `
+    template = hbs`
         <div class="record no-side-margin">{{{record}}}</div>
     `
 

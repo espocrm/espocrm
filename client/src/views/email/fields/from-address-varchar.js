@@ -30,11 +30,12 @@ import BaseFieldView from 'views/fields/base';
 import EmailEmailAddressFieldView from 'views/email/fields/email-address';
 import RecordModal from 'helpers/record-modal';
 import EmailHelper from 'email-helper';
+import {hbs} from 'util/template';
 
 class EmailFromAddressVarchar extends BaseFieldView {
 
     // language=Handlebars
-    listTemplateContent = `
+    listTemplate = hbs`
         {{#if value}}{{{value}}}{{/if}}
     `
 

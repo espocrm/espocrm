@@ -27,13 +27,14 @@
  ************************************************************************/
 
 import BaseNotificationItemView from 'views/notification/items/base';
+import {hbs} from 'util/template';
 
 class EmailInboxNotificationItemView extends BaseNotificationItemView {
 
     messageName = 'emailInbox'
 
     // language=Handlebars
-    templateContent = `
+    template = hbs`
         <div class="stream-head-container">
             <div class="avatar-container">{{{avatar}}}</div>
             <div class="stream-head-text-container">

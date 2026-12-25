@@ -34,13 +34,15 @@ import DateTime from 'date-time';
 import {inject} from 'di';
 import DateFieldView from 'views/fields/date';
 import Ui from 'ui';
+import {hbs} from 'util/template';
 
 export default class ResetFetchDataModalView extends ModalView<{
     model: Model,
     options: ModalViewOptions,
 }> {
 
-    templateContent = `
+    // language=Handlebars
+    template = hbs`
         <div
             class="alert alert-warning"
         >{{translate 'resetFetchData' category='messages' scope='EmailAccount'}}</div>

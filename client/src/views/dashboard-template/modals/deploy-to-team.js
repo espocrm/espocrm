@@ -28,12 +28,13 @@
 
 import ModalView from 'views/modal';
 import Model from 'model';
+import {hbs} from 'util/template';
 
 export default class extends ModalView {
 
     className = 'dialog dialog-record'
 
-    templateContent = `<div class="record">{{{record}}}</div>`
+    template = hbs`<div class="record">{{{record}}}</div>`
 
     setup() {
         this.buttonList = [

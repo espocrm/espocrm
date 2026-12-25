@@ -28,13 +28,15 @@
 
 import BaseFieldView from 'views/fields/base';
 import moment from 'moment';
+import {hbs} from 'util/template';
 
 // noinspection JSUnusedGlobalSymbols
 export default class extends BaseFieldView {
 
     readOnly = true
 
-    templateContent = `
+    // language=Handlebars
+    templateContent = hbs`
         {{~#if isOverdue}}
         <span class="label label-danger">{{translate "overdue" scope="Task"}}</span>
         {{/if~}}

@@ -27,11 +27,12 @@
  ************************************************************************/
 
 import View from 'view';
+import {hbs} from 'util/template';
 
 export default class DynamicLogicConditionsStringItemBaseView extends View {
 
     // language=Handlebars
-    templateContent = `
+    template = hbs`
         {{leftString}} {{{operatorString}}} <span data-name="{{valueViewKey}}">{{{value}}}</span>
     `
 

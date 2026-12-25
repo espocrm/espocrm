@@ -27,11 +27,12 @@
  ************************************************************************/
 
 import ArrayFieldView from 'views/fields/array';
+import {hbs} from 'util/template';
 
 export default class extends ArrayFieldView {
 
     // language=Handlebars
-    detailTemplateContent = `
+    detailTemplate = hbs`
         {{#unless isEmpty}}
             {{#each items}}
                 <div

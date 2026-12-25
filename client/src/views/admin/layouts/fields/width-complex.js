@@ -30,10 +30,12 @@ import BaseFieldView from 'views/fields/base';
 import EnumFieldView from 'views/fields/enum';
 import Model from 'model';
 import FloatFieldView from 'views/fields/float';
+import {hbs} from 'util/template';
 
 class LayoutWidthComplexFieldView extends BaseFieldView {
 
-    editTemplateContent = `
+    // language=Handlebars
+    editTemplate = hbs`
         <div class="row">
             <div data-name="value" class="col-sm-6">{{{value}}}</div>
             <div data-name="unit" class="col-sm-6">{{{unit}}}</div>

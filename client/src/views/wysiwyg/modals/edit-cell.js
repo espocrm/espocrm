@@ -32,10 +32,12 @@ import Model from 'model';
 import VarcharFieldView from 'views/fields/varchar';
 import ColorpickerFieldView from 'views/fields/colorpicker';
 import EnumFieldView from 'views/fields/enum';
+import {hbs} from 'util/template';
 
 class EditCellModalView extends ModalView {
 
-    templateContent = `
+    // language=Handlebars
+    template = hbs`
         <div class="record no-side-margin">{{{record}}}</div>
     `
     /**

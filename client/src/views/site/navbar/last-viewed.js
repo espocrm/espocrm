@@ -30,12 +30,13 @@ import SiteNavbarItemView from 'views/site/navbar/item';
 import View from 'view';
 import ListRecordView from 'views/record/list';
 import WindowPanelHelper from 'helpers/site/window-panel-helper';
+import {hbs} from 'util/template';
 
 // noinspection JSUnusedGlobalSymbols
 export default class LastViewedSiteNavbarItemView extends SiteNavbarItemView {
 
     // language=Handlebars
-    templateContent = `
+    template = hbs`
         <a
             role="button"
             tabindex="0"
@@ -166,7 +167,7 @@ export default class LastViewedSiteNavbarItemView extends SiteNavbarItemView {
 class PanelView extends View {
 
     // language=Handlebars
-    templateContent = `
+    template = hbs`
         <div class="panel panel-default">
             <div class="panel-heading panel-heading-no-title">
             <div class="link-group">

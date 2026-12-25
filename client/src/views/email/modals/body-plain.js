@@ -27,12 +27,14 @@
  ************************************************************************/
 
 import ModalView from 'views/modal';
+import {hbs} from 'util/template';
 
 export default class extends ModalView {
 
     backdrop = true
 
-    templateContent = `
+    // language=Handlebars
+    template = hbs`
         <div class="panel no-side-margin">
             <div class="panel-body">
                 <div class="field" data-name="body-plain">{{{bodyPlain}}}</div>

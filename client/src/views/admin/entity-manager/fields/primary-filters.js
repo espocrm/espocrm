@@ -27,11 +27,12 @@
  ************************************************************************/
 
 import ArrayFieldView from 'views/fields/array';
+import {hbs} from 'util/template';
 
 class EntityManagerPrimaryFiltersFieldView extends ArrayFieldView {
 
     // language=Handlebars
-    detailTemplateContent = `
+    detailTemplate = hbs`
         {{#unless isEmpty}}
             <table class="table table-bordered">
                 <tbody>

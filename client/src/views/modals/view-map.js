@@ -27,10 +27,11 @@
  ************************************************************************/
 
 import ModalView from 'views/modal';
+import {hbs} from 'util/template';
 
 class ViewMapModalView extends ModalView {
 
-    templateContent = `<div class="map-container no-side-margin">{{{map}}}</div>`
+    template = hbs`<div class="map-container no-side-margin">{{{map}}}</div>`
 
     backdrop = true
 

@@ -28,6 +28,7 @@
 
 import VarcharFieldView from 'views/fields/varchar';
 import Model from 'model';
+import {hbs} from 'util/template';
 
 export default class OAuthClientSecretValueField extends VarcharFieldView<{
     model: Model<{
@@ -37,7 +38,8 @@ export default class OAuthClientSecretValueField extends VarcharFieldView<{
 }> {
 
     // noinspection JSUnusedGlobalSymbols
-    protected listLinkTemplateContent = `
+    // language=Handlebars
+    protected listLinkTemplate = hbs`
         {{~#if copyToClipboard~}}
             <a
                 role="button"

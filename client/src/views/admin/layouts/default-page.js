@@ -27,11 +27,12 @@
  ************************************************************************/
 
 import View from 'view';
+import {hbs} from 'util/template';
 
 class LayoutDefaultPageView extends View {
 
     // language=Handlebars
-    templateContent = `
+    template = hbs`
         <div class="margin-bottom">{{translate 'selectLayout' category='messages' scope='Admin'}}</div>
         <div class="button-container">
             <button data-action="createLayout" class="btn btn-link">{{translate 'Create'}}</button>

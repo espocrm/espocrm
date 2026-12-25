@@ -30,11 +30,12 @@ import View from 'view';
 import DetailRecordView from 'views/record/detail';
 import Model from 'model';
 import EntityManagerPrimaryFiltersFieldView from 'views/admin/entity-manager/fields/primary-filters';
+import {hbs} from 'util/template';
 
 class EntityManagerScopeView extends View {
 
     // language=Handlebars
-    templateContent = `
+    template = hbs`
         <div class="page-header">
             <h3><a href="#Admin">{{translate 'Administration'}}</a>
                 <span class="breadcrumb-separator"><span></span></span>

@@ -27,11 +27,12 @@
  ************************************************************************/
 
 import View from 'view';
+import {hbs} from 'util/template';
 
 export default class extends View {
 
     // language=Handlebars
-    templateContent = `
+    template = hbs`
         {{#if notificationList}}
             <div class="panel panel-danger">
                 <div class="panel-body">

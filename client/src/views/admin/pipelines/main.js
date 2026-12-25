@@ -27,11 +27,12 @@
  ************************************************************************/
 
 import MainView from 'views/main';
+import {hbs} from 'util/template';
 
 export default class AdminPipelinesMainView extends MainView {
 
     // language=Handlebars
-    templateContent = `
+    template = hbs`
         <div class="header page-header">{{{header}}}</div>
         <div class="record">
             {{#if entityTypeDataList.length}}

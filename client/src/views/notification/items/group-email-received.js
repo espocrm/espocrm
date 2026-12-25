@@ -28,12 +28,13 @@
 
 
 import BaseNotificationItemView from 'views/notification/items/base';
+import {hbs} from 'util/template';
 
 // noinspection JSUnusedGlobalSymbols
 export default class GroupNoteNotificationItemView extends BaseNotificationItemView {
 
     // language=Handlebars
-    templateContent = `
+    template = hbs`
         <div class="stream-head-container">
             <div class="stream-head-left-icon-container">
                 <span

@@ -28,10 +28,11 @@
 
 import ModalView from 'views/modal';
 import Model from 'model';
+import {hbs} from 'util/template';
 
 export default class extends ModalView {
 
-    templateContent = '<div class="attribute" data-name="attribute">{{{attribute}}}</div>'
+    template = hbs`<div class="attribute" data-name="attribute">{{{attribute}}}</div>`
 
     backdrop = true
 

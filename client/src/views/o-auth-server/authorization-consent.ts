@@ -29,6 +29,7 @@
 import View from 'view';
 import Ajax from 'ajax';
 import Ui from 'ui';
+import {hbs} from 'util/template';
 
 // noinspection JSUnusedGlobalSymbols
 export default class AuthorizationConsentView extends View<{
@@ -36,7 +37,7 @@ export default class AuthorizationConsentView extends View<{
 }> {
 
     // language=Handlebars
-    protected templateContent = `
+    protected template = hbs`
         <div class="block-center-5 margin-top">
             <div class="panel panel-default">
                 <div class="panel-body">

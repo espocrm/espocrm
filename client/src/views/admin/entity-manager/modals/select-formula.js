@@ -27,11 +27,12 @@
  ************************************************************************/
 
 import ModalView from 'views/modal';
+import {hbs} from 'util/template';
 
 export default class extends ModalView {
 
     // language=Handlebars
-    templateContent = `
+    template = hbs`
         <div class="panel no-side-margin">
             <table class="table table-bordered">
                 {{#each typeList}}

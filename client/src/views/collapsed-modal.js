@@ -27,10 +27,12 @@
  ************************************************************************/
 
 import View from 'view';
+import {hbs} from 'util/template';
 
 class CollapsedModalView extends View {
 
-    templateContent = `
+    // language=Handlebars
+    template = hbs`
         <div class="title-container">
             <a role="button" data-action="expand" class="title">{{title}}</a>
         </div>

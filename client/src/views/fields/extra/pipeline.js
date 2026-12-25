@@ -32,11 +32,12 @@ import EnumFieldView from 'views/fields/enum';
 import Model from 'model';
 import PipelinesHelper from 'helpers/misc/pipelines';
 import ThemeManager from 'theme-manager';
+import {hbs} from 'util/template';
 
 export default class PipelineFieldView extends LinkFieldView {
 
     // language=Handlebars
-    listTemplateContent = `
+    listTemplate = hbs`
         {{~#if stringValue~}}
             <span
                 class="color-icon fas fa-square text-soft"
@@ -51,7 +52,7 @@ export default class PipelineFieldView extends LinkFieldView {
     `
 
     // language=Handlebars
-    detailTemplateContent = `
+    detailTemplate = hbs`
         {{~#if stringValue~}}
             <span
                 class="color-icon fas fa-square text-soft"
@@ -71,7 +72,7 @@ export default class PipelineFieldView extends LinkFieldView {
     `
 
     // language=Handlebars
-    editTemplateContent = `
+    editTemplate = hbs`
         <div data-sub-field="pipeline">{{{pipelineField}}}</div>
     `
 

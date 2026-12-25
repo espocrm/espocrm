@@ -27,11 +27,12 @@
  ************************************************************************/
 
 import ModalView from 'views/modal';
+import {hbs} from 'util/template';
 
 export default class extends ModalView {
 
     // language=Handlebars
-    templateContent = `
+    template = hbs`
         <p class="text-success">
             {{{text}}}
         </p>

@@ -27,11 +27,12 @@
  ************************************************************************/
 
 import ModalView from 'views/modal';
+import {hbs} from 'util/template';
 
 export default class extends ModalView {
 
     // language=Handlebars
-    templateContent = `
+    template = hbs`
         <div class="margin-top margin-bottom-2x">
             <a role="button" tabindex="0" data-action="select" class="action btn btn-default" data-value="" style="cursor: pointer;">
                 {{translate 'None'}}

@@ -27,11 +27,12 @@
  ************************************************************************/
 
 import DecimalFieldView from 'views/fields/decimal';
+import {hbs} from 'util/template';
 
 export default class CurrencyRecordRateRateFieldView extends DecimalFieldView {
 
     // language=Handlebars
-    listTemplateContent = `
+    listTemplate = hbs`
         {{#if isNotEmpty~}}
             <span class="text-soft">{{targetCode}} = </span>
             <span class="numeric-text">{{value}}</span>
@@ -40,7 +41,7 @@ export default class CurrencyRecordRateRateFieldView extends DecimalFieldView {
     `
 
     // language=Handlebars
-    detailTemplateContent = `
+    detailTemplate = hbs`
         {{~#if isNotEmpty~}}
             <span class="text-soft">{{targetCode}} = </span>
             <span class="numeric-text">{{value}}</span>
@@ -54,7 +55,7 @@ export default class CurrencyRecordRateRateFieldView extends DecimalFieldView {
     `
 
     // language=Handlebars
-    editTemplateContent = `
+    editTemplate = hbs`
             <div class="input-group">
             <span class="input-group-addon radius-left" style="width: 24%">1 {{targetCode}} = </span>
             <span class="input-group-item">

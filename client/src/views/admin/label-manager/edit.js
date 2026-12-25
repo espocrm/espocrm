@@ -27,11 +27,12 @@
  ************************************************************************/
 
 import View from 'view';
+import {hbs} from 'util/template';
 
 class LabelManagerEditView extends View {
 
     // language=Handlebars
-    templateContent = `
+    template = hbs`
         <div class="page-header">
             <h4>{{translate scope category='scopeNames'}}</h4>
         </div>

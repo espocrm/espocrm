@@ -29,11 +29,12 @@
 import View from 'view';
 import Model from 'model';
 import ModalView from 'views/modal';
+import {hbs} from 'util/template';
 
 class EntityManagerEditView extends View {
 
     // language=Handlebars
-    templateContent = `
+    template = hbs`
         <div class="page-header">
             <h3><a href="#Admin">{{translate 'Administration'}}</a>
                 <span class="breadcrumb-separator"><span></span></span>
@@ -960,7 +961,7 @@ class EntityManagerEditView extends View {
 class RebuildRequiredModalView extends ModalView {
 
     // language=Handlebars
-    templateContent = `
+    template = hbs`
         {{complexText viewObject.options.msg}}
         {{complexText viewObject.options.msgRebuild}}
     `

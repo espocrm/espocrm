@@ -27,14 +27,15 @@
  ************************************************************************/
 
 import ModalView from 'views/modal';
+import {hbs} from 'util/template';
 
 export default class SelectOneAttachmentModalView extends ModalView {
 
     backdrop = true
 
     // language=Handlebars
-    templateContent =
-        `<ul class="list-group no-side-margin">
+    template =
+        hbs`<ul class="list-group no-side-margin">
             {{#each viewObject.options.dataList}}
                 <li
                     class="list-group-item"

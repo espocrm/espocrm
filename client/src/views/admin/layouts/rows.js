@@ -27,6 +27,7 @@
  ************************************************************************/
 
 import LayoutBaseView from 'views/admin/layouts/base';
+import {hbs} from 'util/template';
 
 /**
  * @abstract
@@ -34,7 +35,7 @@ import LayoutBaseView from 'views/admin/layouts/base';
 class LayoutRowsView extends LayoutBaseView {
 
     // language=Handlebars
-    templateContent = `
+    template = hbs`
         <div class="button-container">
             <div class="btn-group">
             {{#each buttonList}}

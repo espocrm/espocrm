@@ -27,12 +27,13 @@
  ************************************************************************/
 
 import BaseDashletView from 'views/dashlets/abstract/base';
+import {hbs} from 'util/template';
 
 class StreamDashletView extends BaseDashletView {
 
     name = 'Stream'
 
-    templateContent = '<div class="list-container">{{{list}}}</div>'
+    template = hbs`<div class="list-container">{{{list}}}</div>`
 
     actionRefresh() {
         this.refreshInternal();

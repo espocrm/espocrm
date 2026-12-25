@@ -29,6 +29,7 @@
 import View from 'view';
 import Select from 'ui/select';
 import ModalView from 'views/modal';
+import {hbs} from 'util/template';
 
 class Step2ImportView extends View {
 
@@ -786,7 +787,7 @@ class Step2ImportView extends View {
 class RunCommandModalView extends ModalView {
 
     // language=Handlebars
-    templateContent = `{{complexText viewObject.options.msg}}`
+    template = hbs`{{complexText viewObject.options.msg}}`
 }
 
 export default Step2ImportView;

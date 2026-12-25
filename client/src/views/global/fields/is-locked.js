@@ -27,11 +27,12 @@
  ************************************************************************/
 
 import BoolFieldView from 'views/fields/bool';
+import {hbs} from 'util/template';
 
 export default class IsLockedFieldView extends BoolFieldView {
 
     //language=Handlebars
-    detailTemplateContent = `
+    detailTemplate = hbs`
         {{~#if valueIsSet~}}
             {{~#if value~}}
                 <span class="fas fa-lock text-soft"></span>

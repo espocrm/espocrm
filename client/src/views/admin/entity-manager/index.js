@@ -28,11 +28,12 @@
 
 import View from 'view';
 import EntityManagerExportModalView from 'views/admin/entity-manager/modals/export';
+import {hbs} from 'util/template';
 
 class EntityManagerIndexView extends View {
 
     // language=Handlebars
-    templateContent = `
+    template = hbs`
         <div class="page-header"><h3><a href="#Admin">{{translate 'Administration'}}</a>
         <span class="breadcrumb-separator"><span></span></span>
         {{translate 'Entity Manager' scope='Admin'}}</h3></div>

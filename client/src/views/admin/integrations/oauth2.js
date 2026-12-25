@@ -27,6 +27,7 @@
  ************************************************************************/
 
 import IntegrationsEditView from 'views/admin/integrations/edit';
+import {hbs} from 'util/template';
 
 /**
  * @deprecated As of v9.2.
@@ -35,7 +36,7 @@ import IntegrationsEditView from 'views/admin/integrations/edit';
 export default class IntegrationsOauth2EditView extends IntegrationsEditView {
 
     // language=Handlebars
-    templateContent = `
+    template = hbs`
         <div class="button-container">
             <div class="btn-group">
                 <button class="btn btn-primary btn-xs-wide" data-action="save">{{translate 'Save'}}</button>

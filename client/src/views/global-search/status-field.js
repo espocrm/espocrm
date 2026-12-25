@@ -27,11 +27,12 @@
  ************************************************************************/
 
 import BaseFieldView from 'views/fields/base';
+import {hbs} from 'util/template';
 
 export default class extends BaseFieldView {
 
     // language=Handlebars
-    listTemplateContent = `
+    listTemplate = hbs`
         {{~#if stringValue}}
             <span class="label label-sm label-state label-{{style}}">{{stringValue}}</span>
         {{/if~}}

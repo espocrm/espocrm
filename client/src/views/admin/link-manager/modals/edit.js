@@ -33,11 +33,12 @@ import EnumFieldView from 'views/fields/enum';
 import Ajax from 'ajax';
 import Ui from 'ui';
 import Utils from 'utils';
+import {hbs} from 'util/template';
 
 class LinkManagerEditModalView extends ModalView {
 
     // language=Handlebars
-    templateContent = `
+    template = hbs`
         <div class="panel panel-default no-side-margin">
             <div class="panel-body">
 

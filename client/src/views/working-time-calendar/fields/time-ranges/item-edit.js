@@ -29,11 +29,12 @@
 import View from 'view';
 import moment from 'moment';
 import Timepicker from 'ui/timepicker';
+import {hbs} from 'util/template';
 
 export default class TimeRangeItemEdit extends View  {
 
     // language=Handlebars
-    templateContent = `
+    template = hbs`
         <div class="row">
             <div class="start-container col-xs-5">
                 <input

@@ -27,11 +27,12 @@
  ************************************************************************/
 
 import BaseRecordView from 'views/record/base';
+import {hbs} from 'util/template';
 
 class EntityManagerEditFormulaRecordView extends BaseRecordView {
 
     // language=Handlebars
-    templateContent = `
+    template = hbs`
         <div class="row">
             <div data-name="{{field}}" class="cell col-sm-12">
                 <label class="control-label" data-name="{{field}}">

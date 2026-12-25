@@ -27,11 +27,12 @@
  ************************************************************************/
 
 import DynamicLogicConditionsStringGroupBaseView from 'views/admin/dynamic-logic/conditions-string/group-base';
+import {hbs} from 'util/template';
 
 export default class DynamicLogicConditionsStringGroupNotView extends DynamicLogicConditionsStringGroupBaseView {
 
     // language=Handlebars
-    templateContent = `
+    template = hbs`
         <div>{{translate 'not' category='logicalOperators' scope='Admin'}} (
             <div data-view-key="{{viewKey}}" style="margin-left: 15px;">{{{var viewKey this}}}</div>
         )</div>

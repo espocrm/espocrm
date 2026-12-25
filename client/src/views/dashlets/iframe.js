@@ -27,6 +27,7 @@
  ************************************************************************/
 
 import BaseDashletView from 'views/dashlets/abstract/base';
+import {hbs} from 'util/template';
 
 class IframeDashletView extends BaseDashletView {
 
@@ -39,7 +40,7 @@ class IframeDashletView extends BaseDashletView {
     sandboxDisabled = false
 
     // language=Handlebars
-    templateContent = `
+    template = hbs`
         <iframe
             style="margin: 0; border: 0;"
             {{#unless viewObject.sandboxDisabled}}

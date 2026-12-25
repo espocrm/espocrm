@@ -27,11 +27,12 @@
  ************************************************************************/
 
 import View from 'view';
+import {hbs} from 'util/template';
 
 class LabelManagerCategoryView extends View {
 
     // language=Handlebars
-    templateContent = `
+    template = hbs`
         {{#each categoryDataList}}
         <div class="row" data-name="{{name}}">
             <div class="cell col-md-5 form-group">

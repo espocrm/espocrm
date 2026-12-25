@@ -29,11 +29,12 @@
 import EnumFieldView from 'views/fields/enum';
 import ThemeManager from 'theme-manager';
 import Select from 'ui/select';
+import {hbs} from 'util/template';
 
 export default class ThemeSettingsFieldView extends EnumFieldView {
 
     // language=Handlebars
-    editTemplateContent = `
+    editTemplate = hbs`
         <div>
             <div>
                 <select data-name="{{name}}" class="form-control main-element">

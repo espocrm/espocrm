@@ -27,11 +27,12 @@
  ************************************************************************/
 
 import NoteStreamView from 'views/stream/note';
+import {hbs} from 'util/template';
 
 class EventConfirmationNoteView extends NoteStreamView {
 
     // language=Handlebars
-    templateContent = `
+    template = hbs`
         {{#unless noEdit}}
         <div class="pull-right right-container cell-buttons">
         {{{right}}}

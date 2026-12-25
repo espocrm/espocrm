@@ -27,6 +27,7 @@
  ************************************************************************/
 
 import TextFieldView from 'views/fields/text';
+import {hbs} from 'util/template';
 
 /**
  * @type {{
@@ -39,7 +40,7 @@ let ace;
 class TemplateStyleFieldView extends TextFieldView {
 
     // language=Handlebars
-    detailTemplateContent = `
+    detailTemplate = hbs`
         {{#if isNotEmpty}}
             <div id="{{containerId}}">{{value}}</div>
         {{else}}
@@ -48,7 +49,7 @@ class TemplateStyleFieldView extends TextFieldView {
     `
 
     // language=Handlebars
-    editTemplateContent = `
+    editTemplate = hbs`
         <div id="{{containerId}}">{{value}}</div>
     `
 

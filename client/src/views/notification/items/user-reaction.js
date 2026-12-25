@@ -28,12 +28,13 @@
 
 import BaseNotificationItemView from 'views/notification/items/base';
 import ReactionsHelper from 'helpers/misc/reactions';
+import {hbs} from 'util/template';
 
 // noinspection JSUnusedGlobalSymbols
 export default class UserReactionNotificationItemView extends BaseNotificationItemView {
 
     // language=Handlebars
-    templateContent = `
+    template = hbs`
         <div class="stream-head-container">
             <div class="avatar-container">
                 {{{avatar}}}

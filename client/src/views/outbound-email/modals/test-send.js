@@ -27,12 +27,14 @@
  ************************************************************************/
 
 import ModalView from 'views/modal';
+import {hbs} from 'util/template';
 
 export default class extends ModalView {
 
     cssName = 'test-send'
 
-    templateContent = `
+    // language=Handlebars
+    template = hbs`
         <label class="control-label">{{translate \'Email Address\' scope=\'Email\'}}</label>
         <input type="text" name="emailAddress" value="{{emailAddress}}" class="form-control">
     `

@@ -27,11 +27,12 @@
  ************************************************************************/
 
 import ArrayFieldView from 'views/fields/array';
+import {hbs} from 'util/template';
 
 export default class EmailAccountFoldersFieldView extends ArrayFieldView {
 
     // language=Handlebars
-    detailTemplateContent = `
+    detailTemplate = hbs`
         {{#unless isEmpty}}
             {{#each itemDataList}}
                 <div class="multi-enum-item-container">

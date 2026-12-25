@@ -34,6 +34,7 @@ import $ from 'jquery';
 import CollapsedModalBarView from 'views/collapsed-modal-bar';
 import {inject} from 'di';
 import ShortcutManager from 'helpers/site/shortcut-manager';
+import {hbs} from 'util/template';
 
 class MasterSiteView extends View {
 
@@ -272,7 +273,7 @@ class MasterSiteView extends View {
 class MaintenanceModeModalView extends ModalView {
 
     // language=Handlebars
-    templateContent = `<div class="text-danger">{{complexText viewObject.options.message}}</div>`
+    template = hbs`<div class="text-danger">{{complexText viewObject.options.message}}</div>`
 }
 
 export default MasterSiteView;

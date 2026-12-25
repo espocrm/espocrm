@@ -27,11 +27,12 @@
  ************************************************************************/
 
 import View from 'view';
+import {hbs} from 'util/template';
 
 export default class UpgradeIndexView extends View {
 
     // language=Handlebars
-    templateContent = `
+    template = hbs`
         <div class="page-header"><h3><a href="#Admin">{{translate 'Administration'}}</a>
         <span class="breadcrumb-separator"><span></span></span>
         {{translate 'Upgrade' scope='Admin'}}</h3></div>

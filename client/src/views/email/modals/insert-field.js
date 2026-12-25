@@ -28,13 +28,14 @@
 
 import ModalView from 'views/modal';
 import FieldLanguage from 'helpers/misc/field-language';
+import {hbs} from 'util/template';
 
 export default class extends ModalView {
 
     backdrop = true
 
     // language=Handlebars
-    templateContent = `
+    template = hbs`
         {{#each viewObject.dataList}}
             <div class="margin-bottom">
             <h5>{{label}}: {{translate entityType category='scopeNames'}}</h5>

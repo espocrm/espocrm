@@ -27,6 +27,7 @@
  ************************************************************************/
 
 import BaseFieldView from 'views/fields/base';
+import {hbs} from 'util/template';
 
 /**
  * @type {{
@@ -39,7 +40,7 @@ let ace;
 export default class OAuthProviderAuthorizationParamsFieldView extends BaseFieldView {
 
     // language=Handlebars
-    detailTemplateContent = `
+    detailTemplate = hbs`
         {{#if isNotEmpty}}
             <div id="{{containerId}}">{{value}}</div>
         {{else}}
@@ -52,7 +53,7 @@ export default class OAuthProviderAuthorizationParamsFieldView extends BaseField
     `
 
     // language=Handlebars
-    editTemplateContent = `
+    editTemplate = hbs`
         <div id="{{containerId}}">{{value}}</div>
     `
 

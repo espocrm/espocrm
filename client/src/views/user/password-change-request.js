@@ -29,11 +29,12 @@
 import View from 'view';
 import Model from 'model';
 import Ajax from 'ajax';
+import {hbs} from 'util/template';
 
 export default class extends View {
 
     // language=Handlebars
-    templateContent = `
+    template = hbs`
         <div class="container content">
             <div class="block-center">
                 <div class="panel panel-default password-change">

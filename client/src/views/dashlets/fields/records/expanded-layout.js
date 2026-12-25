@@ -29,11 +29,12 @@
 import BaseFieldView from 'views/fields/base';
 import MultiSelect from 'ui/multi-select';
 import ExpandedLayoutEditItemModalFieldView from 'views/dashlets/fields/records/expanded-layout/modals/edit-item';
+import {hbs} from 'util/template';
 
 class ExpandedLayoutDashletFieldView extends BaseFieldView {
 
     // language=Handlebars
-    editTemplateContent = `
+    editTemplate = hbs`
         <div class="layout-container">
             {{#each rowDataList}}
                 <div data-role="layoutRow">

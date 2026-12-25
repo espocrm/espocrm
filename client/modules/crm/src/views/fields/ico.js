@@ -26,31 +26,31 @@
  * these Appropriate Legal Notices must retain the display of the "EspoCRM" word.
  ************************************************************************/
 
-define('crm:views/fields/ico', ['views/fields/base'], function (Dep) {
+import BaseFieldView from 'views/fields/base';
+import {hbs} from 'util/template';
 
-    return Dep.extend({
+export default class IcoFieldView extends BaseFieldView {
 
-        // language=Handlebars
-        templateContent: `{{! ~}}
-            <span
-                class="{{iconClass}} text-muted action icon"
-                style="cursor: pointer"
-                title="{{viewLabel}}"
-                data-action="quickView"
-                data-id="{{id}}"
-                {{#if notRelationship}}data-scope="{{scope}}"{{/if}}
-            ></span>
-        {{~!}}`,
+    // language=Handlebars
+    templateContent = hbs`{{! ~}}
+        <span
+            class="{{iconClass}} text-muted action icon"
+            style="cursor: pointer"
+            title="{{viewLabel}}"
+            data-action="quickView"
+            data-id="{{id}}"
+            {{#if notRelationship}}data-scope="{{scope}}"{{/if}}
+        ></span>
+    {{~!}}`
 
-        data: function () {
-            return {
-                notRelationship: this.params.notRelationship,
-                viewLabel: this.translate('View'),
-                id: this.model.id,
-                scope: this.model.entityType,
-                iconClass: this.getMetadata().get(['clientDefs', this.model.entityType, 'iconClass']) ||
-                    'far fa-calendar-times',
-            };
-        },
-    });
-});
+    data() {
+        return {
+            notRelationship: this.params.notRelationship,
+            viewLabel: this.translate('View'),
+            id: this.model.id,
+            scope: this.model.entityType,
+            iconClass: this.getMetadata().get(['clientDefs', this.model.entityType, 'iconClass']) ||
+                'far fa-calendar-times',
+        };
+    }
+}

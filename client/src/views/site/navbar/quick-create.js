@@ -28,11 +28,12 @@
 
 import View from 'view';
 import RecordModal from 'helpers/record-modal';
+import {hbs} from 'util/template';
 
 class QuickCreateNavbarView extends View {
 
     // language=Handlebars
-    templateContent = `
+    template = hbs`
         <a
             id="nav-quick-create-dropdown"
             class="dropdown-toggle"

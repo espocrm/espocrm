@@ -29,11 +29,12 @@
 import View from 'view';
 import {inject} from 'di';
 import ThemeManager from 'theme-manager';
+import {hbs} from 'util/template';
 
 export default class KanbanPipelineDropdownView extends View {
 
     // language=Handlebars
-    templateContent = `
+    template = hbs`
         <button
             class="btn btn-text dropdown-toggle btn-s-wide"
             data-toggle="dropdown"

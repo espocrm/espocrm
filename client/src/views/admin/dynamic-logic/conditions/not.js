@@ -27,11 +27,12 @@
  ************************************************************************/
 
 import DynamicLogicConditionGroupBaseView from 'views/admin/dynamic-logic/conditions/group-base';
+import {hbs} from 'util/template';
 
 export default class extends DynamicLogicConditionGroupBaseView {
 
     // language=Handlebars
-    templateContent = `
+    template = hbs`
         <div class="group-head" data-level="{{level}}">
             <a class="pull-right" role="button" data-action="remove"><span class="fas fa-times"></span></a>
             <div><span class="not-operator">{{translate 'not' category='logicalOperators' scope='Admin'}}</span> (</div>

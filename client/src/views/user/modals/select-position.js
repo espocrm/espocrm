@@ -30,10 +30,11 @@ import ModalView from 'views/modal';
 import Model from 'model';
 import EditForModalRecordView from 'views/record/edit-for-modal';
 import EnumFieldView from 'views/fields/enum';
+import {hbs} from 'util/template';
 
 export default class UserSelectPositionModalView extends ModalView {
 
-    templateContent = '<div class="record no-side-margin">{{{record}}}</div>'
+    template = hbs`<div class="record no-side-margin">{{{record}}}</div>`
 
     className = 'dialog dialog-record'
 

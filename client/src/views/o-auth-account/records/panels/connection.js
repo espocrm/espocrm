@@ -29,11 +29,12 @@
 import SidePanelView from 'views/record/panels/side';
 import Ajax from 'ajax';
 import Ui from 'ui';
+import {hbs} from 'util/template';
 
 export default class OAuthAccountConnectionPanelView extends SidePanelView {
 
     // language=Handlebars
-    templateContent = `
+    template = hbs`
         {{#if hasDisconnect}}
             <div class="margin-bottom">
                 <span

@@ -27,13 +27,14 @@
  ************************************************************************/
 
 import BaseDashletView from 'views/dashlets/abstract/base';
+import {hbs} from 'util/template';
 
 class CalendarDashletView extends BaseDashletView {
 
     name = 'Calendar'
     noPadding = true
 
-    templateContent =`<div class="calendar-container">{{{calendar}}}</div>`
+    template = hbs`<div class="calendar-container">{{{calendar}}}</div>`
 
     afterRender() {
         const mode = this.getOption('mode');

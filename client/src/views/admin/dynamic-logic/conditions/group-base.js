@@ -27,11 +27,12 @@
  ************************************************************************/
 
 import View from 'view';
+import {hbs} from 'util/template';
 
 export default class DynamicLogicConditionGroupBaseView extends View {
 
     // language=Handlebars
-    templateContent = `
+    template = hbs`
         <div class="group-head" data-level="{{level}}">
             {{#ifNotEqual level 0}}
             <a class="pull-right" role="button" tabindex="0" data-action="remove"><span class="fas fa-times"></span></a>

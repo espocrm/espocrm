@@ -27,13 +27,14 @@
  ************************************************************************/
 
 import ModalView from 'views/modal';
+import {hbs} from 'util/template';
 
 export default class extends ModalView {
 
     backdrop = true
 
     // language=Handlebars
-    templateContent = `
+    template = hbs`
         <div class="well">
             {{translate 'loginAs' category='messages' scope='User'}}
         </div>

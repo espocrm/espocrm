@@ -27,11 +27,12 @@
  ************************************************************************/
 
 import BaseRecordView from 'views/record/base';
+import {hbs} from 'util/template';
 
 export default class extends BaseRecordView {
 
     // language=Handlebars
-    templateContent = `
+    template = hbs`
         {{#each attributeDataList}}
         <div class="row">
             <div

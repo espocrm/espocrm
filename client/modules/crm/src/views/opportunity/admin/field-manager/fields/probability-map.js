@@ -28,11 +28,13 @@
 
 import BaseFieldView from 'views/fields/base';
 import $ from 'jquery';
+import {hbs} from 'util/template';
 
 // noinspection JSUnusedGlobalSymbols
 export default class extends BaseFieldView {
 
-    editTemplateContent = `
+    // language=Handlebars
+    editTemplate = hbs`
         <div class="list-group link-container no-input">
             {{#each stageList}}
                 <div class="list-group-item form-inline">

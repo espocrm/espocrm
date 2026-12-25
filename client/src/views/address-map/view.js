@@ -27,10 +27,12 @@
  ************************************************************************/
 
 import MainView from 'views/main';
+import {hbs} from 'util/template';
 
 class AddressMapView extends MainView {
 
-    templateContent = `
+    // language=Handlebars
+    template = hbs`
         <div class="header page-header">{{{header}}}</div>
         <div class="map-container">{{{map}}}</div>
     `

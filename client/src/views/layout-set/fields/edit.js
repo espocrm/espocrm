@@ -27,15 +27,16 @@
  ************************************************************************/
 
 import BaseFieldView from 'views/fields/base';
+import {hbs} from 'util/template';
 
 export default class extends BaseFieldView {
 
     // language=Handlebars
-    detailTemplateContent =
-        `<a
+    detailTemplate =
+        hbs`<a
             class="btn btn-default"
             href="#LayoutSet/editLayouts/id={{model.id}}"
         >{{translate 'Edit Layouts' scope='LayoutSet'}}</a>`
 
-    editTemplateContent = ''
+    editTemplate = hbs``
 }

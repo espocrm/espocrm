@@ -30,11 +30,12 @@ import ModalView from 'views/modal';
 import Model from 'model';
 import EditForModalRecordView from 'views/record/edit-for-modal';
 import VarcharFieldView from 'views/fields/varchar';
+import {hbs} from 'util/template';
 
 class EntityManagerExportModalView extends ModalView {
 
     // language=Handlebars
-    templateContent = `
+    template = hbs`
         <div class="record-container no-side-margin">{{{record}}}</div>
     `
 

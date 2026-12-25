@@ -27,10 +27,12 @@
  ************************************************************************/
 
 import BaseFieldView from 'views/fields/base';
+import {hbs} from 'util/template';
 
 export default class extends BaseFieldView {
 
-    editTemplateContent = `
+    // language=Handlebars
+    editTemplate = hbs`
         {{#each rateValues}}
             <div class="input-group">
                 <span class="input-group-addon radius-left" style="width: 25%">1 {{@key}} = </span>

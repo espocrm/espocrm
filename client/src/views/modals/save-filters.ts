@@ -30,6 +30,7 @@ import ModalView, {ModalViewOptions} from 'views/modal';
 import Model from 'model';
 import VarcharFieldView, {VarcharOptions} from 'views/fields/varchar';
 import {BaseViewSchema} from 'views/fields/base';
+import {hbs} from 'util/template';
 
 /**
  * @internal
@@ -43,7 +44,7 @@ export default class SaveFiltersModalView extends ModalView<{
 }> {
 
     // language=Handlebars
-    templateContent = `
+    template = hbs`
         <div class="panel panel-default no-side-margin">
             <div class="panel-body">
                 <div class="cell form-group" data-name="name">

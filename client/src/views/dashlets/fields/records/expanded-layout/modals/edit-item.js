@@ -30,11 +30,12 @@ import ModalView from 'views/modal';
 import EditForModalRecordView from 'views/record/edit-for-modal';
 import Model from 'model';
 import BoolFieldView from 'views/fields/bool';
+import {hbs} from 'util/template';
 
 export default class ExpandedLayoutEditItemModalFieldView extends ModalView {
 
     // language=Handlebars
-    templateContent = `
+    template = hbs`
         <div class="record-container no-side-margin">{{{record}}}</div>
     `
 

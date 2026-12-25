@@ -29,13 +29,14 @@
 import BaseDashletView from 'views/dashlets/abstract/base';
 import MultiCollection from 'multi-collection';
 import RecordModalHelper from 'helpers/record-modal';
+import {hbs} from 'util/template';
 
 class ActivitiesDashletView extends BaseDashletView {
 
     name = 'Activities'
 
     // language=Handlebars
-    templateContent = '<div class="list-container">{{{list}}}</div>'
+    template = hbs`<div class="list-container">{{{list}}}</div>`
 
     rowActionsView = 'crm:views/record/row-actions/activities-dashlet'
 

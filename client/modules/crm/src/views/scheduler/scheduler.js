@@ -31,11 +31,12 @@ import {DataSet} from 'vis-data';
 import {Timeline} from 'vis-timeline';
 import moment from 'moment';
 import $ from 'jquery';
+import {hbs} from 'util/template';
 
 class SchedulerView extends View {
 
     // language=Handlebars
-    templateContent = `
+    template = hbs`
         <div class="timeline"></div>
         <link href="{{basePath}}client/modules/crm/css/vis.css" rel="stylesheet">
     `

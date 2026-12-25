@@ -32,10 +32,12 @@ import EditForModalRecordView from 'views/record/edit-for-modal';
 import BoolFieldView from 'views/fields/bool';
 import Ui from 'ui';
 import Ajax from 'ajax';
+import {hbs} from 'util/template';
 
 export default class LinkManagerEditParamsModalView extends ModalView {
 
-    templateContent = `
+    // language=Handlebars
+    template = hbs`
         <div class="record no-side-margin">{{{record}}}</div>
     `
 

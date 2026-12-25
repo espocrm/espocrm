@@ -26,46 +26,48 @@
  * these Appropriate Legal Notices must retain the display of the "EspoCRM" word.
  ************************************************************************/
 
-define('crm:views/notification/items/event-attendee', ['views/notification/items/base'], function (Dep) {
+import BaseNotificationItemView from 'views/notification/items/base';
+import $ from 'jquery';
+import {hbs} from 'util/template';
 
-    return Dep.extend({
+export default class EventAttendeeNotificationItemView extends BaseNotificationItemView {
 
-        messageName: 'eventAttendee',
+    messageName = 'eventAttendee'
 
-        templateContent: `
-            <div class="stream-head-container">
-                <div class="avatar-container">{{{avatar}}}</div>
-                <div class="stream-head-text-container">
-                    <span class="message">{{{message}}}</span>
-                </div>
+    // language=Handlebars
+    template = hbs`
+        <div class="stream-head-container">
+            <div class="avatar-container">{{{avatar}}}</div>
+            <div class="stream-head-text-container">
+                <span class="message">{{{message}}}</span>
             </div>
-            <div class="stream-date-container">
-                <span class="small">{{{createdAt}}}</span>
-            </div>
-        `,
+        </div>
+        <div class="stream-date-container">
+            <span class="small">{{{createdAt}}}</span>
+        </div>
+    `
 
-        setup: function () {
-            let data = this.model.get('data') || {};
+    setup() {
+        const data = this.model.get('data') || {};
 
-            this.userId = data.userId;
+        this.userId = data.userId;
 
-            this.messageData['entityType'] = this.translateEntityType(data.entityType);
+        this.messageData['entityType'] = this.translateEntityType(data.entityType);
 
-            this.messageData['entity'] =
-                $('<a>')
-                    .attr('href', '#' + data.entityType + '/view/' + data.entityId)
-                    .attr('data-id', data.entityId)
-                    .attr('data-scope', data.entityType)
-                    .text(data.entityName);
+        this.messageData['entity'] =
+            $('<a>')
+                .attr('href', '#' + data.entityType + '/view/' + data.entityId)
+                .attr('data-id', data.entityId)
+                .attr('data-scope', data.entityType)
+                .text(data.entityName);
 
-            this.messageData['user'] =
-                $('<a>')
-                    .attr('href', '#User/view/' + data.userId)
-                    .attr('data-id', data.userId)
-                    .attr('data-scope', 'User')
-                    .text(data.userName);
+        this.messageData['user'] =
+            $('<a>')
+                .attr('href', '#User/view/' + data.userId)
+                .attr('data-id', data.userId)
+                .attr('data-scope', 'User')
+                .text(data.userName);
 
-            this.createMessage();
-        },
-    });
-});
+        this.createMessage();
+    }
+}

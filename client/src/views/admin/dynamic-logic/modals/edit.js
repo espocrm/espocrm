@@ -27,11 +27,12 @@
  ************************************************************************/
 
 import ModalView from 'views/modal';
+import {hbs} from 'util/template';
 
 export default class extends ModalView {
 
     // language=Handlebars
-    templateContent = `
+    template = hbs`
         <div class="panel panel-default no-side-margin"><div class="panel-body">
 
         <div class="top-group-container dynamic-logic-expression-container">{{{conditionGroup}}}</div>

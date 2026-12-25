@@ -30,11 +30,12 @@ import View from 'view';
 import Model from 'model';
 import EntityManagerEditFormulaRecordView from 'views/admin/entity-manager/record/edit-formula';
 import _ from 'underscore';
+import {hbs} from 'util/template';
 
 class EntityManagerFormulaView extends View {
 
     // language=Handlebars
-    templateContent = `
+    template = hbs`
         <div class="page-header">
             <h3>
                 <a href="#Admin">{{translate 'Administration'}}</a>

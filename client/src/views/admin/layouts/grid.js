@@ -28,6 +28,7 @@
 
 import LayoutBaseView from 'views/admin/layouts/base';
 import View from 'view';
+import {hbs} from 'util/template';
 
 /**
  * @abstract
@@ -35,7 +36,7 @@ import View from 'view';
 class LayoutGridView extends LayoutBaseView {
 
     // language=Handlebars
-    templateContent = `
+    template = hbs`
         <div class="button-container">
             <div class="btn-group">
             {{#each buttonList}}
@@ -690,7 +691,7 @@ export default LayoutGridView;
 class PanelView extends View {
 
     // language=Handlebars
-    templateContent = `
+    template = hbs`
         <header data-name="{{name}}">
             <a
                 role="button"

@@ -27,11 +27,12 @@
  ************************************************************************/
 
 import BaseFieldView from 'views/fields/base';
+import {hbs} from 'util/template';
 
 export default class FieldAttributesFieldView extends BaseFieldView {
 
     // language=Handlebars
-    detailTemplateContent = `
+    detailTemplate = hbs`
         {{#if dataList.length}}
             <table class="table table-bordered" style="table-layout: fixed;">
                 <thead>

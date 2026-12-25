@@ -27,11 +27,12 @@
  ************************************************************************/
 
 import View from 'view';
+import {hbs} from 'util/template';
 
 class DetailModesView extends View {
 
     // language=Handlebars
-    templateContent = `
+    template = hbs`
         <div class="button-container clearfix">
             <div class="btn-group">
                 {{#each modeDataList}}

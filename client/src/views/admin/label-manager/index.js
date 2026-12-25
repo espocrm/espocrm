@@ -29,11 +29,12 @@
 import View from 'view';
 import Select from 'ui/select';
 import Ajax from 'ajax';
+import {hbs} from 'util/template';
 
 class LabelManagerView extends  View {
 
     // language=Handlebars
-    templateContent = `
+    template = hbs`
         <div class="page-header"><h3><a href="#Admin">{{translate 'Administration'}}</a>
         <span class="breadcrumb-separator"><span></span></span>
         {{translate 'Label Manager' scope='Admin'}}</h3></div>

@@ -29,11 +29,12 @@
 import View from 'view';
 import LayoutDefaultPageView from 'views/admin/layouts/default-page';
 import LayoutCreateModalView from 'views/admin/layouts/modals/create';
+import {hbs} from 'util/template';
 
 class LayoutIndexView extends View {
 
     // language=Handlebars
-    templateContent = `
+    template = hbs`
         <div class="page-header"><h3>{{{headerHtml}}}</h3></div>
 
         <div class="row">

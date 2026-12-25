@@ -31,11 +31,12 @@
 import View from 'view';
 import LinkManagerEditParamsModalView from 'views/admin/link-manager/modals/edit-params';
 import Ajax from 'ajax';
+import {hbs} from 'util/template';
 
 class LinkManagerIndexView extends View {
 
     // language=Handlebars
-    templateContent = `
+    template = hbs`
         <div class="page-header">
             <h3>
                 <a href="#Admin">{{translate 'Administration'}}</a>

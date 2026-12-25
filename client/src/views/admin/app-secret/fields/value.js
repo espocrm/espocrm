@@ -27,10 +27,11 @@
  ************************************************************************/
 
 import TextFieldView from 'views/fields/text';
+import {hbs} from 'util/template';
 
 export default class extends TextFieldView {
 
-    detailTemplateContent = `**********`
+    detailTemplate = hbs`**********`
 
     validations = ['required']
 

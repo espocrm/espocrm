@@ -27,6 +27,7 @@
  ************************************************************************/
 
 import View from 'view';
+import {hbs} from 'util/template';
 
 /**
  * @typedef {Object} RecordListSettingsViewOnChangeOptions
@@ -37,7 +38,7 @@ import View from 'view';
 class RecordListSettingsView extends View {
 
     // language=Handlebars
-    templateContent = `
+    template = hbs`
         {{#if toDisplay}}
         <div class="btn-group">
             <a

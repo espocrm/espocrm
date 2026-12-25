@@ -27,10 +27,11 @@
  ************************************************************************/
 
 import SidePanelView from 'views/record/panels/side';
+import {hbs} from 'util/template';
 
 export default class extends SidePanelView {
 
-    templateContent = `{{{infoText}}}`
+    template = hbs`{{{infoText}}}`
 
     data() {
         const list2 = this.getMetadata().get(['clientDefs', 'EmailTemplate', 'placeholderList']) || [];

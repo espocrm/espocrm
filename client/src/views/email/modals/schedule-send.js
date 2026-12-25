@@ -31,12 +31,13 @@ import Model from 'model';
 import EditForModalRecordView from 'views/record/edit-for-modal';
 import DatetimeFieldView from 'views/fields/datetime';
 import moment from 'moment';
+import {hbs} from 'util/template';
 
 // noinspection JSUnusedGlobalSymbols
 export default class EmailScheduleSendModalView extends ModalView {
 
     // language=Handlebars
-    templateContent = `<div class="record no-side-margin">{{{record}}}</div>`
+    template = hbs`<div class="record no-side-margin">{{{record}}}</div>`
 
     /**
      * @type {Model}

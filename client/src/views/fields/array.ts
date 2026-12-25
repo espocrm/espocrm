@@ -42,6 +42,7 @@ import VarcharFieldView from 'views/fields/varchar';
 import _ from 'underscore';
 import JQuery from 'jquery'
 import Utils from 'utils';
+import {hbs} from 'util/template';
 
 const $ = JQuery;
 
@@ -1110,7 +1111,7 @@ interface EditModalOptions extends ModalViewOptions {
 class EditItemModalView extends ModalView<{model: Model, options: EditModalOptions}> {
 
     // language=Handlebars
-    templateContent = `
+    template = hbs`
         <div class="record no-side-margin">{{{record}}}</div>
     `
 
