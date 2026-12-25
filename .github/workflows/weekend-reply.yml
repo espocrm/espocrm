@@ -1,0 +1,54 @@
+name: Weekend auto-reply
+
+on:
+  issues:
+    types: [opened]
+
+  # Needed to be able to comment on pull requests from forks.
+  # Never check out or run pull request code in this workflow.
+  pull_request_target:
+    types: [opened]
+
+permissions:
+  issues: write
+  pull-requests: write
+
+jobs:
+  reply:
+    name: Reply
+    runs-on: ubuntu-latest
+
+    if: >-
+      github.repository == 'espocrm/espocrm' &&
+      github.event.sender.type != 'Bot' &&
+      !contains(
+        fromJSON('["OWNER", "MEMBER", "COLLABORATOR"]'),
+        github.event.issue.author_association || github.event.pull_request.author_association
+      )
+
+    steps:
+      - name: Comment
+        env:
+          GH_TOKEN: ${{ github.token }}
+          TZ: Europe/Kyiv
+          FRIDAY_EVENING_HOUR: '18'
+          NUMBER: ${{ github.event.issue.number || github.event.pull_request.number }}
+          CREATED_AT: ${{ github.event.issue.created_at || github.event.pull_request.created_at }}
+          MESSAGE: |
+
+            It's the weekend.
+
+            *This is an automated message.*
+        run: |
+          day=$(date -d "$CREATED_AT" +%u)
+          hour=$(date -d "$CREATED_AT" +%-H)
+
+          if [ "$day" -lt 5 ]; then
+            exit 0
+          fi
+
+          if [ "$day" -eq 5 ] && [ "$hour" -lt "$FRIDAY_EVENING_HOUR" ]; then
+            exit 0
+          fi
+
+          gh api "repos/$GITHUB_REPOSITORY/issues/$NUMBER/comments" -f body="$MESSAGE"
