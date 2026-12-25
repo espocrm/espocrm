@@ -642,10 +642,6 @@ export default class BaseFieldView<
 
         const self = this as any;
 
-        if (!(property in this)) {
-            self[property] = 'fields/' + Espo.Utils.camelCaseToHyphen(this.type) + '/' + this.mode;
-        }
-
         if (!this._hasTemplateContent) {
             this.setTemplate(self[property]);
         }
