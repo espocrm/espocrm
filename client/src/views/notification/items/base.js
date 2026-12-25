@@ -32,11 +32,30 @@ import View from 'view';
 
 class BaseNotificationItemView extends View {
 
-    /** @type {string} */
+    /**
+     * @protected
+     * @type {string}
+     */
     messageName
-    /** @type {string} */
+
+    /**
+     * @protected
+     * @type {string}
+     */
     messageTemplate
-    messageData = null
+
+    /**
+     * Data to pass to a message template.
+     *
+     * @protected
+     * @type {Object.<string, Element | string | JQuery>}
+     */
+    messageData
+
+    /**
+     * @protected
+     * @type {boolean}
+     */
     isSystemAvatar = false
 
     data() {

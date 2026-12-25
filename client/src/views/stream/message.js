@@ -27,83 +27,95 @@
  ************************************************************************/
 
 import View from 'view';
+import Utils from 'utils';
 
-class MessageStreamView extends View {
-
-    data() {
-        return this.dataForTemplate;
-    }
+export default class MessageStreamView extends View {
 
     setup() {
-        let template = this.options.messageTemplate;
-        const data = Espo.Utils.clone(this.options.messageData || {});
+        const template = this.options.messageTemplate;
 
-        this.dataForTemplate = {};
+        /**
+         * @type {Object.<string, Element | string | JQuery>}
+         */
+        const data = Utils.clone(this.options.messageData || {});
+
+        /** @type {Map<string, string>} */
+        const htmlMap = new Map();
+        /** @type {Set<string>} */
+        const fieldSet = new Set();
 
         for (let key in data) {
-            const value = data[key] || '';
+            const value = data[key] ?? '';
 
             if (key.indexOf('html:') === 0) {
                 key = key.substring(5);
-                this.dataForTemplate[key] = value;
-                template = template.replace('{' + key + '}', '{{{' + key + '}}}');
+
+                htmlMap.set(key, value);
 
                 continue;
             }
 
             if (value instanceof jQuery) {
-                this.dataForTemplate[key] = value.get(0).outerHTML;
-                template = template.replace('{' + key + '}', '{{{' + key + '}}}');
+                htmlMap.set(key, value.get(0).outerHTML);
 
                 continue;
             }
 
             if (value instanceof Element) {
-                this.dataForTemplate[key] = value.outerHTML;
-                template = template.replace('{' + key + '}', '{{{' + key + '}}}');
+                htmlMap.set(key, value.outerHTML);
 
                 continue;
             }
 
-            if (!value.indexOf) {
-                continue;
-            }
-
-            if (value.indexOf('field:') === 0) {
+            if (typeof value === 'string' && value.startsWith('field:')) {
                 const field = value.substring(6);
+
                 this.createField(key, field);
 
-                const keyEscaped = this.getHelper().escapeString(key);
-
-                template = template.replace(
-                    '{' + key + '}',
-                    `<span data-key="${keyEscaped}">\{\{\{${key}\}\}\}</span>`
-                );
+                fieldSet.add(key);
 
                 continue;
             }
 
-            this.dataForTemplate[key] = value;
-            template = template.replace(`{${key}}`, `{{${key}}}`);
+            const preparedValue = this.getHelper().escapeString(value);
+
+            htmlMap.set(key, preparedValue);
         }
 
-        this.templateContent = template;
+        /**
+         * @param {Record<string, any>} context
+         */
+        this.templateContent = (context) => {
+            return template.replace(/\{([^{}]+)}/g, (match, key) => {
+                if (fieldSet.has(key)) {
+                    const keyEscaped = this.getHelper().escapeString(key);
+                    const html = context[key] ?? '';
+
+                    return `<span data-key="${keyEscaped}">${html}</span>`;
+                }
+
+                return htmlMap.get(key) ?? match;
+            });
+        };
     }
 
+    /**
+     * @private
+     * @param {string} key
+     * @param {string} name
+     * @param {string} type
+     * @param {Object} params
+     */
     createField(key, name, type, params) {
         type = type || this.model.getFieldType(name) || 'base';
 
         this.createView(key, this.getFieldManager().getViewName(type), {
             model: this.model,
-            defs: {
-                name: name,
-                params: params || {}
-            },
+            name: name,
+            params: params ?? {},
             mode: 'detail',
             readOnly: true,
             selector: `[data-key="${key}"]`,
         });
     }
 }
-
-export default MessageStreamView;
