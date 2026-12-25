@@ -32,7 +32,9 @@ import Autocomplete from 'ui/autocomplete';
 import {BaseOptions, BaseParams, BaseViewSchema, FieldValidator} from 'views/fields/base';
 import Ui from 'ui';
 import Ajax from 'ajax';
-import {hbs} from 'util/template';
+import emailEditTemplate from 'templates/fields/email/edit';
+import emailDetailTemplate from 'templates/fields/email/detail';
+import emailListTemplate from 'templates/fields/email/list';
 
 /**
  * Parameters.
@@ -61,157 +63,9 @@ class EmailFieldView<
 
     readonly type: string = 'email'
 
-    // language=Handlebars
-    protected editTemplate = hbs`
-        <div>
-        {{#each emailAddressData}}
-            <div class="input-group email-address-block {{#if ../onlyPrimary}} only-primary {{/if}}">
-                <input
-                    type="email"
-                    class="form-control email-address{{#if optOut}} text-strikethrough{{/if}}{{#if invalid}} text-danger{{/if}}"
-                    value="{{emailAddress}}" autocomplete="espo-{{../name}}"
-                    maxlength={{../itemMaxLength}}
-                    spellcheck="false"
-                >
-                {{#unless ../onlyPrimary}}
-                <span class="input-group-btn">
-                    <button
-                        class="btn btn-default btn-icon email-property{{#if primary}} active{{/if}} hidden"
-                        type="button"
-                        data-action="switchEmailProperty"
-                        data-property-type="primary"
-                        data-toggle="tooltip"
-                        data-placement="top"
-                        title="{{translate 'Primary' scope='EmailAddress'}}"
-                    >
-                        <span class="fas fa-star fa-sm{{#unless primary}} text-muted{{/unless}}"></span>
-                    </button>
-                    <button
-                        class="btn btn-default btn-icon email-property{{#if optOut}} active{{/if}}"
-                        type="button"
-                        data-action="switchEmailProperty"
-                        data-property-type="optOut"
-                        data-toggle="tooltip"
-                        data-placement="top"
-                        title="{{translate 'Opted Out' scope='EmailAddress'}}"
-                    >
-                        <span class="fas fa-ban{{#unless optOut}} text-muted{{/unless}}"></span>
-                    </button>
-                    <button
-                        class="btn btn-default btn-icon radius-right email-property{{#if invalid}} active{{/if}}"
-                        type="button"
-                        data-action="switchEmailProperty"
-                        data-property-type="invalid"
-                        data-toggle="tooltip"
-                        data-placement="top"
-                        title="{{translate 'Invalid' scope='EmailAddress'}}"
-                    >
-                        <span class="fas fa-exclamation-circle{{#unless invalid}} text-muted{{/unless}}"></span>
-                    </button>
-                    <button
-                        class="btn btn-link btn-icon hidden"
-                        type="button"
-                        tabindex="-1"
-                        data-action="removeEmailAddress"
-                        data-toggle="tooltip"
-                        data-placement="top"
-                        title="{{translate 'Remove'}}"
-                    >
-                        <span class="fas fa-times"></span>
-                    </button>
-                </span>
-                {{/unless}}
-            </div>
-        {{/each}}
-        </div>
-
-        {{#unless onlyPrimary}}
-            <button
-                class="btn btn-default btn-icon"
-                type="button"
-                data-action="addEmailAddress"
-            ><span class="fas fa-plus"></span></button>
-        {{/unless}}
-    `
-
-    // language=Handlebars
-    protected detailTemplate = hbs`
-        {{#if emailAddressData}}
-            {{#each emailAddressData}}
-                <div>
-                    {{~#if invalid~}}
-                        <span
-                            class="fas fa-exclamation-circle fa-sm text-muted"
-                            title="{{translate 'Invalid' scope='EmailAddress'}}"
-                        ></span>
-                        {{~null~}}<span style="user-select: none">&nbsp;</span>{{~null~}}
-                    {{/if~}}
-                    {{~#unless invalid}}
-                    {{~#unless erased}}
-                    <a
-                        role="button"
-                        tabindex="0"
-                        data-email-address="{{emailAddress}}"
-                        data-action="mailTo"
-                        class="selectable"
-                    >
-                    {{~/unless~}}
-                    {{~/unless~}}
-                    <span
-                        class="{{#if optOut}} text-strikethrough {{/if}}"
-                    >{{emailAddress}}</span>
-                    {{#unless invalid}}
-                    {{#unless erased}}
-                    </a>
-                    {{/unless}}
-                    {{/unless}}
-                </div>
-            {{/each}}
-        {{else}}
-            {{#if value}}
-            <a
-                role="button"
-                tabindex="0"
-                data-email-address="{{value}}"
-                data-action="mailTo"
-                class="selectable"
-            >{{value}}</a>
-            {{else}}
-                {{#if valueIsSet}}<span class="none-value">{{translate 'None'}}</span>{{else}}
-                <span class="loading-value"></span>{{/if}}
-            {{/if}}
-        {{/if}}
-    `
-
-    // language=Handlebars
-    protected listTemplate = hbs`
-        {{~#if isErased~}}
-            {{value}}
-        {{~else~}}
-        {{#unless isInvalid~}}
-            <a
-                role="button"
-                tabindex="0"
-                data-email-address="{{value}}"
-                data-action="mailTo"
-                title="{{value}}"
-                class="selectable text-default"
-            ><span
-                class="{{#if isOptedOut}} text-strikethrough {{/if}}"
-            >{{value}}</span></a>
-        {{~else~}}
-            <span
-                class="fas fa-exclamation-circle fa-sm text-muted"
-                title="{{translate 'Invalid' scope='EmailAddress'}}"
-            ></span>
-            {{~null~}}<span style="user-select: none">&nbsp;</span>{{~null~}}
-            <span
-                title="{{value}}"
-                class="text-soft {{#if isOptedOut}} text-strikethrough {{/if}}"
-            >{{value}}</span>
-        {{~/unless}}
-        {{~/if~}}
-    `
+    protected editTemplate = emailEditTemplate
+    protected detailTemplate = emailDetailTemplate
+    protected listTemplate = emailListTemplate
 
     protected validations: (FieldValidator | string)[] = [
         'required',

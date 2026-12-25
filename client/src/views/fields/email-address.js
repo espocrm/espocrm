@@ -27,21 +27,11 @@
  ************************************************************************/
 
 import VarcharFieldView from 'views/fields/varchar';
-import {hbs} from 'util/template';
+import emailAddressEditTemplate from 'templates/fields/email-address/edit';
 
 class EmailAddressFieldView extends VarcharFieldView {
 
-    // language=Handlebars
-    editTemplate = hbs`
-        <input
-            type="email"
-            class="main-element form-control"
-            data-name="{{name}}"
-            value="{{value}}"
-            {{#if params.maxLength}} maxlength="{{params.maxLength}}"{{/if}}
-            autocomplete="espo-{{name}}"
-        >
-    `
+    editTemplate = emailAddressEditTemplate
 
     validations = ['required', 'emailAddress']
 

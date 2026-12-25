@@ -44,6 +44,9 @@ import JQuery from 'jquery'
 import Utils from 'utils';
 import arrayListTemplate from 'templates/fields/array/list';
 import arrayDetailTemplate from 'templates/fields/array/detail';
+import arrayListLinkTemplate from 'templates/fields/array/list-link';
+import arrayEditTemplate from 'templates/fields/array/edit';
+import arraySearchTemplate from 'templates/fields/array/search';
 import {hbs} from 'util/template';
 
 const $ = JQuery;
@@ -154,10 +157,10 @@ class ArrayFieldView<
     readonly type: string = 'array'
 
     protected listTemplate = arrayListTemplate
-    protected listLinkTemplate = 'fields/array/list-link'
+    protected listLinkTemplate = arrayListLinkTemplate
     protected detailTemplate = arrayDetailTemplate
-    protected editTemplate = 'fields/array/edit'
-    protected searchTemplate = 'fields/array/search'
+    protected editTemplate = arrayEditTemplate
+    protected searchTemplate = arraySearchTemplate
 
     protected searchTypeList = [
         'anyOf',

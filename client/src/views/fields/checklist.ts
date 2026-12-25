@@ -29,7 +29,8 @@
 import ArrayFieldView, {ArrayOptions, ArrayParams} from 'views/fields/array';
 import {BaseViewSchema} from 'views/fields/base';
 import arrayListTemplate from 'templates/fields/array/list';
-import {hbs} from 'util/template';
+import checklistDetailTemplate from 'templates/fields/checklist/detail';
+import checklistEditTemplate from 'templates/fields/checklist/edit';
 
 export interface ChecklistParams extends ArrayParams {}
 
@@ -49,41 +50,8 @@ class ChecklistFieldView<
     readonly type: string = 'checklist'
 
     protected listTemplate = arrayListTemplate
-
-    // language=Handlebars
-    protected detailTemplate = hbs`
-        {{#each optionDataList}}
-        <div class="checklist-item-container">
-            <input
-                type="checkbox"
-                data-name="{{dataName}}"
-                id="{{id}}"
-                class="form-checkbox"
-                {{#if isChecked}} checked{{/if}}
-                disabled="disabled"
-            >
-            <label for="{{id}}" class="checklist-label">{{label}}</label>
-        </div>
-        {{/each}}
-        {{#unless optionDataList.length}}<span class="none-value">{{translate 'None'}}</span>{{/unless}}
-    `
-
-    // language=Handlebars
-    protected editTemplate = hbs`
-        {{#each optionDataList}}
-        <div class="checklist-item-container">
-            <input
-                type="checkbox"
-                data-name="{{dataName}}"
-                id="{{id}}"
-                class="form-checkbox"
-                {{#if isChecked}}checked{{/if}}
-            >
-            <label for="{{id}}" class="checklist-label">{{label}}</label>
-        </div>
-        {{/each}}
-        {{#unless optionDataList.length}}{{translate 'None'}}{{/unless}}
-    `
+    protected detailTemplate = checklistDetailTemplate
+    protected editTemplate = checklistEditTemplate
 
     protected isInversed = false
 

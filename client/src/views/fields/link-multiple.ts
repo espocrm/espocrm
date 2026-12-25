@@ -38,6 +38,9 @@ import Ui from 'ui';
 import {SelectRelatedHandler} from 'contracts/relation';
 import CreateRelatedHandler from 'handlers/create-related';
 import linkMultipleSearchTemplate from 'templates/fields/link-multiple/search';
+import linkMultipleListTemplate from 'templates/fields/link-multiple/list';
+import linkMultipleDetailTemplate from 'templates/fields/link-multiple/detail';
+import linkMultipleEditTemplate from 'templates/fields/link-multiple/edit';
 import {hbs} from 'util/template';
 
 
@@ -118,9 +121,9 @@ class LinkMultipleFieldView<
 
     readonly type: string = 'linkMultiple'
 
-    protected listTemplate = 'fields/link-multiple/list'
-    protected detailTemplate = 'fields/link-multiple/detail'
-    protected editTemplate = 'fields/link-multiple/edit'
+    protected listTemplate = linkMultipleListTemplate
+    protected detailTemplate = linkMultipleDetailTemplate
+    protected editTemplate = linkMultipleEditTemplate
     protected searchTemplate = linkMultipleSearchTemplate
 
     // noinspection JSUnusedGlobalSymbols

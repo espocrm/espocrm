@@ -33,7 +33,7 @@ import MultiSelect from 'ui/multi-select';
 import {BaseViewSchema} from 'views/fields/base';
 import arrayListTemplate from 'templates/fields/array/list';
 import arrayDetailTemplate from 'templates/fields/array/detail';
-import {hbs} from 'util/template';
+import multiEnumEditTemplate from 'templates/fields/multi-enum/edit';
 
 export interface MultiEnumParams extends ArrayParams {
     /**
@@ -109,15 +109,7 @@ class MultiEnumFieldView<
 
     protected listTemplate = arrayListTemplate
     protected detailTemplate = arrayDetailTemplate
-
-    // language=Handlebars
-    protected editTemplate = hbs`
-        <input
-            data-name="{{name}}"
-            type="text"
-            class="{{#if viewObject.params.displayAsList}}as-list{{/if}}"
-        >
-    `
+    protected editTemplate = multiEnumEditTemplate
 
     readonly MAX_ITEM_LENGTH = 100
 

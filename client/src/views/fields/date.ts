@@ -37,7 +37,11 @@ import BaseFieldView, {
 import moment from 'moment';
 import Datepicker from 'ui/datepicker';
 import JQuery from 'jquery'
-import {hbs} from 'util/template';
+import dateListTemplate from 'templates/fields/date/list';
+import dateListLinkTemplate from 'templates/fields/date/list-link';
+import dateDetailTemplate from 'templates/fields/date/detail';
+import dateEditTemplate from 'templates/fields/date/edit';
+import dateSearchTemplate from 'templates/fields/date/search';
 
 const $ = JQuery;
 
@@ -82,112 +86,11 @@ class DateFieldView<
 
     readonly type: string = 'date'
 
-    // language=Handlebars
-    protected listTemplate = hbs`
-        {{~#if dateValue~}}
-            <span
-                {{#if titleDateValue}}title="{{titleDateValue}}"{{/if}}
-                class="{{#if style}} text-{{style}} {{/if}} {{#if useNumericFormat}} numeric-text {{/if}}"
-            >{{dateValue}}</span>
-        {{~/if~}}
-    `
-
-    // language=Handlebars
-    protected listLinkTemplate = hbs`
-        {{~null~}}
-        <a
-            href="#{{scope}}/view/{{model.id}}"
-            class="link {{#if useNumericFormat}} numeric-text {{/if}}"
-            data-id="{{model.id}}"
-            title="{{value}}"
-        >{{dateValue}}</a>
-        {{~null~}}
-    `
-
-    // language=Handlebars
-    protected detailTemplate = hbs`
-        {{~#if dateValue~}}
-            <span
-                {{#if titleDateValue}}title="{{titleDateValue}}"{{/if}}
-                class="{{#if style}} text-{{style}} {{/if}} {{#if useNumericFormat}} numeric-text {{/if}}"
-            >{{dateValue}}</span>
-        {{~/if~}}
-
-        {{~#if isNone~}}
-            <span class="none-value">{{translate 'None'}}</span>
-        {{/if~}}
-
-        {{~#if isLoading~}}
-            <span class="loading-value"></span>
-        {{/if~}}
-    `
-
-    // language=Handlebars
-    protected editTemplate = hbs`
-        <div class="input-group">
-            <input
-                class="main-element form-control numeric-text"
-                type="text"
-                data-name="{{name}}"
-                value="{{dateValue}}"
-                autocomplete="espo-{{name}}"
-            >
-            <span class="input-group-btn">
-                <button
-                    type="button"
-                    class="btn btn-default btn-icon date-picker-btn"
-                    tabindex="-1"
-                ><i class="far fa-calendar"></i></button>
-            </span>
-        </div>
-    `
-
-    // language=Handlebars
-    protected searchTemplate = hbs`
-        <select class="form-control search-type input-sm">
-            {{options searchTypeList searchType field='dateSearchRanges'}}
-        </select>
-        <div class="input-group primary">
-            <input
-                class="main-element form-control input-sm numeric-text"
-                type="text"
-                data-name="{{name}}"
-                value="{{dateValue}}"
-                autocomplete="espo-{{name}}"
-            >
-            <span class="input-group-btn">
-                <button
-                    type="button"
-                    class="btn btn-default btn-icon btn-sm date-picker-btn"
-                    tabindex="-1"
-                ><i class="far fa-calendar"></i></button>
-            </span>
-        </div>
-        <div class="input-group input-daterange{{#ifNotEqual searchType 'between'}} hidden{{/ifNotEqual}} additional">
-            <input
-                class="main-element form-control input-sm filter-from numeric-text"
-                type="text"
-                value="{{dateValue}}"
-                autocomplete="espo-{{name}}"
-            >
-            <div class="input-group-addon input-sm"> – </div>
-            <input
-                class="main-element form-control input-sm filter-to numeric-text"
-                type="text"
-                value="{{dateValueTo}}"
-                autocomplete="espo-{{name}}"
-            >
-        </div>
-        <div class="hidden additional-number">
-            <input
-                class="main-element form-control input-sm number numeric-text"
-                type="number"
-                value="{{number}}"
-                placeholder ="{{translate 'Number'}}"
-                autocomplete="espo-{{name}}"
-            >
-        </div>
-    `
+    protected listTemplate = dateListTemplate
+    protected listLinkTemplate = dateListLinkTemplate
+    protected detailTemplate = dateDetailTemplate
+    protected editTemplate = dateEditTemplate
+    protected searchTemplate = dateSearchTemplate
 
     protected validations: (FieldValidator | string)[] = [
         'required',

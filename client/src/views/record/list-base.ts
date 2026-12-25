@@ -46,6 +46,7 @@ import Ajax from 'ajax';
 import type MassUpdateModalView from 'views/modals/mass-update';
 
 import type {Button, DropdownItem, MassActionItem} from 'views/record/list';
+import listRecordTemplate from 'templates/record/list';
 
 /**
  * List view options.
@@ -249,7 +250,7 @@ abstract class ListBaseRecordView<
         super(options);
     }
 
-    protected template: string = 'record/list'
+    protected template: string = listRecordTemplate
 
     /**
      * A type. Can be 'list', 'listSmall'.

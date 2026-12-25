@@ -46,6 +46,7 @@ import DynamicHandler from 'dynamic-handler';
 import type Collection from 'collection';
 import DetailRecordButtonsView from 'views/record/detail/buttons';
 import ProgressBarView from 'views/record/bar/progress-bar';
+import detailRecordTemplate from 'templates/record/detail';
 
 type ReturnDispatchParams = Record<string, unknown> & {
     controller?: string;
@@ -452,7 +453,7 @@ class DetailRecordView<S extends DetailRecordViewSchema = DetailRecordViewSchema
     @inject(ShortcutManager)
     private shortcutManager: ShortcutManager
 
-    protected template: string = 'record/detail'
+    protected template: string = detailRecordTemplate
 
     protected type: string = 'detail'
 

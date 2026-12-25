@@ -1689,9 +1689,12 @@ export default App;
  * A path with a trailing slash is a directory, one without is a specific template.
  */
 const templateModulePaths = [
+    'detail',
+    'edit',
     'email/fields/',
     'errors/',
     'fields/',
+    'list',
     'logout-wait',
     'record/',
     'stream/notes/',

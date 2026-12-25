@@ -40,6 +40,8 @@ import MultiSelect from 'ui/multi-select';
 import Ajax from 'ajax';
 import Ui from 'ui';
 import varcharDetailTemplate from 'templates/fields/varchar/detail';
+import varcharListTemplate from 'templates/fields/varchar/list';
+import varcharSearchTemplate from 'templates/fields/varchar/search';
 
 export interface VarcharParams extends BaseParams {
     /**
@@ -94,9 +96,9 @@ class VarcharFieldView<
 
     readonly type: string = 'varchar'
 
-    protected listTemplate = 'fields/varchar/list'
+    protected listTemplate = varcharListTemplate
     protected detailTemplate = varcharDetailTemplate
-    protected searchTemplate = 'fields/varchar/search'
+    protected searchTemplate = varcharSearchTemplate
 
     protected searchTypeList = [
         'startsWith',

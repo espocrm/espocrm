@@ -31,7 +31,7 @@ import Select from 'ui/select';
 import moment from 'moment';
 import baseDetailTemplate from 'templates/fields/base/detail';
 import varcharDetailTemplate from 'templates/fields/varchar/detail';
-import {hbs} from 'util/template';
+import durationEditTemplate from 'templates/fields/duration/edit';
 
 class DurationFieldView extends EnumFieldView {
 
@@ -39,13 +39,7 @@ class DurationFieldView extends EnumFieldView {
 
     listTemplate = baseDetailTemplate
     detailTemplate = varcharDetailTemplate
-
-    // language=Handlebars
-    editTemplate = hbs`
-        <select data-name="{{name}}" class="form-control main-element">
-            {{{durationOptions}}}
-        </select>
-    `
+    editTemplate = durationEditTemplate
 
     /**
      * @private

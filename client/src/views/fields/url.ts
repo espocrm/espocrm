@@ -30,7 +30,8 @@
 
 import VarcharFieldView, {VarcharOptions, VarcharParams} from 'views/fields/varchar';
 import {BaseViewSchema, FieldValidator} from 'views/fields/base';
-import {hbs} from 'util/template';
+import urlListTemplate from 'templates/fields/url/list';
+import urlDetailTemplate from 'templates/fields/url/detail';
 
 
 /**
@@ -74,40 +75,8 @@ class UrlFieldView<
 
     readonly type: string = 'url'
 
-    // language=Handlebars
-    protected listTemplate = hbs`
-        {{~#if value~}}
-            <a
-                href="{{url}}"
-                target="_blank"
-                title="{{value}}"
-                rel="noopener noreferrer"
-                class="text-default"
-            >{{value}}</a>
-        {{~/if~}}
-    `
-
-    // language=Handlebars
-    protected detailTemplate = hbs`
-        {{#if value~}}
-            {{~#if copyToClipboard~}}
-                <a
-                    role="button"
-                    data-action="copyToClipboard"
-                    class="pull-right text-soft"
-                    title="{{translate 'Copy to Clipboard'}}"
-                ><span class="far fa-copy"></span></a>
-            {{~/if~}}
-            <a
-                href="{{url}}"
-                target="_blank"
-                rel="noopener noreferrer"
-            >{{value}}</a>
-        {{~else}}
-            {{#if valueIsSet}}<span class="none-value">{{translate 'None'}}</span>{{else}}
-            <span class="loading-value"></span>{{/if}}
-        {{/if}}
-    `
+    protected listTemplate = urlListTemplate
+    protected detailTemplate = urlDetailTemplate
 
     protected defaultProtocol = 'https:'
 

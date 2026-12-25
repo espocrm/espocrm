@@ -30,6 +30,7 @@
 
 import IntFieldView from 'views/fields/int';
 import {BaseOptions, BaseParams, BaseViewSchema, FieldValidator} from 'views/fields/base';
+import floatEditTemplate from 'templates/fields/float/edit';
 
 /**
  * Parameters.
@@ -73,7 +74,7 @@ class FloatFieldView<
 
     readonly type: string = 'float'
 
-    protected editTemplate = 'fields/float/edit'
+    protected editTemplate = floatEditTemplate
 
     decimalMark = '.'
     decimalPlacesRawValue = 10

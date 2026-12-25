@@ -31,7 +31,13 @@
 import BaseFieldView, {BaseOptions, BaseParams, BaseViewSchema, FieldValidator} from 'views/fields/base';
 import Varchar from 'views/fields/varchar';
 import Autocomplete from 'ui/autocomplete';
-import {hbs} from 'util/template';
+import addressDetailTemplate from 'templates/fields/address/detail';
+import addressEditTemplate from 'templates/fields/address/edit';
+import addressEdit2Template from 'templates/fields/address/edit-2';
+import addressEdit3Template from 'templates/fields/address/edit-3';
+import addressEdit4Template from 'templates/fields/address/edit-4';
+import addressSearchTemplate from 'templates/fields/address/search';
+import addressListLinkTemplate from 'templates/fields/address/list-link';
 
 /**
  * Parameters.
@@ -59,293 +65,24 @@ class AddressFieldView<
 
     readonly type: string = 'address'
 
-    // language=Handlebars
-    protected detailTemplate = hbs`
-        {{~#if formattedAddress~}}
-            {{breaklines formattedAddress}}
-        {{~/if~}}
-
-        {{~#if isNone~}}
-            <span class="none-value">{{translate 'None'}}</span>
-        {{~/if~}}
-
-        {{~#if isLoading~}}
-            <span class="loading-value"></span>
-        {{~/if~}}
-
-        {{~#if viewMap~}}
-            <div><a
-                href="{{viewMapLink}}"
-                data-action="viewMap"
-                class="small"
-                style="user-select: none;"
-            >{{translate 'View on Map'}}</a></div>
-        {{~/if~}}
-    `
-
-    protected listTemplate = this.detailTemplate
-
-    // language=Handlebars
-    protected editTemplate = hbs`
-        <textarea
-            class="form-control auto-height"
-            data-name="{{name}}Street"
-            rows="1" placeholder="{{translate 'Street'}}"
-            autocomplete="espo-street"
-            maxlength="{{streetMaxLength}}"
-            style="resize: none;"
-        >{{streetValue}}</textarea>
-        <div class="row">
-            <div class="col-sm-4 col-xs-4">
-                <input
-                    type="text"
-                    class="form-control"
-                    data-name="{{name}}City"
-                    value="{{cityValue}}"
-                    placeholder="{{translate 'City'}}"
-                    autocomplete="espo-city"
-                    maxlength="{{cityMaxLength}}"
-                >
-            </div>
-            <div class="col-sm-4 col-xs-4">
-                <input
-                    type="text"
-                    class="form-control"
-                    data-name="{{name}}State"
-                    value="{{stateValue}}"
-                    placeholder="{{translate 'State'}}"
-                    autocomplete="espo-state"
-                    maxlength="{{stateMaxLength}}"
-                >
-            </div>
-            <div class="col-sm-4 col-xs-4">
-                <input
-                    type="text"
-                    class="form-control"
-                    data-name="{{name}}PostalCode"
-                    value="{{postalCodeValue}}"
-                    placeholder="{{translate 'PostalCode'}}"
-                    autocomplete="espo-postalCode"
-                    maxlength="{{postalCodeMaxLength}}"
-                    spellcheck="false"
-                >
-            </div>
-        </div>
-        <input
-            type="text"
-            class="form-control"
-            data-name="{{name}}Country"
-            value="{{countryValue}}"
-            placeholder="{{translate 'Country'}}"
-            autocomplete="espo-country"
-            maxlength="{{countryMaxLength}}"
-        >
-    `
+    protected detailTemplate = addressDetailTemplate
+    protected listTemplate = addressDetailTemplate
+    protected editTemplate = addressEditTemplate
 
     // noinspection JSUnusedGlobalSymbols
     protected editTemplate1 = this.editTemplate
 
     // noinspection JSUnusedGlobalSymbols
-    // language=Handlebars
-    protected editTemplate2 = hbs`
-        <textarea
-            class="form-control auto-height"
-            data-name="{{name}}Street"
-            rows="1" placeholder="{{translate 'Street'}}"
-            autocomplete="espo-street"
-            maxlength="{{streetMaxLength}}"
-            style="resize: none;"
-        >{{streetValue}}</textarea>
-        <div class="row">
-            <div class="col-sm-6 col-xs-6">
-                <input
-                    type="text"
-                    class="form-control"
-                    data-name="{{name}}PostalCode"
-                    value="{{postalCodeValue}}"
-                    placeholder="{{translate 'PostalCode'}}"
-                    autocomplete="espo-postalCode"
-                    maxlength="{{postalCodeMaxLength}}"
-                    spellcheck="false"
-                >
-            </div>
-            <div class="col-sm-6 col-xs-6">
-                <input
-                    type="text"
-                    class="form-control"
-                    data-name="{{name}}City"
-                    value="{{cityValue}}"
-                    placeholder="{{translate 'City'}}"
-                    autocomplete="espo-city"
-                    maxlength="{{cityMaxLength}}"
-                >
-            </div>
-        </div>
-        <div class="row">
-            <div class="col-sm-6 col-xs-6">
-                <input
-                    type="text"
-                    class="form-control"
-                    data-name="{{name}}State"
-                    value="{{stateValue}}"
-                    placeholder="{{translate 'State'}}"
-                    autocomplete="espo-state"
-                    maxlength="{{stateMaxLength}}"
-                >
-            </div>
-            <div class="col-sm-6 col-xs-6">
-                <input
-                    type="text"
-                    class="form-control"
-                    data-name="{{name}}Country"
-                    value="{{countryValue}}"
-                    placeholder="{{translate 'Country'}}"
-                    autocomplete="espo-country"
-                    maxlength="{{countryMaxLength}}"
-                >
-            </div>
-        </div>
-    `
+    protected editTemplate2 = addressEdit2Template
 
     // noinspection JSUnusedGlobalSymbols
-    // language=Handlebars
-    protected editTemplate3 = hbs`
-        <input
-            type="text"
-            class="form-control auto-height"
-            data-name="{{name}}Country"
-            value="{{countryValue}}"
-            placeholder="{{translate 'Country'}}"
-            autocomplete="espo-country"
-            maxlength="{{countryMaxLength}}"
-        >
-        <div class="row">
-            <div class="col-sm-4 col-xs-4">
-                <input
-                    type="text"
-                    class="form-control"
-                    data-name="{{name}}PostalCode"
-                    value="{{postalCodeValue}}"
-                    placeholder="{{translate 'PostalCode'}}"
-                    autocomplete="espo-postalCode"
-                    maxlength="{{postalCodeMaxLength}}"
-                    spellcheck="false"
-                >
-            </div>
-            <div class="col-sm-4 col-xs-4">
-                <input
-                    type="text"
-                    class="form-control"
-                    data-name="{{name}}State"
-                    value="{{stateValue}}"
-                    placeholder="{{translate 'State'}}"
-                    autocomplete="espo-state"
-                    maxlength="{{stateMaxLength}}"
-                >
-            </div>
-            <div class="col-sm-4 col-xs-4">
-                <input
-                    type="text"
-                    class="form-control"
-                    data-name="{{name}}City"
-                    value="{{cityValue}}"
-                    placeholder="{{translate 'City'}}"
-                    autocomplete="espo-city"
-                    maxlength="{{cityMaxLength}}"
-                >
-            </div>
-        </div>
-        <textarea
-            class="form-control auto-height"
-            data-name="{{name}}Street"
-            rows="1" placeholder="{{translate 'Street'}}"
-            autocomplete="espo-street"
-            maxlength="{{streetMaxLength}}"
-            style="resize: none;"
-        >{{streetValue}}</textarea>
-    `
+    protected editTemplate3 = addressEdit3Template
 
     // noinspection JSUnusedGlobalSymbols
-    // language=Handlebars
-    protected editTemplate4 = hbs`
-        <textarea
-            class="form-control auto-height"
-            data-name="{{name}}Street"
-            rows="1" placeholder="{{translate 'Street'}}"
-            autocomplete="espo-street"
-            maxlength="{{streetMaxLength}}"
-            style="resize: none;"
-        >{{streetValue}}</textarea>
-        <input
-            type="text"
-            class="form-control"
-            data-name="{{name}}City"
-            value="{{cityValue}}"
-            placeholder="{{translate 'City'}}"
-            autocomplete="espo-city"
-            maxlength="{{cityMaxLength}}"
-        >
-        <div class="row">
-            <div class="col-sm-5 col-xs-5">
-                <input
-                    type="text"
-                    class="form-control"
-                    data-name="{{name}}Country"
-                    value="{{countryValue}}"
-                    placeholder="{{translate 'Country'}}"
-                    autocomplete="espo-country"
-                    maxlength="{{countryMaxLength}}"
-                >
-            </div>
-            <div class="col-sm-3 col-xs-3">
-                <input
-                    type="text"
-                    class="form-control"
-                    data-name="{{name}}State"
-                    value="{{stateValue}}"
-                    placeholder="{{translate 'State'}}"
-                    autocomplete="espo-state"
-                    maxlength="{{stateMaxLength}}"
-                >
-            </div>
-            <div class="col-sm-4 col-xs-4">
-                <input
-                    type="text"
-                    class="form-control"
-                    data-name="{{name}}PostalCode"
-                    value="{{postalCodeValue}}"
-                    placeholder="{{translate 'PostalCode'}}"
-                    autocomplete="espo-postalCode"
-                    maxlength="{{postalCodeMaxLength}}"
-                    spellcheck="false"
-                >
-            </div>
-        </div>
-    `
+    protected editTemplate4 = addressEdit4Template
 
-    // language=Handlebars
-    protected searchTemplate = hbs`
-        <input
-            type="text"
-            class="main-element form-control input-sm"
-            data-name="{{name}}"
-            value="{{searchData.value}}"
-            {{#if params.maxLength}}maxlength="{{params.maxLength}}"{{/if}}
-            {{#if params.size}}size="{{params.size}}"{{/if}}
-            autocomplete="espo-{{name}}"
-        >
-    `
-
-    // language=Handlebars
-    protected listLinkTemplate = hbs`
-        {{~#if formattedAddress~}}
-            <a
-                href="#{{scope}}/view/{{model.id}}"
-                class="link"
-                data-id="{{model.id}}"
-            >{{breaklines formattedAddress}}</a>
-        {{~/if~}}
-    `
+    protected searchTemplate = addressSearchTemplate
+    protected listLinkTemplate = addressListLinkTemplate
 
     protected postalCodeField: string
     protected streetField: string

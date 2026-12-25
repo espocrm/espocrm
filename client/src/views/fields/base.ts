@@ -36,6 +36,10 @@ import _ from 'underscore';
 import JQuery from 'jquery'
 import Utils from 'utils';
 import baseDetailTemplate from 'templates/fields/base/detail';
+import baseListTemplate from 'templates/fields/base/list';
+import baseListLinkTemplate from 'templates/fields/base/list-link';
+import baseEditTemplate from 'templates/fields/base/edit';
+import baseSearchTemplate from 'templates/fields/base/search';
 
 const $ = JQuery;
 
@@ -139,13 +143,13 @@ export default class BaseFieldView<
     /**
      * List mode template.
      */
-    protected listTemplate: string = 'fields/base/list'
+    protected listTemplate: string = baseListTemplate
 
     // noinspection JSUnusedGlobalSymbols
     /**
      * List-link mode template.
      */
-    protected listLinkTemplate: string = 'fields/base/list-link'
+    protected listLinkTemplate: string = baseListLinkTemplate
 
     /**
      * Detail mode template.
@@ -155,12 +159,12 @@ export default class BaseFieldView<
     /**
      * Edit mode template.
      */
-    protected editTemplate: string = 'fields/base/edit'
+    protected editTemplate: string = baseEditTemplate
 
     /**
      * Search mode template.
      */
-    protected searchTemplate: string = 'fields/base/search'
+    protected searchTemplate: string = baseSearchTemplate
 
     // noinspection JSUnusedGlobalSymbols
     /**

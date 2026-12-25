@@ -37,6 +37,7 @@ import type View from 'view';
 import Ui from 'ui';
 import type ListRecordView from 'views/record/list';
 import EditModalView from 'views/modals/edit';
+import listTemplate from 'templates/list';
 
 export interface ListViewSchema {
     collection: Collection;
@@ -58,7 +59,7 @@ export interface ListViewOptions extends MainViewOptions {
  */
 class ListView<S extends ListViewSchema = ListViewSchema> extends MainView<S> {
 
-    protected template = 'list'
+    protected template = listTemplate
 
     readonly name: string = 'List'
 

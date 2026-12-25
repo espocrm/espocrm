@@ -34,7 +34,9 @@ import View from 'view';
 import Model from 'model';
 import {PreviewSize} from 'views/fields/file';
 import linkMultipleSearchTemplate from 'templates/fields/link-multiple/search';
-import {hbs} from 'util/template';
+import attachmentsMultipleListTemplate from 'templates/fields/attachments-multiple/list';
+import attachmentsMultipleDetailTemplate from 'templates/fields/attachments-multiple/detail';
+import attachmentsMultipleEditTemplate from 'templates/fields/attachments-multiple/edit';
 
 export interface AttachmentMultipleParams extends BaseParams {
     /**
@@ -85,76 +87,9 @@ class AttachmentMultipleFieldView<
 
     readonly type: string = 'attachmentMultiple'
 
-    // language=Handlebars
-    protected listTemplate = hbs`
-        {{~#if value~}}
-            {{{value}}}
-        {{~/if~}}
-    `
-
-    // language=Handlebars
-    protected detailTemplate = hbs`
-        {{#if value}}
-            {{{value}}}
-        {{else}}
-            {{#if valueIsSet}}
-                <span class="none-value">{{translate 'None'}}</span>
-            {{else}}
-                <span class="loading-value"></span>
-            {{/if}}
-        {{/if}}
-    `
-
-    // language=Handlebars
-    protected editTemplate = hbs`
-        <div class="attachment-upload">
-            <div class="clearfix attachment-control">
-                {{#unless uploadFromFileSystemDisabled}}
-                <div class="pull-left">
-                    <label
-                        class="attach-file-label"
-                        title="{{translate 'Attach File'}}"
-                        tabindex="0"
-                    >
-                        <span class="btn btn-default btn-icon"><span class="fas fa-paperclip"></span></span>
-                        <input
-                            type="file"
-                            class="file pull-right"
-                            multiple
-                            {{#if acceptAttribute}}accept="{{acceptAttribute}}"{{/if}}
-                            tabindex="-1"
-                        >
-                    </label>
-                </div>
-                {{/unless}}
-
-                {{#if sourceList.length}}
-                <div class="pull-left dropdown">
-                    <button
-                        class="btn btn-default btn-icon dropdown-toggle"
-                        type="button"
-                        data-toggle="dropdown"
-                    >
-                        <span class="fas fa-file"></span>
-                    </button>
-                    <ul class="dropdown-menu" role="menu">
-                    {{#each sourceList}}
-                        <li><a
-                                role="button"
-                                tabindex="0"
-                                class="action"
-                                data-action="insertFromSource"
-                                data-name="{{./this}}"
-                            >{{translate this category='insertFromSourceLabels' scope='Attachment'}}</a></li>
-                    {{/each}}
-                    </ul>
-                </div>
-                {{/if}}
-            </div>
-            <div class="attachments"></div>
-        </div>
-    `
-
+    protected listTemplate = attachmentsMultipleListTemplate
+    protected detailTemplate = attachmentsMultipleDetailTemplate
+    protected editTemplate = attachmentsMultipleEditTemplate
     protected searchTemplate = linkMultipleSearchTemplate
 
     protected previewSize: PreviewSize = 'medium'

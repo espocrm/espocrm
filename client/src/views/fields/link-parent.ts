@@ -36,7 +36,11 @@ import Ajax from 'ajax';
 import Ui from 'ui';
 import Utils from 'utils';
 import {AjaxPromise} from 'util/ajax';
-import {hbs} from 'util/template';
+import linkParentListTemplate from 'templates/fields/link-parent/list';
+import linkParentDetailTemplate from 'templates/fields/link-parent/detail';
+import linkParentEditTemplate from 'templates/fields/link-parent/edit';
+import linkParentSearchTemplate from 'templates/fields/link-parent/search';
+import linkParentListLinkTemplate from 'templates/fields/link-parent/list-link';
 
 /**
  * Parameters.
@@ -81,123 +85,11 @@ class LinkParentFieldView<
 
     readonly type: string = 'linkParent'
 
-    // language=Handlebars
-    protected listTemplate = hbs`
-        {{~#if idValue~}}
-            {{#if iconHtml}}{{{iconHtml}}}{{/if~}}
-                <a
-                    href="#{{foreignScope}}/view/{{idValue}}"
-                    title="{{nameValue}}"
-                    class="{{#if linkClass}} {{linkClass}} {{/if}}"
-                >{{nameValue}}</a>
-        {{~/if~}}
-    `
-
-    // language=Handlebars
-    protected detailTemplate = hbs`
-        {{#if idValue}}{{#if iconHtml}}{{{iconHtml}}}{{/if}}<a href="#{{foreignScope}}/view/{{idValue}}" title="{{translate foreignScope category='scopeNames'}}" class="{{#if linkClass}}{{linkClass}}{{/if}}">{{nameValue}}</a>
-        {{else}}
-            {{#if valueIsSet}}
-                {{#if displayEntityType}}{{translate typeValue category='scopeNames'}}
-                {{else}}<span class="none-value">{{translate 'None'}}</span>
-                {{/if}}
-            {{else}}<span class="loading-value"></span>{{/if}}
-        {{/if}}
-    `
-
-    // language=Handlebars
-    protected editTemplate = hbs`
-        <div class="input-group input-group-link-parent">
-            {{#if foreignScopeList.length}}
-            <span class="input-group-item">
-                <select class="form-control radius-left" data-name="{{typeName}}">
-                    {{options foreignScopeList foreignScope category='scopeNames'}}
-                </select>
-            </span>
-            <span class="input-group-item input-group-item-middle">
-                <input
-                    class="main-element form-control"
-                    type="text"
-                    data-name="{{nameName}}"
-                    value="{{nameValue}}"
-                    autocomplete="espo-{{name}}"
-                    placeholder="{{translate 'Select'}}"
-                    spellcheck="false"
-                >
-            </span>
-            <span class="input-group-btn">
-                <button
-                    data-action="selectLink"
-                    class="btn btn-default btn-icon"
-                    type="button"
-                    title="{{translate 'Select'}}"
-                ><i class="fas fa-angle-up"></i></button>
-                <button
-                    data-action="clearLink"
-                    class="btn btn-default btn-icon"
-                    type="button"
-                ><i class="fas fa-times"></i></button>
-            </span>
-            {{else}}
-            {{translate 'None'}}
-            {{/if}}
-        </div>
-        <input type="hidden" data-name="{{idName}}" value="{{idValue}}">
-    `
-
-    // language=Handlebars
-    protected searchTemplate = hbs`
-        <select class="form-control search-type input-sm">
-            {{options searchTypeList searchType field='searchRanges'}}
-        </select>
-        <div class="primary">
-            <select class="form-control input-sm entity-type" data-name="{{typeName}}">
-                {{options foreignScopeList searchData.typeValue category='scopeNames'}}
-            </select>
-            <div class="input-group">
-                <input
-                    class="form-control input-sm"
-                    type="text"
-                    data-name="{{nameName}}"
-                    value="{{searchData.nameValue}}"
-                    autocomplete="espo-{{name}}"
-                    placeholder="{{translate 'Select'}}"
-                    spellcheck="false"
-                >
-                <span class="input-group-btn">
-                    <button
-                        type="button"
-                        class="btn btn-sm btn-default btn-icon"
-                        data-action="selectLink"
-                        title="{{translate 'Select'}}"><i class="fas fa-angle-up"></i></button>
-                    <button
-                        type="button"
-                        class="btn btn-sm btn-default btn-icon"
-                        data-action="clearLink"
-                    ><i class="fas fa-times"></i></button>
-                </span>
-            </div>
-            <input type="hidden" data-name="{{idName}}" value="{{searchData.idValue}}">
-        </div>
-    `
-
-    // language=Handlebars
-    protected listLinkTemplate = hbs`
-        {{~null~}}
-        <a
-            href="#{{scope}}/view/{{model.id}}"
-            class="link"
-            data-id="{{model.id}}"
-            title="{{value}}"
-        >
-        {{#if idValue}}
-        {{#if value}}{{value}}{{else}}{{translate 'None'}}{{/if}}
-        {{else}}
-            {{translate 'None'}}
-        {{/if}}
-        </a>
-        {{~null~}}
-    `
+    protected listTemplate = linkParentListTemplate
+    protected detailTemplate = linkParentDetailTemplate
+    protected editTemplate = linkParentEditTemplate
+    protected searchTemplate = linkParentSearchTemplate
+    protected listLinkTemplate = linkParentListLinkTemplate
 
     /**
      * A name attribute name.

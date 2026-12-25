@@ -34,7 +34,14 @@ import FloatFieldView from 'views/fields/float';
 import Select from 'ui/select';
 import {BaseOptions, BaseParams, BaseViewSchema, FieldValidator} from 'views/fields/base';
 import Utils from 'utils';
-import {hbs} from 'util/template';
+import currencyEditTemplate from 'templates/fields/currency/edit';
+import currencyDetailTemplate from 'templates/fields/currency/detail';
+import currencyListTemplate from 'templates/fields/currency/list';
+import currencyDetail2Template from 'templates/fields/currency/detail-2';
+import currencyDetail3Template from 'templates/fields/currency/detail-3';
+import currencyList2Template from 'templates/fields/currency/list-2';
+import currencyList3Template from 'templates/fields/currency/list-3';
+import currencyDetailNoCurrencyTemplate from 'templates/fields/currency/detail-no-currency';
 
 /**
  * Parameters.
@@ -95,106 +102,29 @@ class CurrencyFieldView<
 
     readonly type: string = 'currency'
 
-    // language=Handlebars
-    protected editTemplate = hbs`
-        <div class="input-group input-group-currency">
-            <span class="input-group-item">
-                <input
-                    type="text"
-                    class="main-element form-control radius-left numeric-text"
-                    data-name="{{name}}"
-                    value="{{value}}"
-                    autocomplete="espo-{{name}}"
-                    pattern="[\\-]?[0-9,.]*"
-                    {{#if params.maxLength}} maxlength="{{params.maxLength}}"{{/if}}
-                >
-            </span>
-            {{#if multipleCurrencies}}
-            <span class="input-group-item">
-                <select
-                    data-name="{{currencyFieldName}}"
-                    class="form-control radius-right"
-                >{{{options currencyList currencyValue}}}</select>
-            </span>
-            {{else}}
-            <span class="input-group-addon radius-right">{{defaultCurrency}}</span>
-            {{/if}}
-        </div>
-    `
-
-    // language=Handlebars
-    protected detailTemplate = hbs`
-        {{#if isNotEmpty}}
-            <span class="numeric-text">{{value}}</span> {{currencyValue}}
-        {{else}}
-            {{#if valueIsSet}}<span class="none-value">{{translate 'None'}}</span>{{else}}
-            <span class="loading-value"></span>{{/if}}
-        {{/if}}
-    `
-
-    // language=Handlebars
-    protected listTemplate = hbs`
-        {{~#if isNotEmpty~}}
-            <span title="{{value}} {{currencyValue}}"><span class="numeric-text">{{value}}</span> {{currencyValue}}</span>
-        {{~/if~}}
-    `
+    protected editTemplate = currencyEditTemplate
+    protected detailTemplate = currencyDetailTemplate
+    protected listTemplate = currencyListTemplate
 
     // noinspection JSUnusedGlobalSymbols
     protected detailTemplate1 = this.detailTemplate
 
     // noinspection JSUnusedGlobalSymbols
-    // language=Handlebars
-    protected detailTemplate2 = hbs`
-        {{#if isNotEmpty}}
-            {{currencySymbol}}<span class="numeric-text">{{value}}</span>
-        {{else}}
-            {{#if valueIsSet}}<span class="none-value">{{translate 'None'}}</span>{{else}}
-            <span class="loading-value"></span>{{/if}}
-        {{/if}}
-    `
+    protected detailTemplate2 = currencyDetail2Template
 
     // noinspection JSUnusedGlobalSymbols
-    // language=Handlebars
-    protected detailTemplate3 = hbs`
-        {{#if isNotEmpty}}
-            <span class="numeric-text">{{value}}</span> {{currencySymbol}}
-        {{else}}
-            {{#if valueIsSet}}<span class="none-value">{{translate 'None'}}</span>{{else}}
-            <span class="loading-value"></span>{{/if}}
-        {{/if}}
-    `
+    protected detailTemplate3 = currencyDetail3Template
 
     // noinspection JSUnusedGlobalSymbols
     protected listTemplate1 = this.listTemplate
 
     // noinspection JSUnusedGlobalSymbols
-    // language=Handlebars
-    protected listTemplate2 = hbs`
-        {{~#if isNotEmpty~}}
-            <span title="{{currencySymbol}}{{value}}">{{currencySymbol}}<span class="numeric-text">{{value}}</span></span>
-        {{~/if~}}
-    `
+    protected listTemplate2 = currencyList2Template
 
     // noinspection JSUnusedGlobalSymbols
-    // language=Handlebars
-    protected listTemplate3 = hbs`
-        {{~#if isNotEmpty~}}
-            <span title="{{currencySymbol}}{{value}}"><span class="numeric-text">{{value}}</span> {{currencySymbol}}</span>
-        {{~/if~}}
-    `
+    protected listTemplate3 = currencyList3Template
 
-    // language=Handlebars
-    protected detailTemplateNoCurrency = hbs`
-        {{~#if isNotEmpty~}}
-            <span class="numeric-text">{{value}}</span>
-        {{~else~}}
-            {{#if valueIsSet~}}
-                <span class="none-value">{{translate 'None'}}</span>
-            {{~else~}}
-                <span class="loading-value"></span>
-            {{~/if}}
-        {{~/if~}}
-    `
+    protected detailTemplateNoCurrency = currencyDetailNoCurrencyTemplate
 
     protected maxDecimalPlaces: number = 3
 

@@ -38,6 +38,7 @@ import Ui from 'ui';
 import Ajax from 'ajax';
 import EditModalView from 'views/modals/edit';
 import Utils from 'utils';
+import listTemplate from 'templates/list';
 
 export interface ListRelatedViewSchema {
     collection: Collection;
@@ -60,7 +61,7 @@ export interface ListRelatedViewOptions extends MainViewOptions {
  */
 class ListRelatedView<S extends ListRelatedViewSchema = ListRelatedViewSchema> extends MainView<S> {
 
-    protected template = 'list'
+    protected template = listTemplate
 
     name: string = 'ListRelated'
 

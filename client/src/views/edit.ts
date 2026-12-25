@@ -29,6 +29,7 @@
 import MainView, {MainViewOptions} from 'views/main';
 import Model from 'model';
 import type View from 'view';
+import editTemplate from 'templates/edit';
 
 export interface EditViewSchema {
     model: Model;
@@ -55,7 +56,7 @@ type RecordView = View & {
  */
 class EditView<S extends EditViewSchema = EditViewSchema> extends MainView<S> {
 
-    protected template: string = 'edit'
+    protected template: string = editTemplate
 
     readonly name = 'Edit'
 

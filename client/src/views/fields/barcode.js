@@ -27,7 +27,7 @@
  ************************************************************************/
 
 import VarcharFieldView from 'views/fields/varchar';
-import {hbs} from 'util/template';
+import barcodeDetailTemplate from 'templates/fields/barcode/detail';
 
 let JsBarcode;
 let QRCode;
@@ -36,24 +36,8 @@ class BarcodeFieldView extends VarcharFieldView {
 
     type = 'barcode'
 
-    // language=Handlebars
-    listTemplate = hbs`
-        {{~#if isNotEmpty~}}
-            {{#if isSvg~}}
-                <svg class="barcode"></svg>
-            {{~else~}}
-                <div class="barcode"></div>
-            {{~/if}}
-        {{~else~}}
-            {{#if valueIsSet~}}
-                <span class="none-value">{{translate 'None'}}</span>
-            {{~else~}}
-                <span class="loading-value"></span>
-            {{~/if}}
-        {{~/if~}}
-    `
-
-    detailTemplate = this.listTemplate
+    listTemplate = barcodeDetailTemplate
+    detailTemplate = barcodeDetailTemplate
 
     setup() {
         this.validations.push('valid');

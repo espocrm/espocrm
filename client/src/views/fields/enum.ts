@@ -37,6 +37,7 @@ import enumListTemplate from 'templates/fields/enum/list';
 import enumDetailTemplate from 'templates/fields/enum/detail';
 import enumEditTemplate from 'templates/fields/enum/edit';
 import enumSearchTemplate from 'templates/fields/enum/search';
+import enumListLinkTemplate from 'templates/fields/enum/list-link';
 
 type OptionItemHandler = (item: {value: string}) => {
     text?: string,
@@ -123,7 +124,7 @@ class EnumFieldView<
     readonly type = 'enum'
 
     protected listTemplate = enumListTemplate
-    protected listLinkTemplate = 'fields/enum/list-link'
+    protected listLinkTemplate = enumListLinkTemplate
     protected detailTemplate = enumDetailTemplate
     protected editTemplate = enumEditTemplate
     protected searchTemplate = enumSearchTemplate

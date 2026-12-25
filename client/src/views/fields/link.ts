@@ -37,6 +37,10 @@ import Model from 'model';
 import {AjaxPromise} from 'util/ajax';
 import {SelectRelatedHandler, SelectFieldHandler} from 'contracts/relation';
 import CreateRelatedHandler from 'handlers/create-related';
+import linkListTemplate from 'templates/fields/link/list';
+import linkDetailTemplate from 'templates/fields/link/detail';
+import linkEditTemplate from 'templates/fields/link/edit';
+import linkSearchTemplate from 'templates/fields/link/search';
 
 /**
  * Parameters.
@@ -109,10 +113,10 @@ class LinkFieldView<
 
     readonly type: string = 'link'
 
-    protected listTemplate = 'fields/link/list'
-    protected detailTemplate = 'fields/link/detail'
-    protected editTemplate = 'fields/link/edit'
-    protected searchTemplate = 'fields/link/search'
+    protected listTemplate = linkListTemplate
+    protected detailTemplate = linkDetailTemplate
+    protected editTemplate = linkEditTemplate
+    protected searchTemplate = linkSearchTemplate
 
     /**
      * A name attribute name.

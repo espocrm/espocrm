@@ -33,7 +33,10 @@ import Select from 'ui/select';
 import {BaseOptions as BaseOptions} from 'views/fields/base';
 import {BaseParams as BaseParams} from 'views/fields/base';
 import {BaseViewSchema} from 'views/fields/base';
-import {hbs} from 'util/template';
+import boolListTemplate from 'templates/fields/bool/list';
+import boolDetailTemplate from 'templates/fields/bool/detail';
+import boolEditTemplate from 'templates/fields/bool/edit';
+import boolSearchTemplate from 'templates/fields/bool/search';
 
 export interface BoolParams extends BaseParams {}
 
@@ -50,37 +53,10 @@ export default class BoolFieldView<
 
     readonly type = 'bool'
 
-    // language=Handlebars
-    protected listTemplate = hbs`
-        {{~null~}}
-        <input type="checkbox" class="form-checkbox form-checkbox-simple"{{#if value}} checked{{/if}} disabled>
-        {{~null~}}
-    `
-
-    // language=Handlebars
-    protected detailTemplate = hbs`
-        {{#if valueIsSet}}<input class="form-checkbox" type="checkbox"{{#if value}} checked{{/if}} disabled>{{else}}
-        <span class="loading-value"></span>{{/if}}
-    `
-
-    // language=Handlebars
-    protected editTemplate = hbs`
-        <input
-            type="checkbox"
-            {{#if value}}checked{{/if}}
-            data-name="{{name}}"
-            class="main-element form-checkbox"
-        >
-    `
-
-    // language=Handlebars
-    protected searchTemplate = hbs`
-        <select data-name="{{name}}" class="main-element form-control input-sm">
-            <option value="isTrue" {{#ifEqual searchType 'isTrue'}} selected{{/ifEqual}}>{{translate 'Yes'}}</option>
-            <option value="isFalse" {{#ifEqual searchType 'isFalse'}} selected{{/ifEqual}}>{{translate 'No'}}</option>
-            <option value="any" {{#ifEqual searchType 'any'}} selected{{/ifEqual}}>{{translateOption 'any' field='searchRanges'}}</option>
-        </select>
-    `
+    protected listTemplate = boolListTemplate
+    protected detailTemplate = boolDetailTemplate
+    protected editTemplate = boolEditTemplate
+    protected searchTemplate = boolSearchTemplate
 
     protected validations: BaseFieldView['validations'] = []
     initialSearchIsNotIdle = true

@@ -32,6 +32,7 @@ import Model from 'model';
 import Ui from 'ui';
 import type View from 'view';
 import Ajax from 'ajax';
+import detailTemplate from 'templates/detail';
 
 export interface DetailViewSchema {
     model: Model;
@@ -61,7 +62,7 @@ type RecordView = View & {
  */
 class DetailView<S extends DetailViewSchema = DetailViewSchema> extends MainView<S> {
 
-    protected template = 'detail'
+    protected template = detailTemplate
 
     readonly name: string = 'Detail'
 

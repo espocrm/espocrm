@@ -34,6 +34,7 @@ import DetailRecordView, {
 } from 'views/record/detail';
 import {SaveOptions} from 'views/record/base';
 import Ui from 'ui';
+import editRecordTemplate from 'templates/record/edit';
 
 export interface EditRecordViewSchema extends DetailRecordViewSchema {
     options: EditRecordViewOptions;
@@ -56,7 +57,7 @@ export interface EditRecordViewOptions extends DetailRecordViewOptions {
  */
 class EditRecordView<S extends EditRecordViewSchema = EditRecordViewSchema> extends DetailRecordView<S> {
 
-    protected template: string = 'record/edit'
+    protected template: string = editRecordTemplate
 
     protected type: string = 'edit'
 
