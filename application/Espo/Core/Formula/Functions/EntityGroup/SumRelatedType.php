@@ -46,6 +46,7 @@ use Espo\ORM\Defs\Params\RelationParam;
 use Espo\ORM\Entity;
 use Espo\ORM\EntityManager;
 use Espo\ORM\Name\Attribute;
+use Espo\ORM\Type\RelationType;
 use PDO;
 
 /**
@@ -132,15 +133,17 @@ class SumRelatedType implements Func
             'SUM:' . $field,
         ]);
 
-        if ($entity->getRelationType($link) === 'hasChildren') {
+        if ($entity->getRelationType($link) === RelationType::HAS_CHILDREN) {
+            $notDeletedWhere = $entity->hasAttribute(Attribute::DELETED) ? [Attribute::DELETED => false] : [];
+
             $queryBuilder
                 ->join(
                     $entity->getEntityType(),
                     $foreignLinkAlias,
                     [
-                         $foreignLinkAlias . '.id:' => $foreignLink . 'Id',
-                        Attribute::DELETED => false,
+                        $foreignLinkAlias . '.id:' => $foreignLink . 'Id',
                         $foreignLinkAlias . '.id!=' => null,
+                        ...$notDeletedWhere,
                     ]
                 )
                 ->where([
