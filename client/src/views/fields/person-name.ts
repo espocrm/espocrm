@@ -32,6 +32,7 @@ import VarcharFieldView, {VarcharOptions, VarcharParams} from 'views/fields/varc
 import Select from 'ui/select';
 import {BaseViewSchema, FieldValidator} from 'views/fields/base';
 import {AddressOptions, AddressParams} from 'views/fields/address';
+import {hbs} from 'util/template';
 
 /**
  * Parameters.
@@ -55,14 +56,171 @@ class PersonNameFieldView<
 
     readonly type: string = 'personName'
 
-    protected detailTemplate = 'fields/person-name/detail'
-    protected editTemplate = 'fields/person-name/edit'
+    // language=Handlebars
+    protected detailTemplate = hbs`
+        {{#if isNotEmpty}}{{formattedValue}}
+        {{else}}
+        {{#if valueIsSet}}<span class="none-value">{{translate 'None'}}</span>{{else}}
+        <span class="loading-value"></span>{{/if}}
+        {{/if}}
+    `
+
+    // language=Handlebars
+    protected editTemplate = hbs`
+        <div class="row">
+            <div class="col-sm-3 col-xs-3">
+                <select data-name="salutation{{ucName}}" class="form-control">
+                    {{options salutationOptions salutationValue field=salutationField scope=scope}}
+                </select>
+            </div>
+            <div class="col-sm-4 col-xs-4">
+                <input
+                    type="text"
+                    class="form-control"
+                    data-name="first{{ucName}}"
+                    value="{{firstValue}}"
+                    placeholder="{{translate 'First Name'}}"
+                    {{#if firstMaxLength}}maxlength="{{firstMaxLength}}"{{/if}}
+                    autocomplete="espo-first{{ucName}}"
+                >
+            </div>
+            <div class="col-sm-5 col-xs-5">
+                <input
+                    type="text"
+                    class="form-control"
+                    data-name="last{{ucName}}"
+                    value="{{lastValue}}"
+                    placeholder="{{translate 'Last Name'}}"
+                    {{#if lastMaxLength}}maxlength="{{lastMaxLength}}"{{/if}}
+                    autocomplete="espo-last{{ucName}}"
+                >
+            </div>
+        </div>
+    `
+
     // noinspection JSUnusedGlobalSymbols
-    protected editTemplateLastFirst = 'fields/person-name/edit-last-first'
+    // language=Handlebars
+    protected editTemplateLastFirst = hbs`
+        <div class="row">
+            <div class="col-sm-3 col-xs-3">
+                <select data-name="salutation{{ucName}}" class="form-control">
+                    {{options salutationOptions salutationValue field=salutationField scope=scope}}
+                </select>
+            </div>
+            <div class="col-sm-5 col-xs-5">
+                <input
+                    type="text"
+                    class="form-control"
+                    data-name="last{{ucName}}"
+                    value="{{lastValue}}"
+                    placeholder="{{translate 'Last Name'}}"
+                    {{#if lastMaxLength}}maxlength="{{lastMaxLength}}"{{/if}}
+                    autocomplete="espo-last{{ucName}}"
+                >
+            </div>
+            <div class="col-sm-4 col-xs-4">
+                <input
+                    type="text"
+                    class="form-control"
+                    data-name="first{{ucName}}"
+                    value="{{firstValue}}"
+                    placeholder="{{translate 'First Name'}}"
+                    {{#if firstMaxLength}}maxlength="{{firstMaxLength}}"{{/if}}
+                    autocomplete="espo-first{{ucName}}"
+                >
+            </div>
+        </div>
+    `
+
     // noinspection JSUnusedGlobalSymbols
-    protected  editTemplateLastFirstMiddle = 'fields/person-name/edit-last-first-middle'
+    // language=Handlebars
+    protected editTemplateLastFirstMiddle = hbs`
+        <div class="row">
+            <div class="col-sm-3 col-xs-3">
+                <select data-name="salutation{{ucName}}" class="form-control">
+                    {{options salutationOptions salutationValue field=salutationField scope=scope}}
+                </select>
+            </div>
+            <div class="col-sm-9 col-xs-9">
+                <input
+                    type="text"
+                    class="form-control"
+                    data-name="last{{ucName}}"
+                    value="{{lastValue}}"
+                    placeholder="{{translate 'Last Name'}}"
+                    {{#if lastMaxLength}}maxlength="{{lastMaxLength}}"{{/if}}
+                    autocomplete="espo-last{{ucName}}"
+                >
+            </div>
+            <div class="col-sm-6 col-xs-6">
+                <input
+                    type="text"
+                    class="form-control"
+                    data-name="first{{ucName}}"
+                    value="{{firstValue}}"
+                    placeholder="{{translate 'First Name'}}"
+                    {{#if firstMaxLength}}maxlength="{{firstMaxLength}}"{{/if}}
+                    autocomplete="espo-first{{ucName}}"
+                >
+            </div>
+            <div class="col-sm-6 col-xs-6">
+                <input
+                    type="text"
+                    class="form-control"
+                    data-name="middle{{ucName}}"
+                    value="{{middleValue}}"
+                    placeholder="{{translate 'Middle Name'}}"
+                    {{#if middleMaxLength}}maxlength="{{middleMaxLength}}"{{/if}}
+                    autocomplete="espo-middle{{ucName}}"
+                >
+            </div>
+        </div>
+    `
+
     // noinspection JSUnusedGlobalSymbols
-    protected  editTemplateFirstMiddleLast = 'fields/person-name/edit-first-middle-last'
+    // language=Handlebars
+    protected editTemplateFirstMiddleLast = hbs`
+        <div class="row">
+            <div class="col-sm-3 col-xs-3">
+                <select data-name="salutation{{ucName}}" class="form-control">
+                    {{options salutationOptions salutationValue field=salutationField scope=scope}}
+                </select>
+            </div>
+            <div class="col-sm-5 col-xs-5">
+                <input
+                    type="text"
+                    class="form-control"
+                    data-name="first{{ucName}}"
+                    value="{{firstValue}}"
+                    placeholder="{{translate 'First Name'}}"
+                    {{#if firstMaxLength}}maxlength="{{firstMaxLength}}"{{/if}}
+                    autocomplete="espo-first{{ucName}}"
+                >
+            </div>
+            <div class="col-sm-4 col-xs-4">
+                <input
+                    type="text"
+                    class="form-control"
+                    data-name="middle{{ucName}}"
+                    value="{{middleValue}}"
+                    placeholder="{{translate 'Middle Name'}}"
+                    {{#if middleMaxLength}}maxlength="{{middleMaxLength}}"{{/if}}
+                    autocomplete="espo-middle{{ucName}}"
+                >
+            </div>
+            <div class="col-sm-12 col-xs-12">
+                <input
+                    type="text"
+                    class="form-control"
+                    data-name="last{{ucName}}"
+                    value="{{lastValue}}"
+                    placeholder="{{translate 'Last Name'}}"
+                    {{#if lastMaxLength}}maxlength="{{lastMaxLength}}"{{/if}}
+                    autocomplete="espo-last{{ucName}}"
+                >
+            </div>
+        </div>
+    `
 
     protected validations: (FieldValidator | string)[] = [
         'required',

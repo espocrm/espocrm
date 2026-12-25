@@ -34,6 +34,7 @@ import FloatFieldView from 'views/fields/float';
 import Select from 'ui/select';
 import {BaseOptions, BaseParams, BaseViewSchema, FieldValidator} from 'views/fields/base';
 import Utils from 'utils';
+import {hbs} from 'util/template';
 
 /**
  * Parameters.
@@ -94,25 +95,103 @@ class CurrencyFieldView<
 
     readonly type: string = 'currency'
 
-    protected editTemplate = 'fields/currency/edit'
-    protected detailTemplate = 'fields/currency/detail'
-    protected listTemplate = 'fields/currency/list'
+    // language=Handlebars
+    protected editTemplate = hbs`
+        <div class="input-group input-group-currency">
+            <span class="input-group-item">
+                <input
+                    type="text"
+                    class="main-element form-control radius-left numeric-text"
+                    data-name="{{name}}"
+                    value="{{value}}"
+                    autocomplete="espo-{{name}}"
+                    pattern="[\\-]?[0-9,.]*"
+                    {{#if params.maxLength}} maxlength="{{params.maxLength}}"{{/if}}
+                >
+            </span>
+            {{#if multipleCurrencies}}
+            <span class="input-group-item">
+                <select
+                    data-name="{{currencyFieldName}}"
+                    class="form-control radius-right"
+                >{{{options currencyList currencyValue}}}</select>
+            </span>
+            {{else}}
+            <span class="input-group-addon radius-right">{{defaultCurrency}}</span>
+            {{/if}}
+        </div>
+    `
+
+    // language=Handlebars
+    protected detailTemplate = hbs`
+        {{#if isNotEmpty}}
+            <span class="numeric-text">{{value}}</span> {{currencyValue}}
+        {{else}}
+            {{#if valueIsSet}}<span class="none-value">{{translate 'None'}}</span>{{else}}
+            <span class="loading-value"></span>{{/if}}
+        {{/if}}
+    `
+
+    // language=Handlebars
+    protected listTemplate = hbs`
+        {{#if isNotEmpty}}
+            <span title="{{value}} {{currencyValue}}"><span class="numeric-text">{{value}}</span> {{currencyValue}}</span>
+        {{/if}}
+    `
 
     // noinspection JSUnusedGlobalSymbols
-    protected detailTemplate1 = 'fields/currency/detail-1'
-    // noinspection JSUnusedGlobalSymbols
-    protected detailTemplate2 = 'fields/currency/detail-2'
-    // noinspection JSUnusedGlobalSymbols
-    protected detailTemplate3 = 'fields/currency/detail-3'
+    protected detailTemplate1 = this.detailTemplate
 
     // noinspection JSUnusedGlobalSymbols
-    protected listTemplate1 = 'fields/currency/list-1'
-    // noinspection JSUnusedGlobalSymbols
-    protected listTemplate2 = 'fields/currency/list-2'
-    // noinspection JSUnusedGlobalSymbols
-    protected listTemplate3 = 'fields/currency/list-3'
+    // language=Handlebars
+    protected detailTemplate2 = hbs`
+        {{#if isNotEmpty}}
+            {{currencySymbol}}<span class="numeric-text">{{value}}</span>
+        {{else}}
+            {{#if valueIsSet}}<span class="none-value">{{translate 'None'}}</span>{{else}}
+            <span class="loading-value"></span>{{/if}}
+        {{/if}}
+    `
 
-    protected detailTemplateNoCurrency = 'fields/currency/detail-no-currency'
+    // noinspection JSUnusedGlobalSymbols
+    // language=Handlebars
+    protected detailTemplate3 = hbs`
+        {{#if isNotEmpty}}
+            <span class="numeric-text">{{value}}</span> {{currencySymbol}}
+        {{else}}
+            {{#if valueIsSet}}<span class="none-value">{{translate 'None'}}</span>{{else}}
+            <span class="loading-value"></span>{{/if}}
+        {{/if}}
+    `
+
+    // noinspection JSUnusedGlobalSymbols
+    protected listTemplate1 = this.listTemplate
+
+    // noinspection JSUnusedGlobalSymbols
+    // language=Handlebars
+    protected listTemplate2 = hbs`
+        {{#if isNotEmpty}}
+            <span title="{{currencySymbol}}{{value}}">{{currencySymbol}}<span class="numeric-text">{{value}}</span></span>
+        {{/if}}
+    `
+
+    // noinspection JSUnusedGlobalSymbols
+    // language=Handlebars
+    protected listTemplate3 = hbs`
+        {{#if isNotEmpty}}
+            <span title="{{currencySymbol}}{{value}}"><span class="numeric-text">{{value}}</span> {{currencySymbol}}</span>
+        {{/if}}
+    `
+
+    // language=Handlebars
+    protected detailTemplateNoCurrency = hbs`
+        {{#if isNotEmpty}}
+            <span class="numeric-text">{{value}}</span>
+        {{else}}
+            {{#if valueIsSet}}<span class="none-value">{{translate 'None'}}</span>{{else}}
+            <span class="loading-value"></span>{{/if}}
+        {{/if}}
+    `
 
     protected maxDecimalPlaces: number = 3
 
