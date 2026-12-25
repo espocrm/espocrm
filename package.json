@@ -72,7 +72,7 @@
     "bootstrap": "https://github.com/yurikuzn/espo-bootstrap/releases/download/0.1.2/bootstrap-for-espo-0.1.2.tgz",
     "bootstrap-colorpicker": "^2.5.2",
     "bootstrap-datepicker": "^1.9.0",
-    "bullbone": "https://github.com/espocrm/bullbone/releases/download/1.7.3/bullbone-1.7.3.tgz",
+    "bullbone": "https://github.com/espocrm/bullbone/releases/download/1.7.4/bullbone-1.7.4.tgz",
     "cronstrue": "^1.114.0",
     "cropper": "^0.7.9",
     "devbridge-autocomplete": "^2.0.0",
