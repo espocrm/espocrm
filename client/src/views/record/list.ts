@@ -28,6 +28,7 @@
 
 import ListBaseRecordView, {ListBaseRecordViewOptions, ListBaseRecordViewSchema} from 'views/record/list-base';
 import Model from 'model';
+import listCheckboxTemplate from 'templates/record/list-checkbox';
 
 /**
  * Mass-action definitions.
@@ -276,7 +277,7 @@ class ListRecordView<
             layout.push({
                 name: 'r-checkboxField',
                 columnName: 'r-checkbox',
-                template: 'record/list-checkbox',
+                template: listCheckboxTemplate,
             });
         }
 

@@ -30,6 +30,9 @@
 
 import Controller from 'controller';
 import BaseView from 'views/base';
+import error403Template from 'templates/errors/403';
+import error404Template from 'templates/errors/404';
+import logoutWaitTemplate from 'templates/logout-wait';
 
 /**
  * A base controller.
@@ -196,7 +199,7 @@ class BaseController extends Controller {
 
     // noinspection JSUnusedGlobalSymbols
     actionLogoutWait() {
-        this.entire('views/base', {template: 'logout-wait'}, view => {
+        this.entire('views/base', {template: logoutWaitTemplate}, view => {
             view.render()
                 .then(() => Espo.Ui.notifyWait())
         });
@@ -211,7 +214,7 @@ class BaseController extends Controller {
      * Error Not Found.
      */
     error404() {
-        const view = new BaseView({template: 'errors/404'});
+        const view = new BaseView({template: error404Template});
 
         this.entire(view);
     }
@@ -220,7 +223,7 @@ class BaseController extends Controller {
      * Error Forbidden.
      */
     error403() {
-        const view = new BaseView({template: 'errors/403'});
+        const view = new BaseView({template: error403Template});
 
         this.entire(view);
     }

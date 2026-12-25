@@ -28,10 +28,11 @@
 
 import NoteStreamView from 'views/stream/note';
 import NoteReactionsView from 'views/stream/reactions';
+import postNoteTemplate from 'templates/stream/notes/post';
 
 class PostNoteStreamView extends NoteStreamView {
 
-    template = 'stream/notes/post'
+    template = postNoteTemplate
     messageName = 'post'
     isEditable = true
     isRemovable = true

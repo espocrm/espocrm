@@ -39,6 +39,7 @@ import Autocomplete from 'ui/autocomplete';
 import MultiSelect from 'ui/multi-select';
 import Ajax from 'ajax';
 import Ui from 'ui';
+import varcharDetailTemplate from 'templates/fields/varchar/detail';
 
 export interface VarcharParams extends BaseParams {
     /**
@@ -94,7 +95,7 @@ class VarcharFieldView<
     readonly type: string = 'varchar'
 
     protected listTemplate = 'fields/varchar/list'
-    protected detailTemplate = 'fields/varchar/detail'
+    protected detailTemplate = varcharDetailTemplate
     protected searchTemplate = 'fields/varchar/search'
 
     protected searchTypeList = [

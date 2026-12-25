@@ -37,6 +37,7 @@ import Ajax from 'ajax';
 import Ui from 'ui';
 import {SelectRelatedHandler} from 'contracts/relation';
 import CreateRelatedHandler from 'handlers/create-related';
+import linkMultipleSearchTemplate from 'templates/fields/link-multiple/search';
 import {hbs} from 'util/template';
 
 
@@ -120,7 +121,7 @@ class LinkMultipleFieldView<
     protected listTemplate = 'fields/link-multiple/list'
     protected detailTemplate = 'fields/link-multiple/detail'
     protected editTemplate = 'fields/link-multiple/edit'
-    protected searchTemplate = 'fields/link-multiple/search'
+    protected searchTemplate = linkMultipleSearchTemplate
 
     // noinspection JSUnusedGlobalSymbols
     // language=Handlebars

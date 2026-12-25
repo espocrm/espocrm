@@ -27,10 +27,11 @@
  ************************************************************************/
 
 import RelateNoteStreamView from 'views/stream/notes/relate';
+import createRelatedNoteTemplate from 'templates/stream/notes/create-related';
 
 class UnrelateNoteStreamView extends RelateNoteStreamView {
 
-    template = 'stream/notes/create-related'
+    template = createRelatedNoteTemplate
     messageName = 'unrelate'
 }
 

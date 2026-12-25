@@ -28,11 +28,12 @@
 
 import BaseFieldView from 'views/fields/base';
 import Select from 'ui/select';
+import emailAddressVarcharDetailTemplate from 'templates/email/fields/email-address-varchar/detail';
 import {hbs} from 'util/template';
 
 export default class extends BaseFieldView {
 
-    detailTemplate = 'email/fields/email-address-varchar/detail'
+    detailTemplate = emailAddressVarcharDetailTemplate
 
     // language=Handlebars
     editTemplate = hbs`

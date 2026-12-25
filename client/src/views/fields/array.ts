@@ -42,6 +42,8 @@ import VarcharFieldView from 'views/fields/varchar';
 import _ from 'underscore';
 import JQuery from 'jquery'
 import Utils from 'utils';
+import arrayListTemplate from 'templates/fields/array/list';
+import arrayDetailTemplate from 'templates/fields/array/detail';
 import {hbs} from 'util/template';
 
 const $ = JQuery;
@@ -151,9 +153,9 @@ class ArrayFieldView<
 
     readonly type: string = 'array'
 
-    protected listTemplate = 'fields/array/list'
+    protected listTemplate = arrayListTemplate
     protected listLinkTemplate = 'fields/array/list-link'
-    protected detailTemplate = 'fields/array/detail'
+    protected detailTemplate = arrayDetailTemplate
     protected editTemplate = 'fields/array/edit'
     protected searchTemplate = 'fields/array/search'
 

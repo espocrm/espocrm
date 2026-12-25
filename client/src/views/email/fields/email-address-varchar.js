@@ -30,11 +30,12 @@ import BaseFieldView from 'views/fields/base';
 import EmailFromAddressFieldView from 'views/email/fields/from-address-varchar';
 import EmailEmailAddressFieldView from 'views/email/fields/email-address';
 import Autocomplete from 'ui/autocomplete';
+import emailAddressVarcharDetailTemplate from 'templates/email/fields/email-address-varchar/detail';
 import {hbs} from 'util/template';
 
 class EmailAddressVarcharFieldView extends BaseFieldView {
 
-    detailTemplate = 'email/fields/email-address-varchar/detail'
+    detailTemplate = emailAddressVarcharDetailTemplate
 
     // language=Handlebars
     editTemplate = hbs`

@@ -27,6 +27,8 @@
  ************************************************************************/
 
 import TextFieldView from 'views/fields/text';
+import formulaDetailTemplate from 'templates/fields/formula/detail';
+import formulaEditTemplate from 'templates/fields/formula/edit';
 
 /**
  * @type {{
@@ -38,8 +40,8 @@ let ace;
 
 class ComplexExpressionFieldView extends TextFieldView {
 
-    detailTemplate = 'fields/formula/detail'
-    editTemplate = 'fields/formula/edit'
+    detailTemplate = formulaDetailTemplate
+    editTemplate = formulaEditTemplate
 
     height = 46
     maxLineDetailCount = 80

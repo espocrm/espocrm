@@ -27,15 +27,19 @@
  ************************************************************************/
 
 import EnumFieldView from 'views/fields/enum';
+import enumListTemplate from 'templates/fields/enum/list';
+import enumDetailTemplate from 'templates/fields/enum/detail';
+import enumEditTemplate from 'templates/fields/enum/edit';
+import enumSearchTemplate from 'templates/fields/enum/search';
 
 class EnumIntFieldView extends EnumFieldView {
 
     type = 'enumInt'
 
-    listTemplate = 'fields/enum/list'
-    detailTemplate = 'fields/enum/detail'
-    editTemplate = 'fields/enum/edit'
-    searchTemplate = 'fields/enum/search'
+    listTemplate = enumListTemplate
+    detailTemplate = enumDetailTemplate
+    editTemplate = enumEditTemplate
+    searchTemplate = enumSearchTemplate
 
     validations = []
 

@@ -30,6 +30,8 @@ import TextFieldView from 'views/fields/text';
 import Ajax from 'ajax';
 import Ui from 'ui';
 import {getFormulaAceMode} from 'helpers/misc/formula-ace-mode';
+import formulaDetailTemplate from 'templates/fields/formula/detail';
+import formulaEditTemplate from 'templates/fields/formula/edit';
 
 /**
  * @type {{
@@ -41,8 +43,8 @@ let ace;
 
 class FormulaFieldView extends TextFieldView {
 
-    detailTemplate ='fields/formula/detail'
-    editTemplate = 'fields/formula/edit'
+    detailTemplate = formulaDetailTemplate
+    editTemplate = formulaEditTemplate
 
     height = 308
     maxLineDetailCount = 80

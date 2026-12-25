@@ -29,14 +29,16 @@
 import EnumFieldView from 'views/fields/enum';
 import Select from 'ui/select';
 import moment from 'moment';
+import baseDetailTemplate from 'templates/fields/base/detail';
+import varcharDetailTemplate from 'templates/fields/varchar/detail';
 import {hbs} from 'util/template';
 
 class DurationFieldView extends EnumFieldView {
 
     type = 'duration'
 
-    listTemplate = 'fields/base/detail'
-    detailTemplate = 'fields/varchar/detail'
+    listTemplate = baseDetailTemplate
+    detailTemplate = varcharDetailTemplate
 
     // language=Handlebars
     editTemplate = hbs`

@@ -33,6 +33,7 @@ import Utils from 'utils';
 import View from 'view';
 import Model from 'model';
 import {PreviewSize} from 'views/fields/file';
+import linkMultipleSearchTemplate from 'templates/fields/link-multiple/search';
 import {hbs} from 'util/template';
 
 export interface AttachmentMultipleParams extends BaseParams {
@@ -154,7 +155,7 @@ class AttachmentMultipleFieldView<
         </div>
     `
 
-    protected searchTemplate = 'fields/link-multiple/search'
+    protected searchTemplate = linkMultipleSearchTemplate
 
     protected previewSize: PreviewSize = 'medium'
 

@@ -35,6 +35,7 @@ import Ui from 'ui';
 import _ from 'underscore';
 import JQuery from 'jquery'
 import Utils from 'utils';
+import baseDetailTemplate from 'templates/fields/base/detail';
 
 const $ = JQuery;
 
@@ -149,7 +150,7 @@ export default class BaseFieldView<
     /**
      * Detail mode template.
      */
-    protected detailTemplate: string = 'fields/base/detail'
+    protected detailTemplate: string = baseDetailTemplate
 
     /**
      * Edit mode template.

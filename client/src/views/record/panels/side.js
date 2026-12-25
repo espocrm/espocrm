@@ -29,6 +29,7 @@
 /** @module views/record/panels/side */
 
 import View from 'view';
+import sidePanelTemplate from 'templates/record/panels/side';
 
 /**
  * @typedef {Object} module:views/record/panels/side~defs
@@ -44,7 +45,7 @@ import View from 'view';
  */
 class SidePanelView extends View {
 
-    template = 'record/panels/side'
+    template = sidePanelTemplate
 
     /**
      * A field defs.

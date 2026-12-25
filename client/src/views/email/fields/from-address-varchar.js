@@ -30,6 +30,7 @@ import BaseFieldView from 'views/fields/base';
 import EmailEmailAddressFieldView from 'views/email/fields/email-address';
 import RecordModal from 'helpers/record-modal';
 import EmailHelper from 'email-helper';
+import emailAddressVarcharDetailTemplate from 'templates/email/fields/email-address-varchar/detail';
 import {hbs} from 'util/template';
 
 class EmailFromAddressVarchar extends BaseFieldView {
@@ -41,7 +42,7 @@ class EmailFromAddressVarchar extends BaseFieldView {
         {{~/if~}}
     `
 
-    detailTemplate = 'email/fields/email-address-varchar/detail'
+    detailTemplate = emailAddressVarcharDetailTemplate
 
     validations = ['required', 'email']
     skipCurrentInAutocomplete = true

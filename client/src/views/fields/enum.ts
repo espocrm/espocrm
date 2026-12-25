@@ -33,6 +33,10 @@ import MultiSelect from 'ui/multi-select';
 import Select from 'ui/select'
 import _ from 'underscore';
 import Utils from 'utils';
+import enumListTemplate from 'templates/fields/enum/list';
+import enumDetailTemplate from 'templates/fields/enum/detail';
+import enumEditTemplate from 'templates/fields/enum/edit';
+import enumSearchTemplate from 'templates/fields/enum/search';
 
 type OptionItemHandler = (item: {value: string}) => {
     text?: string,
@@ -118,11 +122,11 @@ class EnumFieldView<
 
     readonly type = 'enum'
 
-    protected listTemplate = 'fields/enum/list'
+    protected listTemplate = enumListTemplate
     protected listLinkTemplate = 'fields/enum/list-link'
-    protected detailTemplate = 'fields/enum/detail'
-    protected editTemplate = 'fields/enum/edit'
-    protected searchTemplate = 'fields/enum/search'
+    protected detailTemplate = enumDetailTemplate
+    protected editTemplate = enumEditTemplate
+    protected searchTemplate = enumSearchTemplate
 
     protected translatedOptions: Record<string, string> | null = null
 

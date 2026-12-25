@@ -27,10 +27,11 @@
  ************************************************************************/
 
 import NoteStreamView from 'views/stream/note';
+import createRelatedNoteTemplate from 'templates/stream/notes/create-related';
 
 class CreateRelatedNoteStreamView extends NoteStreamView {
 
-    template = 'stream/notes/create-related'
+    template = createRelatedNoteTemplate
     messageName = 'createRelated'
 
     data() {

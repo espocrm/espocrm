@@ -27,10 +27,11 @@
  ************************************************************************/
 
 import NoteStreamView from 'views/stream/note';
+import postNoteTemplate from 'templates/stream/notes/post';
 
 class MentionInPostNoteStreamView extends NoteStreamView {
 
-    template = 'stream/notes/post'
+    template = postNoteTemplate
     messageName = 'mentionInPost'
 
     data() {

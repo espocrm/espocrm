@@ -28,6 +28,7 @@
 
 import ArrayFieldView, {ArrayOptions, ArrayParams} from 'views/fields/array';
 import {BaseViewSchema} from 'views/fields/base';
+import arrayListTemplate from 'templates/fields/array/list';
 import {hbs} from 'util/template';
 
 export interface ChecklistParams extends ArrayParams {}
@@ -47,7 +48,7 @@ class ChecklistFieldView<
 
     readonly type: string = 'checklist'
 
-    protected listTemplate = 'fields/array/list'
+    protected listTemplate = arrayListTemplate
 
     // language=Handlebars
     protected detailTemplate = hbs`
