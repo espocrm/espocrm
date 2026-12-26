@@ -26,7 +26,7 @@
     },
     "options": {
         "status": {
-            "Draft": "Проект",
+            "Draft": "Чернетка",
             "Pending": "Очікується",
             "In Process": "В процесі",
             "Complete": "Завершена",
@@ -37,7 +37,7 @@
     "labels": {
         "Create MassEmail": "Створити масову розсилку",
         "Send Test": "Відправити тест",
-        "System SMTP": "Система SMTP",
+        "System SMTP": "Системний SMTP",
         "system": "система",
         "group": "група"
     },
@@ -52,6 +52,7 @@
         "storeSentEmails": "Електронні листи будуть зберігатися в CRM."
     },
     "presetFilters": {
+        "actual": "Активні",
         "complete": "Виконані"
     }
 }

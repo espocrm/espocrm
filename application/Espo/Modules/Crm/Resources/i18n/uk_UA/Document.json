@@ -4,12 +4,12 @@
         "Details": "Деталі"
     },
     "fields": {
-        "name": "Ім'я",
+        "name": "Назва",
         "status": "Статус",
         "file": "Файл",
         "type": "Тип",
         "publishDate": "Дата публікації",
-        "expirationDate": "Термін придатності",
+        "expirationDate": "Дата закінчення терміну дії",
         "description": "Опис",
         "accounts": "Контрагенти",
         "folder": "Папка"
@@ -30,6 +30,8 @@
         },
         "type": {
             "Contract": "Контракт",
+            "NDA": "NDA",
+            "EULA": "EULA",
             "License Agreement": "Ліцензійна угода"
         }
     },

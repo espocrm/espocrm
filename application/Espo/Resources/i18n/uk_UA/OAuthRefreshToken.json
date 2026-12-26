@@ -1,0 +1,25 @@
+{
+    "fields": {
+        "hash": "Хеш",
+        "status": "Статус",
+        "client": "Клієнт",
+        "user": "Користувач",
+        "accessToken": "Токен доступу",
+        "expiresAt": "Термін дії до"
+    },
+    "links": {
+        "accessToken": "Токен доступу",
+        "client": "Клієнт",
+        "user": "Користувач"
+    },
+    "options": {
+        "status": {
+            "Active": "Активний",
+            "Revoked": "Відкликаний",
+            "Expired": "Прострочений"
+        }
+    },
+    "massActions": {
+        "revoke": "Відкликати"
+    }
+}

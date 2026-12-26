@@ -1,0 +1,25 @@
+{
+    "fields": {
+        "hash": "Хеш",
+        "status": "Статус",
+        "client": "Клієнт",
+        "user": "Користувач",
+        "expiresAt": "Термін дії до",
+        "redirectUri": "URI перенаправлення",
+        "scopes": "Області доступу"
+    },
+    "links": {
+        "client": "Клієнт",
+        "user": "Користувач"
+    },
+    "options": {
+        "status": {
+            "Active": "Активний",
+            "Revoked": "Відкликаний",
+            "Expired": "Прострочений"
+        }
+    },
+    "massActions": {
+        "revoke": "Відкликати"
+    }
+}

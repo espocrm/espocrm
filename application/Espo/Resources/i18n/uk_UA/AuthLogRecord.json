@@ -3,7 +3,7 @@
         "username": "Ім'я користувача",
         "ipAddress": "IP Адреса",
         "requestTime": "Час запиту",
-        "createdAt": "Запит здійснено з",
+        "createdAt": "Дата запиту",
         "isDenied": "Відмовлено",
         "denialReason": "Причина відмови",
         "portal": "Портал",
@@ -27,10 +27,13 @@
     "options": {
         "denialReason": {
             "CREDENTIALS": "Недійсні облікові дані",
+            "WRONG_CODE": "Хибний код",
             "INACTIVE_USER": "Неактивний користувач",
             "IS_PORTAL_USER": "Користувач порталу",
             "IS_NOT_PORTAL_USER": "Не користувач порталу",
-            "USER_IS_NOT_IN_PORTAL": "Користувач не пов'язаний з порталом"
+            "USER_IS_NOT_IN_PORTAL": "Користувач не пов'язаний з порталом",
+            "IS_SYSTEM_USER": "Є системним користувачем",
+            "FORBIDDEN": "Заборонено"
         }
     }
 }

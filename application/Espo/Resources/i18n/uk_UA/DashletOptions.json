@@ -1,6 +1,6 @@
 {
     "fields": {
-        "title": "Посада",
+        "title": "Назва",
         "dateFrom": "Дата від",
         "dateTo": "Дата до",
         "autorefreshInterval": "Інтервал автооновлення",
@@ -12,11 +12,15 @@
         "entityType": "Тип сутності",
         "primaryFilter": "Первинний фільтр",
         "boolFilterList": "Додаткові фільтри",
+        "sortBy": "Сортувати за",
+        "sortDirection": "Напрямок сортування",
         "expandedLayout": "Макет",
         "skipOwn": "Не показувати власні записи",
+        "url": "URL",
         "dateFilter": "Фільтр дати",
         "text": "Текст",
-        "folder": "Папка"
+        "folder": "Папка",
+        "includeShared": "Включати спільні"
     },
     "options": {
         "mode": {
@@ -26,6 +30,10 @@
             "basicDay": "День",
             "agendaDay": "День (порядок денний)",
             "timeline": "Часова шкала"
+        },
+        "sortDirection": {
+            "asc": "За зростанням",
+            "desc": "За спаданням"
         }
     },
     "messages": {
@@ -33,5 +41,9 @@
     },
     "tooltips": {
         "skipOwn": "Дії, виконані вашим обліковим записом користувача, відображатися не будуть."
+    },
+    "otherFields": {
+        "soft": "М'який колір",
+        "small": "Дрібний шрифт"
     }
 }

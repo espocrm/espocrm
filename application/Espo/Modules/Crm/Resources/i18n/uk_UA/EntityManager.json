@@ -2,8 +2,8 @@
     "fields": {
         "activityStatusList": "Статуси активності",
         "historyStatusList": "Статуси історії",
-        "completedStatusList": "Завершені статуси",
-        "canceledStatusList": "Скасовані статуси"
+        "completedStatusList": "Статуси завершення",
+        "canceledStatusList": "Статуси скасування"
     },
     "tooltips": {
         "activityStatusList": "Значення статусу, які визначають, що запис активності повинен відображатися на панелі Активності і вважатися актуальним.",

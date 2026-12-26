@@ -16,6 +16,8 @@
         "time": "час",
         "User List": "Список користувачів",
         "View Calendar": "Переглянути календар",
-        "Create Shared View": "Створити спільний перегляд"
+        "Create Shared View": "Створити спільний перегляд",
+        "Edit Shared View": "Змінити спільний перегляд",
+        "Shared Mode Options": "Параметри спільного режиму"
     }
 }

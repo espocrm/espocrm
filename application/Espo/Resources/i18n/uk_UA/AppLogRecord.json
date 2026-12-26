@@ -3,8 +3,11 @@
         "message": "Повідомлення",
         "code": "Код",
         "level": "Рівень",
+        "exceptionClass": "Клас винятку",
         "file": "Файл",
-        "line": "Рядок"
+        "line": "Рядок",
+        "requestMethod": "Метод запиту",
+        "requestResourcePath": "Шлях до ресурсу запиту"
     },
     "presetFilters": {
         "errors": "Помилки"

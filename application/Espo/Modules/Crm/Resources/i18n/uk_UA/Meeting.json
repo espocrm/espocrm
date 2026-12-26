@@ -1,6 +1,6 @@
 {
     "fields": {
-        "name": "Ім'я",
+        "name": "Назва",
         "parent": "Батько",
         "status": "Статус",
         "dateStart": "Дата початку",
@@ -11,12 +11,15 @@
         "contacts": "Контакти",
         "leads": "Ліди",
         "reminders": "Нагадування",
-        "account": "Контраґент",
+        "account": "Контрагент",
         "acceptanceStatus": "Статус підтвердження",
         "dateStartDate": "Дата початку (цілий день)",
         "dateEndDate": "Дата завершення (цілий день)",
-        "isAllDay": "Є цілий день",
-        "sourceEmail": "Електронна пошта джерела"
+        "isAllDay": "Цілий день",
+        "sourceEmail": "Лист-джерело",
+        "uid": "UID",
+        "joinUrl": "URL для приєднання",
+        "externalService": "Онлайн-місце проведення"
     },
     "options": {
         "status": {
@@ -55,6 +58,7 @@
         "sendInvitationsToSelectedAttendees": "Вибраним учасникам буде надіслано електронні листи із запрошеннями.",
         "sendCancellationsToSelectedAttendees": "Вибраним учасникам буде надіслано електронні листи про скасування.",
         "selectAcceptanceStatus": "Встановіть ваш статус підтвердження.",
-        "nothingHasBeenSent": "Нічого не надіслано"
+        "nothingHasBeenSent": "Нічого не надіслано",
+        "invitationsSentTo": "Запрошення надіслано на: {recipients}.\n\nНе вдалося надіслати на: {failedRecipients}."
     }
 }

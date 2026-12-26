@@ -2,26 +2,27 @@
     "fields": {
         "name": "Ім'я",
         "emailAddress": "Електронна пошта",
-        "title": "Назва облікового запису",
+        "title": "Посада в контрагента",
         "account": "Контрагент",
         "accounts": "Контрагенти",
         "phoneNumber": "Телефон",
         "accountType": "Тип контрагента",
         "doNotCall": "Не дзвонити",
         "address": "Адреса",
-        "opportunityRole": "Роль угоди",
+        "opportunityRole": "Роль в угоді",
         "accountRole": "Посада",
         "description": "Опис",
         "campaign": "Кампанія",
         "targetLists": "Цільові списки",
         "targetList": "Цільовий список",
-        "portalUser": "Користувач порталів",
+        "portalUser": "Користувач порталу",
         "hasPortalUser": "Є користувачем порталу",
         "originalLead": "Початковий лід",
         "acceptanceStatus": "Статус підтвердження",
-        "accountIsInactive": "Неактивний акаунт",
+        "accountIsInactive": "Контрагент неактивний",
         "acceptanceStatusMeetings": "Статус підтвердження (Зустрічі)",
-        "acceptanceStatusCalls": "Статус підтвердження (Дзвінки)"
+        "acceptanceStatusCalls": "Статус підтвердження (Дзвінки)",
+        "originalEmail": "Початковий лист"
     },
     "links": {
         "opportunities": "Угоди",
@@ -50,6 +51,7 @@
     },
     "presetFilters": {
         "portalUsers": "Користувачі порталів",
-        "notPortalUsers": "Не користувачі порталу"
+        "notPortalUsers": "Не користувачі порталу",
+        "accountActive": "Активний зв'язок"
     }
 }

@@ -1,6 +1,6 @@
 {
     "fields": {
-        "name": "Ім'я",
+        "name": "Назва",
         "status": "Статус",
         "host": "Хост",
         "username": "Ім'я користувача",
@@ -10,10 +10,11 @@
         "security": "Безпека",
         "fetchSince": "Отримати з",
         "emailAddress": "Електронна адреса",
-        "sentFolder": "Папка відправлені",
+        "sentFolder": "Папка \"Надіслано\"",
         "storeSentEmails": "Зберігати надіслані листи",
         "keepFetchedEmailsUnread": "Залишати завантажені листи непрочитаними",
         "emailFolder": "Помістити в папку",
+        "connectedAt": "Час підключення",
         "useImap": "Отримати електронні листи",
         "useSmtp": "Використати SMTP",
         "smtpHost": "SMTP Хост",
@@ -22,7 +23,8 @@
         "smtpSecurity": "SMTP Безпека",
         "smtpAuthMechanism": "Механізм аутентифікації SMTP",
         "smtpUsername": "SMTP Ім'я користувача",
-        "smtpPassword": "SMTP Пароль"
+        "smtpPassword": "SMTP Пароль",
+        "folderMap": "Зіставлення папок"
     },
     "links": {
         "filters": "Фільтри",
@@ -32,21 +34,43 @@
         "status": {
             "Active": "Активний",
             "Inactive": "Неактивний"
+        },
+        "smtpAuthMechanism": {
+            "plain": "PLAIN",
+            "login": "LOGIN",
+            "crammd5": "CRAM-MD5"
+        },
+        "smtpSecurity": {
+            "SSL": "SSL/TLS",
+            "TLS": "STARTTLS"
+        },
+        "security": {
+            "SSL": "SSL/TLS",
+            "TLS": "STARTTLS"
         }
     },
     "labels": {
         "Create EmailAccount": "Створити поштову скриньку",
+        "IMAP": "IMAP",
         "Main": "Основне",
         "Test Connection": "Перевірка з'єднання",
-        "Send Test Email": "Надіслати тестовий електронний лист"
+        "Send Test Email": "Надіслати тестовий електронний лист",
+        "SMTP": "SMTP"
+    },
+    "presetFilters": {
+        "active": "Активні"
     },
     "messages": {
+        "resetFetchData": "Електронні листи буде отримано повторно, починаючи з вказаної дати. Наявні листи не дублюватимуться.",
+        "noFolder": "Зіставлена папка не існує.",
         "couldNotConnectToImap": "Не вдається приєднатися до сервера IMAP",
-        "connectionIsOk": "З'єднання успішне"
+        "connectionIsOk": "З'єднання успішне",
+        "imapNotConnected": "Не вдалося під'єднатися до [облікового запису IMAP](#EmailAccount/view/{id})."
     },
     "tooltips": {
         "useSmtp": "Можливість надсилати електронні листи.",
         "emailAddress": "Запис користувача (відповідальний користувач) повинен мати ту саму адресу електронної пошти, щоб мати можливість використовувати цей обліковий запис електронної пошти для надсилання.",
+        "monitoredFolders": "Виберіть папки IMAP для імпорту. За потреби зіставте їх із папками Espo.\n\nВи можете додати папку надісланих листів, щоб синхронізувати листи, надіслані із зовнішнього поштового клієнта.",
         "storeSentEmails": "Відправлені повідомлення будуть зберігатися на сервері IMAP. Поле електронної адреси має збігатися з адресою, з якої надсилатимуться електронні листи."
     }
 }

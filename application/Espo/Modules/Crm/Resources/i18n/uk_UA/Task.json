@@ -1,6 +1,6 @@
 {
     "fields": {
-        "name": "Ім'я",
+        "name": "Назва",
         "parent": "Батько",
         "status": "Статус",
         "dateStart": "Дата початку",
@@ -14,13 +14,14 @@
         "dateCompleted": "Дата завершення",
         "attachments": "Вкладення",
         "reminders": "Нагадування",
-        "contact": "Контакт"
+        "contact": "Контакт",
+        "originalEmail": "Початковий лист"
     },
     "links": {
         "attachments": "Вкладення",
-        "account": "Контраґент",
+        "account": "Контрагент",
         "contact": "Контакт",
-        "email": "Електронна пошта"
+        "email": "Електронний лист"
     },
     "options": {
         "status": {
@@ -50,6 +51,6 @@
         "overdue": "Прострочені"
     },
     "nameOptions": {
-        "replyToEmail": "Відповісти на електронну пошту"
+        "replyToEmail": "Відповісти на електронний лист"
     }
 }

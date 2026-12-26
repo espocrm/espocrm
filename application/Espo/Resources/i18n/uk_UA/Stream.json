@@ -8,8 +8,9 @@
         "code": "код",
         "multilineCode": "багаторядковий код",
         "strongText": "жирний текст",
-        "emphasizedText": "підкреслений текст",
+        "emphasizedText": "виділений текст",
         "deletedText": "закреслений текст",
-        "blockquote": "блок цитування"
+        "blockquote": "блок цитування",
+        "link": "текст посилання"
     }
 }

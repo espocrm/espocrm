@@ -1,11 +1,11 @@
 {
     "fields": {
-        "name": "Ім'я",
+        "name": "Назва",
         "emailAddress": "Електронна пошта",
         "website": "Вебсайт",
         "phoneNumber": "Телефон",
         "billingAddress": "Платіжна адреса",
-        "shippingAddress": "Поштова адреса",
+        "shippingAddress": "Адреса доставки",
         "description": "Опис",
         "sicCode": "Код SIC",
         "industry": "Індустрія",
@@ -46,7 +46,7 @@
             "Advertising": "Реклама",
             "Apparel & Accessories": "Одяг та аксесуари",
             "Architecture": "Архітектура",
-            "Automotive": "Автомобільні",
+            "Automotive": "Автомобільна",
             "Banking": "Банківська справа",
             "Biotechnology": "Біотехнології",
             "Building Materials & Equipment": "Будівельні матеріали й устаткування",
@@ -64,8 +64,8 @@
             "Entertainment & Leisure": "Розваги та дозвілля",
             "Finance": "Фінанси",
             "Food & Beverage": "Їжа та напої",
-            "Grocery": "Доставка",
-            "Hospitality": "Гостинність",
+            "Grocery": "Продуктові товари",
+            "Hospitality": "Готельно-ресторанний бізнес",
             "Healthcare": "Охорона здоров'я",
             "Insurance": "Страхування",
             "Legal": "Право",
@@ -96,11 +96,16 @@
     },
     "labels": {
         "Create Account": "Створити контрагента",
-        "Copy Billing": "Копія рахунку",
+        "Copy Billing": "Копіювати платіжну адресу",
         "Set Primary": "Встановити основним"
     },
     "presetFilters": {
         "customers": "Замовники",
+        "partners": "Партнери",
         "recentlyCreated": "Нещодавно створений"
+    },
+    "tabs": {
+        "Account": "Контрагент",
+        "Support": "Підтримка"
     }
 }

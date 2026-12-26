@@ -13,7 +13,9 @@
         "documents": "Документи",
         "account": "Контрагент",
         "opportunity": "Угода",
-        "contact": "Контакт"
+        "contact": "Контакт",
+        "meetingsChildren": "Зустрічі (дочірні)",
+        "callsChildren": "Дзвінки (дочірні)"
     },
     "scopeNames": {
         "Account": "Контрагент",
@@ -36,7 +38,8 @@
         "Activities": "Активність",
         "KnowledgeBaseArticle": "Стаття бази знань",
         "KnowledgeBaseCategory": "Категорія бази знань",
-        "CampaignLogRecord": "Запис журналу кампанії"
+        "CampaignLogRecord": "Запис журналу кампанії",
+        "TargetListCategory": "Категорія цільових списків"
     },
     "scopeNamesPlural": {
         "Account": "Контрагенти",
@@ -59,7 +62,8 @@
         "Activities": "Активність",
         "KnowledgeBaseArticle": "База знань",
         "KnowledgeBaseCategory": "Категорії бази знань",
-        "CampaignLogRecord": "Записи журналу кампанії"
+        "CampaignLogRecord": "Записи журналу кампанії",
+        "TargetListCategory": "Категорії цільових списків"
     },
     "dashlets": {
         "Leads": "Мої ліди",
@@ -76,7 +80,7 @@
         "Activities": "Моя активність"
     },
     "labels": {
-        "Schedule": "Розклад",
+        "Schedule": "Запланувати",
         "Log": "Журнал",
         "Scheduler": "Планувальник",
         "Create InboundEmail": "Створити вхідну пошту",
@@ -125,7 +129,7 @@
         "eventConfirmationAccepted": "{invitee} погодився взяти участь у {entityType} {entity}",
         "eventConfirmationDeclined": "{invitee} відмовився від участі в {entityType} {entity}",
         "eventConfirmationTentative": "{invitee} попередньо погоджується взяти участь в {entityType} {entity}",
-        "eventConfirmationAcceptedThis": "{invitee} погодився прийняти участь",
+        "eventConfirmationAcceptedThis": "{invitee} погодився взяти участь",
         "eventConfirmationDeclinedThis": "{invitee} відмовився від участі",
         "eventConfirmationTentativeThis": "{invitee} попередньо погоджується на участь"
     }

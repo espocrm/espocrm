@@ -1,6 +1,6 @@
 {
     "fields": {
-        "name": "Ім'я",
+        "name": "Назва",
         "parent": "Батько",
         "status": "Статус",
         "dateStart": "Дата початку",
@@ -13,7 +13,8 @@
         "leads": "Ліди",
         "reminders": "Нагадування",
         "account": "Контрагент",
-        "acceptanceStatus": "Статус підтвердження"
+        "acceptanceStatus": "Статус підтвердження",
+        "uid": "UID"
     },
     "options": {
         "status": {

@@ -1,6 +1,6 @@
 {
     "fields": {
-        "name": "Ім'я",
+        "name": "Назва",
         "version": "Версія",
         "description": "Опис",
         "isInstalled": "Встановлено",
