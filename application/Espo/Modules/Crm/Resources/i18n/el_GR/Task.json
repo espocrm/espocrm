@@ -4,47 +4,53 @@
         "parent": "Γονικό",
         "status": "Κατάσταση",
         "dateStart": "Ημερομηνία Έναρξης",
-        "dateEnd": "Ημερομηνία λήξης ",
+        "dateEnd": "Ημερομηνία λήξης",
         "dateStartDate": "Ημερομηνία Έναρξης (όλη την ημέρα)",
         "dateEndDate": "Ημερομηνία λήξης (όλη την ημέρα)",
         "priority": "Προτεραιότητα",
         "description": "Περιγραφή",
         "isOverdue": "Σε καθυστέρηση",
         "account": "Εταιρία",
-        "dateCompleted": "Ημερομηνία που ολοκληρώθηκε",
+        "dateCompleted": "Ημερομηνία Ολοκλήρωσης",
         "attachments": "Συνημμένα",
         "reminders": "Υπενθυμίσεις",
-        "contact": "Επαφή"
+        "contact": "Επαφή",
+        "originalEmail": "Αρχικό Email"
     },
     "links": {
         "attachments": "Συνημμένα",
         "account": "Εταιρία",
-        "contact": "Επαφή"
+        "contact": "Επαφή",
+        "email": "Email"
     },
     "options": {
         "status": {
             "Not Started": "Δεν άρχισε ακόμα",
             "Started": "Έχει αρχίσει",
-            "Completed": "Έτοιμα",
+            "Completed": "Ολοκληρώθηκε",
             "Canceled": "Ακυρώθηκε",
-            "Deferred": "Αναβλήθηκαν"
+            "Deferred": "Αναβλήθηκε"
         },
         "priority": {
             "Low": "Χαμηλή",
             "Normal": "Κανονική",
             "High": "Υψηλή",
-            "Urgent": "Επείγον"
+            "Urgent": "Επείγουσα"
         }
     },
     "labels": {
         "Create Task": "Δημιουργία Εργασίας",
-        "Complete": "Ολοκληρώθηκε",
-        "overdue": "Παρέλευση "
+        "Complete": "Ολοκλήρωση",
+        "overdue": "εκπρόθεσμη"
     },
     "presetFilters": {
-        "completed": "Ολοκληρωμένα",
-        "deferred": "Αναβληθέντα",
+        "actual": "Ανοιχτές",
+        "completed": "Ολοκληρωμένες",
+        "deferred": "Αναβληθείσες",
         "todays": "Σημερινές",
-        "overdue": "Καθυστερημένα"
+        "overdue": "Καθυστερημένες"
+    },
+    "nameOptions": {
+        "replyToEmail": "Απάντηση σε email"
     }
 }

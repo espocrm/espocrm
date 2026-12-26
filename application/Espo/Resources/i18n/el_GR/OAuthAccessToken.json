@@ -1,0 +1,27 @@
+{
+    "fields": {
+        "identifier": "Αναγνωριστικό",
+        "status": "Κατάσταση",
+        "client": "Client",
+        "user": "Χρήστης",
+        "expiresAt": "Λήγει στις",
+        "scopes": "Εμβέλειες"
+    },
+    "links": {
+        "client": "Client",
+        "user": "Χρήστης"
+    },
+    "options": {
+        "status": {
+            "Active": "Ενεργό",
+            "Revoked": "Ανακλήθηκε",
+            "Expired": "Έληξε"
+        }
+    },
+    "massActions": {
+        "revoke": "Ανάκληση"
+    },
+    "messages": {
+        "massRevokeDone": "Ανακλήθηκαν {count}"
+    }
+}

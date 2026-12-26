@@ -1,0 +1,15 @@
+{
+    "labels": {
+        "Create CurrencyRecordRate": "Δημιουργία Ισοτιμίας"
+    },
+    "fields": {
+        "record": "Νόμισμα",
+        "baseCode": "Βάση",
+        "date": "Ημερομηνία",
+        "rate": "Ισοτιμία",
+        "number": "Αριθμός"
+    },
+    "links": {
+        "record": "Νόμισμα"
+    }
+}

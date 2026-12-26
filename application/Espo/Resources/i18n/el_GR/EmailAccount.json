@@ -2,44 +2,75 @@
     "fields": {
         "name": "Όνομα",
         "status": "Κατάσταση",
-        "host": "Πλήθος",
+        "host": "Διακομιστής",
         "username": "Όνομα χρήστη",
         "password": "Κωδικός",
-        "port": "Πύλη",
-        "monitoredFolders": "Παρακολούθηση φακέλων",
+        "port": "Θύρα",
+        "monitoredFolders": "Παρακολουθούμενοι Φάκελοι",
+        "security": "Ασφάλεια",
         "fetchSince": "Λήψη από",
         "emailAddress": "Ηλεκτρονική Διεύθυνση",
-        "sentFolder": "Απεσταλμένα φάκελο",
-        "storeSentEmails": "Αποθηκεύστε τα ηλεκτρονικά μηνύματα",
-        "keepFetchedEmailsUnread": "Κρατήστε τα μηνύματα παραλαβής μη αναγνωσμένα",
-        "emailFolder": "Να μπει στον φάκελο",
+        "sentFolder": "Φάκελος Απεσταλμένων",
+        "storeSentEmails": "Αποθήκευση Απεσταλμένων Email",
+        "keepFetchedEmailsUnread": "Διατήρηση ληφθέντων email ως μη αναγνωσμένα",
+        "emailFolder": "Τοποθέτηση σε Φάκελο",
         "connectedAt": "Συνδέθηκε στις",
+        "useImap": "Λήψη Email",
         "useSmtp": "Χρήση SMTP",
-        "smtpAuthMechanism": "Μηχανισμός SMTP Authentication"
+        "smtpHost": "Διακομιστής SMTP",
+        "smtpPort": "Θύρα SMTP",
+        "smtpAuth": "Πιστοποίηση SMTP",
+        "smtpSecurity": "Ασφάλεια SMTP",
+        "smtpAuthMechanism": "Μηχανισμός Πιστοποίησης SMTP",
+        "smtpUsername": "Όνομα Χρήστη SMTP",
+        "smtpPassword": "Κωδικός SMTP",
+        "folderMap": "Αντιστοίχιση Φακέλων"
     },
     "links": {
-        "filters": "Φίλτρα"
+        "filters": "Φίλτρα",
+        "emails": "Email"
     },
     "options": {
         "status": {
             "Active": "Ενεργό",
-            "Inactive": "Ανενεργόα"
+            "Inactive": "Ανενεργό"
+        },
+        "smtpAuthMechanism": {
+            "plain": "PLAIN",
+            "login": "LOGIN",
+            "crammd5": "CRAM-MD5"
+        },
+        "smtpSecurity": {
+            "SSL": "SSL/TLS",
+            "TLS": "STARTTLS"
+        },
+        "security": {
+            "SSL": "SSL/TLS",
+            "TLS": "STARTTLS"
         }
     },
     "labels": {
         "Create EmailAccount": "Δημιουργία λογαριασμού Email",
-        "Main": "Κύριος",
+        "IMAP": "IMAP",
+        "Main": "Κύρια",
         "Test Connection": "Δοκιμή σύνδεσης",
-        "Send Test Email": "Αποστολή Δοκιμαστικού Email"
+        "Send Test Email": "Αποστολή Δοκιμαστικού Email",
+        "SMTP": "SMTP"
     },
     "presetFilters": {
-        "active": "Ενεργός"
+        "active": "Ενεργοί"
     },
     "messages": {
+        "resetFetchData": "Τα email θα ληφθούν ξανά ξεκινώντας από την καθορισμένη ημερομηνία. Τα υπάρχοντα email δεν θα διπλασιαστούν.",
+        "noFolder": "Ο αντιστοιχισμένος φάκελος δεν υπάρχει.",
         "couldNotConnectToImap": "Δεν ήταν δυνατή η σύνδεση με διακομιστή IMAP",
-        "connectionIsOk": "Η σύνδεση είναι σωστή"
+        "connectionIsOk": "Η σύνδεση είναι εντάξει",
+        "imapNotConnected": "Δεν ήταν δυνατή η σύνδεση με τον [λογαριασμό IMAP](#EmailAccount/view/{id})."
     },
     "tooltips": {
-        "storeSentEmails": "Τα απεσταλμένα email θα αποθηκεύονται στον διακομιστή IMAP. Το πεδίο Διεύθυνση Email πρέπει να ταιριάζει με τη διεύθυνση από την οποία αποστέλλονται τα email.\n"
+        "useSmtp": "Η δυνατότητα αποστολής email.",
+        "emailAddress": "Η εγγραφή χρήστη (ανατεθειμένος χρήστης) πρέπει να έχει την ίδια διεύθυνση email, ώστε να μπορεί να χρησιμοποιεί αυτόν τον λογαριασμό email για αποστολή.",
+        "monitoredFolders": "Επιλέξτε φακέλους IMAP για εισαγωγή. Προαιρετικά, αντιστοιχίστε τους με φακέλους του Espo.\n\nΜπορείτε να προσθέσετε τον φάκελο 'Απεσταλμένα' για να συγχρονίζονται τα email που στάλθηκαν από εξωτερικό πρόγραμμα email.",
+        "storeSentEmails": "Τα απεσταλμένα email θα αποθηκεύονται στον διακομιστή IMAP. Το πεδίο Διεύθυνση Email πρέπει να ταιριάζει με τη διεύθυνση από την οποία αποστέλλονται τα email."
     }
 }

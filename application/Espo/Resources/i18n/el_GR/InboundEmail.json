@@ -2,76 +2,105 @@
     "fields": {
         "name": "Όνομα",
         "emailAddress": "Ηλεκτρονική διεύθυνση",
-        "team": "Για την Ομάδα",
+        "team": "Ομάδα Στόχος",
         "status": "Κατάσταση",
-        "assignToUser": "Αναθέστε στον χρήστη",
-        "host": "Πλήθος",
+        "assignToUser": "Ανάθεση σε Χρήστη",
+        "host": "Διακομιστής",
         "username": "Όνομα Χρήστη",
         "password": "Κωδικός πρόσβασης",
         "port": "Θύρα",
         "monitoredFolders": "Παρακολουθούμενοι Φάκελοι",
-        "trashFolder": "Κάδος Απορριμάτων",
+        "trashFolder": "Φάκελος Κάδου Απορριμμάτων",
+        "security": "Ασφάλεια",
         "createCase": "Δημιουργία Υπόθεσης",
-        "reply": "Αυτό-Απάντηση",
+        "reply": "Αυτόματη Απάντηση",
         "caseDistribution": "Διανομή Υπόθεσης",
         "replyEmailTemplate": "Πρότυπο Απαντητικού Email",
-        "replyFromAddress": "Απάντηση Από Διεύθυνση",
-        "replyToAddress": "Απάντηση Σε Διεύθυνση",
-        "replyFromName": "Απάντησης Από Όνομα",
-        "targetUserPosition": "Στόχος Θέσης Χρήστη",
-        "fetchSince": "Ανάκτηση από τότε",
-        "addAllTeamUsers": "Για όλους τους χρήστες ομάδας",
+        "replyFromAddress": "Διεύθυνση Αποστολέα Απάντησης",
+        "replyToAddress": "Διεύθυνση Παραλαβής Απαντήσεων (Reply-To)",
+        "replyFromName": "Όνομα Αποστολέα Απάντησης",
+        "targetUserPosition": "Θέση Χρηστών-Στόχων",
+        "fetchSince": "Λήψη από",
+        "addAllTeamUsers": "Για όλους τους χρήστες της ομάδας",
         "teams": "Ομάδες",
         "sentFolder": "Φάκελος απεσταλμένων",
         "storeSentEmails": "Αποθήκευση Απεσταλμένων Email",
+        "keepFetchedEmailsUnread": "Διατήρηση ληφθέντων email ως μη αναγνωσμένα",
+        "connectedAt": "Συνδέθηκε στις",
+        "excludeFromReply": "Εξαίρεση από την Απάντηση",
+        "useImap": "Λήψη Email",
         "useSmtp": "Χρήση SMTP",
-        "smtpHost": "Εξυπηρετητής SMTP",
+        "smtpHost": "Διακομιστής SMTP",
         "smtpPort": "Θύρα SMTP",
         "smtpAuth": "Πιστοποίηση SMTP",
         "smtpSecurity": "Ασφάλεια SMTP",
+        "smtpAuthMechanism": "Μηχανισμός Πιστοποίησης SMTP",
         "smtpUsername": "Όνομα χρήστη SMTP",
         "smtpPassword": "Κωδικός SMTP",
         "fromName": "Όνομα Αποστολέα",
         "smtpIsShared": "Το SMTP είναι Κοινόχρηστο",
         "smtpIsForMassEmail": "Το SMTP είναι για Μαζικά Email",
-        "groupEmailFolder": "Φάκελος ομαδικών Email",
+        "groupEmailFolder": "Ομαδικός Φάκελος Email",
         "isSystem": "Είναι συστήματος"
     },
     "tooltips": {
-        "isSystem": "Είναι το email του συστήματος",
+        "isSystem": "Είναι ο λογαριασμός email του συστήματος.",
+        "useSmtp": "Η δυνατότητα αποστολής email.",
         "reply": "Ενημερώστε τους αποστολείς email ότι τα email τους παραλήφθηκαν.\n\nΜόνο ένα email θα αποσταλεί σε έναν συγκεκριμένο παραλήπτη κατά τη διάρκεια μιας περιόδου προς αποφυγή επαναλήψεων.",
-        "caseDistribution": "Πως αναθέτονται οι υποθέσεις. Άμεση ανάθεση στο χρήστη ή στην ομάδα.",
+        "createCase": "Αυτόματη δημιουργία υποθέσεων από εισερχόμενα email.",
+        "replyToAddress": "Για να δρομολογούνται οι απαντήσεις σε αυτόν τον λογαριασμό email, καθορίστε τη διεύθυνση email του λογαριασμού.",
+        "caseDistribution": "Πώς θα ανατίθενται οι υποθέσεις. Απευθείας στον χρήστη ή κατανεμημένα στην ομάδα.",
         "assignToUser": "Ο χρήστης στον οποίο θα ανατεθούν οι Υποθέσεις",
-        "team": "Η ομάδα στην οποία θα ανατεθούν οι Υποθέσεις. ",
+        "team": "Η ομάδα στην οποία θα ανατεθούν οι Υποθέσεις.",
         "teams": "Οι ομάδες στις οποίες θα ανατεθούν τα email.",
-        "targetUserPosition": "Χρήστες με καθορισμένη θέση θα διανεμηθούν με υποθέσεις.",
-        "addAllTeamUsers": "Τα email θα εμφανιστούν στα εισερχόμενα όλων των χρηστών της επιλεγμανης ομάδας.",
+        "targetUserPosition": "Οι υποθέσεις θα κατανέμονται στους χρήστες με την καθορισμένη θέση.",
+        "addAllTeamUsers": "Τα email θα εμφανίζονται στα Εισερχόμενα όλων των χρηστών των καθορισμένων ομάδων.",
         "monitoredFolders": "Οι πολλαπλοί φάκελοι πρέπει να χωρίζονται με κόμμα",
-        "storeSentEmails": "Τα απεσταλμένα email θα αποθηκεύονται στον IMAP server."
+        "smtpIsShared": "Αν επιλεγεί, οι χρήστες θα μπορούν να στέλνουν email χρησιμοποιώντας αυτό το SMTP. Η διαθεσιμότητα ελέγχεται από τους Ρόλους μέσω του δικαιώματος Ομαδικών Λογαριασμών Email.",
+        "smtpIsForMassEmail": "Αν επιλεγεί, το SMTP θα είναι διαθέσιμο για Μαζικό Email.",
+        "storeSentEmails": "Τα απεσταλμένα email θα αποθηκεύονται στον διακομιστή IMAP.",
+        "groupEmailFolder": "Τοποθέτηση εισερχόμενων email σε ομαδικό φάκελο.",
+        "excludeFromReply": "Όταν απαντάτε σε email που στάλθηκαν στη διεύθυνση email αυτού του λογαριασμού, η διεύθυνσή του δεν θα προστίθεται στην κοινοποίηση.\n\nΣημειώστε ότι με την ενεργοποίηση αυτής της παραμέτρου, η διεύθυνση email αυτού του λογαριασμού θα είναι ορατή σε χρήστες που έχουν πρόσβαση στην αποστολή email."
     },
     "links": {
         "filters": "Φίλτρα",
+        "emails": "Email",
         "assignToUser": "Ανάθεση σε χρήστη",
-        "groupEmailFolder": "Φάκελος ομαδικών Email"
+        "groupEmailFolder": "Ομαδικός Φάκελος Email"
     },
     "options": {
         "status": {
-            "Active": "Ενεργός ",
+            "Active": "Ενεργός",
             "Inactive": "Ανενεργός"
         },
         "caseDistribution": {
-            "": "Τίποτα",
+            "": "Καμία",
             "Direct-Assignment": "Άμεση ανάθεση",
-            "Round-Robin": "Round-Robin\n",
-            "Least-Busy": "Λιγότερο απασχολημένος"
+            "Round-Robin": "Εκ περιτροπής (Round-Robin)",
+            "Least-Busy": "Στον λιγότερο απασχολημένο"
+        },
+        "smtpAuthMechanism": {
+            "plain": "PLAIN",
+            "login": "LOGIN",
+            "crammd5": "CRAM-MD5"
+        },
+        "smtpSecurity": {
+            "SSL": "SSL/TLS",
+            "TLS": "STARTTLS"
+        },
+        "security": {
+            "SSL": "SSL/TLS",
+            "TLS": "STARTTLS"
         }
     },
     "labels": {
-        "Create InboundEmail": "Δημιουργία λογαριασμού ηλεκτρονικού ταχυδρομείου",
-        "Actions": "Δράσεις",
-        "Main": "Κύριος"
+        "Create InboundEmail": "Δημιουργία Λογαριασμού Email",
+        "IMAP": "IMAP",
+        "Actions": "Ενέργειες",
+        "Main": "Κύρια"
     },
     "messages": {
-        "couldNotConnectToImap": "Δεν ήταν δυνατή η σύνδεση με διακομιστή IMAP"
+        "couldNotConnectToImap": "Δεν ήταν δυνατή η σύνδεση με διακομιστή IMAP",
+        "imapNotConnected": "Δεν ήταν δυνατή η σύνδεση με τον ομαδικό [λογαριασμό IMAP](#InboundEmail/view/{id})."
     }
 }

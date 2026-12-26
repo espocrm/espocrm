@@ -2,21 +2,36 @@
     "fields": {
         "username": "Όνομα χρήστη",
         "ipAddress": "Διεύθυνση IP",
+        "requestTime": "Ώρα Αιτήματος",
+        "createdAt": "Υποβλήθηκε στις",
+        "isDenied": "Απορρίφθηκε",
+        "denialReason": "Αιτία Απόρριψης",
+        "portal": "Πύλη",
         "user": "Χρήστης",
+        "authToken": "Δημιουργημένο Token Εξουσιοδότησης",
+        "requestUrl": "URL Αιτήματος",
+        "requestMethod": "Μέθοδος Αιτήματος",
+        "authTokenIsActive": "Το Token Εξουσιοδότησης είναι Ενεργό",
         "authenticationMethod": "Μέθοδος Ταυτοποίησης"
     },
     "links": {
+        "authToken": "Δημιουργημένο Token Εξουσιοδότησης",
         "user": "Χρήστης",
+        "portal": "Πύλη",
         "actionHistoryRecords": "Ιστορικό ενεργειών"
     },
     "presetFilters": {
-        "accepted": "Έχουν αποδεχθεί"
+        "denied": "Απορριφθείσες",
+        "accepted": "Αποδεκτές"
     },
     "options": {
         "denialReason": {
             "CREDENTIALS": "Λανθασμένα στοιχεία εισόδου",
             "WRONG_CODE": "Λάθος κωδικός",
             "INACTIVE_USER": "Ανενεργός χρήστης",
+            "IS_PORTAL_USER": "Χρήστης πύλης",
+            "IS_NOT_PORTAL_USER": "Δεν είναι χρήστης πύλης",
+            "USER_IS_NOT_IN_PORTAL": "Ο χρήστης δεν σχετίζεται με την πύλη",
             "IS_SYSTEM_USER": "Είναι χρήστης συστήματος",
             "FORBIDDEN": "Απαγορευμένο"
         }

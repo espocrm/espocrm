@@ -3,35 +3,42 @@
         "name": "Όνομα",
         "logo": "Λογότυπο",
         "companyLogo": "Λογότυπο",
+        "url": "URL",
         "portalRoles": "Ρόλοι",
-        "isActive": "Είναι ενεργός",
-        "isDefault": "Προκαθορισμένο",
-        "tabList": "Λίστα επιλογών",
-        "quickCreateList": "Γρήγορη δημιουργία λίστας",
+        "isActive": "Είναι ενεργή",
+        "isDefault": "Είναι προεπιλεγμένη",
+        "tabList": "Λίστα Καρτελών",
+        "applicationName": "Όνομα Εφαρμογής",
+        "quickCreateList": "Λίστα Γρήγορης Δημιουργίας",
         "theme": "Θέμα",
         "language": "Γλώσσα",
-        "dashboardLayout": "Πρότυπο ταμπλό",
+        "dashboardLayout": "Διάταξη Πίνακα Ελέγχου",
         "dateFormat": "Μορφή ημερομηνίας",
         "timeFormat": "Μορφή ώρας",
         "timeZone": "Ζώνη ώρας",
         "weekStart": "Πρώτη ημέρα της εβδομάδας",
         "defaultCurrency": "Προκαθορισμένο νόμισμα",
+        "layoutSet": "Σετ Διατάξεων",
         "authenticationProvider": "Πάροχος Πιστοποίησης",
         "customUrl": "Προσαρμοσμένο URL",
-        "customId": "Προσαρμοσμένο ID"
+        "customId": "Προσαρμοσμένο ID",
+        "authTokenLifetime": "Διάρκεια Ζωής Token Εξουσιοδότησης (ώρες)",
+        "authTokenMaxIdleTime": "Μέγιστος Χρόνος Αδράνειας Token Εξουσιοδότησης (ώρες)"
     },
     "links": {
         "users": "Χρήστες",
         "portalRoles": "Ρόλοι",
+        "layoutSet": "Σετ Διατάξεων",
         "authenticationProvider": "Πάροχος Πιστοποίησης",
         "notes": "Σημειώσεις"
     },
     "tooltips": {
+        "layoutSet": "Παρέχει τη δυνατότητα χρήσης διατάξεων που διαφέρουν από τις τυπικές.",
         "portalRoles": "Οι καθορισμένοι ρόλοι πύλης θα εφαρμοστούν σε όλους τους χρήστες αυτής της πύλης."
     },
     "labels": {
         "Create Portal": "Δημιουργία Πύλης",
-        "User Interface": "Διεπαφή Χρήστη",
+        "User Interface": "Περιβάλλον Χρήστη",
         "General": "Γενικά",
         "Settings": "Ρυθμίσεις"
     }

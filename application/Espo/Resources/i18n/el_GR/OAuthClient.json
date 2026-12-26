@@ -1,0 +1,43 @@
+{
+    "labels": {
+        "Create OAuthClient": "Καταχώριση OAuth Client"
+    },
+    "fields": {
+        "status": "Κατάσταση",
+        "clientType": "Τύπος Client",
+        "identifier": "Client ID",
+        "redirectUris": "URI Ανακατεύθυνσης",
+        "scopes": "Εμβέλειες"
+    },
+    "links": {
+        "secrets": "Μυστικά Client"
+    },
+    "options": {
+        "clientType": {
+            "Confidential": "Εμπιστευτικός",
+            "Public": "Δημόσιος"
+        },
+        "status": {
+            "Active": "Ενεργός",
+            "Inactive": "Ανενεργός"
+        }
+    },
+    "strings": {
+        "allow": "Να Επιτραπεί η Πρόσβαση",
+        "authorizationCodes": "Κωδικοί Εξουσιοδότησης",
+        "accessTokens": "Token Πρόσβασης",
+        "refreshTokens": "Token Ανανέωσης",
+        "revoke": "Ανάκληση"
+    },
+    "scopeDescriptions": {
+        "Global": "Πρόσβαση σε όλα.",
+        "GlobalAdmin": "Πρόσβαση σε όλα (εκτός από τις δυνατότητες διαχείρισης).",
+        "Admin": "Πρόσβαση στις δυνατότητες διαχείρισης."
+    },
+    "tooltips": {
+        "scopes": "Ειδικές εμβέλειες:\n\n- `Global` – Παρέχει όλες τις πιθανές εμβέλειες εκτός από την Admin.\n- `Admin` – Δυνατότητες διαχείρισης. Ισχύει μόνο για χρήστες διαχειριστές. Αν ένας χρήστης διαχειριστής δεν έχει αυτή την εμβέλεια, οι δυνατότητες διαχείρισής του θα αφαιρεθούν."
+    },
+    "messages": {
+        "allowAccessInfo": "Η εφαρμογή **{clientName}** ζητά πρόσβαση στο **{applicationName}** ως *{username}*. Παρέχοντας πρόσβαση, θα επιτρέψετε στην εφαρμογή {clientName} να έχει πρόσβαση στις παρακάτω εμβέλειες."
+    }
+}

@@ -1,1 +1,8 @@
-{}
+{
+    "labels": {
+        "Create TargetListCategory": "Δημιουργία Κατηγορίας"
+    },
+    "links": {
+        "targetLists": "Λίστες Στόχων"
+    }
+}

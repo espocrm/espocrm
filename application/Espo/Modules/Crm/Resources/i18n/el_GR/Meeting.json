@@ -9,13 +9,17 @@
         "description": "Περιγραφή",
         "users": "Χρήστες",
         "contacts": "Επαφές",
-        "leads": "Δυνητικός πελάτης",
+        "leads": "Δυνητικοί Πελάτες",
         "reminders": "Υπενθυμίσεις",
         "account": "Εταιρία",
         "acceptanceStatus": "Κατάσταση αποδοχής",
         "dateStartDate": "Ημερομηνία Έναρξης (όλη την ημέρα)",
         "dateEndDate": "Ημερομηνία λήξης (όλη την ημέρα)",
-        "isAllDay": "Όλη την ημέρα"
+        "isAllDay": "Όλη την ημέρα",
+        "sourceEmail": "Email Προέλευσης",
+        "uid": "UID",
+        "joinUrl": "URL Συμμετοχής",
+        "externalService": "Διαδικτυακή Τοποθεσία"
     },
     "options": {
         "status": {
@@ -32,7 +36,7 @@
     },
     "massActions": {
         "setHeld": "Ορισμός ως 'Έγινε'",
-        "setNotHeld": "Ορισμός ως 'Δεν εγινε'"
+        "setNotHeld": "Ορισμός ως 'Δεν έγινε'"
     },
     "labels": {
         "Create Meeting": "Δημιουργία Συνάντησης",
@@ -40,19 +44,21 @@
         "Set Not Held": "Ορισμός ως 'Δεν έγινε'",
         "Send Invitations": "Αποστολή Προσκλήσεων",
         "Send Cancellation": "Αποστολή Ακύρωσης",
-        "on time": "Όταν αρχίζει",
-        "before": "Πριν",
+        "on time": "στην ώρα έναρξης",
+        "before": "πριν",
+        "All-Day": "Ολοήμερη",
         "Acceptance": "Αποδοχή"
     },
     "presetFilters": {
-        "planned": "Σχεδιασμένα",
+        "planned": "Προγραμματισμένες",
         "held": "Έχουν γίνει",
-        "todays": "Σημερινά"
+        "todays": "Σημερινές"
     },
     "messages": {
-        "sendInvitationsToSelectedAttendees": "Θα σταλθούν email στου επιλεγμένους συμμετέχοντες.",
-        "sendCancellationsToSelectedAttendees": "Θα σταλθούν ακυρωτικά email στου επιλεγμένους συμμετέχοντες.",
+        "sendInvitationsToSelectedAttendees": "Θα σταλούν email πρόσκλησης στους επιλεγμένους συμμετέχοντες.",
+        "sendCancellationsToSelectedAttendees": "Θα σταλούν email ακύρωσης στους επιλεγμένους συμμετέχοντες.",
         "selectAcceptanceStatus": "Ορίστε την κατάσταση αποδοχής σας.",
-        "nothingHasBeenSent": "Δεν στάλθηκε τίποτα"
+        "nothingHasBeenSent": "Δεν στάλθηκε τίποτα",
+        "invitationsSentTo": "Στάλθηκαν email πρόσκλησης σε: {recipients}.\n\nΔεν ήταν δυνατή η αποστολή σε: {failedRecipients}."
     }
 }

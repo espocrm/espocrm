@@ -1,7 +1,15 @@
 {
     "labels": {
-        "Primary": "Πρωταρχικός",
-        "Opted Out": "Αποχώρησε έξω",
-        "Invalid": "Μη διαθέσιμο"
+        "Primary": "Κύριο",
+        "Opted Out": "Σε απεγγραφή",
+        "Invalid": "Μη έγκυρο"
+    },
+    "fields": {
+        "optOut": "Σε απεγγραφή",
+        "invalid": "Μη έγκυρο",
+        "lower": "Όνομα με Πεζά"
+    },
+    "presetFilters": {
+        "orphan": "Ορφανά"
     }
 }

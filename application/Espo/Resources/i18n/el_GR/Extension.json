@@ -3,13 +3,15 @@
         "name": "Όνομα",
         "version": "Έκδοση",
         "description": "Περιγραφή",
-        "isInstalled": "Εγκαταστάθηκε"
+        "isInstalled": "Εγκαταστάθηκε",
+        "checkVersionUrl": "URL για έλεγχο νέων εκδόσεων"
     },
     "labels": {
-        "Uninstall": "Απεγκαταστάθηκε",
+        "Uninstall": "Απεγκατάσταση",
         "Install": "Εγκατάσταση"
     },
     "messages": {
-        "uninstalled": "Η επέκταση {name} έχει απεγκατασταθεί"
+        "uninstalled": "Η επέκταση {name} έχει απεγκατασταθεί",
+        "fileExceedsMaxUploadSize": "Το μέγεθος του αρχείου υπερβαίνει το μέγιστο μέγεθος μεταφόρτωσης {maxSize}. Εξετάστε το ενδεχόμενο να αυξήσετε το `post_max_size` ή να εγκαταστήσετε την επέκταση μέσω CLI."
     }
 }

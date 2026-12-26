@@ -1,36 +1,38 @@
 {
     "labels": {
-        "Converted To": "Σύνδεση με",
+        "Converted To": "Μετατράπηκε σε",
         "Create Lead": "Δημιουργία δυνητικού Πελάτη",
-        "Convert": "Μετατροπή σε",
-        "convert": "Μετατροπή"
+        "Convert": "Μετατροπή",
+        "convert": "μετατροπή"
     },
     "fields": {
         "name": "Όνομα",
+        "emailAddress": "Email",
         "title": "Τίτλος",
         "website": "Ιστοσελίδα",
         "phoneNumber": "Τηλέφωνο",
         "accountName": "Όνομα εταιρίας",
-        "doNotCall": "Μην κληθεί",
+        "doNotCall": "Να Μην Κληθεί",
         "address": "Διεύθυνση",
         "status": "Κατάσταση",
         "source": "Πηγή",
         "opportunityAmount": "Ποσό Ευκαιρίας",
-        "opportunityAmountConverted": "Ποσό Ευκαιρίας Πώλησης",
+        "opportunityAmountConverted": "Ποσό Ευκαιρίας (με μετατροπή)",
         "description": "Περιγραφή",
         "createdAccount": "Εταιρία",
         "createdContact": "Επαφή",
         "createdOpportunity": "Ευκαιρία Πώλησης",
-        "convertedAt": "Μετετράπησαν σε",
+        "convertedAt": "Μετατράπηκε στις",
         "campaign": "Καμπάνια",
         "targetLists": "Λίστες στόχων",
         "targetList": "Λίστα στόχων",
         "industry": "Κλάδος",
         "acceptanceStatus": "Κατάσταση Αποδοχής",
         "opportunityAmountCurrency": "Νόμισμα Ποσού Ευκαιρίας",
-        "acceptanceStatusMeetings": "Κατάσταση Αποδοχής (Meetings)",
+        "acceptanceStatusMeetings": "Κατάσταση Αποδοχής (Συναντήσεις)",
         "acceptanceStatusCalls": "Κατάσταση αποδοχής (κλήσεις)",
-        "originalEmail": "Αρχικό email"
+        "originalEmail": "Αρχικό email",
+        "pipeline": "Pipeline"
     },
     "links": {
         "targetLists": "Λίστες στόχων",
@@ -40,19 +42,21 @@
         "createdContact": "Επαφή",
         "createdOpportunity": "Ευκαιρία Πώλησης",
         "cases": "Υποθέσεις",
-        "documents": "Έγγραφα"
+        "documents": "Έγγραφα",
+        "pipeline": "Pipeline"
     },
     "options": {
         "status": {
-            "New": "Νέο",
+            "New": "Νέος",
             "Assigned": "Έχει ανατεθεί",
             "In Process": "Σε Εξέλιξη",
-            "Converted": "Μετετράπη",
-            "Recycled": "Ανακυκλωμένα",
-            "Dead": "Aνενεργός"
+            "Converted": "Μετατράπηκε",
+            "Recycled": "Ανακυκλωμένος",
+            "Dead": "Ανενεργός"
         },
         "source": {
             "Call": "Κλήση",
+            "Email": "Email",
             "Existing Customer": "Υπαρκτός Πελάτης",
             "Partner": "Συνεργάτης",
             "Public Relations": "Δημόσιες σχέσεις",
@@ -62,7 +66,8 @@
         }
     },
     "presetFilters": {
-        "active": "Ενεργά",
+        "active": "Ενεργοί",
+        "actual": "Ανοιχτοί",
         "converted": "Έχουν μετατραπεί"
     }
 }

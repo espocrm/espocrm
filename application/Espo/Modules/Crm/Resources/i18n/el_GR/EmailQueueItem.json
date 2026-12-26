@@ -6,12 +6,12 @@
         "sentAt": "Ημερομηνία Αποστολής",
         "attemptCount": "Προσπάθειες",
         "emailAddress": "Διεύθυνση email",
-        "massEmail": "Μαζικά email",
-        "isTest": "είναι Τεστ"
+        "massEmail": "Μαζικό Email",
+        "isTest": "Είναι Δοκιμαστικό"
     },
     "links": {
         "target": "Στόχος",
-        "massEmail": "Μαζικά email"
+        "massEmail": "Μαζικό Email"
     },
     "options": {
         "status": {
@@ -22,7 +22,7 @@
         }
     },
     "presetFilters": {
-        "pending": "Influencer",
+        "pending": "Σε εκκρεμότητα",
         "sent": "Απεσταλμένα",
         "failed": "Αποτυχία"
     }

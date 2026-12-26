@@ -1,25 +1,31 @@
 {
     "labels": {
-        "Create WorkingTimeCalendar": "Δημιουργία Ημερολογίου"
+        "Create WorkingTimeCalendar": "Δημιουργία Ωραρίου"
     },
     "fields": {
         "timeZone": "Ζώνη Ώρας",
+        "timeRanges": "Πρόγραμμα Εργάσιμης Ημέρας",
         "weekday0": "Κυρ",
-        "weekday1": "Δε",
-        "weekday2": "Τρ",
+        "weekday1": "Δευ",
+        "weekday2": "Τρι",
         "weekday3": "Τετ",
         "weekday4": "Πεμ",
         "weekday5": "Παρ",
         "weekday6": "Σαβ",
         "weekday0TimeRanges": "Πρόγραμμα Κυρ",
-        "weekday1TimeRanges": "Πρόγραμμα Δε",
-        "weekday2TimeRanges": "Πρόγραμμα Τρ",
+        "weekday1TimeRanges": "Πρόγραμμα Δευ",
+        "weekday2TimeRanges": "Πρόγραμμα Τρι",
         "weekday3TimeRanges": "Πρόγραμμα Τετ",
-        "weekday4TimeRanges": "Πρόγραμμα Πε",
+        "weekday4TimeRanges": "Πρόγραμμα Πεμ",
         "weekday5TimeRanges": "Πρόγραμμα Παρ",
-        "weekday6TimeRanges": "Πρόγραμμα Σαβ"
+        "weekday6TimeRanges": "Πρόγραμμα Σαβ",
+        "isDefault": "Είναι προεπιλεγμένο"
     },
     "links": {
-        "ranges": "Eξαιρέσεις"
+        "users": "Χρήστες",
+        "ranges": "Εξαιρέσεις"
+    },
+    "tooltips": {
+        "isDefault": "Υποδεικνύει αν αυτό το ωράριο είναι το προεπιλεγμένο του συστήματος. Το προεπιλεγμένο ωράριο μπορεί να διαμορφωθεί από: Διαχείριση > Ρυθμίσεις > Ωράριο."
     }
 }

@@ -1,1 +1,25 @@
-{}
+{
+    "labels": {
+        "Create OAuthProvider": "Δημιουργία Παρόχου OAuth"
+    },
+    "fields": {
+        "isActive": "Είναι Ενεργός",
+        "clientId": "Client ID",
+        "clientSecret": "Client Secret",
+        "authorizationEndpoint": "Endpoint Εξουσιοδότησης",
+        "tokenEndpoint": "Endpoint Token",
+        "authorizationRedirectUri": "URI Ανακατεύθυνσης Εξουσιοδότησης",
+        "scopes": "Εμβέλειες",
+        "scopeSeparator": "Διαχωριστικό Εμβελειών",
+        "hasAccessToken": "Έχει Token Πρόσβασης",
+        "authorizationPrompt": "Προτροπή Εξουσιοδότησης",
+        "authorizationParams": "Παράμετροι Εξουσιοδότησης",
+        "authorizationPkce": "Χρήση PKCE"
+    },
+    "links": {
+        "accounts": "Λογαριασμοί"
+    },
+    "tooltips": {
+        "authorizationParams": "Πρόσθετες παράμετροι ερωτήματος που θα αποστέλλονται στο endpoint εξουσιοδότησης. Καθορίζονται σε μορφή JSON."
+    }
+}

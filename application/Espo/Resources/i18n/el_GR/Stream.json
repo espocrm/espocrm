@@ -1,14 +1,16 @@
 {
     "messages": {
         "infoMention": "Πληκτρολογήστε **@όνομα_χρήστη** για να αναφέρετε τον χρήστη στην ανάρτηση.",
-        "infoSyntax": "Διαθέσιμη σύνταξη markdown"
+        "infoSyntax": "Διαθέσιμη σύνταξη markdown",
+        "couldNotAddFollowerUserHasNoAccessToStream": "Δεν ήταν δυνατή η προσθήκη του χρήστη '{userName}' στους ακολούθους. Ο χρήστης δεν έχει πρόσβαση 'ροής' στην εγγραφή."
     },
     "syntaxItems": {
-        "code": "Κώδικας",
+        "code": "κώδικας",
         "multilineCode": "πολυγραμμικός κώδικας",
         "strongText": "έντονο κείμενο",
         "emphasizedText": "τονισμένο κείμενο",
         "deletedText": "διαγραμμένο κείμενο",
-        "blockquote": "παράθεση"
+        "blockquote": "παράθεση",
+        "link": "κείμενο συνδέσμου"
     }
 }

@@ -1,10 +1,14 @@
 {
     "labels": {
         "Create EmailTemplateCategory": "Δημιουργία κατηγορίας",
-        "Manage Categories": "Διαχείριση κατηγοριών"
+        "Manage Categories": "Διαχείριση κατηγοριών",
+        "EmailTemplates": "Πρότυπα Email"
     },
     "fields": {
-        "order": "Παραγγελία",
+        "order": "Σειρά",
         "childList": "Υπολίστα"
+    },
+    "links": {
+        "emailTemplates": "Πρότυπα Email"
     }
 }

@@ -1,1 +1,16 @@
-{}
+{
+    "labels": {
+        "Create OAuthAccount": "Δημιουργία Λογαριασμού OAuth",
+        "Connection": "Σύνδεση"
+    },
+    "fields": {
+        "provider": "Πάροχος",
+        "hasAccessToken": "Έχει Token Πρόσβασης",
+        "user": "Χρήστης",
+        "providerIsActive": "Ο Πάροχος είναι Ενεργός",
+        "data": "Δεδομένα"
+    },
+    "links": {
+        "provider": "Πάροχος"
+    }
+}

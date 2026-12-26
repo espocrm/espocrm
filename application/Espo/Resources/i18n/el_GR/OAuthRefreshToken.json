@@ -1,0 +1,25 @@
+{
+    "fields": {
+        "hash": "Hash",
+        "status": "Κατάσταση",
+        "client": "Client",
+        "user": "Χρήστης",
+        "accessToken": "Token Πρόσβασης",
+        "expiresAt": "Λήγει στις"
+    },
+    "links": {
+        "accessToken": "Token Πρόσβασης",
+        "client": "Client",
+        "user": "Χρήστης"
+    },
+    "options": {
+        "status": {
+            "Active": "Ενεργό",
+            "Revoked": "Ανακλήθηκε",
+            "Expired": "Έληξε"
+        }
+    },
+    "massActions": {
+        "revoke": "Ανάκληση"
+    }
+}

@@ -1,5 +1,5 @@
 {
     "labels": {
-        "Create {entityType}": "Δημιουργία  {entityTypeTranslated}"
+        "Create {entityType}": "Δημιουργία {entityTypeTranslated}"
     }
 }

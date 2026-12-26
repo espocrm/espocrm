@@ -1,12 +1,22 @@
 {
     "fields": {
-        "attempts": "Προσπάθειες"
+        "event": "Συμβάν",
+        "webhook": "Webhook",
+        "target": "Στόχος",
+        "data": "Δεδομένα",
+        "status": "Κατάσταση",
+        "processedAt": "Επεξεργάστηκε στις",
+        "attempts": "Προσπάθειες",
+        "processAt": "Επεξεργασία στις"
+    },
+    "links": {
+        "webhook": "Webhook"
     },
     "options": {
         "status": {
             "Pending": "Σε αναμονή",
             "Success": "Επιτυχία",
-            "Failed": "Απερτυχε"
+            "Failed": "Απέτυχε"
         }
     }
 }

@@ -16,24 +16,24 @@
     "options": {
         "status": {
             "Planned": "Προγραμματισμένο",
-            "Held": "Έχει συμβεί",
+            "Held": "Πραγματοποιήθηκε",
             "Not Held": "Δεν Πραγματοποιήθηκε"
         }
     },
     "labels": {
         "Create {entityType}": "Δημιουργία {entityTypeTranslated}",
         "Schedule {entityType}": "Προγραμματισμός {entityTypeTranslated}",
-        "Log {entityType}": "Αρχείο καταγραφής {entityTypeTranslated}",
+        "Log {entityType}": "Καταγραφή {entityTypeTranslated}",
         "Set Held": "Ορισμός ως Πραγματοποιηθέν",
         "Set Not Held": "Ορισμός ως Μη Πραγματοποιηθέν"
     },
     "massActions": {
-        "setHeld": "Ορισμός ως Μη Πραγματοποιηθέν",
+        "setHeld": "Ορισμός ως Πραγματοποιηθέν",
         "setNotHeld": "Ορισμός ως Μη Πραγματοποιηθέν"
     },
     "presetFilters": {
         "planned": "Προγραμματισμένο",
-        "held": "Έχουν συμβεί",
+        "held": "Πραγματοποιήθηκαν",
         "todays": "Σημερινά"
     }
 }

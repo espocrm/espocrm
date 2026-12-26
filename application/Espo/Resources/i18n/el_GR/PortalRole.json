@@ -13,5 +13,8 @@
         "Create PortalRole": "Δημιουργία Ρόλου Πύλης",
         "Scope Level": "Επίπεδο Εμβέλειας",
         "Field Level": "Επίπεδο Πεδίου"
+    },
+    "messages": {
+        "cannotRemoveWithUsers": "Δεν είναι δυνατή η κατάργηση του ρόλου, καθώς έχει χρήστες."
     }
 }

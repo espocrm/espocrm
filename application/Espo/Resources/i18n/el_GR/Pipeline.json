@@ -1,0 +1,22 @@
+{
+    "labels": {
+        "Create Pipeline": "Δημιουργία Pipeline"
+    },
+    "fields": {
+        "order": "Σειρά",
+        "status": "Κατάσταση",
+        "entityType": "Τύπος Οντότητας",
+        "field": "Πεδίο",
+        "isAvailableForAll": "Διαθέσιμο για Όλους",
+        "color": "Χρώμα"
+    },
+    "links": {
+        "stages": "Στάδια"
+    },
+    "options": {
+        "status": {
+            "Active": "Ενεργό",
+            "Inactive": "Ανενεργό"
+        }
+    }
+}

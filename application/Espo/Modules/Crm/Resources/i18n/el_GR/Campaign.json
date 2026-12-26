@@ -13,38 +13,40 @@
         "clickedCount": "Έγινε κλικ",
         "optedOutCount": "Απεγγραφές",
         "bouncedCount": "Μη παραδοτέα",
+        "optedInCount": "Εγγραφές",
         "hardBouncedCount": "Οριστικά μη παραδοτέα",
         "softBouncedCount": "Προσωρινά μη παραδοτέα",
         "leadCreatedCount": "Δημιουργήθηκαν Δυνητικοί Πελάτες",
         "revenue": "Έσοδα",
-        "revenueConverted": "Έσοδα (converted)",
+        "revenueConverted": "Έσοδα (με μετατροπή)",
         "budget": "Προϋπολογισμός",
-        "budgetConverted": "Προϋπολογισμός (converted)",
+        "budgetConverted": "Προϋπολογισμός (με μετατροπή)",
         "budgetCurrency": "Νόμισμα Προϋπολογισμού",
-        "contactsTemplate": "Πρότυπο επαφών",
-        "leadsTemplate": "Πρότυπο υποψήφιων πελατών",
-        "accountsTemplate": "Υπόδειγμα Εταιριών",
-        "usersTemplate": "Πρότυπο χρηστών",
+        "contactsTemplate": "Πρότυπο Επαφών",
+        "leadsTemplate": "Πρότυπο Δυνητικών Πελατών",
+        "accountsTemplate": "Πρότυπο Εταιριών",
+        "usersTemplate": "Πρότυπο Χρηστών",
         "mailMergeOnlyWithAddress": "Παράλειψη εγγραφών χωρίς συμπληρωμένη διεύθυνση"
     },
     "links": {
-        "targetLists": "Λίστες στόχου",
+        "targetLists": "Λίστες Στόχων",
         "excludingTargetLists": "Εξαίρεση Λιστών Στόχων",
         "accounts": "Εταιρίες",
         "contacts": "Επαφές",
-        "leads": "Πιθανοί πελάτες (Leads)",
+        "leads": "Δυνητικοί Πελάτες",
         "opportunities": "Ευκαιρίες",
-        "campaignLogRecords": "αρχείo καταγραφής",
+        "campaignLogRecords": "Αρχείο Καταγραφής",
         "massEmails": "Μαζικά Emails",
         "trackingUrls": "Σύνδεσμοι Παρακολούθησης",
         "contactsTemplate": "Πρότυπο Επαφών",
-        "leadsTemplate": "Πρότυπο υποψήφιων πελατών",
-        "accountsTemplate": "Πρότυπο λογαριασμών",
-        "usersTemplate": "Πρότυπο χρηστών"
+        "leadsTemplate": "Πρότυπο Δυνητικών Πελατών",
+        "accountsTemplate": "Πρότυπο Εταιριών",
+        "usersTemplate": "Πρότυπο Χρηστών"
     },
     "options": {
         "type": {
-            "Email": "Διεύθυνση Ηλ. Ταχυδρομείου",
+            "Email": "Email",
+            "Informational Email": "Ενημερωτικό Email",
             "Web": "Ιστός",
             "Television": "Τηλεόραση",
             "Radio": "Ραδιόφωνο",
@@ -60,16 +62,16 @@
     },
     "labels": {
         "Create Campaign": "Δημιουργία Καμπάνιας",
-        "Target Lists": "Λίστες στόχου",
+        "Target Lists": "Λίστες Στόχων",
         "Statistics": "Στατιστικά",
-        "hard": "σκληρό",
-        "soft": "μαλακό",
+        "hard": "οριστικά",
+        "soft": "προσωρινά",
         "Unsubscribe": "Διαγραφή από λίστα",
         "Mass Emails": "Μαζικά Emails",
-        "Email Templates": "Υποδείγματα Emails",
+        "Email Templates": "Πρότυπα Email",
         "Unsubscribe again": "Απεγγραφή ξανά",
         "Subscribe again": "Εγγραφή ξανά",
-        "Create Target List": "Δημιουργία λίστας στόχων",
+        "Create Target List": "Δημιουργία Λίστας Στόχων",
         "Mail Merge": "Συγχώνευση Αλληλογραφίας",
         "Generate Mail Merge PDF": "Δημιουργία PDF Συγχώνευσης Αλληλογραφίας"
     },
@@ -77,11 +79,12 @@
         "active": "Ενεργά"
     },
     "messages": {
+        "cannotChangeType": "Δεν είναι δυνατή η αλλαγή του τύπου.",
         "unsubscribed": "Έχετε διαγραφεί από την λίστα αλληλογραφίας μας.",
-        "subscribedAgain": "Έχετε ξαναεγγραφεί"
+        "subscribedAgain": "Έχετε εγγραφεί ξανά."
     },
     "tooltips": {
-        "targetLists": "Στόχοι που θα λάβουν emails",
-        "excludingTargetLists": "Στόχοι που δεν πρέπει να λάβουν emails"
+        "targetLists": "Στόχοι που θα πρέπει να λάβουν μηνύματα.",
+        "excludingTargetLists": "Στόχοι που δεν θα πρέπει να λάβουν μηνύματα."
     }
 }

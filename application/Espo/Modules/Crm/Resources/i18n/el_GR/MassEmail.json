@@ -6,14 +6,14 @@
         "startAt": "Ημερομηνία Έναρξης",
         "fromAddress": "Διεύθυνση Αποστολέα",
         "fromName": "Όνομα Αποστολέα",
-        "replyToAddress": "Διεύθυνση Απάντησης",
-        "replyToName": "Όνομα Απάντησης",
+        "replyToAddress": "Διεύθυνση Απάντησης (Reply-To)",
+        "replyToName": "Όνομα Απάντησης (Reply-To)",
         "campaign": "Καμπάνια",
         "emailTemplate": "Πρότυπο Email",
         "inboundEmail": "Λογαριασμός email",
         "targetLists": "Λίστες στόχων",
         "excludingTargetLists": "Εξαίρεση Λιστών Στόχων",
-        "optOutEntirely": "Οριστική απεγγραφή ",
+        "optOutEntirely": "Οριστική απεγγραφή",
         "smtpAccount": "Λογαριασμός SMTP"
     },
     "links": {
@@ -21,7 +21,7 @@
         "excludingTargetLists": "Εξαίρεση Λιστών Στόχων",
         "queueItems": "Στοιχεία σε ουρά",
         "campaign": "Καμπάνια",
-        "emailTemplate": "Προσχέδιο Email",
+        "emailTemplate": "Πρότυπο Email",
         "inboundEmail": "Λογαριασμός Email"
     },
     "options": {
@@ -29,7 +29,7 @@
             "Draft": "Πρόχειρο",
             "Pending": "Σε αναμονή",
             "In Process": "Σε Επεξεργασία",
-            "Complete": "Έτοιμο",
+            "Complete": "Ολοκληρωμένο",
             "Canceled": "Ακυρωμένο",
             "Failed": "Αποτυχία"
         }
@@ -43,15 +43,16 @@
     },
     "messages": {
         "selectAtLeastOneTarget": "Επιλέξτε τουλάχιστον ένα στόχο",
-        "testSent": "Δοκιμαστικό(ά) email που πρέπει να σταλούν"
+        "testSent": "Δοκιμαστικά email προς αποστολή"
     },
     "tooltips": {
-        "optOutEntirely": "Οι διευθύνσεις email παραληπτών που απεγγράφηκαν θα σημειωθούν ως opted out και δεν θα λαμβάνουν πλέον μαζικά email.",
-        "targetLists": "Στόχοι που θα λάβουν μηνύματα",
-        "excludingTargetLists": "Στόχοι που δεν θα λάβουν μηνύματα",
-        "storeSentEmails": "Τα email θα αποθηκευτούν στο CRM"
+        "optOutEntirely": "Οι διευθύνσεις email των παραληπτών που απεγγράφηκαν θα σημειωθούν ως απεγγεγραμμένες και δεν θα λαμβάνουν πλέον μαζικά email.",
+        "targetLists": "Στόχοι που θα πρέπει να λάβουν μηνύματα.",
+        "excludingTargetLists": "Στόχοι που δεν θα πρέπει να λάβουν μηνύματα.",
+        "storeSentEmails": "Τα email θα αποθηκεύονται στο CRM."
     },
     "presetFilters": {
-        "complete": "Έτοιμα"
+        "actual": "Ενεργά",
+        "complete": "Ολοκληρωμένα"
     }
 }

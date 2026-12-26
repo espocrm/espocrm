@@ -4,6 +4,7 @@
     },
     "labels": {
         "Create EmailFolder": "Δημιουργία Φακέλου",
-        "Manage Folders": "Διαχείρηση Φακέλων"
+        "Manage Folders": "Διαχείριση Φακέλων",
+        "Emails": "Email"
     }
 }

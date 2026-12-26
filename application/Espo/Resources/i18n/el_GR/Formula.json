@@ -1,15 +1,24 @@
 {
     "labels": {
-        "Check Syntax": "Έλεγξε την σύνταξη"
+        "Check Syntax": "Έλεγχος Σύνταξης",
+        "Run": "Εκτέλεση"
     },
     "fields": {
         "target": "Στόχος",
         "targetType": "Τύπος Στόχου",
+        "script": "Script",
         "output": "Αποτέλεσμα",
         "error": "Σφάλμα"
     },
     "messages": {
+        "runSuccess": "Εκτελέστηκε με επιτυχία.",
         "runError": "Σφάλμα.",
-        "checkSyntaxError": "Σφάλμα Σύνταξης"
+        "checkSyntaxSuccess": "Η σύνταξη είναι σωστή.",
+        "checkSyntaxError": "Σφάλμα σύνταξης.",
+        "emptyScript": "Το script είναι κενό.",
+        "checkSyntaxErrorPosition": "Γραμμή: `{line}`\nΣτήλη: `{column}`"
+    },
+    "tooltips": {
+        "output": "Εκτυπώστε τιμές με τη συνάρτηση `output\\printLine`."
     }
 }
