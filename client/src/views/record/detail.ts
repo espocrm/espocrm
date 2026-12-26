@@ -2680,7 +2680,7 @@ class DetailRecordView<S extends DetailRecordViewSchema = DetailRecordViewSchema
         const diffAttributeList: string[] = [];
 
         Object.keys(values).forEach(attribute => {
-            if (this.attributes[attribute] !== values[attribute]) {
+            if (!Utils.areEqual(this.attributes[attribute], values[attribute])) {
                 diffAttributeList.push(attribute);
             }
         });
