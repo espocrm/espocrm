@@ -16,7 +16,7 @@
         "optedInCount": "Přihlášené",
         "hardBouncedCount": "Tvrdě odmítnuté",
         "softBouncedCount": "Měkce odmítnuté",
-        "leadCreatedCount": "Vytvořených stop",
+        "leadCreatedCount": "Vytvořené potenciály",
         "revenue": "Příjem",
         "revenueConverted": "příjem (konvertováno)",
         "budget": "Rozpočet",
@@ -33,8 +33,8 @@
         "excludingTargetLists": "Vyloučené cílové seznamy",
         "accounts": "Organizace",
         "contacts": "Kontakty",
-        "leads": "Stopy",
-        "opportunities": "Případy",
+        "leads": "Potenciály",
+        "opportunities": "Obchodní příležitosti",
         "massEmails": "Hromadné emaily",
         "trackingUrls": "Sledovaná URL",
         "contactsTemplate": "Šablona kontaktů",
@@ -47,7 +47,7 @@
             "Informational Email": "Informační email",
             "Television": "TV",
             "Radio": "Rádio",
-            "Mail": "Email"
+            "Mail": "Pošta"
         },
         "status": {
             "Planning": "Plánované",
@@ -68,7 +68,7 @@
         "Unsubscribe again": "Znovu se odhlásit",
         "Subscribe again": "Přihlásit se znovu",
         "Create Target List": "Vytvořit cílový seznam",
-        "Mail Merge": "Sloučení emailů",
+        "Mail Merge": "Hromadná korespondence",
         "Generate Mail Merge PDF": "Generování hromadné korespondence PDF"
     },
     "presetFilters": {

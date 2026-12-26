@@ -8,13 +8,15 @@
         "description": "Beskrivelse",
         "users": "Brugere",
         "contacts": "Kontakter",
-        "leads": "leads",
         "reminders": "Påmindelser",
         "account": "Konto",
         "acceptanceStatus": "Acceptstatus",
-        "dateStartDate": "Start dato (hele dagen)",
-        "dateEndDate": "Slut dato (hele dagen)",
-        "isAllDay": "Hele dagen"
+        "dateStartDate": "Startdato (hele dagen)",
+        "dateEndDate": "Slutdato (hele dagen)",
+        "isAllDay": "Hele dagen",
+        "sourceEmail": "Kilde-email",
+        "joinUrl": "URL til deltagelse",
+        "externalService": "Onlineplacering"
     },
     "options": {
         "status": {
@@ -25,8 +27,8 @@
         "acceptanceStatus": {
             "None": "Ingen",
             "Accepted": "Accepteret",
-            "Declined": "Nægtet",
-            "Tentative": "Forsøgt"
+            "Declined": "Afslået",
+            "Tentative": "Med Forbehold"
         }
     },
     "massActions": {
@@ -38,9 +40,11 @@
         "Set Held": "Marker som Gennemført",
         "Set Not Held": "Marker som Ikke Gennemført",
         "Send Invitations": "Send Invitationer",
+        "Send Cancellation": "Send aflysning",
         "on time": "Til Tiden",
         "before": "Før",
-        "All-Day": "Hele dagen"
+        "All-Day": "Hele dagen",
+        "Acceptance": "Accept"
     },
     "presetFilters": {
         "planned": "Planlagt",
@@ -48,6 +52,10 @@
         "todays": "Dagens"
     },
     "messages": {
-        "nothingHasBeenSent": "Intet blev sendt"
+        "sendInvitationsToSelectedAttendees": "Invitationer vil blive sendt via email til de valgte deltagere.",
+        "sendCancellationsToSelectedAttendees": "Aflysninger vil blive sendt via email til de valgte deltagere.",
+        "selectAcceptanceStatus": "Angiv din acceptstatus.",
+        "nothingHasBeenSent": "Intet blev sendt",
+        "invitationsSentTo": "Invitationer er sendt via email til: {recipients}.\n\nKunne ikke sendes til: {failedRecipients}."
     }
 }

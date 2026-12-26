@@ -1,0 +1,16 @@
+{
+    "fields": {
+        "event": "Begivenhed",
+        "target": "Mål",
+        "processedAt": "Behandlet den",
+        "attempts": "Forsøg",
+        "processAt": "Behandles den"
+    },
+    "options": {
+        "status": {
+            "Pending": "Afventer",
+            "Success": "Succes",
+            "Failed": "Fejlet"
+        }
+    }
+}

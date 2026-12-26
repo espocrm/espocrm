@@ -2,32 +2,43 @@
     "fields": {
         "name": "Név",
         "description": "Leírás",
-        "entryCount": "Belépési szám",
-        "campaigns": "kampányok",
+        "entryCount": "Bejegyzések száma",
+        "optedOutCount": "Leiratkozottak száma",
+        "campaigns": "Kampányok",
         "endDate": "Befejezés dátuma",
-        "targetLists": "Céllista",
-        "includingActionList": "Beleértve",
-        "excludingActionList": "Kizárás"
+        "targetLists": "Céllisták",
+        "includingActionList": "Belefoglalás",
+        "excludingActionList": "Kizárás",
+        "targetStatus": "Cél állapota",
+        "isOptedOut": "Leiratkozott",
+        "sourceCampaign": "Forráskampány",
+        "category": "Kategória"
     },
     "links": {
         "accounts": "Fiókok",
         "contacts": "Kapcsolatok",
-        "leads": "vezet",
-        "campaigns": "kampányok",
-        "massEmails": "Tömeges e-mailek"
+        "leads": "Leadek",
+        "campaigns": "Kampányok",
+        "massEmails": "Tömeges e-mailek",
+        "category": "Kategória"
     },
     "options": {
         "type": {
-            "Web": "háló",
+            "Email": "E-mail",
+            "Web": "Web",
             "Television": "Televízió",
             "Radio": "Rádió",
             "Newsletter": "Hírlevél"
+        },
+        "targetStatus": {
+            "Opted Out": "Leiratkozott",
+            "Listed": "Listázott"
         }
     },
     "labels": {
         "Create TargetList": "Céllista létrehozása",
-        "Opted Out": "Elutasított",
-        "Cancel Opt-Out": "Visszavonás törlése",
-        "Opt-Out": "Kiszáll"
+        "Opted Out": "Leiratkozott",
+        "Cancel Opt-Out": "Leiratkozás visszavonása",
+        "Opt-Out": "Leiratkoztatás"
     }
 }

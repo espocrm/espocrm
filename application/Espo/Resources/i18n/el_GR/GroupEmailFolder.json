@@ -1,4 +1,7 @@
 {
+    "links": {
+        "emails": "Email"
+    },
     "labels": {
         "Create GroupEmailFolder": "Δημιουργία φακέλου"
     }

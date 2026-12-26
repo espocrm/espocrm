@@ -1,7 +1,7 @@
 {
     "labels": {
         "Check Syntax": "構文チェック",
-        "Run": "走る"
+        "Run": "実行"
     },
     "fields": {
         "target": "ターゲット",
@@ -15,7 +15,8 @@
         "runError": "エラー",
         "checkSyntaxSuccess": "構文は正しいです",
         "checkSyntaxError": "構文エラーです",
-        "emptyScript": "スクリプトが空です"
+        "emptyScript": "スクリプトが空です",
+        "checkSyntaxErrorPosition": "行: `{line}`\n列: `{column}`"
     },
     "tooltips": {
         "output": "関数 `output\\printLine` を使用して値を出力します"

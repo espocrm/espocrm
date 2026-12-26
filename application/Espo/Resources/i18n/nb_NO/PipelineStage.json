@@ -1,0 +1,9 @@
+{
+    "labels": {
+        "Create PipelineStage": "Opprett fase"
+    },
+    "fields": {
+        "order": "Sortering",
+        "mappedStatus": "Tilordnet status"
+    }
+}

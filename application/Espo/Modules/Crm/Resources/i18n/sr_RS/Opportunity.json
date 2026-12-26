@@ -1,42 +1,45 @@
 {
     "fields": {
-        "name": "Ime",
-        "account": "Pravno lice",
+        "name": "Naziv",
+        "account": "Kompanija",
         "stage": "Faza",
         "amount": "Iznos",
-        "probability": "Verovatnoća,%",
-        "leadSource": "Izvor potiče od",
+        "probability": "Verovatnoća, %",
+        "leadSource": "Izvor potencijalnog klijenta",
         "doNotCall": "Ne zovi",
         "closeDate": "Datum zatvaranja",
         "contacts": "Kontakti",
+        "contact": "Kontakt (osnovni)",
         "description": "Opis",
         "amountConverted": "Iznos (konvertovano)",
         "amountWeightedConverted": "Iznos (ponderisano)",
         "campaign": "Kampanja",
-        "originalLead": "Originalni izvor",
-        "amountCurrency": "Iznos u valuti",
-        "contactRole": "Uloga kontakta"
+        "originalLead": "Izvorni potencijalni klijent",
+        "amountCurrency": "Valuta iznosa",
+        "contactRole": "Uloga kontakta",
+        "lastStage": "Poslednja faza"
     },
     "links": {
         "contacts": "Kontakti",
+        "contact": "Kontakt (osnovni)",
         "documents": "Dokumenti",
         "campaign": "Kampanja",
-        "originalLead": "Originalni izvor"
+        "originalLead": "Izvorni potencijalni klijent"
     },
     "options": {
         "stage": {
-            "Prospecting": "Izviđanje",
+            "Prospecting": "Traženje klijenata",
             "Qualification": "Kvalifikacija",
             "Proposal": "Predlog",
             "Negotiation": "Pregovori",
-            "Needs Analysis": "Analiza potrebna",
-            "Value Proposition": "Dobitak",
-            "Id. Decision Makers": "Id. Donosioci odluka",
-            "Perception Analysis": "Analiza precepciona",
-            "Proposal/Price Quote": "Predlog/Cena ponuda",
+            "Needs Analysis": "Analiza potreba",
+            "Value Proposition": "Ponuda vrednosti",
+            "Id. Decision Makers": "Identifikacija donosilaca odluka",
+            "Perception Analysis": "Analiza percepcije",
+            "Proposal/Price Quote": "Predlog/ponuda cene",
             "Negotiation/Review": "Pregovori/pregled",
-            "Closed Won": "Zatvorena Pobednik",
-            "Closed Lost": "Zatvorena izgubljeno"
+            "Closed Won": "Zatvoreno - dobijeno",
+            "Closed Lost": "Zatvoreno - izgubljeno"
         }
     },
     "labels": {
@@ -45,6 +48,6 @@
     "presetFilters": {
         "open": "Otvorene",
         "won": "Dobijene",
-        "lost": "izgubljene"
+        "lost": "Izgubljene"
     }
 }

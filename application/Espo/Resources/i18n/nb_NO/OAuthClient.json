@@ -1,0 +1,42 @@
+{
+    "labels": {
+        "Create OAuthClient": "Registrer OAuth-klient"
+    },
+    "fields": {
+        "clientType": "Klienttype",
+        "identifier": "Klient-ID",
+        "redirectUris": "Videresendings-URI-er",
+        "scopes": "Omfang"
+    },
+    "links": {
+        "secrets": "Klienthemmeligheter"
+    },
+    "options": {
+        "clientType": {
+            "Confidential": "Konfidensiell",
+            "Public": "Offentlig"
+        },
+        "status": {
+            "Active": "Aktiv",
+            "Inactive": "Inaktiv"
+        }
+    },
+    "strings": {
+        "allow": "Tillat tilgang",
+        "authorizationCodes": "Autorisasjonskoder",
+        "accessTokens": "Tilgangstokener",
+        "refreshTokens": "Oppdateringstokener",
+        "revoke": "Tilbakekall"
+    },
+    "scopeDescriptions": {
+        "Global": "Tilgang til alt.",
+        "GlobalAdmin": "Tilgang til alt (unntatt administrative funksjoner).",
+        "Admin": "Tilgang til administrative funksjoner."
+    },
+    "tooltips": {
+        "scopes": "Spesielle omfang:\n\n- `Global` – Gir alle mulige omfang unntatt Admin.\n- `Admin` – Administrative funksjoner. Gjelder kun for administratorbrukere. Hvis en administratorbruker ikke har dette omfanget, fjernes de administrative funksjonene deres."
+    },
+    "messages": {
+        "allowAccessInfo": "**{clientName}** ønsker tilgang til **{applicationName}** som *{username}*. Ved å gi tilgang lar du {clientName} få tilgang til omfangene som er oppført nedenfor."
+    }
+}

@@ -1,0 +1,23 @@
+{
+    "fields": {
+        "type": "Typ",
+        "validationFailures": "Valideringsfel",
+        "rowIndex": "Radindex",
+        "exportRowIndex": "Radindex i export",
+        "lineNumber": "Radnummer",
+        "exportLineNumber": "Radnummer i export",
+        "row": "Rad",
+        "entityType": "Enhetstyp"
+    },
+    "options": {
+        "type": {
+            "Validation": "Validering",
+            "Access": "Åtkomst",
+            "Not-Found": "Hittades inte"
+        }
+    },
+    "tooltips": {
+        "lineNumber": "Ett radnummer i den ursprungliga CSV-filen.",
+        "exportLineNumber": "Ett radnummer i den exporterade CSV-filen."
+    }
+}

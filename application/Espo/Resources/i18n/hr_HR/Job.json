@@ -1,17 +1,29 @@
 {
     "fields": {
+        "status": "Status",
         "executeTime": "Izvrši u",
+        "executedAt": "Izvršeno u",
+        "startedAt": "Započeto u",
         "attempts": "Preostali pokušaji",
         "failedAttempts": "Neuspjelih pokušaja",
-        "scheduledJob": "Zakazane radnje",
-        "scheduledJobJob": "Naziv zakazane radnje",
-        "data": "Podaci"
+        "scheduledJob": "Zakazani posao",
+        "scheduledJobJob": "Naziv zakazanog posla",
+        "data": "Podaci",
+        "targetType": "Vrsta mete",
+        "targetId": "ID mete",
+        "number": "Broj",
+        "queue": "Red čekanja",
+        "group": "Grupa",
+        "className": "Naziv klase",
+        "targetGroup": "Ciljana grupa",
+        "job": "Posao",
+        "pid": "PID"
     },
     "options": {
         "status": {
             "Pending": "Čeka",
             "Success": "Uspješno",
-            "Running": "Izvršavanje",
+            "Running": "Izvršava se",
             "Failed": "Neuspješno"
         }
     }

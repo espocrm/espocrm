@@ -38,7 +38,7 @@
     "labels": {
         "Create TargetList": "Criar Lista de Alvos",
         "Opted Out": "Cancelado",
-        "Cancel Opt-Out": "Cancelar Cancelamento",
-        "Opt-Out": "Cancelar"
+        "Cancel Opt-Out": "Desfazer cancelamento da inscrição",
+        "Opt-Out": "Cancelar inscrição"
     }
 }

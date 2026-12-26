@@ -8,6 +8,7 @@
         "isCreated": "Έχει Δημιουργηθεί Lead"
     },
     "links": {
-        "leadCapture": "Συλλογή Leads"
+        "leadCapture": "Συλλογή Leads",
+        "target": "Στόχος"
     }
 }

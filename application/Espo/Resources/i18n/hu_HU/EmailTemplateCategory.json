@@ -1,1 +1,14 @@
-{}
+{
+    "labels": {
+        "Create EmailTemplateCategory": "Kategória létrehozása",
+        "Manage Categories": "Kategóriák kezelése",
+        "EmailTemplates": "E-mail sablonok"
+    },
+    "fields": {
+        "order": "Sorrend",
+        "childList": "Gyermekek listája"
+    },
+    "links": {
+        "emailTemplates": "E-mail sablonok"
+    }
+}

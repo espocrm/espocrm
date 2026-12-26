@@ -1,0 +1,27 @@
+{
+    "fields": {
+        "identifier": "מזהה",
+        "status": "סטטוס",
+        "client": "לקוח",
+        "user": "משתמש",
+        "expiresAt": "פג תוקף ב",
+        "scopes": "תחומים"
+    },
+    "links": {
+        "client": "לקוח",
+        "user": "משתמש"
+    },
+    "options": {
+        "status": {
+            "Active": "פעיל",
+            "Revoked": "בוטל",
+            "Expired": "פג תוקף"
+        }
+    },
+    "massActions": {
+        "revoke": "בטל"
+    },
+    "messages": {
+        "massRevokeDone": "{count} בוטלו"
+    }
+}

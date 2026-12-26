@@ -1,0 +1,43 @@
+{
+    "labels": {
+        "Create OAuthClient": "Registrovať OAuth klienta"
+    },
+    "fields": {
+        "status": "Stav",
+        "clientType": "Typ klienta",
+        "identifier": "ID klienta",
+        "redirectUris": "URI na presmerovanie",
+        "scopes": "Rozsahy"
+    },
+    "links": {
+        "secrets": "Bezpečnostné frázy klienta"
+    },
+    "options": {
+        "clientType": {
+            "Confidential": "Dôverný",
+            "Public": "Verejný"
+        },
+        "status": {
+            "Active": "Aktívny",
+            "Inactive": "Neaktívny"
+        }
+    },
+    "strings": {
+        "allow": "Povoliť prístup",
+        "authorizationCodes": "Autorizačné kódy",
+        "accessTokens": "Prístupové tokeny",
+        "refreshTokens": "Obnovovacie tokeny",
+        "revoke": "Odvolať"
+    },
+    "scopeDescriptions": {
+        "Global": "Prístup ku všetkému.",
+        "GlobalAdmin": "Prístup ku všetkému (okrem administrátorských oprávnení).",
+        "Admin": "Prístup k administrátorským oprávneniam."
+    },
+    "tooltips": {
+        "scopes": "Špeciálne rozsahy:\n\n- `Global` – Udeľuje všetky možné rozsahy okrem Admin.\n- `Admin` – Administrátorské oprávnenia. Použiteľné len pre administrátorov. Ak administrátor nemá tento rozsah, jeho administrátorské oprávnenia budú odobraté."
+    },
+    "messages": {
+        "allowAccessInfo": "**{clientName}** žiada o prístup do **{applicationName}** ako *{username}*. Udelením prístupu umožníte aplikácii {clientName} prístup k nižšie uvedeným rozsahom."
+    }
+}

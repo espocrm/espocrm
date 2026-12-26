@@ -1,7 +1,7 @@
 {
     "fields": {
         "name": "ชื่อ",
-        "number": "จำนวน",
+        "number": "หมายเลข",
         "status": "สถานะ",
         "account": "ลูกค้า",
         "contact": "ผู้ติดต่อ",
@@ -11,15 +11,17 @@
         "description": "คำอธิบาย",
         "inboundEmail": "บัญชีอีเมลกลุ่ม",
         "lead": "ว่าที่ลูกค้า",
-        "attachments": "ไฟล์แนบ"
+        "attachments": "ไฟล์แนบ",
+        "originalEmail": "อีเมลต้นฉบับ",
+        "isInternal": "ซ่อนจากพอร์ทัล"
     },
     "links": {
         "inboundEmail": "บัญชีอีเมลกลุ่ม",
         "account": "ลูกค้า",
-        "contact": "ติดต่อ (หลัก)",
+        "contact": "ผู้ติดต่อ (หลัก)",
         "Contacts": "ผู้ติดต่อ",
         "meetings": "การประชุม",
-        "calls": "โทร",
+        "calls": "การโทร",
         "tasks": "งาน",
         "emails": "อีเมล",
         "articles": "บทความฐานความรู้",
@@ -29,11 +31,11 @@
     "options": {
         "status": {
             "New": "ใหม่",
-            "Assigned": "ที่ได้รับมอบหมาย",
+            "Assigned": "มอบหมายแล้ว",
             "Pending": "รอดำเนินการ",
             "Closed": "ปิด",
             "Rejected": "ถูกปฏิเสธ",
-            "Duplicate": "ทำซ้ำ"
+            "Duplicate": "รายการซ้ำ"
         },
         "priority": {
             "Low": "ต่ำ",

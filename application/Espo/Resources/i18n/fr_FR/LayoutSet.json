@@ -1,9 +1,9 @@
 {
     "fields": {
-        "layoutList": "Dispositions d'écrans"
+        "layoutList": "Mises en page"
     },
     "labels": {
-        "Create LayoutSet": "Créer des Dispositions d'écrans",
-        "Edit Layouts": "Modifier les Dispositions d'écrans"
+        "Create LayoutSet": "Créer un jeu de mises en page",
+        "Edit Layouts": "Modifier les mises en page"
     }
 }

@@ -1,7 +1,31 @@
 {
     "fields": {
         "exportAllFields": "Minden mező exportálása",
-        "fieldList": "Mező lista",
-        "format": "Formátum"
+        "fieldList": "Mezők listája",
+        "format": "Formátum",
+        "status": "Állapot",
+        "xlsxLite": "Egyszerűsített",
+        "xlsxRecordLinks": "Rekordlinkek",
+        "xlsxTitle": "Cím"
+    },
+    "options": {
+        "format": {
+            "csv": "CSV",
+            "xlsx": "XLSX · Táblázat"
+        },
+        "status": {
+            "Pending": "Függőben",
+            "Running": "Fut",
+            "Success": "Sikeres",
+            "Failed": "Sikertelen"
+        }
+    },
+    "tooltips": {
+        "xlsxLite": "Jóval kevesebb memóriát használ. Nagyszámú rekord exportálásakor ajánlott.",
+        "xlsxTitle": "A cím és az aktuális dátum megjelenítése a fejlécben."
+    },
+    "messages": {
+        "exportProcessed": "Az exportálás befejeződött. Töltse le a [fájlt]({url}).",
+        "infoText": "Az exportálást a cron dolgozza fel a háttérben. Eltarthat egy ideig, amíg befejeződik. Az ablak bezárása nem befolyásolja a végrehajtást."
     }
 }

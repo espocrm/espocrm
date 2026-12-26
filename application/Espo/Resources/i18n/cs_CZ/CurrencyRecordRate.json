@@ -1,1 +1,15 @@
-{}
+{
+    "labels": {
+        "Create CurrencyRecordRate": "Vytvořit směnný kurz"
+    },
+    "fields": {
+        "record": "Měna",
+        "baseCode": "Bázová měna",
+        "date": "Datum",
+        "rate": "Kurz",
+        "number": "Číslo"
+    },
+    "links": {
+        "record": "Měna"
+    }
+}

@@ -1,0 +1,9 @@
+{
+    "labels": {
+        "Create PipelineStage": "Crea Fase"
+    },
+    "fields": {
+        "order": "Ordine",
+        "mappedStatus": "Stato Associato"
+    }
+}

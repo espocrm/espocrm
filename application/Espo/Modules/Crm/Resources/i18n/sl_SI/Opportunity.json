@@ -1,45 +1,45 @@
 {
     "fields": {
         "name": "Ime",
-        "account": "račun",
+        "account": "Podjetje",
         "stage": "Stopnja",
         "amount": "Znesek",
         "probability": "Verjetnost, %",
-        "leadSource": "Vodilni vir",
+        "leadSource": "Vir potencialne stranke",
         "doNotCall": "Ne kliči",
         "closeDate": "Zaključni datum",
         "contacts": "Kontakti",
+        "contact": "Kontakt (glavni)",
         "description": "Opis",
         "amountConverted": "Znesek (pretvorjen)",
         "amountWeightedConverted": "Uteženi znesek",
         "campaign": "Kampanja",
-        "originalLead": "Originalni svinec",
-        "amountCurrency": "Znesek Valuta",
-        "contactRole": "Kontaktna vloga",
-        "lastStage": "Zadnja stopnja",
-        "contact": "Kontakt (glavni)"
+        "originalLead": "Izvorna potencialna stranka",
+        "amountCurrency": "Valuta zneska",
+        "contactRole": "Vloga stika",
+        "lastStage": "Zadnja stopnja"
     },
     "links": {
         "contacts": "Kontakti",
+        "contact": "Kontakt (glavni)",
         "documents": "Dokumenti",
         "campaign": "Kampanja",
-        "originalLead": "Originalni svinec",
-        "contact": "Kontakt (glavni)"
+        "originalLead": "Izvorna potencialna stranka"
     },
     "options": {
         "stage": {
             "Prospecting": "Iskanje",
             "Qualification": "Kvalifikacija",
-            "Needs Analysis": "Potrebna je analiza",
+            "Proposal": "Ponudba",
+            "Negotiation": "Pogajanje",
+            "Needs Analysis": "Analiza potreb",
             "Value Proposition": "Vrednostna ponudba",
-            "Id. Decision Makers": "Id. Tisti, ki odločajo",
+            "Id. Decision Makers": "Identifikacija odločevalcev",
             "Perception Analysis": "Analiza percepcije",
             "Proposal/Price Quote": "Ponudba/cena",
             "Negotiation/Review": "Pogajanje/Pregled",
-            "Closed Won": "Zaprto zmagal",
-            "Closed Lost": "Zaprto Izgubljeno",
-            "Proposal": "Snubitev",
-            "Negotiation": "Pogajanje"
+            "Closed Won": "Zaključeno (dobljeno)",
+            "Closed Lost": "Zaključeno (izgubljeno)"
         }
     },
     "labels": {
@@ -47,7 +47,7 @@
     },
     "presetFilters": {
         "open": "Odprto",
-        "won": "zmagal",
+        "won": "Dobljeno",
         "lost": "Izgubljeno"
     }
 }

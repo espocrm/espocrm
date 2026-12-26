@@ -1,59 +1,76 @@
 {
     "fields": {
         "name": "名稱",
-        "roles": "權限",
-        "assignmentPermission": "指定權限",
+        "roles": "角色",
+        "assignmentPermission": "指派權限",
         "userPermission": "使用者權限",
-        "portalPermission": "導覧權限",
-        "groupEmailAccountPermission": "定義群組電子郵件帳戶的存取權限，從群組SMTP發送電子郵件的功能。",
-        "exportPermission": "新面板",
-        "massUpdatePermission": "指定使用者是否有權限進行大量更新記錄。",
-        "dataPrivacyPermission": "允許查看和清除個人資料。"
+        "messagePermission": "訊息權限",
+        "portalPermission": "入口網站權限",
+        "groupEmailAccountPermission": "群組電子郵件帳號權限",
+        "exportPermission": "匯出權限",
+        "massUpdatePermission": "大量更新權限",
+        "followerManagementPermission": "追蹤者管理權限",
+        "dataPrivacyPermission": "資料隱私權限",
+        "auditPermission": "稽核權限",
+        "mentionPermission": "提及權限",
+        "userCalendarPermission": "使用者日曆權限",
+        "lockPermission": "鎖定權限",
+        "data": "資料",
+        "fieldData": "欄位資料"
     },
     "links": {
         "users": "使用者",
         "teams": "團隊"
     },
     "tooltips": {
-        "assignmentPermission": "設定指定紀錄和發文給其他人的限制。\n\n全部－沒有限制\n\n團隊－可以指定和發文給團隊成員\n\n無－只能指定和發文給自己",
-        "userPermission": "設定檢視其他人活動、日曆和動態的限制。\n\n全部－可以看到全部的\n\n團隊－可以團隊成員的而己\n\n無－都不能看",
-        "portalPermission": "定義導覧訊息的存取，並能夠向導覧使用者發布消息。",
-        "groupEmailAccountPermission": "管理面板中的系統通知",
-        "exportPermission": "DejaVu Serif Condensed",
-        "massUpdatePermission": "導覧使用者LDAP認證",
-        "dataPrivacyPermission": "過濾varchar欄位時使用「包含」篩選"
+        "lockPermission": "允許鎖定和解除鎖定記錄。",
+        "messagePermission": "允許向其他使用者傳送訊息。\n\n* 全部 – 可以傳送給所有人\n* 團隊 – 只能傳送給團隊成員\n* 無 – 不能傳送",
+        "assignmentPermission": "允許將記錄指派給其他使用者。\n\n* 全部 – 沒有限制\n* 團隊 – 只能指派給團隊成員\n* 無 – 只能指派給自己",
+        "userPermission": "允許檢視其他使用者的動態。允許使用者檢視其他使用者對特定記錄的存取層級。",
+        "userCalendarPermission": "允許檢視其他使用者的日曆。",
+        "portalPermission": "存取入口網站資訊，以及向入口網站使用者發佈訊息的功能。",
+        "groupEmailAccountPermission": "存取群組電子郵件帳號，以及透過群組 SMTP 傳送電子郵件的功能。",
+        "exportPermission": "允許匯出記錄。",
+        "massUpdatePermission": "大量更新記錄的功能。",
+        "followerManagementPermission": "允許管理特定記錄的追蹤者。",
+        "dataPrivacyPermission": "允許檢視和清除個人資料。",
+        "auditPermission": "允許檢視稽核日誌。",
+        "mentionPermission": "允許在動態中提及其他使用者。\n\n* 全部 – 可以提及所有人\n* 團隊 – 只能提及團隊成員\n* 無 – 不能提及"
     },
     "labels": {
         "Access": "存取",
-        "Create Role": "新增權限",
+        "Create Role": "新增角色",
         "Scope Level": "範圍階層",
-        "Field Level": "現場水平"
+        "Field Level": "欄位階層",
+        "Baseline": "基準"
     },
     "options": {
         "accessList": {
-            "not-set": "沒有設置",
+            "not-set": "未設定",
             "enabled": "已啟用",
-            "disabled": "己停用"
+            "disabled": "已停用"
         },
         "levelList": {
             "all": "全部",
-            "team": "球隊",
+            "team": "團隊",
             "account": "帳戶",
             "contact": "聯絡人",
-            "own": "擁用者",
-            "no": "否",
+            "own": "自己",
+            "no": "無",
             "yes": "是",
-            "not-set": "沒有設置"
+            "not-set": "未設定"
         }
     },
     "actions": {
-        "read": "讀",
+        "read": "讀取",
         "edit": "編輯",
         "delete": "刪除",
         "stream": "動態",
         "create": "新增"
     },
     "messages": {
-        "changesAfterClearCache": "所有在連接控制的變更會在快取清除後生效。"
+        "changesAfterClearCache": "存取控制中的所有變更將在快取清除後套用。",
+        "cannotRemoveWithUsers": "無法移除此角色，因為仍有使用者使用它。",
+        "cannotRemoveWithTeams": "無法移除此角色，因為仍有團隊使用它。"
     }
 }

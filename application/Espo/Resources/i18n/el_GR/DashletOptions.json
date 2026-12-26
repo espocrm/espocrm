@@ -3,7 +3,7 @@
         "title": "Τίτλος",
         "dateFrom": "Ημερομηνία από",
         "dateTo": "Ημερομηνία μέχρι",
-        "autorefreshInterval": "Αυτόματο διάστημα ανανέωσης",
+        "autorefreshInterval": "Διάστημα Αυτόματης Ανανέωσης",
         "displayRecords": "Εμφάνιση Εγγραφών",
         "isDoubleHeight": "Ύψος 2x",
         "mode": "Τρόπος",
@@ -12,18 +12,23 @@
         "entityType": "Τύπος Οντότητας",
         "primaryFilter": "Κύριο Φίλτρο",
         "boolFilterList": "Επιπλέον Φίλτρα",
+        "sortBy": "Ταξινόμηση κατά",
+        "sortDirection": "Κατεύθυνση Ταξινόμησης",
         "expandedLayout": "Διάταξη",
+        "skipOwn": "Να μην εμφανίζονται οι δικές μου εγγραφές",
+        "url": "URL",
         "dateFilter": "Φίλτρο ημερομηνίας",
         "text": "Κείμενο",
-        "folder": "Φάκελος"
+        "folder": "Φάκελος",
+        "includeShared": "Συμπερίληψη Κοινόχρηστων"
     },
     "options": {
         "mode": {
-            "agendaWeek": "Εβδομάδα (ημερήσια διάταξη)",
+            "agendaWeek": "Εβδομάδα (ατζέντα)",
             "basicWeek": "Εβδομάδα",
             "month": "Μήνας",
             "basicDay": "Ημέρα",
-            "agendaDay": "Ημερήσια (ατζέντα) ",
+            "agendaDay": "Ημέρα (ατζέντα)",
             "timeline": "Χρονοδιάγραμμα"
         },
         "sortDirection": {
@@ -33,5 +38,12 @@
     },
     "messages": {
         "selectEntityType": "Επιλέξτε Τύπο Οντότητας στις επιλογές dashlet."
+    },
+    "tooltips": {
+        "skipOwn": "Οι ενέργειες που έγιναν από τον λογαριασμό χρήστη σας δεν θα εμφανίζονται."
+    },
+    "otherFields": {
+        "soft": "Απαλό Χρώμα",
+        "small": "Μικρή Γραμματοσειρά"
     }
 }

@@ -1,19 +1,23 @@
 {
     "fields": {
         "user": "ผู้ใช้",
-        "action": "หนังบู๊",
+        "action": "การดำเนินการ",
         "createdAt": "วันที่",
         "userType": "ประเภทผู้ใช้",
         "target": "เป้าหมาย",
         "targetType": "ประเภทเป้าหมาย",
-        "ipAddress": "ที่อยู่ IP"
+        "authToken": "โทเค็นการตรวจสอบสิทธิ์",
+        "ipAddress": "ที่อยู่ IP",
+        "authLogRecord": "รายการบันทึกการตรวจสอบสิทธิ์"
     },
     "links": {
+        "authToken": "โทเค็นการตรวจสอบสิทธิ์",
+        "authLogRecord": "รายการบันทึกการตรวจสอบสิทธิ์",
         "user": "ผู้ใช้",
         "target": "เป้าหมาย"
     },
     "presetFilters": {
-        "onlyMy": "แค่ฉัน"
+        "onlyMy": "เฉพาะของฉัน"
     },
     "options": {
         "action": {

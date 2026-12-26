@@ -1,7 +1,8 @@
 {
     "fields": {
-        "name": "Ім'я",
+        "name": "Назва",
         "status": "Статус",
+        "isHtml": "HTML",
         "body": "Тіло",
         "subject": "Тема",
         "attachments": "Вкладення",
@@ -14,11 +15,20 @@
         "Info": "Інформація",
         "Available placeholders": "Наявні наповнювачі"
     },
+    "options": {
+        "status": {
+            "Active": "Активний",
+            "Inactive": "Неактивний"
+        }
+    },
     "messages": {
         "infoText": "Наявні наповнювачі:\n\n{optOutUrl} &#8211; URL для посилання для скасування підписки;\n\n{optOutLink} &#8211; посилання для скасування підписки."
     },
     "tooltips": {
         "oneOff": "Позначте, якщо будете користуватись цим шаблоном лише раз. Наприклад для масової розсилки."
+    },
+    "presetFilters": {
+        "actual": "Активні"
     },
     "placeholderTexts": {
         "today": "Сьогоднішня дата",

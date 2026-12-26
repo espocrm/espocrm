@@ -1,1 +1,31 @@
-{}
+{
+    "labels": {
+        "Create WorkingTimeCalendar": "Vytvoriť kalendár"
+    },
+    "fields": {
+        "timeZone": "Časová zóna",
+        "timeRanges": "Rozvrh pracovného dňa",
+        "weekday0": "Ned",
+        "weekday1": "Pon",
+        "weekday2": "Uto",
+        "weekday3": "Str",
+        "weekday4": "Štv",
+        "weekday5": "Pia",
+        "weekday6": "Sob",
+        "weekday0TimeRanges": "Rozvrh na nedeľu",
+        "weekday1TimeRanges": "Rozvrh na pondelok",
+        "weekday2TimeRanges": "Rozvrh na utorok",
+        "weekday3TimeRanges": "Rozvrh na stredu",
+        "weekday4TimeRanges": "Rozvrh na štvrtok",
+        "weekday5TimeRanges": "Rozvrh na piatok",
+        "weekday6TimeRanges": "Rozvrh na sobotu",
+        "isDefault": "Je predvolený"
+    },
+    "links": {
+        "users": "Používatelia",
+        "ranges": "Výnimky"
+    },
+    "tooltips": {
+        "isDefault": "Označuje, či je tento kalendár predvolený v systéme. Predvolený kalendár pracovného času je možné nastaviť v časti: Správa > Nastavenia > Kalendár pracovného času."
+    }
+}

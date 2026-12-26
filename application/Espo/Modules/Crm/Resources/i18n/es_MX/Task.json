@@ -44,7 +44,7 @@
         "overdue": "atrasado"
     },
     "presetFilters": {
-        "actual": "Actuales",
+        "actual": "Abiertas",
         "completed": "Completado",
         "deferred": "Diferida",
         "todays": "De Hoy",

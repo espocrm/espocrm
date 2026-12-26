@@ -1,1 +1,22 @@
-{}
+{
+    "fields": {
+        "event": "Olay",
+        "webhook": "Webhook",
+        "target": "Hedef",
+        "data": "Veri",
+        "status": "Durum",
+        "processedAt": "İşlenme Zamanı",
+        "attempts": "Denemeler",
+        "processAt": "İşleneceği Zaman"
+    },
+    "links": {
+        "webhook": "Webhook"
+    },
+    "options": {
+        "status": {
+            "Pending": "Bekliyor",
+            "Success": "Başarılı",
+            "Failed": "Başarısız"
+        }
+    }
+}

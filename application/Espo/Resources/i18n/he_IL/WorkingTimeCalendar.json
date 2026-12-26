@@ -1,0 +1,31 @@
+{
+    "labels": {
+        "Create WorkingTimeCalendar": "צור לוח שנה לזמן עבודה"
+    },
+    "fields": {
+        "timeZone": "אזור זמן",
+        "timeRanges": "לוח זמנים ליום עבודה",
+        "weekday0": "ראשון",
+        "weekday1": "שני",
+        "weekday2": "שלישי",
+        "weekday3": "רביעי",
+        "weekday4": "חמישי",
+        "weekday5": "שישי",
+        "weekday6": "שבת",
+        "weekday0TimeRanges": "לוח זמנים יום ראשון",
+        "weekday1TimeRanges": "לוח זמנים יום שני",
+        "weekday2TimeRanges": "לוח זמנים יום שלישי",
+        "weekday3TimeRanges": "לוח זמנים יום רביעי",
+        "weekday4TimeRanges": "לוח זמנים יום חמישי",
+        "weekday5TimeRanges": "לוח זמנים יום שישי",
+        "weekday6TimeRanges": "לוח זמנים יום שבת",
+        "isDefault": "ברירת מחדל"
+    },
+    "links": {
+        "ranges": "חריגות",
+        "users": "משתמשים"
+    },
+    "tooltips": {
+        "isDefault": "מציין אם לוח שנה זה הוא ברירת המחדל של המערכת. ניתן להגדיר את לוח זמני העבודה המשמש כברירת מחדל תחת: ניהול > הגדרות > לוח זמני עבודה."
+    }
+}

@@ -1,0 +1,21 @@
+{
+    "labels": {
+        "Create Pipeline": "Skapa pipeline"
+    },
+    "fields": {
+        "order": "Sortering",
+        "entityType": "Enhetstyp",
+        "field": "Fält",
+        "isAvailableForAll": "Tillgänglig för alla",
+        "color": "Färg"
+    },
+    "links": {
+        "stages": "Faser"
+    },
+    "options": {
+        "status": {
+            "Active": "Aktiv",
+            "Inactive": "Inaktiv"
+        }
+    }
+}

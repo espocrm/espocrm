@@ -1,5 +1,6 @@
 {
     "fields": {
+        "url": "URL",
         "action": "Дія",
         "urlToUse": "Код для вставки замість URL",
         "message": "Повідомлення",

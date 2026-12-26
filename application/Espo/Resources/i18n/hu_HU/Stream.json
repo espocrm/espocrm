@@ -1,1 +1,16 @@
-{}
+{
+    "messages": {
+        "infoMention": "Írja be a **@username** formát, hogy megemlítse a felhasználót a bejegyzésben.",
+        "infoSyntax": "Elérhető markdown szintaxis",
+        "couldNotAddFollowerUserHasNoAccessToStream": "A(z) '{userName}' felhasználót nem sikerült hozzáadni a követőkhöz. A felhasználónak nincs 'hírfolyam' hozzáférése a rekordhoz."
+    },
+    "syntaxItems": {
+        "code": "kód",
+        "multilineCode": "többsoros kód",
+        "strongText": "félkövér szöveg",
+        "emphasizedText": "kiemelt szöveg",
+        "deletedText": "törölt szöveg",
+        "blockquote": "idézetblokk",
+        "link": "link szövege"
+    }
+}

@@ -4,32 +4,34 @@
         "description": "Açıklama",
         "status": "Durum",
         "type": "Tip",
-        "startDate": "Başlangıç ​​tarihi",
+        "startDate": "Başlangıç Tarihi",
         "endDate": "Bitiş tarihi",
         "targetLists": "Hedef Listeler",
-        "excludingTargetLists": "Hedef Listeleri Hariç Tutma",
+        "excludingTargetLists": "Hariç Tutulan Hedef Listeler",
         "sentCount": "Gönderildi",
         "openedCount": "Açılmış",
         "clickedCount": "Tıklandı",
-        "optedOutCount": "Devre dışı bırakıldı",
+        "optedOutCount": "Abonelikten Çıktı",
         "bouncedCount": "Geri Döndü",
+        "optedInCount": "Abone Oldu",
         "hardBouncedCount": "Sert Geri Döndü",
         "softBouncedCount": "Yumuşak Geri Döndü",
-        "leadCreatedCount": "Potansiyeller Oluşturuldu",
+        "leadCreatedCount": "Oluşturulan Potansiyeller",
         "revenue": "Gelir",
         "revenueConverted": "Gelir (dönüştürülmüş)",
         "budget": "Bütçe",
         "budgetConverted": "Bütçe (dönüştürülmüş)",
         "budgetCurrency": "Bütçe Para Birimi",
-        "contactsTemplate": "Kişi ŞAblonu",
-        "leadsTemplate": "Fırsat Şabonu",
+        "contactsTemplate": "Kişi Şablonu",
+        "leadsTemplate": "Potansiyel Şablonu",
         "accountsTemplate": "Hesap Şablonu",
-        "usersTemplate": "Kullanıcı Şablonları"
+        "usersTemplate": "Kullanıcı Şablonu",
+        "mailMergeOnlyWithAddress": "Adresi doldurulmamış kayıtları atla"
     },
     "links": {
         "targetLists": "Hedef Listeler",
-        "excludingTargetLists": "Hedef Listeleri Hariç Tutma",
-        "accounts": "Firmalar",
+        "excludingTargetLists": "Hariç Tutulan Hedef Listeler",
+        "accounts": "Hesaplar",
         "contacts": "Kişiler",
         "leads": "Potansiyeller",
         "opportunities": "Fırsatlar",
@@ -37,23 +39,25 @@
         "massEmails": "Toplu epostalar",
         "trackingUrls": "İzleme URL'leri",
         "contactsTemplate": "Kişi Şablonu",
-        "leadsTemplate": "Fırsat Şabonu ",
+        "leadsTemplate": "Potansiyel Şablonu",
         "accountsTemplate": "Hesap Şablonu",
         "usersTemplate": "Kullanıcı Şablonu"
     },
     "options": {
         "type": {
             "Email": "Eposta",
+            "Informational Email": "Bilgilendirme Epostası",
+            "Web": "Web",
             "Television": "Televizyon",
             "Radio": "Radyo",
             "Newsletter": "Bülten",
-            "Mail": "Eposta"
+            "Mail": "Posta"
         },
         "status": {
             "Planning": "Planlanıyor",
             "Active": "Etkin",
-            "Inactive": "Etkin",
-            "Complete": "Tamamla"
+            "Inactive": "Pasif",
+            "Complete": "Tamamlandı"
         }
     },
     "labels": {
@@ -61,20 +65,21 @@
         "Target Lists": "Hedef Listeler",
         "Statistics": "İstatistikler",
         "hard": "sert",
-        "soft": "Yumuşak",
-        "Unsubscribe": "Abonelikten Ayrıl (Bülten üyeliğinden çıkma)",
+        "soft": "yumuşak",
+        "Unsubscribe": "Abonelikten Çık",
         "Mass Emails": "Toplu Eposta",
         "Email Templates": "Eposta şablonları",
         "Unsubscribe again": "Tekrar abonelikten çık",
         "Subscribe again": "Tekrar üye olun",
         "Create Target List": "Hedef Liste Yarat",
-        "Mail Merge": "Eposta Birleştirme",
+        "Mail Merge": "Posta Birleştirme",
         "Generate Mail Merge PDF": "Posta Birleştirme PDF'i Oluştur"
     },
     "presetFilters": {
         "active": "Etkin"
     },
     "messages": {
+        "cannotChangeType": "Tip değiştirilemiyor.",
         "unsubscribed": "Posta listemizden ayrıldınız",
         "subscribedAgain": "Tekrar abone oldunuz."
     },

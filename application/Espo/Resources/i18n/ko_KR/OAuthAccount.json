@@ -1,0 +1,16 @@
+{
+    "labels": {
+        "Create OAuthAccount": "OAuth 계정 만들기",
+        "Connection": "연결"
+    },
+    "fields": {
+        "provider": "공급자",
+        "hasAccessToken": "액세스 토큰 있음",
+        "user": "사용자",
+        "providerIsActive": "제공자가 활성 상태입니다.",
+        "data": "데이터"
+    },
+    "links": {
+        "provider": "공급자"
+    }
+}

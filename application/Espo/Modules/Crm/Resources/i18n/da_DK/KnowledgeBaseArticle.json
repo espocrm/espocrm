@@ -10,14 +10,15 @@
     },
     "fields": {
         "name": "Navn",
-        "attachments": "Vedhæftede",
-        "publishDate": "Startdato",
-        "expirationDate": "Slutdato",
+        "attachments": "Vedhæftede filer",
+        "publishDate": "Offentliggørelsesdato",
+        "expirationDate": "Udløbsdato",
         "description": "Beskrivelse",
         "body": "Indhold",
         "categories": "Kategorier",
         "language": "Sprog",
-        "portals": "Portaler"
+        "portals": "Portaler",
+        "bodyPlain": "Indhold (ren tekst)"
     },
     "links": {
         "cases": "Sager",
@@ -35,6 +36,9 @@
         "type": {
             "Article": "Artikel"
         }
+    },
+    "tooltips": {
+        "portals": "Artiklen vil kun være tilgængelig i de angivne portaler."
     },
     "presetFilters": {
         "published": "Publiseret"

@@ -1,9 +1,9 @@
 {
     "fields": {
         "enabled": "Ativo",
-        "clientId": "ID do client",
+        "clientId": "ID do cliente",
         "clientSecret": "Segredo do cliente",
-        "redirectUri": "Redirecione URI",
+        "redirectUri": "URI de redirecionamento",
         "apiKey": "Chave API",
         "siteKey": "Chave do site",
         "secretKey": "Chave secreta",
@@ -20,7 +20,7 @@
     },
     "help": {
         "GoogleReCaptcha": "Obtenha a Chave do site e a Chave secreta no [Google](https://www.google.com/recaptcha/).",
-        "Google": "Obtenha as credenciais do OAuth 2.0 no Google Developers Console.**\n\nVisite o [Google Developers Console](https://console.developers.google.com/project) para obter as credenciais do OAuth 2.0, como Client ID e Client Segredo que é conhecido pelo aplicativo do Google e do EspoCRM.",
+        "Google": "**Obtenha as credenciais do OAuth 2.0 no Google Developers Console.**\n\nVisite o [Google Developers Console](https://console.developers.google.com/project) para obter as credenciais do OAuth 2.0, como o ID do cliente e o segredo do cliente, que são conhecidas tanto pela Google como pela aplicação EspoCRM.",
         "GoogleMaps": "Obtenha API key [aqui](https://developers.google.com/maps/documentation/javascript/get-api-key)."
     }
 }

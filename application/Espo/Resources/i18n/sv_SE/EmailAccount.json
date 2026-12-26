@@ -6,20 +6,23 @@
         "password": "Lösenord",
         "monitoredFolders": "Övervakade mappar",
         "security": "Säkerhet",
-        "fetchSince": "Senast hämtat",
+        "fetchSince": "Hämta sedan",
         "emailAddress": "E-postadress",
-        "sentFolder": "Skickat mapp",
+        "sentFolder": "Mapp för skickat",
         "storeSentEmails": "Lagra skickad e-post",
-        "keepFetchedEmailsUnread": "Håll hämtad e-post oläst",
+        "keepFetchedEmailsUnread": "Behåll hämtad e-post som oläst",
         "emailFolder": "Lägg i mapp",
+        "connectedAt": "Ansluten den",
         "useImap": "Hämta e-postmeddelanden",
         "useSmtp": "Använd SMTP",
-        "smtpHost": "SMTP host",
-        "smtpAuth": "SMTP auth",
-        "smtpSecurity": "SMTP säkerhet",
+        "smtpHost": "SMTP-värd",
+        "smtpPort": "SMTP-port",
+        "smtpAuth": "SMTP-autentisering",
+        "smtpSecurity": "SMTP-säkerhet",
         "smtpAuthMechanism": "SMTP-autentiseringsmekanism",
-        "smtpUsername": "SMTP användarnamn",
-        "smtpPassword": "SMTP lösenord"
+        "smtpUsername": "SMTP-användarnamn",
+        "smtpPassword": "SMTP-lösenord",
+        "folderMap": "Mappkoppling"
     },
     "links": {
         "filters": "Filter",
@@ -33,18 +36,24 @@
     },
     "labels": {
         "Create EmailAccount": "Skapa e-postkonto",
-        "Main": "Huvud",
+        "Main": "Huvudsakligt",
         "Test Connection": "Testa anslutning",
         "Send Test Email": "Skicka testmeddelande"
     },
+    "presetFilters": {
+        "active": "Aktiva"
+    },
     "messages": {
-        "couldNotConnectToImap": "Fick ingen kontakt med IMAP-servern",
-        "connectionIsOk": "Anslutningen är OK"
+        "resetFetchData": "E-postmeddelanden hämtas igen från och med det angivna datumet. Befintliga e-postmeddelanden dupliceras inte.",
+        "noFolder": "Den kopplade mappen finns inte.",
+        "couldNotConnectToImap": "Kunde inte ansluta till IMAP-servern",
+        "connectionIsOk": "Anslutningen är OK",
+        "imapNotConnected": "Kunde inte ansluta till [IMAP-konto](#EmailAccount/view/{id})."
     },
     "tooltips": {
         "useSmtp": "Möjligheten att skicka e-post.",
         "emailAddress": "Användarposten (tilldelad användare) ska ha samma e-postadress för att kunna använda detta e-postkonto för att skicka.",
-        "monitoredFolders": "Flera mappar ska separeras med komma.\n\nDu kan lägga till en 'Skickad' mapp för att synkronisera e-postmeddelanden som skickas från en extern e-postklient.",
+        "monitoredFolders": "Välj IMAP-mappar att importera. Du kan även koppla dem till Espo-mappar.\n\nDu kan lägga till mappen 'Skickat' för att synkronisera e-postmeddelanden som skickas från en extern e-postklient.",
         "storeSentEmails": "Skickade e-postmeddelanden lagras på IMAP-servern. E-postadressfältet ska matcha adressen e-postmeddelanden kommer att skickas från."
     }
 }

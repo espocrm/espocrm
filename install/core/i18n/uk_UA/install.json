@@ -6,7 +6,7 @@
         "Step1 page title": "Ліцензійна угода",
         "License Agreement": "Ліцензійна угода",
         "I accept the agreement": "Я приймаю угоду",
-        "Step2 page title": "Конфіґурація бази даних",
+        "Step2 page title": "Конфігурація бази даних",
         "Step3 page title": "Установки адміністратора",
         "Step4 page title": "Системні налаштування",
         "Step5 page title": "Налаштування SMTP для вихідних листів",
@@ -19,6 +19,9 @@
         "twitter": "Твіттер",
         "forum": "форум",
         "Installation Guide": "Керівництво з установки",
+        "admin": "admin",
+        "localhost": "localhost",
+        "port": "3306",
         "Locale": "Локаль",
         "Outbound Email Configuration": "Налаштування вихідної пошти",
         "SMTP": "Протокол SMTP",
@@ -29,13 +32,13 @@
         "Re-check": "Перевірити повторно",
         "Version": "Версія",
         "Test settings": "Перевірка з'єднання",
-        "Database Settings Description": "Введіть інформацію для з'єднання із вашою базою даних MySQL (ім'я хоста, ім'я користувача та пароль). Ви можете вказати порт сервера для імені хоста, н-д: localhost:3306.",
+        "Database Settings Description": "Введіть дані для з'єднання з вашою базою даних. Ви можете вказати порт сервера для імені хоста, наприклад `localhost:3306`.",
         "Install": "Установити",
         "SetupConfirmation page title": "Системні вимоги",
         "PHP Configuration": "Конфігурація PHP",
         "MySQL Configuration": "Конфігурація бази даних",
         "Permission Requirements": "Дозволи",
-        "Configuration Instructions": "Інструкції конфіґурування",
+        "Configuration Instructions": "Інструкції з конфігурування",
         "phpVersion": "Версія PHP",
         "requiredMysqlVersion": "Версія MySQL",
         "requiredMariadbVersion": "Версія MariaDB",
@@ -87,10 +90,10 @@
         "1045": "Доступ заборонений для користувача",
         "1049": "Невідома база даних",
         "2005": "Невідомий хост сервера MySQL",
-        "Bad init Permission": "Дозвіл відхилено для каталогу \"{*}\". Будь ласка, встановіть значення 775 для \"{*}\" або просто виконайте цю команду в терміналі <pre><b>{C}</b></pre> Операція заборонена? Спробуйте це: {CSU}",
+        "Bad init Permission": "Дозвіл відхилено для каталогу \"{*}\". Будь ласка, встановіть значення 775 для \"{*}\" або просто виконайте цю команду в терміналі: <pre>{C}</pre> Операція заборонена? Спробуйте це: <pre>{CSU}</pre>",
         "Some errors occurred!": "Виникли деякі помилки!",
         "phpVersion": "Ваша версія PHP не підтримується EspoCRM, будь ласка, оновіть принаймні до PHP {minVersion}",
-        "requiredMysqlVersion": "Ваша версія MySQL не підтримує EspoCRM, будь ласка, оновіть принаймні до MySQL {minVersion}",
+        "requiredMysqlVersion": "Ваша версія MySQL не підтримується EspoCRM, будь ласка, оновіть принаймні до MySQL {minVersion}",
         "requiredMariadbVersion": "Ваша версія MariaDB не підтримується EspoCRM, оновіть принаймні до MariaDB {minVersion}",
         "The PHP extension was not found...": "Помилка PHP: розширення <b>{extName}</b> не знайдено.",
         "All Settings correct": "Всі налаштування правильні.",
@@ -98,7 +101,7 @@
         "PHP version": "Версія PHP",
         "You must agree to the license agreement": "Ви повинні погодитися із ліцензійною угодою",
         "Passwords do not match": "Паролі не збігаються",
-        "Enable mod_rewrite in Apache server": "Увімкнути mod_rewrite в Apache сервер",
+        "Enable mod_rewrite in Apache server": "Увімкніть mod_rewrite на сервері Apache",
         "checkWritable error": "checkWritable помилка",
         "applySett error": "applySett помилка",
         "buildDatabase error": "buildDatabase помилка",
@@ -118,6 +121,10 @@
         "mysqlSettingError": "EspoCRM потребує, щоб параметр MySQL \"{NAME}\" мав значення {VALUE}"
     },
     "options": {
+        "db driver": {
+            "mysqli": "MySQLi",
+            "pdo_mysql": "PDO MySQL"
+        },
         "modRewriteTitle": {
             "apache": "<h3>Помилка API: API EspoCRM недоступний.</h3><br>Виконуйте лише необхідні дії. Після кожного кроку перевіряйте, чи проблему вирішено.",
             "nginx": "<h3>Помилка API: API EspoCRM недоступний.</h3>",
@@ -126,11 +133,11 @@
         },
         "modRewriteInstruction": {
             "apache": {
-                "linux": "<br><br><h4>1. Увімкнути \"mod_rewrite\".</h4>Щоб увімкнути <i>mod_rewrite</i>, виконайте ці команди в терміналі:<br><br><pre>{APACHE1}</pre><hr><h4>2 . Якщо попередній крок не допоміг, спробуйте ввімкнути підтримку .htaccess.</h4> Додайте/відредагуйте налаштування конфігурації сервера <code>{APACHE2_PATH1}</code> або <code>{APACHE2_PATH2}</code> (або < код>{APACHE2_PATH3}</code>):<br><br><pre>{APACHE2}</pre>\n  Після цього запустіть цю команду в терміналі:<br><br><pre>{APACHE3}</pre><hr><h4>3. Якщо попередній крок не допоміг, спробуйте додати шлях RewriteBase.</h4>Відкрийте файл <code>{API_PATH}.htaccess</code> і замініть такий рядок:<br><br><pre>{ APACHE4}</pre>До<br><br><pre>{APACHE5}</pre><hr>Щоб дізнатися більше, відвідайте інструкцію <a href=\"{APACHE_LINK}\" target=\"_blank\">сервер Apache конфігурація для EspoCRM</a>.<br><br>",
-                "windows": "<br><br> <h4>1. Знайдіть файл httpd.conf.</h4>Зазвичай його можна знайти в папці під назвою \"conf\", \"config\" або щось подібне.<br><br><h4>2. Відредагуйте файл httpd.conf.</h4> У файлі httpd.conf розкоментуйте рядок <code>{WINDOWS_APACHE1}</code> (видаліть знак «#» перед рядком).<br>< br><h4>3. Перевірте інші параметри.</h4>Також перевірте, чи не закоментовано рядок <code>ClearModuleList</code> і переконайтеся, що рядок <code>AddModule mod_rewrite.c</code> не закоментовано."
+                "linux": "<br><br><h4>1. Увімкнути \"mod_rewrite\".</h4>Щоб увімкнути <i>mod_rewrite</i>, виконайте ці команди в терміналі:<br><br><pre>{APACHE1}</pre><hr><h4>2. Якщо попередній крок не допоміг, спробуйте ввімкнути підтримку .htaccess.</h4> Додайте/відредагуйте налаштування конфігурації сервера <code>{APACHE2_PATH1}</code> або <code>{APACHE2_PATH2}</code> (або <code>{APACHE2_PATH3}</code>):<br><br><pre>{APACHE2}</pre>\n  Після цього запустіть цю команду в терміналі:<br><br><pre>{APACHE3}</pre><hr><h4>3. Якщо попередній крок не допоміг, спробуйте додати шлях RewriteBase.</h4>Відкрийте файл <code>{API_PATH}.htaccess</code> і замініть такий рядок:<br><br><pre>{APACHE4}</pre>До<br><br><pre>{APACHE5}</pre><hr>Щоб дізнатися більше, відвідайте інструкцію <a href=\"{APACHE_LINK}\" target=\"_blank\">Налаштування сервера Apache для EspoCRM</a>.<br><br>",
+                "windows": "<br><br> <h4>1. Знайдіть файл httpd.conf.</h4>Зазвичай його можна знайти в папці під назвою \"conf\", \"config\" або щось подібне.<br><br><h4>2. Відредагуйте файл httpd.conf.</h4> У файлі httpd.conf розкоментуйте рядок <code>{WINDOWS_APACHE1}</code> (видаліть знак «#» перед рядком).<br><br><h4>3. Перевірте інші параметри.</h4>Також перевірте, чи не закоментовано рядок <code>ClearModuleList</code> і переконайтеся, що рядок <code>AddModule mod_rewrite.c</code> не закоментовано."
             },
             "nginx": {
-                "linux": "<br> Додайте цей код до файлу конфігурації вашого сервера Nginx <code>{NGINX_PATH}</code> у розділі \"сервер\":<br><br><pre>{NGINX}</pre> <br> Для отримання додаткової інформації перегляньте інструкцію <a href=\"{NGINX_LINK}\" target=\"_blank\">Налаштування сервера Nginx для EspoCRM</a>.<br><br>"
+                "linux": "<br> Додайте цей код до файлу конфігурації вашого сервера Nginx <code>{NGINX_PATH}</code> у розділі \"server\":<br><br><pre>{NGINX}</pre> <br> Для отримання додаткової інформації перегляньте інструкцію <a href=\"{NGINX_LINK}\" target=\"_blank\">Налаштування сервера Nginx для EspoCRM</a>.<br><br>"
             }
         }
     },

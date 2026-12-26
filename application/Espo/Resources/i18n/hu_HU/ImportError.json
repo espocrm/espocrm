@@ -1,0 +1,24 @@
+{
+    "fields": {
+        "type": "Típus",
+        "validationFailures": "Ellenőrzési hibák",
+        "import": "Importálás",
+        "rowIndex": "Sor indexe",
+        "exportRowIndex": "Exportsor indexe",
+        "lineNumber": "Sorszám",
+        "exportLineNumber": "Exportsor száma",
+        "row": "Sor",
+        "entityType": "Entitástípus"
+    },
+    "options": {
+        "type": {
+            "Validation": "Ellenőrzés",
+            "Access": "Hozzáférés",
+            "Not-Found": "Nem található"
+        }
+    },
+    "tooltips": {
+        "lineNumber": "A sor száma az eredeti CSV-ben.",
+        "exportLineNumber": "A sor száma az exportált CSV-ben."
+    }
+}

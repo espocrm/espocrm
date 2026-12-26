@@ -13,5 +13,8 @@
         "Create PortalRole": "Створити роль порталу",
         "Scope Level": "Рівень області дії",
         "Field Level": "Рівень поля"
+    },
+    "messages": {
+        "cannotRemoveWithUsers": "Неможливо видалити роль, оскільки вона має користувачів."
     }
 }

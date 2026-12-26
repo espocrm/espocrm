@@ -9,6 +9,7 @@
         "log": "Protokol"
     },
     "labels": {
+        "As often as possible": "Tak často, ako je to možné",
         "Create ScheduledJob": "Vytvoriť plánovaný beh"
     },
     "options": {
@@ -19,11 +20,13 @@
             "SendEmailReminders": "Poslať emailovú pripomienku",
             "AuthTokenControl": "Ovládanie Auth Tokenu",
             "SendEmailNotifications": "Poslať emailové upozornenia",
-            "CheckNewVersion": "Skontroluj novú verziu"
+            "CheckNewVersion": "Skontroluj novú verziu",
+            "ProcessWebhookQueue": "Spracovať frontu webhookov",
+            "SendScheduledEmails": "Odoslať naplánované emaily"
         },
         "cronSetup": {
-            "linux": "Poznámka: Pridajte tento riadok do súbru crontab-u, aby fungovali plánované behy Espo",
-            "mac": "Poznámka: Pridajte tento riadok do súbru crontab-u, aby fungovali plánované behy Espo",
+            "linux": "Poznámka: Pridajte tento riadok do súboru crontab-u, aby fungovali plánované behy Espo:",
+            "mac": "Poznámka: Pridajte tento riadok do súboru crontab-u, aby fungovali plánované behy Espo:",
             "windows": "Poznámka: Vytvorte dávkový súbor s nasledujúcimi príkazmi, aby fungovali plánované behy Espo v Plánovaných úlohách Windows",
             "default": "Poznámka: Pridajte tento príkaz do Cron Job (Scheduled Task)"
         },
@@ -31,5 +34,8 @@
             "Active": "Aktívny",
             "Inactive": "Neaktívny"
         }
+    },
+    "tooltips": {
+        "scheduling": "Notácia crontab. Určuje frekvenciu spúšťania behu.\n\n`*/5 * * * *` - každých 5 minút\n\n`0 */2 * * *` - každé 2 hodiny\n\n`30 1 * * *` - raz denne o 01:30\n\n`0 0 1 * *` - prvý deň v mesiaci"
     }
 }

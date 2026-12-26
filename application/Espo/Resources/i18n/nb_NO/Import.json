@@ -11,15 +11,15 @@
         "Created": "Opprettet",
         "Updated": "Oppdatert",
         "Result": "Resultat",
-        "Show records": "Vis oppføring",
+        "Show records": "Vis oppføringer",
         "Remove Duplicates": "Fjern duplikater",
         "importedCount": "Importert (antall)",
         "duplicateCount": "Duplikater (antall)",
         "updatedCount": "Oppdatert (antall)",
         "Create Only": "Bare opprett",
-        "Create and Update": "Opprett & oppdater",
+        "Create and Update": "Opprett og oppdater",
         "Update Only": "Bare oppdater",
-        "Update by": "Oppdatert av",
+        "Update by": "Oppdater etter",
         "Set as Not Duplicate": "Endre til 'ikke duplikat'",
         "File (CSV)": "Fil (CSV)",
         "First Row Value": "Verdi for første rad",
@@ -28,7 +28,7 @@
         "Field": "Felt",
         "What to Import?": "Hva skal importeres?",
         "Entity Type": "Enhetstype",
-        "What to do?": "Hva må gjøres?",
+        "What to do?": "Hva skal gjøres?",
         "Parameters": "Parametere",
         "Header Row": "Overskriftsrad",
         "Person Name Format": "Format for personnavn",
@@ -38,7 +38,7 @@
         "Field Delimiter": "Skilletegn for felt",
         "Date Format": "Datoformat",
         "Decimal Mark": "Desimaltegn",
-        "Text Qualifier": "Tekstkvalifisering",
+        "Text Qualifier": "Tekstkvalifikator",
         "Time Format": "Tidsformat",
         "Currency": "Valuta",
         "Preview": "Forhåndsvisning",
@@ -51,7 +51,7 @@
         "Duplicates": "Duplikater",
         "Skip searching for duplicates": "Dropp å søke etter duplikater",
         "Timezone": "Tidssone",
-        "Remove Import Log": "Fjern importerings log",
+        "Remove Import Log": "Fjern importlogg",
         "New Import": "Ny import",
         "Import Results": "Importresultater",
         "Run Manually": "Kjør manuelt",
@@ -90,14 +90,14 @@
             "Standby": "Ventemodus",
             "Pending": "Venter",
             "In Process": "Behandles",
-            "Complete": "Komplett"
+            "Complete": "Fullført"
         },
         "personNameFormat": {
             "f l": "Fornavn Etternavn",
             "l f": "Etternavn Fornavn",
-            "f m l": "Fornavn Melomnavn Etternavn",
+            "f m l": "Fornavn Mellomnavn Etternavn",
             "l f m": "Etternavn Fornavn Mellomnavn",
-            "l, f": "Etternavn, fornavn"
+            "l, f": "Etternavn, Fornavn"
         }
     },
     "strings": {

@@ -5,22 +5,27 @@
     "fields": {
         "timeZone": "タイムゾーン",
         "timeRanges": "勤務スケジュール",
-        "weekday0": "太陽",
-        "weekday1": "月曜日",
+        "weekday0": "日曜",
+        "weekday1": "月曜",
         "weekday2": "火曜",
         "weekday3": "水曜",
         "weekday4": "木曜",
         "weekday5": "金曜",
-        "weekday6": "土",
+        "weekday6": "土曜",
         "weekday0TimeRanges": "日曜日のスケジュール",
         "weekday1TimeRanges": "月曜日のスケジュール",
         "weekday2TimeRanges": "火曜スケジュール",
         "weekday3TimeRanges": "水曜日のスケジュール",
         "weekday4TimeRanges": "木曜日のスケジュール",
         "weekday5TimeRanges": "金曜スケジュール",
-        "weekday6TimeRanges": "土曜日のスケジュール"
+        "weekday6TimeRanges": "土曜日のスケジュール",
+        "isDefault": "デフォルト"
     },
     "links": {
+        "users": "ユーザー",
         "ranges": "例外"
+    },
+    "tooltips": {
+        "isDefault": "このカレンダーがシステムのデフォルトかどうかを示します。デフォルトの勤務時間カレンダーは「管理」>「設定」>「勤務時間カレンダー」で設定できます。"
     }
 }

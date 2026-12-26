@@ -1,6 +1,7 @@
 {
     "labels": {
-        "Revert Import": "反向导入",
+        "New import with same params": "使用相同参数新建导入",
+        "Revert Import": "撤销导入",
         "Return to Import": "返回导入",
         "Run Import": "运行导入",
         "Back": "返回",
@@ -18,7 +19,7 @@
         "Create Only": "仅创建",
         "Create and Update": "创建和更新",
         "Update Only": "仅更新",
-        "Update by": "更新者",
+        "Update by": "更新依据",
         "Set as Not Duplicate": "设置为不重复",
         "File (CSV)": "文件(CSV)",
         "First Row Value": "第一行值",
@@ -28,11 +29,15 @@
         "What to Import?": "要导入什么？",
         "Entity Type": "实体类型",
         "What to do?": "做什么？",
+        "Parameters": "参数",
         "Header Row": "标题行",
         "Person Name Format": "人名格式",
+        "John Smith": "John Smith",
+        "Smith John": "Smith John",
+        "Smith, John": "Smith, John",
         "Field Delimiter": "字段分隔符",
         "Date Format": "日期格式",
-        "Decimal Mark": "十进制标志",
+        "Decimal Mark": "小数点",
         "Text Qualifier": "文本限定符",
         "Time Format": "时间格式",
         "Currency": "货币",
@@ -43,22 +48,31 @@
         "Double Quote": "双引号",
         "Single Quote": "单引号",
         "Imported": "已导入",
-        "Duplicates": "副本",
-        "Skip searching for duplicates": "跳过重复项",
+        "Duplicates": "重复项",
+        "Skip searching for duplicates": "跳过重复项搜索",
         "Timezone": "时区",
         "Remove Import Log": "删除导入日志",
-        "New Import": "新的导入",
-        "Import Results": "导入结果"
+        "New Import": "新建导入",
+        "Import Results": "导入结果",
+        "Run Manually": "手动运行",
+        "Silent Mode": "静默模式",
+        "Export": "导出"
     },
     "messages": {
+        "importRunning": "正在导入...",
+        "noErrors": "没有错误",
         "utf8": "应该为UTF-8编码",
-        "duplicatesRemoved": "去重",
-        "inIdle": "空闲时执行",
+        "duplicatesRemoved": "重复项已移除",
+        "inIdle": "空闲时执行（适用于大数据；通过 cron）",
         "revert": "这将永久删除所有导入的记录。",
         "removeDuplicates": "这将永久删除所有被识别为重复的导入记录。",
         "confirmRevert": "这将永久删除所有导入的记录。你确定？",
         "confirmRemoveDuplicates": "这将永久删除所有被识别为重复的导入记录。你确定？",
+        "confirmRemoveImportLog": "这将删除导入日志。将保留所有导入的记录。您将无法撤销导入结果。您确定吗？",
         "removeImportLog": "这将删除导入日志。将保留所有导入的记录。如果您确定导入没问题，请使用它。"
+    },
+    "params": {
+        "phoneNumberCountry": "电话国家代码"
     },
     "fields": {
         "file": "文件",
@@ -68,11 +82,31 @@
         "updated": "已更新记录",
         "status": "状态"
     },
+    "links": {
+        "errors": "错误"
+    },
     "options": {
         "status": {
             "Failed": "已失败",
+            "Standby": "待命",
+            "Pending": "等待中",
             "In Process": "处理中",
             "Complete": "完成"
+        },
+        "personNameFormat": {
+            "f l": "名 姓",
+            "l f": "姓 名",
+            "f m l": "名 中间名 姓",
+            "l f m": "姓 名 中间名",
+            "l, f": "姓, 名"
         }
+    },
+    "strings": {
+        "commandToRun": "要运行的命令（通过命令行）",
+        "saveAsDefault": "保存为默认"
+    },
+    "tooltips": {
+        "manualMode": "如果勾选，则需要通过命令行手动运行导入。设置导入后将显示命令。",
+        "silentMode": "将跳过大部分保存后脚本，不会创建信息流备注。导入将运行得更快。"
     }
 }

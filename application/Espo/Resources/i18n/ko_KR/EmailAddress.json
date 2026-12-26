@@ -1,0 +1,15 @@
+{
+    "labels": {
+        "Primary": "기본",
+        "Opted Out": "수신 거부",
+        "Invalid": "유효하지 않음"
+    },
+    "fields": {
+        "optOut": "수신 거부",
+        "invalid": "유효하지 않음",
+        "lower": "소문자 이름"
+    },
+    "presetFilters": {
+        "orphan": "연결되지 않음"
+    }
+}

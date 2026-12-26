@@ -5,25 +5,26 @@
         "data": "数据",
         "campaign": "营销活动",
         "parent": "目标",
-        "object": "目的",
+        "object": "对象",
         "application": "应用",
         "queueItem": "队列项",
         "stringData": "字符串数据",
         "stringAdditionalData": "字符串附加数据",
-        "isTest": "测试"
+        "isTest": "是测试"
     },
     "links": {
         "queueItem": "队列项",
         "parent": "关联",
-        "object": "目的"
+        "object": "对象",
+        "campaign": "营销活动"
     },
     "options": {
         "action": {
-            "Sent": "发送",
-            "Opened": "开业",
+            "Sent": "已发送",
+            "Opened": "已打开",
             "Opted Out": "已退订",
-            "Bounced": "退回",
-            "Clicked": "点击",
+            "Bounced": "已退回",
+            "Clicked": "已点击",
             "Lead Created": "已创建的潜在客户",
             "Opted In": "已订阅"
         }
@@ -32,11 +33,11 @@
         "All": "全部"
     },
     "presetFilters": {
-        "sent": "发送",
-        "opened": "打开",
+        "sent": "已发送",
+        "opened": "已打开",
         "optedOut": "已退订",
         "optedIn": "已订阅",
-        "bounced": "反弹",
+        "bounced": "已退回",
         "clicked": "已点击",
         "leadCreated": "已创建潜在客户"
     }

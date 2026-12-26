@@ -2,8 +2,9 @@
     "labels": {
         "Fields": "Champs",
         "Relationships": "Relations",
-        "Layouts": "Dispositions d'écran",
+        "Layouts": "Mises en page",
         "Schedule": "Emploi du temps",
+        "Log": "Journal",
         "Formula": "Formule",
         "Parameters": "Paramètres"
     },
@@ -27,7 +28,9 @@
         "disabled": "Désactivé",
         "textFilterFields": "Champs de filtre textuel",
         "audited": "Contrôlé",
+        "auditedForeign": "Audité côté externe",
         "statusField": "Champ d'État",
+        "beforeSaveCustomScript": "Script personnalisé avant enregistrement",
         "beforeSaveApiScript": "API avant le script d'enregistrement",
         "color": "Couleur",
         "kanbanViewMode": "Vue Kanban",
@@ -35,21 +38,24 @@
         "iconClass": "Icône",
         "countDisabled": "Désactiver le compteur de lignes",
         "fullTextSearch": "Recherche du texte complet",
-        "parentEntityTypeList": "Types de Fonctionnalités parentes",
+        "parentEntityTypeList": "Types d'entités parentes",
         "foreignLinkEntityTypeList": "Liens externes",
         "optimisticConcurrencyControl": "Contrôle optimiste de la concurrence",
         "preserveAuditLog": "Préserver le journal d'audit",
         "updateDuplicateCheck": "Vérification des doublons lors de la mise à jour",
-        "duplicateCheckFieldList": "Champs de contrôle en double",
+        "duplicateCheckFieldList": "Champs de contrôle des doublons",
         "stars": "Etoiles",
-        "layout": "Thème",
+        "layout": "Mise en page",
         "selectFilter": "Sélectionner un Filtre",
         "author": "Auteur",
         "primaryFilters": "Filtres Primaires",
         "assignedUsers": "Plusieurs utilisateurs assignés",
         "collaborators": "Collaborateurs",
         "aclContactLink": "Lien de contact ACL",
-        "aclAccountLink": "Lien du compte ACL"
+        "aclAccountLink": "Lien du compte ACL",
+        "categories": "Catégories",
+        "lockable": "Verrouillable",
+        "transactionalSave": "Enregistrement transactionnel"
     },
     "options": {
         "type": {
@@ -82,14 +88,20 @@
         "nameIsAlreadyUsed": "Le nom '{name}' est déjà utilisé.",
         "nameIsNotAllowed": "Le nom '{name}' n'est pas autorisé.",
         "nameIsTooLong": "Le nom est trop long",
-        "confirmRemove": "Êtes-vous sûr de vouloir supprimer ce type de Fonctionnalité du système ?",
-        "entityCreated": "La Fonctionnalités a bien été créée",
+        "confirmRemove": "Êtes-vous sûr de vouloir supprimer ce type d'entité du système ?",
+        "entityCreated": "L'entité a bien été créée",
         "linkAlreadyExists": "Conflit : lien déjà existant.",
         "linkConflict": "Conflit de nom : un lien ou un champ portant ce nom existe déjà.",
         "beforeSaveCustomScript": "Un script appelé à chaque fois avant la sauvegarde d'une entité. À utiliser pour définir les champs calculés.",
-        "beforeSaveApiScript": "Un script appelé sur les requêtes API de création et de mise à jour avant qu'une entité ne soit sauvegardée. À utiliser pour la validation personnalisée et la vérification des doublons."
+        "beforeSaveApiScript": "Un script appelé sur les requêtes API de création et de mise à jour avant qu'une entité ne soit sauvegardée. À utiliser pour la validation personnalisée et la vérification des doublons.",
+        "cannotEnablePipelinesWithNoStatusField": "Les pipelines ne peuvent pas être activés car le type d'entité n'a pas de champ de statut. Créez un champ Énumération pour le statut si nécessaire, puis sélectionnez-le dans le paramètre Champ d'État.",
+        "cannotEnableCategoriesWithKanbanViewMode": "Les catégories ne sont pas compatibles avec la vue Kanban. Désactivez l'une ou l'autre."
     },
     "tooltips": {
+        "pipelines": "Active plusieurs pipelines. Les pipelines peuvent être configurés dans Administration > Pipelines.",
+        "transactionalSave": "Les enregistrements et suppressions seront effectués dans des transactions de base de données.",
+        "lockable": "Permet de verrouiller des enregistrements.",
+        "categories": "Active l'arborescence des catégories. Les enregistrements peuvent être placés dans des catégories.",
         "aclContactLink": "Le lien avec le contact à utiliser lors de l'application du contrôle d'accès pour les utilisateurs du portail.",
         "aclAccountLink": "Le lien avec le compte à utiliser pour appliquer le contrôle d'accès aux utilisateurs du portail.",
         "collaborators": "La possibilité de partager des enregistrements avec des utilisateurs spécifiques.",
@@ -102,13 +114,20 @@
         "statusField": "Les mises à jour de ce champ sont inscrites dans le Flux.",
         "textFilterFields": "Champs utilisés lors de recherches textuelles.",
         "stream": "Si l'entité dispose du flux.",
-        "disabled": "Vérifiez que vous n'ayez pas besoin de cette Fonctionnalité dans votre système.",
+        "disabled": "Cochez si vous n'avez pas besoin de cette entité dans votre système.",
         "linkAudited": "La création d'un enregistrement lié et la liaison avec l'enregistrement existant seront consignées dans le flux.",
         "linkMultipleField": "Le champ de Liens multiples est très utile à la création de relations. Mais ne l'utilisez pas si un trop grand nombre d'éléments sont reliés.",
         "linkSelectFilter": "Un filtre primaire à appliquer par défaut lors de la sélection d'un enregistrement.",
         "entityType": "Base Plus - ajoute les volets Activités, Historique et Tâches.\n\nÉvènement - est disponible dans les volets Calendrier and Activités.",
         "countDisabled": "Le nombre total ne sera pas affiché en vue Liste. Cela peut faire baisser les temps de chargement quand la base de données est grande.",
         "fullTextSearch": "Une reconstruction est requise.",
-        "linkParamReadOnly": "Un lien en lecture seule ne peut pas être modifié via les requêtes API link et unlink. Il est impossible de lier ou délier des enregistrements via le panneau de relations. Cependant, il reste possible de modifier ces liens via les champs link et link-multiple."
+        "linkParamReadOnly": "Un lien en lecture seule ne peut pas être modifié via les requêtes API link et unlink. Il est impossible de lier ou délier des enregistrements via le panneau de relations. Cependant, il reste possible de modifier ces liens via les champs link et link-multiple.",
+        "linkParamCascadeRemoval": "Si activé, lorsqu'un enregistrement parent est supprimé, les enregistrements liés associés seront également supprimés."
+    },
+    "entityNameParts": {
+        "Category": "Catégorie"
+    },
+    "entityNamePartsPlural": {
+        "Category": "Catégories"
     }
 }

@@ -1,0 +1,1 @@
+Lemondva: {{entityTypeLowerFirst}} '{{name}}'

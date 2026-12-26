@@ -1,1 +1,1 @@
-EspoCRM felhasználói hozzáférési információ
+EspoCRM portál hozzáférési adatok

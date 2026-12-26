@@ -6,7 +6,8 @@
     },
     "fields": {
         "optOut": "Désinscrit",
-        "invalid": "Invalide"
+        "invalid": "Invalide",
+        "lower": "Nom en minuscules"
     },
     "presetFilters": {
         "orphan": "Orphelin"

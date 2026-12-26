@@ -1,0 +1,12 @@
+{
+    "layouts": {
+        "detailConvert": "המרת ליד",
+        "listForAccount": "רשימה (עבור חשבון)",
+        "listForContact": "רשימה (עבור איש קשר)"
+    },
+    "templates": {
+        "invitation": "הזמנה",
+        "reminder": "תזכורת",
+        "cancellation": "ביטול"
+    }
+}

@@ -1,5 +1,16 @@
 {
     "messages": {
-        "infoSyntax": "可用 Markdown 语法"
+        "infoMention": "输入 **@username** 可在帖子中提及用户。",
+        "infoSyntax": "可用 Markdown 语法",
+        "couldNotAddFollowerUserHasNoAccessToStream": "无法将用户“{userName}”添加为关注者。该用户没有对此记录的“信息流”访问权限。"
+    },
+    "syntaxItems": {
+        "code": "代码",
+        "multilineCode": "多行代码",
+        "strongText": "加粗文本",
+        "emphasizedText": "强调文本",
+        "deletedText": "已删除文本",
+        "blockquote": "引用块",
+        "link": "链接文本"
     }
 }

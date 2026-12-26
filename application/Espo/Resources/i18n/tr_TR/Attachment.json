@@ -7,14 +7,15 @@
         "field": "Alan",
         "sourceId": "Kaynak Kimliği",
         "storage": "Depolama",
-        "size": "Boyut (bytes)"
+        "size": "Boyut (bytes)",
+        "isBeingUploaded": "Yükleniyor mu?"
     },
     "options": {
         "role": {
             "Attachment": "Ek",
             "Inline Attachment": "Satır İçi Ek",
-            "Import File": "İçeri al",
-            "Export File": "Dışarı Çıkart",
+            "Import File": "İçe Aktarma Dosyası",
+            "Export File": "Dışa Aktarma Dosyası",
             "Mail Merge": "Posta Birleştirme",
             "Mass Pdf": "Toplu PDF"
         }

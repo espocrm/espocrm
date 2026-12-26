@@ -6,8 +6,13 @@
         "teams": "Équipes",
         "users": "Utilisateurs",
         "portals": "Portails",
+        "isGlobal": "Est global",
+        "isInternal": "Interne (pour les utilisateurs internes)",
         "isPinned": "Est Epinglé",
-        "createdByGender": "Créé par Gender"
+        "related": "Lié à",
+        "createdByGender": "Créé par (genre)",
+        "data": "Données",
+        "number": "Numéro"
     },
     "filters": {
         "all": "Tous",
@@ -17,7 +22,7 @@
     },
     "options": {
         "targetType": {
-            "self": "Autonome",
+            "self": "Soi-même",
             "users": "Utilisateurs",
             "teams": "Équipes",
             "all": "Tous les utilisateurs internes",
@@ -28,15 +33,16 @@
             "Create": "Créer",
             "CreateRelated": "Créer associé",
             "Update": "Mise à jour",
+            "Status": "Statut",
             "Assign": "Attribution",
             "Relate": "Attacher",
             "Unrelate": "Détacher",
             "EmailReceived": "eMail reçu",
-            "EmailSent": "eMail envoyé\n"
+            "EmailSent": "eMail envoyé"
         }
     },
     "labels": {
-        "View Posts": "Afficher les posts\n",
+        "View Posts": "Afficher les posts",
         "View Attachments": "Voir les pièces jointes",
         "View Activity": "Afficher l'activité",
         "Pin": "Epingler",
@@ -52,7 +58,7 @@
         "portals": "Portails",
         "attachments": "Attachés",
         "superParent": "Super parent",
-        "related": "Apparenté, relié, connexe"
+        "related": "Lié à"
     },
     "otherFields": {
         "to": "À"

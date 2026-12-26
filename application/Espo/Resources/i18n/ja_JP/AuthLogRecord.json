@@ -4,24 +4,24 @@
         "ipAddress": "IPアドレス",
         "requestTime": "リクエスト時間",
         "createdAt": "リクエスト日時",
-        "isDenied": "拒否されました",
+        "isDenied": "拒否",
         "denialReason": "拒否理由",
         "portal": "ポータル",
         "user": "ユーザー",
-        "authToken": "認証トークンが作成されました",
+        "authToken": "作成された認証トークン",
         "requestUrl": "リクエストURL",
         "requestMethod": "リクエスト方法",
-        "authTokenIsActive": "認証トークンはアクティブです",
+        "authTokenIsActive": "認証トークンがアクティブ",
         "authenticationMethod": "認証方法"
     },
     "links": {
-        "authToken": "認証トークンが作成されました",
+        "authToken": "作成された認証トークン",
         "user": "ユーザー",
         "portal": "ポータル",
         "actionHistoryRecords": "行動履歴"
     },
     "presetFilters": {
-        "denied": "拒否されました",
+        "denied": "拒否",
         "accepted": "承認済み"
     },
     "options": {
@@ -33,7 +33,7 @@
             "IS_NOT_PORTAL_USER": "ポータルユーザーではありません",
             "USER_IS_NOT_IN_PORTAL": "ユーザーはポータルに関連していません",
             "IS_SYSTEM_USER": "システムユーザーです",
-            "FORBIDDEN": "禁断"
+            "FORBIDDEN": "禁止"
         }
     }
 }

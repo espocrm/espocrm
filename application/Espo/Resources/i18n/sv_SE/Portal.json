@@ -6,25 +6,30 @@
         "portalRoles": "Roller",
         "isActive": "Är aktiv",
         "isDefault": "Är standard",
-        "tabList": "Tabblista",
-        "quickCreateList": "Snabb skapa en lista",
+        "tabList": "Fliklista",
+        "applicationName": "Applikationsnamn",
+        "quickCreateList": "Snabbskapa-lista",
         "theme": "Tema",
         "language": "Språk",
-        "dashboardLayout": "Dashboard layout",
+        "dashboardLayout": "Dashboardlayout",
         "dateFormat": "Datumformat",
         "timeFormat": "Tidsformat",
         "timeZone": "Tidszon",
         "weekStart": "Första veckodagen",
         "defaultCurrency": "Standardvaluta",
-        "layoutSet": "Layoutupsättning",
+        "layoutSet": "Layoutuppsättning",
+        "authenticationProvider": "Autentiseringsleverantör",
         "customUrl": "Anpassad URL",
-        "customId": "Anpassat-ID"
+        "customId": "Anpassat ID",
+        "authTokenLifetime": "Livslängd för auth-token (timmar)",
+        "authTokenMaxIdleTime": "Max inaktiv tid för auth-token (timmar)"
     },
     "links": {
         "users": "Användare",
         "portalRoles": "Roller",
-        "layoutSet": "Layoutupsättning",
-        "notes": "Noteringar"
+        "layoutSet": "Layoutuppsättning",
+        "authenticationProvider": "Autentiseringsleverantör",
+        "notes": "Anteckningar"
     },
     "tooltips": {
         "layoutSet": "Ger möjligheten att ha layouter som skiljer sig från standard.",

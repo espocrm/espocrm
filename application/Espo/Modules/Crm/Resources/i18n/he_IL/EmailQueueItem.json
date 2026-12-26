@@ -1,0 +1,29 @@
+{
+    "fields": {
+        "name": "שם",
+        "status": "סטטוס",
+        "target": "יעד",
+        "sentAt": "תאריך שליחה",
+        "attemptCount": "ניסיונות",
+        "emailAddress": "כתובת דוא\"ל",
+        "massEmail": "דיוור המוני",
+        "isTest": "בדיקה"
+    },
+    "links": {
+        "target": "יעד",
+        "massEmail": "דיוור המוני"
+    },
+    "options": {
+        "status": {
+            "Pending": "ממתין",
+            "Sent": "נשלח",
+            "Failed": "נכשל",
+            "Sending": "שולח"
+        }
+    },
+    "presetFilters": {
+        "pending": "ממתין",
+        "sent": "נשלח",
+        "failed": "נכשל"
+    }
+}

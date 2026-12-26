@@ -2,26 +2,28 @@
     "fields": {
         "name": "Nome",
         "status": "Stato",
+        "target": "Destinatario",
         "sentAt": "Data invio",
-        "attemptCount": "Prove",
+        "attemptCount": "Tentativi",
         "emailAddress": "Indirizzo email",
         "massEmail": "Email Massiva",
         "isTest": "È un test"
     },
     "links": {
+        "target": "Destinatario",
         "massEmail": "Email Massiva"
     },
     "options": {
         "status": {
             "Pending": "In Attesa",
             "Sent": "Inviata",
-            "Failed": "Fallito",
-            "Sending": "Invio"
+            "Failed": "Fallita",
+            "Sending": "Invio in corso"
         }
     },
     "presetFilters": {
         "pending": "In Attesa",
         "sent": "Inviata",
-        "failed": "Fallito"
+        "failed": "Fallita"
     }
 }

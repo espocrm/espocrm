@@ -1,0 +1,20 @@
+{
+    "labels": {
+        "Create AddressCountry": "Skapa adressland",
+        "Populate": "Fyll i"
+    },
+    "fields": {
+        "code": "Kod",
+        "isPreferred": "Är föredraget"
+    },
+    "tooltips": {
+        "code": "ISO 3166-1 alpha-2-kod.",
+        "isPreferred": "Föredragna länder visas först i listan."
+    },
+    "messages": {
+        "confirmPopulateDefaults": "Alla befintliga länder tas bort och standardlistan över länder skapas. Det går inte att ångra åtgärden.\n\nÄr du säker?"
+    },
+    "strings": {
+        "populateDefaults": "Fyll i med standardlistan över länder"
+    }
+}

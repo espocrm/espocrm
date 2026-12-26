@@ -2,6 +2,8 @@
     "fields": {
         "width": "Largeur",
         "link": "Lien",
+        "notSortable": "Non triable",
+        "align": "Alignement",
         "panelName": "Nom du volet",
         "sticked": "Coller en haut",
         "isMuted": "Couleur atténuée",
@@ -10,8 +12,8 @@
         "noLabel": "Pas d'étiquette",
         "dynamicLogicVisible": "Conditions rendant le volet visible",
         "dynamicLogicStyled": "Conditions qui déterminent l'application du style",
-        "tabLabel": "Étiquette de tabulation",
-        "tabBreak": "Rupture de tabulation",
+        "tabLabel": "Libellé de l'onglet",
+        "tabBreak": "Séparation d'onglet",
         "noteText": "texte de la note",
         "noteStyle": "Style de la note"
     },
@@ -29,25 +31,25 @@
     },
     "labels": {
         "New panel": "Nouveau volet",
-        "Layout": "Disposition"
+        "Layout": "Mise en page"
     },
     "messages": {
-        "alreadyExists": "Le thème `{name}` existe déjà.",
-        "createInfo": "Les présentations de listes personnalisées peuvent être utilisées par les panneaux de relations.",
-        "cantBeEmpty": "Le thème ne peut être vide.",
+        "alreadyExists": "La mise en page `{name}` existe déjà.",
+        "createInfo": "Les mises en page de liste personnalisées peuvent être utilisées par les panneaux de relations.",
+        "cantBeEmpty": "La mise en page ne peut pas être vide.",
         "fieldsIncompatible": "Les champs ne peuvent pas figurer ensemble sur la mise en page :  {fields}."
     },
     "tooltips": {
-        "noteText": "Un texte à afficher dans le panneau. La démarque est prise en charge.",
-        "tabBreak": "Une tabulation séparée pour le panneau et tous les panneaux suivants jusqu'à la prochaine coupure de tabulation.",
+        "noteText": "Un texte à afficher dans le panneau. Markdown est pris en charge.",
+        "tabBreak": "Un onglet séparé pour le panneau et tous les panneaux suivants jusqu'à la prochaine séparation d'onglet.",
         "noLabel": "Ne pas afficher d'étiquette de colonne dans l'en-tête.",
         "notSortable": "Désactiver la possibilité de trier par colonne.",
         "width": "Une largeur de colonne. Il est recommandé d'avoir une colonne sans largeur spécifiée, généralement il s'agit du champ *Nom*.",
         "sticked": "Le panneau se collera au panneau du dessus. Il n'y a pas d'espace entre les panneaux.",
-        "hiddenPanel": "\nVous devez cliquer sur 'Afficher plus' pour voir le panneau.",
-        "panelStyle": "Une couleur  de la palette.",
+        "hiddenPanel": "Vous devez cliquer sur 'Afficher plus' pour voir le panneau.",
+        "panelStyle": "Une couleur du volet.",
         "dynamicLogicVisible": "S’il est défini, le panneau sera masqué sauf si la condition est remplie.",
         "dynamicLogicStyled": "Une couleur sera appliquée si une condition spécifique est remplie. La couleur est définie par le paramètre *Style*.",
-        "link": "Si cette case est cochée, une valeur de champ sera affichée sous forme de lien pointant vers la vue détaillée de l'enregistrement. Habituellement, il est utilisé pour les champs * Nom *."
+        "link": "Si cette case est cochée, une valeur de champ sera affichée sous forme de lien pointant vers la vue détaillée de l'enregistrement. Habituellement, il est utilisé pour les champs *Nom*."
     }
 }

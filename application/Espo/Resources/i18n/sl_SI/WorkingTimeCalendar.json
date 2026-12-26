@@ -1,1 +1,31 @@
-{}
+{
+    "labels": {
+        "Create WorkingTimeCalendar": "Ustvari koledar"
+    },
+    "fields": {
+        "timeZone": "Časovni pas",
+        "timeRanges": "Razpored delovnega dne",
+        "weekday0": "Ned",
+        "weekday1": "Pon",
+        "weekday2": "Tor",
+        "weekday3": "Sre",
+        "weekday4": "Čet",
+        "weekday5": "Pet",
+        "weekday6": "Sob",
+        "weekday0TimeRanges": "Razpored za nedeljo",
+        "weekday1TimeRanges": "Razpored za ponedeljek",
+        "weekday2TimeRanges": "Razpored za torek",
+        "weekday3TimeRanges": "Razpored za sredo",
+        "weekday4TimeRanges": "Razpored za četrtek",
+        "weekday5TimeRanges": "Razpored za petek",
+        "weekday6TimeRanges": "Razpored za soboto",
+        "isDefault": "Je privzeto"
+    },
+    "links": {
+        "users": "Uporabniki",
+        "ranges": "Izjeme"
+    },
+    "tooltips": {
+        "isDefault": "Pove, ali je ta koledar sistemsko privzet. Privzeti koledar delovnega časa lahko nastavite v: Administracija > Nastavitve > Koledar delovnega časa."
+    }
+}

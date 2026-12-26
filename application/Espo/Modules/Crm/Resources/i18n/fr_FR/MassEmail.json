@@ -46,6 +46,13 @@
         "testSent": "Le message de test est supposé être envoyé"
     },
     "tooltips": {
+        "optOutEntirely": "Les adresses email des destinataires qui se sont désinscrits seront marquées comme désinscrites et ne recevront plus aucun email groupé.",
+        "targetLists": "Cibles devant recevoir les messages.",
+        "excludingTargetLists": "Cibles ne devant pas recevoir les messages.",
         "storeSentEmails": "Les courriels seront stockés dans CRM."
+    },
+    "presetFilters": {
+        "actual": "Actif",
+        "complete": "Terminé"
     }
 }

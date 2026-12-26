@@ -1,8 +1,8 @@
 {
     "fields": {
         "name": "Όνομα",
-        "parent": "Γονείς",
-        "status": "Κατηγορία",
+        "parent": "Γονικό",
+        "status": "Κατάσταση",
         "dateStart": "Ημερομηνία Έναρξης",
         "dateEnd": "Ημερομηνία λήξης",
         "direction": "Κατεύθυνση",
@@ -10,24 +10,25 @@
         "description": "Περιγραφή",
         "users": "Χρήστες",
         "contacts": "Επαφές",
-        "leads": "Ευκαιρίες",
-        "reminders": "Υπενθύμιση",
-        "account": "Λογαριασμός",
-        "acceptanceStatus": "Κατάσταση αποδοχής"
+        "leads": "Δυνητικοί Πελάτες",
+        "reminders": "Υπενθυμίσεις",
+        "account": "Εταιρία",
+        "acceptanceStatus": "Κατάσταση αποδοχής",
+        "uid": "UID"
     },
     "options": {
         "status": {
-            "Planned": "Σχεδιασμένο",
+            "Planned": "Προγραμματισμένη",
             "Held": "Πραγματοποιήθηκε",
-            "Not Held": "Δεν κρατείται"
+            "Not Held": "Δεν Πραγματοποιήθηκε"
         },
         "direction": {
             "Outbound": "Εξερχόμενη",
-            "Inbound": "Εισερχόμενος"
+            "Inbound": "Εισερχόμενη"
         },
         "acceptanceStatus": {
-            "None": "Κανένα",
-            "Accepted": "Αποδεκτός",
+            "None": "Καμία",
+            "Accepted": "Αποδεκτή",
             "Declined": "Απορρίφθηκε",
             "Tentative": "Υπό συζήτηση"
         }
@@ -43,8 +44,8 @@
         "Send Invitations": "Αποστολή Προσκλήσεων"
     },
     "presetFilters": {
-        "planned": "Προγραμματισμένο",
-        "held": "Πραγματοποιημένο",
+        "planned": "Προγραμματισμένες",
+        "held": "Πραγματοποιημένες",
         "todays": "Της Ημέρας"
     }
 }

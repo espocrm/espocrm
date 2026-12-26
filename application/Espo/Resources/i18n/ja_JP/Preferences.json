@@ -13,9 +13,12 @@
         "receiveAssignmentEmailNotifications": "割り当て時のメール通知",
         "receiveMentionEmailNotifications": "投稿内のメンションに関するメール通知",
         "receiveStreamEmailNotifications": "投稿やステータスの更新に関するメール通知",
-        "assignmentNotificationsIgnoreEntityTypeList": "アプリ内課題通知",
-        "assignmentEmailNotificationsIgnoreEntityTypeList": "電子メールによる課題通知",
+        "assignmentNotificationsIgnoreEntityTypeList": "アプリ内割り当て通知",
+        "assignmentEmailNotificationsIgnoreEntityTypeList": "メールによる割り当て通知",
         "reactionNotifications": "反応に関するアプリ内通知",
+        "reactionNotificationsNotFollowed": "フォローしていないレコードのリアクションに関する通知",
+        "notificationGrouping": "通知をグループ化",
+        "notificationSound": "通知音",
         "autoFollowEntityTypeList": "グローバル自動フォロー",
         "signature": "メール署名",
         "dashboardTabList": "タブリスト",
@@ -24,6 +27,7 @@
         "defaultRemindersTask": "タスクのデフォルトのリマインダー",
         "theme": "テーマ",
         "pageContentWidth": "コンテンツの幅",
+        "recordContentWidth": "レコードコンテンツの幅",
         "useCustomTabList": "カスタムタブリスト",
         "addCustomTabs": "カスタムタブを追加する",
         "emailReplyToAllByDefault": "デフォルトで全員にメール返信",
@@ -31,13 +35,14 @@
         "dashboardLocked": "ダッシュボードをロックする",
         "emailReplyForceHtml": "HTML でのメール返信",
         "doNotFillAssignedUserIfNotRequired": "レコード作成時に割り当てられたユーザーを事前入力しない",
-        "followEntityOnStreamPost": "ストリームに投稿した後の自動フォロー記録",
+        "followEntityOnStreamPost": "ストリームに投稿した後にレコードを自動フォローする",
         "followCreatedEntities": "作成されたレコードを自動フォローする",
         "followCreatedEntityTypeList": "特定のエンティティタイプの作成されたレコードを自動フォローする",
+        "followAsCollaborator": "協力者として追加されたときに自動フォローする",
         "emailUseExternalClient": "外部メールクライアントを使用する",
         "textSearchStoringDisabled": "テキストフィルターの保存を無効にする",
         "calendarSlotDuration": "カレンダースロットの期間",
-        "calendarScrollHour": "カレンダーを時間までスクロール"
+        "calendarScrollHour": "カレンダーのスクロール開始時刻"
     },
     "options": {
         "weekStart": {
@@ -45,8 +50,14 @@
             "1": "月曜日"
         },
         "pageContentWidth": {
-            "": "普通",
-            "Wide": "広い"
+            "": "標準",
+            "Wide": "広い",
+            "Full": "全幅"
+        },
+        "recordContentWidth": {
+            "": "標準",
+            "Wide": "広い",
+            "Full": "全幅"
         }
     },
     "labels": {
@@ -57,11 +68,13 @@
         "Reset Dashboard to Default": "ダッシュボードをデフォルトにリセット"
     },
     "tooltips": {
-        "addCustomTabs": "チェックを入れると、カスタムタブがデフォルトタブに追加されますチェックを入れない場合は、デフォルトタブの代わりにカスタムタブが使用されます",
-        "autoFollowEntityTypeList": "選択したエンティティタイプのすべての新規レコード（任意のユーザーによって作成されたもの）を自動的にフォローしますストリーム内の情報を確認し、システム内のすべてのレコードに関する通知を受信できるようになります",
-        "doNotFillAssignedUserIfNotRequired": "レコードを作成すると、フィールドが必須でない限り、割り当てられたユーザーには自身のユーザーが入力されません",
+        "pageContentWidth": "コンテンツ領域の最大幅。「標準」は見やすく、「広い」はリストにより多くの列を表示できます。",
+        "recordContentWidth": "レコード詳細ビュー領域の最大幅。「全幅」はページのコンテンツ領域全体に合わせます。",
+        "addCustomTabs": "チェックを入れると、カスタムタブがデフォルトタブに追加されます。チェックを入れない場合は、デフォルトタブの代わりにカスタムタブが使用されます。",
+        "autoFollowEntityTypeList": "選択したエンティティタイプのすべての新規レコード（任意のユーザーによって作成されたもの）を自動的にフォローします。ストリーム内の情報を確認し、システム内のすべてのレコードに関する通知を受信できるようになります。",
+        "doNotFillAssignedUserIfNotRequired": "新しいレコードを作成するときに、割り当てられたユーザーに自身のユーザーが事前入力されなくなります。割り当てられたユーザーフィールドが必須の場合、このパラメータは効果がありません。",
         "followCreatedEntities": "新しいレコードを作成すると、別のユーザーに割り当てられている場合でも自動的にフォローされます",
-        "followCreatedEntityTypeList": "選択したエンティティ タイプの新しいレコードを作成すると、別のユーザーに割り当てられている場合でも自動的にフォローされます"
+        "followCreatedEntityTypeList": "選択したエンティティタイプのレコードは、割り当て先に関係なく自動的にフォローされます。特定のエンティティタイプのみをフォローする場合に、このパラメータを使用します。"
     },
     "tabFields": {
         "label": "ラベル",

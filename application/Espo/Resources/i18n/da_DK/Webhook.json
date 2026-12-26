@@ -1,1 +1,21 @@
-{}
+{
+    "labels": {
+        "Create Webhook": "Opret webhook"
+    },
+    "fields": {
+        "event": "Begivenhed",
+        "isActive": "Er aktiv",
+        "user": "API-bruger",
+        "entityType": "Entitetstype",
+        "field": "Felt",
+        "secretKey": "Hemmelig nøgle",
+        "skipOwn": "Spring egne over"
+    },
+    "links": {
+        "user": "Bruger",
+        "queueItems": "Køelementer"
+    },
+    "tooltips": {
+        "skipOwn": "Send ikke, hvis begivenheden blev udløst af den bruger, der ejer webhooken."
+    }
+}

@@ -1,6 +1,6 @@
 {
     "labels": {
-        "Converted To": "Converter em",
+        "Converted To": "Convertido para",
         "Create Lead": "Criar Lead",
         "Convert": "Converter",
         "convert": "converter"
@@ -10,7 +10,7 @@
         "emailAddress": "Email",
         "title": "Título",
         "website": "Website",
-        "phoneNumber": "Telemóvel",
+        "phoneNumber": "Telefone",
         "accountName": "Nome de conta",
         "doNotCall": "Não contactar",
         "address": "Endereço",
@@ -28,7 +28,7 @@
         "targetList": "Público Alvo",
         "industry": "Indústria",
         "acceptanceStatus": "Estado de aceitação",
-        "opportunityAmountCurrency": "Moeda da quantidade de oportunidade",
+        "opportunityAmountCurrency": "Moeda do montante da oportunidade",
         "acceptanceStatusMeetings": "Estados de Aceitação (reuniões)",
         "acceptanceStatusCalls": "Estado de Aceitação (chamadas)",
         "originalEmail": "Email original",

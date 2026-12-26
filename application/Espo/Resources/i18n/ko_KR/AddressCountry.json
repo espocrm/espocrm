@@ -1,0 +1,20 @@
+{
+    "labels": {
+        "Create AddressCountry": "주소 국가 생성",
+        "Populate": "채우기"
+    },
+    "fields": {
+        "code": "코드",
+        "isPreferred": "선호됨"
+    },
+    "tooltips": {
+        "code": "ISO 3166-1 알파-2 코드.",
+        "isPreferred": "선호 국가가 선택 목록의 첫 번째에 나타납니다."
+    },
+    "messages": {
+        "confirmPopulateDefaults": "기존 국가가 모두 삭제되고 기본 국가 목록이 생성됩니다. 작업을 되돌릴 수 없습니다.\n\n정말인가요?"
+    },
+    "strings": {
+        "populateDefaults": "기본 국가 목록으로 채우기"
+    }
+}

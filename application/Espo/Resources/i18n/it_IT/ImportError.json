@@ -2,11 +2,11 @@
     "fields": {
         "type": "Tipo",
         "validationFailures": "Errori di Convalida",
-        "import": "Importa",
-        "rowIndex": "Riga Indice",
-        "exportRowIndex": "Riga Indice Esportazione",
-        "lineNumber": "Linea Numero",
-        "exportLineNumber": "Numero della linea di esportazione",
+        "import": "Importazione",
+        "rowIndex": "Indice Riga",
+        "exportRowIndex": "Indice Riga Esportazione",
+        "lineNumber": "Numero Riga",
+        "exportLineNumber": "Numero Riga Esportazione",
         "row": "Riga",
         "entityType": "Entità"
     },

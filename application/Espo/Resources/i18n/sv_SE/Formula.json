@@ -1,0 +1,24 @@
+{
+    "labels": {
+        "Check Syntax": "Kontrollera syntax",
+        "Run": "Kör"
+    },
+    "fields": {
+        "target": "Mål",
+        "targetType": "Måltyp",
+        "script": "Skript",
+        "output": "Utdata",
+        "error": "Fel"
+    },
+    "messages": {
+        "runSuccess": "Kördes utan fel.",
+        "runError": "Fel.",
+        "checkSyntaxSuccess": "Syntaxen är korrekt.",
+        "checkSyntaxError": "Syntaxfel.",
+        "emptyScript": "Skriptet är tomt.",
+        "checkSyntaxErrorPosition": "Rad: `{line}`\nKolumn: `{column}`"
+    },
+    "tooltips": {
+        "output": "Skriv ut värden med funktionen `output\\printLine`."
+    }
+}

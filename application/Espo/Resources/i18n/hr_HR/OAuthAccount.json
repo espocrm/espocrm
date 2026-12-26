@@ -1,0 +1,16 @@
+{
+    "labels": {
+        "Create OAuthAccount": "Napravi OAuth račun",
+        "Connection": "Veza"
+    },
+    "fields": {
+        "provider": "Pružatelj",
+        "hasAccessToken": "Ima pristupni token",
+        "user": "Korisnik",
+        "providerIsActive": "Pružatelj je aktivan",
+        "data": "Podaci"
+    },
+    "links": {
+        "provider": "Pružatelj"
+    }
+}

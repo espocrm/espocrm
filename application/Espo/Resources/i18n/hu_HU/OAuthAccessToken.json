@@ -1,0 +1,27 @@
+{
+    "fields": {
+        "identifier": "Azonosító",
+        "status": "Állapot",
+        "client": "Kliens",
+        "user": "Felhasználó",
+        "expiresAt": "Lejárat",
+        "scopes": "Hatókörök"
+    },
+    "links": {
+        "client": "Kliens",
+        "user": "Felhasználó"
+    },
+    "options": {
+        "status": {
+            "Active": "Aktív",
+            "Revoked": "Visszavonva",
+            "Expired": "Lejárt"
+        }
+    },
+    "massActions": {
+        "revoke": "Visszavonás"
+    },
+    "messages": {
+        "massRevokeDone": "{count} visszavonva"
+    }
+}

@@ -1,11 +1,12 @@
 {
     "layouts": {
-        "detailConvert": "Potansiyele çevir",
+        "detailConvert": "Potansiyeli Dönüştür",
         "listForAccount": "Liste (Hesap için)",
-        "listForContact": "Liste (Kişiler)"
+        "listForContact": "Liste (Kişi için)"
     },
     "templates": {
         "invitation": "Davet",
-        "reminder": "Ratırlatıcı"
+        "cancellation": "İptal",
+        "reminder": "Hatırlatıcı"
     }
 }

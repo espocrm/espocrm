@@ -1,8 +1,9 @@
 {
     "fields": {
         "type": "Typ",
-        "optOut": "Opt-out",
-        "invalid": "Ogiltig"
+        "optOut": "Avregistrerad",
+        "invalid": "Ogiltig",
+        "numeric": "Numeriskt värde"
     },
     "presetFilters": {
         "orphan": "Föräldralös"

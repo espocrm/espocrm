@@ -2,7 +2,7 @@
     "fields": {
         "status": "Estado",
         "executeTime": "Ejecutar el",
-        "executedAt": "Ejecutado en",
+        "executedAt": "Ejecutado el",
         "startedAt": "Iniciado el",
         "attempts": "Intentos restantes",
         "failedAttempts": "Intentos Fallidos",
@@ -23,7 +23,7 @@
         "status": {
             "Pending": "Pendiente",
             "Success": "Exitoso",
-            "Running": "Corriendo",
+            "Running": "En ejecución",
             "Failed": "Falló"
         }
     }

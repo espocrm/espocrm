@@ -5,7 +5,7 @@
         "level": "Livello",
         "exceptionClass": "Classe Eccezione",
         "line": "Linea",
-        "requestMethod": "Tipo di Richiesta",
+        "requestMethod": "Metodo di Richiesta",
         "requestResourcePath": "Percorso Risorsa Richiesta"
     },
     "presetFilters": {

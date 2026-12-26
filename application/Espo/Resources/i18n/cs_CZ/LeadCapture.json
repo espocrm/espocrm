@@ -7,6 +7,7 @@
         "subscribeContactToTargetList": "Přihlaste kontakt, pokud existuje",
         "targetList": "Cílový seznam",
         "fieldList": "Pole těla požadavku",
+        "optInConfirmation": "Dvojité potvrzení přihlášení (Double Opt-In)",
         "optInConfirmationEmailTemplate": "Šablona e-mailu pro potvrzení přihlášení",
         "optInConfirmationLifetime": "Životnost potvrzení přihlášení (hodiny)",
         "optInConfirmationSuccessMessage": "Text, který se zobrazí po potvrzení přihlášení",
@@ -20,7 +21,7 @@
         "skipOptInConfirmationIfSubscribed": "Přeskočte potvrzení, pokud je Potenciál již v seznamu cílů",
         "smtpAccount": "SMTP účet",
         "inboundEmail": "Skupinový e-mailový účet",
-        "duplicateCheck": "Duplicitní kontrola",
+        "duplicateCheck": "Kontrola duplicit",
         "phoneNumberCountry": "Kód země telefonu",
         "fieldParams": "Parametry polí",
         "formId": "ID formuláře",
@@ -32,7 +33,7 @@
         "formText": "Text zobrazený ve formuláři",
         "formSuccessRedirectUrl": "URL pro přesměrování po odeslání formuláře",
         "formLanguage": "Jazyk použitý ve formuláři",
-        "formFrameAncestors": "Povolené hostitelé pro vložení formuláře",
+        "formFrameAncestors": "Povolení hostitelé pro vložení formuláře",
         "formCaptcha": "Použít Captcha"
     },
     "links": {

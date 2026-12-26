@@ -1,0 +1,13 @@
+{
+    "fields": {
+        "event": "事件",
+        "target": "目標",
+        "data": "資料",
+        "isProcessed": "已處理",
+        "user": "使用者"
+    },
+    "links": {
+        "target": "目標",
+        "user": "使用者"
+    }
+}

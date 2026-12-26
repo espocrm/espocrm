@@ -4,6 +4,7 @@
         "Relationships": "Relazioni",
         "Layouts": "Layout",
         "Schedule": "Programma",
+        "Log": "Registra",
         "Parameters": "Parametri"
     },
     "fields": {
@@ -18,25 +19,28 @@
         "entityForeign": "Entità esterna",
         "linkForeign": "Collegamento Esterno",
         "link": "Collegamento",
-        "labelForeign": "Label  esterna",
+        "labelForeign": "Etichetta Esterna",
         "sortBy": "Campo ordine predefinito",
         "sortDirection": "Direzione ordine predefinita",
-        "relationName": "Secondo Nome Tabella",
-        "linkMultipleField": "Collegamento Multiplo Campi",
-        "linkMultipleFieldForeign": "Collegamento Multiplo Campi Esterno",
+        "relationName": "Nome Tabella Intermedia",
+        "linkMultipleField": "Campo Collegamento Multiplo",
+        "linkMultipleFieldForeign": "Campo Collegamento Multiplo Esterno",
         "disabled": "Disabilitato",
         "textFilterFields": "Campi Filtro Testuale",
         "audited": "Revisionato",
-        "auditedForeign": "Revisionato Esternamente",
+        "auditedForeign": "Revisionato (Esterno)",
         "statusField": "Campo di Stato",
+        "beforeSaveCustomScript": "Script Personalizzato Prima del Salvataggio",
+        "beforeSaveApiScript": "Script API Prima del Salvataggio",
         "color": "Colore",
         "kanbanViewMode": "Vista Kanban",
         "kanbanStatusIgnoreList": "Gruppi ignorati in vista Kanban",
         "iconClass": "Icona",
         "countDisabled": "Disabilita il conteggio dei record",
-        "fullTextSearch": "Ricerca tutto il testo",
-        "parentEntityTypeList": "Tipo Genitore Entità",
+        "fullTextSearch": "Ricerca a Tutto Testo",
+        "parentEntityTypeList": "Tipi di Entità Genitore",
         "foreignLinkEntityTypeList": "Collegamenti Esterni",
+        "optimisticConcurrencyControl": "Controllo ottimistico della concorrenza",
         "preserveAuditLog": "Conserva storico modifiche",
         "updateDuplicateCheck": "Controllo duplicati durante l'aggiornamento",
         "duplicateCheckFieldList": "Campi controllo duplicati",
@@ -49,7 +53,11 @@
         "assignedUsers": "Utenti assegnati multipli",
         "collaborators": "Collaboratori",
         "aclContactLink": "Collegamento ACL Contatto",
-        "aclAccountLink": "Collegamento ACL Account"
+        "aclAccountLink": "Collegamento ACL Account",
+        "categories": "Categorie",
+        "lockable": "Bloccabile",
+        "transactionalSave": "Salvataggio Transazionale",
+        "pipelines": "Pipeline"
     },
     "options": {
         "type": {
@@ -87,16 +95,22 @@
         "linkAlreadyExists": "Nome del collegamento in conflitto.",
         "linkConflict": "Conflitto: collegamento o campo con lo stesso nome già esistente.",
         "beforeSaveCustomScript": "Uno script chiamato ogni volta prima che un'entità venga salvata. Si usa per impostare i campi calcolati.",
-        "beforeSaveApiScript": "Uno script chiamato nelle richieste API di creazione e aggiornamento prima che un'entità venga salvata. Da utilizzare per la convalida personalizzata e il controllo dei duplicati."
+        "beforeSaveApiScript": "Uno script chiamato nelle richieste API di creazione e aggiornamento prima che un'entità venga salvata. Da utilizzare per la convalida personalizzata e il controllo dei duplicati.",
+        "cannotEnablePipelinesWithNoStatusField": "Le pipeline non possono essere abilitate perché il tipo di entità non ha un campo di stato. Se necessario, crea un campo Enum per lo stato, quindi selezionalo nel parametro Campo di Stato.",
+        "cannotEnableCategoriesWithKanbanViewMode": "Le categorie non sono compatibili con la vista Kanban. Disabilita una delle due."
     },
     "tooltips": {
+        "pipelines": "Abilita più pipeline. Le pipeline possono essere configurate in Amministrazione > Pipeline.",
+        "transactionalSave": "I salvataggi e le rimozioni dei record verranno eseguiti all'interno di transazioni DB.",
+        "lockable": "Abilita la possibilità di bloccare i record.",
+        "categories": "Abilita la funzionalità dell'albero delle categorie. I record possono essere inseriti in categorie.",
         "aclContactLink": "Il collegamento con Contatto da utilizzare quando si applica il controllo degli accessi per gli utenti del portale.",
         "aclAccountLink": "Il collegamento con Account da utilizzare quando si applica il controllo degli accessi per gli utenti del portale.",
         "collaborators": "La possibilità di condividere i record con utenti specifici.",
         "assignedUsers": "La possibilità di assegnare più utenti a un record.\n\nNota: dopo aver abilitato il parametro, gli utenti assegnati esistenti non saranno trasferiti al nuovo campo *Utenti assegnati*.",
         "duplicateCheckFieldList": "Quali campi controllare quando viene eseguito il controllo duplicati.",
         "updateDuplicateCheck": "Esegui il controllo duplicati quando un record viene aggiornato.",
-        "optimisticConcurrencyControl": "Previene i conflitti.",
+        "optimisticConcurrencyControl": "Previene i conflitti di scrittura.",
         "preserveAuditLog": "Disabilita la pulizia del log di audit. Questo parametro è applicabile solo se il flusso è disabilitato. Se il flusso è abilitato, i record del log di audit non vengono eliminati.",
         "stars": "La possibilità di aggiungere record ai preferiti. I preferiti possono essere utilizzati dagli utenti per salvare i record.",
         "statusField": "Gli aggiornamenti a questo campo verranno registrati nel flusso attività.",
@@ -104,11 +118,18 @@
         "stream": "Se l'entità ha un flusso attività.",
         "disabled": "Spunta, se non hai bisogno di questa entità nel tuo sistema.",
         "linkAudited": "La creazione di record correlati ed il collegamento con il record esistente verranno registrati nelle attività.",
-        "linkMultipleField": "Collegare un campo multiplo è una via pratica per modificare le relazioni. Non utilizzarlo se prevedi un elevato numero di record correlati.",
+        "linkMultipleField": "Il campo Collegamento multiplo offre un modo pratico per modificare le relazioni. Non utilizzarlo se è possibile avere un numero elevato di record correlati.",
         "linkSelectFilter": "Un filtro primario da applicare di default quando si seleziona un record.",
         "entityType": "Base Plus - dispone di pannelli Attività, Storico e Compiti.\n\nEvento - disponibile nei pannelli Calendario ed Attività.",
         "countDisabled": "Il numero totale non verrà visualizzato nella visualizzazione lista. Può ridurre il tempo di caricamento quando la tabella DB è grande.",
         "fullTextSearch": "È necessario eseguire la ricostruzione.",
-        "linkParamReadOnly": "Un collegamento di sola lettura non può essere modificato tramite le richieste API *link* e *unlink*. Non sarà possibile collegare e scollegare i record tramite il pannello delle relazioni. È ancora possibile modificare i collegamenti di sola lettura tramite i campi link e link-multiplo."
+        "linkParamReadOnly": "Un collegamento di sola lettura non può essere modificato tramite le richieste API *link* e *unlink*. Non sarà possibile collegare e scollegare i record tramite il pannello delle relazioni. È ancora possibile modificare i collegamenti di sola lettura tramite i campi link e link-multiplo.",
+        "linkParamCascadeRemoval": "Se abilitato, quando viene rimosso un record genitore, verranno rimossi anche i record correlati associati."
+    },
+    "entityNameParts": {
+        "Category": "Categoria"
+    },
+    "entityNamePartsPlural": {
+        "Category": "Categorie"
     }
 }

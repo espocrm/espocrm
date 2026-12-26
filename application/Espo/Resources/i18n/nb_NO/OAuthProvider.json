@@ -13,7 +13,8 @@
         "scopeSeparator": "Omfangsskilletegn",
         "hasAccessToken": "Har tilgangstoken",
         "authorizationPrompt": "Autorisasjonsprompt",
-        "authorizationParams": "Autorisasjonsparametere"
+        "authorizationParams": "Autorisasjonsparametere",
+        "authorizationPkce": "Bruk PKCE"
     },
     "links": {
         "accounts": "Kontoer"

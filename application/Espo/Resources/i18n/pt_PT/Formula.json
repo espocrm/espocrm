@@ -19,6 +19,6 @@
         "checkSyntaxErrorPosition": "Linha: `{line}`\nColuna: `{column}`"
     },
     "tooltips": {
-        "output": "Os valores de impressão com a função `output\\printLine`. "
+        "output": "Imprima valores com a função `output\\printLine`."
     }
 }

@@ -3,7 +3,8 @@
         "Dynamic Logic": "动态逻辑",
         "Name": "名称",
         "Label": "标签",
-        "Type": "类型"
+        "Type": "类型",
+        "View Details": "查看详情"
     },
     "options": {
         "dateTimeDefault": {
@@ -45,6 +46,7 @@
             "javascript: return this.dateTime.getDateShiftedFromToday(8, 'days');": "+8天",
             "javascript: return this.dateTime.getDateShiftedFromToday(9, 'days');": "+9天",
             "javascript: return this.dateTime.getDateShiftedFromToday(10, 'days');": "+10天",
+            "javascript: return this.dateTime.getDateShiftedFromToday(30, 'days');": "+30天",
             "javascript: return this.dateTime.getDateShiftedFromToday(1, 'weeks');": "+1周",
             "javascript: return this.dateTime.getDateShiftedFromToday(2, 'weeks');": "+2周",
             "javascript: return this.dateTime.getDateShiftedFromToday(3, 'weeks');": "+3周",
@@ -60,26 +62,64 @@
             "javascript: return this.dateTime.getDateShiftedFromToday(10, 'months');": "+10个月",
             "javascript: return this.dateTime.getDateShiftedFromToday(11, 'months');": "+11个月",
             "javascript: return this.dateTime.getDateShiftedFromToday(1, 'year');": "+1年"
+        },
+        "barcodeType": {
+            "EAN13": "EAN-13",
+            "EAN8": "EAN-8",
+            "EAN5": "EAN-5",
+            "EAN2": "EAN-2",
+            "UPC": "UPC (A)",
+            "UPCE": "UPC (E)",
+            "pharmacode": "Pharmacode",
+            "QRcode": "二维码"
+        },
+        "globalRestrictions": {
+            "forbidden": "禁止",
+            "internal": "内部",
+            "onlyAdmin": "仅管理员",
+            "readOnly": "只读",
+            "nonAdminReadOnly": "非管理员只读"
         }
     },
     "tooltips": {
+        "notLockable": "如果启用，记录被锁定时该字段仍可编辑。",
+        "imageCapture": "指定用于拍摄图像数据的摄像头。",
+        "optionsReference": "重复使用另一个字段的选项。",
+        "currencyDecimal": "使用 Decimal 数据库类型。在应用中，值将以字符串表示。如果需要精确度，请勾选此参数。",
+        "cutHeight": "高度超过指定值的文本将被截断，并显示“显示更多”按钮。",
+        "urlStrip": "去除协议和末尾的斜杠。",
         "audited": "更新将会记录在信息流中。",
-        "required": "字段将是强制性的。不能留空。",
+        "required": "字段将为必填，不能留空。",
         "default": "值将在创建时默认设置。",
         "min": "最小可接受的值。",
         "max": "最大可接受的值。",
-        "lengthOfCut": "文字可以在多长时间之前被剪掉。",
+        "seeMoreDisabled": "如果未勾选，则长文本将被缩短。",
+        "lengthOfCut": "文本超过多长时将被截断。",
         "maxLength": "最大可接受的文本长度。",
         "before": "日期值应在指定字段的日期值之前。",
         "after": "日期值应在指定字段的日期值之后。",
         "readOnly": "用户不能指定字段值。但可以通过公式计算。",
-        "maxFileSize": "如果为空或0，则没有限制."
+        "readOnlyAfterCreate": "字段值可在创建新记录时指定。此后，该字段变为只读，但仍可通过公式计算。",
+        "preview": "显示预览按钮。在启用 Markdown 时适用。",
+        "fileAccept": "接受哪些文件类型。可以添加自定义项。",
+        "barcodeLastChar": "适用于 EAN-13 类型。",
+        "maxFileSize": "如果为空或 0，则没有限制。",
+        "conversionDisabled": "货币换算操作将不会应用于该字段。",
+        "pattern": "用于检查字段值的正则表达式。可自定义表达式或选择预定义的表达式。",
+        "options": "可能的值及其标签的列表。",
+        "itemsEditable": "项目可以编辑。仅在未指定任何选项时适用。",
+        "optionsArray": "可能的值及其标签的列表。如果为空，该字段将允许输入自定义值。",
+        "maxCount": "允许选择的最大项目数。",
+        "displayAsList": "每个项目占一行。",
+        "optionsVarchar": "自动补全值的列表。",
+        "linkReadOnly": "用户不能指定字段值，但可以通过公式计算。\n\n这也会禁用从关系面板创建相关记录的功能。",
+        "relateOnImport": "使用该字段导入时，会自动将记录与匹配的外部记录关联。仅当外部字段被视为唯一时才使用此功能。"
     },
     "fieldParts": {
         "address": {
             "street": "街道",
             "city": "城市",
-            "state": "省市",
+            "state": "省/州",
             "country": "国家",
             "postalCode": "邮编",
             "map": "地图"
@@ -87,20 +127,57 @@
         "personName": {
             "salutation": "称呼",
             "first": "名",
+            "middle": "中间名",
             "last": "姓"
         },
         "currency": {
-            "converted": "(已换算)"
+            "converted": "(已换算)",
+            "currency": "（货币）"
         },
         "datetimeOptional": {
             "date": "日期"
         }
     },
     "fieldInfo": {
+        "varchar": "单行文本。",
+        "decimal": "具有定点精度的十进制数。",
+        "enum": "下拉选择框，只能选择一个值。",
+        "text": "支持 Markdown 的多行文本。",
+        "date": "不含时间的日期。",
+        "datetime": "日期和时间",
+        "currency": "货币值。带有货币代码的浮点数。",
+        "int": "整数。",
+        "float": "带小数部分的数字。",
+        "bool": "复选框。两个可能的值：true 和 false。",
+        "multiEnum": "值的列表，可选择多个值。列表是有序的。",
+        "checklist": "复选框列表。",
+        "array": "值的列表，类似于多选枚举字段。",
+        "address": "包含街道、城市、省/州、邮编和国家的地址。",
+        "url": "用于存储链接。",
+        "urlMultiple": "多个链接。",
+        "wysiwyg": "支持 HTML 的文本。",
+        "file": "用于上传文件。",
+        "image": "用于上传图片。",
+        "attachmentMultiple": "允许上传多个文件。",
+        "number": "字符串类型的自动递增编号，可带前缀并具有特定长度。",
+        "autoincrement": "自动生成的只读递增整数。",
+        "barcode": "条形码。可打印到 PDF。",
         "email": "一组包含以下参数的邮件地址：已退订、无效、主地址。",
-        "phone": "一组包含以下参数的电话号码：已退订、无效、主地址。"
+        "phone": "一组电话号码及其参数：类型、已退订、无效、主号码。",
+        "foreign": "相关记录的字段。只读。",
+        "link": "通过“属于”（多对一或一对一）关系关联的记录。",
+        "linkParent": "通过“属于父级”关系关联的记录。可以是不同的实体类型。",
+        "linkMultiple": "通过“拥有多个”（多对多或一对多）关系关联的一组记录。并非所有关系都有关联多个字段，只有启用了“关联多个”参数的关系才有。"
     },
     "messages": {
-        "confirmRemove": "您确定要删除 *{field}* 字段吗？\n\n删除字段不会将数据从数据库中移除。如果您运行硬重建则数据库中的数据将被移除。"
+        "fieldCreatedAddToLayouts": "字段已创建。现在，您可以将其添加到[布局]({link})",
+        "confirmRemove": "您确定要删除 *{field}* 字段吗？\n\n删除字段不会将数据从数据库中移除。如果您运行硬重建则数据库中的数据将被移除。",
+        "fieldNameIsNotAllowed": "不允许使用字段名称“{field}”。",
+        "fieldAlreadyExists": "字段“{field}”已存在于“{entityType}”中。",
+        "linkWithSameNameAlreadyExists": "名为“{field}”的关联已存在于“{entityType}”中。",
+        "namingFieldLinkConflict": "名称“{field}”与关联冲突。"
+    },
+    "otherFields": {
+        "attributes": "属性"
     }
 }

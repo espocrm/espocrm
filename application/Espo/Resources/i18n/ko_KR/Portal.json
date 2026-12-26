@@ -1,0 +1,45 @@
+{
+    "fields": {
+        "name": "이름",
+        "logo": "로고",
+        "companyLogo": "로고",
+        "url": "URL",
+        "portalRoles": "역할",
+        "isActive": "활성화됨",
+        "isDefault": "기본값",
+        "tabList": "탭 목록",
+        "quickCreateList": "빠른 생성 목록",
+        "theme": "테마",
+        "language": "언어",
+        "dashboardLayout": "대시보드 레이아웃",
+        "dateFormat": "날짜 형식",
+        "timeFormat": "시간 형식",
+        "timeZone": "시간대",
+        "weekStart": "한 주의 시작 요일",
+        "defaultCurrency": "기본 통화",
+        "customUrl": "맞춤 URL",
+        "customId": "맞춤 ID",
+        "layoutSet": "레이아웃 세트",
+        "authenticationProvider": "인증 제공자",
+        "authTokenLifetime": "인증 토큰 수명(시간)",
+        "authTokenMaxIdleTime": "인증 토큰 최대 유휴 시간(시간)",
+        "applicationName": "애플리케이션 이름"
+    },
+    "links": {
+        "users": "사용자",
+        "portalRoles": "역할",
+        "notes": "메모",
+        "layoutSet": "레이아웃 세트",
+        "authenticationProvider": "인증 제공자"
+    },
+    "tooltips": {
+        "portalRoles": "지정된 포털 역할이 이 포털의 모든 사용자에게 적용됩니다.",
+        "layoutSet": "표준 레이아웃과 다른 레이아웃을 갖는 기능을 제공합니다."
+    },
+    "labels": {
+        "Create Portal": "포털 생성",
+        "User Interface": "사용자 인터페이스",
+        "General": "일반",
+        "Settings": "설정"
+    }
+}

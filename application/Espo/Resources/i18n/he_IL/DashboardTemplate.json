@@ -1,0 +1,11 @@
+{
+    "fields": {
+        "layout": "פריסה",
+        "append": "הוסף (אל תסיר את הכרטיסיות של המשתמש)"
+    },
+    "labels": {
+        "Create DashboardTemplate": "צור תבנית",
+        "Deploy to Users": "פרוס למשתמשים",
+        "Deploy to Team": "פרוס לצוות"
+    }
+}

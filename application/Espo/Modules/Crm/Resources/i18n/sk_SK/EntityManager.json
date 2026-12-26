@@ -1,5 +1,14 @@
 {
+    "fields": {
+        "activityStatusList": "Stavy aktivít",
+        "historyStatusList": "Stavy histórie",
+        "completedStatusList": "Stavy dokončenia",
+        "canceledStatusList": "Stavy zrušenia"
+    },
     "tooltips": {
-        "canceledStatusList": "Stavové hodnoty určujúce, že aktivita je zrušená a nebudú sa brať do úvahy v rozsahu voľnosti."
+        "activityStatusList": "Stavové hodnoty určujúce, že záznam aktivity sa má zobraziť v paneli Aktivity a považovať za aktuálny.",
+        "historyStatusList": "Stavové hodnoty určujúce, že záznam aktivity sa má zobraziť v paneli História.",
+        "completedStatusList": "Stavové hodnoty určujúce, že aktivita je dokončená.",
+        "canceledStatusList": "Stavové hodnoty určujúce, že aktivita je zrušená a nebude sa brať do úvahy v rozsahoch voľného/obsadeného času."
     }
 }

@@ -38,7 +38,7 @@
     "labels": {
         "Create TargetList": "Crear una lista de objetivos",
         "Opted Out": "Se dieron de baja",
-        "Cancel Opt-Out": "Cancelar darse de baja",
+        "Cancel Opt-Out": "Cancelar la baja",
         "Opt-Out": "Darse de baja"
     }
 }

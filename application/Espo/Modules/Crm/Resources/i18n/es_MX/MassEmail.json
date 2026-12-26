@@ -6,8 +6,8 @@
         "startAt": "Fecha de Comienzo",
         "fromAddress": "De (Dirección)",
         "fromName": "De (Nombre)",
-        "replyToAddress": "Responder a la dirección",
-        "replyToName": "Responder al Nombre",
+        "replyToAddress": "Responder a (dirección)",
+        "replyToName": "Responder a (nombre)",
         "campaign": "Campaña",
         "emailTemplate": "Plantilla de Correo",
         "inboundEmail": "Cuenta de correo",
@@ -43,7 +43,7 @@
     },
     "messages": {
         "selectAtLeastOneTarget": "Seleccione al menos un interés",
-        "testSent": "Correo(s) de prueba que se enviarán"
+        "testSent": "Se supone que los correos de prueba ya se enviaron"
     },
     "tooltips": {
         "optOutEntirely": "Los correos de destinatarios que cancelaron su suscripción serán marcados como excluidos y ya no recibirán correos masivos.",

@@ -3,7 +3,7 @@
         "Converted To": "Convertito in",
         "Create Lead": "Crea Lead",
         "Convert": "Converti",
-        "convert": "Converti"
+        "convert": "converti"
     },
     "fields": {
         "name": "Nome",
@@ -20,13 +20,13 @@
         "description": "Descrizione",
         "createdContact": "Contatto",
         "createdOpportunity": "Opportunità",
-        "convertedAt": "Convertito",
+        "convertedAt": "Convertito il",
         "campaign": "Campagna",
         "targetLists": "Liste di Destinazione",
         "targetList": "Lista di Destinazione",
         "industry": "Settore",
         "acceptanceStatus": "Stato Accettazione",
-        "opportunityAmountCurrency": "Valuta dell'importo della proposta",
+        "opportunityAmountCurrency": "Valuta Importo Opportunità",
         "acceptanceStatusMeetings": "Stato Accettazione (Riunioni)",
         "acceptanceStatusCalls": "Stato Accettazione (Chiamate)",
         "originalEmail": "Email Originale"

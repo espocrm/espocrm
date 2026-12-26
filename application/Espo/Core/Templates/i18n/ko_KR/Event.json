@@ -1,0 +1,39 @@
+{
+    "fields": {
+        "parent": "관련 항목",
+        "dateStart": "시작 일시",
+        "dateEnd": "종료 일시",
+        "duration": "소요 시간",
+        "status": "상태",
+        "reminders": "미리 알림",
+        "dateStartDate": "시작일(종일)",
+        "dateEndDate": "종료일(종일)",
+        "isAllDay": "종일 여부"
+    },
+    "links": {
+        "parent": "관련 항목"
+    },
+    "options": {
+        "status": {
+            "Planned": "예정",
+            "Held": "완료",
+            "Not Held": "미실시"
+        }
+    },
+    "labels": {
+        "Create {entityType}": "{entityTypeTranslated} 생성",
+        "Schedule {entityType}": "{entityTypeTranslated} 예약",
+        "Log {entityType}": "{entityTypeTranslated} 기록",
+        "Set Held": "완료 처리",
+        "Set Not Held": "미실시 처리"
+    },
+    "massActions": {
+        "setHeld": "완료 처리",
+        "setNotHeld": "미실시 처리"
+    },
+    "presetFilters": {
+        "planned": "예정",
+        "held": "완료",
+        "todays": "오늘"
+    }
+}

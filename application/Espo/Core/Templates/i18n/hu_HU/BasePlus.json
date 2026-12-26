@@ -1,10 +1,10 @@
 {
     "links": {
-        "meetings": "találkozók",
-        "calls": "felhívja",
+        "meetings": "Találkozók",
+        "calls": "Hívások",
         "tasks": "Feladatok"
     },
     "labels": {
-        "Create {entityType}": "{EntityTypeTranslated} létrehozása"
+        "Create {entityType}": "{entityTypeTranslated} létrehozása"
     }
 }

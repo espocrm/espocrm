@@ -9,7 +9,6 @@
         "Step2 page title": "Configuração da base de dados",
         "Step3 page title": "Configuração do Administrador",
         "Step4 page title": "Configuração de sistema",
-        "Step5 page title": "Configurações SMTP para emails enviados",
         "Errors page title": "Erros",
         "Finish page title": "Instalação completa",
         "Congratulation! Welcome to EspoCRM": "Parabéns! EspoCRM configurado corretamente",
@@ -32,7 +31,7 @@
         "Re-check": "Verificar",
         "Version": "Versão",
         "Test settings": "Testar conexão",
-        "Database Settings Description": "Digite suas informações de conexão da base de dados MySQL (nome do host, nome de utilizador e senha). Pode especificar a porta do servidor para o nome do host como localhost: 3306.",
+        "Database Settings Description": "Introduza as informações de conexão da base de dados. Pode especificar a porta do servidor no nome do host, por exemplo `localhost:3306`.",
         "Install": "Instalar",
         "SetupConfirmation page title": "Requisitos de Sistema",
         "PHP Configuration": "Configurações PHP",
@@ -51,8 +50,8 @@
         "Fail": "Falha",
         "is recommended": "recomendado",
         "extension is missing": "Extensão em falta",
-        "Crontab setup instructions": "Sem executar e-mails de entrada de trabalhos agendados, notificações e lembretes não funcionarão. Aqui você pode ler {SETUP_INSTRUCTIONS}",
-        "Setup instructions": "Intrições de configuração"
+        "Crontab setup instructions": "Sem a execução dos trabalhos agendados, os emails de entrada, as notificações e os lembretes não funcionarão. Aqui pode ler as {SETUP_INSTRUCTIONS}.",
+        "Setup instructions": "instruções de configuração"
     },
     "fields": {
         "Choose your language": "Escolha o idioma",
@@ -68,8 +67,8 @@
         "Password": "Senha",
         "smtpPassword": "Senha",
         "Confirm Password": "Confirme a sua senha",
-        "From Address": "A partir do endereço",
-        "From Name": "A partir do nome",
+        "From Address": "Endereço do remetente",
+        "From Name": "Nome do remetente",
         "Is Shared": "Partilhado",
         "Date Format": "Formato de data",
         "Time Format": "Formato de hora",
@@ -90,12 +89,12 @@
         "1045": "Acesso negado ao utilizador",
         "1049": "Base de dados desconhecida",
         "2005": "Host do servidor MySQL desconhecido",
-        "Bad init Permission": "Permissão negada para o diretório \"{*}\". Por favor, defina 775 para \"{*}\" ou apenas execute este comando no terminal <pre><b>{C}</b></pre> Operação não permitida? Experimente este: {CSU}",
+        "Bad init Permission": "Permissão negada para o diretório \"{*}\". Por favor, defina 775 para \"{*}\" ou apenas execute este comando no terminal: <pre>{C}</pre> Operação não permitida? Experimente este: <pre>{CSU}</pre>",
         "Some errors occurred!": "Ocorreram alguns erros!",
         "phpVersion": "A sua versão de PHP não é suportada pelo EspoCRM, por favor atualize para PHP {minVersion}, pelo menos",
         "requiredMysqlVersion": "A sua versão de MySQL não é suportada pelo EspoCRM, por favor atualize para MySQL {minVersion}, pelo menos",
-        "requiredMariadbVersion": "A sua versão MariaBD não é suportada pelo EspoCRM, por favor atualize para MariaDB {minVersion}, pelo menos",
-        "The PHP extension was not found...": "Erro PHP: Extensão <b>{exName}</b> não encontrada.",
+        "requiredMariadbVersion": "A sua versão do MariaDB não é suportada pelo EspoCRM, por favor atualize para MariaDB {minVersion}, pelo menos",
+        "The PHP extension was not found...": "Erro PHP: Extensão <b>{extName}</b> não encontrada.",
         "All Settings correct": "Todas as configurações estão corretas",
         "Failed to connect to database": "Falha a conectar à base de dados",
         "PHP version": "Versão PHP",
@@ -133,11 +132,11 @@
         },
         "modRewriteInstruction": {
             "apache": {
-                "linux": "<br><br><h4>1. Habilite \"mod_rewrite\".</h4>Para habilitar <i>mod_rewrite</i>, execute estes comandos em um terminal:<br><br><pre> {APACHE1}</pre><hr><h4>2. Se a etapa anterior não ajudar, tente ativar o suporte a .htaccess.</h4> Adicione/edite as configurações do servidor <code>{APACHE2_PATH1}</code > ou <code>{APACHE2_PATH2}</code> (ou <code>{APACHE2_PATH3}</code>):<br><br><pre>{APACHE2}</pre>\n Depois execute este comando em um terminal:<br><br><pre>{APACHE3}</pre><hr><h4>3. Se a etapa anterior não ajudou, tente adicionar o caminho RewriteBase.</h4>Abra um arquivo <code >{API_PATH}.htaccess</code> e substitua a seguinte linha:<br><br><pre>{APACHE4}</pre>To<br><br><pre>{APACHE5}</pre>< hr>Para obter mais informações, visite a diretriz <a href=\"{APACHE_LINK}\" target=\"_blank\">Configuração do servidor Apache para EspoCRM</a>.<br><br>",
-                "windows": "<br><br> <h4>1. Encontre o arquivo httpd.conf.</h4>Geralmente ele pode ser encontrado em uma pasta chamada \"conf\", \"config\" ou algo parecido.< br><br><h4>2. Edite o arquivo httpd.conf.</h4> Dentro do arquivo httpd.conf, descomente a linha <code>{WINDOWS_APACHE1}</code> (remova o sinal de libra '#' de frente da linha).<br><br><h4>3. Verifique outros parâmetros.</h4>Verifique também se a linha <code>ClearModuleList</code> não está comentada e certifique-se de que a linha <code>AddModule mod_rewrite.c</code> não está comentado.\n"
+                "linux": "<br><br><h4>1. Habilite \"mod_rewrite\".</h4>Para habilitar <i>mod_rewrite</i>, execute estes comandos num terminal:<br><br><pre>{APACHE1}</pre><hr><h4>2. Se a etapa anterior não ajudar, tente ativar o suporte a .htaccess.</h4> Adicione/edite as configurações do servidor <code>{APACHE2_PATH1}</code> ou <code>{APACHE2_PATH2}</code> (ou <code>{APACHE2_PATH3}</code>):<br><br><pre>{APACHE2}</pre>\n Depois execute este comando num terminal:<br><br><pre>{APACHE3}</pre><hr><h4>3. Se a etapa anterior não ajudou, tente adicionar o caminho RewriteBase.</h4>Abra o ficheiro <code>{API_PATH}.htaccess</code> e substitua a seguinte linha:<br><br><pre>{APACHE4}</pre>Por<br><br><pre>{APACHE5}</pre><hr>Para obter mais informações, visite a diretriz <a href=\"{APACHE_LINK}\" target=\"_blank\">Configuração do servidor Apache para EspoCRM</a>.<br><br>",
+                "windows": "<br><br> <h4>1. Encontre o ficheiro httpd.conf.</h4>Geralmente ele pode ser encontrado numa pasta chamada \"conf\", \"config\" ou algo parecido.<br><br><h4>2. Edite o ficheiro httpd.conf.</h4> Dentro do ficheiro httpd.conf, descomente a linha <code>{WINDOWS_APACHE1}</code> (remova o cardinal '#' de frente da linha).<br><br><h4>3. Verifique outros parâmetros.</h4>Verifique também se a linha <code>ClearModuleList</code> não está comentada e certifique-se de que a linha <code>AddModule mod_rewrite.c</code> não está comentada.\n"
             },
             "nginx": {
-                "linux": "<br> Adicione este código ao arquivo de configuração do servidor Nginx <code>{NGINX_PATH}</code> dentro da seção \"server\":<br><br><pre>{NGINX}</pre> <br> Para obter mais informações, visite a diretriz <a href=\"{NGINX_LINK}\" target=\"_blank\">configuração do servidor Nginx para EspoCRM</a>.<br><br>"
+                "linux": "<br> Adicione este código ao ficheiro de configuração do servidor Nginx <code>{NGINX_PATH}</code> dentro da secção \"server\":<br><br><pre>{NGINX}</pre> <br> Para obter mais informações, visite a diretriz <a href=\"{NGINX_LINK}\" target=\"_blank\">configuração do servidor Nginx para EspoCRM</a>.<br><br>"
             }
         }
     },

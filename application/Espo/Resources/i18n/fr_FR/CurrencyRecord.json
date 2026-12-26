@@ -1,0 +1,19 @@
+{
+    "fields": {
+        "status": "Statut",
+        "label": "Libellé",
+        "symbol": "Symbole",
+        "isBase": "Est la devise de base",
+        "rate": "Taux",
+        "rateDate": "Date du taux"
+    },
+    "links": {
+        "rates": "Taux"
+    },
+    "options": {
+        "status": {
+            "Active": "Actif",
+            "Inactive": "Inactif"
+        }
+    }
+}

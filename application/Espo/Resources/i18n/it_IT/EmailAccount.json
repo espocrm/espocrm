@@ -2,6 +2,7 @@
     "fields": {
         "name": "Nome",
         "status": "Stato",
+        "username": "Nome utente",
         "port": "Porta",
         "monitoredFolders": "Cartelle Monitorate",
         "security": "Sicurezza",
@@ -9,7 +10,7 @@
         "emailAddress": "Indirizzo email",
         "sentFolder": "Cartella Inviate",
         "storeSentEmails": "Conserva Email Inviate",
-        "keepFetchedEmailsUnread": "Mantieni le email non lette",
+        "keepFetchedEmailsUnread": "Mantieni non lette le email scaricate",
         "emailFolder": "Sposta nella Cartella",
         "connectedAt": "Connesso Alle",
         "useImap": "Scarica email",
@@ -43,6 +44,7 @@
         "active": "Attivo"
     },
     "messages": {
+        "resetFetchData": "Le email verranno nuovamente scaricate a partire dalla data specificata. Le email esistenti non verranno duplicate.",
         "noFolder": "La cartella mappata non esiste.",
         "couldNotConnectToImap": "Impossibile connettersi al server IMAP",
         "connectionIsOk": "La Connessione è Ok",

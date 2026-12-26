@@ -1,0 +1,14 @@
+{
+    "fields": {
+        "activityStatusList": "Aktivitetsstatusar",
+        "historyStatusList": "Historikstatusar",
+        "completedStatusList": "Slutförda statusar",
+        "canceledStatusList": "Avbrutna statusar"
+    },
+    "tooltips": {
+        "activityStatusList": "Statusvärden som avgör att en aktivitetspost ska visas i aktivitetspanelen och betraktas som aktuell.",
+        "historyStatusList": "Statusvärden som avgör att en aktivitetspost ska visas i historikpanelen.",
+        "completedStatusList": "Statusvärden som avgör att en aktivitet är slutförd.",
+        "canceledStatusList": "Statusvärden som avgör att en aktivitet är avbruten och inte räknas med i ledig/upptagen-intervall."
+    }
+}

@@ -1,0 +1,24 @@
+{
+    "labels": {
+        "Check Syntax": "Provjeri sintaksu",
+        "Run": "Pokreni"
+    },
+    "fields": {
+        "target": "Meta",
+        "targetType": "Vrsta mete",
+        "script": "Skripta",
+        "output": "Izlaz",
+        "error": "Greška"
+    },
+    "messages": {
+        "runSuccess": "Uspješno izvršeno.",
+        "runError": "Greška.",
+        "checkSyntaxSuccess": "Sintaksa je ispravna.",
+        "checkSyntaxError": "Greška u sintaksi.",
+        "emptyScript": "Skripta je prazna.",
+        "checkSyntaxErrorPosition": "Redak: `{line}`\nStupac: `{column}`"
+    },
+    "tooltips": {
+        "output": "Ispišite vrijednosti pomoću funkcije `output\\printLine`."
+    }
+}

@@ -1,1 +1,31 @@
-{}
+{
+    "labels": {
+        "Create WorkingTimeRange": "Napravi izuzetak",
+        "Calendars": "Kalendari"
+    },
+    "fields": {
+        "timeRanges": "Raspored",
+        "dateStart": "Početni datum",
+        "dateEnd": "Krajnji datum",
+        "type": "Tip",
+        "calendars": "Kalendari",
+        "users": "Korisnici"
+    },
+    "links": {
+        "calendars": "Kalendari",
+        "users": "Korisnici"
+    },
+    "options": {
+        "type": {
+            "Non-working": "Neradno",
+            "Working": "Radno"
+        }
+    },
+    "presetFilters": {
+        "actual": "Aktuelni"
+    },
+    "tooltips": {
+        "calendars": "Kalendari na koje se primenjuje izuzetak. Izuzetak će biti primenjen na sve korisnike izabranih kalendara.\n\nOstavite polje prazno ako izuzetak treba da primenite samo na određene korisnike.",
+        "users": "Određeni korisnici na koje se primenjuje izuzetak."
+    }
+}

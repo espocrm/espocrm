@@ -2,9 +2,9 @@
     "fields": {
         "type": "タイプ",
         "validationFailures": "検証失敗",
-        "import": "輸入",
+        "import": "インポート",
         "rowIndex": "行インデックス",
-        "exportRowIndex": "行インデックスのエクスポート",
+        "exportRowIndex": "エクスポート行インデックス",
         "lineNumber": "行番号",
         "exportLineNumber": "エクスポート行番号",
         "row": "行",

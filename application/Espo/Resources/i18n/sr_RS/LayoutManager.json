@@ -1,11 +1,22 @@
 {
     "fields": {
+        "width": "Širina",
         "link": "Veza",
-        "notSortable": "Nije sortabilno",
+        "notSortable": "Ne može se sortirati",
         "align": "Poravnavanje",
-        "panelName": "Ime panela",
-        "style": "stil",
-        "sticked": "Lepljivo"
+        "panelName": "Naziv panela",
+        "style": "Stil",
+        "sticked": "Zalepi za vrh",
+        "isMuted": "Prigušena boja",
+        "isLarge": "Veliki font",
+        "hidden": "Skriveno",
+        "noLabel": "Bez natpisa",
+        "dynamicLogicVisible": "Uslovi da panel bude vidljiv",
+        "dynamicLogicStyled": "Uslovi za primenu stila",
+        "tabLabel": "Natpis kartice",
+        "tabBreak": "Prelom kartice",
+        "noteText": "Tekst napomene",
+        "noteStyle": "Stil napomene"
     },
     "options": {
         "align": {
@@ -15,9 +26,33 @@
         "style": {
             "default": "Podrazumevano",
             "success": "Uspešno",
-            "danger": "opasnost",
+            "danger": "Opasnost",
+            "info": "Info",
             "warning": "Upozorenje",
             "primary": "Primarno"
         }
+    },
+    "labels": {
+        "New panel": "Novi panel",
+        "Layout": "Izgled"
+    },
+    "messages": {
+        "alreadyExists": "Izgled `{name}` već postoji.",
+        "createInfo": "Prilagođeni izgledi liste mogu se koristiti u panelima odnosa.",
+        "cantBeEmpty": "Izgled ne može biti prazan.",
+        "fieldsIncompatible": "Polja ne mogu zajedno biti na izgledu: {fields}."
+    },
+    "tooltips": {
+        "noteText": "Tekst koji će biti prikazan u panelu. Markdown je podržan.",
+        "tabBreak": "Zasebna kartica za ovaj panel i sve naredne panele do sledećeg preloma kartice.",
+        "noLabel": "Ne prikazuj natpis kolone u zaglavlju.",
+        "notSortable": "Isključuje mogućnost sortiranja po koloni.",
+        "width": "Širina kolone. Preporučuje se da jedna kolona bude bez navedene širine, obično bi to trebalo da bude polje *Naziv*.",
+        "sticked": "Panel će biti spojen sa panelom iznad. Bez razmaka između panela.",
+        "hiddenPanel": "Potrebno je kliknuti na 'prikaži više' da bi se panel prikazao.",
+        "panelStyle": "Boja panela.",
+        "dynamicLogicVisible": "Ako je postavljeno, panel će biti skriven osim ako je uslov ispunjen.",
+        "dynamicLogicStyled": "Boja će biti primenjena ako je ispunjen određeni uslov. Boja je definisana parametrom *Stil*.",
+        "link": "Ako je označeno, vrednost polja će biti prikazana kao link ka detaljnom prikazu zapisa. Obično se koristi za polja *Naziv*."
     }
 }

@@ -1,10 +1,11 @@
 {
     "labels": {
+        "New import with same params": "Nov uvoz z enakimi parametri",
         "Revert Import": "Razveljavi uvoz",
         "Return to Import": "Nazaj na uvoz",
         "Run Import": "Zaženite uvoz",
         "Back": "Nazaj",
-        "Field Mapping": "Kartiranje polja",
+        "Field Mapping": "Preslikava polj",
         "Default Values": "Privzete vrednosti",
         "Add Field": "Dodaj polje",
         "Created": "Ustvarjeno",
@@ -15,11 +16,11 @@
         "importedCount": "Uvoženo (štetje)",
         "duplicateCount": "Dvojniki (štetje)",
         "updatedCount": "Posodobljeno (štetje)",
-        "Create Only": "Ustvari samo",
+        "Create Only": "Samo ustvari",
         "Create and Update": "Ustvari in posodobi",
-        "Update Only": "Samo posodobitev",
-        "Update by": "Posodobi do",
-        "Set as Not Duplicate": "Nastavi kot Ni podvojeno",
+        "Update Only": "Samo posodobi",
+        "Update by": "Posodobi po",
+        "Set as Not Duplicate": "Označi kot nepodvojeno",
         "File (CSV)": "Datoteka (CSV)",
         "First Row Value": "Vrednost prve vrstice",
         "Skip": "Preskoči",
@@ -28,6 +29,7 @@
         "What to Import?": "Kaj uvoziti?",
         "Entity Type": "Vrsta entitete",
         "What to do?": "Kaj storiti?",
+        "Parameters": "Parametri",
         "Header Row": "Vrstica glave",
         "Person Name Format": "Oblika imena osebe",
         "John Smith": "John Smith",
@@ -41,54 +43,62 @@
         "Currency": "Valuta",
         "Preview": "Predogled",
         "Next": "Naslednji",
-        "Step 1": "Korak 1",
+        "Step 1": "1. korak",
         "Step 2": "2. korak",
-        "Double Quote": "Dvojni citat",
-        "Single Quote": "Enotni citat",
+        "Double Quote": "Dvojni narekovaj",
+        "Single Quote": "Enojni narekovaj",
         "Imported": "Uvoženo",
         "Duplicates": "Dvojniki",
         "Skip searching for duplicates": "Preskočite iskanje dvojnikov",
         "Timezone": "Časovni pas",
         "Remove Import Log": "Odstrani dnevnik uvoza",
         "New Import": "Nov uvoz",
-        "Import Results": "Uvozi rezultate",
+        "Import Results": "Rezultati uvoza",
+        "Run Manually": "Zaženite ročno",
         "Silent Mode": "Tihi način",
-        "New import with same params": "Nov uvoz z enakimi parametri",
-        "Run Manually": "Zaženite ročno"
+        "Export": "Izvozi"
     },
     "messages": {
+        "importRunning": "Uvoz se izvaja...",
+        "noErrors": "Ni napak",
         "utf8": "Biti mora kodiran z UTF-8",
         "duplicatesRemoved": "Dvojniki odstranjeni",
         "inIdle": "Izvedi v mirovanju (za velike podatke; prek crona)",
         "revert": "S tem boste trajno odstranili vse uvožene zapise.",
         "removeDuplicates": "S tem boste trajno odstranili vse uvožene zapise, ki so bili prepoznani kot dvojniki.",
-        "confirmRevert": "S tem boste trajno odstranili vse uvožene zapise. Ali si prepričan?",
-        "confirmRemoveDuplicates": "S tem boste trajno odstranili vse uvožene zapise, ki so bili prepoznani kot dvojniki. Ali si prepričan?",
-        "removeImportLog": "S tem boste odstranili dnevnik uvoza. Vse uvožene evidence bodo ohranjene. Uporabite ga, če ste prepričani, da je uvoz v redu.",
-        "confirmRemoveImportLog": "S tem boste odstranili dnevnik uvoza. Vse uvožene evidence bodo ohranjene. Rezultatov uvoza ne boste mogli razveljaviti. Ali si prepričan?"
+        "confirmRevert": "S tem boste trajno odstranili vse uvožene zapise. Ali ste prepričani?",
+        "confirmRemoveDuplicates": "S tem boste trajno odstranili vse uvožene zapise, ki so bili prepoznani kot dvojniki. Ali ste prepričani?",
+        "confirmRemoveImportLog": "S tem boste odstranili dnevnik uvoza. Vsi uvoženi zapisi bodo ohranjeni. Rezultatov uvoza ne boste mogli razveljaviti. Ali ste prepričani?",
+        "removeImportLog": "S tem boste odstranili dnevnik uvoza. Vsi uvoženi zapisi bodo ohranjeni. Uporabite ga, če ste prepričani, da je uvoz v redu."
+    },
+    "params": {
+        "phoneNumberCountry": "Telefonska koda države"
     },
     "fields": {
-        "file": "mapa",
+        "file": "Datoteka",
         "entityType": "Vrsta entitete",
         "imported": "Uvoženi zapisi",
         "duplicates": "Podvojeni zapisi",
         "updated": "Posodobljeni zapisi",
         "status": "Stanje"
     },
+    "links": {
+        "errors": "Napake"
+    },
     "options": {
         "status": {
             "Failed": "Ni uspelo",
+            "Standby": "V pripravljenosti",
+            "Pending": "Na čakanju",
             "In Process": "V teku",
-            "Complete": "Popolna",
-            "Standby": "Ostani v pripravljenosti",
-            "Pending": "V teku"
+            "Complete": "Končano"
         },
         "personNameFormat": {
-            "f l": "Prvi zadnji",
-            "l f": "Zadnji prvi",
-            "f m l": "Prva srednja zadnja",
-            "l f m": "Zadnja Prva Sredina",
-            "l, f": "Zadnji prvi"
+            "f l": "Ime Priimek",
+            "l f": "Priimek Ime",
+            "f m l": "Ime Srednje ime Priimek",
+            "l f m": "Priimek Ime Srednje ime",
+            "l, f": "Priimek, Ime"
         }
     },
     "strings": {

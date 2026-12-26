@@ -4,17 +4,36 @@
         "ipAddress": "IP adresa",
         "requestTime": "Vrijeme upita",
         "createdAt": "Zatraženo u",
-        "isDenied": "je odbijeno",
+        "isDenied": "Odbijeno",
         "denialReason": "Razlog odbijanja",
+        "portal": "Portal",
         "user": "Korisnik",
-        "authToken": "Autorizacijski token kreiran",
+        "authToken": "Kreiran pristupni token",
         "requestUrl": "URL upita",
         "requestMethod": "Metoda upita",
-        "authTokenIsActive": "Autorizacijski token Aktivan"
+        "authTokenIsActive": "Pristupni token je aktivan",
+        "authenticationMethod": "Metoda autentikacije"
     },
     "links": {
-        "authToken": "Autorizacijski Token Kreiran",
+        "authToken": "Kreiran pristupni token",
         "user": "Korisnik",
-        "actionHistoryRecords": "Povijest radnji"
+        "portal": "Portal",
+        "actionHistoryRecords": "Povijest akcija"
+    },
+    "presetFilters": {
+        "denied": "Odbijeni",
+        "accepted": "Prihvaćeni"
+    },
+    "options": {
+        "denialReason": {
+            "CREDENTIALS": "Neispravni pristupni podaci",
+            "WRONG_CODE": "Pogrešan kod",
+            "INACTIVE_USER": "Neaktivan korisnik",
+            "IS_PORTAL_USER": "Korisnik portala",
+            "IS_NOT_PORTAL_USER": "Nije korisnik portala",
+            "USER_IS_NOT_IN_PORTAL": "Korisnik nije povezan s portalom",
+            "IS_SYSTEM_USER": "Korisnik sustava",
+            "FORBIDDEN": "Zabranjeno"
+        }
     }
 }

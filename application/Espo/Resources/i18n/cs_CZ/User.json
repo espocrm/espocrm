@@ -32,7 +32,7 @@
         "isSuperAdmin": "Je super administrátor",
         "lastAccess": "Poslední přístup",
         "apiKey": "API klíč",
-        "secretKey": "Soukromý klíč",
+        "secretKey": "Tajný klíč",
         "dashboardTemplate": "Dashboard šablona",
         "workingTimeCalendar": "Kalendář pracovní doby",
         "auth2FA": "Dvoufázové ověření",
@@ -84,7 +84,8 @@
         "Code": "Kód",
         "Secret": "Tajemství",
         "Send Code": "Odeslat kód",
-        "Login Link": "Odkaz pro přihlášení"
+        "Login Link": "Odkaz pro přihlášení",
+        "Connected Apps": "Připojené aplikace"
     },
     "tooltips": {
         "defaultTeam": "Všechny záznamy vytvořené tímto uživatelem budou ve výchozím nastavení souviset s tímto týmem.",
@@ -98,13 +99,13 @@
         "layoutSet": "Layouty ze specifikované sady se budou používat namísto výchozích."
     },
     "messages": {
-        "2faMethodNotConfigured": "Doufázové ověření není plně nastaveno v systému.",
+        "2faMethodNotConfigured": "Dvoufázové ověření není plně nastaveno v systému.",
         "loginAs": "Otevřete odkaz pro přihlášení v anonymním okně pro zachování vaší aktuální relace. Použijte své správcovské přihlašovací údaje k přihlášení.",
-        "sendPasswordChangeLinkConfirmation": "E-mail umožňujíci změnu hesla s unikátním odkazem bude zaslán uživateli. Tento odkaz vyprší za specifikovanou dobu času.",
+        "sendPasswordChangeLinkConfirmation": "E-mail umožňující změnu hesla s unikátním odkazem bude zaslán uživateli. Tento odkaz vyprší za specifikovanou dobu.",
         "passwordRecoverySentIfMatched": "Za předpokladu, že se zadané údaje shodovaly s jakýmkoli uživatelským účtem.",
-        "passwordStrengthLength": "Musí mít alespoň {délku} znaků.",
+        "passwordStrengthLength": "Musí mít alespoň {length} znaků.",
         "passwordStrengthLetterCount": "Musí obsahovat alespoň {count} písmen.",
-        "passwordStrengthNumberCount": "Musí obsahovat alespoň {počet} číslic.",
+        "passwordStrengthNumberCount": "Musí obsahovat alespoň {count} číslic.",
         "passwordStrengthSpecialCharacterCount": "Musí obsahovat alespoň {count} speciálních znaků.",
         "passwordStrengthBothCases": "Musí obsahovat velká i malá písmena.",
         "passwordWillBeSent": "Heslo bude posláno na emailovou adresu uživatele.",
@@ -113,7 +114,7 @@
         "wrongUsernamePassword": "Nesprávné uživatelské jméno/heslo",
         "failedToLogIn": "Přihlášení selhalo",
         "emailAddressCantBeEmpty": "Emailová adresa nemůže zůstat prázdná",
-        "userNameEmailAddressNotFound": "Uživatelské jméno/heslo nebylo nalezeno",
+        "userNameEmailAddressNotFound": "Uživatelské jméno/e-mailová adresa nebyla nalezena",
         "forbidden": "Tato operace není povolena, prosím zkuste to později",
         "uniqueLinkHasBeenSent": "Unikátní link byl poslán na zadanou emailovou adresu.",
         "passwordChangedByRequest": "Heslo bylo změněno.",
@@ -126,7 +127,7 @@
         "choose2FaSmsPhoneNumber": "Vyberte telefonní číslo, které bude použito pro dvoufázové ověření.",
         "choose2FaEmailAddress": "Vyberte e-mailovou adresu, která bude použita pro dvoufázové ověření. Je silně doporučeno nepoužívat primární adresu.",
         "enterCodeSentInEmail": "Zadejte kód, který byl zaslán na Vaši emailovou adresu.",
-        "enterCodeSentBySms": "Zadejte kód, který byl zaslán na Vaši telefonní číslo.",
+        "enterCodeSentBySms": "Zadejte kód, který byl zaslán na Vaše telefonní číslo.",
         "enterTotpCode": "Zadejte kód z aplikace ověřovatele.",
         "verifyTotpCode": "Naskenujte QR kód pomocí aplikace pro mobilní autentizaci. Pokud máte potíže se skenováním, můžete toto tajemství zadat ručně. Poté se ve vaší aplikaci zobrazí šestimístný kód. Zadejte tento kód do pole níže.",
         "generateAndSendNewPassword": "Bude vygenerováno nové heslo a odesláno na e-mailovou adresu uživatele.",
@@ -147,7 +148,8 @@
         "type": {
             "regular": "Obyčejný",
             "portal": "Portálový",
-            "system": "Systémový"
+            "system": "Systémový",
+            "super-admin": "Super administrátor"
         },
         "authMethod": {
             "ApiKey": "API Klíč"
@@ -164,5 +166,8 @@
     },
     "actions": {
         "changePosition": "Změnit pozici"
+    },
+    "strings": {
+        "revokeAllAuthenticationTokens": "Odvolat všechny autentizační tokeny"
     }
 }

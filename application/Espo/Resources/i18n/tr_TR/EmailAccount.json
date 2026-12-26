@@ -7,20 +7,24 @@
         "password": "Şifre",
         "port": "Bağlantı Noktası",
         "monitoredFolders": "İzlenen Klasörler",
-        "fetchSince": "İtibaren Getir",
+        "security": "Güvenlik",
+        "fetchSince": "Şu Tarihten İtibaren Getir",
         "emailAddress": "Eposta Adresi",
         "sentFolder": "Gönderilenler Klasörü",
         "storeSentEmails": "Gönderilen Epostaları Sakla",
         "keepFetchedEmailsUnread": "Getirilen Epostaları Okunmadı Olarak Tut",
         "emailFolder": "Klasöre Koy",
+        "connectedAt": "Bağlanma Zamanı",
         "useImap": "Epostaları Al",
         "useSmtp": "SMTP kullan",
         "smtpHost": "SMTP Sunucusu",
         "smtpPort": "SMTP Bağlantı Noktası",
+        "smtpAuth": "SMTP Kimlik Doğrulama",
         "smtpSecurity": "SMTP Güvenliği",
         "smtpAuthMechanism": "SMTP Kimlik Doğrulama Mekanizması",
         "smtpUsername": "SMTP Kullanıcı Adı",
-        "smtpPassword": "SMTP şifresi"
+        "smtpPassword": "SMTP şifresi",
+        "folderMap": "Klasör Eşleme"
     },
     "links": {
         "filters": "Filtreler",
@@ -32,22 +36,41 @@
             "Inactive": "Pasif"
         },
         "smtpAuthMechanism": {
-            "plain": "DÜZ",
-            "login": "GİRİŞ"
+            "plain": "PLAIN",
+            "login": "LOGIN",
+            "crammd5": "CRAM-MD5"
+        },
+        "smtpSecurity": {
+            "SSL": "SSL/TLS",
+            "TLS": "STARTTLS"
+        },
+        "security": {
+            "SSL": "SSL/TLS",
+            "TLS": "STARTTLS"
         }
     },
     "labels": {
         "Create EmailAccount": "Eposta Hesabı Oluştur",
-        "Main": "Anasayfa",
+        "IMAP": "IMAP",
+        "Main": "Ana",
         "Test Connection": "Bağlantıyı Test Et",
-        "Send Test Email": "Test epostası gönder"
+        "Send Test Email": "Test epostası gönder",
+        "SMTP": "SMTP"
+    },
+    "presetFilters": {
+        "active": "Etkin"
     },
     "messages": {
+        "resetFetchData": "Epostalar belirtilen tarihten itibaren yeniden getirilecek. Mevcut epostalar çoğaltılmayacak.",
+        "noFolder": "Eşlenen klasör mevcut değil.",
         "couldNotConnectToImap": "IMAP Sunucusuna Bağlanılamıyor",
-        "connectionIsOk": "Bağlantı Tamam"
+        "connectionIsOk": "Bağlantı Tamam",
+        "imapNotConnected": "[IMAP hesabına](#EmailAccount/view/{id}) bağlanılamadı."
     },
     "tooltips": {
-        "monitoredFolders": "Harici bir e-posta istemcisinden gönderilen e-postaları senkronize etmek için bir 'Gönderilmiş' klasörü ekleyebilirsiniz.",
-        "storeSentEmails": "Gönderilen e-postalar IMAP sunucusunda saklanır. Eposta Adresi alanına, adres epostalarının gönderilmesi gerekir."
+        "useSmtp": "Eposta gönderebilme.",
+        "emailAddress": "Bu eposta hesabını gönderim için kullanabilmek üzere kullanıcı kaydının (atanmış kullanıcı) aynı eposta adresine sahip olması gerekir.",
+        "monitoredFolders": "İçe aktarılacak IMAP klasörlerini seçin. İsteğe bağlı olarak bunları Espo klasörleriyle eşleyin.\n\nHarici bir eposta istemcisinden gönderilen epostaları senkronize etmek için 'Gönderilmiş' klasörünü ekleyebilirsiniz.",
+        "storeSentEmails": "Gönderilen epostalar IMAP sunucusunda saklanacaktır. Eposta Adresi alanı, epostaların gönderileceği adresle aynı olmalıdır."
     }
 }

@@ -1,1 +1,17 @@
-{}
+{
+    "fields": {
+        "status": "Stav",
+        "processedCount": "Počet spracovaných"
+    },
+    "options": {
+        "status": {
+            "Pending": "Čakajúci",
+            "Running": "Prebiehajúci",
+            "Success": "Úspešný",
+            "Failed": "Chybný"
+        }
+    },
+    "messages": {
+        "infoText": "Hromadná akcia sa spracúva na pozadí cez cron. Dokončenie môže chvíľu trvať. Zatvorenie tohto dialógového okna neovplyvní priebeh."
+    }
+}

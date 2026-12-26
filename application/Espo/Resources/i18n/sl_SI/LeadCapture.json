@@ -3,39 +3,55 @@
         "name": "Ime",
         "campaign": "Kampanja",
         "isActive": "Je aktiven",
-        "subscribeToTargetList": "Naročite se na Target List",
-        "subscribeContactToTargetList": "Naročite se Kontakt, če obstaja",
+        "subscribeToTargetList": "Prijavi na ciljni seznam",
+        "subscribeContactToTargetList": "Prijavi stik, če obstaja",
         "targetList": "Ciljni seznam",
-        "fieldList": "Polja koristne obremenitve",
+        "fieldList": "Polja podatkov zahteve",
         "optInConfirmation": "Dvojna prijava",
         "optInConfirmationEmailTemplate": "Potrditvena e-poštna predloga za prijavo",
         "optInConfirmationLifetime": "Življenjska doba potrditve privolitve (ure)",
         "optInConfirmationSuccessMessage": "Besedilo za prikaz po potrditvi privolitve",
-        "leadSource": "Vodilni vir",
+        "leadSource": "Vir potencialne stranke",
         "apiKey": "API ključ",
         "targetTeam": "Ciljna ekipa",
         "exampleRequestMethod": "Metoda",
         "exampleRequestUrl": "URL",
-        "exampleRequestPayload": "Tovor",
+        "exampleRequestPayload": "Podatki zahteve",
+        "exampleRequestHeaders": "Glave",
         "createLeadBeforeOptInConfirmation": "Ustvari potencialno stranko pred potrditvijo",
-        "duplicateCheck": "Preverjanje dvojnika",
         "skipOptInConfirmationIfSubscribed": "Preskoči potrditev, če je potencialna stranka že na ciljnem seznamu",
         "smtpAccount": "Račun SMTP",
-        "inboundEmail": "E-poštni račun skupine"
+        "inboundEmail": "E-poštni račun skupine",
+        "duplicateCheck": "Preverjanje dvojnika",
+        "phoneNumberCountry": "Telefonska koda države",
+        "fieldParams": "Parametri polj",
+        "formId": "ID obrazca",
+        "formEnabled": "Spletni obrazec",
+        "formUrl": "URL obrazca",
+        "formTitle": "Naslov obrazca",
+        "formTheme": "Tema obrazca",
+        "formSuccessText": "Besedilo, prikazano po oddaji obrazca",
+        "formText": "Besedilo, prikazano na obrazcu",
+        "formSuccessRedirectUrl": "URL za preusmeritev po oddaji obrazca",
+        "formLanguage": "Jezik obrazca",
+        "formFrameAncestors": "Dovoljeni gostitelji za vdelavo obrazca",
+        "formCaptcha": "Uporabi Captcha"
     },
     "links": {
         "targetList": "Ciljni seznam",
         "campaign": "Kampanja",
         "optInConfirmationEmailTemplate": "Potrditvena e-poštna predloga za prijavo",
         "targetTeam": "Ciljna ekipa",
-        "logRecords": "Dnevnik",
-        "inboundEmail": "E-poštni račun skupine"
+        "inboundEmail": "E-poštni račun skupine",
+        "logRecords": "Dnevnik"
     },
     "labels": {
         "Create LeadCapture": "Ustvarite vstopno točko",
         "Generate New API Key": "Ustvari nov ključ API",
-        "Request": "Prošnja",
-        "Confirm Opt-In": "Potrdite prijavo"
+        "Request": "Zahteva",
+        "Confirm Opt-In": "Potrdite prijavo",
+        "Generate New Form ID": "Ustvari nov ID obrazca",
+        "Web Form": "Spletni obrazec"
     },
     "messages": {
         "generateApiKey": "Ustvari nov ključ API",
@@ -43,6 +59,7 @@
         "optInIsConfirmed": "Prijava je potrjena."
     },
     "tooltips": {
+        "formCaptcha": "Če želite uporabljati Captcha, jo morate nastaviti v **Administracija** > **Integracije**.",
         "optInConfirmationSuccessMessage": "Markdown je podprt."
     }
 }

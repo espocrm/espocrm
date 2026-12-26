@@ -27,7 +27,7 @@
             "Email": "メール",
             "Web": "ウェブ",
             "Television": "テレビ",
-            "Radio": "無線",
+            "Radio": "ラジオ",
             "Newsletter": "ニュースレター"
         },
         "targetStatus": {
@@ -39,6 +39,6 @@
         "Create TargetList": "ターゲットリストを作成する",
         "Opted Out": "オプトアウト",
         "Cancel Opt-Out": "オプトアウトをキャンセル",
-        "Opt-Out": "身を引く"
+        "Opt-Out": "オプトアウト"
     }
 }

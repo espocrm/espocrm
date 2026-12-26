@@ -1,6 +1,6 @@
 {
     "links": {
-        "parent": "Ebeveyn",
+        "parent": "Üst Kayıt",
         "contacts": "Kişiler",
         "opportunities": "Fırsatlar",
         "leads": "Potansiyeller",
@@ -8,24 +8,26 @@
         "calls": "Aramalar",
         "tasks": "Görevler",
         "emails": "Epostalar",
-        "accounts": "Firmalar",
+        "accounts": "Hesaplar",
         "cases": "Olaylar",
         "documents": "Belgeler",
         "account": "Hesap",
         "opportunity": "Fırsat",
-        "contact": "Kişi"
+        "contact": "Kişi",
+        "meetingsChildren": "Alt Toplantılar",
+        "callsChildren": "Alt Aramalar"
     },
     "scopeNames": {
         "Account": "Hesap",
         "Contact": "Kişi",
-        "Lead": "Potansiyeller",
+        "Lead": "Potansiyel",
         "Target": "Hedef",
         "Opportunity": "Fırsat",
         "Meeting": "Toplantı",
         "Calendar": "Takvim",
         "Call": "Arama",
         "Task": "Görev",
-        "Case": "Dosya",
+        "Case": "Olay",
         "Document": "Belge",
         "DocumentFolder": "Doküman Klasörü",
         "Campaign": "Kampanya",
@@ -36,10 +38,11 @@
         "Activities": "Faaliyetler",
         "KnowledgeBaseArticle": "Bilgi Bankası Makalesi",
         "KnowledgeBaseCategory": "Bilgi Bankası Kategorisi",
-        "CampaignLogRecord": "Kampanya Günlüğü Kaydı"
+        "CampaignLogRecord": "Kampanya Günlüğü Kaydı",
+        "TargetListCategory": "Hedef Liste Kategorisi"
     },
     "scopeNamesPlural": {
-        "Account": "Firmalar",
+        "Account": "Hesaplar",
         "Contact": "Kişiler",
         "Lead": "Potansiyeller",
         "Target": "Hedefler",
@@ -53,31 +56,33 @@
         "DocumentFolder": "Doküman Klasörleri",
         "Campaign": "Kampanyalar",
         "TargetList": "Hedef Listeler",
-        "MassEmail": "Toplu Eposta",
+        "MassEmail": "Toplu Epostalar",
         "EmailQueueItem": "Eposta Kuyruğu Öğeleri",
         "CampaignTrackingUrl": "İzleme URL'leri",
         "Activities": "Faaliyetler",
         "KnowledgeBaseArticle": "Bilgi bankası",
-        "KnowledgeBaseCategory": "Bilgi Tabanı Kategorileri",
-        "CampaignLogRecord": "Kampanya Günlük Kayıtları"
+        "KnowledgeBaseCategory": "Bilgi Bankası Kategorileri",
+        "CampaignLogRecord": "Kampanya Günlük Kayıtları",
+        "TargetListCategory": "Hedef Liste Kategorileri"
     },
     "dashlets": {
         "Leads": "Potansiyellerim",
         "Opportunities": "Fırsatlarım",
         "Tasks": "Görevlerim",
-        "Cases": "Olay Kayıtlarım",
+        "Cases": "Olaylarım",
         "Calendar": "Takvim",
-        "Calls": "Çağrılarım",
+        "Calls": "Aramalarım",
         "Meetings": "Toplantılarım",
-        "OpportunitiesByStage": "Aşamaya Göre Fırstalar",
+        "OpportunitiesByStage": "Aşamaya Göre Fırsatlar",
         "OpportunitiesByLeadSource": "Potansiyel Kaynağına Göre Fırsatlar",
         "SalesByMonth": "Aylık Satışlar",
-        "SalesPipeline": "Satış Öngörüleri",
+        "SalesPipeline": "Satış Hattı",
         "Activities": "Faaliyetlerim"
     },
     "labels": {
         "Schedule": "Zamanlama",
         "Log": "Kayıt",
+        "Scheduler": "Planlayıcı",
         "Create InboundEmail": "Gelen Eposta Oluştur",
         "Activities": "Aktiviteler",
         "History": "Geçmiş",
@@ -85,8 +90,8 @@
         "Schedule Meeting": "Toplantı Ayarla",
         "Schedule Call": "Arama Ayarla",
         "Compose Email": "Eposta Gönder",
-        "Log Meeting": "Günlük Toplantı",
-        "Log Call": "Günlük Arama",
+        "Log Meeting": "Toplantı Kaydet",
+        "Log Call": "Arama Kaydet",
         "Archive Email": "Epostayı Arşivle",
         "Create Task": "Görev Oluştur",
         "Tasks": "Görevler"
@@ -98,8 +103,8 @@
         "addressCountry": "Ülke",
         "billingAddressPostalCode": "Posta Kodu",
         "addressPostalCode": "Posta Kodu",
-        "billingAddressState": "Semt",
-        "addressState": "Semt",
+        "billingAddressState": "Bölge",
+        "addressState": "Bölge",
         "billingAddressStreet": "Sokak",
         "addressStreet": "Sokak",
         "billingAddressMap": "Harita",
@@ -113,8 +118,19 @@
     },
     "options": {
         "reminderTypes": {
-            "Popup": "Yeni Pencere",
-            "Email": "Epostalar"
+            "Popup": "Açılır Pencere",
+            "Email": "Eposta"
         }
+    },
+    "notificationMessages": {
+        "eventAttendee": "{user}, sizi {entityType} {entity} kaydına ekledi"
+    },
+    "streamMessages": {
+        "eventConfirmationAccepted": "{invitee}, {entityType} {entity} katılımını kabul etti",
+        "eventConfirmationDeclined": "{invitee}, {entityType} {entity} katılımını reddetti",
+        "eventConfirmationTentative": "{invitee}, {entityType} {entity} katılımı konusunda kararsız",
+        "eventConfirmationAcceptedThis": "{invitee} katılımı kabul etti",
+        "eventConfirmationDeclinedThis": "{invitee} katılımı reddetti",
+        "eventConfirmationTentativeThis": "{invitee} katılım konusunda kararsız"
     }
 }

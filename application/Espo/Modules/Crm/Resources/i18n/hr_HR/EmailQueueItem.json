@@ -1,12 +1,13 @@
 {
     "fields": {
-        "name": "Ime",
+        "name": "Naziv",
+        "status": "Status",
         "target": "Meta",
         "sentAt": "Datum slanja",
         "attemptCount": "Pokušaji",
-        "emailAddress": "Email adresa",
+        "emailAddress": "Adresa e-pošte",
         "massEmail": "Masovna e-pošta",
-        "isTest": "Je test"
+        "isTest": "Testno"
     },
     "links": {
         "target": "Meta",

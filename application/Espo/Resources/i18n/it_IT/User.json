@@ -4,7 +4,7 @@
         "userName": "Nome Utente",
         "title": "Titolo",
         "type": "Tipo",
-        "isAdmin": "Is admin",
+        "isAdmin": "È Admin",
         "defaultTeam": "Team Predefinito",
         "phoneNumber": "Telefono",
         "roles": "Ruoli",
@@ -18,7 +18,7 @@
         "yourPassword": "La tua password attuale",
         "avatarColor": "Colore Avatar",
         "isActive": "Attivo",
-        "isPortalUser": "È il portale per l'utente",
+        "isPortalUser": "È Utente Portale",
         "contact": "Contatto",
         "accounts": "Account",
         "account": "Account (Primario)",
@@ -30,14 +30,15 @@
         "passwordPreview": "Mostra password",
         "isSuperAdmin": "È Super Amministratore",
         "lastAccess": "Ultimo Accesso",
+        "apiKey": "Chiave API",
         "secretKey": "Chiave segreta",
         "dashboardTemplate": "Modello di dashboard",
         "workingTimeCalendar": "Calendario Lavorativo",
         "authMethod": "Metodo di autenticazione",
         "auth2FAEnable": "Abilita autenticazione a 2 fattori",
         "auth2FAMethod": "Metodo 2FA",
-        "auth2FATotpSecret": "2FA TOTP Secret\n",
-        "layoutSet": "Layout"
+        "auth2FATotpSecret": "Segreto TOTP 2FA",
+        "layoutSet": "Gruppo di Layout"
     },
     "links": {
         "defaultTeam": "Team Predefinito",
@@ -48,13 +49,13 @@
         "portalRoles": "Ruoli Portale",
         "contact": "Contatto",
         "accounts": "Account",
-        "account": "Account (Primario}",
+        "account": "Account (Primario)",
         "tasks": "Compiti",
         "userData": "Dati Utente",
         "dashboardTemplate": "Modello Dashboard",
         "workingTimeCalendar": "Calendario Lavorativo",
         "workingTimeRanges": "Eccezioni Lavorative",
-        "layoutSet": "Layout"
+        "layoutSet": "Gruppo di Layout"
     },
     "labels": {
         "Create User": "Crea Utente",
@@ -81,11 +82,12 @@
         "Code": "Codice",
         "Secret": "Segreto",
         "Send Code": "Invia Codice",
-        "Login Link": "Link di Accesso"
+        "Login Link": "Link di Accesso",
+        "Connected Apps": "App Connesse"
     },
     "tooltips": {
         "defaultTeam": "Tutti i record creati da questo utente saranno collegati a questo team per impostazione predefinita.",
-        "userName": "Lettere a-z, numeri 0-9, puntini, trattini, @ e sottolineature sono permessi.",
+        "userName": "Caratteri consentiti: `a-z`, `0-9`, `-_@.`.",
         "isAdmin": "L'utente Admin può accedere a tutto.",
         "isActive": "Se deselezionato, l'utente non sarà in grado di effettuare il login.",
         "teams": "Team a cui appartiene l'utente. Il livello di controllo di accesso viene ereditato dai ruoli del team.",
@@ -99,7 +101,7 @@
         "loginAs": "Apri il link di accesso in una finestra in incognito per preservare la sessione corrente. Per accedere, utilizza le tue credenziali di amministratore.",
         "sendPasswordChangeLinkConfirmation": "Verrà inviata una mail con un link univoco che consentirà all'utente di modificare la propria password. Il link scadrà dopo un determinato periodo di tempo.",
         "passwordRecoverySentIfMatched": "Supponendo che i dati inseriti corrispondano ad un account utente.",
-        "passwordStrengthLength": "Deve contenere almeno {lenght} caratteri.",
+        "passwordStrengthLength": "Deve contenere almeno {length} caratteri.",
         "passwordStrengthLetterCount": "Deve contenere almeno {count} lettere.",
         "passwordStrengthNumberCount": "Deve contenere almeno {count} cifre.",
         "passwordStrengthSpecialCharacterCount": "Deve contenere almeno {count} carattere/i speciale/i.",
@@ -112,7 +114,7 @@
         "emailAddressCantBeEmpty": "L'indirizzo Email non può essere vuoto",
         "userNameEmailAddressNotFound": "Username/Indirizzo Email non trovato",
         "forbidden": "Vietato, riprova piu tardi",
-        "uniqueLinkHasBeenSent": "L' URL univoco è stato inviato all'indirizzo di posta elettronica specificato.",
+        "uniqueLinkHasBeenSent": "L'URL univoco è stato inviato all'indirizzo di posta elettronica specificato.",
         "passwordChangedByRequest": "La password è stata modificata.",
         "setupSmtpBefore": "È necessario configurare [Impostazioni SMTP]({url}) per consentire al sistema di inviare la password via e-mail.",
         "userNameExists": "Nome utente già esistente",
@@ -143,10 +145,8 @@
         },
         "type": {
             "regular": "Regolare",
-            "admin": "Admin\n\n",
             "portal": "Portale",
-            "system": "Sistema",
-            "super-admin": "\nSuper-Admin\n"
+            "system": "Sistema"
         },
         "authMethod": {
             "ApiKey": "Chiave API"
@@ -163,5 +163,8 @@
     },
     "actions": {
         "changePosition": "Cambia Posizione"
+    },
+    "strings": {
+        "revokeAllAuthenticationTokens": "Revoca tutti i token di autenticazione"
     }
 }

@@ -6,9 +6,9 @@
         "startedAt": "Почалося в",
         "attempts": "Залишилось спроб",
         "failedAttempts": "Невдалі спроби",
-        "scheduledJob": "Заплановані завдання",
+        "scheduledJob": "Заплановане завдання",
         "scheduledJobJob": "Назва запланованого завдання",
-        "data": "Дата",
+        "data": "Дані",
         "targetType": "Тип цільового об'єкту",
         "targetId": "ID цільового об'єкту",
         "number": "Номер",
@@ -16,7 +16,8 @@
         "group": "Група",
         "className": "Назва класу",
         "targetGroup": "Цільова група",
-        "job": "Завдання"
+        "job": "Завдання",
+        "pid": "PID"
     },
     "options": {
         "status": {

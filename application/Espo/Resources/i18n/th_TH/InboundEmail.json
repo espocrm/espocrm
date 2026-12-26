@@ -4,28 +4,30 @@
         "emailAddress": "ที่อยู่อีเมล",
         "team": "ทีมเป้าหมาย",
         "status": "สถานะ",
-        "assignToUser": "กำหนดให้กับผู้ใช้",
+        "assignToUser": "มอบหมายให้ผู้ใช้",
         "host": "โฮสต์",
         "username": "ชื่อผู้ใช้",
         "password": "รหัสผ่าน",
-        "port": "ท่าเรือ",
+        "port": "พอร์ต",
         "monitoredFolders": "โฟลเดอร์ที่ตรวจสอบ",
         "trashFolder": "โฟลเดอร์ถังขยะ",
         "security": "ความปลอดภัย",
         "createCase": "สร้างเรื่อง",
         "reply": "ตอบกลับอัตโนมัติ",
         "caseDistribution": "การกระจายเรื่อง",
-        "replyEmailTemplate": "ตอบกลับเทมเพลตอีเมล",
-        "replyFromAddress": "ตอบกลับจากที่อยู่",
-        "replyToAddress": "ตอบกลับที่อยู่",
-        "replyFromName": "ตอบกลับจากชื่อ",
+        "replyEmailTemplate": "เทมเพลตอีเมลตอบกลับ",
+        "replyFromAddress": "ที่อยู่ผู้ส่งของอีเมลตอบกลับ",
+        "replyToAddress": "ที่อยู่สำหรับตอบกลับ",
+        "replyFromName": "ชื่อผู้ส่งของอีเมลตอบกลับ",
         "targetUserPosition": "ตำแหน่งผู้ใช้เป้าหมาย",
         "fetchSince": "ดึงข้อมูลตั้งแต่",
         "addAllTeamUsers": "สำหรับผู้ใช้ในทีมทั้งหมด",
         "teams": "ทีม",
-        "sentFolder": "โฟลเดอร์ที่ส่ง",
+        "sentFolder": "โฟลเดอร์อีเมลที่ส่ง",
         "storeSentEmails": "จัดเก็บอีเมลที่ส่ง",
-        "keepFetchedEmailsUnread": "ไม่ให้ดึงอีเมลที่ไม่ได้อ่าน",
+        "keepFetchedEmailsUnread": "คงสถานะยังไม่อ่านของอีเมลที่ดึงมา",
+        "connectedAt": "เชื่อมต่อเมื่อ",
+        "excludeFromReply": "ไม่รวมในการตอบกลับ",
         "useImap": "ดึงอีเมล",
         "useSmtp": "ใช้ SMTP",
         "smtpHost": "โฮสต์ SMTP",
@@ -35,52 +37,70 @@
         "smtpAuthMechanism": "กลไกการตรวจสอบสิทธิ์ SMTP",
         "smtpUsername": "ชื่อผู้ใช้ SMTP",
         "smtpPassword": "รหัสผ่าน SMTP",
-        "fromName": "จากชื่อ",
+        "fromName": "ชื่อผู้ส่ง",
         "smtpIsShared": "SMTP ถูกแชร์",
-        "smtpIsForMassEmail": "SMTP สำหรับอีเมลจำนวนมาก"
+        "smtpIsForMassEmail": "SMTP ใช้สำหรับอีเมลจำนวนมาก",
+        "groupEmailFolder": "โฟลเดอร์อีเมลกลุ่ม",
+        "isSystem": "เป็นของระบบ"
     },
     "tooltips": {
+        "isSystem": "เป็นบัญชีอีเมลของระบบ",
         "useSmtp": "ความสามารถในการส่งอีเมล",
-        "reply": "แจ้งผู้ส่งอีเมลว่าได้รับอีเมลแล้ว \\ n \\ n จะมีอีเมลเพียงฉบับเดียวเท่านั้นที่ส่งไปยังผู้รับบางรายในบางช่วง",
+        "reply": "แจ้งผู้ส่งอีเมลว่าได้รับอีเมลของพวกเขาแล้ว\n\n จะส่งอีเมลเพียงฉบับเดียวถึงผู้รับแต่ละรายในช่วงเวลาหนึ่งเพื่อป้องกันการส่งวนซ้ำ",
         "createCase": "สร้างเรื่องโดยอัตโนมัติจากอีเมลขาเข้า",
-        "replyToAddress": "ระบุที่อยู่อีเมลของกล่องจดหมายนี้เพื่อตอบกลับมาที่นี่",
-        "caseDistribution": "เรื่องจะถูกกำหนดให้อย่างไร มอบหมายโดยตรงให้กับผู้ใช้หรือระหว่างทีม",
-        "assignToUser": "เรื่องของผู้ใช้จะถูกกำหนดให้",
-        "team": "ทีมงานจะถูกกำหนดให้",
-        "teams": "อีเมลของทีมจะถูกกำหนดให้",
-        "targetUserPosition": "ผู้ใช้ที่มีตำแหน่งที่ระบุจะถูกแจกจ่ายด้วยเรื่อง",
+        "replyToAddress": "หากต้องการให้การตอบกลับส่งมาที่บัญชีอีเมลนี้ ให้ระบุที่อยู่อีเมลของบัญชีนี้",
+        "caseDistribution": "วิธีมอบหมายเรื่อง มอบหมายโดยตรงให้กับผู้ใช้หรือกระจายภายในทีม",
+        "assignToUser": "ผู้ใช้ที่จะได้รับมอบหมายเรื่อง",
+        "team": "ทีมที่จะได้รับมอบหมายเรื่อง",
+        "teams": "ทีมที่จะได้รับมอบหมายอีเมล",
+        "targetUserPosition": "เรื่องจะถูกกระจายให้กับผู้ใช้ที่มีตำแหน่งที่ระบุ",
         "addAllTeamUsers": "อีเมลจะปรากฏในกล่องจดหมายของผู้ใช้ทั้งหมดของทีมที่ระบุ",
         "monitoredFolders": "ควรคั่นหลายโฟลเดอร์ด้วยลูกน้ำ",
-        "smtpIsShared": "หากเลือกผู้ใช้จะสามารถส่งอีเมลโดยใช้ SMTP นี้ได้ ความพร้อมใช้งานถูกควบคุมโดยบทบาทผ่านอีเมลกลุ่ม",
-        "smtpIsForMassEmail": "หากเลือกแล้ว SMTP จะพร้อมใช้งานสำหรับ Mass Email",
-        "storeSentEmails": "อีเมลที่ส่งจะถูกเก็บไว้บนเซิร์ฟเวอร์ IMAP"
+        "smtpIsShared": "หากเลือก ผู้ใช้จะสามารถส่งอีเมลโดยใช้ SMTP นี้ได้ ความพร้อมใช้งานถูกควบคุมโดยบทบาทผ่านสิทธิ์บัญชีอีเมลกลุ่ม",
+        "smtpIsForMassEmail": "หากเลือก SMTP จะพร้อมใช้งานสำหรับอีเมลจำนวนมาก",
+        "storeSentEmails": "อีเมลที่ส่งจะถูกเก็บไว้บนเซิร์ฟเวอร์ IMAP",
+        "groupEmailFolder": "ใส่อีเมลขาเข้าในโฟลเดอร์กลุ่ม",
+        "excludeFromReply": "เมื่อตอบกลับอีเมลที่ส่งถึงที่อยู่อีเมลของบัญชีนี้ ที่อยู่อีเมลของบัญชีจะไม่ถูกเพิ่มใน CC\n\nโปรดทราบว่าเมื่อเปิดใช้งานพารามิเตอร์นี้ ที่อยู่อีเมลของบัญชีนี้จะถูกเปิดเผยต่อผู้ใช้ที่มีสิทธิ์ส่งอีเมล"
     },
     "links": {
         "filters": "ฟิลเตอร์",
         "emails": "อีเมล",
-        "assignToUser": "กำหนดให้กับผู้ใช้"
+        "assignToUser": "มอบหมายให้ผู้ใช้",
+        "groupEmailFolder": "โฟลเดอร์อีเมลกลุ่ม"
     },
     "options": {
         "status": {
-            "Active": "คล่องแคล่ว",
+            "Active": "ใช้งานอยู่",
             "Inactive": "ไม่ใช้งาน"
         },
         "caseDistribution": {
             "": "ไม่มี",
             "Direct-Assignment": "การมอบหมายโดยตรง",
-            "Least-Busy": "ยุ่งน้อยที่สุด"
+            "Round-Robin": "วนตามลำดับ",
+            "Least-Busy": "ว่างที่สุด"
         },
         "smtpAuthMechanism": {
-            "plain": "ที่ราบ",
-            "login": "เข้าสู่ระบบ"
+            "plain": "PLAIN",
+            "login": "LOGIN",
+            "crammd5": "CRAM-MD5"
+        },
+        "smtpSecurity": {
+            "SSL": "SSL/TLS",
+            "TLS": "STARTTLS"
+        },
+        "security": {
+            "SSL": "SSL/TLS",
+            "TLS": "STARTTLS"
         }
     },
     "labels": {
         "Create InboundEmail": "สร้างบัญชีอีเมล",
+        "IMAP": "IMAP",
         "Actions": "การดำเนินการ",
         "Main": "หลัก"
     },
     "messages": {
-        "couldNotConnectToImap": "ไม่สามารถเชื่อมต่อกับเซิร์ฟเวอร์ IMAP"
+        "couldNotConnectToImap": "ไม่สามารถเชื่อมต่อกับเซิร์ฟเวอร์ IMAP",
+        "imapNotConnected": "ไม่สามารถเชื่อมต่อกับ[บัญชี IMAP](#InboundEmail/view/{id})ของกลุ่ม"
     }
 }

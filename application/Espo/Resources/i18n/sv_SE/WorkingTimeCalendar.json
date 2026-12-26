@@ -1,0 +1,31 @@
+{
+    "labels": {
+        "Create WorkingTimeCalendar": "Skapa kalender"
+    },
+    "fields": {
+        "timeZone": "Tidszon",
+        "timeRanges": "Arbetsdagsschema",
+        "weekday0": "Sön",
+        "weekday1": "Mån",
+        "weekday2": "Tis",
+        "weekday3": "Ons",
+        "weekday4": "Tor",
+        "weekday5": "Fre",
+        "weekday6": "Lör",
+        "weekday0TimeRanges": "Schema sön",
+        "weekday1TimeRanges": "Schema mån",
+        "weekday2TimeRanges": "Schema tis",
+        "weekday3TimeRanges": "Schema ons",
+        "weekday4TimeRanges": "Schema tor",
+        "weekday5TimeRanges": "Schema fre",
+        "weekday6TimeRanges": "Schema lör",
+        "isDefault": "Är standard"
+    },
+    "links": {
+        "users": "Användare",
+        "ranges": "Undantag"
+    },
+    "tooltips": {
+        "isDefault": "Anger om denna kalender är systemets standard. Standardkalendern för arbetstid kan konfigureras under: Administration > Inställningar > Arbetstidskalender."
+    }
+}

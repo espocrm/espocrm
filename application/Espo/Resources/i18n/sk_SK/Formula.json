@@ -1,1 +1,24 @@
-{}
+{
+    "labels": {
+        "Check Syntax": "Skontrolovať syntax",
+        "Run": "Spustiť"
+    },
+    "fields": {
+        "target": "Cieľ",
+        "targetType": "Typ cieľa",
+        "script": "Skript",
+        "output": "Výstup",
+        "error": "Chyba"
+    },
+    "messages": {
+        "runSuccess": "Úspešne vykonané.",
+        "runError": "Chyba.",
+        "checkSyntaxSuccess": "Syntax je správna.",
+        "checkSyntaxError": "Chyba syntaxe.",
+        "emptyScript": "Skript je prázdny.",
+        "checkSyntaxErrorPosition": "Riadok: `{line}`\nStĺpec: `{column}`"
+    },
+    "tooltips": {
+        "output": "Hodnoty vypíšete funkciou `output\\printLine`."
+    }
+}

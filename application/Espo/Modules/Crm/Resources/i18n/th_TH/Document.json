@@ -11,11 +11,11 @@
         "publishDate": "วันที่เผยแพร่",
         "expirationDate": "วันหมดอายุ",
         "description": "คำอธิบาย",
-        "accounts": "บัญชี",
+        "accounts": "ลูกค้า",
         "folder": "โฟลเดอร์"
     },
     "links": {
-        "accounts": "บัญชี",
+        "accounts": "ลูกค้า",
         "opportunities": "โอกาส",
         "folder": "โฟลเดอร์",
         "leads": "ว่าที่ลูกค้า",
@@ -23,18 +23,20 @@
     },
     "options": {
         "status": {
-            "Active": "คล่องแคล่ว",
+            "Active": "ใช้งานอยู่",
             "Draft": "ร่าง",
             "Expired": "หมดอายุ",
             "Canceled": "ยกเลิก"
         },
         "type": {
             "Contract": "สัญญา",
-            "License Agreement": "ข้อตกลง"
+            "NDA": "NDA",
+            "EULA": "EULA",
+            "License Agreement": "ข้อตกลงใบอนุญาต"
         }
     },
     "presetFilters": {
-        "active": "คล่องแคล่ว",
+        "active": "ใช้งานอยู่",
         "draft": "ร่าง"
     }
 }

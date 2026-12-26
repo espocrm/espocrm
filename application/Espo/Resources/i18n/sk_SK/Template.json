@@ -10,26 +10,44 @@
         "rightMargin": "Pravý okraj",
         "bottomMargin": "Spodný okraj",
         "printFooter": "Tlačiť pätu",
+        "printHeader": "Tlačiť hlavičku",
         "footerPosition": "Pozícia päty",
+        "headerPosition": "Pozícia hlavičky",
         "variables": "Dostupné náhrady",
         "pageOrientation": "Orientácia stránky",
         "pageFormat": "Formát papiera",
-        "fontFace": "Písmo"
+        "pageWidth": "Šírka strany (mm)",
+        "pageHeight": "Výška strany (mm)",
+        "fontFace": "Písmo",
+        "title": "Nadpis",
+        "style": "Štýl",
+        "status": "Stav",
+        "filename": "Názov súboru"
     },
     "labels": {
         "Create Template": "Vytvoriť šablónu"
     },
     "options": {
+        "status": {
+            "Active": "Aktívna",
+            "Inactive": "Neaktívna"
+        },
         "pageOrientation": {
             "Portrait": "Na výšku",
             "Landscape": "Na šírku"
         },
+        "pageFormat": {
+            "Custom": "Vlastný"
+        },
         "placeholders": {
+            "pagebreak": "Zalomenie strany",
             "today": "Dnes (dátum)",
             "now": "Teraz (dátum a čas)"
         }
     },
     "tooltips": {
+        "body": "Pozrite si [dokumentáciu](https://docs.espocrm.com/user-guide/printing-to-pdf/#templates).\n\nNa presnú úpravu značiek použite Náhľad kódu.\n\nDodatočné atribúty značiek:\n- `x-if`\n- `iterate`",
+        "filename": "Voliteľný názov súboru. Ako náhrady je možné použiť atribúty entity.\n\nDodatočná náhrada:\n- `{{today}}`\n\nPríklad:\n`Document_{{today}}_{{name}}`",
         "footer": "Použiť {pageNumber} na tlač čísla strany.",
         "variables": "Nakopírujte požadovanú náhradu do hlavičky, tela a päty."
     }

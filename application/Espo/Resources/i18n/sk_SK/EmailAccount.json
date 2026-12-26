@@ -2,6 +2,7 @@
     "fields": {
         "name": "Názov",
         "status": "Stav",
+        "host": "Server",
         "username": "Používateľské meno",
         "password": "Heslo",
         "monitoredFolders": "Sledované priečinky",
@@ -12,14 +13,17 @@
         "storeSentEmails": "Uložiť odoslané emaily",
         "keepFetchedEmailsUnread": "Ponechať stiahnuté emaily neprečítané",
         "emailFolder": "Vložiť do priečinku",
+        "connectedAt": "Pripojené o",
         "useImap": "Načítať emaily",
         "useSmtp": "Použiť SMTP",
         "smtpHost": "SMTP server",
         "smtpPort": "SMTP port",
+        "smtpAuth": "SMTP overenie",
         "smtpSecurity": "SMTP bezpečnosť",
-        "smtpAuthMechanism": "Mechanizmus SMTP autorizácie",
+        "smtpAuthMechanism": "Mechanizmus SMTP overenia",
         "smtpUsername": "SMTP používateľské meno",
-        "smtpPassword": "SMTP heslo"
+        "smtpPassword": "SMTP heslo",
+        "folderMap": "Mapovanie priečinkov"
     },
     "links": {
         "filters": "Filtre",
@@ -37,14 +41,20 @@
         "Test Connection": "Test spojenia",
         "Send Test Email": "Odoslať testovací email"
     },
+    "presetFilters": {
+        "active": "Aktívne"
+    },
     "messages": {
+        "resetFetchData": "Emaily sa znova načítajú od uvedeného dátumu. Existujúce emaily sa nezduplikujú.",
+        "noFolder": "Mapovaný priečinok neexistuje.",
         "couldNotConnectToImap": "Nedá sa pripojiť k IMAP serveru",
-        "connectionIsOk": "Spojenie je OK"
+        "connectionIsOk": "Spojenie je OK",
+        "imapNotConnected": "Nepodarilo sa pripojiť k [IMAP účtu](#EmailAccount/view/{id})."
     },
     "tooltips": {
         "useSmtp": "Schopnosť posielať e-maily.",
         "emailAddress": "Záznam používateľa (priradený používateľ) by mal mať rovnakú e-mailovú adresu, aby bolo možné použiť tento e-mailový účet na odosielanie.",
-        "monitoredFolders": "Viaceré priečinky majú byť oddelené čiarkou.\n\nMôžete pridať priečinok s odoslanou poštou na synchronizovanie emailov odoslaných exteným emailovým klientom.",
+        "monitoredFolders": "Vyberte priečinky IMAP, ktoré sa majú importovať. Voliteľne ich priraďte k priečinkom Espo.\n\nMôžete pridať priečinok s odoslanou poštou na synchronizovanie emailov odoslaných externým emailovým klientom.",
         "storeSentEmails": "Odoslané emaily budú uložené na serveri IMAP. Pole s emailovou adresou by sa malo zhodovať s adresou, z ktorej budú emaily odoslané."
     }
 }

@@ -1,0 +1,112 @@
+{
+    "labels": {
+        "Revert Import": "ביטול ייבוא",
+        "Return to Import": "חזרה לייבוא",
+        "Run Import": "הפעל ייבוא",
+        "Back": "חזור",
+        "Field Mapping": "מיפוי שדות",
+        "Default Values": "ערכי ברירת מחדל",
+        "Add Field": "הוסף שדה",
+        "Created": "נוצר",
+        "Updated": "עודכן",
+        "Result": "תוצאה",
+        "Show records": "הצג רשומות",
+        "Remove Duplicates": "הסר כפילויות",
+        "importedCount": "יובאו (כמות)",
+        "duplicateCount": "כפילויות (כמות)",
+        "updatedCount": "עודכנו (כמות)",
+        "Create Only": "יצירה בלבד",
+        "Create and Update": "צור ועדכן",
+        "Update Only": "עדכון בלבד",
+        "Update by": "עדכן לפי",
+        "Set as Not Duplicate": "סמן כלא כפול",
+        "File (CSV)": "קובץ (CSV)",
+        "First Row Value": "ערך בשורה הראשונה",
+        "Skip": "דלג",
+        "Header Row Value": "ערך שורת כותרת",
+        "Field": "שדה",
+        "What to Import?": "מה לייבא?",
+        "Entity Type": "סוג ישות",
+        "What to do?": "מה לעשות?",
+        "Header Row": "שורת כותרת",
+        "Person Name Format": "תבנית שם אדם",
+        "John Smith": "ג'ון סמית",
+        "Smith John": "סמית ג'ון",
+        "Smith, John": "סמית, ג'ון",
+        "Field Delimiter": "תוחם שדות",
+        "Date Format": "תבנית תאריך",
+        "Decimal Mark": "סימן עשרוני",
+        "Text Qualifier": "תוחם טקסט",
+        "Time Format": "תבנית שעה",
+        "Currency": "מטבע",
+        "Preview": "תצוגה מקדימה",
+        "Next": "הבא",
+        "Step 1": "שלב 1",
+        "Step 2": "שלב 2",
+        "Double Quote": "גרשיים",
+        "Single Quote": "גרש",
+        "Imported": "יובא",
+        "Duplicates": "כפילויות",
+        "Skip searching for duplicates": "דלג על חיפוש כפילויות",
+        "Timezone": "אזור זמן",
+        "Remove Import Log": "הסר יומן ייבוא",
+        "New Import": "ייבוא חדש",
+        "Import Results": "תוצאות ייבוא",
+        "Silent Mode": "מצב שקט",
+        "New import with same params": "ייבוא חדש עם אותם פרמטרים",
+        "Run Manually": "הפעל ידנית",
+        "Export": "ייצוא",
+        "Parameters": "פרמטרים"
+    },
+    "messages": {
+        "utf8": "חייב להיות בקידוד UTF-8",
+        "duplicatesRemoved": "כפילויות הוסרו",
+        "inIdle": "הפעל במצב שקט (לנתונים גדולים; דרך cron)",
+        "revert": "פעולה זו תסיר את כל הרשומות שיובאו לצמיתות.",
+        "removeDuplicates": "פעולה זו תסיר לצמיתות את כל הרשומות הכפולות שיובאו.",
+        "confirmRevert": "פעולה זו תסיר את כל הרשומות שיובאו לצמיתות. האם אתה בטוח?",
+        "confirmRemoveDuplicates": "פעולה זו תסיר לצמיתות את כל הרשומות שהוכרו ככפולות. האם אתה בטוח?",
+        "removeImportLog": "פעולה זו תסיר את יומן הייבוא. הרשומות שיובאו יישמרו. השתמש רק אם אתה בטוח שהתהליך הצליח.",
+        "confirmRemoveImportLog": "פעולה זו תסיר את יומן הייבוא. הרשומות שיובאו יישמרו. לא תוכל לבטל את תוצאות הייבוא. האם אתה בטוח?",
+        "importRunning": "הייבוא מתבצע...",
+        "noErrors": "אין שגיאות"
+    },
+    "fields": {
+        "file": "קובץ",
+        "entityType": "סוג ישות",
+        "imported": "רשומות שיובאו",
+        "duplicates": "רשומות כפולות",
+        "updated": "רשומות שעודכנו",
+        "status": "סטטוס"
+    },
+    "options": {
+        "status": {
+            "Failed": "נכשל",
+            "In Process": "בתהליך",
+            "Complete": "הושלם",
+            "Standby": "ממתין",
+            "Pending": "בהמתנה"
+        },
+        "personNameFormat": {
+            "f l": "שם פרטי שם משפחה",
+            "l f": "שם משפחה שם פרטי",
+            "f m l": "שם פרטי אמצעי שם משפחה",
+            "l f m": "שם משפחה שם פרטי אמצעי",
+            "l, f": "שם משפחה, שם פרטי"
+        }
+    },
+    "strings": {
+        "commandToRun": "פקודה להרצה (משורת הפקודה)",
+        "saveAsDefault": "שמור כברירת מחדל"
+    },
+    "tooltips": {
+        "manualMode": "אם מסומן, תצטרך להריץ את הייבוא ידנית משורת הפקודה. הפקודה תוצג לאחר הגדרת הייבוא.",
+        "silentMode": "רוב הסקריפטים שלאחר שמירה ידולגו, לא יווצרו הערות זרם. הייבוא יתבצע מהר יותר."
+    },
+    "links": {
+        "errors": "שגיאות"
+    },
+    "params": {
+        "phoneNumberCountry": "קוד מדינה לטלפון"
+    }
+}

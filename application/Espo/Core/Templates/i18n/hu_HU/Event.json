@@ -1,11 +1,14 @@
 {
     "fields": {
         "parent": "Szülő",
-        "dateStart": "Dátum kezdete",
-        "dateEnd": "Dátum vége",
-        "duration": "tartam",
+        "dateStart": "Kezdés dátuma",
+        "dateEnd": "Befejezés dátuma",
+        "duration": "Időtartam",
         "status": "Állapot",
-        "reminders": "Emlékeztetők"
+        "reminders": "Emlékeztetők",
+        "dateStartDate": "Kezdés dátuma (egész napos)",
+        "dateEndDate": "Befejezés dátuma (egész napos)",
+        "isAllDay": "Egész napos"
     },
     "links": {
         "parent": "Szülő"
@@ -13,15 +16,24 @@
     "options": {
         "status": {
             "Planned": "Tervezett",
-            "Not Held": "Nem tartott"
+            "Held": "Megtartott",
+            "Not Held": "Elmaradt"
         }
     },
     "labels": {
-        "Create {entityType}": "{EntityTypeTranslated} létrehozása",
-        "Schedule {entityType}": "{EntityTypeTranslated} ütemezése"
+        "Create {entityType}": "{entityTypeTranslated} létrehozása",
+        "Schedule {entityType}": "{entityTypeTranslated} ütemezése",
+        "Log {entityType}": "{entityTypeTranslated} naplózása",
+        "Set Held": "Megjelölés megtartottként",
+        "Set Not Held": "Megjelölés elmaradtként"
+    },
+    "massActions": {
+        "setHeld": "Megjelölés megtartottként",
+        "setNotHeld": "Megjelölés elmaradtként"
     },
     "presetFilters": {
         "planned": "Tervezett",
-        "todays": "A mai"
+        "held": "Megtartott",
+        "todays": "Mai"
     }
 }

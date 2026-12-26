@@ -1,1 +1,8 @@
-{}
+{
+    "fields": {
+        "method": "Metod"
+    },
+    "labels": {
+        "Create AuthenticationProvider": "Napravi provajdera"
+    }
+}

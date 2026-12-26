@@ -1,7 +1,7 @@
 {
     "fields": {
         "layout": "布局",
-        "append": "附加 (不删除用户的标签页)"
+        "append": "追加（不删除用户的标签页）"
     },
     "labels": {
         "Create DashboardTemplate": "创建模板",

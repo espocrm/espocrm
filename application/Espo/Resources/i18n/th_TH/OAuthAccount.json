@@ -1,0 +1,16 @@
+{
+    "labels": {
+        "Create OAuthAccount": "สร้างบัญชี OAuth",
+        "Connection": "การเชื่อมต่อ"
+    },
+    "fields": {
+        "provider": "ผู้ให้บริการ",
+        "hasAccessToken": "มีโทเค็นการเข้าถึง",
+        "user": "ผู้ใช้",
+        "providerIsActive": "ผู้ให้บริการใช้งานอยู่",
+        "data": "ข้อมูล"
+    },
+    "links": {
+        "provider": "ผู้ให้บริการ"
+    }
+}

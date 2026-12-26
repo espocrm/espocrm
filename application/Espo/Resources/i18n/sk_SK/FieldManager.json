@@ -3,14 +3,15 @@
         "Dynamic Logic": "Dynamická logika",
         "Name": "Názov",
         "Label": "Popisok",
-        "Type": "Typ"
+        "Type": "Typ",
+        "View Details": "Zobraziť detaily"
     },
     "options": {
         "dateTimeDefault": {
             "": "Žiadny",
             "javascript: return this.dateTime.getNow(1);": "Teraz",
             "javascript: return this.dateTime.getNow(5);": "Teraz (5 min)",
-            "javascript: return this.dateTime.getNow(15);": "Teraz (10 min)",
+            "javascript: return this.dateTime.getNow(15);": "Teraz (15 min)",
             "javascript: return this.dateTime.getNow(30);": "Teraz (30 min)",
             "javascript: return this.dateTime.getDateTimeShiftedFromNow(1, 'hours', 15);": "+1 hodina",
             "javascript: return this.dateTime.getDateTimeShiftedFromNow(2, 'hours', 15);": "+2 hodiny",
@@ -24,6 +25,7 @@
             "javascript: return this.dateTime.getDateTimeShiftedFromNow(10, 'hours', 15);": "+10 hodín",
             "javascript: return this.dateTime.getDateTimeShiftedFromNow(11, 'hours', 15);": "+11 hodín",
             "javascript: return this.dateTime.getDateTimeShiftedFromNow(12, 'hours', 15);": "+12 hodín",
+            "javascript: return this.dateTime.getDateTimeShiftedFromNow(1, 'days', 15);": "+1 deň",
             "javascript: return this.dateTime.getDateTimeShiftedFromNow(2, 'days', 15);": "+2 dni",
             "javascript: return this.dateTime.getDateTimeShiftedFromNow(3, 'days', 15);": "+3 dni",
             "javascript: return this.dateTime.getDateTimeShiftedFromNow(4, 'days', 15);": "+4 dni",
@@ -44,6 +46,7 @@
             "javascript: return this.dateTime.getDateShiftedFromToday(8, 'days');": "+8 dní",
             "javascript: return this.dateTime.getDateShiftedFromToday(9, 'days');": "+9 dní",
             "javascript: return this.dateTime.getDateShiftedFromToday(10, 'days');": "+10 dní",
+            "javascript: return this.dateTime.getDateShiftedFromToday(30, 'days');": "+30 dní",
             "javascript: return this.dateTime.getDateShiftedFromToday(1, 'weeks');": "+1 týždeň",
             "javascript: return this.dateTime.getDateShiftedFromToday(2, 'weeks');": "+2 týždne",
             "javascript: return this.dateTime.getDateShiftedFromToday(3, 'weeks');": "+3 týždne",
@@ -56,24 +59,54 @@
             "javascript: return this.dateTime.getDateShiftedFromToday(7, 'months');": "+7 mesiacov",
             "javascript: return this.dateTime.getDateShiftedFromToday(8, 'months');": "+8 mesiacov",
             "javascript: return this.dateTime.getDateShiftedFromToday(9, 'months');": "+9 mesiacov",
-            "javascript: return this.dateTime.getDateShiftedFromToday(10, 'months');": "+10  mesiacov",
+            "javascript: return this.dateTime.getDateShiftedFromToday(10, 'months');": "+10 mesiacov",
             "javascript: return this.dateTime.getDateShiftedFromToday(11, 'months');": "+11 mesiacov",
             "javascript: return this.dateTime.getDateShiftedFromToday(1, 'year');": "+1 rok"
+        },
+        "barcodeType": {
+            "QRcode": "QR kód"
+        },
+        "globalRestrictions": {
+            "forbidden": "Zakázané",
+            "internal": "Interné",
+            "onlyAdmin": "Len pre administrátora",
+            "readOnly": "Len na čítanie",
+            "nonAdminReadOnly": "Len na čítanie pre neadministrátorov"
         }
     },
     "tooltips": {
+        "notLockable": "Ak je povolené, toto pole zostane upraviteľné aj pri uzamknutom zázname.",
+        "imageCapture": "Určuje, ktorá kamera sa použije na zosnímanie obrazových dát.",
+        "optionsReference": "Znovu použiť možnosti z iného poľa.",
+        "currencyDecimal": "Použiť databázový typ Decimal. V aplikácii budú hodnoty reprezentované ako reťazce. Označte tento parameter, ak je potrebná presnosť.",
+        "cutHeight": "Text vyšší ako zadaná hodnota bude orezaný a zobrazí sa tlačidlo 'ukázať viac'.",
+        "urlStrip": "Odstrániť protokol a koncovú lomku.",
         "audited": "Zmeny budú zapisované do streamu.",
         "required": "Pole bude povinné. Nemôže byť prázdne.",
         "default": "Hodnota bude pri vytváraní predvolene nastavená.",
         "min": "Min. akceptovateľná hodnota.",
         "max": "Max. akceptovateľná hodnota.",
         "seeMoreDisabled": "Ak nie je označené, tak dlhý text bude skrátený.",
-        "lengthOfCut": "Aký dlhý môže byť text pretým ako bude orezaný.",
+        "lengthOfCut": "Aký dlhý môže byť text predtým, ako bude orezaný.",
         "maxLength": "Max. akceptovateľná dĺžka textu.",
-        "before": "Hodnota dátumu by nemala byť pred dátumom v špecifikovanom poli",
-        "after": "Hodnota dátumu by nemala byť po dátume v špecifikovanom poli",
+        "before": "Hodnota dátumu by mala byť pred dátumom v špecifikovanom poli.",
+        "after": "Hodnota dátumu by mala byť po dátume v špecifikovanom poli.",
         "readOnly": "Hodnota poľa nemôže byť špecifikovaná používateľom. Ale môže byť vypočítaná vzorcom.",
-        "maxFileSize": "Ak prázdne alebo 0, tak bez limitu"
+        "readOnlyAfterCreate": "Hodnotu poľa je možné zadať pri vytváraní nového záznamu. Potom bude pole len na čítanie. Stále môže byť vypočítané vzorcom.",
+        "preview": "Zobraziť tlačidlo náhľadu. Použiteľné, ak je povolený Markdown.",
+        "fileAccept": "Ktoré typy súborov sa majú prijímať. Je možné pridať vlastné položky.",
+        "barcodeLastChar": "Pre typ EAN-13.",
+        "maxFileSize": "Ak prázdne alebo 0, tak bez limitu",
+        "conversionDisabled": "Akcia konverzie meny sa na toto pole nepoužije.",
+        "pattern": "Regulárny výraz, voči ktorému sa kontroluje hodnota poľa. Zadajte výraz alebo vyberte preddefinovaný.",
+        "options": "Zoznam možných hodnôt a ich popiskov.",
+        "itemsEditable": "Položky je možné upravovať. Použiteľné, len ak nie sú zadané žiadne možnosti.",
+        "optionsArray": "Zoznam možných hodnôt a ich popiskov. Ak je prázdny, pole umožní zadávať vlastné hodnoty.",
+        "maxCount": "Maximálny počet položiek, ktoré je možné vybrať.",
+        "displayAsList": "Každá položka na novom riadku.",
+        "optionsVarchar": "Zoznam hodnôt automatického dopĺňania.",
+        "linkReadOnly": "Hodnotu poľa nemôže zadať používateľ. Môže však byť vypočítaná vzorcom.\n\nZároveň sa zakáže možnosť vytvoriť súvisiaci záznam z panelov vzťahov.",
+        "relateOnImport": "Pri importe s týmto poľom sa záznam automaticky prepojí so zodpovedajúcim cudzím záznamom. Túto funkciu používajte, len ak sa cudzie pole považuje za jedinečné."
     },
     "fieldParts": {
         "address": {
@@ -86,8 +119,9 @@
         },
         "personName": {
             "salutation": "Oslovenie",
-            "first": "Prvý",
-            "last": "Posledný"
+            "first": "Krstné meno",
+            "middle": "Stredné meno",
+            "last": "Priezvisko"
         },
         "currency": {
             "converted": "(Konvertovaný)",
@@ -97,9 +131,46 @@
             "date": "Dátum"
         }
     },
+    "fieldInfo": {
+        "varchar": "Jednoriadkový text.",
+        "decimal": "Desatinné číslo s pevnou presnosťou.",
+        "enum": "Výberové pole, je možné vybrať len jednu hodnotu.",
+        "text": "Viacriadkový text s podporou markdownu.",
+        "date": "Dátum bez času.",
+        "datetime": "Dátum a čas",
+        "currency": "Hodnota v mene. Desatinné číslo s kódom meny.",
+        "int": "Celé číslo.",
+        "float": "Číslo s desatinnou časťou.",
+        "bool": "Zaškrtávacie políčko. Dve možné hodnoty: true a false.",
+        "multiEnum": "Zoznam hodnôt, je možné vybrať viacero hodnôt. Zoznam je usporiadaný.",
+        "checklist": "Zoznam zaškrtávacích políčok.",
+        "array": "Zoznam hodnôt, podobný poľu Viacnásobný výber.",
+        "address": "Adresa s ulicou, obcou, štátom, PSČ a krajinou.",
+        "url": "Na ukladanie odkazov.",
+        "urlMultiple": "Viaceré odkazy.",
+        "wysiwyg": "Text s podporou HTML.",
+        "file": "Na nahrávanie súborov.",
+        "image": "Na nahrávanie obrázkov.",
+        "attachmentMultiple": "Umožňuje nahrať viacero súborov.",
+        "number": "Automaticky zvyšované číslo reťazcového typu s možnou predponou a určenou dĺžkou.",
+        "autoincrement": "Generované automaticky zvyšované celé číslo len na čítanie.",
+        "barcode": "Čiarový kód. Je možné ho tlačiť do PDF.",
+        "email": "Sada emailových adries s parametrami: Odregistrovaná, Neplatná, Primárna.",
+        "phone": "Sada telefónnych čísel s parametrami: Typ, Odregistrované, Neplatné, Primárne.",
+        "foreign": "Pole súvisiaceho záznamu. Len na čítanie.",
+        "link": "Záznam prepojený cez väzbu Belongs-To (mnoho k jednému alebo jeden k jednému).",
+        "linkParent": "Záznam prepojený cez väzbu Belongs-To-Parent. Môže ísť o rôzne typy entít.",
+        "linkMultiple": "Sada záznamov prepojených cez väzbu Has-Many (mnoho k mnohým alebo jeden k mnohým). Nie všetky väzby majú svoje pole viacnásobného odkazu. Majú ho len tie, ktoré majú povolený parameter Link-Multiple."
+    },
     "messages": {
+        "fieldCreatedAddToLayouts": "Pole bolo vytvorené. Teraz ho môžete pridať do [rozložení]({link})",
+        "confirmRemove": "Ste si istý, že chcete odstrániť pole *{field}*?\n\nOdstránenie poľa neodstráni dáta z databázy. Dáta sa z databázy odstránia, ak spustíte tvrdú rekompiláciu.",
         "fieldNameIsNotAllowed": "Názov poľa '{field}' nie je povolený.",
         "fieldAlreadyExists": "Pole '{field}' už v '{entityType}' existuje.",
-        "linkWithSameNameAlreadyExists": "Pole '{field}' už v '{entityType}' existuje."
+        "linkWithSameNameAlreadyExists": "Odkaz s názvom '{field}' už v '{entityType}' existuje.",
+        "namingFieldLinkConflict": "Názov '{field}' je v konflikte s odkazom."
+    },
+    "otherFields": {
+        "attributes": "Atribúty"
     }
 }

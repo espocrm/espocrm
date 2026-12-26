@@ -1,34 +1,41 @@
 {
     "fields": {
-        "name": "Ime",
+        "name": "Naziv",
+        "status": "Status",
         "job": "Posao",
         "scheduling": "Zakazivanje"
     },
     "links": {
-        "log": "Upisnik"
+        "log": "Dnevnik"
     },
     "labels": {
+        "As often as possible": "Što je češće moguće",
         "Create ScheduledJob": "Napravi zakazan posao"
     },
     "options": {
         "job": {
-            "Cleanup": "Pospremanje",
-            "CheckInboundEmails": "Proverite grupne naloge e-pošte",
-            "CheckEmailAccounts": "Proverite lične naloge e-pošte",
-            "SendEmailReminders": "Pošalji podsetnike e-poštom",
+            "Cleanup": "Čišćenje",
+            "CheckInboundEmails": "Provera grupnih naloga e-pošte",
+            "CheckEmailAccounts": "Provera ličnih naloga e-pošte",
+            "SendEmailReminders": "Slanje podsetnika e-poštom",
             "AuthTokenControl": "Kontrola autorizacionih tokena",
-            "SendEmailNotifications": "Pošalji E-mail obaveštenja",
-            "CheckNewVersion": "Proveri novu verziju"
+            "SendEmailNotifications": "Slanje obaveštenja e-poštom",
+            "CheckNewVersion": "Provera nove verzije",
+            "ProcessWebhookQueue": "Obrada reda čekanja webhookova",
+            "SendScheduledEmails": "Slanje zakazanih e-poruka"
         },
         "cronSetup": {
-            "linux": "Napomena: Dodajte ovu liniju u crontab datoteku za pokretanje ESPO zakazanih poslova:",
-            "mac": "Napomena: Dodajte ovu liniju u crontab datoteku za pokretanje ESPO zakazanih poslova:",
-            "windows": "Beleška: Napravi datoteku sa sledećim komandama kako bi pokretao Espo Zakazane poslove koristeći Windows zakazane zadatke:",
-            "default": "Napomena: Dodaj ovu komandu da Cron Job (Planirano Zadatak):"
+            "linux": "Napomena: Dodajte ovu liniju u crontab datoteku za pokretanje Espo zakazanih poslova:",
+            "mac": "Napomena: Dodajte ovu liniju u crontab datoteku za pokretanje Espo zakazanih poslova:",
+            "windows": "Napomena: Napravite batch datoteku sa sledećim komandama da biste pokretali Espo zakazane poslove pomoću Windows zakazanih zadataka:",
+            "default": "Napomena: Dodajte ovu komandu u Cron Job (zakazani zadatak):"
         },
         "status": {
             "Active": "Aktivan",
             "Inactive": "Neaktivan"
         }
+    },
+    "tooltips": {
+        "scheduling": "Crontab zapis. Definiše učestalost izvršavanja posla.\n\n`*/5 * * * *` - svakih 5 minuta\n\n`0 */2 * * *` - svaka 2 sata\n\n`30 1 * * *` - u 01:30 jednom dnevno\n\n`0 0 1 * *` - prvog dana u mesecu"
     }
 }

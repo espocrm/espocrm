@@ -5,11 +5,14 @@
         "phoneNumber": "Téléphone",
         "billingAddress": "Adresse de facturation",
         "shippingAddress": "Adresse de livraison",
+        "sicCode": "Code SIC",
         "industry": "Industrie",
         "contactRole": "Titre",
+        "contactIsInactive": "Inactif",
         "campaign": "Campagne",
         "targetLists": "Listes de diffusion",
-        "targetList": "Liste de diffusion"
+        "targetList": "Liste de diffusion",
+        "originalLead": "Prospect d'origine"
     },
     "links": {
         "contactsPrimary": "Contacts (primaires)",
@@ -22,7 +25,8 @@
         "targetLists": "Listes de diffusion",
         "campaignLogRecords": "Log de campagne",
         "campaign": "Campagne",
-        "portalUsers": "Utilisateurs Portail"
+        "portalUsers": "Utilisateurs Portail",
+        "originalLead": "Prospect d'origine"
     },
     "options": {
         "type": {
@@ -32,6 +36,7 @@
             "Reseller": "Revendeur"
         },
         "industry": {
+            "Aerospace": "Aérospatiale",
             "Advertising": "Publicité",
             "Apparel & Accessories": "Mode et accessoires",
             "Automotive": "Auto",
@@ -40,32 +45,52 @@
             "Building Materials & Equipment": "Matériaux de construction & équipements",
             "Chemical": "Chimie",
             "Computer": "Informatique",
+            "Defense": "Défense",
+            "Creative": "Création",
+            "Consulting": "Conseil",
+            "Education": "Éducation",
             "Electronics": "Électronique",
+            "Electric Power": "Électricité",
             "Energy": "Énergie",
             "Entertainment & Leisure": "Divertissement et loisirs",
             "Food & Beverage": "Alimentation",
             "Grocery": "Épicerie",
+            "Hospitality": "Hôtellerie et restauration",
             "Healthcare": "Santé",
             "Insurance": "Assurance",
             "Legal": "Droit",
             "Manufacturing": "Industrie",
+            "Mass Media": "Médias",
+            "Mining": "Mines",
+            "Music": "Musique",
             "Publishing": "Publication",
+            "Petroleum": "Pétrole",
             "Real Estate": "Immobilier",
+            "Retail": "Commerce de détail",
+            "Shipping": "Expédition",
+            "Service": "Services",
+            "Support": "Assistance",
             "Software": "Logiciel",
             "Technology": "Technologie",
             "Telecommunications": "Télécommunications",
             "Television": "Télévision",
+            "Testing, Inspection & Certification": "Tests, inspection et certification",
             "Transportation": "Transport",
-            "Venture Capital": "Investissement"
+            "Travel": "Voyages",
+            "Venture Capital": "Investissement",
+            "Wholesale": "Commerce de gros",
+            "Water": "Eau"
         }
     },
     "labels": {
         "Create Account": "Créer un compte",
-        "Copy Billing": "Copie de facturation"
+        "Copy Billing": "Copie de facturation",
+        "Set Primary": "Définir comme principal"
     },
     "presetFilters": {
         "customers": "Clients",
-        "partners": "Partenaires"
+        "partners": "Partenaires",
+        "recentlyCreated": "Créés récemment"
     },
     "tabs": {
         "Account": "Compte"

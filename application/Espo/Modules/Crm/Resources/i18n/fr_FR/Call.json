@@ -24,7 +24,8 @@
         "acceptanceStatus": {
             "None": "Aucun",
             "Accepted": "Accepté",
-            "Declined": "Décliné"
+            "Declined": "Décliné",
+            "Tentative": "Provisoire"
         }
     },
     "massActions": {

@@ -9,7 +9,7 @@
         "application": "Aplikácia",
         "queueItem": "Položka fronty",
         "stringData": "Reťazcové dáta",
-        "stringAdditionalData": "Reťazcové dodatočné data",
+        "stringAdditionalData": "Reťazcové dodatočné dáta",
         "isTest": "Je test"
     },
     "links": {
@@ -25,7 +25,8 @@
             "Opted Out": "Odregistrovaný",
             "Bounced": "Vrátený",
             "Clicked": "Kliknutý",
-            "Lead Created": "Prvý kontakt vytvorený"
+            "Lead Created": "Prvý kontakt vytvorený",
+            "Opted In": "Prihlásený na odber"
         }
     },
     "labels": {
@@ -35,6 +36,7 @@
         "sent": "Odoslaný",
         "opened": "Otvorený",
         "optedOut": "Odregistrovaný",
+        "optedIn": "Prihlásený na odber",
         "bounced": "Vrátený",
         "clicked": "Kliknutý",
         "leadCreated": "Prvý kontakt vytvorený"

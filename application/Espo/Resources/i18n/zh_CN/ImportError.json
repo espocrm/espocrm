@@ -1,1 +1,24 @@
-{}
+{
+    "fields": {
+        "type": "类型",
+        "validationFailures": "验证失败",
+        "import": "导入",
+        "rowIndex": "行索引",
+        "exportRowIndex": "导出行索引",
+        "lineNumber": "行号",
+        "exportLineNumber": "导出行号",
+        "row": "行",
+        "entityType": "实体类型"
+    },
+    "options": {
+        "type": {
+            "Validation": "验证",
+            "Access": "访问",
+            "Not-Found": "未找到"
+        }
+    },
+    "tooltips": {
+        "lineNumber": "原始 CSV 中的行号。",
+        "exportLineNumber": "导出 CSV 中的行号。"
+    }
+}

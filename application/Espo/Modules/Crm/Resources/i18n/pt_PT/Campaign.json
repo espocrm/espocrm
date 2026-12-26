@@ -54,7 +54,7 @@
             "Mail": "Correio"
         },
         "status": {
-            "Planning": "Plano",
+            "Planning": "Planeamento",
             "Active": "Ativo",
             "Inactive": "Inativo",
             "Complete": "Completo"
@@ -64,8 +64,8 @@
         "Create Campaign": "Criar Campanha",
         "Target Lists": "Públicos Alvo",
         "Statistics": "Estatística",
-        "hard": "Difícil",
-        "soft": "Fácil",
+        "hard": "hard",
+        "soft": "soft",
         "Unsubscribe": "Cancelar subscrição",
         "Mass Emails": "Emails em massa",
         "Email Templates": "Modelo de email",

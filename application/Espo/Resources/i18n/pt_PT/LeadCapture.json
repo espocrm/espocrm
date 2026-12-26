@@ -22,7 +22,7 @@
         "skipOptInConfirmationIfSubscribed": "Pular confirmação se a lead já estiver na lista de alvos.",
         "smtpAccount": "Conta SMTP",
         "inboundEmail": "Conta de email de grupo",
-        "duplicateCheck": "Duplicate check ",
+        "duplicateCheck": "Verificação de duplicados",
         "phoneNumberCountry": "Código telefónico do país",
         "fieldParams": "Parâmetros dos campos",
         "formId": "ID do formulário",
@@ -56,7 +56,7 @@
     "messages": {
         "generateApiKey": "Criar nova chave API",
         "optInConfirmationExpired": "O link de confirmação de ativação expirou.",
-        "optInIsConfirmed": "O opt-in confirmado."
+        "optInIsConfirmed": "O opt-in foi confirmado."
     },
     "tooltips": {
         "formCaptcha": "Para poder usar o Captcha, precisa de o configurar em **Administração** > **Integrações**.",

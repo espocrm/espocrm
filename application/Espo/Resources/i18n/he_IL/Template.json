@@ -1,0 +1,54 @@
+{
+    "fields": {
+        "name": "שם",
+        "body": "גוף",
+        "entityType": "סוג ישות",
+        "header": "כותרת עליונה",
+        "footer": "כותרת תחתונה",
+        "leftMargin": "שוליים שמאליים",
+        "topMargin": "שוליים עליונים",
+        "rightMargin": "שוליים ימניים",
+        "bottomMargin": "שוליים תחתונים",
+        "printFooter": "הדפס כותרת תחתונה",
+        "footerPosition": "מיקום כותרת תחתונה",
+        "variables": "משתנים זמינים",
+        "pageOrientation": "כיוון עמוד",
+        "pageFormat": "פורמט נייר",
+        "fontFace": "גופן",
+        "pageWidth": "רוחב עמוד (מ\"מ)",
+        "pageHeight": "גובה עמוד (מ\"מ)",
+        "headerPosition": "מיקום כותרת עליונה",
+        "printHeader": "הדפס כותרת עליונה",
+        "title": "כותרת",
+        "style": "סגנון",
+        "status": "סטטוס",
+        "filename": "שם קובץ"
+    },
+    "labels": {
+        "Create Template": "צור תבנית"
+    },
+    "tooltips": {
+        "footer": "השתמש ב-{pageNumber} כדי להדפיס מספר עמוד.",
+        "variables": "העתק והדבק את המשתנה הדרוש לכותרת העליונה, הגוף או הכותרת התחתונה.",
+        "filename": "שם קובץ אופציונלי. ניתן להשתמש במאפייני ישות כמשתני מקום.\n\nמשתנה מקום נוסף:\n- `{{today}}`\n\nדוגמה:\n`Document_{{today}}_{{name}}`",
+        "body": "עיין ב[תיעוד](https://docs.espocrm.com/user-guide/printing-to-pdf/#templates).\n\nהשתמש בתצוגת קוד לעריכה מדויקת של הסימון.\n\nמאפייני תג נוספים:\n- `x-if`\n- `iterate`"
+    },
+    "options": {
+        "pageOrientation": {
+            "Portrait": "לאורך",
+            "Landscape": "לרוחב"
+        },
+        "placeholders": {
+            "today": "היום (תאריך)",
+            "now": "עכשיו (תאריך ושעה)",
+            "pagebreak": "מעבר עמוד"
+        },
+        "pageFormat": {
+            "Custom": "מותאם אישית"
+        },
+        "status": {
+            "Active": "פעיל",
+            "Inactive": "לא פעיל"
+        }
+    }
+}

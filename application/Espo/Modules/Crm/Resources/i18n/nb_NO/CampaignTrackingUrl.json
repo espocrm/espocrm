@@ -1,7 +1,7 @@
 {
     "fields": {
         "action": "Handling",
-        "urlToUse": "Kode for å sette inn URL",
+        "urlToUse": "Kode som settes inn i stedet for URL",
         "message": "Melding",
         "campaign": "Kampanje"
     },

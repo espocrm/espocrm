@@ -1,7 +1,8 @@
 {
     "fields": {
-        "name": "Ime",
-        "parent": "Roditelj",
+        "name": "Naziv",
+        "parent": "Nadređeni",
+        "status": "Status",
         "dateStart": "Početni datum",
         "dateEnd": "Krajnji datum",
         "direction": "Smer",
@@ -9,41 +10,42 @@
         "description": "Opis",
         "users": "Korisnici",
         "contacts": "Kontakti",
-        "leads": "Izvori",
+        "leads": "Potencijalni klijenti",
         "reminders": "Podsetnici",
-        "account": "Pravno lice",
-        "acceptanceStatus": "Staus prihvatanja"
+        "account": "Kompanija",
+        "acceptanceStatus": "Status prihvatanja",
+        "uid": "UID"
     },
     "options": {
         "status": {
             "Planned": "Planiran",
             "Held": "Održan",
-            "Not Held": "Nije održano"
+            "Not Held": "Nije održan"
         },
         "direction": {
-            "Outbound": "Odlazna",
-            "Inbound": "Dolazeća"
+            "Outbound": "Odlazni",
+            "Inbound": "Dolazni"
         },
         "acceptanceStatus": {
             "None": "Nema",
             "Accepted": "Prihvaćeno",
             "Declined": "Odbijeno",
-            "Tentative": "Tentativni"
+            "Tentative": "Uslovno prihvaćeno"
         }
     },
     "massActions": {
-        "setHeld": "Podesi kao održano",
-        "setNotHeld": "Podesi kao nije održano"
+        "setHeld": "Postavi kao održano",
+        "setNotHeld": "Postavi kao nije održano"
     },
     "labels": {
         "Create Call": "Napravi poziv",
-        "Set Held": "Podesi kao održano",
-        "Set Not Held": "Podesi kao nije održano",
-        "Send Invitations": "Pošalji Pozivnice"
+        "Set Held": "Postavi kao održano",
+        "Set Not Held": "Postavi kao nije održano",
+        "Send Invitations": "Pošalji pozivnice"
     },
     "presetFilters": {
-        "planned": "Planirano",
-        "held": "Održan",
+        "planned": "Planirani",
+        "held": "Održani",
         "todays": "Današnji"
     }
 }

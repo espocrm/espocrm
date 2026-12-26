@@ -1,0 +1,53 @@
+{
+    "fields": {
+        "name": "שם",
+        "account": "חשבון",
+        "stage": "שלב",
+        "amount": "סכום",
+        "probability": "הסתברות, %",
+        "leadSource": "מקור ליד",
+        "doNotCall": "אין להתקשר",
+        "closeDate": "תאריך סגירה",
+        "contacts": "אנשי קשר",
+        "description": "תיאור",
+        "amountConverted": "סכום (מומר)",
+        "amountWeightedConverted": "סכום משוקלל",
+        "campaign": "קמפיין",
+        "originalLead": "ליד מקורי",
+        "amountCurrency": "מטבע הסכום",
+        "contactRole": "תפקיד איש קשר",
+        "lastStage": "שלב אחרון",
+        "contact": "איש קשר (ראשי)"
+    },
+    "links": {
+        "contacts": "אנשי קשר",
+        "documents": "מסמכים",
+        "campaign": "קמפיין",
+        "originalLead": "ליד מקורי",
+        "contact": "איש קשר (ראשי)"
+    },
+    "options": {
+        "stage": {
+            "Prospecting": "איתור לקוחות",
+            "Qualification": "בחינת התאמה",
+            "Needs Analysis": "ניתוח צרכים",
+            "Value Proposition": "הצעת ערך",
+            "Id. Decision Makers": "זיהוי מקבלי החלטות",
+            "Perception Analysis": "ניתוח תפיסה",
+            "Proposal/Price Quote": "הצעה/הצעת מחיר",
+            "Negotiation/Review": "משא ומתן/סקירה",
+            "Closed Won": "נסגרה בהצלחה",
+            "Closed Lost": "נסגרה בהפסד",
+            "Proposal": "הצעה",
+            "Negotiation": "משא ומתן"
+        }
+    },
+    "labels": {
+        "Create Opportunity": "צור הזדמנות"
+    },
+    "presetFilters": {
+        "open": "פתוחות",
+        "won": "הצליחו",
+        "lost": "אבדו"
+    }
+}

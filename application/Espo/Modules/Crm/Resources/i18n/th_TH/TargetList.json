@@ -7,21 +7,24 @@
         "campaigns": "แคมเปญ",
         "endDate": "วันที่สิ้นสุด",
         "targetLists": "รายการเป้าหมาย",
-        "includingActionList": "ได้แก่",
+        "includingActionList": "รวม",
         "excludingActionList": "ไม่รวม",
         "targetStatus": "สถานะเป้าหมาย",
-        "isOptedOut": "ถูกเลือกไม่ใช้"
+        "isOptedOut": "ถูกเลือกไม่ใช้",
+        "sourceCampaign": "แคมเปญต้นทาง",
+        "category": "หมวดหมู่"
     },
     "links": {
-        "accounts": "บัญชี",
+        "accounts": "ลูกค้า",
         "contacts": "ผู้ติดต่อ",
         "leads": "ว่าที่ลูกค้า",
         "campaigns": "แคมเปญ",
-        "massEmails": "อีเมลจำนวนมาก"
+        "massEmails": "อีเมลจำนวนมาก",
+        "category": "หมวดหมู่"
     },
     "options": {
         "type": {
-            "Email": "อีเมล์",
+            "Email": "อีเมล",
             "Web": "เว็บ",
             "Television": "โทรทัศน์",
             "Radio": "วิทยุ",
@@ -29,13 +32,13 @@
         },
         "targetStatus": {
             "Opted Out": "เลือกไม่ใช้",
-            "Listed": "จดทะเบียน"
+            "Listed": "อยู่ในรายการ"
         }
     },
     "labels": {
         "Create TargetList": "สร้างรายการเป้าหมาย",
         "Opted Out": "เลือกไม่ใช้",
         "Cancel Opt-Out": "ยกเลิกการเลือกไม่ใช้",
-        "Opt-Out": "เลือกออก"
+        "Opt-Out": "เลือกไม่ใช้"
     }
 }

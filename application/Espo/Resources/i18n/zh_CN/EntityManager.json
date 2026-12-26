@@ -2,9 +2,11 @@
     "labels": {
         "Fields": "字段",
         "Relationships": "关系",
+        "Layouts": "布局",
         "Schedule": "时间表",
         "Log": "日志",
-        "Formula": "公式"
+        "Formula": "公式",
+        "Parameters": "参数"
     },
     "fields": {
         "name": "名称",
@@ -14,10 +16,13 @@
         "stream": "信息流",
         "label": "标签",
         "linkType": "关联类型",
+        "entity": "实体",
         "entityForeign": "外部实体",
         "linkForeign": "外部关联",
         "link": "关联",
         "labelForeign": "外部标签",
+        "sortBy": "默认排序字段",
+        "sortDirection": "默认排序方向",
         "relationName": "中间表名称",
         "linkMultipleField": "关联多个字段",
         "linkMultipleFieldForeign": "外部多重关联字段",
@@ -26,19 +31,41 @@
         "audited": "已审核",
         "auditedForeign": "外部审计",
         "statusField": "状态字段",
-        "beforeSaveCustomScript": "在保存自定义脚本之前",
+        "beforeSaveCustomScript": "保存前自定义脚本",
+        "beforeSaveApiScript": "API 保存前脚本",
         "color": "颜色",
-        "kanbanViewMode": "预览看板",
+        "kanbanViewMode": "看板视图",
         "kanbanStatusIgnoreList": "看板视图中被忽略的组",
         "iconClass": "图标",
+        "countDisabled": "禁用记录计数",
         "fullTextSearch": "全文搜索",
-        "foreignLinkEntityTypeList": "外部关联"
+        "parentEntityTypeList": "父级实体类型",
+        "foreignLinkEntityTypeList": "外部关联",
+        "optimisticConcurrencyControl": "乐观并发控制",
+        "preserveAuditLog": "保留审计日志",
+        "updateDuplicateCheck": "更新时检查重复",
+        "duplicateCheckFieldList": "重复检查字段",
+        "stars": "星标",
+        "layout": "布局",
+        "selectFilter": "选择筛选器",
+        "author": "作者",
+        "module": "模块",
+        "version": "版本",
+        "primaryFilters": "主筛选器",
+        "assignedUsers": "多个已指派用户",
+        "collaborators": "协作者",
+        "aclContactLink": "ACL 联系人关联",
+        "aclAccountLink": "ACL 客户关联",
+        "categories": "类别",
+        "lockable": "可锁定",
+        "transactionalSave": "事务性保存",
+        "pipelines": "管道"
     },
     "options": {
         "type": {
             "": "无",
             "Base": "基本",
-            "Person": "个人",
+            "Person": "人员",
             "CategoryTree": "类别树",
             "Event": "事件",
             "BasePlus": "基础增强",
@@ -48,27 +75,65 @@
             "manyToMany": "多对多",
             "oneToMany": "一对多",
             "manyToOne": "多对一",
+            "oneToOneRight": "一对一（右）",
+            "oneToOneLeft": "一对一（左）",
             "parentToChildren": "父对子",
             "childrenToParent": "子对父"
         },
         "sortDirection": {
             "asc": "升序",
             "desc": "降序"
+        },
+        "module": {
+            "Custom": "自定义"
         }
     },
     "messages": {
         "urlHashCopiedToClipboard": "用于 *{name}* 过滤器的 URL 片段已复制到剪贴板。您可以将其添加到导航栏中。",
+        "confirmRemoveLink": "您确定要移除 *{link}* 关系吗？",
+        "nameIsAlreadyUsed": "名称“{name}”已被使用。",
+        "nameIsNotAllowed": "不允许使用名称“{name}”。",
+        "nameIsTooLong": "名称过长。",
+        "confirmRemove": "您确定要从系统中移除该实体类型吗？",
         "entityCreated": "实体已创建",
         "linkAlreadyExists": "关联名称冲突。",
-        "linkConflict": "名称冲突：已存在同名关联或字段。"
+        "linkConflict": "名称冲突：已存在同名关联或字段。",
+        "beforeSaveCustomScript": "每次保存实体之前调用的脚本。用于设置计算字段。",
+        "beforeSaveApiScript": "在处理创建和更新 API 请求时，于保存实体之前调用的脚本。用于自定义验证和重复检查。",
+        "cannotEnablePipelinesWithNoStatusField": "无法启用管道，因为该实体类型没有状态字段。如有需要，请创建一个用于状态的枚举字段，然后在“状态字段”参数中选择它。",
+        "cannotEnableCategoriesWithKanbanViewMode": "类别与看板视图不兼容。请禁用其中之一。"
     },
     "tooltips": {
+        "pipelines": "启用多个管道。可在“管理 > 管道”中配置管道。",
+        "transactionalSave": "记录的保存和删除将包含在数据库事务中。",
+        "lockable": "启用锁定记录的功能。",
+        "categories": "启用类别树功能。可将记录放入类别中。",
+        "aclContactLink": "对门户用户应用访问控制时使用的与联系人的关联。",
+        "aclAccountLink": "对门户用户应用访问控制时使用的与客户的关联。",
+        "collaborators": "与特定用户共享记录的功能。",
+        "assignedUsers": "为一条记录指派多个用户的功能。\n\n请注意，启用该参数后，现有的已指派用户不会转移到新的*已指派用户*字段。",
+        "duplicateCheckFieldList": "检查重复时要检查的字段。",
+        "updateDuplicateCheck": "更新记录时执行重复检查。",
+        "optimisticConcurrencyControl": "防止写入冲突。",
+        "preserveAuditLog": "禁用审计日志清理。该参数仅在信息流禁用时适用。如果启用了信息流，则审计日志记录不会被删除。",
+        "stars": "为记录加星标的功能。用户可以使用星标来收藏记录。",
         "statusField": "此字段的更新已记录在信息流中。",
         "textFilterFields": "文本搜索使用的字段。",
+        "stream": "实体是否具有信息流。",
         "disabled": "如果您的系统中不需要此实体请勾选此项。",
-        "linkAudited": "在信息流中将记录创建相关记录并链接现有记录。",
+        "linkAudited": "创建相关记录以及关联现有记录将被记录在信息流中。",
         "linkMultipleField": "多字段关联功能为编辑关联关系提供了便捷方式。若涉及大量关联记录，请勿使用此功能。",
-        "entityType": "Base Plus  - 具有活动，历史和任务面板。\n\n事件 - 在日历和活动面板中可用。",
-        "fullTextSearch": "需要运行重建。"
+        "linkSelectFilter": "选择记录时默认应用的主筛选器。",
+        "entityType": "基础增强 - 具有活动、历史和任务面板。\n\n事件 - 在日历和活动面板中可用。",
+        "countDisabled": "列表视图中将不显示总数。当数据库表很大时可以减少加载时间。",
+        "fullTextSearch": "需要运行重建。",
+        "linkParamReadOnly": "只读关联无法通过 *link* 和 *unlink* API 请求进行编辑，也无法通过关系面板建立或取消记录关联。但仍可通过关联字段和关联多个字段编辑只读关联。",
+        "linkParamCascadeRemoval": "如果启用，移除父级记录时，相关联的记录也会一并移除。"
+    },
+    "entityNameParts": {
+        "Category": "类别"
+    },
+    "entityNamePartsPlural": {
+        "Category": "类别"
     }
 }

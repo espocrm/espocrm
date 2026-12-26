@@ -1,9 +1,13 @@
 {
     "fields": {
         "message": "Μήνυμα",
+        "code": "Κωδικός",
         "level": "Επίπεδο",
+        "exceptionClass": "Κλάση Εξαίρεσης",
         "file": "Αρχείο",
-        "line": "Γραμμή"
+        "line": "Γραμμή",
+        "requestMethod": "Μέθοδος Αιτήματος",
+        "requestResourcePath": "Διαδρομή Πόρου Αιτήματος"
     },
     "presetFilters": {
         "errors": "Σφάλματα"

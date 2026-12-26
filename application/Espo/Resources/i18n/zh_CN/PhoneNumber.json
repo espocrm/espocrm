@@ -1,6 +1,9 @@
 {
     "fields": {
-        "optOut": "已退订"
+        "type": "类型",
+        "optOut": "已退订",
+        "invalid": "无效",
+        "numeric": "数值"
     },
     "presetFilters": {
         "orphan": "孤立"

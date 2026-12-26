@@ -6,15 +6,17 @@
         "account": "客户",
         "contact": "联系人",
         "contacts": "联系人",
-        "priority": "优先",
+        "priority": "优先级",
         "type": "类型",
         "description": "描述",
-        "inboundEmail": "群组邮件账户",
+        "inboundEmail": "群组邮件帐户",
         "lead": "潜在客户",
-        "attachments": "附件"
+        "attachments": "附件",
+        "originalEmail": "原始邮件",
+        "isInternal": "对门户隐藏"
     },
     "links": {
-        "inboundEmail": "群组邮件账户",
+        "inboundEmail": "群组邮件帐户",
         "account": "客户",
         "contact": "联系人（主要）",
         "Contacts": "联系人",
@@ -30,9 +32,9 @@
         "status": {
             "New": "新建",
             "Assigned": "已指派",
-            "Pending": "待定",
+            "Pending": "待处理",
             "Closed": "已关闭",
-            "Rejected": "拒绝",
+            "Rejected": "已拒绝",
             "Duplicate": "重复"
         },
         "priority": {
@@ -52,10 +54,10 @@
         "Close": "关闭",
         "Reject": "拒绝",
         "Closed": "已关闭",
-        "Rejected": "拒绝"
+        "Rejected": "已拒绝"
     },
     "presetFilters": {
-        "open": "打开",
+        "open": "未结",
         "closed": "已关闭"
     }
 }

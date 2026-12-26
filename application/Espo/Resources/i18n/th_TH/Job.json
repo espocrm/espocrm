@@ -1,25 +1,29 @@
 {
     "fields": {
         "status": "สถานะ",
-        "executeTime": "ดำเนินการที่",
-        "executedAt": "ดำเนินการที่",
+        "executeTime": "กำหนดดำเนินการเมื่อ",
+        "executedAt": "ดำเนินการเมื่อ",
         "startedAt": "เริ่มเมื่อ",
-        "attempts": "ความพยายามที่เหลือ",
-        "failedAttempts": "ความพยายามที่ล้มเหลว",
+        "attempts": "จำนวนครั้งที่ลองได้อีก",
+        "failedAttempts": "จำนวนครั้งที่ล้มเหลว",
         "scheduledJob": "งานตามกำหนดการ",
         "scheduledJobJob": "ชื่องานตามกำหนดการ",
         "data": "ข้อมูล",
         "targetType": "ประเภทเป้าหมาย",
         "targetId": "รหัสเป้าหมาย",
-        "number": "จำนวน",
+        "number": "หมายเลข",
         "queue": "คิว",
-        "job": "งาน"
+        "group": "กลุ่ม",
+        "className": "ชื่อคลาส",
+        "targetGroup": "กลุ่มเป้าหมาย",
+        "job": "งาน",
+        "pid": "PID"
     },
     "options": {
         "status": {
             "Pending": "รอดำเนินการ",
-            "Success": "ประสบความสำเร็จ",
-            "Running": "วิ่ง",
+            "Success": "สำเร็จ",
+            "Running": "กำลังทำงาน",
             "Failed": "ล้มเหลว"
         }
     }

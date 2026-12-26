@@ -1,0 +1,31 @@
+{
+    "fields": {
+        "name": "이름",
+        "roles": "역할",
+        "positionList": "직위 목록",
+        "layoutSet": "레이아웃 세트",
+        "workingTimeCalendar": "근무 시간 달력",
+        "userRole": "사용자 역할"
+    },
+    "links": {
+        "users": "사용자",
+        "notes": "메모",
+        "roles": "역할",
+        "inboundEmails": "그룹 이메일 계정",
+        "layoutSet": "레이아웃 세트",
+        "workingTimeCalendar": "근무 시간 달력",
+        "groupEmailFolders": "그룹 이메일 폴더"
+    },
+    "labels": {
+        "Create Team": "팀 생성"
+    },
+    "tooltips": {
+        "workingTimeCalendar": "이 팀을 기본 팀으로 설정한 사용자에게는 달력이 적용됩니다.",
+        "layoutSet": "표준 레이아웃과 다른 레이아웃을 갖는 기능을 제공합니다. 이 팀을 기본 팀으로 설정한 사용자에게 레이아웃 세트가 적용됩니다.",
+        "roles": "액세스 역할입니다. 이 팀의 사용자는 지정된 역할로부터 액세스 제어 수준을 얻습니다.",
+        "positionList": "이 팀에서 가능한 직위입니다. 예를 들어 영업사원, 관리자 등이 있습니다."
+    },
+    "messages": {
+        "cannotRemoveWithUsers": "사용자가 있는 팀은 제거할 수 없습니다."
+    }
+}

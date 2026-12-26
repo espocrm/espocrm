@@ -1,0 +1,22 @@
+{
+    "labels": {
+        "Create Pipeline": "Pipeline létrehozása"
+    },
+    "fields": {
+        "order": "Sorrend",
+        "status": "Állapot",
+        "entityType": "Entitástípus",
+        "field": "Mező",
+        "isAvailableForAll": "Mindenki számára elérhető",
+        "color": "Szín"
+    },
+    "links": {
+        "stages": "Szakaszok"
+    },
+    "options": {
+        "status": {
+            "Active": "Aktív",
+            "Inactive": "Inaktív"
+        }
+    }
+}

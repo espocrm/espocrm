@@ -1,27 +1,27 @@
 {
     "fields": {
         "name": "Navn",
-        "storeSentEmails": "Lager sendte eposter",
+        "storeSentEmails": "Lagre sendte e-poster",
         "startAt": "Startdato",
         "fromAddress": "Fra-adresse",
         "fromName": "Fra-navn",
-        "replyToAddress": "Svar-til adresse",
-        "replyToName": "Svar-til navn",
+        "replyToAddress": "Svar-til-adresse",
+        "replyToName": "Svar-til-navn",
         "campaign": "Kampanje",
-        "emailTemplate": "Epostmal",
-        "inboundEmail": "Epostkonto",
+        "emailTemplate": "E-postmal",
+        "inboundEmail": "E-postkonto",
         "targetLists": "Målgrupper",
         "excludingTargetLists": "Ekskluderte målgrupper",
         "optOutEntirely": "Fullstendig avmelding",
-        "smtpAccount": "SMTP konto"
+        "smtpAccount": "SMTP-konto"
     },
     "links": {
         "targetLists": "Målgrupper",
         "excludingTargetLists": "Ekskluderte målgrupper",
-        "queueItems": "Køobjekter",
+        "queueItems": "Køelementer",
         "campaign": "Kampanje",
-        "emailTemplate": "Epostmal",
-        "inboundEmail": "Epostkonto"
+        "emailTemplate": "E-postmal",
+        "inboundEmail": "E-postkonto"
     },
     "options": {
         "status": {
@@ -34,18 +34,18 @@
         }
     },
     "labels": {
-        "Create MassEmail": "Opprett masseutsendt epost",
+        "Create MassEmail": "Opprett masseutsendt e-post",
         "Send Test": "Send test",
         "System SMTP": "System-SMTP",
         "group": "gruppe"
     },
     "messages": {
         "selectAtLeastOneTarget": "Velg minst ett mål.",
-        "testSent": "Test epost(ene) som skal sendes"
+        "testSent": "Test-e-post(er) skal være sendt"
     },
     "tooltips": {
-        "optOutEntirely": "Epostadresser fra mottagere som har meldt seg av, vil merkes som 'avmeldt' og mottar ikke fremtidige utsendelser.",
-        "targetLists": "Mål som ikke skal motta meldinger.",
+        "optOutEntirely": "E-postadresser fra mottagere som har meldt seg av, vil merkes som 'avmeldt' og mottar ikke fremtidige utsendelser.",
+        "targetLists": "Mål som skal motta meldinger.",
         "excludingTargetLists": "Mål som ikke skal motta meldinger.",
         "storeSentEmails": "E-poster vil bli lagret i CRM."
     },

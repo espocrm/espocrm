@@ -1,8 +1,10 @@
 {
     "labels": {
-        "Dynamic Logic": "Dinamička Logika",
-        "Name": "Ime",
-        "Type": "Tip"
+        "Dynamic Logic": "Dinamička logika",
+        "Name": "Naziv",
+        "Label": "Natpis",
+        "Type": "Tip",
+        "View Details": "Prikaži detalje"
     },
     "options": {
         "dateTimeDefault": {
@@ -22,28 +24,29 @@
             "javascript: return this.dateTime.getDateTimeShiftedFromNow(9, 'hours', 15);": "+9 sati",
             "javascript: return this.dateTime.getDateTimeShiftedFromNow(10, 'hours', 15);": "+10 sati",
             "javascript: return this.dateTime.getDateTimeShiftedFromNow(11, 'hours', 15);": "+11 sati",
-            "javascript: return this.dateTime.getDateTimeShiftedFromNow(12, 'hours', 15);": "+12 Sati",
+            "javascript: return this.dateTime.getDateTimeShiftedFromNow(12, 'hours', 15);": "+12 sati",
             "javascript: return this.dateTime.getDateTimeShiftedFromNow(1, 'days', 15);": "+1 dan",
-            "javascript: return this.dateTime.getDateTimeShiftedFromNow(2, 'days', 15);": "+2 Dan(a)",
-            "javascript: return this.dateTime.getDateTimeShiftedFromNow(3, 'days', 15);": "+3 Dan(a)",
-            "javascript: return this.dateTime.getDateTimeShiftedFromNow(4, 'days', 15);": "+4 dana.",
-            "javascript: return this.dateTime.getDateTimeShiftedFromNow(5, 'days', 15);": "+5 dana.",
-            "javascript: return this.dateTime.getDateTimeShiftedFromNow(6, 'days', 15);": "+6 dana.",
+            "javascript: return this.dateTime.getDateTimeShiftedFromNow(2, 'days', 15);": "+2 dana",
+            "javascript: return this.dateTime.getDateTimeShiftedFromNow(3, 'days', 15);": "+3 dana",
+            "javascript: return this.dateTime.getDateTimeShiftedFromNow(4, 'days', 15);": "+4 dana",
+            "javascript: return this.dateTime.getDateTimeShiftedFromNow(5, 'days', 15);": "+5 dana",
+            "javascript: return this.dateTime.getDateTimeShiftedFromNow(6, 'days', 15);": "+6 dana",
             "javascript: return this.dateTime.getDateTimeShiftedFromNow(1, 'week', 15);": "+1 nedelja"
         },
         "dateDefault": {
             "": "Nema",
             "javascript: return this.dateTime.getToday();": "Danas",
-            "javascript: return this.dateTime.getDateShiftedFromToday(1, 'days');": "+1 Dan",
-            "javascript: return this.dateTime.getDateShiftedFromToday(2, 'days');": "+2 Dan(a)",
-            "javascript: return this.dateTime.getDateShiftedFromToday(3, 'days');": "+3 Dan(a)",
-            "javascript: return this.dateTime.getDateShiftedFromToday(4, 'days');": "+4 Dan(a)",
-            "javascript: return this.dateTime.getDateShiftedFromToday(5, 'days');": "+5 Dan(a)",
-            "javascript: return this.dateTime.getDateShiftedFromToday(6, 'days');": "+6 Dan(a)",
-            "javascript: return this.dateTime.getDateShiftedFromToday(7, 'days');": "+7 Dan(a)",
-            "javascript: return this.dateTime.getDateShiftedFromToday(8, 'days');": "+8 Dan(a)",
-            "javascript: return this.dateTime.getDateShiftedFromToday(9, 'days');": "+9 Dan(a)",
-            "javascript: return this.dateTime.getDateShiftedFromToday(10, 'days');": "+10 Dan(a)",
+            "javascript: return this.dateTime.getDateShiftedFromToday(1, 'days');": "+1 dan",
+            "javascript: return this.dateTime.getDateShiftedFromToday(2, 'days');": "+2 dana",
+            "javascript: return this.dateTime.getDateShiftedFromToday(3, 'days');": "+3 dana",
+            "javascript: return this.dateTime.getDateShiftedFromToday(4, 'days');": "+4 dana",
+            "javascript: return this.dateTime.getDateShiftedFromToday(5, 'days');": "+5 dana",
+            "javascript: return this.dateTime.getDateShiftedFromToday(6, 'days');": "+6 dana",
+            "javascript: return this.dateTime.getDateShiftedFromToday(7, 'days');": "+7 dana",
+            "javascript: return this.dateTime.getDateShiftedFromToday(8, 'days');": "+8 dana",
+            "javascript: return this.dateTime.getDateShiftedFromToday(9, 'days');": "+9 dana",
+            "javascript: return this.dateTime.getDateShiftedFromToday(10, 'days');": "+10 dana",
+            "javascript: return this.dateTime.getDateShiftedFromToday(30, 'days');": "+30 dana",
             "javascript: return this.dateTime.getDateShiftedFromToday(1, 'weeks');": "+1 nedelja",
             "javascript: return this.dateTime.getDateShiftedFromToday(2, 'weeks');": "+2 nedelje",
             "javascript: return this.dateTime.getDateShiftedFromToday(3, 'weeks');": "+3 nedelje",
@@ -59,35 +62,122 @@
             "javascript: return this.dateTime.getDateShiftedFromToday(10, 'months');": "+10 meseci",
             "javascript: return this.dateTime.getDateShiftedFromToday(11, 'months');": "+11 meseci",
             "javascript: return this.dateTime.getDateShiftedFromToday(1, 'year');": "+1 godina"
+        },
+        "barcodeType": {
+            "EAN13": "EAN-13",
+            "EAN8": "EAN-8",
+            "EAN5": "EAN-5",
+            "EAN2": "EAN-2",
+            "UPC": "UPC (A)",
+            "UPCE": "UPC (E)",
+            "pharmacode": "Pharmacode",
+            "QRcode": "QR kod"
+        },
+        "globalRestrictions": {
+            "forbidden": "Zabranjeno",
+            "internal": "Interno",
+            "onlyAdmin": "Samo za administratora",
+            "readOnly": "Samo za čitanje",
+            "nonAdminReadOnly": "Samo za čitanje za korisnike koji nisu administratori"
         }
     },
     "tooltips": {
-        "audited": "Ispravke će biti prijavljene u toku vesti.",
+        "notLockable": "Ako je uključeno, ovo polje se može menjati i kada je zapis zaključan.",
+        "imageCapture": "Određuje koja se kamera koristi za snimanje slike.",
+        "optionsReference": "Ponovo iskoristi opcije iz drugog polja.",
+        "currencyDecimal": "Koristi tip Decimal u bazi podataka. U aplikaciji će vrednosti biti predstavljene kao tekst. Označite ovaj parametar ako je potrebna preciznost.",
+        "cutHeight": "Tekst viši od navedene vrednosti biće skraćen uz prikaz dugmeta 'prikaži više'.",
+        "urlStrip": "Ukloni protokol i završnu kosu crtu.",
+        "audited": "Izmene će se beležiti u toku vesti.",
         "required": "Polje će biti obavezno. Ne može ostati prazno.",
-        "default": "Vrednost će biti postavljena na podrazumevano.",
-        "min": "Min prihvatljiva vrednost.",
-        "max": "Maks prihvatljiva vrednost.",
-        "seeMoreDisabled": "Ako nije otkačeno onda će dugi tekstovi biti skraćeni.",
-        "lengthOfCut": "Koliko teksta može biti pre skraćivnaja.",
+        "default": "Vrednost će biti podrazumevano postavljena pri pravljenju.",
+        "min": "Najmanja prihvatljiva vrednost.",
+        "max": "Najveća prihvatljiva vrednost.",
+        "seeMoreDisabled": "Ako nije označeno, dugi tekstovi će biti skraćeni.",
+        "lengthOfCut": "Koliko dugačak tekst može biti pre nego što se skrati.",
         "maxLength": "Maksimalna prihvatljiva dužina teksta.",
-        "before": "Vrednost datuma mora da bude pre datuma vrednosti određenog polja.",
-        "after": "Vrednost datuma mora da bude nakon datuma vrednosti određenog polja.",
-        "readOnly": "Vrednost polja ne može biti određen od strane korisnika. Ali može se izračunati formulom."
+        "before": "Vrednost datuma treba da bude pre vrednosti datuma navedenog polja.",
+        "after": "Vrednost datuma treba da bude posle vrednosti datuma navedenog polja.",
+        "readOnly": "Korisnik ne može da odredi vrednost polja, ali se ona može izračunati formulom.",
+        "readOnlyAfterCreate": "Vrednost polja se može navesti pri pravljenju novog zapisa. Nakon toga polje postaje samo za čitanje. I dalje se može izračunati formulom.",
+        "preview": "Prikaži dugme za pregled. Primenljivo ako je Markdown uključen.",
+        "fileAccept": "Koje vrste datoteka prihvatiti. Moguće je dodati prilagođene stavke.",
+        "barcodeLastChar": "Za tip EAN-13.",
+        "maxFileSize": "Ako je prazno ili 0, nema ograničenja.",
+        "conversionDisabled": "Akcija konverzije valute se neće primenjivati na ovo polje.",
+        "pattern": "Regularni izraz prema kojem se proverava vrednost polja. Definišite izraz ili izaberite unapred definisani.",
+        "options": "Lista mogućih vrednosti i njihovih natpisa.",
+        "itemsEditable": "Stavke se mogu menjati. Primenljivo samo ako opcije nisu navedene.",
+        "optionsArray": "Lista mogućih vrednosti i njihovih natpisa. Ako je prazna, polje će dozvoliti unos prilagođenih vrednosti.",
+        "maxCount": "Najveći dozvoljeni broj stavki koje se mogu izabrati.",
+        "displayAsList": "Svaka stavka u novom redu.",
+        "optionsVarchar": "Lista vrednosti za automatsko dovršavanje.",
+        "linkReadOnly": "Korisnik ne može da odredi vrednost polja, ali se ona može izračunati formulom.\n\nTime se isključuje i mogućnost pravljenja povezanog zapisa iz panela odnosa.",
+        "relateOnImport": "Pri uvozu sa ovim poljem zapis će se automatski povezati sa odgovarajućim stranim zapisom. Koristite ovu funkcionalnost samo ako se strano polje smatra jedinstvenim."
     },
     "fieldParts": {
         "address": {
             "street": "Ulica",
             "city": "Grad",
+            "state": "Okrug",
             "country": "Država",
-            "postalCode": "Poštanski Broj",
+            "postalCode": "Poštanski broj",
             "map": "Mapa"
         },
         "personName": {
+            "salutation": "Titula",
             "first": "Ime",
+            "middle": "Srednje ime",
             "last": "Prezime"
+        },
+        "currency": {
+            "converted": "(konvertovano)",
+            "currency": "(valuta)"
         },
         "datetimeOptional": {
             "date": "Datum"
         }
+    },
+    "fieldInfo": {
+        "varchar": "Tekst u jednom redu.",
+        "decimal": "Decimalni broj sa fiksnom preciznošću.",
+        "enum": "Padajuća lista, moguće je izabrati samo jednu vrednost.",
+        "text": "Tekst u više redova sa podrškom za markdown.",
+        "date": "Datum bez vremena.",
+        "datetime": "Datum i vreme",
+        "currency": "Vrednost valute. Decimalni broj sa kodom valute.",
+        "int": "Ceo broj.",
+        "float": "Broj sa decimalnim delom.",
+        "bool": "Polje za potvrdu. Dve moguće vrednosti: tačno i netačno.",
+        "multiEnum": "Lista vrednosti, moguće je izabrati više vrednosti. Lista je uređena.",
+        "checklist": "Lista polja za potvrdu.",
+        "array": "Lista vrednosti, slično polju Multi-lista.",
+        "address": "Adresa sa ulicom, gradom, okrugom, poštanskim brojem i državom.",
+        "url": "Za čuvanje linkova.",
+        "urlMultiple": "Više linkova.",
+        "wysiwyg": "Tekst sa podrškom za HTML.",
+        "file": "Za otpremanje datoteke.",
+        "image": "Za otpremanje slike.",
+        "attachmentMultiple": "Omogućava otpremanje više datoteka.",
+        "number": "Broj tekstualnog tipa koji se automatski uvećava, sa mogućim prefiksom i određenom dužinom.",
+        "autoincrement": "Generisani ceo broj samo za čitanje koji se automatski uvećava.",
+        "barcode": "Bar-kod. Može se odštampati u PDF.",
+        "email": "Skup adresa e-pošte sa njihovim parametrima: Odjavljena, Neispravna, Primarna.",
+        "phone": "Skup telefonskih brojeva sa njihovim parametrima: Tip, Odjavljen, Neispravan, Primaran.",
+        "foreign": "Polje povezanog zapisa. Samo za čitanje.",
+        "link": "Zapis povezan putem odnosa Belongs-To (više-prema-jedan ili jedan-prema-jedan).",
+        "linkParent": "Zapis povezan putem odnosa Belongs-To-Parent. Može biti različitih tipova entiteta.",
+        "linkMultiple": "Skup zapisa povezanih putem odnosa Has-Many (više-prema-više ili jedan-prema-više). Nemaju svi odnosi svoja polja višestruke veze. Imaju ih samo oni kod kojih su uključeni parametri višestruke veze."
+    },
+    "messages": {
+        "fieldCreatedAddToLayouts": "Polje je napravljeno. Sada ga možete dodati u [izglede]({link})",
+        "confirmRemove": "Da li ste sigurni da želite da uklonite polje *{field}*?\n\nUklanjanje polja ne uklanja podatke iz baze podataka. Podaci će biti uklonjeni iz baze podataka ako pokrenete potpunu obnovu.",
+        "fieldNameIsNotAllowed": "Naziv polja '{field}' nije dozvoljen.",
+        "fieldAlreadyExists": "Polje '{field}' već postoji u '{entityType}'.",
+        "linkWithSameNameAlreadyExists": "Veza sa nazivom '{field}' već postoji u '{entityType}'.",
+        "namingFieldLinkConflict": "Naziv '{field}' je u sukobu sa vezom."
+    },
+    "otherFields": {
+        "attributes": "Atributi"
     }
 }

@@ -3,26 +3,35 @@
         "name": "Ad",
         "body": "Gövde",
         "entityType": "Varlık Türü",
-        "header": "Başlık",
-        "footer": "Sayfa Altbilgi",
+        "header": "Üstbilgi",
+        "footer": "Altbilgi",
         "leftMargin": "Sol Boşluk",
         "topMargin": "Üst boşluk",
         "rightMargin": "Sağ Boşluk",
         "bottomMargin": "Alt Kenar Boşluğu",
-        "printFooter": "Baskı Altlığı",
+        "printFooter": "Altbilgiyi Yazdır",
+        "printHeader": "Üstbilgiyi Yazdır",
         "footerPosition": "Altbilgi Konumu",
-        "variables": "Uygun Yertutucuları",
-        "pageOrientation": "Sayfa yönlendirmesi",
+        "headerPosition": "Üstbilgi Konumu",
+        "variables": "Kullanılabilir Yer Tutucular",
+        "pageOrientation": "Sayfa Yönü",
         "pageFormat": "Kağıt Biçimi",
-        "pageWidth": "Sayfa Genişliği (mm",
+        "pageWidth": "Sayfa Genişliği (mm)",
         "pageHeight": "Sayfa Yüksekliği (mm)",
         "fontFace": "Yazı Tipi",
-        "style": "Stil"
+        "title": "Başlık",
+        "style": "Stil",
+        "status": "Durum",
+        "filename": "Dosya Adı"
     },
     "labels": {
         "Create Template": "Şablon Oluştur"
     },
     "options": {
+        "status": {
+            "Active": "Etkin",
+            "Inactive": "Pasif"
+        },
         "pageOrientation": {
             "Portrait": "Dikey",
             "Landscape": "Yatay"
@@ -31,11 +40,15 @@
             "Custom": "Özel"
         },
         "placeholders": {
-            "today": "Bugün (Tarih)"
+            "pagebreak": "Sayfa sonu",
+            "today": "Bugün (Tarih)",
+            "now": "Şimdi (tarih-saat)"
         }
     },
     "tooltips": {
+        "body": "[Belgelere](https://docs.espocrm.com/user-guide/printing-to-pdf/#templates) bakın.\n\nİşaretlemeyi hassas şekilde düzenlemek için Kod Görünümünü kullanın.\n\nEk etiket öznitelikleri:\n- `x-if`\n- `iterate`",
+        "filename": "İsteğe bağlı dosya adı. Varlık öznitelikleri yer tutucu olarak kullanılabilir.\n\nEk yer tutucu:\n- `{{today}}`\n\nÖrnek:\n`Document_{{today}}_{{name}}`",
         "footer": "Sayfa numarasını basmak için {pageNumber} kullanın.",
-        "variables": "Başlık, Gövde veya Alt Satır yertutucusu için kopyala-yapıştır gerekli."
+        "variables": "Gerekli yer tutucuyu kopyalayıp Üstbilgi, Gövde veya Altbilgi alanına yapıştırın."
     }
 }

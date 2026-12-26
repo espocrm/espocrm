@@ -1,11 +1,12 @@
 {
     "layouts": {
         "detailConvert": "Konvertera lead",
-        "listForAccount": "Lista (konton)",
-        "listForContact": "Lista (för kontakter)"
+        "listForAccount": "Lista (för konto)",
+        "listForContact": "Lista (för kontakt)"
     },
     "templates": {
         "invitation": "Inbjudan",
+        "cancellation": "Avbokning",
         "reminder": "Påminnelse"
     }
 }

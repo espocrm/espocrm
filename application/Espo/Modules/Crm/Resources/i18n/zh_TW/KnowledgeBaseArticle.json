@@ -1,9 +1,9 @@
 {
     "labels": {
         "Create KnowledgeBaseArticle": "建立文章",
-        "Any": "任何",
-        "Send in Email": "發送電子郵件",
-        "Move Up": "上升",
+        "Any": "任意",
+        "Send in Email": "以電子郵件傳送",
+        "Move Up": "上移",
         "Move Down": "下移",
         "Move to Top": "移至頂部",
         "Move to Bottom": "移至底部"
@@ -14,34 +14,36 @@
         "type": "類型",
         "attachments": "附件",
         "publishDate": "發布日期",
-        "expirationDate": "截止日期",
+        "expirationDate": "到期日期",
         "description": "描述",
         "body": "內文",
-        "categories": "分類目錄",
+        "categories": "類別",
         "language": "語言",
-        "portals": "導覧"
+        "portals": "入口網站",
+        "bodyPlain": "內文 (純文字)",
+        "isHtml": "HTML"
     },
     "links": {
         "cases": "案件",
         "opportunities": "商機",
-        "categories": "分類目錄",
-        "portals": "導覧"
+        "categories": "類別",
+        "portals": "入口網站"
     },
     "options": {
         "status": {
-            "In Review": "評論中",
-            "Draft": "草案",
+            "In Review": "審核中",
+            "Draft": "草稿",
             "Archived": "已封存",
-            "Published": "已發表"
+            "Published": "已發佈"
         },
         "type": {
             "Article": "文章"
         }
     },
     "tooltips": {
-        "portals": "文章僅在指定的導覧中可用。"
+        "portals": "文章僅在指定的入口網站中可用。"
     },
     "presetFilters": {
-        "published": "已發表"
+        "published": "已發佈"
     }
 }

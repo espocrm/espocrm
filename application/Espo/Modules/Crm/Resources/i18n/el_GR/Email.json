@@ -1,13 +1,13 @@
 {
     "labels": {
-        "Create Lead": "Δημιουργία Υποψηφίου",
-        "Create Contact": "Δημουργία επαφής",
-        "Add to Contact": "Προσθήκες σε επαφή",
+        "Create Lead": "Δημιουργία Δυνητικού Πελάτη",
+        "Create Contact": "Δημιουργία Επαφής",
+        "Add to Contact": "Προσθήκη σε Επαφή",
         "Add to Lead": "Προσθήκη σε Δυνητικό Πελάτη",
         "Create Task": "Δημιουργία Εργασίας",
         "Create Case": "Δημιουργία Υπόθεσης"
     },
     "fields": {
-        "tasks": "Ενέργεις"
+        "tasks": "Εργασίες"
     }
 }

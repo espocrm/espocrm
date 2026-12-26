@@ -1,13 +1,13 @@
 {
     "fields": {
         "status": "状态",
-        "executeTime": "执行于",
-        "executedAt": "执行于",
+        "executeTime": "计划执行时间",
+        "executedAt": "实际执行时间",
         "startedAt": "开始于",
         "attempts": "剩余尝试次数",
         "failedAttempts": "失败尝试",
-        "scheduledJob": "计划作业",
-        "scheduledJobJob": "计划工作名称",
+        "scheduledJob": "计划任务",
+        "scheduledJobJob": "计划任务名称",
         "data": "数据",
         "targetType": "目标类型",
         "targetId": "目标ID",
@@ -16,13 +16,14 @@
         "group": "群组",
         "className": "类名称",
         "targetGroup": "目标群组",
-        "job": "任务"
+        "job": "任务",
+        "pid": "PID"
     },
     "options": {
         "status": {
-            "Pending": "挂起中",
+            "Pending": "等待中",
             "Success": "成功",
-            "Running": "运行",
+            "Running": "运行中",
             "Failed": "失败"
         }
     }

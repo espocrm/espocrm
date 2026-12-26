@@ -3,16 +3,17 @@
         "name": "Navn",
         "body": "Brødtekst",
         "entityType": "Enhetstype",
-        "header": "Overskrift",
+        "header": "Topptekst",
+        "footer": "Bunntekst",
         "leftMargin": "Venstremarg",
         "topMargin": "Toppmarg",
         "rightMargin": "Høyremarg",
         "bottomMargin": "Bunnmarg",
-        "printFooter": "Skriv ut footer",
-        "printHeader": "Skrivehode",
-        "footerPosition": "Footer-posisjon",
-        "headerPosition": "Overskrift Posisjon",
-        "variables": "Tiljengelige Stedfortredere",
+        "printFooter": "Skriv ut bunntekst",
+        "printHeader": "Skriv ut topptekst",
+        "footerPosition": "Bunntekstposisjon",
+        "headerPosition": "Topptekstposisjon",
+        "variables": "Tilgjengelige plassholdere",
         "pageOrientation": "Sideorientering",
         "pageFormat": "Papirformat",
         "pageWidth": "Sidebredde (mm)",
@@ -31,7 +32,7 @@
             "Inactive": "Inaktiv"
         },
         "pageOrientation": {
-            "Portrait": "Portrett",
+            "Portrait": "Stående",
             "Landscape": "Liggende"
         },
         "pageFormat": {
@@ -44,8 +45,9 @@
         }
     },
     "tooltips": {
+        "body": "Se [dokumentasjonen](https://docs.espocrm.com/user-guide/printing-to-pdf/#templates).\n\nBruk HTML-visning for presis redigering av koden.\n\nEkstra tag-attributter:\n- `x-if`\n- `iterate`",
         "filename": "Et valgfritt filnavn. Enhetens attributter kan brukes som plassholdere.\n\nEkstra plassholder:\n- `{{today}}`\n\nEksempel:\n`Document_{{today}}_{{name}}`",
-        "footer": "Bruk {pageNumber} for å skrive ut sidenummer",
+        "footer": "Bruk {pageNumber} for å skrive ut sidenummer.",
         "variables": "Kopier og lim inn nødvendig plassholder i topptekst, brødtekst eller bunntekst."
     }
 }

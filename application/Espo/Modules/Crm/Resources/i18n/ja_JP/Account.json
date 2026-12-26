@@ -2,15 +2,15 @@
     "fields": {
         "name": "名前",
         "emailAddress": "メール",
-        "website": " Webサイト",
+        "website": "Webサイト",
         "phoneNumber": "電話",
         "billingAddress": "請求先住所",
         "shippingAddress": "お届け先の住所",
         "description": "説明",
-        "sicCode": "シックコード",
+        "sicCode": "SICコード",
         "industry": "業界",
         "type": "タイプ",
-        "contactRole": "タイトル",
+        "contactRole": "役職",
         "contactIsInactive": "非アクティブ",
         "campaign": "キャンペーン",
         "targetLists": "ターゲットリスト",
@@ -18,14 +18,14 @@
         "originalLead": "オリジナルリード"
     },
     "links": {
-        "contacts": "取引先担当者",
+        "contacts": "連絡先",
         "contactsPrimary": "連絡先（プライマリ）",
-        "opportunities": "機会",
-        "cases": "事例",
-        "documents": "文書",
-        "meetingsPrimary": "会議（拡大）",
-        "callsPrimary": "通話（拡張）",
-        "tasksPrimary": "タスク（拡張）",
+        "opportunities": "商談",
+        "cases": "ケース",
+        "documents": "ドキュメント",
+        "meetingsPrimary": "会議（展開）",
+        "callsPrimary": "通話（展開）",
+        "tasksPrimary": "タスク（展開）",
         "emailsPrimary": "メール（展開）",
         "targetLists": "ターゲットリスト",
         "campaignLogRecords": "キャンペーンログ",
@@ -35,7 +35,7 @@
     },
     "options": {
         "type": {
-            "Customer": "お客様",
+            "Customer": "顧客",
             "Investor": "投資家",
             "Partner": "パートナー",
             "Reseller": "リセラー"
@@ -51,7 +51,7 @@
             "Biotechnology": "バイオテクノロジー",
             "Building Materials & Equipment": "建築資材・設備",
             "Chemical": "化学薬品",
-            "Construction": "工事",
+            "Construction": "建設",
             "Computer": "コンピューター",
             "Defense": "防衛",
             "Creative": "クリエイティブ",
@@ -66,9 +66,9 @@
             "Food & Beverage": "食品・飲料",
             "Grocery": "食料品",
             "Hospitality": "ホスピタリティ",
-            "Healthcare": "健康管理",
+            "Healthcare": "医療・ヘルスケア",
             "Insurance": "保険",
-            "Legal": "法律上の",
+            "Legal": "法律",
             "Manufacturing": "製造業",
             "Mass Media": "マスメディア",
             "Mining": "鉱業",
@@ -91,12 +91,12 @@
             "Travel": "旅行",
             "Venture Capital": "ベンチャーキャピタル",
             "Wholesale": "卸売",
-            "Water": "水"
+            "Water": "水道"
         }
     },
     "labels": {
         "Create Account": "アカウントを作成する",
-        "Copy Billing": "請求書のコピー",
+        "Copy Billing": "請求先をコピー",
         "Set Primary": "プライマリを設定"
     },
     "presetFilters": {

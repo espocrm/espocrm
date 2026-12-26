@@ -1,1 +1,31 @@
-{}
+{
+    "labels": {
+        "Create WorkingTimeCalendar": "Takvim Oluştur"
+    },
+    "fields": {
+        "timeZone": "Saat Dilimi",
+        "timeRanges": "İş Günü Programı",
+        "weekday0": "Paz",
+        "weekday1": "Pzt",
+        "weekday2": "Sal",
+        "weekday3": "Çar",
+        "weekday4": "Per",
+        "weekday5": "Cum",
+        "weekday6": "Cmt",
+        "weekday0TimeRanges": "Pazar Programı",
+        "weekday1TimeRanges": "Pazartesi Programı",
+        "weekday2TimeRanges": "Salı Programı",
+        "weekday3TimeRanges": "Çarşamba Programı",
+        "weekday4TimeRanges": "Perşembe Programı",
+        "weekday5TimeRanges": "Cuma Programı",
+        "weekday6TimeRanges": "Cumartesi Programı",
+        "isDefault": "Varsayılan mı?"
+    },
+    "links": {
+        "users": "Kullanıcılar",
+        "ranges": "İstisnalar"
+    },
+    "tooltips": {
+        "isDefault": "Bu takvimin sistem varsayılanı olup olmadığını belirtir. Varsayılan çalışma süresi takvimi şuradan yapılandırılabilir: Yönetim > Ayarlar > Çalışma Süresi Takvimi."
+    }
+}

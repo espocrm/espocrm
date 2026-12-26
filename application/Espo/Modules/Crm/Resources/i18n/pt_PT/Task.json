@@ -40,7 +40,7 @@
     },
     "labels": {
         "Create Task": "Criar tarefa",
-        "Complete": "Completo",
+        "Complete": "Concluir",
         "overdue": "atrasado"
     },
     "presetFilters": {

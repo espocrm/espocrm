@@ -1,13 +1,23 @@
 {
     "fields": {
-        "status": "Κατηγορία",
-        "executeTime": "Εκτελέστε At",
-        "attempts": "Προσπάθειες αριστερά",
+        "status": "Κατάσταση",
+        "executeTime": "Εκτέλεση στις",
+        "executedAt": "Εκτελέστηκε στις",
+        "startedAt": "Ξεκίνησε στις",
+        "attempts": "Εναπομείνασες Προσπάθειες",
         "failedAttempts": "Αποτυχημένες προσπάθειες",
-        "scheduledJob": "Προγραμματισμένη εργασία ",
+        "scheduledJob": "Προγραμματισμένη εργασία",
+        "scheduledJobJob": "Όνομα Προγραμματισμένης Εργασίας",
         "data": "Δεδομένα",
+        "targetType": "Τύπος Στόχου",
+        "targetId": "ID Στόχου",
         "number": "Αριθμός",
-        "queue": "Ουρά"
+        "queue": "Ουρά",
+        "group": "Ομάδα",
+        "className": "Όνομα Κλάσης",
+        "targetGroup": "Ομάδα Στόχου",
+        "job": "Εργασία",
+        "pid": "PID"
     },
     "options": {
         "status": {

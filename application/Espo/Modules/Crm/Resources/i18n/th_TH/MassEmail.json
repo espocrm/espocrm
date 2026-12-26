@@ -4,31 +4,31 @@
         "status": "สถานะ",
         "storeSentEmails": "จัดเก็บอีเมลที่ส่ง",
         "startAt": "วันที่เริ่มต้น",
-        "fromAddress": "จากที่อยู่",
-        "fromName": "จากชื่อ",
-        "replyToAddress": "ที่อยู่ตอบกลับ",
-        "replyToName": "ชื่อตอบกลับ",
+        "fromAddress": "ที่อยู่ผู้ส่ง",
+        "fromName": "ชื่อผู้ส่ง",
+        "replyToAddress": "ที่อยู่สำหรับตอบกลับ",
+        "replyToName": "ชื่อสำหรับตอบกลับ",
         "campaign": "แคมเปญ",
         "emailTemplate": "เทมเพลตอีเมล",
-        "inboundEmail": "บัญชีอีเมล์",
+        "inboundEmail": "บัญชีอีเมล",
         "targetLists": "รายการเป้าหมาย",
-        "excludingTargetLists": "ไม่รวมรายการเป้าหมาย",
+        "excludingTargetLists": "รายการเป้าหมายที่ยกเว้น",
         "optOutEntirely": "เลือกไม่รับโดยสิ้นเชิง",
         "smtpAccount": "บัญชี SMTP"
     },
     "links": {
         "targetLists": "รายการเป้าหมาย",
-        "excludingTargetLists": "ไม่รวมรายการเป้าหมาย",
+        "excludingTargetLists": "รายการเป้าหมายที่ยกเว้น",
         "queueItems": "รายการคิว",
         "campaign": "แคมเปญ",
         "emailTemplate": "เทมเพลตอีเมล",
-        "inboundEmail": "บัญชีอีเมล์"
+        "inboundEmail": "บัญชีอีเมล"
     },
     "options": {
         "status": {
             "Draft": "ร่าง",
             "Pending": "รอดำเนินการ",
-            "In Process": "ในกระบวนการ",
+            "In Process": "กำลังดำเนินการ",
             "Complete": "เสร็จสมบูรณ์",
             "Canceled": "ยกเลิก",
             "Failed": "ล้มเหลว"
@@ -37,13 +37,13 @@
     "labels": {
         "Create MassEmail": "สร้างอีเมลจำนวนมาก",
         "Send Test": "ส่งการทดสอบ",
-        "System SMTP": "ระบบ SMTP",
+        "System SMTP": "SMTP ของระบบ",
         "system": "ระบบ",
         "group": "กลุ่ม"
     },
     "messages": {
         "selectAtLeastOneTarget": "เลือกอย่างน้อยหนึ่งเป้าหมาย",
-        "testSent": "ควรส่งอีเมลทดสอบ"
+        "testSent": "อีเมลทดสอบควรถูกส่งแล้ว"
     },
     "tooltips": {
         "optOutEntirely": "ที่อยู่อีเมลของผู้รับที่ยกเลิกการสมัครจะถูกทำเครื่องหมายว่าเลือกไม่รับและจะไม่ได้รับอีเมลจำนวนมากอีกต่อไป",
@@ -52,7 +52,7 @@
         "storeSentEmails": "อีเมลจะถูกเก็บไว้ใน CRM"
     },
     "presetFilters": {
-        "actual": "ตามจริง",
+        "actual": "ใช้งานอยู่",
         "complete": "เสร็จสมบูรณ์"
     }
 }

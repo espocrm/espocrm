@@ -7,7 +7,7 @@
         "target": "Ціль",
         "targetType": "Тип цілі",
         "script": "Скрипт",
-        "output": "Вихід",
+        "output": "Вивід",
         "error": "Помилка"
     },
     "messages": {
@@ -15,7 +15,8 @@
         "runError": "Помилка.",
         "checkSyntaxSuccess": "Синтаксис правильний.",
         "checkSyntaxError": "Синтаксична помилка.",
-        "emptyScript": "Скрипт порожній."
+        "emptyScript": "Скрипт порожній.",
+        "checkSyntaxErrorPosition": "Рядок: `{line}`\nСтовпець: `{column}`"
     },
     "tooltips": {
         "output": "Вивести значення за допомогою функції `output\\printLine`."

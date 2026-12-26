@@ -6,22 +6,32 @@
         "header": "Επικεφαλίδα",
         "footer": "Υποσέλιδο",
         "leftMargin": "Αριστερό περιθώριο",
-        "topMargin": "Κορυφή περιθώριο",
+        "topMargin": "Επάνω Περιθώριο",
         "rightMargin": "Δεξί περιθώριο",
-        "bottomMargin": "Κάτω περιθώριο",
-        "printFooter": "Υποσέλιδο εκτύπωσης",
+        "bottomMargin": "Κάτω Περιθώριο",
+        "printFooter": "Εκτύπωση Υποσέλιδου",
+        "printHeader": "Εκτύπωση Επικεφαλίδας",
         "footerPosition": "Θέση υποσέλιδου",
-        "headerPosition": "Θέση Κεφαλίδας",
+        "headerPosition": "Θέση Επικεφαλίδας",
         "variables": "Διαθέσιμα Placeholders",
         "pageOrientation": "Προσανατολισμός Σελίδας",
-        "pageFormat": "Διάταξη χαρτιού",
+        "pageFormat": "Μορφή Χαρτιού",
+        "pageWidth": "Πλάτος Σελίδας (mm)",
+        "pageHeight": "Ύψος Σελίδας (mm)",
         "fontFace": "Γραμματοσειρά",
-        "style": "Στυλ"
+        "title": "Τίτλος",
+        "style": "Στυλ",
+        "status": "Κατάσταση",
+        "filename": "Όνομα Αρχείου"
     },
     "labels": {
         "Create Template": "Δημιουργία προτύπου"
     },
     "options": {
+        "status": {
+            "Active": "Ενεργό",
+            "Inactive": "Ανενεργό"
+        },
         "pageOrientation": {
             "Portrait": "Κάθετος",
             "Landscape": "Οριζόντιος"
@@ -30,12 +40,15 @@
             "Custom": "Προσαρμοσμένο"
         },
         "placeholders": {
+            "pagebreak": "Αλλαγή σελίδας",
             "today": "Σήμερα (ημερομηνία)",
             "now": "Τώρα (ημερομηνία-ώρα)"
         }
     },
     "tooltips": {
-        "footer": "Χρησιμοποιήστε {page Number} για να εκτυπώσετε τον αριθμό της σελίδας.",
-        "variables": "Αντιγράψτε-επικολλήστε το απαιτούμενο placeholder στην Κεφαλίδα, Σώμα ή Υποσέλιδο."
+        "body": "Δείτε την [τεκμηρίωση](https://docs.espocrm.com/user-guide/printing-to-pdf/#templates).\n\nΧρησιμοποιήστε την Προβολή Κώδικα για ακριβή επεξεργασία της σήμανσης.\n\nΠρόσθετα χαρακτηριστικά ετικετών:\n- `x-if`\n- `iterate`",
+        "filename": "Προαιρετικό όνομα αρχείου. Τα χαρακτηριστικά της οντότητας μπορούν να χρησιμοποιηθούν ως placeholders.\n\nΠρόσθετο placeholder:\n- `{{today}}`\n\nΠαράδειγμα:\n`Document_{{today}}_{{name}}`",
+        "footer": "Χρησιμοποιήστε {pageNumber} για να εκτυπώσετε τον αριθμό σελίδας.",
+        "variables": "Αντιγράψτε και επικολλήστε το απαιτούμενο placeholder στην Επικεφαλίδα, στο Σώμα ή στο Υποσέλιδο."
     }
 }

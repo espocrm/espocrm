@@ -6,17 +6,20 @@
         "optedOutCount": "Antal fravalgte",
         "campaigns": "Kampagner",
         "endDate": "Slutdato",
-        "targetLists": "Kontaktliste",
+        "targetLists": "Kontaktlister",
         "includingActionList": "Inkluder",
         "excludingActionList": "Ekskluder",
-        "targetStatus": "Mål status",
-        "isOptedOut": "er fravalgte"
+        "targetStatus": "Målstatus",
+        "isOptedOut": "Er fravalgt",
+        "sourceCampaign": "Kildekampagne",
+        "category": "Kategori"
     },
     "links": {
         "accounts": "Konti",
         "contacts": "Kontakter",
         "campaigns": "Kampagner",
-        "massEmails": "Masse-Emails"
+        "massEmails": "Masse-Emails",
+        "category": "Kategori"
     },
     "options": {
         "type": {

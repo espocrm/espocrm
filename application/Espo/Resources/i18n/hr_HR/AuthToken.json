@@ -3,15 +3,16 @@
         "user": "Korisnik",
         "ipAddress": "IP adresa",
         "lastAccess": "Zadnji pristup",
-        "createdAt": "Prijava",
-        "isActive": "Je aktivan"
+        "createdAt": "Datum prijave",
+        "isActive": "Aktivan",
+        "portal": "Portal"
     },
     "links": {
         "actionHistoryRecords": "Povijest akcija"
     },
     "presetFilters": {
-        "active": "Je aktivan",
-        "inactive": "Je neaktivan"
+        "active": "Aktivni",
+        "inactive": "Neaktivni"
     },
     "labels": {
         "Set Inactive": "Postavi kao neaktivan"

@@ -74,13 +74,13 @@
         "Calls": "Mis llamadas",
         "Meetings": "Mis reuniones",
         "OpportunitiesByStage": "Oportunidades por Etapa",
-        "OpportunitiesByLeadSource": "Oportunidades por toma de contacto del posible cliente",
+        "OpportunitiesByLeadSource": "Oportunidades por origen del posible cliente",
         "SalesByMonth": "Ventas por mes",
         "SalesPipeline": "Canalización de ventas",
         "Activities": "Mis próximas actividades"
     },
     "labels": {
-        "Schedule": "Cronograma",
+        "Schedule": "Programar",
         "Log": "Registro",
         "Scheduler": "Programador",
         "Create InboundEmail": "Crear correo grupal",
@@ -123,7 +123,7 @@
         }
     },
     "notificationMessages": {
-        "eventAttendee": "{user} te agregó a {entityType} {entity}"
+        "eventAttendee": "{user} le agregó a {entityType} {entity}"
     },
     "streamMessages": {
         "eventConfirmationAccepted": "{invitee} aceptó participar en {entityType} {entity}",

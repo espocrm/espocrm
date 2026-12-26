@@ -1,0 +1,43 @@
+{
+    "labels": {
+        "Create OAuthClient": "註冊 OAuth 用戶端"
+    },
+    "fields": {
+        "status": "狀態",
+        "clientType": "用戶端類型",
+        "identifier": "用戶端 ID",
+        "redirectUris": "重新導向 URI",
+        "scopes": "範圍"
+    },
+    "links": {
+        "secrets": "用戶端密鑰"
+    },
+    "options": {
+        "clientType": {
+            "Confidential": "機密",
+            "Public": "公開"
+        },
+        "status": {
+            "Active": "啟用",
+            "Inactive": "未啟用"
+        }
+    },
+    "strings": {
+        "allow": "允許存取",
+        "authorizationCodes": "授權碼",
+        "accessTokens": "存取權杖",
+        "refreshTokens": "重新整理權杖",
+        "revoke": "撤銷"
+    },
+    "scopeDescriptions": {
+        "Global": "存取所有內容。",
+        "GlobalAdmin": "存取所有內容 (管理功能除外)。",
+        "Admin": "存取管理功能。"
+    },
+    "tooltips": {
+        "scopes": "特殊範圍：\n\n- `Global` – 授予除 Admin 以外的所有可能範圍。\n- `Admin` – 管理功能。僅適用於管理員使用者。如果管理員使用者沒有此範圍，其管理功能將被移除。"
+    },
+    "messages": {
+        "allowAccessInfo": "**{clientName}** 想要以 *{username}* 的身分存取 **{applicationName}**。授予存取權限後，您將允許 {clientName} 存取下列範圍。"
+    }
+}

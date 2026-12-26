@@ -1,14 +1,15 @@
 {
     "labels": {
         "Create Document": "Napravi dokument",
-        "Details": "Detaljnije"
+        "Details": "Detalji"
     },
     "fields": {
-        "name": "Ime",
+        "name": "Naziv",
+        "status": "Status",
         "file": "Datoteka",
         "type": "Vrsta",
         "publishDate": "Datum objave",
-        "expirationDate": "Rok upotrebe",
+        "expirationDate": "Datum isteka",
         "description": "Opis",
         "accounts": "Tvrtke",
         "folder": "Mapa"
@@ -16,8 +17,8 @@
     "links": {
         "accounts": "Tvrtke",
         "opportunities": "Prilike",
-        "folder": "Mape",
-        "leads": "Izvori",
+        "folder": "Mapa",
+        "leads": "Potencijalni klijenti",
         "contacts": "Kontakti"
     },
     "options": {
@@ -29,6 +30,8 @@
         },
         "type": {
             "Contract": "Ugovor",
+            "NDA": "Ugovor o povjerljivosti (NDA)",
+            "EULA": "Licencni ugovor s krajnjim korisnikom (EULA)",
             "License Agreement": "Ugovor o licenci"
         }
     },

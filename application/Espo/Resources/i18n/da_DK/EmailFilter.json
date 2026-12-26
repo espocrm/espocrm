@@ -4,25 +4,36 @@
         "to": "Til",
         "subject": "Emne",
         "bodyContains": "Mail indeholder",
+        "bodyContainsAll": "Mail indeholder alle",
         "action": "Handling",
         "isGlobal": "Er Global",
-        "emailFolder": "Mappe"
+        "emailFolder": "Mappe",
+        "groupEmailFolder": "Gruppe-emailmappe",
+        "markAsRead": "Marker som læst",
+        "skipNotification": "Spring notifikation over"
+    },
+    "links": {
+        "emailFolder": "Mappe",
+        "groupEmailFolder": "Gruppe-emailmappe"
     },
     "labels": {
         "Create EmailFilter": "Opret Emailfilter"
     },
     "options": {
         "action": {
+            "None": "Ingen",
             "Skip": "Ignorer",
-            "Move to Folder": "Læg i Mappe"
+            "Move to Folder": "Læg i Mappe",
+            "Move to Group Folder": "Læg i gruppemappe"
         }
     },
     "tooltips": {
         "name": "Giv filtret et beskrivende navn",
-        "subject": "Brug et wildcard *\n\ntekst* - begynder med tekst\n*tekst* - indeholder tekst\n*tekst - slutter med tekst",
+        "subject": "Brug et wildcard (`*`): \n\n * `tekst*` – begynder med tekst\n * `*tekst*` – indeholder tekst\n * `*tekst` – slutter med tekst",
         "bodyContains": "Emailens brødtekst indeholder et eller flere af de angivne ord eller sætninger.",
-        "from": "Emails sendt fra den angivne adresse. Efterlad tom hvis unødvendig. Du kan benytte wildcard*.",
-        "to": "Emails sendt fra den angivne adresse. Efterlad tom hvis unødvendig. Du kan benytte wildcard*.",
-        "isGlobal": "Bruger dette filter på alle emails, der kommer ind i systemet."
+        "bodyContainsAll": "Emailens brødtekst indeholder alle de angivne ord eller sætninger.",
+        "from": "Emails sendt fra den angivne adresse vil blive filtreret. Efterlad tom, hvis det ikke er nødvendigt. Du kan benytte et wildcard (`*`).",
+        "to": "Emails sendt til den angivne adresse vil blive filtreret. Efterlad tom, hvis det ikke er nødvendigt. Du kan benytte et wildcard (`*`).",
+        "isGlobal": "Anvender dette filter på alle emails, der kommer ind i systemet."
     }
 }

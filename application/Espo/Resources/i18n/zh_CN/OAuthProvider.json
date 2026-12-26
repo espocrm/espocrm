@@ -1,7 +1,25 @@
 {
+    "labels": {
+        "Create OAuthProvider": "创建 OAuth 提供商"
+    },
     "fields": {
         "isActive": "已启用",
+        "clientId": "客户端 ID",
+        "clientSecret": "客户端密钥",
+        "authorizationEndpoint": "授权端点",
         "tokenEndpoint": "令牌端点",
-        "hasAccessToken": "有访问令牌"
+        "authorizationRedirectUri": "授权重定向 URI",
+        "scopes": "范围",
+        "scopeSeparator": "范围分隔符",
+        "hasAccessToken": "有访问令牌",
+        "authorizationPrompt": "授权提示",
+        "authorizationParams": "授权参数",
+        "authorizationPkce": "使用 PKCE"
+    },
+    "links": {
+        "accounts": "帐户"
+    },
+    "tooltips": {
+        "authorizationParams": "发送到授权端点的附加查询参数。以 JSON 格式指定。"
     }
 }

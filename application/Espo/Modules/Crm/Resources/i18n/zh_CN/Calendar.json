@@ -16,6 +16,8 @@
         "time": "时间",
         "User List": "用户列表",
         "View Calendar": "查看日历",
-        "Create Shared View": "创建共享视图"
+        "Create Shared View": "创建共享视图",
+        "Edit Shared View": "编辑共享视图",
+        "Shared Mode Options": "共享模式选项"
     }
 }

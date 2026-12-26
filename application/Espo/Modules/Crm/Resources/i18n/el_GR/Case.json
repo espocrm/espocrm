@@ -9,19 +9,21 @@
         "priority": "Προτεραιότητα",
         "type": "Τύπος",
         "description": "Περιγραφή",
-        "inboundEmail": "Λογαριασμός Ομαδικού Email",
+        "inboundEmail": "Ομαδικός Λογαριασμός Email",
         "lead": "Δυνητικός πελάτης",
         "attachments": "Συνημμένα",
-        "originalEmail": "Αρχικό email"
+        "originalEmail": "Αρχικό email",
+        "isInternal": "Κρυφό από την Πύλη"
     },
     "links": {
-        "inboundEmail": "Λογαριασμός Ομαδικού Email",
+        "inboundEmail": "Ομαδικός Λογαριασμός Email",
         "account": "Εταιρία",
         "contact": "Επαφή (Κύρια)",
         "Contacts": "Επαφές",
         "meetings": "Συναντήσεις",
         "calls": "Κλήσεις",
         "tasks": "Εργασίες",
+        "emails": "Email",
         "articles": "Άρθρα Γνωσιακής Βάσης",
         "lead": "Δυνητικός πελάτης",
         "attachments": "Συνημμένα"
@@ -31,7 +33,7 @@
             "New": "Νέο",
             "Assigned": "Σε ανάθεση",
             "Pending": "Σε εκκρεμότητα",
-            "Closed": "Ολοκληρωμένα",
+            "Closed": "Ολοκληρώθηκε",
             "Rejected": "Απορρίφθηκε",
             "Duplicate": "Διπλότυπο"
         },
@@ -39,7 +41,7 @@
             "Low": "Χαμηλή",
             "Normal": "Κανονική",
             "High": "Υψηλή",
-            "Urgent": "Επείγον"
+            "Urgent": "Επείγουσα"
         },
         "type": {
             "Question": "Ερώτηση",

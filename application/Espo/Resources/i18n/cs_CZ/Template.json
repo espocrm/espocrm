@@ -46,6 +46,7 @@
         }
     },
     "tooltips": {
+        "body": "Viz [dokumentace](https://docs.espocrm.com/user-guide/printing-to-pdf/#templates).\n\nPro přesnou úpravu značek použijte Zobrazit kód.\n\nDalší atributy značek:\n- `x-if`\n- `iterate`",
         "filename": "Volitelný název souboru. Atributy entity lze použít jako zástupné symboly.\n\nDalší zástupný symbol:\n- `{{today}}`\n\nPříklad:\n`Dokument_{{today}}_{{name}}`",
         "footer": "K vytištění čísla stránky použijte {pageNumber}.",
         "variables": "Zkopírujte a vložte potřebný zástupný symbol do záhlaví, těla nebo zápatí."

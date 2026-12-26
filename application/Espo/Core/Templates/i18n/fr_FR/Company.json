@@ -1,4 +1,14 @@
 {
+    "fields": {
+        "billingAddress": "Adresse de facturation",
+        "shippingAddress": "Adresse de livraison",
+        "website": "Site internet"
+    },
+    "links": {
+        "meetings": "Rendez-vous",
+        "calls": "Appels",
+        "tasks": "Tâches"
+    },
     "labels": {
         "Create {entityType}": "Créer un {entityTypeTranslated}"
     }

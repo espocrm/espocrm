@@ -1,7 +1,7 @@
 {
     "fields": {
         "name": "Nome",
-        "campaign": "MailChimp: ID campagna",
+        "campaign": "Campagna",
         "isActive": "Attivo",
         "subscribeToTargetList": "Iscrivi alla Lista di Destinazione",
         "subscribeContactToTargetList": "Iscrivi Contatto se Esiste",
@@ -15,6 +15,7 @@
         "apiKey": "Chiave API",
         "targetTeam": "Team di Destinazione",
         "exampleRequestMethod": "Metodo",
+        "exampleRequestHeaders": "Intestazioni",
         "createLeadBeforeOptInConfirmation": "Crea lead prima della conferma",
         "skipOptInConfirmationIfSubscribed": "Salta la conferma se il lead è già nella lista di destinazione",
         "smtpAccount": "Account SMTP",
@@ -51,7 +52,7 @@
     },
     "messages": {
         "generateApiKey": "Crea nuova API Key",
-        "optInConfirmationExpired": "Link di conferma iscrizione è scaduto.",
+        "optInConfirmationExpired": "Il link di conferma iscrizione è scaduto.",
         "optInIsConfirmed": "L'iscrizione è confermata."
     },
     "tooltips": {

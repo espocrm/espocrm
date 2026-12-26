@@ -3,7 +3,7 @@
         "from": "Da",
         "to": "A",
         "subject": "Oggetto",
-        "bodyContains": "Contenuto del Corpo",
+        "bodyContains": "Corpo Contiene",
         "bodyContainsAll": "Corpo Contiene Tutto",
         "action": "Azione",
         "isGlobal": "Globale",
@@ -30,11 +30,11 @@
     },
     "tooltips": {
         "name": "Dai al filtro un nome descrittivo.",
-        "subject": "Usa un wildcard *: \n\n * `testo*` – inizia con testo,\n * `*testo*` – contiene testo,\n * `*testo` – finisce con testo.",
+        "subject": "Usa un carattere jolly (`*`): \n\n * `testo*` – inizia con testo\n * `*testo*` – contiene testo\n * `*testo` – finisce con testo",
         "bodyContains": "Il corpo del messaggio contiene una delle parole, o frasi, specificate",
         "bodyContainsAll": "Il corpo di un'email contiene tutte le parole o le frasi specificate.",
-        "from": "Messaggi di posta elettronica inviati dall'indirizzo specificato. Lascia vuoto se non necessario. È possibile utilizzare caratteri jolly *.",
-        "to": "Messaggi di posta elettronica inviati all'indirizzo specificato. Lascia vuoto se non necessario . È possibile utilizzare caratteri jolly *.",
+        "from": "Le email inviate dall'indirizzo specificato verranno filtrate. Lascia vuoto se non necessario. È possibile utilizzare un carattere jolly (`*`).",
+        "to": "Le email inviate all'indirizzo specificato verranno filtrate. Lascia vuoto se non necessario. È possibile utilizzare un carattere jolly (`*`).",
         "isGlobal": "Applica questo filtro a tutte le email in arrivo al sistema."
     }
 }

@@ -1,20 +1,25 @@
 {
     "fields": {
         "enabled": "Omogočeno",
-        "clientId": "ID stranke",
-        "clientSecret": "Skrivnost stranke",
+        "clientId": "ID odjemalca",
+        "clientSecret": "Skrivnost odjemalca",
         "redirectUri": "URI preusmeritve",
-        "apiKey": "API ključ"
+        "apiKey": "API ključ",
+        "siteKey": "Ključ spletnega mesta",
+        "secretKey": "Skrivni ključ",
+        "scoreThreshold": "Prag ocene",
+        "mapId": "ID zemljevida"
+    },
+    "titles": {
+        "GoogleMaps": "Google zemljevidi"
     },
     "messages": {
         "selectIntegration": "V meniju izberite integracijo.",
         "noIntegrations": "Integracije niso na voljo."
     },
-    "titles": {
-        "GoogleMaps": "Google zemljevidi"
-    },
     "help": {
-        "Google": "**Pridobite poverilnice OAuth 2.0 v konzoli Google Developers Console.** Obiščite [Konzolo Google Developers Console](https://console.developers.google.com/project), da pridobite poverilnice OAuth 2.0, kot sta ID odjemalca in skrivnost odjemalca, ki sta pozna tako Google kot aplikacija EspoCRM.",
+        "GoogleReCaptcha": "Ključ spletnega mesta in skrivni ključ pridobite pri [Googlu](https://www.google.com/recaptcha/).",
+        "Google": "**Pridobite poverilnice OAuth 2.0 v konzoli Google Developers Console.**\n\nObiščite [Google Developers Console](https://console.developers.google.com/project), da pridobite poverilnice OAuth 2.0, kot sta ID odjemalca in skrivnost odjemalca, ki sta znana tako Googlu kot aplikaciji EspoCRM.",
         "GoogleMaps": "Pridobite ključ API [tukaj](https://developers.google.com/maps/documentation/javascript/get-api-key)."
     }
 }

@@ -3,18 +3,27 @@
         "role": "Ρόλος",
         "related": "Σχετικό",
         "file": "Αρχείο",
-        "type": "Πληκτρολογήστε",
+        "type": "Τύπος",
         "field": "Πεδίο",
-        "size": "Μέγεθος (bytes)"
+        "sourceId": "ID Πηγής",
+        "storage": "Αποθηκευτικός Χώρος",
+        "size": "Μέγεθος (bytes)",
+        "isBeingUploaded": "Μεταφορτώνεται"
     },
     "options": {
         "role": {
             "Attachment": "Συνημμένο",
-            "Import File": "Εισαγωγή αρχείου",
-            "Export File": "Εξαγωγή αρχείου"
+            "Inline Attachment": "Ενσωματωμένο Συνημμένο",
+            "Import File": "Αρχείο Εισαγωγής",
+            "Export File": "Αρχείο Εξαγωγής",
+            "Mail Merge": "Συγχώνευση Αλληλογραφίας",
+            "Mass Pdf": "Μαζικό PDF"
         }
     },
     "insertFromSourceLabels": {
         "Document": "Εισαγωγή εγγράφου"
+    },
+    "presetFilters": {
+        "orphan": "Ορφανά"
     }
 }

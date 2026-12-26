@@ -1,0 +1,43 @@
+{
+    "labels": {
+        "Create OAuthClient": "ลงทะเบียนไคลเอนต์ OAuth"
+    },
+    "fields": {
+        "status": "สถานะ",
+        "clientType": "ประเภทไคลเอนต์",
+        "identifier": "รหัสไคลเอนต์",
+        "redirectUris": "URI เปลี่ยนเส้นทาง",
+        "scopes": "ขอบเขต"
+    },
+    "links": {
+        "secrets": "ข้อมูลลับไคลเอนต์"
+    },
+    "options": {
+        "clientType": {
+            "Confidential": "เป็นความลับ",
+            "Public": "สาธารณะ"
+        },
+        "status": {
+            "Active": "ใช้งานอยู่",
+            "Inactive": "ไม่ใช้งาน"
+        }
+    },
+    "strings": {
+        "allow": "อนุญาตการเข้าถึง",
+        "authorizationCodes": "รหัสการอนุญาต",
+        "accessTokens": "โทเค็นการเข้าถึง",
+        "refreshTokens": "โทเค็นรีเฟรช",
+        "revoke": "เพิกถอน"
+    },
+    "scopeDescriptions": {
+        "Global": "เข้าถึงได้ทุกอย่าง",
+        "GlobalAdmin": "เข้าถึงได้ทุกอย่าง (ยกเว้นความสามารถในการดูแลระบบ)",
+        "Admin": "เข้าถึงความสามารถในการดูแลระบบ"
+    },
+    "tooltips": {
+        "scopes": "ขอบเขตพิเศษ:\n\n- `Global` – ให้ขอบเขตที่เป็นไปได้ทั้งหมดยกเว้น Admin\n- `Admin` – ความสามารถในการดูแลระบบ ใช้ได้เฉพาะกับผู้ใช้ที่เป็นผู้ดูแลระบบ หากผู้ดูแลระบบไม่มีขอบเขตนี้ ความสามารถในการดูแลระบบจะถูกนำออก"
+    },
+    "messages": {
+        "allowAccessInfo": "**{clientName}** ต้องการเข้าถึง **{applicationName}** ในฐานะ *{username}* เมื่อให้สิทธิ์การเข้าถึง คุณจะอนุญาตให้ {clientName} เข้าถึงขอบเขตที่แสดงด้านล่าง"
+    }
+}

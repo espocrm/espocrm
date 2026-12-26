@@ -6,7 +6,8 @@
     },
     "fields": {
         "optOut": "Відмовлено",
-        "invalid": "Недійсна"
+        "invalid": "Недійсна",
+        "lower": "Адреса в нижньому регістрі"
     },
     "presetFilters": {
         "orphan": "Сироти"

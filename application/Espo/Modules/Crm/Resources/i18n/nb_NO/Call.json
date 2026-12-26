@@ -4,12 +4,11 @@
         "parent": "Forelder",
         "dateStart": "Startdato",
         "dateEnd": "Sluttdato",
-        "direction": "Rettning",
+        "direction": "Retning",
         "duration": "Varighet",
         "description": "Beskrivelse",
         "users": "Brukere",
         "contacts": "Kontakter",
-        "leads": "Ledetråder",
         "reminders": "Påminnelser",
         "account": "Konto",
         "acceptanceStatus": "Akseptstatus"
@@ -28,7 +27,7 @@
             "None": "Ingen",
             "Accepted": "Akseptert",
             "Declined": "Avslått",
-            "Tentative": "Forsøkt"
+            "Tentative": "Foreløpig"
         }
     },
     "massActions": {

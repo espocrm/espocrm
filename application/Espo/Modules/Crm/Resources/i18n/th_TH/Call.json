@@ -1,7 +1,7 @@
 {
     "fields": {
         "name": "ชื่อ",
-        "parent": "ผู้ปกครอง",
+        "parent": "รายการหลัก",
         "status": "สถานะ",
         "dateStart": "วันที่เริ่มต้น",
         "dateEnd": "วันที่สิ้นสุด",
@@ -11,15 +11,16 @@
         "users": "ผู้ใช้",
         "contacts": "ผู้ติดต่อ",
         "leads": "ว่าที่ลูกค้า",
-        "reminders": "การแจ้งเตือน",
+        "reminders": "การช่วยเตือน",
         "account": "ลูกค้า",
-        "acceptanceStatus": "สถานะการยอมรับ"
+        "acceptanceStatus": "สถานะการตอบรับ",
+        "uid": "UID"
     },
     "options": {
         "status": {
             "Planned": "วางแผน",
-            "Held": "จัดขึ้น",
-            "Not Held": "ไม่ได้จัดขึ้น"
+            "Held": "โทรแล้ว",
+            "Not Held": "ไม่ได้โทร"
         },
         "direction": {
             "Outbound": "ขาออก",
@@ -33,18 +34,18 @@
         }
     },
     "massActions": {
-        "setHeld": "ตั้งไว้",
-        "setNotHeld": "ตั้งค่าไม่ถูกระงับ"
+        "setHeld": "ตั้งเป็นโทรแล้ว",
+        "setNotHeld": "ตั้งเป็นไม่ได้โทร"
     },
     "labels": {
         "Create Call": "สร้างการโทร",
-        "Set Held": "ตั้งไว้",
-        "Set Not Held": "ตั้งค่าไม่ถูกระงับ",
+        "Set Held": "ตั้งเป็นโทรแล้ว",
+        "Set Not Held": "ตั้งเป็นไม่ได้โทร",
         "Send Invitations": "ส่งคำเชิญ"
     },
     "presetFilters": {
         "planned": "วางแผน",
-        "held": "จัดขึ้น",
+        "held": "โทรแล้ว",
         "todays": "วันนี้"
     }
 }

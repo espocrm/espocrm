@@ -1,1 +1,24 @@
-{}
+{
+    "fields": {
+        "status": "Stanje",
+        "client": "Odjemalec",
+        "user": "Uporabnik",
+        "expiresAt": "Poteče ob",
+        "redirectUri": "URI preusmeritve",
+        "scopes": "Obsegi"
+    },
+    "links": {
+        "client": "Odjemalec",
+        "user": "Uporabnik"
+    },
+    "options": {
+        "status": {
+            "Active": "Aktivna",
+            "Revoked": "Preklicana",
+            "Expired": "Potekla"
+        }
+    },
+    "massActions": {
+        "revoke": "Prekliči"
+    }
+}

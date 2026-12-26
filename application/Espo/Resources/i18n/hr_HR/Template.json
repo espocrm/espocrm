@@ -1,32 +1,54 @@
 {
     "fields": {
-        "name": "Ime",
+        "name": "Naziv",
         "body": "Sadržaj",
         "entityType": "Vrsta entiteta",
+        "header": "Zaglavlje",
+        "footer": "Podnožje",
         "leftMargin": "Lijeva margina",
         "topMargin": "Gornja margina",
         "rightMargin": "Desna margina",
         "bottomMargin": "Donja margina",
-        "printFooter": "Štampaj footer",
-        "footerPosition": "Pozicija footera",
-        "variables": "Dostupni zapisi",
+        "printFooter": "Ispiši podnožje",
+        "printHeader": "Ispiši zaglavlje",
+        "footerPosition": "Položaj podnožja",
+        "headerPosition": "Položaj zaglavlja",
+        "variables": "Dostupna zamjenska polja",
         "pageOrientation": "Orijentacija stranice",
-        "pageFormat": "Format stranice"
+        "pageFormat": "Format papira",
+        "pageWidth": "Širina stranice (mm)",
+        "pageHeight": "Visina stranice (mm)",
+        "fontFace": "Font",
+        "title": "Naslov",
+        "style": "Stil",
+        "status": "Status",
+        "filename": "Naziv datoteke"
     },
     "labels": {
         "Create Template": "Napravi šablonu"
     },
     "options": {
+        "status": {
+            "Active": "Aktivna",
+            "Inactive": "Neaktivna"
+        },
         "pageOrientation": {
             "Portrait": "Portret",
             "Landscape": "Pejzaž"
         },
+        "pageFormat": {
+            "Custom": "Prilagođeno"
+        },
         "placeholders": {
+            "pagebreak": "Prijelom stranice",
             "today": "Danas (datum)",
             "now": "Sada (datum-vrijeme)"
         }
     },
     "tooltips": {
-        "footer": "Koristiti {pageNumber} za ispis stranice određenog broja."
+        "body": "Pogledajte [dokumentaciju](https://docs.espocrm.com/user-guide/printing-to-pdf/#templates).\n\nKoristite prikaz koda za precizno uređivanje oznaka.\n\nDodatni atributi oznaka:\n- `x-if`\n- `iterate`",
+        "filename": "Neobavezan naziv datoteke. Atributi entiteta mogu se koristiti kao zamjenska polja.\n\nDodatno zamjensko polje:\n- `{{today}}`\n\nPrimjer:\n`Document_{{today}}_{{name}}`",
+        "footer": "Koristite {pageNumber} za ispis broja stranice.",
+        "variables": "Kopirajte i zalijepite potrebno zamjensko polje u zaglavlje, sadržaj ili podnožje."
     }
 }

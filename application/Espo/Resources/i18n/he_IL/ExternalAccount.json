@@ -1,0 +1,11 @@
+{
+    "labels": {
+        "Connect": "לחבר",
+        "Connected": "מחובר",
+        "Disconnect": "לנתק",
+        "Disconnected": "מנותק"
+    },
+    "messages": {
+        "externalAccountNoConnectDisabled": "חשבון חיצוני עבור האינטגרציה '{integration}' הושבת עקב חוסר אפשרות להתחבר."
+    }
+}

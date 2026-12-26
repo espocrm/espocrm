@@ -3,13 +3,16 @@
         "user": "Korisnik",
         "action": "Akcija",
         "createdAt": "Datum",
+        "userType": "Vrsta korisnika",
         "target": "Meta",
         "targetType": "Vrsta mete",
         "authToken": "Auth token",
-        "ipAddress": "IP adresa"
+        "ipAddress": "IP adresa",
+        "authLogRecord": "Zapis dnevnika prijava"
     },
     "links": {
         "authToken": "Auth token",
+        "authLogRecord": "Zapis dnevnika prijava",
         "user": "Korisnik",
         "target": "Meta"
     },
@@ -18,10 +21,10 @@
     },
     "options": {
         "action": {
-            "read": "Pročitaj",
-            "update": "Ažuriraj",
-            "delete": "Obriši",
-            "create": "Napravi"
+            "read": "Čitanje",
+            "update": "Ažuriranje",
+            "delete": "Brisanje",
+            "create": "Pravljenje"
         }
     }
 }

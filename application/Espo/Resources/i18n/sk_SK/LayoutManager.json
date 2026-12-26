@@ -1,13 +1,22 @@
 {
     "fields": {
+        "width": "Šírka",
         "link": "Odkaz",
         "notSortable": "Nezoraditeľné",
         "align": "Zarovnať",
         "panelName": "Názov panela",
         "style": "Štýl",
         "sticked": "Prilepený",
+        "isMuted": "Tlmená farba",
         "isLarge": "Veľká veľkosť písma",
-        "dynamicLogicVisible": "Podmienky, ktoré robia panel viditeľný"
+        "hidden": "Skrytý",
+        "noLabel": "Bez popisku",
+        "dynamicLogicVisible": "Podmienky, ktoré robia panel viditeľný",
+        "dynamicLogicStyled": "Podmienky na použitie štýlu",
+        "tabLabel": "Popisok záložky",
+        "tabBreak": "Zalomenie záložky",
+        "noteText": "Text poznámky",
+        "noteStyle": "Štýl poznámky"
     },
     "options": {
         "align": {
@@ -18,6 +27,7 @@
             "default": "Predvolený",
             "success": "Úspech",
             "danger": "Nebezpečný",
+            "info": "Informácia",
             "warning": "Varovanie",
             "primary": "Primárny"
         }
@@ -28,6 +38,21 @@
     },
     "messages": {
         "alreadyExists": "Rozloženie `{name}` už existuje.",
-        "createInfo": "Panely vzťahov môžu používať vlastné rozloženia zoznamu."
+        "createInfo": "Panely vzťahov môžu používať vlastné rozloženia zoznamu.",
+        "cantBeEmpty": "Rozloženie nemôže byť prázdne.",
+        "fieldsIncompatible": "Polia nemôžu byť v rozložení spolu: {fields}."
+    },
+    "tooltips": {
+        "noteText": "Text, ktorý sa zobrazí v paneli. Markdown je podporovaný.",
+        "tabBreak": "Samostatná záložka pre tento panel a všetky nasledujúce panely až po ďalšie zalomenie záložky.",
+        "noLabel": "Nezobrazovať popisok stĺpca v hlavičke.",
+        "notSortable": "Zakáže možnosť zoraďovať podľa stĺpca.",
+        "width": "Šírka stĺpca. Odporúča sa mať jeden stĺpec bez zadanej šírky, zvyčajne by to malo byť pole *Názov*.",
+        "sticked": "Panel bude prilepený k panelu nad ním. Medzi panelmi nebude medzera.",
+        "hiddenPanel": "Na zobrazenie panela je potrebné kliknúť na 'ukázať viac'.",
+        "panelStyle": "Farba panela.",
+        "dynamicLogicVisible": "Ak je nastavené, panel bude skrytý, kým nie je splnená podmienka.",
+        "dynamicLogicStyled": "Farba sa použije, ak je splnená určitá podmienka. Farbu určuje parameter *Štýl*.",
+        "link": "Ak je označené, hodnota poľa sa zobrazí ako odkaz na detail záznamu. Zvyčajne sa používa pre polia *Názov*."
     }
 }

@@ -1,0 +1,22 @@
+{
+    "fields": {
+        "client": "Klient",
+        "user": "Bruger",
+        "expiresAt": "Udløber den",
+        "redirectUri": "Omdirigerings-URI"
+    },
+    "links": {
+        "client": "Klient",
+        "user": "Bruger"
+    },
+    "options": {
+        "status": {
+            "Active": "Aktiv",
+            "Revoked": "Tilbagekaldt",
+            "Expired": "Udløbet"
+        }
+    },
+    "massActions": {
+        "revoke": "Tilbagekald"
+    }
+}

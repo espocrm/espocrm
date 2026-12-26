@@ -1,5 +1,11 @@
 {
     "fields": {
+        "type": "Tip",
+        "optOut": "Abonelikten Çıktı",
+        "invalid": "Geçersiz",
         "numeric": "Sayısal değer"
+    },
+    "presetFilters": {
+        "orphan": "Sahipsiz"
     }
 }

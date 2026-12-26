@@ -1,20 +1,26 @@
 {
     "fields": {
         "enabled": "已啟用",
-        "clientId": "客戶端 ID",
-        "clientSecret": "客戶端密碼",
+        "clientId": "用戶端 ID",
+        "clientSecret": "用戶端密鑰",
         "redirectUri": "重新導向 URI",
-        "apiKey": "API密鑰"
+        "apiKey": "API 金鑰",
+        "siteKey": "網站金鑰",
+        "secretKey": "密鑰",
+        "scoreThreshold": "分數門檻",
+        "mapId": "地圖 ID"
     },
     "titles": {
-        "GoogleMaps": "Google 地圖"
+        "GoogleMaps": "Google 地圖",
+        "GoogleReCaptcha": "Google reCAPTCHA"
     },
     "messages": {
-        "selectIntegration": "請從選單選一個整合",
-        "noIntegrations": "沒有整合有效"
+        "selectIntegration": "請從選單選擇一個整合。",
+        "noIntegrations": "沒有可用的整合。"
     },
     "help": {
-        "Google": "在[此處](https://developers.google.com/maps/documentation/javascript/get-api-key)獲取API密鑰。",
-        "GoogleMaps": "建立潛在客戶前確認"
+        "GoogleReCaptcha": "從 [Google](https://www.google.com/recaptcha/) 取得網站金鑰和密鑰。",
+        "Google": "**從 Google Developers Console 取得 OAuth 2.0 憑證。**\n\n前往 [Google Developers Console](https://console.developers.google.com/project) 以取得 Google 和 EspoCRM 應用程式皆已知的 OAuth 2.0 憑證，例如用戶端 ID 和用戶端密鑰。",
+        "GoogleMaps": "在[此處](https://developers.google.com/maps/documentation/javascript/get-api-key)取得 API 金鑰。"
     }
 }

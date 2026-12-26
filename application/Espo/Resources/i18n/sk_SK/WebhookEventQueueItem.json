@@ -1,0 +1,13 @@
+{
+    "fields": {
+        "event": "Udalosť",
+        "target": "Cieľ",
+        "data": "Dáta",
+        "isProcessed": "Je spracovaná",
+        "user": "Používateľ"
+    },
+    "links": {
+        "target": "Cieľ",
+        "user": "Používateľ"
+    }
+}

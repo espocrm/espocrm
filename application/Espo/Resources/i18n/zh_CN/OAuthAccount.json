@@ -1,5 +1,16 @@
 {
+    "labels": {
+        "Create OAuthAccount": "创建 OAuth 帐户",
+        "Connection": "连接"
+    },
     "fields": {
-        "hasAccessToken": "有访问令牌"
+        "provider": "提供商",
+        "hasAccessToken": "有访问令牌",
+        "user": "用户",
+        "providerIsActive": "提供商已启用",
+        "data": "数据"
+    },
+    "links": {
+        "provider": "提供商"
     }
 }

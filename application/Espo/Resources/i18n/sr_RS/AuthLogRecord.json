@@ -1,12 +1,24 @@
 {
     "fields": {
         "username": "Korisničko ime",
-        "ipAddress": "IP Adresa"
+        "ipAddress": "IP adresa",
+        "requestTime": "Vreme zahteva",
+        "createdAt": "Zatraženo u",
+        "isDenied": "Odbijeno",
+        "denialReason": "Razlog odbijanja",
+        "portal": "Portal",
+        "user": "Korisnik",
+        "authToken": "Napravljen auth token",
+        "requestUrl": "URL adresa zahteva",
+        "requestMethod": "Metod zahteva",
+        "authTokenIsActive": "Auth token je aktivan",
+        "authenticationMethod": "Metod autentikacije"
     },
     "links": {
-        "authToken": "Auth Token napravljen",
+        "authToken": "Napravljen auth token",
         "user": "Korisnik",
-        "actionHistoryRecords": "Istorija Akcija"
+        "portal": "Portal",
+        "actionHistoryRecords": "Istorija akcija"
     },
     "presetFilters": {
         "denied": "Odbijeno",
@@ -14,10 +26,14 @@
     },
     "options": {
         "denialReason": {
-            "CREDENTIALS": "Pokrešni kredencijali",
+            "CREDENTIALS": "Pogrešni kredencijali",
+            "WRONG_CODE": "Pogrešan kod",
             "INACTIVE_USER": "Neaktivan korisnik",
             "IS_PORTAL_USER": "Korisnik portala",
-            "IS_NOT_PORTAL_USER": "Nije korisnik portala"
+            "IS_NOT_PORTAL_USER": "Nije korisnik portala",
+            "USER_IS_NOT_IN_PORTAL": "Korisnik nije povezan sa portalom",
+            "IS_SYSTEM_USER": "Sistemski korisnik",
+            "FORBIDDEN": "Zabranjeno"
         }
     }
 }

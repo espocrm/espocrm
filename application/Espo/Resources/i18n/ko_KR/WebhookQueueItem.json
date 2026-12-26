@@ -1,0 +1,22 @@
+{
+    "fields": {
+        "event": "이벤트",
+        "webhook": "웹훅",
+        "target": "대상",
+        "data": "데이터",
+        "status": "상태",
+        "processedAt": "처리 시간",
+        "attempts": "시도 횟수",
+        "processAt": "처리 예정 시간"
+    },
+    "links": {
+        "webhook": "웹훅"
+    },
+    "options": {
+        "status": {
+            "Pending": "대기",
+            "Success": "성공",
+            "Failed": "실패"
+        }
+    }
+}

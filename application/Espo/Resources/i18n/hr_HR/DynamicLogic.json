@@ -4,16 +4,16 @@
     },
     "options": {
         "operators": {
-            "equals": "Jednak",
+            "equals": "Jednako",
             "notEquals": "Nije jednako",
             "greaterThan": "Veće od",
             "lessThan": "Manje od",
-            "greaterThanOrEquals": "Više ili jednako",
+            "greaterThanOrEquals": "Veće ili jednako",
             "lessThanOrEquals": "Manje ili jednako",
             "in": "U",
             "notIn": "Ne u",
             "inPast": "U prošlosti",
-            "inFuture": "Da li je budućnost",
+            "inFuture": "U budućnosti",
             "isToday": "Je danas",
             "isTrue": "Točno je",
             "isFalse": "Je netočno",
@@ -22,7 +22,15 @@
             "contains": "Sadrži",
             "has": "Sadrži",
             "notContains": "Ne sadrži",
-            "notHas": "Ne sadrži"
+            "notHas": "Ne sadrži",
+            "startsWith": "Počinje s",
+            "endsWith": "Završava s",
+            "matches": "Podudara se (reg. izraz)"
         }
+    },
+    "fields": {
+        "localField": "Lokalno polje",
+        "foreignField": "Strano polje",
+        "matchRequired": "Podudaranje obavezno"
     }
 }

@@ -5,15 +5,16 @@
         "host": "โฮสต์",
         "username": "ชื่อผู้ใช้",
         "password": "รหัสผ่าน",
-        "port": "ท่าเรือ",
+        "port": "พอร์ต",
         "monitoredFolders": "โฟลเดอร์ที่ตรวจสอบ",
         "security": "ความปลอดภัย",
         "fetchSince": "ดึงข้อมูลตั้งแต่",
         "emailAddress": "ที่อยู่อีเมล",
-        "sentFolder": "โฟลเดอร์ที่ส่ง",
+        "sentFolder": "โฟลเดอร์อีเมลที่ส่ง",
         "storeSentEmails": "จัดเก็บอีเมลที่ส่ง",
-        "keepFetchedEmailsUnread": "ไม่ให้ดึงอีเมลที่ไม่ได้อ่าน",
+        "keepFetchedEmailsUnread": "คงสถานะยังไม่อ่านของอีเมลที่ดึงมา",
         "emailFolder": "ใส่ในโฟลเดอร์",
+        "connectedAt": "เชื่อมต่อเมื่อ",
         "useImap": "ดึงอีเมล",
         "useSmtp": "ใช้ SMTP",
         "smtpHost": "โฮสต์ SMTP",
@@ -22,7 +23,8 @@
         "smtpSecurity": "ความปลอดภัย SMTP",
         "smtpAuthMechanism": "กลไกการตรวจสอบสิทธิ์ SMTP",
         "smtpUsername": "ชื่อผู้ใช้ SMTP",
-        "smtpPassword": "รหัสผ่าน SMTP"
+        "smtpPassword": "รหัสผ่าน SMTP",
+        "folderMap": "การจับคู่โฟลเดอร์"
     },
     "links": {
         "filters": "ฟิลเตอร์",
@@ -30,28 +32,45 @@
     },
     "options": {
         "status": {
-            "Active": "คล่องแคล่ว",
+            "Active": "ใช้งานอยู่",
             "Inactive": "ไม่ใช้งาน"
         },
         "smtpAuthMechanism": {
-            "plain": "ที่ราบ",
-            "login": "เข้าสู่ระบบ"
+            "plain": "PLAIN",
+            "login": "LOGIN",
+            "crammd5": "CRAM-MD5"
+        },
+        "smtpSecurity": {
+            "SSL": "SSL/TLS",
+            "TLS": "STARTTLS"
+        },
+        "security": {
+            "SSL": "SSL/TLS",
+            "TLS": "STARTTLS"
         }
     },
     "labels": {
         "Create EmailAccount": "สร้างบัญชีอีเมล",
+        "IMAP": "IMAP",
         "Main": "หลัก",
         "Test Connection": "ทดสอบการเชื่อมต่อ",
-        "Send Test Email": "ส่งอีเมลทดสอบ"
+        "Send Test Email": "ส่งอีเมลทดสอบ",
+        "SMTP": "SMTP"
+    },
+    "presetFilters": {
+        "active": "ใช้งานอยู่"
     },
     "messages": {
+        "resetFetchData": "อีเมลจะถูกดึงข้อมูลใหม่โดยเริ่มจากวันที่ที่ระบุ อีเมลที่มีอยู่จะไม่ถูกสร้างซ้ำ",
+        "noFolder": "ไม่มีโฟลเดอร์ที่จับคู่ไว้",
         "couldNotConnectToImap": "ไม่สามารถเชื่อมต่อกับเซิร์ฟเวอร์ IMAP",
-        "connectionIsOk": "การเชื่อมต่อโอเค"
+        "connectionIsOk": "การเชื่อมต่อใช้งานได้",
+        "imapNotConnected": "ไม่สามารถเชื่อมต่อกับ[บัญชี IMAP](#EmailAccount/view/{id})"
     },
     "tooltips": {
         "useSmtp": "ความสามารถในการส่งอีเมล",
         "emailAddress": "บันทึกผู้ใช้ (ผู้ใช้ที่กำหนด) ควรมีที่อยู่อีเมลเดียวกันเพื่อให้สามารถใช้บัญชีอีเมลนี้ในการส่งได้",
-        "monitoredFolders": "ควรคั่นหลายโฟลเดอร์ด้วยลูกน้ำ \\ n \\ n คุณสามารถเพิ่มโฟลเดอร์ \"ส่งแล้ว\" เพื่อซิงค์อีเมลที่ส่งจากไคลเอนต์อีเมลภายนอก",
-        "storeSentEmails": "อีเมลที่ส่งจะถูกเก็บไว้บนเซิร์ฟเวอร์ IMAP ช่องที่อยู่อีเมลควรตรงกับที่อยู่อีเมลที่จะส่งจาก"
+        "monitoredFolders": "เลือกโฟลเดอร์ IMAP ที่จะนำเข้า และสามารถจับคู่กับโฟลเดอร์ของ Espo ได้หากต้องการ\n\nคุณสามารถเพิ่มโฟลเดอร์ 'Sent' เพื่อซิงค์อีเมลที่ส่งจากไคลเอนต์อีเมลภายนอก",
+        "storeSentEmails": "อีเมลที่ส่งจะถูกเก็บไว้บนเซิร์ฟเวอร์ IMAP ฟิลด์ที่อยู่อีเมลควรตรงกับที่อยู่ที่จะใช้ส่งอีเมล"
     }
 }

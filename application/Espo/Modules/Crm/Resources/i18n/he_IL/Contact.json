@@ -1,0 +1,57 @@
+{
+    "fields": {
+        "name": "שם",
+        "emailAddress": "דוא\"ל",
+        "accountRole": "תפקיד",
+        "account": "חשבון",
+        "accounts": "חשבונות",
+        "phoneNumber": "טלפון",
+        "accountType": "סוג חשבון",
+        "doNotCall": "אין להתקשר",
+        "address": "כתובת",
+        "opportunityRole": "תפקיד בהזדמנות",
+        "description": "תיאור",
+        "campaign": "קמפיין",
+        "targetLists": "רשימות יעד",
+        "targetList": "רשימת יעד",
+        "portalUser": "משתמש פורטל",
+        "originalLead": "ליד מקורי",
+        "acceptanceStatus": "סטטוס אישור השתתפות",
+        "accountIsInactive": "חשבון לא פעיל",
+        "acceptanceStatusMeetings": "סטטוס אישור השתתפות (פגישות)",
+        "acceptanceStatusCalls": "סטטוס אישור השתתפות (שיחות)",
+        "title": "תפקיד בחשבון",
+        "hasPortalUser": "יש משתמש פורטל",
+        "originalEmail": "דוא\"ל מקורי"
+    },
+    "links": {
+        "opportunities": "הזדמנויות",
+        "cases": "פניות",
+        "targetLists": "רשימות יעד",
+        "campaignLogRecords": "יומן קמפיין",
+        "campaign": "קמפיין",
+        "account": "חשבון (ראשי)",
+        "accounts": "חשבונות",
+        "casesPrimary": "פניות (ראשי)",
+        "portalUser": "משתמש פורטל",
+        "originalLead": "ליד מקורי",
+        "documents": "מסמכים",
+        "tasksPrimary": "משימות (מורחב)",
+        "opportunitiesPrimary": "הזדמנויות (ראשי)"
+    },
+    "labels": {
+        "Create Contact": "צור איש קשר"
+    },
+    "options": {
+        "opportunityRole": {
+            "Decision Maker": "מקבל החלטות",
+            "Evaluator": "מעריך",
+            "Influencer": "משפיע"
+        }
+    },
+    "presetFilters": {
+        "portalUsers": "משתמשי פורטל",
+        "notPortalUsers": "לא משתמשי פורטל",
+        "accountActive": "קשר פעיל"
+    }
+}

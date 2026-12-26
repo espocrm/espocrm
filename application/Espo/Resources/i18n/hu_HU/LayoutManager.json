@@ -1,22 +1,33 @@
 {
     "fields": {
-        "width": "Szélesség (%)",
-        "notSortable": "Nem sortható",
-        "align": "Igazítsa",
+        "width": "Szélesség",
+        "link": "Link",
+        "notSortable": "Nem rendezhető",
+        "align": "Igazítás",
         "panelName": "Panel neve",
         "style": "Stílus",
-        "sticked": "ragasztott",
-        "isLarge": "Nagy betűméret"
+        "sticked": "Tapadás felülre",
+        "isMuted": "Halvány szín",
+        "isLarge": "Nagy betűméret",
+        "hidden": "Rejtett",
+        "noLabel": "Nincs címke",
+        "dynamicLogicVisible": "A panel láthatóságának feltételei",
+        "dynamicLogicStyled": "A stílus alkalmazásának feltételei",
+        "tabLabel": "Lap címkéje",
+        "tabBreak": "Laptörés",
+        "noteText": "Megjegyzés szövege",
+        "noteStyle": "Megjegyzés stílusa"
     },
     "options": {
         "align": {
             "left": "Balra",
-            "right": "Jobb"
+            "right": "Jobbra"
         },
         "style": {
             "default": "Alapértelmezett",
             "success": "Siker",
             "danger": "Veszély",
+            "info": "Információ",
             "warning": "Figyelem",
             "primary": "Elsődleges"
         }
@@ -24,5 +35,24 @@
     "labels": {
         "New panel": "Új panel",
         "Layout": "Elrendezés"
+    },
+    "messages": {
+        "alreadyExists": "A(z) `{name}` elrendezés már létezik.",
+        "createInfo": "Az egyéni listaelrendezéseket a kapcsolati panelek használhatják.",
+        "cantBeEmpty": "Az elrendezés nem lehet üres.",
+        "fieldsIncompatible": "Ezek a mezők nem szerepelhetnek együtt az elrendezésen: {fields}."
+    },
+    "tooltips": {
+        "noteText": "A panelen megjelenítendő szöveg. A Markdown támogatott.",
+        "tabBreak": "Külön lap a panelnek és az összes utána következő panelnek a következő laptörésig.",
+        "noLabel": "Ne jelenjen meg az oszlop címkéje a fejlécben.",
+        "notSortable": "Letiltja az oszlop szerinti rendezést.",
+        "width": "Az oszlop szélessége. Ajánlott egy oszlopot megadott szélesség nélkül hagyni, általában a *Név* mezőt.",
+        "sticked": "A panel a felette lévő panelhez tapad. Nincs hézag a panelek között.",
+        "hiddenPanel": "A panel megjelenítéséhez a 'több megjelenítése' gombra kell kattintani.",
+        "panelStyle": "A panel színe.",
+        "dynamicLogicVisible": "Ha be van állítva, a panel rejtve marad, amíg a feltétel nem teljesül.",
+        "dynamicLogicStyled": "A szín akkor lesz alkalmazva, ha egy meghatározott feltétel teljesül. A színt a *Stílus* paraméter határozza meg.",
+        "link": "Ha be van jelölve, a mező értéke a rekord részletes nézetére mutató linkként jelenik meg. Általában a *Név* mezőknél használatos."
     }
 }

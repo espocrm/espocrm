@@ -2,8 +2,8 @@
     "fields": {
         "number": "Nummer",
         "target": "Mål",
-        "createdAt": "Gick med",
-        "isCreated": "Är lead skapad"
+        "createdAt": "Inkom den",
+        "isCreated": "Är lead skapat"
     },
     "links": {
         "target": "Mål"

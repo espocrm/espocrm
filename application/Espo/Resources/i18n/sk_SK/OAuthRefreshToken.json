@@ -1,0 +1,24 @@
+{
+    "fields": {
+        "status": "Stav",
+        "client": "Klient",
+        "user": "Používateľ",
+        "accessToken": "Prístupový token",
+        "expiresAt": "Platnosť do"
+    },
+    "links": {
+        "accessToken": "Prístupový token",
+        "client": "Klient",
+        "user": "Používateľ"
+    },
+    "options": {
+        "status": {
+            "Active": "Aktívny",
+            "Revoked": "Odvolaný",
+            "Expired": "Vypršaný"
+        }
+    },
+    "massActions": {
+        "revoke": "Odvolať"
+    }
+}

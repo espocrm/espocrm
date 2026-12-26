@@ -1,20 +1,31 @@
 {
     "fields": {
-        "name": "Ime",
+        "name": "Naziv",
         "roles": "Uloge",
-        "positionList": "Lista pozicija"
+        "layoutSet": "Skup izgleda",
+        "workingTimeCalendar": "Kalendar radnog vremena",
+        "positionList": "Lista položaja",
+        "userRole": "Uloga korisnika"
     },
     "links": {
         "users": "Korisnici",
         "notes": "Bilješke",
         "roles": "Uloge",
-        "inboundEmails": "Grupni E-mail računi"
+        "layoutSet": "Skup izgleda",
+        "workingTimeCalendar": "Kalendar radnog vremena",
+        "inboundEmails": "Grupni računi e-pošte",
+        "groupEmailFolders": "Grupne mape e-pošte"
     },
     "tooltips": {
-        "roles": "Pristupne uloge. Korisnici ovog tima dobivaju kontrolu pristupa za odabrane uloge.",
-        "positionList": "Slobodne pozicije u ovom timu. Npr. prodavač, direktor."
+        "workingTimeCalendar": "Kalendar će se primijeniti na korisnike kojima je ovaj tim postavljen kao zadani tim.",
+        "layoutSet": "Omogućuje izglede koji se razlikuju od standardnih. Skup izgleda primijenit će se na korisnike kojima je ovaj tim postavljen kao zadani tim.",
+        "roles": "Pristupne uloge. Korisnici ovog tima dobivaju razinu kontrole pristupa iz navedenih uloga.",
+        "positionList": "Položaji dostupni u ovom timu. Na primjer: prodavač, voditelj."
     },
     "labels": {
         "Create Team": "Napravi tim"
+    },
+    "messages": {
+        "cannotRemoveWithUsers": "Nije moguće obrisati tim jer ima korisnike."
     }
 }

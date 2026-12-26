@@ -1,7 +1,7 @@
-<h3>A hozzáférési adatai</h3>
+<h3>Az Ön hozzáférési adatai</h3>
 
 <p>Felhasználónév: {{userName}}</p>
-<p>Jelszó: {{password}}</p>
+<p>{{#if password}}Jelszó: {{password}}{{/if}}</p>
 
 {{#each siteUrlList}}
 <p><a href="{{./this}}">{{./this}}</a></p>

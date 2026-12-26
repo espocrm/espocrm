@@ -1,17 +1,27 @@
 {
     "fields": {
+        "width": "宽度",
         "link": "链接",
         "notSortable": "不可排序",
         "align": "对齐",
         "panelName": "面板名称",
         "style": "样式",
-        "isLarge": "大字体",
-        "dynamicLogicVisible": "使面板可见的条件"
+        "sticked": "贴合顶部",
+        "isMuted": "柔和颜色",
+        "isLarge": "大字号",
+        "hidden": "隐藏",
+        "noLabel": "无标签",
+        "dynamicLogicVisible": "使面板可见的条件",
+        "dynamicLogicStyled": "应用样式的条件",
+        "tabLabel": "标签页标签",
+        "tabBreak": "标签页分隔",
+        "noteText": "备注文本",
+        "noteStyle": "备注样式"
     },
     "options": {
         "align": {
-            "left": "剩下",
-            "right": "对"
+            "left": "左",
+            "right": "右"
         },
         "style": {
             "default": "默认",
@@ -25,5 +35,24 @@
     "labels": {
         "New panel": "新的面板",
         "Layout": "布局"
+    },
+    "messages": {
+        "alreadyExists": "布局 `{name}` 已存在。",
+        "createInfo": "自定义列表布局可用于关系面板。",
+        "cantBeEmpty": "布局不能为空。",
+        "fieldsIncompatible": "以下字段不能同时出现在布局中：{fields}。"
+    },
+    "tooltips": {
+        "noteText": "要在面板中显示的文本。支持 Markdown。",
+        "tabBreak": "该面板及其后所有面板（直至下一个标签页分隔）使用单独的标签页。",
+        "noLabel": "不在标题行中显示列标签。",
+        "notSortable": "禁用按该列排序的功能。",
+        "width": "列宽。建议保留一列不指定宽度，通常应为*名称*字段。",
+        "sticked": "该面板将贴合上方的面板，面板之间没有间隙。",
+        "hiddenPanel": "需要点击“显示更多”才能看到该面板。",
+        "panelStyle": "面板的颜色。",
+        "dynamicLogicVisible": "如果设置，则面板将隐藏，除非满足条件。",
+        "dynamicLogicStyled": "满足特定条件时将应用颜色。颜色由*样式*参数定义。",
+        "link": "如果勾选，字段值将显示为指向记录详情视图的链接。通常用于*名称*字段。"
     }
 }

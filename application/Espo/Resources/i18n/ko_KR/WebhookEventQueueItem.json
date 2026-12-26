@@ -1,0 +1,13 @@
+{
+    "fields": {
+        "event": "이벤트",
+        "target": "대상",
+        "data": "데이터",
+        "isProcessed": "처리됨",
+        "user": "사용자"
+    },
+    "links": {
+        "target": "대상",
+        "user": "사용자"
+    }
+}

@@ -1,0 +1,1 @@
+Emlékeztető: {{{entityTypeLowerFirst}}} '{{{name}}}'

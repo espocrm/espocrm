@@ -3,6 +3,7 @@
         "user": "用户",
         "action": "动作",
         "createdAt": "日期",
+        "userType": "用户类型",
         "target": "目标",
         "targetType": "目标类型",
         "authToken": "授权令牌",
@@ -21,7 +22,7 @@
     "options": {
         "action": {
             "read": "读取",
-            "update": "升级",
+            "update": "更新",
             "delete": "删除",
             "create": "创建"
         }

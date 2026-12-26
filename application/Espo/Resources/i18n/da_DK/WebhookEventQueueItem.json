@@ -1,0 +1,12 @@
+{
+    "fields": {
+        "event": "Begivenhed",
+        "target": "Mål",
+        "isProcessed": "Er behandlet",
+        "user": "Bruger"
+    },
+    "links": {
+        "target": "Mål",
+        "user": "Bruger"
+    }
+}

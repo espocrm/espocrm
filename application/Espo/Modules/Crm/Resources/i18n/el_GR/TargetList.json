@@ -3,31 +3,35 @@
         "name": "Όνομα",
         "description": "Περιγραφή",
         "entryCount": "Αριθμός Εγγραφών",
-        "optedOutCount": "Πλήθος Εξαιρέσεων",
+        "optedOutCount": "Πλήθος Απεγγραφών",
         "campaigns": "Καμπάνιες",
         "endDate": "Ημερομηνία Λήξης",
-        "targetLists": "Λίστες στόχου",
+        "targetLists": "Λίστες Στόχων",
         "includingActionList": "Συμπεριλαμβάνοντας",
         "excludingActionList": "Εξαιρώντας",
         "targetStatus": "Κατάσταση Στόχου",
-        "isOptedOut": "Είναι σε Εξαίρεση"
+        "isOptedOut": "Είναι σε απεγγραφή",
+        "sourceCampaign": "Καμπάνια Προέλευσης",
+        "category": "Κατηγορία"
     },
     "links": {
         "accounts": "Εταιρίες",
         "contacts": "Επαφές",
         "leads": "Δυνητικοί Πελάτες",
         "campaigns": "Καμπάνιες",
-        "massEmails": "Μαζικά Emails"
+        "massEmails": "Μαζικά Emails",
+        "category": "Κατηγορία"
     },
     "options": {
         "type": {
+            "Email": "Email",
             "Web": "Διαδίκτυο",
             "Television": "Τηλεόραση",
             "Radio": "Ραδιόφωνο",
-            "Newsletter": "Λίστα Newsletter"
+            "Newsletter": "Ενημερωτικό δελτίο"
         },
         "targetStatus": {
-            "Opted Out": "Σε Εξαίρεση",
+            "Opted Out": "Σε απεγγραφή",
             "Listed": "Καταχωρημένο"
         }
     },

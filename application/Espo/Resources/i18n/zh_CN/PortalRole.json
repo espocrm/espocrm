@@ -1,7 +1,9 @@
 {
     "fields": {
         "exportPermission": "导出权限",
-        "massUpdatePermission": "批量更新权限"
+        "massUpdatePermission": "批量更新权限",
+        "data": "数据",
+        "fieldData": "字段数据"
     },
     "links": {
         "users": "用户"
@@ -10,6 +12,9 @@
         "Access": "访问",
         "Create PortalRole": "创建门户角色",
         "Scope Level": "范围级别",
-        "Field Level": "现场级"
+        "Field Level": "字段级别"
+    },
+    "messages": {
+        "cannotRemoveWithUsers": "无法移除该角色，因为仍有用户使用它。"
     }
 }

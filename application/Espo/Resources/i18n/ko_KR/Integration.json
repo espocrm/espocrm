@@ -1,0 +1,26 @@
+{
+    "fields": {
+        "enabled": "사용",
+        "clientId": "클라이언트 ID",
+        "clientSecret": "클라이언트 비밀번호",
+        "redirectUri": "리디렉션 URI",
+        "apiKey": "API 키",
+        "siteKey": "사이트 키",
+        "secretKey": "비밀키",
+        "scoreThreshold": "점수 임계값",
+        "mapId": "지도 ID"
+    },
+    "messages": {
+        "selectIntegration": "메뉴에서 통합을 선택합니다.",
+        "noIntegrations": "통합을 사용할 수 없습니다."
+    },
+    "titles": {
+        "GoogleMaps": "구글 지도",
+        "GoogleReCaptcha": "Google reCAPTCHA"
+    },
+    "help": {
+        "Google": "**Google Developers Console에서 OAuth 2.0 자격증명을 받으세요.**\n\n[Google Developers Console](https://console.developers.google.com/project)을 방문하여 Google과 EspoCRM 애플리케이션 모두에 알려진 클라이언트 ID, 클라이언트 비밀번호와 같은 OAuth 2.0 자격증명을 받으세요.",
+        "GoogleMaps": "[여기](https://developers.google.com/maps/documentation/javascript/get-api-key)에서 API 키를 받으세요.",
+        "GoogleReCaptcha": "[Google](https://www.google.com/recaptcha/)에서 사이트 키와 비밀 키를 얻습니다."
+    }
+}

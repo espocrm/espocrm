@@ -1,0 +1,13 @@
+{
+    "fields": {
+        "event": "Olay",
+        "target": "Hedef",
+        "data": "Veri",
+        "isProcessed": "İşlendi mi?",
+        "user": "Kullanıcı"
+    },
+    "links": {
+        "target": "Hedef",
+        "user": "Kullanıcı"
+    }
+}

@@ -7,16 +7,16 @@
         "isDenied": "Er nektet",
         "denialReason": "Årsak til avvisning",
         "user": "Bruker",
-        "authToken": "Autentisering Nøkkel Opprettet",
+        "authToken": "Autentiseringstoken opprettet",
         "requestUrl": "Forespørsels-URL",
         "requestMethod": "Forespørselsmetode",
         "authTokenIsActive": "Autentiseringstoken er aktiv",
         "authenticationMethod": "Autentiseringsmetode"
     },
     "links": {
-        "authToken": "Autentisering Nøkkel Opprettet",
+        "authToken": "Autentiseringstoken opprettet",
         "user": "Bruker",
-        "actionHistoryRecords": "Behandlingshistorikk"
+        "actionHistoryRecords": "Handlingshistorikk"
     },
     "presetFilters": {
         "denied": "Nektet",

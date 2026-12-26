@@ -11,22 +11,22 @@
         "port": "ポート",
         "monitoredFolders": "監視対象フォルダ",
         "trashFolder": "ゴミ箱フォルダ",
-        "security": "安全",
+        "security": "セキュリティ",
         "createCase": "ケースを作成",
         "reply": "自動返信",
-        "caseDistribution": "症例分布",
+        "caseDistribution": "ケースの割り当て方法",
         "replyEmailTemplate": "返信メールテンプレート",
         "replyFromAddress": "返信元アドレス",
         "replyToAddress": "返信先アドレス",
         "replyFromName": "返信者名",
-        "targetUserPosition": "ターゲットユーザーの位置",
+        "targetUserPosition": "対象ユーザーのポジション",
         "fetchSince": "取得開始日",
         "addAllTeamUsers": "すべてのチームユーザー向け",
         "teams": "チーム",
         "sentFolder": "送信済みフォルダ",
         "storeSentEmails": "送信済みメールを保存する",
         "keepFetchedEmailsUnread": "取得したメールを未読のままにする",
-        "connectedAt": "接続先",
+        "connectedAt": "接続日時",
         "excludeFromReply": "返信から除外",
         "useImap": "メールを取得する",
         "useSmtp": "SMTPを使用する",
@@ -38,7 +38,7 @@
         "smtpUsername": "SMTPユーザー名",
         "smtpPassword": "SMTPパスワード",
         "fromName": "送信者名",
-        "smtpIsShared": " SMTPは共有されます",
+        "smtpIsShared": "SMTPは共有されます",
         "smtpIsForMassEmail": "SMTPは大量メール送信用です",
         "groupEmailFolder": "グループメールフォルダ",
         "isSystem": "システム"
@@ -46,21 +46,21 @@
     "tooltips": {
         "isSystem": "システムの電子メール アカウントです",
         "useSmtp": "電子メールを送信する機能",
-        "reply": "メールの送信者にメールを受信したことを通知しますループを防ぐため、一定期間内に特定の受信者に送信されるメールは1通のみです",
+        "reply": "メールの送信者にメールを受信したことを通知します。\n\nループを防ぐため、一定期間内に特定の受信者に送信されるメールは1通のみです。",
         "createCase": "受信メールから自動的にケースを作成します",
         "replyToAddress": "応答がここに届くようにするには、このメールボックスの電子メール アドレスを指定します",
-        "caseDistribution": "ケースの割り当て方法ユーザーに直接割り当てるか、チーム間で割り当てるかを選択します",
-        "assignToUser": "ユーザーケースが割り当てられます",
-        "team": "チームケースが割り当てられます",
-        "teams": " Teams のメールが割り当てられます",
+        "caseDistribution": "ケースの割り当て方法。ユーザーに直接割り当てるか、チーム内で割り当てるかを選択します。",
+        "assignToUser": "ケースを割り当てるユーザー",
+        "team": "ケースを割り当てるチーム",
+        "teams": "メールを割り当てるチーム",
         "targetUserPosition": "指定されたポジションのユーザーにはケースが配布されます",
         "addAllTeamUsers": "指定されたチームのすべてのユーザーの受信トレイにメールが表示されます",
         "monitoredFolders": "複数のフォルダはコンマで区切る必要があります",
-        "smtpIsShared": "チェックを入れると、ユーザーはこのSMTPを使用してメールを送信できるようになります利用可否は、グループメールアカウント権限を通じてロールによって制御されます",
+        "smtpIsShared": "チェックを入れると、ユーザーはこのSMTPを使用してメールを送信できるようになります。利用可否は、グループメールアカウント権限を通じてロールによって制御されます。",
         "smtpIsForMassEmail": "チェックすると、SMTP が大量メール送信に使用できるようになります",
         "storeSentEmails": "送信されたメールは IMAP サーバーに保存されます",
         "groupEmailFolder": "受信メールをグループ フォルダーに保存します",
-        "excludeFromReply": "このアカウントのメールアドレスに送信されたメールに返信する場合、そのメールアドレスはCCに追加されませんこのパラメータを有効にすると、このアカウントのメールアドレスがメール送信権限を持つユーザーに公開されることに注意してください"
+        "excludeFromReply": "このアカウントのメールアドレスに送信されたメールに返信する場合、そのメールアドレスはCCに追加されません。\n\nこのパラメータを有効にすると、このアカウントのメールアドレスがメール送信権限を持つユーザーに公開されることに注意してください。"
     },
     "links": {
         "filters": "フィルター",
@@ -75,25 +75,25 @@
         },
         "caseDistribution": {
             "": "なし",
-            "Direct-Assignment": "直接譲渡",
+            "Direct-Assignment": "直接割り当て",
             "Round-Robin": "ラウンドロビン",
-            "Least-Busy": "最も混雑していない"
+            "Least-Busy": "最も負荷が少ない"
         },
         "smtpAuthMechanism": {
-            "plain": "無地",
-            "login": "ログイン"
+            "plain": "PLAIN",
+            "login": "LOGIN"
         },
         "smtpSecurity": {
-            "TLS": "スタートルズ"
+            "TLS": "STARTTLS"
         },
         "security": {
-            "TLS": "スタートルズ"
+            "TLS": "STARTTLS"
         }
     },
     "labels": {
         "Create InboundEmail": "メールアカウントを作成",
         "Actions": "アクション",
-        "Main": "主要"
+        "Main": "メイン"
     },
     "messages": {
         "couldNotConnectToImap": "IMAPサーバーに接続できませんでした",

@@ -1,0 +1,13 @@
+{
+    "labels": {
+        "Create PipelineStage": "สร้างขั้นตอน"
+    },
+    "fields": {
+        "order": "ลำดับ",
+        "pipeline": "ไปป์ไลน์",
+        "mappedStatus": "สถานะที่จับคู่"
+    },
+    "links": {
+        "pipeline": "ไปป์ไลน์"
+    }
+}

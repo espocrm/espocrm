@@ -3,7 +3,7 @@
         "username": "Uporabniško ime",
         "ipAddress": "IP naslov",
         "requestTime": "Čas zahteve",
-        "createdAt": "Zahtevano pri",
+        "createdAt": "Zahtevano ob",
         "isDenied": "Je zavrnjeno",
         "denialReason": "Razlog zavrnitve",
         "portal": "Portal",
@@ -27,10 +27,13 @@
     "options": {
         "denialReason": {
             "CREDENTIALS": "Neveljavne poverilnice",
+            "WRONG_CODE": "Napačna koda",
             "INACTIVE_USER": "Neaktiven uporabnik",
             "IS_PORTAL_USER": "Uporabnik portala",
             "IS_NOT_PORTAL_USER": "Ni uporabnik portala",
-            "USER_IS_NOT_IN_PORTAL": "Uporabnik ni povezan s portalom"
+            "USER_IS_NOT_IN_PORTAL": "Uporabnik ni povezan s portalom",
+            "IS_SYSTEM_USER": "Je sistemski uporabnik",
+            "FORBIDDEN": "Prepovedano"
         }
     }
 }

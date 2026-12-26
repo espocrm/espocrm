@@ -8,14 +8,14 @@
         "denialReason": "Ragione Negazione",
         "portal": "Portale",
         "user": "Utente",
-        "authToken": "Token di Autorizzazione Creato",
+        "authToken": "Token di Autenticazione Creato",
         "requestUrl": "Url di richiesta",
         "requestMethod": "Metodo di richiesta",
-        "authTokenIsActive": "Il token di autorizzazione è attivo",
+        "authTokenIsActive": "Il token di autenticazione è attivo",
         "authenticationMethod": "Metodo di autenticazione"
     },
     "links": {
-        "authToken": "Token di Autorizzazione Creato",
+        "authToken": "Token di Autenticazione Creato",
         "user": "Utente",
         "portal": "Portale",
         "actionHistoryRecords": "Cronologia delle azioni"

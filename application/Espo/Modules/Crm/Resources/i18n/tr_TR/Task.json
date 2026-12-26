@@ -1,11 +1,11 @@
 {
     "fields": {
         "name": "Ad",
-        "parent": "Üst Seçenek",
+        "parent": "Üst Kayıt",
         "status": "Durum",
         "dateStart": "Başlangıç Tarihi",
         "dateEnd": "Vade Tarihi",
-        "dateStartDate": "Tarih Başlangıcı (bütün gün)",
+        "dateStartDate": "Başlangıç Tarihi (bütün gün)",
         "dateEndDate": "Bitiş Tarihi (bütün gün)",
         "priority": "Öncelik",
         "description": "Açıklama",
@@ -14,37 +14,43 @@
         "dateCompleted": "Tamamlanma Tarihi",
         "attachments": "Ekler",
         "reminders": "Hatırlatıcılar",
-        "contact": "Kişiler"
+        "contact": "Kişi",
+        "originalEmail": "Orijinal Eposta"
     },
     "links": {
-        "attachments": "Eklentiler",
-        "account": "Hesaplar",
-        "contact": "Kişiler",
+        "attachments": "Ekler",
+        "account": "Hesap",
+        "contact": "Kişi",
         "email": "Eposta"
     },
     "options": {
         "status": {
-            "Not Started": "başlamadı",
+            "Not Started": "Başlamadı",
             "Started": "Başladı",
             "Completed": "Tamamlandı",
             "Canceled": "İptal edildi",
-            "Deferred": "Vadeli"
+            "Deferred": "Ertelendi"
         },
         "priority": {
             "Low": "Düşük",
+            "Normal": "Normal",
             "High": "Yüksek",
             "Urgent": "Acil"
         }
     },
     "labels": {
         "Create Task": "Görev Oluştur",
-        "Complete": "Tamamla"
+        "Complete": "Tamamla",
+        "overdue": "süresi geçmiş"
     },
     "presetFilters": {
-        "actual": "Gerçek",
+        "actual": "Açık",
         "completed": "Tamamlandı",
-        "deferred": "Vadeli",
+        "deferred": "Ertelendi",
         "todays": "Bugünün",
-        "overdue": "süresi geçmiş"
+        "overdue": "Süresi Geçmiş"
+    },
+    "nameOptions": {
+        "replyToEmail": "Epostayı yanıtla"
     }
 }

@@ -1,0 +1,56 @@
+{
+    "fields": {
+        "name": "שם",
+        "parent": "הורה",
+        "status": "סטטוס",
+        "dateStart": "תאריך התחלה",
+        "dateEnd": "תאריך יעד",
+        "dateStartDate": "תאריך התחלה (כל היום)",
+        "dateEndDate": "תאריך סיום (כל היום)",
+        "priority": "עדיפות",
+        "description": "תיאור",
+        "isOverdue": "באיחור",
+        "account": "חשבון",
+        "dateCompleted": "תאריך השלמה",
+        "attachments": "קבצים מצורפים",
+        "reminders": "תזכורות",
+        "contact": "איש קשר",
+        "originalEmail": "דוא\"ל מקורי"
+    },
+    "links": {
+        "attachments": "קבצים מצורפים",
+        "account": "חשבון",
+        "contact": "איש קשר",
+        "email": "דוא\"ל"
+    },
+    "options": {
+        "status": {
+            "Not Started": "לא התחילה",
+            "Started": "התחילה",
+            "Completed": "הושלמה",
+            "Canceled": "בוטלה",
+            "Deferred": "נדחתה למועד אחר"
+        },
+        "priority": {
+            "Low": "נמוכה",
+            "Normal": "רגילה",
+            "High": "גבוהה",
+            "Urgent": "דחופה"
+        }
+    },
+    "labels": {
+        "Create Task": "צור משימה",
+        "Complete": "השלם",
+        "overdue": "באיחור"
+    },
+    "presetFilters": {
+        "completed": "הושלמו",
+        "todays": "של היום",
+        "overdue": "באיחור",
+        "deferred": "נדחו למועד אחר",
+        "actual": "פתוחות"
+    },
+    "nameOptions": {
+        "replyToEmail": "השב לדוא\"ל"
+    }
+}

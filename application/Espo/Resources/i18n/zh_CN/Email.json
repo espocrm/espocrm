@@ -1,6 +1,6 @@
 {
     "fields": {
-        "name": "命名（主题）",
+        "name": "名称（主题）",
         "parent": "关联",
         "status": "状态",
         "dateSent": "发送日期",
@@ -8,8 +8,10 @@
         "to": "收件人",
         "cc": "抄送",
         "bcc": "密送",
-        "replyTo": "回复",
+        "replyTo": "回复至",
         "replyToString": "回复至 (String)",
+        "personStringData": "人员字符串数据",
+        "isHtml": "HTML",
         "body": "正文",
         "bodyPlain": "正文 (纯文本格式)",
         "subject": "主题",
@@ -28,7 +30,9 @@
         "isReplied": "已回复",
         "isNotReplied": "未回复",
         "isUsers": "用户的",
+        "isUsersSent": "由用户发送",
         "inTrash": "在回收站",
+        "inArchive": "在归档中",
         "folder": "文件夹",
         "folderString": "文件夹",
         "inboundEmails": "群组帐户",
@@ -36,16 +40,29 @@
         "hasAttachment": "有附件",
         "assignedUsers": "已指派用户",
         "sentBy": "发送者",
-        "ccEmailAddresses": "CC地址",
+        "toEmailAddresses": "收件人地址",
+        "ccEmailAddresses": "抄送地址",
+        "bccEmailAddresses": "密送地址",
+        "replyToEmailAddresses": "回复地址",
         "messageId": "信息 ID",
         "messageIdInternal": "信息 ID (内部)",
-        "folderId": "文件夹编号",
-        "fromName": "发件人",
-        "fromString": "从字符串",
+        "folderId": "文件夹 ID",
+        "fromName": "发件人姓名",
+        "fromString": "发件人字符串",
         "fromAddress": "发件人地址",
         "replyToName": "回复名称",
         "replyToAddress": "回复地址",
-        "isSystem": "系统"
+        "isSystem": "是系统邮件",
+        "icsContents": "ICS 内容",
+        "icsEventData": "ICS 事件数据",
+        "icsEventUid": "ICS 事件 UID",
+        "createdEvent": "已创建的事件",
+        "event": "事件",
+        "icsEventDateStart": "ICS 事件开始日期",
+        "groupFolder": "群组文件夹",
+        "groupStatusFolder": "群组状态文件夹",
+        "sendAt": "发送时间",
+        "isAutoReply": "是自动回复"
     },
     "links": {
         "replied": "已回复",
@@ -55,29 +72,39 @@
         "assignedUsers": "已指派用户",
         "sentBy": "发送者",
         "attachments": "附件",
-        "fromEmailAddress": "发件人地址"
+        "fromEmailAddress": "发件人地址",
+        "toEmailAddresses": "收件人地址",
+        "ccEmailAddresses": "抄送地址",
+        "bccEmailAddresses": "密送地址",
+        "replyToEmailAddresses": "回复地址",
+        "createdEvent": "已创建的事件",
+        "groupFolder": "群组文件夹"
     },
     "options": {
         "status": {
             "Draft": "草稿",
             "Sending": "发送中",
             "Sent": "已发送",
+            "Archived": "已导入",
             "Received": "已接收",
             "Failed": "失败"
         },
         "groupStatusFolder": {
+            "Archive": "归档",
             "Trash": "回收站"
         }
     },
     "labels": {
         "Create Email": "归档邮件",
         "Archive Email": "归档邮件",
+        "Import EML": "导入 EML",
         "Compose": "写邮件",
         "Reply": "回复",
         "Reply to All": "回复全部",
         "Forward": "转发",
+        "Insert Field": "插入字段",
         "Original message": "原始消息",
-        "Forwarded message": "已转发消息",
+        "Forwarded message": "转发的消息",
         "Email Accounts": "个人邮件帐户",
         "Inbound Emails": "群组邮件帐户",
         "Email Templates": "邮件模板",
@@ -94,25 +121,56 @@
         "Move to Trash": "移至回收站",
         "Retrieve from Trash": "从回收站恢复",
         "Move to Folder": "移动到文件夹",
+        "Moved to Archive": "已移至归档",
+        "No Records Moved": "没有移动任何记录",
         "Filters": "筛选器",
         "Folders": "文件夹",
+        "Group Folders": "群组文件夹",
+        "No Subject": "无主题",
         "View Users": "查看用户",
-        "Moved to Trash": "移至回收站",
-        "Retrieved from Trash": "从回收站恢复"
+        "Event": "事件",
+        "View Attachments": "查看附件",
+        "Moved to Trash": "已移至回收站",
+        "Retrieved from Trash": "已从回收站恢复",
+        "Schedule Send": "计划发送"
+    },
+    "strings": {
+        "sendingFailed": "邮件发送失败",
+        "group": "群组"
     },
     "messages": {
+        "confirmSend": "要发送邮件吗？",
+        "sendConfirm": "要发送邮件吗？",
+        "couldNotSentScheduledEmail": "无法发送已计划的[邮件]({link})",
+        "notEditAccess": "没有该邮件的编辑权限。",
+        "groupFolderNoAccess": "没有该群组文件夹的访问权限。",
+        "groupMoveOutNoEditAccess": "无法移出群组文件夹。没有该邮件的编辑权限。",
+        "groupMoveToNoEditAccess": "无法移至群组文件夹。没有该邮件的编辑权限。",
         "groupMoveToTrashNoEditAccess": "无法将邮件从群组文件夹移至回收站。没有权限编辑邮件。",
+        "groupMoveToArchiveNoEditAccess": "无法从群组文件夹移至归档。没有该邮件的编辑权限。",
+        "alreadyImported": "该[邮件]({link})已存在于系统中。",
+        "invalidCredentials": "凭据无效。",
+        "unknownError": "未知错误。",
+        "recipientAddressRejected": "收件人地址被拒绝。",
+        "noSmtpSetup": "未配置 SMTP：{link}",
         "testEmailSent": "测试邮件已发送",
         "emailSent": "邮件已发送",
-        "savedAsDraft": "保存为草稿",
+        "savedAsDraft": "已保存为草稿",
+        "removeSelectedRecordsConfirmation": "您确定要移除所选邮件吗？\n\n其他用户的邮件也会一并移除。",
+        "removeRecordConfirmation": "您确定要移除该邮件吗？\n\n其他用户的该邮件也会一并移除。",
         "confirmInsertTemplate": "邮件正文将丢失,您确定要插入模板吗?"
     },
     "presetFilters": {
         "sent": "已发送",
+        "archived": "已导入",
         "inbox": "收件箱",
         "drafts": "草稿箱",
         "trash": "回收站",
+        "archive": "归档",
         "important": "重要"
+    },
+    "actions": {
+        "moveToArchive": "归档"
     },
     "massActions": {
         "markAsRead": "标为已读",
@@ -121,6 +179,10 @@
         "markAsNotImportant": "取消重要",
         "moveToTrash": "移至回收站",
         "moveToFolder": "移动到文件夹",
+        "moveToArchive": "归档",
         "retrieveFromTrash": "从回收站恢复"
+    },
+    "otherFields": {
+        "file": "文件"
     }
 }

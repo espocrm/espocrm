@@ -1,0 +1,25 @@
+{
+    "fields": {
+        "url": "כתובת URL",
+        "urlToUse": "קוד להוספה במקום כתובת ה-URL",
+        "campaign": "קמפיין",
+        "action": "פעולה",
+        "message": "הודעה"
+    },
+    "links": {
+        "campaign": "קמפיין"
+    },
+    "labels": {
+        "Create CampaignTrackingUrl": "צור כתובת URL למעקב"
+    },
+    "options": {
+        "action": {
+            "Redirect": "הפניה",
+            "Show Message": "הצג הודעה"
+        }
+    },
+    "tooltips": {
+        "url": "הנמען יופנה למיקום זה לאחר לחיצה על הקישור.",
+        "message": "ההודעה תוצג לנמען לאחר לחיצה על הקישור. יש תמיכה ב-Markdown."
+    }
+}

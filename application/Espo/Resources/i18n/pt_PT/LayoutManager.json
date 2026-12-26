@@ -14,7 +14,7 @@
         "dynamicLogicVisible": "Condições que tornam o painel visível",
         "dynamicLogicStyled": "Condições que aplicam o estilo",
         "tabLabel": "Etiqueta de aba",
-        "tabBreak": "Quebra de tabulação",
+        "tabBreak": "Quebra de aba",
         "noteText": "Texto da nota",
         "noteStyle": "Estilo da nota"
     },
@@ -44,7 +44,7 @@
     },
     "tooltips": {
         "noteText": "Um texto a apresentar no painel. O Markdown é suportado.",
-        "tabBreak": "Uma aba separada para o painel e para todos os paineis seguintes, até à próxima quebra.",
+        "tabBreak": "Uma aba separada para o painel e para todos os painéis seguintes, até à próxima quebra.",
         "noLabel": "Não exiba um rótulo de coluna no cabeçalho.",
         "notSortable": "Desativa a capacidade de classificar por coluna.",
         "width": "A largura da coluna. Recomenda-se ter uma coluna sem largura especificada, que normalmente deve ser o campo *Nome*.",

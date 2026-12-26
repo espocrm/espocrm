@@ -1,0 +1,24 @@
+{
+    "fields": {
+        "type": "類型",
+        "validationFailures": "驗證失敗",
+        "import": "匯入",
+        "rowIndex": "列索引",
+        "exportRowIndex": "匯出列索引",
+        "lineNumber": "行號",
+        "exportLineNumber": "匯出行號",
+        "row": "列",
+        "entityType": "實體類型"
+    },
+    "options": {
+        "type": {
+            "Validation": "驗證",
+            "Access": "存取",
+            "Not-Found": "未找到"
+        }
+    },
+    "tooltips": {
+        "lineNumber": "原始 CSV 中的行號。",
+        "exportLineNumber": "匯出 CSV 中的行號。"
+    }
+}

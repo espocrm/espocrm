@@ -1,1 +1,25 @@
-{}
+{
+    "labels": {
+        "Create OAuthProvider": "Створити провайдера OAuth"
+    },
+    "fields": {
+        "isActive": "Активний",
+        "clientId": "ID клієнта",
+        "clientSecret": "Секрет клієнта",
+        "authorizationEndpoint": "Кінцева точка авторизації",
+        "tokenEndpoint": "Кінцева точка токена",
+        "authorizationRedirectUri": "URI перенаправлення авторизації",
+        "scopes": "Області доступу",
+        "scopeSeparator": "Роздільник областей",
+        "hasAccessToken": "Має токен доступу",
+        "authorizationPrompt": "Запит авторизації (prompt)",
+        "authorizationParams": "Параметри авторизації",
+        "authorizationPkce": "Використовувати PKCE"
+    },
+    "links": {
+        "accounts": "Облікові записи"
+    },
+    "tooltips": {
+        "authorizationParams": "Додаткові параметри запиту, які надсилатимуться на кінцеву точку авторизації. Вказуються у форматі JSON."
+    }
+}

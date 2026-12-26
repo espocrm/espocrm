@@ -4,5 +4,8 @@
         "Disconnect": "Від'єднати",
         "Disconnected": "Від'єднаний",
         "Connected": "Під'єднаний"
+    },
+    "messages": {
+        "externalAccountNoConnectDisabled": "Зовнішній обліковий запис для інтеграції '{integration}' вимкнено, оскільки не вдалося встановити з'єднання."
     }
 }

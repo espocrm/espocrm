@@ -24,12 +24,12 @@
         "Create {entityType}": "Crea {entityTypeTranslated}",
         "Schedule {entityType}": "Pianifica {entityTypeTranslated}",
         "Log {entityType}": "Registra {entityTypeTranslated}",
-        "Set Held": "Effettuata",
-        "Set Not Held": "Non Effettuata"
+        "Set Held": "Segna come Effettuata",
+        "Set Not Held": "Segna come Non Effettuata"
     },
     "massActions": {
-        "setHeld": "Effettuata",
-        "setNotHeld": "Non Effettuata"
+        "setHeld": "Segna come Effettuata",
+        "setNotHeld": "Segna come Non Effettuata"
     },
     "presetFilters": {
         "planned": "Pianificato",

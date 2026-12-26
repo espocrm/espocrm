@@ -1,0 +1,24 @@
+{
+    "labels": {
+        "Check Syntax": "檢查語法",
+        "Run": "執行"
+    },
+    "fields": {
+        "target": "目標",
+        "targetType": "目標類型",
+        "script": "指令碼",
+        "output": "輸出",
+        "error": "錯誤"
+    },
+    "messages": {
+        "runSuccess": "執行成功。",
+        "runError": "錯誤。",
+        "checkSyntaxSuccess": "語法正確。",
+        "checkSyntaxError": "語法錯誤。",
+        "emptyScript": "指令碼為空。",
+        "checkSyntaxErrorPosition": "行：`{line}`\n欄：`{column}`"
+    },
+    "tooltips": {
+        "output": "使用函式 `output\\printLine` 列印值。"
+    }
+}

@@ -1,0 +1,39 @@
+{
+    "fields": {
+        "username": "שם משתמש",
+        "ipAddress": "כתובת IP",
+        "requestTime": "זמן בקשה",
+        "createdAt": "התבקש ב",
+        "isDenied": "נדחה",
+        "denialReason": "סיבת דחייה",
+        "portal": "פורטל",
+        "user": "משתמש",
+        "authToken": "אסימון אימות שנוצר",
+        "requestUrl": "כתובת URL של הבקשה",
+        "requestMethod": "שיטת בקשה",
+        "authTokenIsActive": "אסימון פעיל",
+        "authenticationMethod": "שיטת אימות"
+    },
+    "links": {
+        "authToken": "אסימון אימות שנוצר",
+        "user": "משתמש",
+        "portal": "פורטל",
+        "actionHistoryRecords": "היסטוריית פעילות"
+    },
+    "presetFilters": {
+        "denied": "נדחתה",
+        "accepted": "התקבל"
+    },
+    "options": {
+        "denialReason": {
+            "CREDENTIALS": "פרטי התחברות שגויים",
+            "INACTIVE_USER": "משתמש לא פעיל",
+            "IS_PORTAL_USER": "משתמש פורטל",
+            "IS_NOT_PORTAL_USER": "לא משתמש פורטל",
+            "USER_IS_NOT_IN_PORTAL": "המשתמש אינו קשור לפורטל",
+            "IS_SYSTEM_USER": "משתמש מערכת",
+            "FORBIDDEN": "אסור",
+            "WRONG_CODE": "קוד שגוי"
+        }
+    }
+}

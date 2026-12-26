@@ -1,1 +1,16 @@
-{}
+{
+    "messages": {
+        "infoMention": "Skriv **@brugernavn** for at omtale en bruger i opslaget.",
+        "infoSyntax": "Tilgængelig markdown-syntaks",
+        "couldNotAddFollowerUserHasNoAccessToStream": "Kunne ikke tilføje brugeren '{userName}' til følgerne. Brugeren har ikke 'aktiviteter'-adgang til posten."
+    },
+    "syntaxItems": {
+        "code": "kode",
+        "multilineCode": "kode på flere linjer",
+        "strongText": "fremhævet tekst",
+        "emphasizedText": "kursiveret tekst",
+        "deletedText": "slettet tekst",
+        "blockquote": "citatblok",
+        "link": "linktekst"
+    }
+}

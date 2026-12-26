@@ -7,14 +7,17 @@
         "field": "字段",
         "sourceId": "源ID",
         "storage": "存储",
-        "size": "大小(bytes)"
+        "size": "大小（字节）",
+        "isBeingUploaded": "正在上传"
     },
     "options": {
         "role": {
-            "Attachment": "附加",
-            "Import File": "内联附件",
+            "Attachment": "附件",
+            "Inline Attachment": "内联附件",
+            "Import File": "导入文件",
             "Export File": "导出文件",
-            "Mail Merge": "邮件合并"
+            "Mail Merge": "邮件合并",
+            "Mass Pdf": "批量 PDF"
         }
     },
     "insertFromSourceLabels": {

@@ -1,5 +1,6 @@
 {
     "labels": {
-        "Create ApiUser": "Opprett API-bruker"
+        "Create ApiUser": "Opprett API-bruker",
+        "OpenAPI spec": "OpenAPI-spesifikasjon"
     }
 }

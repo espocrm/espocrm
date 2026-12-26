@@ -1,0 +1,13 @@
+{
+    "fields": {
+        "event": "אירוע",
+        "target": "יעד",
+        "data": "נתונים",
+        "isProcessed": "עובד",
+        "user": "משתמש"
+    },
+    "links": {
+        "target": "יעד",
+        "user": "משתמש"
+    }
+}

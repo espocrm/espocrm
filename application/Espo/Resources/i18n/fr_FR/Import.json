@@ -19,7 +19,7 @@
         "Create Only": "Créer uniquement",
         "Create and Update": "Créer et modifier",
         "Update Only": "Modifier uniquement",
-        "Update by": "Modifié par",
+        "Update by": "Mettre à jour selon",
         "Set as Not Duplicate": "Marquer comme distincts",
         "File (CSV)": "Fichier (CSV)",
         "First Row Value": "Valeur de la première ligne",
@@ -27,9 +27,10 @@
         "Header Row Value": "Valeur de la ligne d'entête",
         "Field": "Champs",
         "What to Import?": "Importer quoi ?",
-        "Entity Type": "Type de Fonctionnalité",
+        "Entity Type": "Type d'entité",
         "What to do?": "Faire quoi ?",
-        "Header Row": "Ligne d’entête ",
+        "Parameters": "Paramètres",
+        "Header Row": "Ligne d’entête",
         "Person Name Format": "Format du nom des personnes",
         "John Smith": "Jean Dupont",
         "Smith John": "Dupont Jean",
@@ -48,6 +49,8 @@
         "Single Quote": "Apostrophe",
         "Imported": "Importé",
         "Duplicates": "Doublons",
+        "Skip searching for duplicates": "Ne pas rechercher les doublons",
+        "Timezone": "Fuseau horaire",
         "Remove Import Log": "Supprimer le journal d'importation",
         "New Import": "Nouvelle importation",
         "Import Results": "Résultats d'importation",
@@ -60,6 +63,7 @@
         "noErrors": "Aucune erreur",
         "utf8": "Devrait être en UTF-8",
         "duplicatesRemoved": "Doublons supprimés",
+        "inIdle": "Exécuter en arrière-plan (pour les gros volumes de données ; via cron)",
         "revert": "Cela supprimera définitivement tous les enregistrements importés.",
         "removeDuplicates": "Cela supprimera définitivement tous les enregistrements importés qui ont été reconnus comme des doublons.",
         "confirmRevert": "Cela supprimera définitivement tous les enregistrements importés. Êtes-vous sûr?",
@@ -72,29 +76,33 @@
     },
     "fields": {
         "file": "Fichier",
-        "entityType": "Type de Fonctionnalité",
+        "entityType": "Type d'entité",
         "imported": "Enregistrements importés",
         "duplicates": "Enregistrements doublons",
-        "updated": "Enregistrements mis à jour"
+        "updated": "Enregistrements mis à jour",
+        "status": "Statut"
     },
     "links": {
         "errors": "Erreurs"
     },
     "options": {
         "status": {
+            "Failed": "Échec",
             "Standby": "Pause",
-            "Pending": "Attente"
+            "Pending": "Attente",
+            "In Process": "En cours",
+            "Complete": "Terminé"
         },
         "personNameFormat": {
             "f l": "Prénom Nom",
             "l f": "Nom Prénom",
-            "f m l": "Prénom Nom de jeune fille Nom de famille",
-            "l f m": "Nom de famille Nom de jeune fille Prénom",
+            "f m l": "Prénom Second prénom Nom",
+            "l f m": "Nom Prénom Second prénom",
             "l, f": "Nom, Prénom"
         }
     },
     "strings": {
-        "commandToRun": "Ligne de commande à opérer (depuis l'interface",
+        "commandToRun": "Commande à exécuter (depuis la CLI)",
         "saveAsDefault": "Enregistrer comme élément par défaut"
     },
     "tooltips": {

@@ -2,6 +2,7 @@
     "fields": {
         "enabled": "Povoleno",
         "clientId": "ID klienta",
+        "clientSecret": "Tajný klíč klienta",
         "redirectUri": "Přesměrování URI",
         "apiKey": "API klíč",
         "siteKey": "Klíč webu",
@@ -15,7 +16,7 @@
     },
     "help": {
         "GoogleReCaptcha": "Získejte klíč webu a tajný klíč od [Google](https://www.google.com/recaptcha/).",
-        "Google": "<p><b>Obtain OAuth 2.0 credentials from the Google Developers Console.</b></p><p>Visit <a href=\"https://console.developers.google.com/project\">Google Developers Console</a> to obtain OAuth 2.0 credentials such as a Client ID and Client Secret that are known to both Google and EspoCRM application.</p>",
+        "Google": "**Získejte přihlašovací údaje OAuth 2.0 z Google Developers Console.**\n\nNavštivte [Google Developers Console](https://console.developers.google.com/project) a získejte přihlašovací údaje OAuth 2.0, jako jsou ID klienta a tajný klíč klienta, které zná jak Google, tak aplikace EspoCRM.",
         "GoogleMaps": "Získejte klíč API [zde](https://developers.google.com/maps/documentation/javascript/get-api-key)."
     }
 }

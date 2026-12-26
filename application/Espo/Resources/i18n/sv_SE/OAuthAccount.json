@@ -1,0 +1,15 @@
+{
+    "labels": {
+        "Create OAuthAccount": "Skapa OAuth-konto",
+        "Connection": "Anslutning"
+    },
+    "fields": {
+        "provider": "Leverantör",
+        "hasAccessToken": "Har åtkomsttoken",
+        "user": "Användare",
+        "providerIsActive": "Leverantören är aktiv"
+    },
+    "links": {
+        "provider": "Leverantör"
+    }
+}

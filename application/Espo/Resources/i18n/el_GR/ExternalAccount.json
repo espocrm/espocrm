@@ -3,6 +3,9 @@
         "Connect": "Σύνδεση",
         "Disconnect": "Αποσύνδεση",
         "Disconnected": "Αποσυνδεδεμένο",
-        "Connected": "Συνδέθηκε"
+        "Connected": "Συνδεδεμένο"
+    },
+    "messages": {
+        "externalAccountNoConnectDisabled": "Ο εξωτερικός λογαριασμός για την ενσωμάτωση '{integration}' απενεργοποιήθηκε λόγω αδυναμίας σύνδεσης."
     }
 }

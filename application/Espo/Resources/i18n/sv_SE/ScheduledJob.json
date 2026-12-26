@@ -2,7 +2,7 @@
     "fields": {
         "name": "Namn",
         "job": "Jobb",
-        "scheduling": "Schemläggning"
+        "scheduling": "Schemaläggning"
     },
     "links": {
         "log": "Logg"
@@ -13,20 +13,21 @@
     },
     "options": {
         "job": {
-            "Cleanup": "Städa upp",
-            "CheckInboundEmails": "Kolla grupp e-postkonton",
-            "CheckEmailAccounts": "Kolla personliga e-postkonton",
+            "Cleanup": "Städning",
+            "CheckInboundEmails": "Kontrollera gruppkonton för e-post",
+            "CheckEmailAccounts": "Kontrollera personliga e-postkonton",
             "SendEmailReminders": "Skicka e-postpåminnelser",
-            "AuthTokenControl": "Auth token kontroll",
+            "AuthTokenControl": "Kontroll av auth-tokens",
             "SendEmailNotifications": "Skicka e-postaviseringar",
-            "CheckNewVersion": "Kolla om det finns en ny Version",
-            "ProcessWebhookQueue": "Bearbeta Webhook-kö"
+            "CheckNewVersion": "Sök efter ny version",
+            "ProcessWebhookQueue": "Bearbeta webhook-kö",
+            "SendScheduledEmails": "Skicka schemalagd e-post"
         },
         "cronSetup": {
-            "linux": "OBS: Lägg till denna rad i din crontab för att köra Espo schemalagda jobb:",
-            "mac": "OBS: Lägg till denna rad i din crontab för att köra Espo schemalagda jobb:",
-            "windows": "OBS: Skapa en batch-fil med följande kommando för att köra Espo schemalagda jobb vid användande av Windows Schemaläggare:",
-            "default": "OBS: Lägg till detta kommando till Cron Job (Schemalagda aktiviteter):"
+            "linux": "OBS: Lägg till denna rad i crontab-filen för att köra Espos schemalagda jobb:",
+            "mac": "OBS: Lägg till denna rad i crontab-filen för att köra Espos schemalagda jobb:",
+            "windows": "OBS: Skapa en batch-fil med följande kommandon för att köra Espos schemalagda jobb med Schemaläggaren i Windows:",
+            "default": "OBS: Lägg till detta kommando i Cron Job (schemalagd aktivitet):"
         },
         "status": {
             "Active": "Aktiv",

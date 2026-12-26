@@ -1,7 +1,7 @@
 {
     "labels": {
         "Create Document": "创建文档",
-        "Details": "细节"
+        "Details": "详情"
     },
     "fields": {
         "name": "名称",
@@ -9,13 +9,13 @@
         "file": "文件",
         "type": "类型",
         "publishDate": "发布日期",
-        "expirationDate": "结束日期",
+        "expirationDate": "到期日期",
         "description": "描述",
-        "accounts": "账户",
+        "accounts": "客户",
         "folder": "文件夹"
     },
     "links": {
-        "accounts": "账户",
+        "accounts": "客户",
         "opportunities": "商机",
         "folder": "文件夹",
         "leads": "潜在客户",
@@ -24,17 +24,19 @@
     "options": {
         "status": {
             "Active": "启用",
-            "Draft": "草案",
+            "Draft": "草稿",
             "Expired": "已过期",
-            "Canceled": "取消"
+            "Canceled": "已取消"
         },
         "type": {
             "Contract": "合同",
+            "NDA": "保密协议",
+            "EULA": "最终用户许可协议",
             "License Agreement": "许可协议"
         }
     },
     "presetFilters": {
         "active": "启用",
-        "draft": "草案"
+        "draft": "草稿"
     }
 }

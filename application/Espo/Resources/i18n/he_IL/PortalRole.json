@@ -1,0 +1,20 @@
+{
+    "links": {
+        "users": "משתמשים"
+    },
+    "labels": {
+        "Access": "גישה",
+        "Create PortalRole": "יצירת תפקיד בפורטל",
+        "Scope Level": "רמת היקף",
+        "Field Level": "רמת שדה"
+    },
+    "fields": {
+        "exportPermission": "הרשאת ייצוא",
+        "massUpdatePermission": "הרשאת עדכון המוני",
+        "data": "נתונים",
+        "fieldData": "נתוני שדות"
+    },
+    "messages": {
+        "cannotRemoveWithUsers": "לא ניתן להסיר את התפקיד מכיוון שיש לו משתמשים."
+    }
+}

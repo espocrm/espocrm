@@ -1,5 +1,11 @@
 {
     "fields": {
-        "numeric": "Αριθμητική αξία"
+        "type": "Τύπος",
+        "optOut": "Σε απεγγραφή",
+        "invalid": "Μη έγκυρο",
+        "numeric": "Αριθμητική Τιμή"
+    },
+    "presetFilters": {
+        "orphan": "Ορφανά"
     }
 }

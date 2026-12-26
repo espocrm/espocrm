@@ -8,19 +8,20 @@
         "endDate": "结束日期",
         "targetLists": "目标列表",
         "excludingTargetLists": "排除目标列表",
-        "sentCount": "发送",
-        "openedCount": "开业",
-        "clickedCount": "点击",
+        "sentCount": "已发送",
+        "openedCount": "已打开",
+        "clickedCount": "已点击",
         "optedOutCount": "已退订",
-        "bouncedCount": "退回",
+        "bouncedCount": "已退回",
         "optedInCount": "已订阅",
-        "hardBouncedCount": "硬弹跳",
-        "softBouncedCount": "软弹跳",
+        "hardBouncedCount": "硬退信",
+        "softBouncedCount": "软退信",
         "leadCreatedCount": "已创建的潜在客户",
         "revenue": "收入",
         "revenueConverted": "收入（转换）",
         "budget": "预算",
         "budgetConverted": "预算（转换）",
+        "budgetCurrency": "预算货币",
         "contactsTemplate": "联系人模板",
         "leadsTemplate": "潜在客户模板",
         "accountsTemplate": "客户模板",
@@ -45,11 +46,12 @@
     "options": {
         "type": {
             "Email": "电子邮件",
-            "Web": "网址",
+            "Informational Email": "信息性邮件",
+            "Web": "网络",
             "Television": "电视",
-            "Radio": "无线电",
-            "Newsletter": "通讯",
-            "Mail": "邮件"
+            "Radio": "广播",
+            "Newsletter": "新闻通讯",
+            "Mail": "邮寄"
         },
         "status": {
             "Planning": "规划",
@@ -63,22 +65,23 @@
         "Target Lists": "目标列表",
         "Statistics": "统计",
         "hard": "硬",
-        "soft": "柔软的",
+        "soft": "软",
         "Unsubscribe": "取消订阅",
         "Mass Emails": "群发邮件",
         "Email Templates": "邮件模板",
         "Unsubscribe again": "再次退订",
         "Subscribe again": "再次订阅",
         "Create Target List": "创建目标列表",
-        "Mail Merge": "邮件群发",
-        "Generate Mail Merge PDF": "生成邮件群发 PDF"
+        "Mail Merge": "邮件合并",
+        "Generate Mail Merge PDF": "生成邮件合并 PDF"
     },
     "presetFilters": {
         "active": "启用"
     },
     "messages": {
-        "unsubscribed": "您已取消订阅我们的邮寄名单。",
-        "subscribedAgain": "你再次被订阅。"
+        "cannotChangeType": "无法更改类型。",
+        "unsubscribed": "您已从我们的邮件列表中退订。",
+        "subscribedAgain": "您已重新订阅。"
     },
     "tooltips": {
         "targetLists": "应该接收消息的目标。",

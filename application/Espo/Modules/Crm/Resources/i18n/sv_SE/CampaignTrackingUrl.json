@@ -19,6 +19,6 @@
     },
     "tooltips": {
         "url": "Mottagaren kommer att omdirigeras till den här platsen när de följer länken.",
-        "message": "Meddelandet kommer att visas för mottagaren när de följer länken. Markdown stöds."
+        "message": "Meddelandet kommer att visas för mottagaren efter att de har följt länken. Markdown stöds."
     }
 }

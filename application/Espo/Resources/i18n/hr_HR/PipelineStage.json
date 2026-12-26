@@ -1,0 +1,13 @@
+{
+    "labels": {
+        "Create PipelineStage": "Napravi fazu"
+    },
+    "fields": {
+        "order": "Redoslijed",
+        "pipeline": "Lijevak",
+        "mappedStatus": "Mapirani status"
+    },
+    "links": {
+        "pipeline": "Lijevak"
+    }
+}

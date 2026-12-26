@@ -5,12 +5,17 @@
     "fields": {
         "event": "un événement",
         "isActive": "Actif",
-        "user": "API utilisateur",
-        "entityType": "Type de Fonctionnalité",
+        "user": "Utilisateur API",
+        "entityType": "Type d'entité",
         "field": "Champ",
-        "secretKey": "Clef secrète"
+        "secretKey": "Clef secrète",
+        "skipOwn": "Ignorer ses propres événements"
     },
     "links": {
-        "user": "Utilisateur"
+        "user": "Utilisateur",
+        "queueItems": "Éléments de la file d'attente"
+    },
+    "tooltips": {
+        "skipOwn": "Ne pas envoyer si l'événement a été déclenché par l'utilisateur propriétaire du webhook."
     }
 }

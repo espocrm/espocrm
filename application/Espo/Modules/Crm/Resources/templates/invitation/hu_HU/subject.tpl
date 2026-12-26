@@ -1,0 +1,1 @@
+Meghívó: {{entityTypeLowerFirst}} '{{name}}'

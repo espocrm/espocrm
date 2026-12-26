@@ -3,12 +3,13 @@
         "Dynamic Logic": "Dinamična logika",
         "Name": "Ime",
         "Label": "Oznaka",
-        "Type": "Vrsta"
+        "Type": "Vrsta",
+        "View Details": "Ogled podrobnosti"
     },
     "options": {
         "dateTimeDefault": {
             "": "Noben",
-            "javascript: return this.dateTime.getNow(1);": "zdaj",
+            "javascript: return this.dateTime.getNow(1);": "Zdaj",
             "javascript: return this.dateTime.getNow(5);": "Zdaj (5m)",
             "javascript: return this.dateTime.getNow(15);": "Zdaj (15m)",
             "javascript: return this.dateTime.getNow(30);": "Zdaj (30m)",
@@ -45,6 +46,7 @@
             "javascript: return this.dateTime.getDateShiftedFromToday(8, 'days');": "+8 dni",
             "javascript: return this.dateTime.getDateShiftedFromToday(9, 'days');": "+9 dni",
             "javascript: return this.dateTime.getDateShiftedFromToday(10, 'days');": "+10 dni",
+            "javascript: return this.dateTime.getDateShiftedFromToday(30, 'days');": "+30 dni",
             "javascript: return this.dateTime.getDateShiftedFromToday(1, 'weeks');": "+1 teden",
             "javascript: return this.dateTime.getDateShiftedFromToday(2, 'weeks');": "+2 tedna",
             "javascript: return this.dateTime.getDateShiftedFromToday(3, 'weeks');": "+3 tedne",
@@ -70,38 +72,63 @@
             "UPCE": "UPC (E)",
             "pharmacode": "Pharmacode",
             "QRcode": "QR koda"
+        },
+        "globalRestrictions": {
+            "forbidden": "Prepovedano",
+            "internal": "Interno",
+            "onlyAdmin": "Samo za skrbnika",
+            "readOnly": "Le za branje",
+            "nonAdminReadOnly": "Le za branje za neskrbnike"
         }
     },
     "tooltips": {
+        "notLockable": "Če je omogočeno, je polje mogoče urejati tudi, ko je zapis zaklenjen.",
+        "imageCapture": "Določa, katera kamera se uporabi za zajem slike.",
+        "optionsReference": "Ponovno uporabi možnosti drugega polja.",
+        "currencyDecimal": "Uporabi podatkovni tip Decimal. V aplikaciji bodo vrednosti predstavljene kot nizi. Označite ta parameter, če je potrebna natančnost.",
+        "cutHeight": "Besedilo, višje od navedene vrednosti, bo odrezano, prikazan pa bo gumb 'pokaži več'.",
+        "urlStrip": "Odstrani protokol in končno poševnico.",
         "audited": "Posodobitve bodo zabeležene v toku.",
         "required": "Polje bo obvezno. Ne sme biti prazno.",
         "default": "Vrednost bo privzeto nastavljena ob ustvarjanju.",
         "min": "Najmanjša sprejemljiva vrednost.",
         "max": "Največja sprejemljiva vrednost.",
+        "seeMoreDisabled": "Če ni označeno, bodo dolga besedila skrajšana.",
         "lengthOfCut": "Kako dolgo je lahko besedilo, preden bo izrezano.",
         "maxLength": "Največja sprejemljiva dolžina besedila.",
         "before": "Vrednost datuma mora biti pred vrednostjo datuma podanega polja.",
         "after": "Vrednost datuma mora biti za vrednostjo datuma podanega polja.",
         "readOnly": "Uporabnik ne more določiti vrednosti polja. Lahko pa se izračuna po formuli.",
-        "maxFileSize": "Če je prazno ali 0, ni omejitve.",
+        "readOnlyAfterCreate": "Vrednost polja je mogoče določiti ob ustvarjanju novega zapisa. Nato je polje samo za branje. Še vedno se lahko izračuna s formulo.",
+        "preview": "Prikaži gumb za predogled. Velja, če je omogočen Markdown.",
         "fileAccept": "Katere vrste datotek sprejeti. Možno je dodati elemente po meri.",
         "barcodeLastChar": "Za tip EAN-13.",
-        "conversionDisabled": "Dejanje pretvorbe valute ne bo uporabljeno za to polje."
+        "maxFileSize": "Če je prazno ali 0, ni omejitve.",
+        "conversionDisabled": "Dejanje pretvorbe valute ne bo uporabljeno za to polje.",
+        "pattern": "Regularni izraz za preverjanje vrednosti polja. Določite izraz ali izberite vnaprej določenega.",
+        "options": "Seznam možnih vrednosti in njihovih oznak.",
+        "itemsEditable": "Elemente je mogoče urejati. Velja samo, če možnosti niso določene.",
+        "optionsArray": "Seznam možnih vrednosti in njihovih oznak. Če je prazen, bo polje dovoljevalo vnos vrednosti po meri.",
+        "maxCount": "Največje število elementov, ki jih je mogoče izbrati.",
+        "displayAsList": "Vsak element v svoji vrstici.",
+        "optionsVarchar": "Seznam vrednosti za samodokončanje.",
+        "linkReadOnly": "Uporabnik ne more določiti vrednosti polja. Lahko pa se izračuna po formuli.\n\nOnemogočeno bo tudi ustvarjanje povezanega zapisa s plošč odnosov.",
+        "relateOnImport": "Pri uvozu s tem poljem se zapis samodejno poveže z ujemajočim se tujim zapisom. To možnost uporabite samo, če je tuje polje enolično."
     },
     "fieldParts": {
         "address": {
-            "street": "ulica",
+            "street": "Ulica",
             "city": "Mesto",
-            "state": "Država",
+            "state": "Regija",
             "country": "Država",
             "postalCode": "Poštna številka",
             "map": "Zemljevid"
         },
         "personName": {
-            "salutation": "pozdrav",
-            "first": "najprej",
-            "last": "Zadnji",
-            "middle": "Sredina"
+            "salutation": "Nagovor",
+            "first": "Ime",
+            "middle": "Srednje ime",
+            "last": "Priimek"
         },
         "currency": {
             "converted": "(pretvorjeno)",
@@ -113,19 +140,21 @@
     },
     "fieldInfo": {
         "varchar": "Enovrstično besedilo.",
+        "decimal": "Decimalno število z natančnostjo s fiksno vejico.",
         "enum": "Izbirno polje, lahko izberete samo eno vrednost.",
-        "text": "Večvrstično besedilo s podporo za označevanje.",
+        "text": "Večvrstično besedilo s podporo za markdown.",
         "date": "Datum brez časa.",
         "datetime": "Datum in čas",
-        "currency": "Vrednost valute. Število s plavajočo številko s kodo valute.",
+        "currency": "Vrednost valute. Decimalno število s kodo valute.",
         "int": "Celo število.",
         "float": "Število z decimalnim delom.",
         "bool": "Potrditveno polje. Dve možni vrednosti: true in false.",
         "multiEnum": "Seznam vrednosti, lahko izberete več vrednosti. Seznam je urejen.",
         "checklist": "Seznam potrditvenih polj.",
         "array": "Seznam vrednosti, podoben polju Multi-Enum.",
-        "address": "Naslov z ulico, mestom, državo, poštno številko in državo.",
+        "address": "Naslov z ulico, mestom, regijo, poštno številko in državo.",
         "url": "Za shranjevanje povezav.",
+        "urlMultiple": "Več povezav.",
         "wysiwyg": "Besedilo s podporo za HTML.",
         "file": "Za nalaganje datotek.",
         "image": "Za nalaganje slik.",
@@ -137,7 +166,18 @@
         "phone": "Niz telefonskih številk z njihovimi parametri: Vrsta, Izključena, Neveljavna, Primarna.",
         "foreign": "Polje povezanega zapisa. Le za branje.",
         "link": "Zapis, povezan prek razmerja Pripada (več proti enemu ali eden proti enemu).",
-        "linkParent": "Zapis, povezan prek razmerja Pripada staršu. Lahko je različnih vrst entitet.",
-        "linkMultiple": "Nabor zapisov, povezanih prek razmerja Ima-Veliko (mnogo proti mnogo ali eden proti mnogo). Vsa razmerja nimajo polj z več povezavami. Veljajo le tisti, kjer so omogočeni parametri Link-Multiple."
+        "linkParent": "Zapis, povezan prek razmerja Pripada nadrejenemu. Lahko je različnih vrst entitet.",
+        "linkMultiple": "Nabor zapisov, povezanih prek razmerja Ima-Veliko (mnogo proti mnogo ali eden proti mnogo). Vsa razmerja nimajo polj z več povezavami. Imajo jih le tista, pri katerih je omogočen parameter Link-Multiple."
+    },
+    "messages": {
+        "fieldCreatedAddToLayouts": "Polje je bilo ustvarjeno. Zdaj ga lahko dodate v [postavitve]({link})",
+        "confirmRemove": "Ali ste prepričani, da želite odstraniti polje *{field}*?\n\nOdstranitev polja ne odstrani podatkov iz podatkovne baze. Ti bodo odstranjeni, če zaženete trdo obnovo.",
+        "fieldNameIsNotAllowed": "Ime polja '{field}' ni dovoljeno.",
+        "fieldAlreadyExists": "Polje '{field}' že obstaja v '{entityType}'.",
+        "linkWithSameNameAlreadyExists": "Povezava z imenom '{field}' že obstaja v '{entityType}'.",
+        "namingFieldLinkConflict": "Ime '{field}' je v konfliktu s povezavo."
+    },
+    "otherFields": {
+        "attributes": "Atributi"
     }
 }

@@ -1,0 +1,22 @@
+{
+    "fields": {
+        "event": "Događaj",
+        "webhook": "Webhook",
+        "target": "Meta",
+        "data": "Podaci",
+        "status": "Status",
+        "processedAt": "Obrađeno u",
+        "attempts": "Pokušaji",
+        "processAt": "Obradi u"
+    },
+    "links": {
+        "webhook": "Webhook"
+    },
+    "options": {
+        "status": {
+            "Pending": "Na čekanju",
+            "Success": "Uspešno",
+            "Failed": "Neuspešno"
+        }
+    }
+}

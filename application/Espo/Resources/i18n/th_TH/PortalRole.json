@@ -1,15 +1,20 @@
 {
     "fields": {
         "exportPermission": "สิทธิ์ในการส่งออก",
-        "massUpdatePermission": "การอนุญาตการอัปเดตจำนวนมาก"
+        "massUpdatePermission": "การอนุญาตการอัปเดตจำนวนมาก",
+        "data": "ข้อมูล",
+        "fieldData": "ข้อมูลฟิลด์"
     },
     "links": {
         "users": "ผู้ใช้"
     },
     "labels": {
-        "Access": "เข้าไป",
+        "Access": "การเข้าถึง",
         "Create PortalRole": "สร้างบทบาทพอร์ทัล",
         "Scope Level": "ระดับขอบเขต",
-        "Field Level": "ระดับสนาม"
+        "Field Level": "ระดับฟิลด์"
+    },
+    "messages": {
+        "cannotRemoveWithUsers": "ไม่สามารถลบบทบาทได้เนื่องจากมีผู้ใช้อยู่"
     }
 }

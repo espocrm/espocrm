@@ -4,9 +4,9 @@
         "parent": "关联",
         "status": "状态",
         "dateStart": "开始日期",
-        "dateEnd": "结束日期",
-        "dateStartDate": "日期开始（全天）",
-        "dateEndDate": "日期结束（全天）",
+        "dateEnd": "截止日期",
+        "dateStartDate": "开始日期（全天）",
+        "dateEndDate": "结束日期（全天）",
         "priority": "优先级",
         "description": "描述",
         "isOverdue": "逾期",
@@ -14,19 +14,21 @@
         "dateCompleted": "完成日期",
         "attachments": "附件",
         "reminders": "提醒",
-        "contact": "联系人"
+        "contact": "联系人",
+        "originalEmail": "原始邮件"
     },
     "links": {
         "attachments": "附件",
-        "account": "用户",
-        "contact": "联系人"
+        "account": "客户",
+        "contact": "联系人",
+        "email": "邮件"
     },
     "options": {
         "status": {
             "Not Started": "未开始",
-            "Started": "开始",
+            "Started": "已开始",
             "Completed": "已完成",
-            "Canceled": "取消",
+            "Canceled": "已取消",
             "Deferred": "推迟"
         },
         "priority": {
@@ -38,12 +40,17 @@
     },
     "labels": {
         "Create Task": "创建任务",
-        "Complete": "完成"
+        "Complete": "完成",
+        "overdue": "逾期"
     },
     "presetFilters": {
+        "actual": "进行中",
         "completed": "已完成",
         "deferred": "延期",
-        "todays": "今天",
-        "overdue": "过期"
+        "todays": "今天的",
+        "overdue": "逾期"
+    },
+    "nameOptions": {
+        "replyToEmail": "回复邮件"
     }
 }

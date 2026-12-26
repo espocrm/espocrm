@@ -1,11 +1,31 @@
 {
     "fields": {
         "exportAllFields": "Izvoz svih polja",
-        "fieldList": "Lista Polja"
+        "fieldList": "Lista polja",
+        "format": "Format",
+        "status": "Status",
+        "xlsxLite": "Lagano",
+        "xlsxRecordLinks": "Poveznice na zapise",
+        "xlsxTitle": "Naslov"
     },
     "options": {
         "format": {
-            "xlsx": "XLSX (Excel),"
+            "csv": "CSV",
+            "xlsx": "XLSX · Proračunska tablica"
+        },
+        "status": {
+            "Pending": "Čeka",
+            "Running": "Izvršava se",
+            "Success": "Uspješno",
+            "Failed": "Neuspješno"
         }
+    },
+    "tooltips": {
+        "xlsxLite": "Troši mnogo manje memorije. Preporučeno ako se izvozi velik broj zapisa.",
+        "xlsxTitle": "Ispiši naslov i trenutni datum u zaglavlju."
+    },
+    "messages": {
+        "exportProcessed": "Izvoz je obrađen. Preuzmite [datoteku]({url}).",
+        "infoText": "Izvoz se obrađuje u pozadini putem crona. Može potrajati neko vrijeme. Zatvaranje ovog prozora neće utjecati na izvršavanje."
     }
 }

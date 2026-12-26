@@ -1,1 +1,13 @@
-{}
+{
+    "labels": {
+        "Create PipelineStage": "Створити стадію"
+    },
+    "fields": {
+        "order": "Порядок",
+        "pipeline": "Воронка",
+        "mappedStatus": "Зіставлений статус"
+    },
+    "links": {
+        "pipeline": "Воронка"
+    }
+}

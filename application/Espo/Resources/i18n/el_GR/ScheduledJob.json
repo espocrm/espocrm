@@ -2,7 +2,7 @@
     "fields": {
         "name": "Όνομα",
         "status": "Κατάσταση",
-        "job": "Δουλειά",
+        "job": "Εργασία",
         "scheduling": "Προγραμματισμός"
     },
     "links": {
@@ -15,12 +15,14 @@
     "options": {
         "job": {
             "Cleanup": "Καθαρισμός",
-            "CheckInboundEmails": "Έλεγχος Email Λογαριασμών Ομίλου",
-            "CheckEmailAccounts": "Έλεγχος Προσωπικών Email Λογαριασμών",
-            "SendEmailReminders": "Αποστολή Υπενθυμητικών Email",
-            "AuthTokenControl": "Έλεγχος Ένδειξης Εξουσιοδότησης",
+            "CheckInboundEmails": "Έλεγχος Ομαδικών Λογαριασμών Email",
+            "CheckEmailAccounts": "Έλεγχος Προσωπικών Λογαριασμών Email",
+            "SendEmailReminders": "Αποστολή Υπενθυμίσεων Email",
+            "AuthTokenControl": "Έλεγχος Token Εξουσιοδότησης",
             "SendEmailNotifications": "Αποστολή Ειδοποιήσεων Email",
-            "CheckNewVersion": "Έλεγχος για νέα έκδοση"
+            "CheckNewVersion": "Έλεγχος για νέα έκδοση",
+            "ProcessWebhookQueue": "Επεξεργασία Ουράς Webhook",
+            "SendScheduledEmails": "Αποστολή Προγραμματισμένων Email"
         },
         "cronSetup": {
             "linux": "Σημείωση: Προσθέστε αυτή τη γραμμή στο αρχείο crontab για να τρέξετε τις προγραμματισμένες εργασίες του Espo:",
@@ -32,5 +34,8 @@
             "Active": "Ενεργό",
             "Inactive": "Ανενεργό"
         }
+    },
+    "tooltips": {
+        "scheduling": "Σύνταξη crontab. Ορίζει τη συχνότητα εκτέλεσης της εργασίας.\n\n`*/5 * * * *` - κάθε 5 λεπτά\n\n`0 */2 * * *` - κάθε 2 ώρες\n\n`30 1 * * *` - στις 01:30 μία φορά την ημέρα\n\n`0 0 1 * *` - την πρώτη ημέρα του μήνα"
     }
 }

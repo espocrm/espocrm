@@ -9,16 +9,19 @@
         "doNotCall": "Ring Ikke!",
         "closeDate": "Slutdato",
         "contacts": "Kontakter",
+        "contact": "Kontakt (primær)",
         "description": "Beskrivelse",
         "amountConverted": "Beløb (konverteret)",
         "amountWeightedConverted": "Beløb Vægtet",
         "campaign": "Kampagne",
         "originalLead": "Oprindelig Lead",
-        "contactRole": "Kontakt roller",
-        "lastStage": "Sidste etape"
+        "amountCurrency": "Beløbets valuta",
+        "contactRole": "Kontaktrolle",
+        "lastStage": "Sidste stadie"
     },
     "links": {
         "contacts": "Kontakter",
+        "contact": "Kontakt (primær)",
         "documents": "Dokumenter",
         "campaign": "Kampagne",
         "originalLead": "Oprindelig Lead"
@@ -30,7 +33,7 @@
             "Proposal": "Forslag",
             "Negotiation": "Forhandling",
             "Needs Analysis": "Behovsanalyse",
-            "Value Proposition": "Vejledende Tilbud",
+            "Value Proposition": "Værditilbud",
             "Id. Decision Makers": "Identifikation af Beslutningstagere",
             "Perception Analysis": "Analyse af Opfattelsen",
             "Proposal/Price Quote": "Tilbud/Pristilbud",
@@ -43,7 +46,7 @@
         "Create Opportunity": "Opret Mulighed"
     },
     "presetFilters": {
-        "open": "Åbn",
+        "open": "Åben",
         "won": "Vundet",
         "lost": "Tabt"
     }

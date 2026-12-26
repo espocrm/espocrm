@@ -1,7 +1,15 @@
 {
     "labels": {
         "Primary": "Elsődleges",
-        "Opted Out": "Elutasított",
+        "Opted Out": "Leiratkozott",
         "Invalid": "Érvénytelen"
+    },
+    "fields": {
+        "optOut": "Leiratkozott",
+        "invalid": "Érvénytelen",
+        "lower": "Kisbetűs név"
+    },
+    "presetFilters": {
+        "orphan": "Árva"
     }
 }

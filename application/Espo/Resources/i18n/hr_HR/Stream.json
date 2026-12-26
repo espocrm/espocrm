@@ -1,1 +1,16 @@
-{}
+{
+    "messages": {
+        "infoMention": "Upišite **@username** kako biste spomenuli korisnika u objavi.",
+        "infoSyntax": "Dostupna markdown sintaksa",
+        "couldNotAddFollowerUserHasNoAccessToStream": "Nije moguće dodati korisnika '{userName}' među pratitelje. Korisnik nema pristup 'tok vijesti' ovom zapisu."
+    },
+    "syntaxItems": {
+        "code": "kod",
+        "multilineCode": "kod u više redaka",
+        "strongText": "podebljani tekst",
+        "emphasizedText": "naglašeni tekst",
+        "deletedText": "precrtani tekst",
+        "blockquote": "citat",
+        "link": "tekst poveznice"
+    }
+}

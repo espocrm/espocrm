@@ -1,0 +1,22 @@
+{
+    "fields": {
+        "event": "เหตุการณ์",
+        "webhook": "เว็บฮุค",
+        "target": "เป้าหมาย",
+        "data": "ข้อมูล",
+        "status": "สถานะ",
+        "processedAt": "ประมวลผลเมื่อ",
+        "attempts": "จำนวนครั้งที่ลอง",
+        "processAt": "กำหนดประมวลผลเมื่อ"
+    },
+    "links": {
+        "webhook": "เว็บฮุค"
+    },
+    "options": {
+        "status": {
+            "Pending": "รอดำเนินการ",
+            "Success": "สำเร็จ",
+            "Failed": "ล้มเหลว"
+        }
+    }
+}

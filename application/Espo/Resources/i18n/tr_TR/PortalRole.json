@@ -1,7 +1,7 @@
 {
     "fields": {
-        "exportPermission": "Yetkileri Dışa Aktar",
-        "massUpdatePermission": "Toplu Güncelleme İzni",
+        "exportPermission": "Dışa Aktarma Yetkisi",
+        "massUpdatePermission": "Toplu Güncelleme Yetkisi",
         "data": "Veri",
         "fieldData": "Alan Verileri"
     },
@@ -13,5 +13,8 @@
         "Create PortalRole": "Portal Rolü Oluştur",
         "Scope Level": "Kapsam Düzeyi",
         "Field Level": "Alan Düzeyi"
+    },
+    "messages": {
+        "cannotRemoveWithUsers": "Rol, kullanıcıları olduğu için silinemiyor."
     }
 }

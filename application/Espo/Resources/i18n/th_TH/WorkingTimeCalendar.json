@@ -1,0 +1,31 @@
+{
+    "labels": {
+        "Create WorkingTimeCalendar": "สร้างปฏิทิน"
+    },
+    "fields": {
+        "timeZone": "เขตเวลา",
+        "timeRanges": "ตารางเวลาวันทำงาน",
+        "weekday0": "อา.",
+        "weekday1": "จ.",
+        "weekday2": "อ.",
+        "weekday3": "พ.",
+        "weekday4": "พฤ.",
+        "weekday5": "ศ.",
+        "weekday6": "ส.",
+        "weekday0TimeRanges": "ตารางเวลาวันอาทิตย์",
+        "weekday1TimeRanges": "ตารางเวลาวันจันทร์",
+        "weekday2TimeRanges": "ตารางเวลาวันอังคาร",
+        "weekday3TimeRanges": "ตารางเวลาวันพุธ",
+        "weekday4TimeRanges": "ตารางเวลาวันพฤหัสบดี",
+        "weekday5TimeRanges": "ตารางเวลาวันศุกร์",
+        "weekday6TimeRanges": "ตารางเวลาวันเสาร์",
+        "isDefault": "เป็นค่าเริ่มต้น"
+    },
+    "links": {
+        "users": "ผู้ใช้",
+        "ranges": "ข้อยกเว้น"
+    },
+    "tooltips": {
+        "isDefault": "ระบุว่าปฏิทินนี้เป็นค่าเริ่มต้นของระบบหรือไม่ สามารถกำหนดค่าปฏิทินเวลาทำงานเริ่มต้นได้ที่: การดูแลระบบ > การตั้งค่า > ปฏิทินเวลาทำงาน"
+    }
+}

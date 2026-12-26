@@ -9,10 +9,12 @@
         "authorizationEndpoint": "Point final d'autorisation",
         "tokenEndpoint": "Point final du jeton",
         "authorizationRedirectUri": "URI de redirection d'autorisation",
+        "scopes": "Portées",
         "scopeSeparator": "Séparateur Scope",
         "hasAccessToken": "A un jeton d'accès",
         "authorizationPrompt": "Demande d'autorisation",
-        "authorizationParams": "Paramètres d'autorisation"
+        "authorizationParams": "Paramètres d'autorisation",
+        "authorizationPkce": "Utiliser PKCE"
     },
     "links": {
         "accounts": "Comptes"

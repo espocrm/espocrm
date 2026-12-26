@@ -1,1 +1,1 @@
-<p>You can change your password by following this link <a href="{{link}}">{{link}}</a>. This unique URL will be expired soon.</p>
+<p>Du kan endre passordet ditt ved å følge denne lenken: <a href="{{link}}">{{link}}</a>. Denne unike URL-en utløper snart.</p>

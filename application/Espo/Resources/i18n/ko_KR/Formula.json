@@ -1,0 +1,24 @@
+{
+    "labels": {
+        "Check Syntax": "구문 확인",
+        "Run": "실행"
+    },
+    "fields": {
+        "target": "대상",
+        "targetType": "대상 유형",
+        "script": "스크립트",
+        "output": "출력",
+        "error": "오류"
+    },
+    "messages": {
+        "runSuccess": "성공적으로 실행되었습니다.",
+        "runError": "오류.",
+        "checkSyntaxSuccess": "구문이 정확합니다.",
+        "checkSyntaxError": "구문 오류입니다.",
+        "emptyScript": "스크립트가 비어 있습니다.",
+        "checkSyntaxErrorPosition": "줄: `{line}`\n열: `{column}`"
+    },
+    "tooltips": {
+        "output": "`output\\printLine` 함수를 사용하여 값을 인쇄합니다."
+    }
+}

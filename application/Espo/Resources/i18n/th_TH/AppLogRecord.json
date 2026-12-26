@@ -1,0 +1,15 @@
+{
+    "fields": {
+        "message": "ข้อความ",
+        "code": "รหัส",
+        "level": "ระดับ",
+        "exceptionClass": "คลาส Exception",
+        "file": "ไฟล์",
+        "line": "บรรทัด",
+        "requestMethod": "วิธีการร้องขอ",
+        "requestResourcePath": "พาธทรัพยากรที่ร้องขอ"
+    },
+    "presetFilters": {
+        "errors": "ข้อผิดพลาด"
+    }
+}

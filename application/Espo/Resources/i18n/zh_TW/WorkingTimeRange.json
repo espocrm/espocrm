@@ -1,0 +1,31 @@
+{
+    "labels": {
+        "Create WorkingTimeRange": "新增例外",
+        "Calendars": "日曆"
+    },
+    "fields": {
+        "timeRanges": "時間表",
+        "dateStart": "開始日期",
+        "dateEnd": "結束日期",
+        "type": "類型",
+        "calendars": "日曆",
+        "users": "使用者"
+    },
+    "links": {
+        "calendars": "日曆",
+        "users": "使用者"
+    },
+    "options": {
+        "type": {
+            "Non-working": "非工作",
+            "Working": "工作"
+        }
+    },
+    "presetFilters": {
+        "actual": "目前"
+    },
+    "tooltips": {
+        "calendars": "要套用例外的日曆。此例外將套用至所選日曆的所有使用者。\n\n如果只需要將例外套用至特定使用者，請將此欄位留空。",
+        "users": "要套用例外的特定使用者。"
+    }
+}

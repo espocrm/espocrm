@@ -1,0 +1,22 @@
+{
+    "fields": {
+        "status": "Statut",
+        "user": "Utilisateur",
+        "accessToken": "Jeton d'accès",
+        "expiresAt": "Expire à"
+    },
+    "links": {
+        "accessToken": "Jeton d'accès",
+        "user": "Utilisateur"
+    },
+    "options": {
+        "status": {
+            "Active": "Actif",
+            "Revoked": "Révoqué",
+            "Expired": "Expiré"
+        }
+    },
+    "massActions": {
+        "revoke": "Révoquer"
+    }
+}

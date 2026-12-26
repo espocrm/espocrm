@@ -1,0 +1,9 @@
+{
+    "labels": {
+        "Create PipelineStage": "Opret stadie"
+    },
+    "fields": {
+        "order": "Rækkefølge",
+        "mappedStatus": "Tilknyttet status"
+    }
+}

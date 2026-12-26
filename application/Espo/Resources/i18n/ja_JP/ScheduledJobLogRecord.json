@@ -1,7 +1,7 @@
 {
     "fields": {
         "status": "状態",
-        "executionTime": "実行時間",
+        "executionTime": "実行日時",
         "target": "ターゲット"
     }
 }

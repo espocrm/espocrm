@@ -11,15 +11,15 @@
         "optInConfirmationEmailTemplate": "Plantilla de email de confirmación de suscripción",
         "optInConfirmationLifetime": "Tiempo de vida del enlace de confirmación de suscripción (horas)",
         "optInConfirmationSuccessMessage": "Texto para mostrar después de la confirmación de correo",
-        "leadSource": "Toma de contacto del posible cliente",
+        "leadSource": "Origen del posible cliente",
         "apiKey": "Clave de API",
         "targetTeam": "Equipo objetivo",
         "exampleRequestMethod": "Método",
         "exampleRequestUrl": "URL",
         "exampleRequestPayload": "Carga útil",
         "exampleRequestHeaders": "Cabeceras",
-        "createLeadBeforeOptInConfirmation": "Crear cliente potencial antes de la confirmación",
-        "skipOptInConfirmationIfSubscribed": "Omitir confirmación si el cliente potencial ya está en la lista de objetivos",
+        "createLeadBeforeOptInConfirmation": "Crear posible cliente antes de la confirmación",
+        "skipOptInConfirmationIfSubscribed": "Omitir confirmación si el posible cliente ya está en la lista de objetivos",
         "smtpAccount": "Cuenta SMTP",
         "inboundEmail": "Cuenta de correo grupal",
         "duplicateCheck": "Comprobación de duplicados",
@@ -59,7 +59,7 @@
         "optInIsConfirmed": "La suscripción está confirmada."
     },
     "tooltips": {
-        "formCaptcha": "Para poder utilizar Captcha, debes configurarlo en **Administración** > **Integraciones**.",
+        "formCaptcha": "Para poder utilizar Captcha, debe configurarlo en **Administración** > **Integraciones**.",
         "optInConfirmationSuccessMessage": "Markdown es soportado"
     }
 }

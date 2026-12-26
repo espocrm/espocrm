@@ -1,12 +1,12 @@
 {
     "fields": {
-        "name": "Meno",
+        "name": "Názov",
         "campaign": "Kampaň",
         "isActive": "Je aktívny",
-        "subscribeToTargetList": "Prihláste sa na odber zoznamu cieľov",
-        "subscribeContactToTargetList": "Prihlásiť sa na odber Kontakt, ak existuje",
+        "subscribeToTargetList": "Prihlásiť na odber zoznamu cieľov",
+        "subscribeContactToTargetList": "Prihlásiť kontakt na odber, ak existuje",
         "targetList": "Zoznam cieľov",
-        "fieldList": "Polia užitočného zaťaženia",
+        "fieldList": "Polia tela požiadavky",
         "optInConfirmation": "Dvojité prihlásenie",
         "optInConfirmationEmailTemplate": "Šablóna e-mailu na potvrdenie súhlasu",
         "optInConfirmationLifetime": "Životnosť potvrdenia prihlásenia (hodiny)",
@@ -15,33 +15,50 @@
         "apiKey": "API kľúč",
         "targetTeam": "Cieľový tím",
         "exampleRequestMethod": "Metóda",
-        "exampleRequestPayload": "Užitočné zaťaženie",
+        "exampleRequestPayload": "Telo požiadavky",
         "exampleRequestHeaders": "Hlavičky",
-        "createLeadBeforeOptInConfirmation": "Pred prvým kontaktom vytvorte potenciálneho zákazníka",
-        "skipOptInConfirmationIfSubscribed": "Preskočte potvrdenie, ak je potenciálny zákazník už v zozname cieľov",
+        "createLeadBeforeOptInConfirmation": "Vytvoriť prvý kontakt pred potvrdením",
+        "skipOptInConfirmationIfSubscribed": "Preskočiť potvrdenie, ak je prvý kontakt už v zozname cieľov",
         "smtpAccount": "SMTP účet",
         "inboundEmail": "Skupinový e-mailový účet",
-        "duplicateCheck": "Duplicitná kontrola"
+        "duplicateCheck": "Kontrola duplikátov",
+        "phoneNumberCountry": "Telefónny kód krajiny",
+        "fieldParams": "Parametre polí",
+        "formId": "ID formulára",
+        "formEnabled": "Webový formulár",
+        "formUrl": "URL formulára",
+        "formTitle": "Nadpis formulára",
+        "formTheme": "Téma formulára",
+        "formSuccessText": "Text zobrazený po odoslaní formulára",
+        "formText": "Text zobrazený vo formulári",
+        "formSuccessRedirectUrl": "URL na presmerovanie po odoslaní formulára",
+        "formLanguage": "Jazyk použitý vo formulári",
+        "formFrameAncestors": "Povolení hostitelia na vloženie formulára",
+        "formCaptcha": "Použiť Captcha"
     },
     "links": {
         "targetList": "Zoznam cieľov",
         "campaign": "Kampaň",
         "optInConfirmationEmailTemplate": "Šablóna e-mailu na potvrdenie súhlasu",
         "targetTeam": "Cieľový tím",
-        "inboundEmail": "Skupinový e-mailový účet"
+        "inboundEmail": "Skupinový e-mailový účet",
+        "logRecords": "Protokol"
     },
     "labels": {
-        "Create LeadCapture": "Vytvorte vstupný bod",
+        "Create LeadCapture": "Vytvoriť vstupný bod",
         "Generate New API Key": "Vygenerovať nový kľúč API",
-        "Request": "Žiadosť",
-        "Confirm Opt-In": "Potvrďte prihlásenie"
+        "Request": "Požiadavka",
+        "Confirm Opt-In": "Potvrdiť prihlásenie",
+        "Generate New Form ID": "Vygenerovať nové ID formulára",
+        "Web Form": "Webový formulár"
     },
     "messages": {
-        "generateApiKey": "Vytvorte nový kľúč API",
+        "generateApiKey": "Vytvoriť nový kľúč API",
         "optInConfirmationExpired": "Platnosť odkazu na potvrdenie prihlásenia vypršala.",
         "optInIsConfirmed": "Prihlásenie je potvrdené."
     },
     "tooltips": {
+        "formCaptcha": "Ak chcete používať Captcha, je potrebné ju nastaviť v časti **Správa** > **Integrácie**.",
         "optInConfirmationSuccessMessage": "Markdown je podporovaný."
     }
 }

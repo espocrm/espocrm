@@ -2,7 +2,10 @@
     "labels": {
         "Connect": "เชื่อมต่อ",
         "Disconnect": "ยกเลิกการเชื่อมต่อ",
-        "Disconnected": "ยกเลิกการเชื่อมต่อ",
+        "Disconnected": "ยกเลิกการเชื่อมต่อแล้ว",
         "Connected": "เชื่อมต่อแล้ว"
+    },
+    "messages": {
+        "externalAccountNoConnectDisabled": "บัญชีภายนอกสำหรับการผสานรวม '{integration}' ถูกปิดใช้งานเนื่องจากไม่สามารถเชื่อมต่อได้"
     }
 }

@@ -5,7 +5,7 @@
         "target": "ターゲット",
         "leadCapture": "リードキャプチャ",
         "createdAt": "入力日時",
-        "isCreated": "鉛は生成されるか"
+        "isCreated": "リード作成済み"
     },
     "links": {
         "leadCapture": "リードキャプチャ",

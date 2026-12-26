@@ -4,50 +4,81 @@
         "timeFormat": "รูปแบบเวลา",
         "timeZone": "เขตเวลา",
         "weekStart": "วันแรกของสัปดาห์",
-        "thousandSeparator": "ตัวคั่นพัน",
+        "thousandSeparator": "ตัวคั่นหลักพัน",
         "decimalMark": "เครื่องหมายทศนิยม",
         "defaultCurrency": "สกุลเงินเริ่มต้น",
         "currencyList": "รายการสกุลเงิน",
         "language": "ภาษา",
-        "exportDelimiter": "ส่งออกตัวคั่น",
+        "exportDelimiter": "ตัวคั่นการส่งออก",
         "receiveAssignmentEmailNotifications": "การแจ้งเตือนทางอีเมลเมื่อได้รับมอบหมาย",
         "receiveMentionEmailNotifications": "การแจ้งเตือนทางอีเมลเกี่ยวกับการกล่าวถึงในโพสต์",
         "receiveStreamEmailNotifications": "การแจ้งเตือนทางอีเมลเกี่ยวกับโพสต์และการอัปเดตสถานะ",
         "assignmentNotificationsIgnoreEntityTypeList": "การแจ้งเตือนการมอบหมายในแอป",
-        "assignmentEmailNotificationsIgnoreEntityTypeList": "การแจ้งเตือนการมอบหมายอีเมล",
-        "autoFollowEntityTypeList": "ติดตามอัตโนมัติทั่วโลก",
+        "assignmentEmailNotificationsIgnoreEntityTypeList": "การแจ้งเตือนการมอบหมายทางอีเมล",
+        "reactionNotifications": "การแจ้งเตือนในแอปเกี่ยวกับการแสดงความรู้สึก",
+        "reactionNotificationsNotFollowed": "การแจ้งเตือนเกี่ยวกับการแสดงความรู้สึกสำหรับบันทึกที่ไม่ได้ติดตาม",
+        "notificationGrouping": "จัดกลุ่มการแจ้งเตือน",
+        "notificationSound": "เสียงการแจ้งเตือน",
+        "autoFollowEntityTypeList": "ติดตามอัตโนมัติส่วนกลาง",
         "signature": "ลายเซ็นอีเมล",
         "dashboardTabList": "รายการแท็บ",
         "tabList": "รายการแท็บ",
-        "defaultReminders": "การแจ้งเตือนเริ่มต้น",
+        "defaultReminders": "การช่วยเตือนเริ่มต้น",
+        "defaultRemindersTask": "การช่วยเตือนเริ่มต้นสำหรับงาน",
         "theme": "ธีม",
+        "pageContentWidth": "ความกว้างของเนื้อหา",
+        "recordContentWidth": "ความกว้างของเนื้อหาบันทึก",
         "useCustomTabList": "รายการแท็บที่กำหนดเอง",
-        "emailReplyToAllByDefault": "อีเมลตอบกลับทุกคนตามค่าเริ่มต้น",
+        "addCustomTabs": "เพิ่มแท็บที่กำหนดเอง",
+        "emailReplyToAllByDefault": "ตอบกลับอีเมลถึงทุกคนตามค่าเริ่มต้น",
         "dashboardLayout": "เค้าโครงแดชบอร์ด",
+        "dashboardLocked": "ล็อกแดชบอร์ด",
         "emailReplyForceHtml": "ตอบอีเมลในรูปแบบ HTML",
-        "doNotFillAssignedUserIfNotRequired": "อย่ากรอกข้อมูลผู้ใช้ที่กำหนดไว้ล่วงหน้าในการสร้างเรกคอร์ด",
+        "doNotFillAssignedUserIfNotRequired": "ไม่กรอกผู้ใช้ที่ได้รับมอบหมายล่วงหน้าเมื่อสร้างบันทึก",
         "followEntityOnStreamPost": "ติดตามบันทึกอัตโนมัติหลังจากโพสต์ในสตรีม",
         "followCreatedEntities": "ติดตามบันทึกที่สร้างขึ้นโดยอัตโนมัติ",
-        "followCreatedEntityTypeList": "ติดตามอัตโนมัติสร้างเรกคอร์ดของประเภทเอนทิตีเฉพาะ",
-        "emailUseExternalClient": "ใช้ไคลเอนต์อีเมลภายนอก"
+        "followCreatedEntityTypeList": "ติดตามบันทึกที่สร้างขึ้นของประเภทเอนทิตีที่ระบุโดยอัตโนมัติ",
+        "followAsCollaborator": "ติดตามอัตโนมัติเมื่อถูกเพิ่มเป็นผู้ทำงานร่วมกัน",
+        "emailUseExternalClient": "ใช้ไคลเอนต์อีเมลภายนอก",
+        "textSearchStoringDisabled": "ปิดใช้งานการจัดเก็บตัวกรองข้อความ",
+        "calendarSlotDuration": "ระยะเวลาของช่องเวลาในปฏิทิน",
+        "calendarScrollHour": "เลื่อนปฏิทินไปยังชั่วโมง"
     },
     "options": {
         "weekStart": {
             "0": "วันอาทิตย์",
             "1": "วันจันทร์"
+        },
+        "pageContentWidth": {
+            "": "ปกติ",
+            "Wide": "กว้าง",
+            "Full": "เต็ม"
+        },
+        "recordContentWidth": {
+            "": "ปกติ",
+            "Wide": "กว้าง",
+            "Full": "เต็ม"
         }
     },
     "labels": {
         "Notifications": "การแจ้งเตือน",
         "User Interface": "หน้าจอผู้ใช้",
         "Misc": "อื่น ๆ",
-        "Locale": "สถานที่",
+        "Locale": "ภาษาและภูมิภาค",
         "Reset Dashboard to Default": "รีเซ็ตแดชบอร์ดเป็นค่าเริ่มต้น"
     },
     "tooltips": {
-        "autoFollowEntityTypeList": "ติดตามเรกคอร์ดใหม่ทั้งหมดโดยอัตโนมัติ (สร้างโดยผู้ใช้) ของประเภทเอนทิตีที่เลือก เพื่อให้สามารถดูข้อมูลในสตรีม",
-        "doNotFillAssignedUserIfNotRequired": "เมื่อสร้างเรกคอร์ดที่กำหนดผู้ใช้จะไม่ถูกกรอกด้วยผู้ใช้ของตัวเองเว้นแต่จะต้องระบุฟิลด์",
-        "followCreatedEntities": "เมื่อสร้างระเบียนใหม่ระบบจะติดตามโดยอัตโนมัติแม้ว่าจะกำหนดให้กับผู้ใช้รายอื่นก็ตาม",
-        "followCreatedEntityTypeList": "เมื่อสร้างเรกคอร์ดใหม่ของประเภทเอนทิตีที่เลือกพวกเขาจะถูกติดตามโดยอัตโนมัติแม้ว่าจะกำหนดให้กับผู้ใช้รายอื่นก็ตาม"
+        "pageContentWidth": "ความกว้างสูงสุดของพื้นที่เนื้อหา ปกติช่วยให้กวาดสายตาอ่านได้ง่ายขึ้น ส่วนกว้างช่วยให้แสดงคอลัมน์ในรายการได้มากขึ้น",
+        "recordContentWidth": "ความกว้างสูงสุดของพื้นที่มุมมองรายละเอียดบันทึก เต็มจะพอดีกับพื้นที่เนื้อหาทั้งหน้า",
+        "addCustomTabs": "หากเลือก แท็บที่กำหนดเองจะถูกต่อท้ายแท็บเริ่มต้น มิฉะนั้นแท็บที่กำหนดเองจะถูกใช้แทนแท็บเริ่มต้น",
+        "autoFollowEntityTypeList": "ติดตามบันทึกใหม่ทั้งหมด (ที่สร้างโดยผู้ใช้ใดก็ตาม) ของประเภทเอนทิตีที่เลือกโดยอัตโนมัติ เพื่อให้สามารถดูข้อมูลในสตรีมและรับการแจ้งเตือนเกี่ยวกับบันทึกทั้งหมดในระบบ",
+        "doNotFillAssignedUserIfNotRequired": "เมื่อสร้างบันทึกใหม่ ผู้ใช้ที่ได้รับมอบหมายจะไม่ถูกกรอกล่วงหน้าเป็นผู้ใช้ของตนเอง หากต้องระบุฟิลด์ผู้ใช้ที่ได้รับมอบหมาย พารามิเตอร์นี้จะไม่มีผล",
+        "followCreatedEntities": "บันทึกที่สร้างขึ้นจะถูกติดตามโดยอัตโนมัติ ไม่ว่าจะมอบหมายให้ใครก็ตาม",
+        "followCreatedEntityTypeList": "บันทึกของประเภทเอนทิตีที่เลือกจะถูกติดตามโดยอัตโนมัติ ไม่ว่าจะมอบหมายให้ใครก็ตาม ใช้พารามิเตอร์นี้เพื่อติดตามเฉพาะประเภทเอนทิตีที่ระบุ"
+    },
+    "tabFields": {
+        "label": "ป้ายกำกับ",
+        "iconClass": "ไอคอน",
+        "color": "สี"
     }
 }

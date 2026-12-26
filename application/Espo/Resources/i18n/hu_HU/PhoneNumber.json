@@ -1,1 +1,11 @@
-{}
+{
+    "fields": {
+        "type": "Típus",
+        "optOut": "Leiratkozott",
+        "invalid": "Érvénytelen",
+        "numeric": "Numerikus érték"
+    },
+    "presetFilters": {
+        "orphan": "Árva"
+    }
+}

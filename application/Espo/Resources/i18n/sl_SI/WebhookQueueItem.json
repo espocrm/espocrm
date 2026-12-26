@@ -1,1 +1,18 @@
-{}
+{
+    "fields": {
+        "event": "Dogodek",
+        "target": "Cilj",
+        "data": "Podatki",
+        "status": "Stanje",
+        "processedAt": "Obdelano ob",
+        "attempts": "Poskusi",
+        "processAt": "Obdelaj ob"
+    },
+    "options": {
+        "status": {
+            "Pending": "Na čakanju",
+            "Success": "Uspeh",
+            "Failed": "Ni uspelo"
+        }
+    }
+}

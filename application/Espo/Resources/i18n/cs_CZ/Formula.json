@@ -15,7 +15,8 @@
         "runError": "Chyba.",
         "checkSyntaxSuccess": "Syntaxe je správná.",
         "checkSyntaxError": "Chyba syntaxe.",
-        "emptyScript": "Skript je prázdný."
+        "emptyScript": "Skript je prázdný.",
+        "checkSyntaxErrorPosition": "Řádek: `{line}`\nSloupec: `{column}`"
     },
     "tooltips": {
         "output": "Vypsat hodnoty pomocí funkce `output\\printLine`."

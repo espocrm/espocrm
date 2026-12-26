@@ -9,9 +9,14 @@
         "user": "Uporabnik API-ja",
         "entityType": "Vrsta entitete",
         "field": "Polje",
-        "secretKey": "Skrivni ključ"
+        "secretKey": "Skrivni ključ",
+        "skipOwn": "Preskoči lastne"
     },
     "links": {
-        "user": "Uporabnik"
+        "user": "Uporabnik",
+        "queueItems": "Elementi čakalne vrste"
+    },
+    "tooltips": {
+        "skipOwn": "Ne pošlji, če je dogodek sprožil uporabnik, ki je lastnik webhooka."
     }
 }

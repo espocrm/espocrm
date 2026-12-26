@@ -44,6 +44,7 @@
         "active": "Aktivní"
     },
     "messages": {
+        "resetFetchData": "Emaily budou znovu načteny od zadaného data. Existující emaily nebudou duplikovány.",
         "noFolder": "Mapovaná složka neexistuje.",
         "couldNotConnectToImap": "Nemohu se připojit k IMAP serveru",
         "connectionIsOk": "Spojení je OK",

@@ -1,0 +1,25 @@
+{
+    "labels": {
+        "Create OAuthProvider": "Skapa OAuth-leverantör"
+    },
+    "fields": {
+        "isActive": "Är aktiv",
+        "clientId": "Klient-ID",
+        "clientSecret": "Klienthemlighet",
+        "authorizationEndpoint": "Auktoriseringsslutpunkt",
+        "tokenEndpoint": "Tokenslutpunkt",
+        "authorizationRedirectUri": "Omdirigerings-URI för auktorisering",
+        "scopes": "Omfång",
+        "scopeSeparator": "Avgränsare för omfång",
+        "hasAccessToken": "Har åtkomsttoken",
+        "authorizationPrompt": "Auktoriseringsprompt",
+        "authorizationParams": "Auktoriseringsparametrar",
+        "authorizationPkce": "Använd PKCE"
+    },
+    "links": {
+        "accounts": "Konton"
+    },
+    "tooltips": {
+        "authorizationParams": "Ytterligare frågeparametrar som skickas till auktoriseringsslutpunkten. Anges i JSON-format."
+    }
+}

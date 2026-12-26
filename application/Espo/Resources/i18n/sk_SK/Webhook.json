@@ -1,1 +1,21 @@
-{}
+{
+    "labels": {
+        "Create Webhook": "Vytvoriť webhook"
+    },
+    "fields": {
+        "event": "Udalosť",
+        "isActive": "Je aktívny",
+        "user": "API používateľ",
+        "entityType": "Typ entity",
+        "field": "Pole",
+        "secretKey": "Tajný kľúč",
+        "skipOwn": "Preskočiť vlastné"
+    },
+    "links": {
+        "user": "Používateľ",
+        "queueItems": "Položky fronty"
+    },
+    "tooltips": {
+        "skipOwn": "Neodosielať, ak udalosť vyvolal používateľ, ktorý vlastní webhook."
+    }
+}

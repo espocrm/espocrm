@@ -2,6 +2,29 @@
     "fields": {
         "exportAllFields": "Exportovať všetky polia",
         "fieldList": "Zoznam polí",
-        "format": "Formát"
+        "format": "Formát",
+        "status": "Stav",
+        "xlsxLite": "Odľahčený",
+        "xlsxRecordLinks": "Odkazy na záznamy",
+        "xlsxTitle": "Nadpis"
+    },
+    "options": {
+        "format": {
+            "xlsx": "XLSX · Tabuľka"
+        },
+        "status": {
+            "Pending": "Čakajúci",
+            "Running": "Prebiehajúci",
+            "Success": "Úspešný",
+            "Failed": "Chybný"
+        }
+    },
+    "tooltips": {
+        "xlsxLite": "Spotrebuje oveľa menej pamäte. Odporúča sa pri exporte veľkého počtu záznamov.",
+        "xlsxTitle": "Vytlačiť v hlavičke nadpis a aktuálny dátum."
+    },
+    "messages": {
+        "exportProcessed": "Export bol spracovaný. Stiahnite si [súbor]({url}).",
+        "infoText": "Export sa spracúva na pozadí cez cron. Dokončenie môže chvíľu trvať. Zatvorenie tohto dialógového okna neovplyvní priebeh."
     }
 }

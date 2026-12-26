@@ -1,0 +1,15 @@
+{
+    "labels": {
+        "Create CurrencyRecordRate": "환율 생성"
+    },
+    "fields": {
+        "record": "통화",
+        "baseCode": "기준 통화",
+        "date": "날짜",
+        "rate": "환율",
+        "number": "번호"
+    },
+    "links": {
+        "record": "통화"
+    }
+}

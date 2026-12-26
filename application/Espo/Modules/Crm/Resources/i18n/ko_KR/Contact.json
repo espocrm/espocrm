@@ -1,0 +1,57 @@
+{
+    "fields": {
+        "name": "이름",
+        "emailAddress": "이메일",
+        "accountRole": "직책",
+        "account": "고객사",
+        "accounts": "고객사",
+        "phoneNumber": "전화번호",
+        "accountType": "고객사 유형",
+        "doNotCall": "전화 수신 거부",
+        "address": "주소",
+        "opportunityRole": "영업 기회 역할",
+        "description": "설명",
+        "campaign": "캠페인",
+        "targetLists": "대상 목록",
+        "targetList": "대상 목록",
+        "portalUser": "포털 사용자",
+        "originalLead": "최초 잠재 고객",
+        "acceptanceStatus": "참석 여부",
+        "accountIsInactive": "고객사 비활성",
+        "acceptanceStatusMeetings": "미팅 참석 여부",
+        "acceptanceStatusCalls": "통화 참석 여부",
+        "title": "고객사 직책",
+        "hasPortalUser": "포털 사용자 있음",
+        "originalEmail": "원본 이메일"
+    },
+    "links": {
+        "opportunities": "영업 기회",
+        "cases": "장애 처리",
+        "targetLists": "대상 목록",
+        "campaignLogRecords": "캠페인 로그",
+        "campaign": "캠페인",
+        "account": "기본 고객사",
+        "accounts": "고객사",
+        "casesPrimary": "기본 장애 처리",
+        "portalUser": "포털 사용자",
+        "originalLead": "최초 잠재 고객",
+        "documents": "문서",
+        "tasksPrimary": "할 일(확장)",
+        "opportunitiesPrimary": "기본 영업 기회"
+    },
+    "labels": {
+        "Create Contact": "담당자 등록"
+    },
+    "options": {
+        "opportunityRole": {
+            "Decision Maker": "의사결정권자",
+            "Evaluator": "평가자",
+            "Influencer": "영향력 행사자"
+        }
+    },
+    "presetFilters": {
+        "portalUsers": "포털 사용자",
+        "notPortalUsers": "포털 사용자가 아님",
+        "accountActive": "활성 관계"
+    }
+}

@@ -11,7 +11,7 @@
         "Created": "作成",
         "Updated": "更新",
         "Result": "結果",
-        "Show records": "記録を表示",
+        "Show records": "レコードを表示",
         "Remove Duplicates": "重複を削除",
         "importedCount": "インポート済み（件数）",
         "duplicateCount": "重複（数）",
@@ -19,16 +19,17 @@
         "Create Only": "作成のみ",
         "Create and Update": "作成と更新",
         "Update Only": "更新のみ",
-        "Update by": "更新者",
-        "Set as Not Duplicate": "重複しないように設定",
+        "Update by": "更新の照合項目",
+        "Set as Not Duplicate": "重複ではないとマーク",
         "File (CSV)": "ファイル（CSV）",
         "First Row Value": "最初の行の値",
         "Skip": "スキップ",
         "Header Row Value": "ヘッダー行の値",
-        "Field": "分野",
-        "What to Import?": "何をインポートしますか?",
+        "Field": "フィールド",
+        "What to Import?": "何をインポートしますか？",
         "Entity Type": "エンティティタイプ",
         "What to do?": "何をするか？",
+        "Parameters": "パラメータ",
         "Header Row": "ヘッダー行",
         "Person Name Format": "人名の形式",
         "John Smith": "ジョン・スミス",
@@ -46,29 +47,29 @@
         "Step 2": "ステップ2",
         "Double Quote": "二重引用符",
         "Single Quote": "一重引用符",
-        "Imported": "輸入品",
+        "Imported": "インポート済み",
         "Duplicates": "重複",
         "Skip searching for duplicates": "重複の検索をスキップ",
         "Timezone": "タイムゾーン",
         "Remove Import Log": "インポートログを削除",
-        "New Import": "新規輸入",
+        "New Import": "新規インポート",
         "Import Results": "インポート結果",
         "Run Manually": "手動で実行",
         "Silent Mode": "サイレントモード",
-        "Export": "輸出"
+        "Export": "エクスポート"
     },
     "messages": {
         "importRunning": "インポートを実行中...",
         "noErrors": "エラーなし",
         "utf8": "UTF-8でエンコードされている必要があります",
         "duplicatesRemoved": "重複を削除しました",
-        "inIdle": "アイドル時に実行（ビッグデータ用、cron経由）",
+        "inIdle": "バックグラウンドで実行（大量データ向け、cron経由）",
         "revert": "これにより、インポートされたすべてのレコードが完全に削除されます",
         "removeDuplicates": "これにより、重複として認識されたすべてのインポートされたレコードが完全に削除されます",
-        "confirmRevert": "インポートしたすべてのレコードが完全に削除されますよろしいですか？",
-        "confirmRemoveDuplicates": "これにより、重複と認識されたすべてのインポート済みレコードが完全に削除されますよろしいですか？",
-        "confirmRemoveImportLog": "インポートログが削除されますインポートされたすべてのレコードは保持されますインポート結果を元に戻すことはできませんよろしいですか？",
-        "removeImportLog": "これによりインポートログが削除されますインポートされたすべての記録は保持されますインポートに問題がないことが確実な場合は、このオプションを使用してください"
+        "confirmRevert": "インポートしたすべてのレコードが完全に削除されます。よろしいですか？",
+        "confirmRemoveDuplicates": "これにより、重複と認識されたすべてのインポート済みレコードが完全に削除されます。よろしいですか？",
+        "confirmRemoveImportLog": "インポートログが削除されます。インポートされたすべてのレコードは保持されます。インポート結果を元に戻すことはできません。よろしいですか？",
+        "removeImportLog": "これによりインポートログが削除されます。インポートされたすべてのレコードは保持されます。インポートに問題がないことが確実な場合は、このオプションを使用してください。"
     },
     "params": {
         "phoneNumberCountry": "電話番号の国番号"
@@ -78,7 +79,7 @@
         "entityType": "エンティティタイプ",
         "imported": "インポートされたレコード",
         "duplicates": "重複レコード",
-        "updated": "更新された記録",
+        "updated": "更新されたレコード",
         "status": "状態"
     },
     "links": {
@@ -86,8 +87,8 @@
     },
     "options": {
         "status": {
-            "Failed": "失敗した",
-            "Standby": "待機する",
+            "Failed": "失敗",
+            "Standby": "待機中",
             "Pending": "保留中",
             "In Process": "処理中",
             "Complete": "完了"
@@ -97,7 +98,7 @@
             "l f": "姓 名",
             "f m l": "名 ミドルネーム 姓",
             "l f m": "姓 名 ミドルネーム",
-            "l, f": "最後、最初"
+            "l, f": "姓, 名"
         }
     },
     "strings": {
@@ -105,7 +106,7 @@
         "saveAsDefault": "デフォルトとして保存"
     },
     "tooltips": {
-        "manualMode": "チェックを入れると、CLIから手動でインポートを実行する必要がありますインポートの設定後、コマンドが表示されます",
-        "silentMode": "保存後のスクリプトの大部分がスキップされ、ストリームノートは作成されませんインポートが高速化されます"
+        "manualMode": "チェックを入れると、CLIから手動でインポートを実行する必要があります。インポートの設定後、コマンドが表示されます。",
+        "silentMode": "保存後のスクリプトの大部分がスキップされ、ストリームノートは作成されません。インポートが高速化されます。"
     }
 }

@@ -1,1 +1,11 @@
-{}
+{
+    "fields": {
+        "layout": "Rozloženie",
+        "append": "Pripojiť (neodstraňovať záložky používateľa)"
+    },
+    "labels": {
+        "Create DashboardTemplate": "Vytvoriť šablónu",
+        "Deploy to Users": "Nasadiť používateľom",
+        "Deploy to Team": "Nasadiť tímu"
+    }
+}

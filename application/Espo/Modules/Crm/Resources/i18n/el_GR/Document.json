@@ -18,7 +18,7 @@
         "accounts": "Εταιρίες",
         "opportunities": "Ευκαιρίες",
         "folder": "Φάκελος",
-        "leads": "Υποψήφιοι",
+        "leads": "Δυνητικοί Πελάτες",
         "contacts": "Επαφές"
     },
     "options": {
@@ -29,8 +29,10 @@
             "Canceled": "Έχει ακυρωθεί"
         },
         "type": {
-            "Contract": "Επαφή",
-            "License Agreement": "Aδειας Xρήσης"
+            "Contract": "Σύμβαση",
+            "NDA": "NDA",
+            "EULA": "EULA",
+            "License Agreement": "Άδεια Χρήσης"
         }
     },
     "presetFilters": {

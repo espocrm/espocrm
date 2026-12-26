@@ -7,13 +7,14 @@
         "messagePermission": "Meldingstillatelse",
         "portalPermission": "Portalrettigheter",
         "groupEmailAccountPermission": "Tillatelse for gruppe-e-postkonto",
-        "exportPermission": "Eksporter Tillatelser",
-        "massUpdatePermission": "Endre utvalgte Tillatelse",
+        "exportPermission": "Eksporttillatelse",
+        "massUpdatePermission": "Tillatelse for masseoppdatering",
         "followerManagementPermission": "Tillatelse for følgeradministrasjon",
         "dataPrivacyPermission": "Tillatelse for personvern",
         "auditPermission": "Revisjonstillatelse",
         "mentionPermission": "Tillatelse for omtale",
         "userCalendarPermission": "Tillatelse for brukerkalender",
+        "lockPermission": "Låsetillatelse",
         "fieldData": "Feltdata"
     },
     "links": {
@@ -21,8 +22,9 @@
         "teams": "Grupper"
     },
     "tooltips": {
-        "messagePermission": "Tillater å sende meldinger til andre brukere.\n\n* alle – kan sende til alle\n* team – kan bare sende til lagkamerater\n* nei – kan ikke sende",
-        "assignmentPermission": "Tillater å tildele poster til andre brukere.\n\n* alle – ingen begrensning\n* team – kan bare tildele til lagkamerater\n* nei – kan bare tildele til seg selv",
+        "lockPermission": "Tillater å låse og låse opp oppføringer.",
+        "messagePermission": "Tillater å sende meldinger til andre brukere.\n\n* alle – kan sende til alle\n* gruppe – kan bare sende til medlemmer av egne grupper\n* nei – kan ikke sende",
+        "assignmentPermission": "Tillater å tildele poster til andre brukere.\n\n* alle – ingen begrensning\n* gruppe – kan bare tildele til medlemmer av egne grupper\n* nei – kan bare tildele til seg selv",
         "userPermission": "Tillater å se strømmen til andre brukere. Tillater brukere å se tilgangsnivåene andre brukere har for bestemte poster.",
         "userCalendarPermission": "Tillater å se kalenderne til andre brukere.",
         "portalPermission": "Tilgang til portalinformasjon, muligheten til å legge ut meldinger til portalbrukere.",
@@ -32,7 +34,7 @@
         "followerManagementPermission": "Tillater å administrere følgere for spesifikke poster.",
         "dataPrivacyPermission": "Tillater å vise og slette personopplysninger.",
         "auditPermission": "Tillater å vise revisjonsloggen.",
-        "mentionPermission": "Tillater å omtale andre brukere i strømmen.\n\n* alle – kan omtale alle\n* team – kan bare omtale lagkamerater\n* nei – kan ikke omtale"
+        "mentionPermission": "Tillater å omtale andre brukere i strømmen.\n\n* alle – kan omtale alle\n* gruppe – kan bare omtale medlemmer av egne grupper\n* nei – kan ikke omtale"
     },
     "labels": {
         "Access": "Tilgang",
@@ -52,7 +54,7 @@
             "team": "gruppe",
             "account": "konto",
             "contact": "kontakt",
-            "own": "eie",
+            "own": "egne",
             "no": "nei",
             "yes": "ja",
             "not-set": "udefinert"
@@ -66,6 +68,8 @@
         "create": "Opprett"
     },
     "messages": {
-        "changesAfterClearCache": "Endringer i tillgangskontrollen vil først tre i kraft etter at hurtigminne er tømt."
+        "changesAfterClearCache": "Endringer i tilgangskontrollen vil først tre i kraft etter at hurtigminnet er tømt.",
+        "cannotRemoveWithUsers": "Kan ikke fjerne rollen fordi den har brukere.",
+        "cannotRemoveWithTeams": "Kan ikke fjerne rollen fordi den har grupper."
     }
 }

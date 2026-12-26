@@ -1,39 +1,41 @@
 {
     "fields": {
         "name": "名稱",
-        "number": "數字",
+        "number": "編號",
         "status": "狀態",
         "account": "帳戶",
         "contact": "聯絡人",
         "contacts": "聯絡人",
-        "priority": "優先度",
-        "type": "型別",
+        "priority": "優先順序",
+        "type": "類型",
         "description": "描述",
-        "inboundEmail": "群組電子郵件帳戶",
+        "inboundEmail": "群組電子郵件帳號",
         "lead": "潛在客戶",
-        "attachments": "附件"
+        "attachments": "附件",
+        "originalEmail": "原始電子郵件",
+        "isInternal": "對入口網站隱藏"
     },
     "links": {
-        "inboundEmail": "任務  (己展開)",
+        "inboundEmail": "群組電子郵件帳號",
         "account": "帳戶",
-        "contact": "聯繫人 (主要)",
+        "contact": "聯絡人 (主要)",
         "Contacts": "聯絡人",
         "meetings": "會議",
         "calls": "通話",
         "tasks": "任務",
-        "emails": "電子信箱",
+        "emails": "電子郵件",
         "articles": "知識庫文章",
         "lead": "潛在客戶",
-        "attachments": "內文 (純文字)"
+        "attachments": "附件"
     },
     "options": {
         "status": {
-            "New": "新的",
-            "Assigned": "己指定",
-            "Pending": "排程中",
-            "Closed": "己關閉",
-            "Rejected": "己拒絕",
-            "Duplicate": "重覆"
+            "New": "新建",
+            "Assigned": "已指派",
+            "Pending": "待處理",
+            "Closed": "已關閉",
+            "Rejected": "已拒絕",
+            "Duplicate": "重複"
         },
         "priority": {
             "Low": "低",
@@ -51,11 +53,11 @@
         "Create Case": "新增案件",
         "Close": "關閉",
         "Reject": "拒絕",
-        "Closed": "己關閉",
-        "Rejected": "己拒絕"
+        "Closed": "已關閉",
+        "Rejected": "已拒絕"
     },
     "presetFilters": {
-        "open": "己開啟",
-        "closed": "己關閉"
+        "open": "未結",
+        "closed": "已關閉"
     }
 }

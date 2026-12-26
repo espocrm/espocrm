@@ -1,7 +1,7 @@
 {
     "fields": {
         "status": "Durum",
-        "executionTime": "Çalışma Süresi",
+        "executionTime": "Çalıştırılma Zamanı",
         "target": "Hedef"
     }
 }

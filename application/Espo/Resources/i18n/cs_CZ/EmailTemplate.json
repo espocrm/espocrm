@@ -24,7 +24,7 @@
         "infoText": "Dostupné zástupné symboly: \n{optOutUrl} &#8211; URL odkazu pro odhlášení z odběru; {optOutLink} &#8211; odkaz pro odhlášení."
     },
     "tooltips": {
-        "oneOff": "Zkontrolujte, zda tuto šablonu použijete pouze jednou. Např. pro hromadný e-mail."
+        "oneOff": "Zaškrtněte, pokud tuto šablonu použijete pouze jednou. Např. pro hromadný e-mail."
     },
     "presetFilters": {
         "actual": "Aktuální"

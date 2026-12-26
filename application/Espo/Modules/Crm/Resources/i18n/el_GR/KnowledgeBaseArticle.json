@@ -1,6 +1,6 @@
 {
     "labels": {
-        "Create KnowledgeBaseArticle": "Δημιουργία Εγγράφου",
+        "Create KnowledgeBaseArticle": "Δημιουργία Άρθρου",
         "Any": "Οποιοδήποτε",
         "Send in Email": "Αποστολή σε email",
         "Move Up": "Προς τα πάνω",
@@ -11,7 +11,7 @@
     "fields": {
         "name": "Όνομα",
         "status": "Κατάσταση",
-        "type": "Πληκτρολογήστε",
+        "type": "Τύπος",
         "attachments": "Συνημμένα",
         "publishDate": "Ημερομηνία έκδοσης",
         "expirationDate": "Ημερομηνία Λήξης",
@@ -19,7 +19,9 @@
         "body": "Σώμα",
         "categories": "Κατηγορίες",
         "language": "Γλώσσα",
-        "portals": "Πύλες"
+        "portals": "Πύλες",
+        "bodyPlain": "Σώμα (απλό κείμενο)",
+        "isHtml": "HTML"
     },
     "links": {
         "cases": "Υποθέσεις",

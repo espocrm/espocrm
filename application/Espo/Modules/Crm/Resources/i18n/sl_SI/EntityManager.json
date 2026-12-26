@@ -1,1 +1,14 @@
-{}
+{
+    "fields": {
+        "activityStatusList": "Stanja dejavnosti",
+        "historyStatusList": "Stanja zgodovine",
+        "completedStatusList": "Stanja dokončanja",
+        "canceledStatusList": "Stanja preklica"
+    },
+    "tooltips": {
+        "activityStatusList": "Vrednosti stanja, pri katerih je zapis dejavnosti prikazan na plošči Dejavnosti in velja za aktualnega.",
+        "historyStatusList": "Vrednosti stanja, pri katerih je zapis dejavnosti prikazan na plošči Zgodovina.",
+        "completedStatusList": "Vrednosti stanja, pri katerih je dejavnost dokončana.",
+        "canceledStatusList": "Vrednosti stanja, pri katerih je dejavnost preklicana in se ne upošteva v prostih/zasedenih obdobjih."
+    }
+}

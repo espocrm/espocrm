@@ -2,15 +2,15 @@
     "fields": {
         "username": "Utilizador",
         "ipAddress": "Endereço IP",
-        "requestTime": "Tempo pedido",
-        "createdAt": "Pedido a",
+        "requestTime": "Hora do pedido",
+        "createdAt": "Pedido em",
         "isDenied": "Negado",
         "denialReason": "Razão da Negação",
         "portal": "Portal",
         "user": "Utilizador",
         "authToken": "Token de autenticação criado",
-        "requestUrl": "Solicitar URL",
-        "requestMethod": "Método de solicitacação",
+        "requestUrl": "URL do pedido",
+        "requestMethod": "Método do pedido",
         "authTokenIsActive": "Token de autenticação está ativo",
         "authenticationMethod": "Método de autenticação"
     },
@@ -22,7 +22,7 @@
     },
     "presetFilters": {
         "denied": "Recusado",
-        "accepted": "Aceitado"
+        "accepted": "Aceite"
     },
     "options": {
         "denialReason": {

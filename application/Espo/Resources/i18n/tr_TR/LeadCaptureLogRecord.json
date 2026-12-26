@@ -1,13 +1,14 @@
 {
     "fields": {
-        "number": "numara",
+        "number": "Numara",
         "data": "Veri",
         "target": "Hedef",
-        "leadCapture": "Yakalanan Fırsat",
-        "createdAt": "Giriş Tarihi"
+        "leadCapture": "Potansiyel Yakalama",
+        "createdAt": "Giriş Tarihi",
+        "isCreated": "Potansiyel Oluşturuldu mu?"
     },
     "links": {
-        "leadCapture": "Yakalanan Fırsat",
+        "leadCapture": "Potansiyel Yakalama",
         "target": "Hedef"
     }
 }

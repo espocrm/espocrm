@@ -1,1 +1,22 @@
-{}
+{
+    "labels": {
+        "Create Pipeline": "Ustvari lijak"
+    },
+    "fields": {
+        "order": "Vrstni red",
+        "status": "Stanje",
+        "entityType": "Vrsta entitete",
+        "field": "Polje",
+        "isAvailableForAll": "Na voljo vsem",
+        "color": "Barva"
+    },
+    "links": {
+        "stages": "Stopnje"
+    },
+    "options": {
+        "status": {
+            "Active": "Aktiven",
+            "Inactive": "Neaktiven"
+        }
+    }
+}

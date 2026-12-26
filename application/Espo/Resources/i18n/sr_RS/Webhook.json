@@ -1,1 +1,22 @@
-{}
+{
+    "labels": {
+        "Create Webhook": "Napravi webhook"
+    },
+    "fields": {
+        "event": "Događaj",
+        "url": "URL adresa",
+        "isActive": "Aktivan",
+        "user": "API korisnik",
+        "entityType": "Tip entiteta",
+        "field": "Polje",
+        "secretKey": "Tajni ključ",
+        "skipOwn": "Preskoči sopstvene"
+    },
+    "links": {
+        "user": "Korisnik",
+        "queueItems": "Stavke u redu čekanja"
+    },
+    "tooltips": {
+        "skipOwn": "Ne šalji ako je događaj pokrenuo korisnik koji je vlasnik webhooka."
+    }
+}

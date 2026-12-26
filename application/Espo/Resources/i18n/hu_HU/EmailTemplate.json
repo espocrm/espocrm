@@ -2,23 +2,39 @@
     "fields": {
         "name": "Név",
         "status": "Állapot",
-        "isHtml": "Html",
-        "body": "Test",
-        "subject": "Tantárgy",
+        "isHtml": "HTML",
+        "body": "Törzs",
+        "subject": "Tárgy",
         "attachments": "Mellékletek",
-        "oneOff": "Egyszeri"
+        "oneOff": "Egyszeri",
+        "category": "Kategória",
+        "insertField": "Helyőrzők"
     },
     "labels": {
         "Create EmailTemplate": "E-mail sablon létrehozása",
-        "Available placeholders": "Rendelkezésre álló helyőrzők"
+        "Info": "Információ",
+        "Available placeholders": "Elérhető helyőrzők"
+    },
+    "options": {
+        "status": {
+            "Active": "Aktív",
+            "Inactive": "Inaktív"
+        }
+    },
+    "messages": {
+        "infoText": "Elérhető helyőrzők:\n\n{optOutUrl} &#8211; a leiratkozási link URL-je;\n\n{optOutLink} &#8211; leiratkozási link."
     },
     "tooltips": {
-        "oneOff": "Ellenőrizze, hogy ezt a sablont csak egyszer használja. Például. Mass Email számára."
+        "oneOff": "Jelölje be, ha ezt a sablont csak egyszer fogja használni, például tömeges e-mailhez."
     },
     "presetFilters": {
-        "actual": "Tényleges"
+        "actual": "Aktív"
     },
     "placeholderTexts": {
+        "today": "Mai dátum",
+        "now": "Aktuális dátum és idő",
+        "currentYear": "Aktuális év",
+        "optOutUrl": "A leiratkozási link URL-je",
         "optOutLink": "leiratkozási link"
     }
 }

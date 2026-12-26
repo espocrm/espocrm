@@ -6,15 +6,16 @@
         "dateStart": "Začiatočný dátum",
         "dateEnd": "Konečný dátum",
         "dateStartDate": "Začiatočný dátum (celý deň)",
-        "dateEndDate": "Začiatočný dátum (celý deň)",
+        "dateEndDate": "Konečný dátum (celý deň)",
         "priority": "Priorita",
         "description": "Popis",
-        "isOverdue": "Je prešlý",
+        "isOverdue": "Je po termíne",
         "account": "Organizácia",
         "dateCompleted": "Dátum dokončenia",
         "attachments": "Prílohy",
         "reminders": "Pripomienky",
-        "contact": "Kontakt"
+        "contact": "Kontakt",
+        "originalEmail": "Pôvodný email"
     },
     "links": {
         "attachments": "Prílohy",
@@ -23,8 +24,8 @@
     },
     "options": {
         "status": {
-            "Not Started": "Nenaštartovaný",
-            "Started": "Naštartovaný",
+            "Not Started": "Nezačatý",
+            "Started": "Začatý",
             "Completed": "Dokončený",
             "Canceled": "Zrušený",
             "Deferred": "Odložený"
@@ -38,13 +39,17 @@
     },
     "labels": {
         "Create Task": "Vytvoriť úlohu",
-        "Complete": "Dokončiť"
+        "Complete": "Dokončiť",
+        "overdue": "po termíne"
     },
     "presetFilters": {
         "actual": "Aktuálny",
         "completed": "Dokončený",
         "deferred": "Odložený",
         "todays": "Dnešné",
-        "overdue": "Prešlý"
+        "overdue": "Po termíne"
+    },
+    "nameOptions": {
+        "replyToEmail": "Odpovedať na email"
     }
 }

@@ -1,6 +1,11 @@
 {
     "labels": {
         "Connect": "Forbind",
+        "Disconnect": "Afbryd forbindelsen",
+        "Disconnected": "Forbindelsen afbrudt",
         "Connected": "Forbundet"
+    },
+    "messages": {
+        "externalAccountNoConnectDisabled": "Den eksterne konto for integrationen '{integration}' er blevet deaktiveret, da det ikke var muligt at oprette forbindelse."
     }
 }

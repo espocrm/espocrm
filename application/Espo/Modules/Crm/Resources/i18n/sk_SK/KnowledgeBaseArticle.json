@@ -19,13 +19,14 @@
         "body": "Telo",
         "categories": "Kategórie",
         "language": "Jazyk",
-        "portals": "Portály"
+        "portals": "Portály",
+        "bodyPlain": "Telo (jednoduché)"
     },
     "links": {
         "cases": "Prípady",
         "opportunities": "Príležitosti",
         "categories": "Kategórie",
-        "portals": "Protály"
+        "portals": "Portály"
     },
     "options": {
         "status": {

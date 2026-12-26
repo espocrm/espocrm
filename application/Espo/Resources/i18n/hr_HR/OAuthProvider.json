@@ -1,0 +1,25 @@
+{
+    "labels": {
+        "Create OAuthProvider": "Napravi OAuth pružatelja"
+    },
+    "fields": {
+        "isActive": "Aktivan",
+        "clientId": "ID klijenta",
+        "clientSecret": "Tajna klijenta",
+        "authorizationEndpoint": "Krajnja točka autorizacije",
+        "tokenEndpoint": "Krajnja točka tokena",
+        "authorizationRedirectUri": "URI za preusmjeravanje autorizacije",
+        "scopes": "Opsezi",
+        "scopeSeparator": "Razdjelnik opsega",
+        "hasAccessToken": "Ima pristupni token",
+        "authorizationPrompt": "Upit za autorizaciju",
+        "authorizationParams": "Parametri autorizacije",
+        "authorizationPkce": "Koristi PKCE"
+    },
+    "links": {
+        "accounts": "Računi"
+    },
+    "tooltips": {
+        "authorizationParams": "Dodatni parametri upita koji se šalju krajnjoj točki autorizacije. Navode se u JSON formatu."
+    }
+}

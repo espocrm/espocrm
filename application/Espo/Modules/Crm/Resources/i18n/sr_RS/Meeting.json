@@ -1,49 +1,64 @@
 {
     "fields": {
         "name": "Naziv",
-        "parent": "Roditelj",
+        "parent": "Nadređeni",
+        "status": "Status",
         "dateStart": "Početni datum",
         "dateEnd": "Krajnji datum",
         "duration": "Trajanje",
         "description": "Opis",
         "users": "Korisnici",
         "contacts": "Kontakti",
-        "leads": "Izvori",
+        "leads": "Potencijalni klijenti",
         "reminders": "Podsetnici",
-        "account": "Pravno lice",
-        "acceptanceStatus": "Status prihvatanja"
+        "account": "Kompanija",
+        "acceptanceStatus": "Status prihvatanja",
+        "dateStartDate": "Datum početka (ceo dan)",
+        "dateEndDate": "Datum završetka (ceo dan)",
+        "isAllDay": "Ceo dan",
+        "sourceEmail": "Izvorna e-poruka",
+        "uid": "UID",
+        "joinUrl": "URL adresa za pridruživanje",
+        "externalService": "Onlajn lokacija"
     },
     "options": {
         "status": {
             "Planned": "Planiran",
-            "Held": "Održano",
-            "Not Held": "Nije održano"
+            "Held": "Održan",
+            "Not Held": "Nije održan"
         },
         "acceptanceStatus": {
             "None": "Nema",
             "Accepted": "Prihvaćeno",
             "Declined": "Odbijeno",
-            "Tentative": "Tentativno"
+            "Tentative": "Uslovno prihvaćeno"
         }
     },
     "massActions": {
-        "setHeld": "Podesi kao održano",
-        "setNotHeld": "Podesi kao nije održano"
+        "setHeld": "Postavi kao održano",
+        "setNotHeld": "Postavi kao nije održano"
     },
     "labels": {
-        "Create Meeting": "Napravi ročište",
-        "Set Held": "Podesi održano",
-        "Set Not Held": "Podesi nije održano",
-        "Send Invitations": "Pošalji pozive",
+        "Create Meeting": "Napravi sastanak",
+        "Set Held": "Postavi kao održano",
+        "Set Not Held": "Postavi kao nije održano",
+        "Send Invitations": "Pošalji pozivnice",
+        "Send Cancellation": "Pošalji otkazivanje",
         "on time": "na vreme",
-        "before": "pre"
+        "before": "pre",
+        "All-Day": "Ceo dan",
+        "Acceptance": "Prihvatanje"
     },
     "presetFilters": {
-        "planned": "Planirano",
-        "held": "Održano",
-        "todays": "Današnja"
+        "planned": "Planirani",
+        "held": "Održani",
+        "todays": "Današnji"
     },
     "messages": {
-        "nothingHasBeenSent": "Ništa nije poslato"
+        "sendInvitationsToSelectedAttendees": "Pozivnice će biti poslate e-poštom izabranim učesnicima.",
+        "sendCancellationsToSelectedAttendees": "Obaveštenja o otkazivanju će biti poslata e-poštom izabranim učesnicima.",
+        "selectAcceptanceStatus": "Postavite svoj status prihvatanja.",
+        "nothingHasBeenSent": "Ništa nije poslato",
+        "invitationsSentTo": "Pozivnice su poslate e-poštom na: {recipients}.\n\nNije bilo moguće poslati na: {failedRecipients}."
     }
 }

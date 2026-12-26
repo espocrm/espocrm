@@ -3,10 +3,10 @@
         "Create KnowledgeBaseArticle": "Crea Articolo",
         "Any": "Tutto",
         "Send in Email": "Spedisci via Email",
-        "Move Up": "Sposta in Alto",
-        "Move Down": "Sposta in Basso",
-        "Move to Top": "Sposta in Alto",
-        "Move to Bottom": "Sposta in Basso"
+        "Move Up": "Sposta Su",
+        "Move Down": "Sposta Giù",
+        "Move to Top": "Sposta in Cima",
+        "Move to Bottom": "Sposta in Fondo"
     },
     "fields": {
         "name": "Nome",

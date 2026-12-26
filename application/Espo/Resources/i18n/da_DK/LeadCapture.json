@@ -3,37 +3,60 @@
         "name": "Navn",
         "campaign": "Kampagne",
         "isActive": "Er aktiv",
-        "subscribeToTargetList": "Tilmeld til målliste",
+        "subscribeToTargetList": "Tilmeld til kontaktliste",
         "subscribeContactToTargetList": "Tilmeld kontakt, hvis den eksisterer",
-        "targetList": "Målliste",
-        "fieldList": "Nyttelast felter",
+        "targetList": "Kontaktliste",
+        "fieldList": "Nyttelastfelter",
         "optInConfirmation": "Dobbelt tilmelding",
-        "optInConfirmationEmailTemplate": "Skabelon til Email tilmeldingsbekræftelse",
-        "optInConfirmationLifetime": "Tilmeldt bekræftelse liftime (i timer)",
-        "optInConfirmationSuccessMessage": "Tekst som bliver vist efter tilmelding bekræftelse",
-        "apiKey": "API nøgle",
-        "targetTeam": "Mål team",
+        "optInConfirmationEmailTemplate": "Emailskabelon til tilmeldingsbekræftelse",
+        "optInConfirmationLifetime": "Levetid for tilmeldingsbekræftelse (timer)",
+        "optInConfirmationSuccessMessage": "Tekst, der vises efter tilmeldingsbekræftelse",
+        "leadSource": "Leadkilde",
+        "apiKey": "API-nøgle",
+        "targetTeam": "Målteam",
         "exampleRequestMethod": "Metode",
-        "exampleRequestPayload": "Nyttelast"
+        "exampleRequestPayload": "Nyttelast",
+        "createLeadBeforeOptInConfirmation": "Opret lead før bekræftelse",
+        "skipOptInConfirmationIfSubscribed": "Spring bekræftelse over, hvis lead allerede er i kontaktlisten",
+        "smtpAccount": "SMTP-konto",
+        "inboundEmail": "Gruppe-emailkonto",
+        "duplicateCheck": "Dubletkontrol",
+        "phoneNumberCountry": "Landekode for telefon",
+        "fieldParams": "Feltparametre",
+        "formId": "Formular-ID",
+        "formEnabled": "Webformular",
+        "formUrl": "Formular-URL",
+        "formTitle": "Formulartitel",
+        "formTheme": "Formulartema",
+        "formSuccessText": "Tekst, der vises efter indsendelse af formularen",
+        "formText": "Tekst, der vises på formularen",
+        "formSuccessRedirectUrl": "URL, der omdirigeres til efter indsendelse af formularen",
+        "formLanguage": "Sprog på formularen",
+        "formFrameAncestors": "Værter, der har tilladelse til at indlejre formularen",
+        "formCaptcha": "Brug Captcha"
     },
     "links": {
-        "targetList": "Målliste",
+        "targetList": "Kontaktliste",
         "campaign": "Kampagne",
-        "optInConfirmationEmailTemplate": "Skabelon til Email tilmeldingsbekræftelse ",
-        "targetTeam": "Mål team"
+        "optInConfirmationEmailTemplate": "Emailskabelon til tilmeldingsbekræftelse",
+        "targetTeam": "Målteam",
+        "inboundEmail": "Gruppe-emailkonto"
     },
     "labels": {
         "Create LeadCapture": "Opret adgangspunkt",
-        "Generate New API Key": "Generere ny API nøgle",
-        "Request": "Admodning",
-        "Confirm Opt-In": "Bekræft tilmelding"
+        "Generate New API Key": "Generer ny API-nøgle",
+        "Request": "Anmodning",
+        "Confirm Opt-In": "Bekræft tilmelding",
+        "Generate New Form ID": "Generer nyt formular-ID",
+        "Web Form": "Webformular"
     },
     "messages": {
-        "generateApiKey": "Opret ny API nøgle",
-        "optInConfirmationExpired": "Tilmeldingsbekræftelseslink er udløbet",
+        "generateApiKey": "Opret ny API-nøgle",
+        "optInConfirmationExpired": "Linket til tilmeldingsbekræftelse er udløbet.",
         "optInIsConfirmed": "Tilmelding er bekræftet"
     },
     "tooltips": {
-        "optInConfirmationSuccessMessage": "Markdown er supportet"
+        "formCaptcha": "For at kunne bruge Captcha skal du konfigurere det under **Administration** > **Integrationer**.",
+        "optInConfirmationSuccessMessage": "Markdown understøttes."
     }
 }

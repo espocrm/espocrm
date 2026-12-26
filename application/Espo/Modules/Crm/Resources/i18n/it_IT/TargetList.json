@@ -2,23 +2,24 @@
     "fields": {
         "name": "Nome",
         "description": "Descrizione",
-        "entryCount": "Conteggio Ingressi",
-        "optedOutCount": "Conteggio Cancellazioni",
+        "entryCount": "Numero di Voci",
+        "optedOutCount": "Numero di Disiscritti",
         "campaigns": "Campagne",
         "endDate": "Data Fine",
-        "targetLists": "Lista di Destinazione",
+        "targetLists": "Liste di Destinazione",
         "includingActionList": "Include",
         "excludingActionList": "Esclude",
         "targetStatus": "Stato target",
-        "isOptedOut": "È Stato Cancellato",
+        "isOptedOut": "È Disiscritto",
         "sourceCampaign": "Campagna di Provenienza",
         "category": "Categoria"
     },
     "links": {
         "accounts": "Account",
         "contacts": "Contatti",
+        "leads": "Lead",
         "campaigns": "Campagne",
-        "massEmails": "Mailing massivo",
+        "massEmails": "Email Massive",
         "category": "Categoria"
     },
     "options": {
@@ -26,14 +27,14 @@
             "Television": "Televisione"
         },
         "targetStatus": {
-            "Opted Out": "Iscrizione Cancellata",
+            "Opted Out": "Disiscritto",
             "Listed": "Elencato"
         }
     },
     "labels": {
         "Create TargetList": "Crea Lista di Destinazione",
-        "Opted Out": "Cancellazioni",
-        "Cancel Opt-Out": "Cancella Rinuncia",
-        "Opt-Out": "Rinuncia"
+        "Opted Out": "Disiscritti",
+        "Cancel Opt-Out": "Annulla Disiscrizione",
+        "Opt-Out": "Disiscrivi"
     }
 }

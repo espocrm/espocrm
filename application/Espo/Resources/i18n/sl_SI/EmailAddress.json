@@ -6,9 +6,10 @@
     },
     "fields": {
         "optOut": "Izključeno",
-        "invalid": "Neveljavno"
+        "invalid": "Neveljavno",
+        "lower": "Ime z malimi črkami"
     },
     "presetFilters": {
-        "orphan": "sirota"
+        "orphan": "Osirotelo"
     }
 }

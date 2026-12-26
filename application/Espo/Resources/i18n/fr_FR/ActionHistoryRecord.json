@@ -1,14 +1,28 @@
 {
     "fields": {
+        "user": "Utilisateur",
         "userType": "Type d'utilisateur",
+        "target": "Cible",
+        "targetType": "Type de cible",
+        "authToken": "Jeton d'authentification",
+        "ipAddress": "Adresse IP",
         "authLogRecord": "Enregistrement du journal d'authentification"
     },
     "links": {
-        "authLogRecord": "Enregistrement du journal d'authentification"
+        "authToken": "Jeton d'authentification",
+        "authLogRecord": "Enregistrement du journal d'authentification",
+        "user": "Utilisateur",
+        "target": "Cible"
+    },
+    "presetFilters": {
+        "onlyMy": "Perso"
     },
     "options": {
         "action": {
-            "update": "Mettre à jour"
+            "read": "Lire",
+            "update": "Mettre à jour",
+            "delete": "Supprimer",
+            "create": "Créer"
         }
     }
 }

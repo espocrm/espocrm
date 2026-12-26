@@ -1,11 +1,12 @@
 {
     "layouts": {
         "detailConvert": "Convert Lead",
-        "listForAccount": "Seznam (za račun)",
+        "listForAccount": "Seznam (za podjetje)",
         "listForContact": "Seznam (za stik)"
     },
     "templates": {
         "invitation": "Vabilo",
+        "cancellation": "Odpoved",
         "reminder": "Opomnik"
     }
 }

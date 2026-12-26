@@ -23,7 +23,7 @@
     "labels": {
         "Create {entityType}": "Crear {entityTypeTranslated}",
         "Schedule {entityType}": "Programar {entityTypeTranslated}",
-        "Log {entityType}": "Registros de {entityTypeTranslated}",
+        "Log {entityType}": "Registrar {entityTypeTranslated}",
         "Set Held": "Marcar como celebrada",
         "Set Not Held": "Marcar como No celebrada"
     },

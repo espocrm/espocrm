@@ -7,18 +7,19 @@
         "billingAddress": "Faktureringsadress",
         "shippingAddress": "Leveransadress",
         "description": "Beskrivning",
-        "sicCode": "Sic-kod",
-        "industry": "Industri",
+        "sicCode": "SIC-kod",
+        "industry": "Bransch",
         "type": "Typ",
         "contactRole": "Titel",
         "contactIsInactive": "Inaktiv",
         "campaign": "Kampanj",
         "targetLists": "Mållistor",
         "targetList": "Mållista",
-        "originalLead": "Original lead"
+        "originalLead": "Ursprungligt lead"
     },
     "links": {
         "contacts": "Kontakter",
+        "contactsPrimary": "Kontakter (primära)",
         "opportunities": "Möjligheter",
         "cases": "Ärenden",
         "documents": "Dokument",
@@ -30,7 +31,7 @@
         "campaignLogRecords": "Kampanjlogg",
         "campaign": "Kampanj",
         "portalUsers": "Portalanvändare",
-        "originalLead": "Original lead"
+        "originalLead": "Ursprungligt lead"
     },
     "options": {
         "type": {
@@ -49,53 +50,58 @@
             "Biotechnology": "Bioteknologi",
             "Building Materials & Equipment": "Byggmaterial och utrustning",
             "Chemical": "Kemikalier",
-            "Construction": "Konstruktion",
-            "Computer": "Dator",
+            "Construction": "Bygg och anläggning",
+            "Computer": "Datorer",
             "Defense": "Försvar",
             "Creative": "Kreativ",
             "Culture": "Kultur",
-            "Consulting": "Konsulting",
+            "Consulting": "Konsultverksamhet",
             "Education": "Utbildning",
             "Electronics": "Elektronik",
             "Electric Power": "Elektricitet",
             "Energy": "Energi",
-            "Entertainment & Leisure": "Underhållning & Fritid",
+            "Entertainment & Leisure": "Underhållning och fritid",
             "Finance": "Finanser",
-            "Food & Beverage": "Mat & Dryck",
-            "Grocery": "Grönsaker",
-            "Hospitality": "Gästvänlighet",
-            "Healthcare": "Hälsa",
+            "Food & Beverage": "Mat och dryck",
+            "Grocery": "Livsmedel",
+            "Hospitality": "Besöksnäring",
+            "Healthcare": "Hälso- och sjukvård",
             "Insurance": "Försäkring",
             "Legal": "Juridik",
             "Manufacturing": "Tillverkning",
             "Mass Media": "Massmedia",
-            "Mining": "Gruvarbete",
+            "Mining": "Gruvdrift",
             "Music": "Musik",
             "Marketing": "Marknadsföring",
-            "Publishing": "Publicering",
-            "Petroleum": "Bensin",
+            "Publishing": "Förlagsverksamhet",
             "Real Estate": "Fastigheter",
-            "Retail": "Återförsäljare",
+            "Retail": "Detaljhandel",
             "Shipping": "Frakt",
+            "Support": "Kundsupport",
             "Sports": "Sport",
             "Software": "Mjukvara",
             "Technology": "Teknik",
             "Telecommunications": "Telekommunikation",
-            "Testing, Inspection & Certification": "Test, Inspektion och Certifiering",
+            "Television": "TV",
+            "Testing, Inspection & Certification": "Test, inspektion och certifiering",
             "Transportation": "Transporter",
             "Travel": "Resa",
             "Venture Capital": "Riskkapital",
-            "Wholesale": "Grossist",
+            "Wholesale": "Partihandel",
             "Water": "Vatten"
         }
     },
     "labels": {
         "Create Account": "Skapa konto",
-        "Copy Billing": "Kopiera fakturering",
+        "Copy Billing": "Kopiera faktureringsadress",
         "Set Primary": "Ställ in primär"
     },
     "presetFilters": {
         "customers": "Kunder",
-        "recentlyCreated": "Tidigare skapad"
+        "partners": "Partner",
+        "recentlyCreated": "Nyligen skapade"
+    },
+    "tabs": {
+        "Account": "Konto"
     }
 }

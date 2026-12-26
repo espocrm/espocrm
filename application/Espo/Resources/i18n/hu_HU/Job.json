@@ -1,19 +1,30 @@
 {
     "fields": {
         "status": "Állapot",
-        "executeTime": "Végrehajtás óta",
-        "attempts": "Kísérletek balra",
+        "executeTime": "Végrehajtás ideje",
+        "executedAt": "Végrehajtva",
+        "startedAt": "Elindítva",
+        "attempts": "Hátralévő kísérletek",
         "failedAttempts": "Sikertelen kísérletek",
-        "scheduledJob": "Ütemezett munka",
+        "scheduledJob": "Ütemezett feladat",
         "scheduledJobJob": "Ütemezett feladat neve",
-        "data": "Adat"
+        "data": "Adatok",
+        "targetType": "Cél típusa",
+        "targetId": "Cél azonosítója",
+        "number": "Szám",
+        "queue": "Várólista",
+        "group": "Csoport",
+        "className": "Osztály neve",
+        "targetGroup": "Célcsoport",
+        "job": "Háttérfeladat",
+        "pid": "PID"
     },
     "options": {
         "status": {
-            "Pending": "Függőben levő",
-            "Success": "Siker",
-            "Running": "Futás",
-            "Failed": "nem sikerült"
+            "Pending": "Függőben",
+            "Success": "Sikeres",
+            "Running": "Fut",
+            "Failed": "Sikertelen"
         }
     }
 }

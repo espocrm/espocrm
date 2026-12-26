@@ -1,0 +1,15 @@
+{
+    "labels": {
+        "Create CurrencyRecordRate": "Skapa växelkurs"
+    },
+    "fields": {
+        "record": "Valuta",
+        "baseCode": "Bas",
+        "date": "Datum",
+        "rate": "Kurs",
+        "number": "Nummer"
+    },
+    "links": {
+        "record": "Valuta"
+    }
+}

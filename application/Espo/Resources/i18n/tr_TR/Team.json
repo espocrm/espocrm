@@ -2,22 +2,30 @@
     "fields": {
         "name": "Ad",
         "roles": "Roller",
+        "layoutSet": "Düzen Seti",
         "workingTimeCalendar": "Çalışma Süresi Takvimi",
-        "positionList": "Pozisyon Listesi"
+        "positionList": "Pozisyon Listesi",
+        "userRole": "Kullanıcı Rolü"
     },
     "links": {
         "users": "Kullanıcılar",
         "notes": "Notlar",
         "roles": "Roller",
+        "layoutSet": "Düzen Seti",
         "workingTimeCalendar": "Çalışma Süresi Takvimi",
         "inboundEmails": "Grup Eposta Hesapları",
-        "groupEmailFolders": "Grup Eposta Klasörü"
+        "groupEmailFolders": "Grup Eposta Klasörleri"
     },
     "tooltips": {
-        "roles": "Rollere Erişim. Bu ekibin kullanıcıları, seçilen rollerden erişim kontrolü düzeyi elde eder.",
+        "workingTimeCalendar": "Takvim, Varsayılan Takımı bu takım olan kullanıcılara uygulanır.",
+        "layoutSet": "Standart olanlardan farklı düzenlere sahip olmayı sağlar. Düzen Seti, Varsayılan Takımı bu takım olan kullanıcılara uygulanır.",
+        "roles": "Erişim rolleri. Bu takımın kullanıcıları, erişim kontrol düzeyini belirtilen rollerden alır.",
         "positionList": "Bu takımdaki mevcut pozisyonlar. Örn, Satış Görevlisi, Müdür."
     },
     "labels": {
         "Create Team": "Takım Oluştur"
+    },
+    "messages": {
+        "cannotRemoveWithUsers": "Takım, kullanıcıları olduğu için silinemiyor."
     }
 }

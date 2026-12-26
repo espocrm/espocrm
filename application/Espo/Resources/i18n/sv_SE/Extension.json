@@ -10,6 +10,7 @@
         "Install": "Installera"
     },
     "messages": {
-        "uninstalled": "Tillägget {name} har avinstallerats"
+        "uninstalled": "Tillägget {name} har avinstallerats",
+        "fileExceedsMaxUploadSize": "Filstorleken överskrider den högsta uppladdningsstorleken {maxSize}. Överväg att öka `post_max_size` eller installera tillägget via CLI."
     }
 }

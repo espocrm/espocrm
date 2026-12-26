@@ -2,35 +2,37 @@
     "labels": {
         "Create KnowledgeBaseArticle": "Cikk létrehozása",
         "Any": "Bármilyen",
-        "Send in Email": "Küldjön e-mailt",
+        "Send in Email": "Küldés e-mailben",
         "Move Up": "Feljebb",
-        "Move Down": "Lépjen le",
-        "Move to Top": "Ugrás a tetejére",
-        "Move to Bottom": "Ugrás az aljára"
+        "Move Down": "Lejjebb",
+        "Move to Top": "Mozgatás a tetejére",
+        "Move to Bottom": "Mozgatás az aljára"
     },
     "fields": {
         "name": "Név",
         "status": "Állapot",
-        "type": "típus",
+        "type": "Típus",
         "attachments": "Mellékletek",
-        "publishDate": "Megjelenési dátum",
-        "expirationDate": "Lejárati dátum",
+        "publishDate": "Közzététel dátuma",
+        "expirationDate": "Lejárat dátuma",
         "description": "Leírás",
-        "body": "Test",
+        "body": "Törzs",
         "categories": "Kategóriák",
         "language": "Nyelv",
-        "portals": "portálok"
+        "portals": "Portálok",
+        "bodyPlain": "Törzs (egyszerű szöveg)",
+        "isHtml": "HTML"
     },
     "links": {
-        "cases": "Olyan esetek,",
-        "opportunities": "lehetőségek",
+        "cases": "Ügyek",
+        "opportunities": "Lehetőségek",
         "categories": "Kategóriák",
-        "portals": "portálok"
+        "portals": "Portálok"
     },
     "options": {
         "status": {
-            "In Review": "A felülvizsgálat során",
-            "Draft": "vázlat",
+            "In Review": "Felülvizsgálat alatt",
+            "Draft": "Piszkozat",
             "Archived": "Archivált",
             "Published": "Közzétett"
         },

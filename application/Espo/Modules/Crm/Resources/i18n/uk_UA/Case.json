@@ -1,6 +1,6 @@
 {
     "fields": {
-        "name": "Ім'я",
+        "name": "Назва",
         "number": "Номер",
         "status": "Статус",
         "account": "Контрагент",
@@ -11,7 +11,9 @@
         "description": "Опис",
         "inboundEmail": "Групова поштова скринька",
         "lead": "Лід",
-        "attachments": "Вкладення"
+        "attachments": "Вкладення",
+        "originalEmail": "Початковий лист",
+        "isInternal": "Приховано з порталу"
     },
     "links": {
         "inboundEmail": "Групова поштова скринька",
@@ -21,7 +23,7 @@
         "meetings": "Зустрічі",
         "calls": "Дзвінки",
         "tasks": "Завдання",
-        "emails": "Електронні скриньки",
+        "emails": "Електронні листи",
         "articles": "Статті бази знань",
         "lead": "Лід",
         "attachments": "Вкладення"
@@ -29,7 +31,7 @@
     "options": {
         "status": {
             "New": "Новий",
-            "Assigned": "На розгляді",
+            "Assigned": "Призначено",
             "Pending": "Очікується",
             "Closed": "Закрито",
             "Rejected": "Відмовлено",

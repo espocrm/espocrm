@@ -29,7 +29,7 @@
         "disabled": "Desactivado",
         "textFilterFields": "Campos de Filtros de Texto",
         "audited": "Auditado",
-        "auditedForeign": "Auditado Externamente",
+        "auditedForeign": "Auditado (Foráneo)",
         "statusField": "Campo de Estatus",
         "beforeSaveCustomScript": "Script personalizado antes de guardar",
         "beforeSaveApiScript": "Script de API antes de guardar",
@@ -99,7 +99,7 @@
         "linkAlreadyExists": "Conflicto de nombres en el enlace.",
         "linkConflict": "Conflicto de nombres: ya existe un enlace o campo con el mismo nombre.",
         "beforeSaveCustomScript": "Un script que se ejecuta cada vez que se guarda una entidad. Se utiliza para configurar campos calculados.",
-        "beforeSaveApiScript": "Un script que se ejecuta al crear y actualizar solicitudes de API antes de guardar una entidad. Se utiliza para validación personalizada y comprobación de duplicados.",
+        "beforeSaveApiScript": "Un script que se ejecuta en las solicitudes de API de creación y actualización antes de guardar una entidad. Se utiliza para validación personalizada y comprobación de duplicados.",
         "cannotEnablePipelinesWithNoStatusField": "No se pueden habilitar los pipelines porque el tipo de entidad no tiene un campo de estatus. Si es necesario, cree un campo Enum para el estatus y selecciónelo en el parámetro Campo de Estatus.",
         "cannotEnableCategoriesWithKanbanViewMode": "Las categorías no son compatibles con la vista por Tarjetas. Desactive una de las dos."
     },

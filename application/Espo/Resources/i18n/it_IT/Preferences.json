@@ -17,6 +17,8 @@
         "assignmentEmailNotificationsIgnoreEntityTypeList": "Notifiche di assegnazione e-mail",
         "reactionNotifications": "Notifiche in-app per le reazioni",
         "reactionNotificationsNotFollowed": "Notifiche relative alle reazioni per i record non seguiti",
+        "notificationGrouping": "Raggruppa notifiche",
+        "notificationSound": "Suono delle Notifiche",
         "autoFollowEntityTypeList": "Auto-follow globale",
         "signature": "Firma email",
         "dashboardTabList": "Elenco Schede",
@@ -25,6 +27,7 @@
         "defaultRemindersTask": "Promemoria Predefiniti per i Compiti",
         "theme": "Tema",
         "pageContentWidth": "Larghezza contenuto",
+        "recordContentWidth": "Larghezza Contenuto Record",
         "useCustomTabList": "Elenco Schede Personalizzato",
         "addCustomTabs": "Aggiungi Schede Personalizzate",
         "emailReplyToAllByDefault": "Rispondi a Tutti di default per le email",
@@ -34,7 +37,7 @@
         "doNotFillAssignedUserIfNotRequired": "Non precompilare l'utente assegnato alla creazione del record",
         "followEntityOnStreamPost": "Segui automaticamente dopo la pubblicazione nel Flusso Attività",
         "followCreatedEntities": "Segui automaticamente i record creati",
-        "followCreatedEntityTypeList": "Segui automaticamente i record creati di tipi di entità specifici\n",
+        "followCreatedEntityTypeList": "Segui automaticamente i record creati di tipi di entità specifici",
         "followAsCollaborator": "Segui automaticamente quando aggiunto come collaboratore",
         "emailUseExternalClient": "Utilizza un client di posta elettronica esterno",
         "textSearchStoringDisabled": "Disabilita la memorizzazione dei filtri di testo",
@@ -48,17 +51,25 @@
         },
         "pageContentWidth": {
             "": "Normale",
-            "Wide": "Largo"
+            "Wide": "Larga",
+            "Full": "Intera"
+        },
+        "recordContentWidth": {
+            "": "Normale",
+            "Wide": "Larga",
+            "Full": "Intera"
         }
     },
     "labels": {
         "Notifications": "Notifiche",
         "User Interface": "Interfaccia Utente",
         "Misc": "Varie",
-        "Locale": "Formato Dati",
+        "Locale": "Localizzazione",
         "Reset Dashboard to Default": "Reimposta dashboard su predefinito"
     },
     "tooltips": {
+        "pageContentWidth": "La larghezza massima dell'area dei contenuti. Normale offre una migliore leggibilità, mentre Larga consente di visualizzare più colonne nelle liste.",
+        "recordContentWidth": "La larghezza massima dell'area della vista dettaglio del record. Intera occupa tutta l'area dei contenuti della pagina.",
         "addCustomTabs": "Se selezionato, le schede personalizzate verranno aggiunte alle schede predefinite. Altrimenti, le schede personalizzate verranno utilizzate al posto delle schede predefinite.",
         "autoFollowEntityTypeList": "Segui automaticamente TUTTI i nuovi record (creati da qualsiasi utente) dei tipi di entità selezionati. Per essere in grado di vedere le informazioni nel flusso e ricevere notifiche su tutti i record nel sistema.",
         "doNotFillAssignedUserIfNotRequired": "Quando si crea un record, l'utente assegnato non verrà riempito con il proprio utente a meno che il campo non sia obbligatorio.",

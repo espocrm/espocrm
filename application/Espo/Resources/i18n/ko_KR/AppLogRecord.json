@@ -1,0 +1,15 @@
+{
+    "fields": {
+        "message": "메시지",
+        "code": "코드",
+        "level": "레벨",
+        "exceptionClass": "예외 클래스",
+        "file": "파일",
+        "line": "라인",
+        "requestMethod": "요청 방법",
+        "requestResourcePath": "요청 리소스 경로"
+    },
+    "presetFilters": {
+        "errors": "오류"
+    }
+}

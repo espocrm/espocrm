@@ -2,7 +2,7 @@
     "fields": {
         "name": "Nom",
         "roles": "Rôles",
-        "assignmentPermission": "Assignation de permissions",
+        "assignmentPermission": "Permission d'assignation",
         "userPermission": "Permission utilisateur",
         "messagePermission": "Permission de message",
         "portalPermission": "Permission portail",
@@ -14,6 +14,7 @@
         "auditPermission": "Permission d'audit",
         "mentionPermission": "Permission de mentionner",
         "userCalendarPermission": "Autorisation de calendrier pour l'utilisateur",
+        "lockPermission": "Permission de verrouillage",
         "data": "Donnée",
         "fieldData": "Champ Data"
     },
@@ -22,6 +23,7 @@
         "teams": "Équipes"
     },
     "tooltips": {
+        "lockPermission": "Permet de verrouiller et de déverrouiller des enregistrements.",
         "messagePermission": "Permet d'envoyer des messages à d'autres utilisateurs.\n\n* tous - peut envoyer un message à tous\n* équipe - peut envoyer un message uniquement à ses coéquipiers\n* non - ne peut pas envoyer de message",
         "assignmentPermission": "Permet d'attribuer des enregistrements à d'autres utilisateurs.\n\n* tous – aucune restriction\n* équipe – ne peut être attribué qu'à des coéquipiers\n* non – ne peut s'attribuer qu'à soi-même",
         "userPermission": "Permet de visualiser le flux des autres utilisateurs. Permet aux utilisateurs de voir les niveaux d'accès d'autres utilisateurs pour des enregistrements spécifiques.",
@@ -38,7 +40,9 @@
     "labels": {
         "Access": "Accès",
         "Create Role": "Créer un rôle",
-        "Scope Level": "Niveau de vision"
+        "Scope Level": "Niveau de vision",
+        "Field Level": "Niveau des champs",
+        "Baseline": "Rôle de base"
     },
     "options": {
         "accessList": {
@@ -65,6 +69,8 @@
         "create": "Créer"
     },
     "messages": {
-        "changesAfterClearCache": "Veuillez vider le cache pour que les changements soient pris en compte."
+        "changesAfterClearCache": "Veuillez vider le cache pour que les changements soient pris en compte.",
+        "cannotRemoveWithUsers": "Impossible de supprimer le rôle car il a des utilisateurs.",
+        "cannotRemoveWithTeams": "Impossible de supprimer le rôle car il a des équipes."
     }
 }

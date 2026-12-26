@@ -11,43 +11,51 @@
         "reminders": "Påminnelser",
         "account": "Konto",
         "acceptanceStatus": "Godkännandestatus",
-        "dateStartDate": "Startdatum",
-        "dateEndDate": "Slutdatum",
-        "isAllDay": "Är heldag"
+        "dateStartDate": "Startdatum (hela dagen)",
+        "dateEndDate": "Slutdatum (hela dagen)",
+        "isAllDay": "Är heldag",
+        "sourceEmail": "Källa (e-post)",
+        "joinUrl": "Anslutnings-URL",
+        "externalService": "Onlineplats"
     },
     "options": {
         "status": {
             "Planned": "Planerat",
-            "Held": "Stoppade",
-            "Not Held": "Inte stoppad"
+            "Held": "Genomfört",
+            "Not Held": "Inte genomfört"
         },
         "acceptanceStatus": {
-            "None": "Inga",
-            "Accepted": "Accepterade",
-            "Declined": "Avvisade",
+            "None": "Ingen",
+            "Accepted": "Accepterad",
+            "Declined": "Avvisad",
             "Tentative": "Preliminär"
         }
     },
     "massActions": {
-        "setHeld": "Stoppa",
-        "setNotHeld": "Stoppa inte"
+        "setHeld": "Markera som genomfört",
+        "setNotHeld": "Markera som inte genomfört"
     },
     "labels": {
         "Create Meeting": "Skapa möte",
-        "Set Held": "Stoppa",
-        "Set Not Held": "Stoppa inte",
-        "Send Invitations": "Skicka inbjudan",
-        "on time": "i tid",
+        "Set Held": "Markera som genomfört",
+        "Set Not Held": "Markera som inte genomfört",
+        "Send Invitations": "Skicka inbjudningar",
+        "Send Cancellation": "Skicka avbokning",
+        "on time": "vid starttid",
         "before": "före",
-        "All-Day": "Heldag"
+        "All-Day": "Heldag",
+        "Acceptance": "Godkännande"
     },
     "presetFilters": {
-        "planned": "Planerat",
-        "held": "Stoppad",
-        "todays": "Idag"
+        "planned": "Planerade",
+        "held": "Genomförda",
+        "todays": "Dagens"
     },
     "messages": {
-        "selectAcceptanceStatus": "Ställ in din acceptansstatus.",
-        "nothingHasBeenSent": "Ingenting skickades"
+        "sendInvitationsToSelectedAttendees": "E-postinbjudningar skickas till de valda deltagarna.",
+        "sendCancellationsToSelectedAttendees": "E-postmeddelanden om avbokning skickas till de valda deltagarna.",
+        "selectAcceptanceStatus": "Ange din godkännandestatus.",
+        "nothingHasBeenSent": "Ingenting skickades",
+        "invitationsSentTo": "E-postinbjudningar har skickats till: {recipients}.\n\nKunde inte skickas till: {failedRecipients}."
     }
 }

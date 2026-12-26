@@ -1,0 +1,9 @@
+{
+    "labels": {
+        "Create PipelineStage": "Créer une étape"
+    },
+    "fields": {
+        "order": "Ordre",
+        "mappedStatus": "Statut associé"
+    }
+}

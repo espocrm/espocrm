@@ -1,0 +1,25 @@
+{
+    "fields": {
+        "url": "URL",
+        "urlToUse": "URL 대신 삽입할 코드",
+        "campaign": "캠페인",
+        "action": "작업",
+        "message": "메시지"
+    },
+    "links": {
+        "campaign": "캠페인"
+    },
+    "labels": {
+        "Create CampaignTrackingUrl": "추적 URL 생성"
+    },
+    "options": {
+        "action": {
+            "Redirect": "리디렉션",
+            "Show Message": "메시지 표시"
+        }
+    },
+    "tooltips": {
+        "url": "수신자는 링크를 따라가면 이 위치로 리디렉션됩니다.",
+        "message": "링크를 따라가면 수신자에게 메시지가 표시됩니다. 마크다운이 지원됩니다."
+    }
+}

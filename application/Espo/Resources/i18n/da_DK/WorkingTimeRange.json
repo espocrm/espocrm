@@ -1,0 +1,30 @@
+{
+    "labels": {
+        "Create WorkingTimeRange": "Opret undtagelse",
+        "Calendars": "Kalendere"
+    },
+    "fields": {
+        "timeRanges": "Tidsplan",
+        "dateStart": "Startdato",
+        "dateEnd": "Slutdato",
+        "calendars": "Kalendere",
+        "users": "Brugere"
+    },
+    "links": {
+        "calendars": "Kalendere",
+        "users": "Brugere"
+    },
+    "options": {
+        "type": {
+            "Non-working": "Fridag",
+            "Working": "Arbejdsdag"
+        }
+    },
+    "presetFilters": {
+        "actual": "Aktuelle"
+    },
+    "tooltips": {
+        "calendars": "Kalendere, som undtagelsen skal anvendes på. Undtagelsen vil gælde for alle brugere af de valgte kalendere.\n\nLad feltet være tomt, hvis undtagelsen kun skal gælde for bestemte brugere.",
+        "users": "Bestemte brugere, som undtagelsen skal gælde for."
+    }
+}

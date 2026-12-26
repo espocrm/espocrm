@@ -1,27 +1,41 @@
 {
     "fields": {
-        "name": "Ім'я",
+        "name": "Назва",
         "campaign": "Кампанія",
         "isActive": "Активний",
-        "subscribeToTargetList": "Підписатися на цільовий список",
-        "subscribeContactToTargetList": "Підписатись на контакт, якщо існує",
+        "subscribeToTargetList": "Підписати на цільовий список",
+        "subscribeContactToTargetList": "Підписати контакт, якщо існує",
         "targetList": "Цільовий список",
         "fieldList": "Список полів, щоб передавати",
         "optInConfirmation": "Подвійне підтвердження підписки",
         "optInConfirmationEmailTemplate": "Шаблон листа для підтвердження підписки",
-        "optInConfirmationLifetime": "Час підтвердження підписки (години)",
+        "optInConfirmationLifetime": "Термін дії підтвердження підписки (години)",
         "optInConfirmationSuccessMessage": "Текст для показу після підтвердження підписки",
         "leadSource": "Джерело ліда",
         "apiKey": "Ключ API",
         "targetTeam": "Команда",
         "exampleRequestMethod": "Метод",
+        "exampleRequestUrl": "URL",
+        "exampleRequestPayload": "Дані запиту",
         "exampleRequestHeaders": "Заголовки",
         "createLeadBeforeOptInConfirmation": "Створити лід до підтвердження",
         "skipOptInConfirmationIfSubscribed": "Пропустити підтвердження, якщо лід вже є у цільовому списку",
         "smtpAccount": "SMTP Акаунт",
         "inboundEmail": "Групова поштова скринька",
         "duplicateCheck": "Перевірка на дублікати",
-        "phoneNumberCountry": "Телефонний код країни"
+        "phoneNumberCountry": "Телефонний код країни",
+        "fieldParams": "Параметри полів",
+        "formId": "ID форми",
+        "formEnabled": "Вебформа",
+        "formUrl": "URL форми",
+        "formTitle": "Заголовок форми",
+        "formTheme": "Тема форми",
+        "formSuccessText": "Текст для показу після надсилання форми",
+        "formText": "Текст для показу на формі",
+        "formSuccessRedirectUrl": "URL для перенаправлення після надсилання форми",
+        "formLanguage": "Мова форми",
+        "formFrameAncestors": "Дозволені хости для вбудовування форми",
+        "formCaptcha": "Використовувати Captcha"
     },
     "links": {
         "targetList": "Цільовий список",
@@ -35,7 +49,9 @@
         "Create LeadCapture": "Створити точку входу",
         "Generate New API Key": "Згенерувати новий ключ API",
         "Request": "Запит",
-        "Confirm Opt-In": "Підтвердити підписку"
+        "Confirm Opt-In": "Підтвердити підписку",
+        "Generate New Form ID": "Згенерувати новий ID форми",
+        "Web Form": "Вебформа"
     },
     "messages": {
         "generateApiKey": "Створити новий ключ API",
@@ -43,6 +59,7 @@
         "optInIsConfirmed": "Підписку підтверджено."
     },
     "tooltips": {
+        "formCaptcha": "Щоб використовувати Captcha, її потрібно налаштувати в **Адміністрування** > **Інтеграції**.",
         "optInConfirmationSuccessMessage": "Markdown підтримується."
     }
 }

@@ -6,33 +6,37 @@
     "fields": {
         "name": "Név",
         "status": "Állapot",
-        "file": "fájl",
-        "type": "típus",
-        "publishDate": "Megjelenési dátum",
-        "expirationDate": "Lejárati dátum",
+        "file": "Fájl",
+        "type": "Típus",
+        "publishDate": "Közzététel dátuma",
+        "expirationDate": "Lejárat dátuma",
         "description": "Leírás",
-        "accounts": "Fiókok"
+        "accounts": "Fiókok",
+        "folder": "Mappa"
     },
     "links": {
         "accounts": "Fiókok",
-        "opportunities": "lehetőségek",
-        "leads": "Lead",
+        "opportunities": "Lehetőségek",
+        "folder": "Mappa",
+        "leads": "Leadek",
         "contacts": "Kapcsolatok"
     },
     "options": {
         "status": {
             "Active": "Aktív",
-            "Draft": "vázlat",
+            "Draft": "Piszkozat",
             "Expired": "Lejárt",
             "Canceled": "Törölve"
         },
         "type": {
             "Contract": "Szerződés",
+            "NDA": "Titoktartási megállapodás (NDA)",
+            "EULA": "Végfelhasználói licencszerződés (EULA)",
             "License Agreement": "Licencszerződés"
         }
     },
     "presetFilters": {
         "active": "Aktív",
-        "draft": "vázlat"
+        "draft": "Piszkozat"
     }
 }

@@ -1,0 +1,22 @@
+{
+    "labels": {
+        "Create Pipeline": "パイプラインを作成"
+    },
+    "fields": {
+        "order": "並び順",
+        "status": "状態",
+        "entityType": "エンティティタイプ",
+        "field": "フィールド",
+        "isAvailableForAll": "全員が利用可能",
+        "color": "色"
+    },
+    "links": {
+        "stages": "ステージ"
+    },
+    "options": {
+        "status": {
+            "Active": "アクティブ",
+            "Inactive": "非アクティブ"
+        }
+    }
+}

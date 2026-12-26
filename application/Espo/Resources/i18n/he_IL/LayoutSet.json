@@ -1,0 +1,9 @@
+{
+    "fields": {
+        "layoutList": "פריסות"
+    },
+    "labels": {
+        "Create LayoutSet": "צור ערכת פריסה",
+        "Edit Layouts": "ערוך פריסות"
+    }
+}

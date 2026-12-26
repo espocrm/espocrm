@@ -8,7 +8,7 @@
         "application": "Aplikace",
         "queueItem": "Položka fronty",
         "stringData": "Textová data",
-        "stringAdditionalData": "string Additional Data",
+        "stringAdditionalData": "Další textová data",
         "isTest": "Je Test"
     },
     "links": {
@@ -24,8 +24,8 @@
             "Opted Out": "Odhlášené",
             "Bounced": "Odmítnuté",
             "Clicked": "Kliknuté",
-            "Lead Created": "Vytvořeno stop",
-            "Opted In": "Příhlášené"
+            "Lead Created": "Potenciál vytvořen",
+            "Opted In": "Přihlášené"
         }
     },
     "labels": {

@@ -23,8 +23,8 @@
     },
     "options": {
         "status": {
-            "Planned": "Planeadas",
-            "Held": "Celebradas",
+            "Planned": "Planeada",
+            "Held": "Celebrada",
             "Not Held": "Sin celebrar"
         },
         "acceptanceStatus": {
@@ -57,7 +57,7 @@
     "messages": {
         "sendInvitationsToSelectedAttendees": "Se enviarán correos de invitación a los asistentes seleccionados.",
         "sendCancellationsToSelectedAttendees": "Se enviarán correos de cancelación a los asistentes seleccionados.",
-        "selectAcceptanceStatus": "Establece tu estado de aceptación.",
+        "selectAcceptanceStatus": "Establezca su estado de aceptación.",
         "nothingHasBeenSent": "No se ha enviado nada",
         "invitationsSentTo": "Se han enviado correos de invitación a: {recipients}.\n\nNo se pudieron enviar a: {failedRecipients}."
     }

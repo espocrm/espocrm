@@ -1,0 +1,15 @@
+{
+    "labels": {
+        "Create CurrencyRecordRate": "Döviz Kuru Oluştur"
+    },
+    "fields": {
+        "record": "Para Birimi",
+        "baseCode": "Temel",
+        "date": "Tarih",
+        "rate": "Kur",
+        "number": "Numara"
+    },
+    "links": {
+        "record": "Para Birimi"
+    }
+}

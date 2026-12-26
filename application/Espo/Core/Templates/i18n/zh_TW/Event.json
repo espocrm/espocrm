@@ -6,34 +6,34 @@
         "duration": "持續時間",
         "status": "狀態",
         "reminders": "提醒",
-        "dateStartDate": "結束日期 (全天)",
-        "dateEndDate": "是否全天",
-        "isAllDay": "預算貨幣"
+        "dateStartDate": "開始日期 (全天)",
+        "dateEndDate": "結束日期 (全天)",
+        "isAllDay": "全天"
     },
     "links": {
         "parent": "上層"
     },
     "options": {
         "status": {
-            "Planned": "己計劃",
-            "Held": "己保留",
-            "Not Held": "未保留"
+            "Planned": "已計劃",
+            "Held": "已舉行",
+            "Not Held": "未舉行"
         }
     },
     "labels": {
         "Create {entityType}": "建立{entityTypeTranslated}",
-        "Schedule {entityType}": "時間表{entityTypeTranslated}",
-        "Log {entityType}": "日誌{entityTypeTranslated}",
-        "Set Held": "設定保留",
-        "Set Not Held": "設定未保留"
+        "Schedule {entityType}": "排定{entityTypeTranslated}",
+        "Log {entityType}": "記錄{entityTypeTranslated}",
+        "Set Held": "設為已舉行",
+        "Set Not Held": "設為未舉行"
     },
     "massActions": {
-        "setHeld": "設定保留",
-        "setNotHeld": "設定未保留"
+        "setHeld": "設為已舉行",
+        "setNotHeld": "設為未舉行"
     },
     "presetFilters": {
-        "planned": "計劃",
-        "held": "保留",
+        "planned": "已計劃",
+        "held": "已舉行",
         "todays": "今天的"
     }
 }

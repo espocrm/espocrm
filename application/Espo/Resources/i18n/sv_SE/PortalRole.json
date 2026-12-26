@@ -1,7 +1,8 @@
 {
     "fields": {
-        "exportPermission": "Exportera behörigheter",
-        "massUpdatePermission": "Massuppdatera behörigheter"
+        "exportPermission": "Exportbehörighet",
+        "massUpdatePermission": "Behörighet för massuppdatering",
+        "fieldData": "Fältdata"
     },
     "links": {
         "users": "Användare"
@@ -11,5 +12,8 @@
         "Create PortalRole": "Skapa portalroll",
         "Scope Level": "Omfattningsnivå",
         "Field Level": "Fältnivå"
+    },
+    "messages": {
+        "cannotRemoveWithUsers": "Rollen kan inte tas bort eftersom den har användare."
     }
 }

@@ -1,15 +1,17 @@
 {
     "fields": {
         "name": "Név",
-        "version": "Változat",
+        "version": "Verzió",
         "description": "Leírás",
-        "isInstalled": "telepített"
+        "isInstalled": "Telepítve",
+        "checkVersionUrl": "Az új verziók ellenőrzéséhez használt URL"
     },
     "labels": {
         "Uninstall": "Eltávolítás",
         "Install": "Telepítés"
     },
     "messages": {
-        "uninstalled": "A (z) {name} bővítmény eltávolításra került"
+        "uninstalled": "A(z) {name} bővítmény eltávolításra került",
+        "fileExceedsMaxUploadSize": "A fájl mérete meghaladja a maximális feltöltési méretet ({maxSize}). Fontolja meg a `post_max_size` növelését, vagy telepítse a bővítményt a parancssorból (CLI)."
     }
 }

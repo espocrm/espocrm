@@ -1,6 +1,6 @@
 {
     "fields": {
-        "name": "Ім'я",
+        "name": "Назва",
         "description": "Опис",
         "entryCount": "Кількість записів",
         "optedOutCount": "Кількість користувачів, що зняли підписку",
@@ -10,14 +10,17 @@
         "includingActionList": "Включаючи",
         "excludingActionList": "Виключаючи",
         "targetStatus": "Цільовий статус",
-        "isOptedOut": "Відмовлено"
+        "isOptedOut": "Відмовлено",
+        "sourceCampaign": "Кампанія-джерело",
+        "category": "Категорія"
     },
     "links": {
         "accounts": "Контрагенти",
         "contacts": "Контакти",
         "leads": "Ліди",
         "campaigns": "Кампанії",
-        "massEmails": "Масові розсилки"
+        "massEmails": "Масові розсилки",
+        "category": "Категорія"
     },
     "options": {
         "type": {

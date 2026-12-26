@@ -1,12 +1,12 @@
 {
     "fields": {
-        "executeTime": "Utfør på",
+        "executeTime": "Utføres kl.",
         "executedAt": "Utført kl.",
         "startedAt": "Startet kl.",
         "attempts": "Forsøk igjen",
         "failedAttempts": "Mislykkede forsøk",
-        "scheduledJob": "Planlagte oppgaver",
-        "scheduledJobJob": "Planlagt jobbnåvn",
+        "scheduledJob": "Planlagt jobb",
+        "scheduledJobJob": "Navn på planlagt jobb",
         "targetType": "Måltype",
         "targetId": "Mål-ID",
         "number": "Nummer",
@@ -14,7 +14,7 @@
         "group": "Gruppe",
         "className": "Klassenavn",
         "targetGroup": "Målgruppe",
-        "job": "Oppgave"
+        "job": "Jobb"
     },
     "options": {
         "status": {

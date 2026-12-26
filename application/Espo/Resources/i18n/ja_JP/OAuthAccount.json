@@ -1,13 +1,13 @@
 {
     "labels": {
         "Create OAuthAccount": "OAuthアカウントを作成する",
-        "Connection": "繋がり"
+        "Connection": "接続"
     },
     "fields": {
         "provider": "プロバイダー",
         "hasAccessToken": "アクセストークンあり",
         "user": "ユーザー",
-        "providerIsActive": "プロバイダーはアクティブです",
+        "providerIsActive": "プロバイダーがアクティブ",
         "data": "データ"
     },
     "links": {

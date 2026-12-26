@@ -11,6 +11,7 @@
         "Install": "Yükle"
     },
     "messages": {
-        "uninstalled": "{name} eklentisi silindi"
+        "uninstalled": "{name} eklentisi silindi",
+        "fileExceedsMaxUploadSize": "Dosya boyutu, maksimum yükleme boyutu olan {maxSize} değerini aşıyor. `post_max_size` değerini artırmayı veya eklentiyi CLI üzerinden yüklemeyi düşünün."
     }
 }

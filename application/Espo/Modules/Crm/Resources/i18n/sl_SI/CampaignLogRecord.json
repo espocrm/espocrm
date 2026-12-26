@@ -2,9 +2,9 @@
     "fields": {
         "action": "Akcija",
         "actionDate": "Datum",
-        "data": "podatki",
+        "data": "Podatki",
         "campaign": "Kampanja",
-        "parent": "Tarča",
+        "parent": "Cilj",
         "object": "Objekt",
         "application": "Aplikacija",
         "queueItem": "Postavka čakalne vrste",
@@ -14,7 +14,7 @@
     },
     "links": {
         "queueItem": "Postavka čakalne vrste",
-        "parent": "starš",
+        "parent": "Nadrejeni zapis",
         "object": "Objekt",
         "campaign": "Kampanja"
     },
@@ -24,7 +24,7 @@
             "Opened": "Odprto",
             "Opted Out": "Izključeno",
             "Bounced": "Odbito",
-            "Clicked": "Kliknil",
+            "Clicked": "Kliknjeno",
             "Lead Created": "Potencialna stranka ustvarjena",
             "Opted In": "Prijavljeno"
         }
@@ -36,9 +36,9 @@
         "sent": "Poslano",
         "opened": "Odprto",
         "optedOut": "Izključeno",
+        "optedIn": "Prijavljeno",
         "bounced": "Odbito",
-        "clicked": "Kliknil",
-        "leadCreated": "Potencialna stranka ustvarjena",
-        "optedIn": "Prijavljeno"
+        "clicked": "Kliknjeno",
+        "leadCreated": "Potencialna stranka ustvarjena"
     }
 }

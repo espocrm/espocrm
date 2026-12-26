@@ -1,0 +1,27 @@
+{
+    "fields": {
+        "identifier": "Identifikátor",
+        "status": "Stav",
+        "client": "Klient",
+        "user": "Používateľ",
+        "expiresAt": "Platnosť do",
+        "scopes": "Rozsahy"
+    },
+    "links": {
+        "client": "Klient",
+        "user": "Používateľ"
+    },
+    "options": {
+        "status": {
+            "Active": "Aktívny",
+            "Revoked": "Odvolaný",
+            "Expired": "Vypršaný"
+        }
+    },
+    "massActions": {
+        "revoke": "Odvolať"
+    },
+    "messages": {
+        "massRevokeDone": "Odvolané: {count}"
+    }
+}

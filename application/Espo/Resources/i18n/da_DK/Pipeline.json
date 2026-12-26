@@ -1,0 +1,21 @@
+{
+    "labels": {
+        "Create Pipeline": "Opret pipeline"
+    },
+    "fields": {
+        "order": "Rækkefølge",
+        "entityType": "Entitetstype",
+        "field": "Felt",
+        "isAvailableForAll": "Tilgængelig for alle",
+        "color": "Farve"
+    },
+    "links": {
+        "stages": "Stadier"
+    },
+    "options": {
+        "status": {
+            "Active": "Aktiv",
+            "Inactive": "Inaktiv"
+        }
+    }
+}

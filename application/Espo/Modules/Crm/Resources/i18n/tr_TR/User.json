@@ -1,6 +1,7 @@
 {
     "fields": {
         "acceptanceStatus": "Kabul Durumu",
+        "acceptanceStatusMeetings": "Kabul Durumu (Toplantılar)",
         "acceptanceStatusCalls": "Kabul Durumu (Aramalar)"
     },
     "links": {

@@ -5,9 +5,9 @@
         "target": "ターゲット",
         "data": "データ",
         "status": "状態",
-        "processedAt": "処理場所",
-        "attempts": "試み",
-        "processAt": "プロセス"
+        "processedAt": "処理日時",
+        "attempts": "試行回数",
+        "processAt": "処理予定日時"
     },
     "links": {
         "webhook": "ウェブフック"
@@ -16,7 +16,7 @@
         "status": {
             "Pending": "保留中",
             "Success": "成功",
-            "Failed": "失敗した"
+            "Failed": "失敗"
         }
     }
 }

@@ -7,9 +7,9 @@
         "shippingAddress": "Dodacia adresa",
         "description": "Popis",
         "sicCode": "Sic kód",
-        "industry": "Priemysel",
+        "industry": "Odvetvie",
         "type": "Typ",
-        "contactRole": "Titul",
+        "contactRole": "Pracovná pozícia",
         "contactIsInactive": "Neaktívny",
         "campaign": "Kampaň",
         "targetLists": "Cieľové zoznamy",
@@ -35,6 +35,7 @@
     "options": {
         "type": {
             "Customer": "Zákazník",
+            "Investor": "Investor",
             "Reseller": "Predajca"
         },
         "industry": {
@@ -73,7 +74,7 @@
             "Publishing": "Vydavateľstvo",
             "Petroleum": "Ropa",
             "Real Estate": "Nehnuteľnosti",
-            "Retail": "Obchod",
+            "Retail": "Maloobchod",
             "Shipping": "Preprava",
             "Service": "Služby",
             "Support": "Podpora",
@@ -95,8 +96,12 @@
         "Set Primary": "Nastaviť primárny"
     },
     "presetFilters": {
-        "customers": "Zázazníci",
+        "customers": "Zákazníci",
         "partners": "Partneri",
         "recentlyCreated": "Naposledy vytvorený"
+    },
+    "tabs": {
+        "Account": "Organizácia",
+        "Support": "Podpora"
     }
 }

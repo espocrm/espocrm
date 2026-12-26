@@ -1,13 +1,24 @@
 {
     "fields": {
+        "type": "Τύπος",
         "validationFailures": "Σφάλματα επαλήθευσης",
+        "import": "Εισαγωγή",
+        "rowIndex": "Δείκτης Γραμμής",
+        "exportRowIndex": "Δείκτης Γραμμής Εξαγωγής",
+        "lineNumber": "Αριθμός Γραμμής",
+        "exportLineNumber": "Αριθμός Γραμμής Εξαγωγής",
+        "row": "Γραμμή",
         "entityType": "Τύπος Οντότητας"
     },
     "options": {
         "type": {
             "Validation": "Επικύρωση",
             "Access": "Πρόσβαση",
-            "Not-Found": "Δεν-Βρεθηκε"
+            "Not-Found": "Δεν Βρέθηκε"
         }
+    },
+    "tooltips": {
+        "lineNumber": "Αριθμός γραμμής στο αρχικό CSV.",
+        "exportLineNumber": "Αριθμός γραμμής στο CSV εξαγωγής."
     }
 }

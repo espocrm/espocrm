@@ -1,5 +1,29 @@
 {
+    "fields": {
+        "role": "Szerep",
+        "related": "Kapcsolódó",
+        "file": "Fájl",
+        "type": "Típus",
+        "field": "Mező",
+        "sourceId": "Forrás azonosítója",
+        "storage": "Tárhely",
+        "size": "Méret (bájt)",
+        "isBeingUploaded": "Feltöltés alatt"
+    },
+    "options": {
+        "role": {
+            "Attachment": "Melléklet",
+            "Inline Attachment": "Beágyazott melléklet",
+            "Import File": "Importfájl",
+            "Export File": "Exportfájl",
+            "Mail Merge": "Körlevél",
+            "Mass Pdf": "Tömeges PDF"
+        }
+    },
     "insertFromSourceLabels": {
         "Document": "Dokumentum beszúrása"
+    },
+    "presetFilters": {
+        "orphan": "Árva"
     }
 }

@@ -6,5 +6,8 @@
         "Add to Lead": "Pridať do prvého kontaktu",
         "Create Task": "Vytvoriť úlohu",
         "Create Case": "Vytvoriť prípad"
+    },
+    "fields": {
+        "tasks": "Úlohy"
     }
 }

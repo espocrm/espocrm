@@ -6,7 +6,7 @@
         "dateStart": "開始日",
         "dateEnd": "期日",
         "dateStartDate": "開始日（終日）",
-        "dateEndDate": "日付終了（終日）",
+        "dateEndDate": "終了日（終日）",
         "priority": "優先度",
         "description": "説明",
         "isOverdue": "期限が過ぎている",
@@ -14,19 +14,19 @@
         "dateCompleted": "完了日",
         "attachments": "添付ファイル",
         "reminders": "リマインダー",
-        "contact": "接触",
+        "contact": "連絡先",
         "originalEmail": "元のメール"
     },
     "links": {
         "attachments": "添付ファイル",
         "account": "アカウント",
-        "contact": "接触",
+        "contact": "連絡先",
         "email": "メール"
     },
     "options": {
         "status": {
-            "Not Started": "開始されていません",
-            "Started": "開始",
+            "Not Started": "未着手",
+            "Started": "開始済み",
             "Completed": "完了",
             "Canceled": "キャンセル",
             "Deferred": "延期"
@@ -41,14 +41,14 @@
     "labels": {
         "Create Task": "タスクを作成",
         "Complete": "完了",
-        "overdue": "延滞"
+        "overdue": "期限超過"
     },
     "presetFilters": {
-        "actual": "開ける",
+        "actual": "オープン",
         "completed": "完了",
         "deferred": "延期",
         "todays": "今日の",
-        "overdue": "延滞"
+        "overdue": "期限超過"
     },
     "nameOptions": {
         "replyToEmail": "メールに返信"

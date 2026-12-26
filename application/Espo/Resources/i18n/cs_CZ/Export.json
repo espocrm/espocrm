@@ -9,6 +9,9 @@
         "xlsxTitle": "Název"
     },
     "options": {
+        "format": {
+            "xlsx": "XLSX · Tabulka"
+        },
         "status": {
             "Pending": "Čekající",
             "Running": "Běžící",

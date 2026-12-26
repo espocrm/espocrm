@@ -1,0 +1,1 @@
+Size atandı: [{{entityType}}] {{name}}

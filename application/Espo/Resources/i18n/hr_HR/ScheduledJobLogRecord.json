@@ -1,5 +1,6 @@
 {
     "fields": {
+        "status": "Status",
         "executionTime": "Vrijeme izvršenja",
         "target": "Meta"
     }

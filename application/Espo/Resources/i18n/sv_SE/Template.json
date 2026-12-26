@@ -10,34 +10,44 @@
         "rightMargin": "Högermarginal",
         "bottomMargin": "Bottenmarginal",
         "printFooter": "Skriv ut sidfot",
-        "footerPosition": "Sidfot position",
-        "headerPosition": "Huvudposition",
+        "printHeader": "Skriv ut sidhuvud",
+        "footerPosition": "Sidfotens position",
+        "headerPosition": "Sidhuvudets position",
         "variables": "Tillgängliga platshållare",
         "pageOrientation": "Sidorientering",
         "pageFormat": "Pappersformat",
         "pageWidth": "Sidobredd (mm)",
         "pageHeight": "Sidohöjd (mm)",
-        "fontFace": "Typsnitt"
+        "fontFace": "Typsnitt",
+        "title": "Titel",
+        "style": "Stil",
+        "filename": "Filnamn"
     },
     "labels": {
         "Create Template": "Skapa mall"
     },
     "options": {
+        "status": {
+            "Active": "Aktiv",
+            "Inactive": "Inaktiv"
+        },
         "pageOrientation": {
-            "Portrait": "Porträtt",
-            "Landscape": "Landskap"
+            "Portrait": "Stående",
+            "Landscape": "Liggande"
         },
         "pageFormat": {
-            "Custom": "Anpassa"
+            "Custom": "Anpassat"
         },
         "placeholders": {
-            "pagebreak": "Radbrytning",
+            "pagebreak": "Sidbrytning",
             "today": "Idag (datum)",
             "now": "Nu (datum/tid)"
         }
     },
     "tooltips": {
-        "footer": "Använd {pageNumber} för att skriva ut sidnummret.",
+        "body": "Se [dokumentationen](https://docs.espocrm.com/user-guide/printing-to-pdf/#templates).\n\nAnvänd kodvyn för exakt redigering av uppmärkningen.\n\nYtterligare taggattribut:\n- `x-if`\n- `iterate`",
+        "filename": "Ett valfritt filnamn. Enhetens attribut kan användas som platshållare.\n\nYtterligare platshållare:\n- `{{today}}`\n\nExempel:\n`Document_{{today}}_{{name}}`",
+        "footer": "Använd {pageNumber} för att skriva ut sidnumret.",
         "variables": "Kopiera och klistra in nödvändig platshållare till sidhuvud, innehåll eller sidfot."
     }
 }

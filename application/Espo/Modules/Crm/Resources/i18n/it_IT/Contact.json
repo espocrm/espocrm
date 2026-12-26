@@ -10,8 +10,10 @@
         "opportunityRole": "Ruolo Opportunità",
         "accountRole": "Titolo",
         "description": "Descrizione",
+        "campaign": "Campagna",
         "targetLists": "Liste di Destinazione",
         "targetList": "Lista di Destinazione",
+        "portalUser": "Utente Portale",
         "hasPortalUser": "Ha un Utente Portale",
         "originalLead": "Lead originale",
         "acceptanceStatus": "Stato Accettazione",
@@ -29,7 +31,7 @@
         "account": "Account (Primario)",
         "accounts": "Account",
         "casesPrimary": "Casi (Primario)",
-        "tasksPrimary": "Attività (espanso)",
+        "tasksPrimary": "Compiti (ampliato)",
         "opportunitiesPrimary": "Opportunità (Primaria)",
         "portalUser": "Utente Portale",
         "originalLead": "Lead originale",
@@ -47,6 +49,6 @@
     "presetFilters": {
         "portalUsers": "Utenti Portale",
         "notPortalUsers": "Utenti Non Portale",
-        "accountActive": "Attivo"
+        "accountActive": "Relazione Attiva"
     }
 }

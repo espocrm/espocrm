@@ -1,48 +1,53 @@
 {
     "labels": {
-        "Converted To": "Pretvoriti u",
-        "Create Lead": "Napravi izvor",
-        "Convert": "Pretvoriti",
+        "Converted To": "Pretvoreno u",
+        "Create Lead": "Napravi potencijalnog klijenta",
+        "Convert": "Pretvori",
         "convert": "pretvori"
     },
     "fields": {
         "name": "Ime",
-        "emailAddress": "E-mail",
-        "title": "Naslov",
+        "emailAddress": "E-pošta",
+        "title": "Radno mesto",
         "website": "Sajt",
         "phoneNumber": "Telefon",
-        "accountName": "Ime stranke",
+        "accountName": "Naziv kompanije",
         "doNotCall": "Ne zovi",
         "address": "Adresa",
-        "source": "Potiče od",
+        "status": "Status",
+        "source": "Izvor",
         "opportunityAmount": "Vrednost prilike",
         "opportunityAmountConverted": "Vrednost prilike (konvertovano)",
         "description": "Opis",
-        "createdAccount": "Pravno lice",
+        "createdAccount": "Kompanija",
         "createdContact": "Kontakt",
         "createdOpportunity": "Prilika",
+        "convertedAt": "Konvertovano u",
         "campaign": "Kampanja",
         "targetLists": "Liste meta",
         "targetList": "Lista meta",
         "industry": "Industrija",
         "acceptanceStatus": "Status prihvatanja",
-        "opportunityAmountCurrency": "Iznos prilike u valuti",
-        "acceptanceStatusMeetings": "Status prihvatanja (Ročišta)",
-        "acceptanceStatusCalls": "Status prihvatanja (pozivi)"
+        "opportunityAmountCurrency": "Valuta iznosa prilike",
+        "acceptanceStatusMeetings": "Status prihvatanja (sastanci)",
+        "acceptanceStatusCalls": "Status prihvatanja (pozivi)",
+        "originalEmail": "Originalna e-poruka",
+        "pipeline": "Levak"
     },
     "links": {
         "targetLists": "Liste meta",
         "campaignLogRecords": "Dnevnik kampanje",
         "campaign": "Kampanja",
-        "createdAccount": "Pravno lice",
+        "createdAccount": "Kompanija",
         "createdContact": "Kontakt",
         "createdOpportunity": "Prilika",
         "cases": "Predmeti",
-        "documents": "Dokumenti"
+        "documents": "Dokumenti",
+        "pipeline": "Levak"
     },
     "options": {
         "status": {
-            "New": "Novo",
+            "New": "Novi",
             "Assigned": "Dodeljen",
             "In Process": "U procesu",
             "Converted": "Konvertovan",
@@ -51,8 +56,9 @@
         },
         "source": {
             "Call": "Poziv",
-            "Email": "E-mail",
-            "Existing Customer": "Postojeći kupac",
+            "Email": "E-pošta",
+            "Existing Customer": "Postojeći klijent",
+            "Partner": "Partner",
             "Public Relations": "Odnosi sa javnošću",
             "Web Site": "Sajt",
             "Campaign": "Kampanja",
@@ -60,8 +66,8 @@
         }
     },
     "presetFilters": {
-        "active": "Aktivan",
-        "actual": "Aktuelan",
-        "converted": "konvertovan"
+        "active": "Aktivni",
+        "actual": "Otvoreni",
+        "converted": "Konvertovani"
     }
 }

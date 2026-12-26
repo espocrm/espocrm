@@ -1,0 +1,10 @@
+{
+    "labels": {
+        "Create KnowledgeBaseCategory": "צור קטגוריה",
+        "Manage Categories": "נהל קטגוריות",
+        "Articles": "מאמרים"
+    },
+    "links": {
+        "articles": "מאמרים"
+    }
+}

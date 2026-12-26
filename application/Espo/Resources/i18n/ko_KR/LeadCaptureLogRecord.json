@@ -1,0 +1,14 @@
+{
+    "fields": {
+        "number": "번호",
+        "data": "데이터",
+        "target": "대상",
+        "leadCapture": "잠재 고객 캡처",
+        "createdAt": "입력 시간",
+        "isCreated": "잠재 고객 생성 여부"
+    },
+    "links": {
+        "leadCapture": "잠재 고객 캡처",
+        "target": "대상"
+    }
+}

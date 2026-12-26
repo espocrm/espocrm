@@ -2,48 +2,75 @@
     "fields": {
         "name": "Név",
         "status": "Állapot",
-        "host": "Házigazda",
+        "host": "Kiszolgáló",
         "username": "Felhasználónév",
         "password": "Jelszó",
-        "port": "Kikötő",
+        "port": "Port",
         "monitoredFolders": "Figyelt mappák",
-        "fetchSince": "Fetch As",
-        "emailAddress": "Email cím",
-        "sentFolder": "Elküldött mappa",
+        "security": "Biztonság",
+        "fetchSince": "Letöltés ettől",
+        "emailAddress": "E-mail cím",
+        "sentFolder": "Elküldött elemek mappája",
         "storeSentEmails": "Elküldött e-mailek tárolása",
-        "keepFetchedEmailsUnread": "A letöltött e-mailek olvasatlanok maradjanak",
-        "emailFolder": "Tegye be a mappába",
-        "useImap": "E-mailek lekérése",
+        "keepFetchedEmailsUnread": "A letöltött e-mailek maradjanak olvasatlanok",
+        "emailFolder": "Áthelyezés mappába",
+        "connectedAt": "Csatlakozás ideje",
+        "useImap": "E-mailek letöltése",
         "useSmtp": "SMTP használata",
-        "smtpHost": "SMTP fogadó",
-        "smtpPort": "SMTP port",
-        "smtpAuth": "SMTP hitelesítés",
-        "smtpSecurity": "SMTP biztonság",
-        "smtpUsername": "SMTP felhasználónév",
-        "smtpPassword": "SMTP jelszó"
+        "smtpHost": "SMTP-kiszolgáló",
+        "smtpPort": "SMTP-port",
+        "smtpAuth": "SMTP-hitelesítés",
+        "smtpSecurity": "SMTP-biztonság",
+        "smtpAuthMechanism": "SMTP-hitelesítési mechanizmus",
+        "smtpUsername": "SMTP-felhasználónév",
+        "smtpPassword": "SMTP-jelszó",
+        "folderMap": "Mappák megfeleltetése"
     },
     "links": {
         "filters": "Szűrők",
-        "emails": "e-mailek"
+        "emails": "E-mailek"
     },
     "options": {
         "status": {
             "Active": "Aktív",
-            "Inactive": "tétlen"
+            "Inactive": "Inaktív"
+        },
+        "smtpAuthMechanism": {
+            "plain": "PLAIN",
+            "login": "LOGIN",
+            "crammd5": "CRAM-MD5"
+        },
+        "smtpSecurity": {
+            "SSL": "SSL/TLS",
+            "TLS": "STARTTLS"
+        },
+        "security": {
+            "SSL": "SSL/TLS",
+            "TLS": "STARTTLS"
         }
     },
     "labels": {
         "Create EmailAccount": "E-mail fiók létrehozása",
+        "IMAP": "IMAP",
         "Main": "Fő",
-        "Test Connection": "Vizsgálati kapcsolat",
-        "Send Test Email": "Küldjön e-mailt"
+        "Test Connection": "Kapcsolat tesztelése",
+        "Send Test Email": "Teszt e-mail küldése",
+        "SMTP": "SMTP"
+    },
+    "presetFilters": {
+        "active": "Aktív"
     },
     "messages": {
-        "couldNotConnectToImap": "Nem sikerült csatlakozni az IMAP kiszolgálóhoz",
-        "connectionIsOk": "A kapcsolat rendben van"
+        "resetFetchData": "Az e-mailek a megadott dátumtól kezdve újra le lesznek töltve. A meglévő e-mailek nem duplikálódnak.",
+        "noFolder": "A megfeleltetett mappa nem létezik.",
+        "couldNotConnectToImap": "Nem sikerült csatlakozni az IMAP-kiszolgálóhoz",
+        "connectionIsOk": "A kapcsolat rendben van",
+        "imapNotConnected": "Nem sikerült csatlakozni az [IMAP-fiókhoz](#EmailAccount/view/{id})."
     },
     "tooltips": {
-        "monitoredFolders": "A több mappát vesszővel kell elválasztani.\n\nHozzáadhat egy \"Elküldött\" mappát a külső e-mail kliensnek küldött e-mailek szinkronizálásához.",
-        "storeSentEmails": "Az elküldött e-maileket az IMAP szerveren tárolja. Az e-mail cím mezőjének meg kell egyeznie a cím e-mailjeivel."
+        "useSmtp": "E-mailek küldésének lehetősége.",
+        "emailAddress": "A felhasználó rekordjában (hozzárendelt felhasználó) ugyanennek az e-mail címnek kell szerepelnie ahhoz, hogy ezt az e-mail fiókot küldésre használhassa.",
+        "monitoredFolders": "Válassza ki az importálandó IMAP-mappákat. Igény szerint hozzárendelheti őket az Espo mappáihoz.\n\nHozzáadhatja az 'Elküldött' mappát is a külső levelezőprogramból küldött e-mailek szinkronizálásához.",
+        "storeSentEmails": "Az elküldött e-mailek az IMAP-kiszolgálón lesznek tárolva. Az E-mail cím mezőnek meg kell egyeznie azzal a címmel, amelyről az e-maileket küldi."
     }
 }

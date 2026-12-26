@@ -1,20 +1,23 @@
 {
     "fields": {
-        "post": "Yayınla",
+        "post": "Gönderi",
         "attachments": "Ekler",
         "targetType": "Hedef",
         "teams": "Takımlar",
         "users": "Kullanıcılar",
         "portals": "Portaller",
         "type": "Tip",
+        "isGlobal": "Genel mi?",
+        "isInternal": "Dahili mi (dahili kullanıcılar için)",
+        "isPinned": "Sabitlenmiş mi?",
         "related": "İlgili",
-        "createdByGender": "Cinsiyete Göre Oluşturuldu",
+        "createdByGender": "Oluşturanın Cinsiyeti",
         "data": "Veri",
         "number": "Numara"
     },
     "filters": {
         "all": "Hepsi",
-        "posts": "Yazılar",
+        "posts": "Gönderiler",
         "updates": "Güncellemeler",
         "activity": "Aktivite"
     },
@@ -32,23 +35,33 @@
             "CreateRelated": "İlgili Oluştur",
             "Update": "Güncelleme",
             "Status": "Durum",
-            "Assign": "Atanmış",
-            "Relate": "İlgili",
-            "Unrelate": "İlgiliyi Kaldır",
+            "Assign": "Atama",
+            "Relate": "İlişkilendirme",
+            "Unrelate": "İlişkiyi Kaldırma",
             "EmailReceived": "Eposta Alındı",
             "EmailSent": "Eposta Gönderildi"
         }
     },
     "labels": {
-        "View Posts": "Eposta Görüntüleme",
-        "View Activity": "Aktivite Görüntüleme"
+        "View Posts": "Gönderileri Görüntüle",
+        "View Attachments": "Ekleri Görüntüle",
+        "View Activity": "Aktiviteyi Görüntüle",
+        "Pin": "Sabitle",
+        "Unpin": "Sabitlemeyi Kaldır",
+        "Pinned": "Sabitlenmiş",
+        "Quote Reply": "Alıntılayarak Yanıtla"
     },
     "messages": {
-        "writeMessage": "Mesajınızı buraya yazınız"
+        "writeMessage": "Mesajınızı buraya yazınız",
+        "pinnedMaxCountExceeded": "Daha fazla not sabitlenemiyor. İzin verilen maksimum sayı {count}."
     },
     "links": {
         "portals": "Portaller",
         "attachments": "Ekler",
+        "superParent": "En Üst Kayıt",
         "related": "İlgili"
+    },
+    "otherFields": {
+        "to": "Kime"
     }
 }

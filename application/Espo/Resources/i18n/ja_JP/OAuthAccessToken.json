@@ -1,0 +1,27 @@
+{
+    "fields": {
+        "identifier": "識別子",
+        "status": "状態",
+        "client": "クライアント",
+        "user": "ユーザー",
+        "expiresAt": "有効期限",
+        "scopes": "スコープ"
+    },
+    "links": {
+        "client": "クライアント",
+        "user": "ユーザー"
+    },
+    "options": {
+        "status": {
+            "Active": "アクティブ",
+            "Revoked": "取り消し済み",
+            "Expired": "期限切れ"
+        }
+    },
+    "massActions": {
+        "revoke": "取り消す"
+    },
+    "messages": {
+        "massRevokeDone": "{count} 件を取り消しました"
+    }
+}

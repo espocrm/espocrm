@@ -2,59 +2,71 @@
     "fields": {
         "name": "Ime",
         "emailAddress": "Email naslov",
+        "team": "Ciljna ekipa",
         "status": "Stanje",
         "assignToUser": "Dodeli uporabniku",
         "host": "Gostitelj",
         "username": "Uporabniško ime",
         "password": "Geslo",
-        "port": "Pristanišče",
+        "port": "Vrata",
         "monitoredFolders": "Nadzorovane mape",
         "trashFolder": "Mapa za smeti",
+        "security": "Varnost",
         "createCase": "Ustvari primer",
         "reply": "Samodejni odgovor",
         "caseDistribution": "Distribucija primerov",
         "replyEmailTemplate": "Predloga za odgovor na e-pošto",
-        "replyFromAddress": "Odgovor z naslova",
+        "replyFromAddress": "Naslov pošiljatelja odgovora",
         "replyToAddress": "Naslov za odgovor",
-        "replyFromName": "Odgovori od imena",
+        "replyFromName": "Ime pošiljatelja odgovora",
         "targetUserPosition": "Ciljni položaj uporabnika",
         "fetchSince": "Pridobi od",
         "addAllTeamUsers": "Za vse uporabnike ekipe",
-        "team": "Ciljna ekipa",
         "teams": "Ekipe",
-        "sentFolder": "Poslana mapa",
+        "sentFolder": "Mapa poslanih",
         "storeSentEmails": "Shranjujte poslana e-poštna sporočila",
+        "keepFetchedEmailsUnread": "Ohranite pridobljena e-poštna sporočila neprebrana",
+        "connectedAt": "Povezano ob",
+        "excludeFromReply": "Izključi iz odgovora",
+        "useImap": "Pridobi e-pošto",
         "useSmtp": "Uporabi SMTP",
         "smtpHost": "Gostitelj SMTP",
         "smtpPort": "Vrata SMTP",
         "smtpAuth": "SMTP Auth",
         "smtpSecurity": "Varnost SMTP",
+        "smtpAuthMechanism": "Mehanizem avtentikacije SMTP",
         "smtpUsername": "Uporabniško ime SMTP",
         "smtpPassword": "Geslo SMTP",
-        "fromName": "Od imena",
+        "fromName": "Ime pošiljatelja",
         "smtpIsShared": "SMTP je v skupni rabi",
         "smtpIsForMassEmail": "SMTP je namenjen množični e-pošti",
-        "useImap": "Pridobi e-pošto",
-        "keepFetchedEmailsUnread": "Ohranite pridobljena e-poštna sporočila neprebrana",
-        "smtpAuthMechanism": "Avtoristični mehanizem SMTP",
-        "security": "Varnost"
+        "groupEmailFolder": "Skupinska e-poštna mapa",
+        "isSystem": "Je sistemski"
     },
     "tooltips": {
-        "reply": "Obvesti pošiljatelje e-pošte, da je njihova e-pošta prejeta. Določenemu prejemniku bo v določenem časovnem obdobju poslano samo eno e-poštno sporočilo, da se prepreči zankanje.",
+        "isSystem": "Je sistemski e-poštni račun.",
+        "useSmtp": "Možnost pošiljanja e-pošte.",
+        "reply": "Obvesti pošiljatelje e-pošte, da je njihova e-pošta prejeta.\n\n Določenemu prejemniku bo v določenem časovnem obdobju poslano samo eno e-poštno sporočilo, da se prepreči zankanje.",
+        "createCase": "Samodejno ustvari primere iz dohodne e-pošte.",
+        "replyToAddress": "Če želite, da odgovori prispejo na ta e-poštni račun, navedite njegov e-poštni naslov.",
         "caseDistribution": "Kako bodo primeri dodeljeni. Dodeljeno neposredno uporabniku ali ekipi.",
-        "assignToUser": "Uporabniški primeri bodo dodeljeni.",
-        "team": "Primeri ekipe bodo dodeljeni.",
-        "teams": "E-poštni naslovi ekip bodo dodeljeni.",
+        "assignToUser": "Uporabnik, ki mu bodo dodeljeni primeri.",
+        "team": "Ekipa, ki ji bodo dodeljeni primeri.",
+        "teams": "Ekipe, ki jim bodo dodeljena e-poštna sporočila.",
+        "targetUserPosition": "Primeri bodo razdeljeni med uporabnike z določenim položajem.",
         "addAllTeamUsers": "E-poštna sporočila bodo prikazana v mapi »Prejeto« vseh uporabnikov določenih ekip.",
-        "targetUserPosition": "Uporabnikom z določenim položajem bodo razdeljeni kovčki.",
         "monitoredFolders": "Več map je treba ločiti z vejico.",
+        "smtpIsShared": "Če je označeno, bodo lahko uporabniki pošiljali e-pošto prek tega SMTP. Razpoložljivost določajo vloge z dovoljenjem za skupinski e-poštni račun.",
+        "smtpIsForMassEmail": "Če je označeno, bo SMTP na voljo za množično e-pošto.",
         "storeSentEmails": "Poslana e-pošta bo shranjena na strežniku IMAP.",
-        "useSmtp": "Možnost pošiljanja e-pošte."
+        "groupEmailFolder": "Dohodno e-pošto daj v skupinsko mapo.",
+        "excludeFromReply": "Pri odgovarjanju na e-pošto, poslano na naslov tega računa, njegov e-poštni naslov ne bo dodan v CC.\n\nUpoštevajte, da bo z omogočitvijo tega parametra e-poštni naslov računa viden uporabnikom, ki lahko pošiljajo e-pošto."
     },
     "links": {
         "filters": "Filtri",
         "emails": "E-poštna sporočila",
-        "assignToUser": "Dodeli uporabniku"
+        "assignToUser": "Dodeli uporabniku",
+        "groupEmailFolder": "Skupinska e-poštna mapa"
     },
     "options": {
         "status": {
@@ -64,12 +76,12 @@
         "caseDistribution": {
             "": "Noben",
             "Direct-Assignment": "Neposredna dodelitev",
-            "Round-Robin": "Robin-Robin",
+            "Round-Robin": "Krožno",
             "Least-Busy": "Najmanj zaseden"
         },
         "smtpAuthMechanism": {
-            "plain": "NAVADNO",
-            "login": "VPIŠI SE",
+            "plain": "PLAIN",
+            "login": "LOGIN",
             "crammd5": "CRAM-MD5"
         }
     },
@@ -80,6 +92,7 @@
         "Main": "Glavni"
     },
     "messages": {
-        "couldNotConnectToImap": "Ni bilo mogoče vzpostaviti povezave s strežnikom IMAP"
+        "couldNotConnectToImap": "Ni bilo mogoče vzpostaviti povezave s strežnikom IMAP",
+        "imapNotConnected": "Povezave s skupinskim [računom IMAP](#InboundEmail/view/{id}) ni bilo mogoče vzpostaviti."
     }
 }

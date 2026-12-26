@@ -1,6 +1,6 @@
 {
     "fields": {
-        "name": "Ім'я",
+        "name": "Назва",
         "account": "Контрагент",
         "stage": "Стадія",
         "amount": "Сума",
@@ -32,11 +32,11 @@
             "Qualification": "Кваліфікація",
             "Proposal": "Пропозиція",
             "Negotiation": "Переговори",
-            "Needs Analysis": "Вимагає аналізу",
-            "Value Proposition": "Цінова пропозиція",
+            "Needs Analysis": "Аналіз потреб",
+            "Value Proposition": "Ціннісна пропозиція",
             "Id. Decision Makers": "Визначення осіб, що приймають рішення",
             "Perception Analysis": "Аналіз сприйняття",
-            "Proposal/Price Quote": "Квота пропозицій/цін",
+            "Proposal/Price Quote": "Пропозиція/розрахунок ціни",
             "Negotiation/Review": "Переговори/перегляд",
             "Closed Won": "Закрито переможно",
             "Closed Lost": "Закрито провалом"
@@ -46,7 +46,7 @@
         "Create Opportunity": "Створити угоду"
     },
     "presetFilters": {
-        "open": "Відкрити",
+        "open": "Відкриті",
         "won": "Переможні",
         "lost": "Втрачені"
     }

@@ -6,7 +6,7 @@
         "type": "Tipo",
         "startDate": "Fecha de Inicio",
         "endDate": "Fecha de Fin",
-        "targetLists": "Lista de Intereses",
+        "targetLists": "Listas de Intereses",
         "excludingTargetLists": "Listas de Intereses Excluidas",
         "sentCount": "Enviado",
         "openedCount": "Abierto",
@@ -51,7 +51,7 @@
             "Television": "Televisión",
             "Radio": "Radio",
             "Newsletter": "Boletín",
-            "Mail": "Correo"
+            "Mail": "Correo postal"
         },
         "status": {
             "Planning": "Planificación",

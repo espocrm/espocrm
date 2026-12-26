@@ -1,1 +1,24 @@
-{}
+{
+    "fields": {
+        "type": "Vrsta",
+        "validationFailures": "Napake pri preverjanju",
+        "import": "Uvoz",
+        "rowIndex": "Indeks vrstice",
+        "exportRowIndex": "Indeks vrstice v izvozu",
+        "lineNumber": "Številka vrstice",
+        "exportLineNumber": "Številka vrstice v izvozu",
+        "row": "Vrstica",
+        "entityType": "Vrsta entitete"
+    },
+    "options": {
+        "type": {
+            "Validation": "Preverjanje veljavnosti",
+            "Access": "Dostop",
+            "Not-Found": "Ni najdeno"
+        }
+    },
+    "tooltips": {
+        "lineNumber": "Številka vrstice v izvirni datoteki CSV.",
+        "exportLineNumber": "Številka vrstice v izvoženi datoteki CSV."
+    }
+}

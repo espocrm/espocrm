@@ -7,23 +7,21 @@
         "contacts": "Kontakter",
         "priority": "Prioritet",
         "description": "Beskrivelse",
-        "inboundEmail": "Epostkonto for gruppe",
-        "lead": "Ledetråd",
+        "inboundEmail": "E-postkonto for gruppe",
         "attachments": "Vedlegg",
         "originalEmail": "Opprinnelig e-post",
         "isInternal": "Skjult fra portalen"
     },
     "links": {
-        "inboundEmail": "Epostkonto for gruppe",
+        "inboundEmail": "E-postkonto for gruppe",
         "account": "Konto",
         "contact": "Kontakt (primær)",
         "Contacts": "Kontakter",
         "meetings": "Møter",
         "calls": "Samtaler",
         "tasks": "Gjøremål",
-        "emails": "Eposter",
+        "emails": "E-poster",
         "articles": "Kunnskapsbaseartikler",
-        "lead": "Ledetråd",
         "attachments": "Vedlegg"
     },
     "options": {
@@ -33,7 +31,7 @@
             "Pending": "Venter",
             "Closed": "Lukket",
             "Rejected": "Avslått",
-            "Duplicate": "Dupliser"
+            "Duplicate": "Duplikat"
         },
         "priority": {
             "Low": "Lav",

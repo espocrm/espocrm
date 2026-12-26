@@ -1,0 +1,10 @@
+{
+    "links": {
+        "targetLists": "대상 목록"
+    },
+    "fields": {
+        "acceptanceStatus": "참석 여부",
+        "acceptanceStatusMeetings": "미팅 참석 여부",
+        "acceptanceStatusCalls": "통화 참석 여부"
+    }
+}

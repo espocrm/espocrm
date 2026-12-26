@@ -1,12 +1,25 @@
 {
     "fields": {
+        "url": "URL",
+        "action": "Ενέργεια",
         "urlToUse": "Κώδικας προς εισαγωγή αντί URL",
+        "message": "Μήνυμα",
         "campaign": "Καμπάνια"
     },
     "links": {
         "campaign": "Καμπάνια"
     },
     "labels": {
-        "Create CampaignTrackingUrl": "Δημιουργία Tracking URL"
+        "Create CampaignTrackingUrl": "Δημιουργία Συνδέσμου Παρακολούθησης"
+    },
+    "options": {
+        "action": {
+            "Redirect": "Ανακατεύθυνση",
+            "Show Message": "Εμφάνιση Μηνύματος"
+        }
+    },
+    "tooltips": {
+        "url": "Ο παραλήπτης θα ανακατευθυνθεί σε αυτή την τοποθεσία αφού ακολουθήσει τον σύνδεσμο.",
+        "message": "Το μήνυμα θα εμφανιστεί στον παραλήπτη αφού ακολουθήσει τον σύνδεσμο. Υποστηρίζεται Markdown."
     }
 }

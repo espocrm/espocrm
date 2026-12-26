@@ -1,28 +1,28 @@
 {
     "fields": {
         "status": "Stanje",
-        "executeTime": "Izvedite At",
-        "attempts": "Poskusi levo",
-        "failedAttempts": "Neuspeli poskusi",
-        "scheduledJob": "Načrtovano delo",
-        "data": "podatki",
-        "scheduledJobJob": "Ime načrtovanega opravila",
-        "executedAt": "Usmrčen na",
+        "executeTime": "Izvedi ob",
+        "executedAt": "Izvedeno ob",
         "startedAt": "Začetek ob",
+        "attempts": "Preostali poskusi",
+        "failedAttempts": "Neuspeli poskusi",
+        "scheduledJob": "Načrtovano opravilo",
+        "scheduledJobJob": "Ime načrtovanega opravila",
+        "data": "Podatki",
         "targetType": "Ciljna vrsta",
         "targetId": "Ciljni ID",
-        "number": "številka",
+        "number": "Številka",
         "queue": "Čakalna vrsta",
-        "job": "delo",
-        "group": "skupina",
+        "group": "Skupina",
         "className": "Ime razreda",
-        "targetGroup": "Ciljna skupina"
+        "targetGroup": "Ciljna skupina",
+        "job": "Opravilo"
     },
     "options": {
         "status": {
-            "Pending": "V teku",
+            "Pending": "Na čakanju",
             "Success": "Uspeh",
-            "Running": "tek",
+            "Running": "Se izvaja",
             "Failed": "Ni uspelo"
         }
     }

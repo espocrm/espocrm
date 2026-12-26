@@ -1,0 +1,24 @@
+{
+    "fields": {
+        "type": "Vrsta",
+        "validationFailures": "Neuspjele validacije",
+        "import": "Uvoz",
+        "rowIndex": "Indeks reda",
+        "exportRowIndex": "Indeks reda izvoza",
+        "lineNumber": "Broj retka",
+        "exportLineNumber": "Broj retka izvoza",
+        "row": "Red",
+        "entityType": "Vrsta entiteta"
+    },
+    "options": {
+        "type": {
+            "Validation": "Validacija",
+            "Access": "Pristup",
+            "Not-Found": "Nije pronađeno"
+        }
+    },
+    "tooltips": {
+        "lineNumber": "Broj retka u izvornom CSV-u.",
+        "exportLineNumber": "Broj retka u izvezenom CSV-u."
+    }
+}

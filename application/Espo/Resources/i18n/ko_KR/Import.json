@@ -1,0 +1,112 @@
+{
+    "labels": {
+        "Revert Import": "가져오기 되돌리기",
+        "Return to Import": "가져오기로 돌아가기",
+        "Run Import": "가져오기 실행",
+        "Back": "뒤로",
+        "Field Mapping": "필드 매핑",
+        "Default Values": "기본값",
+        "Add Field": "필드 추가",
+        "Created": "생성됨",
+        "Updated": "업데이트됨",
+        "Result": "결과",
+        "Show records": "기록 표시",
+        "Remove Duplicates": "중복 제거",
+        "importedCount": "가져옴(개수)",
+        "duplicateCount": "중복(개수)",
+        "updatedCount": "업데이트됨(개수)",
+        "Create Only": "생성만",
+        "Create and Update": "생성 및 업데이트",
+        "Update Only": "업데이트만",
+        "Update by": "업데이트 기준",
+        "Set as Not Duplicate": "중복되지 않음으로 설정",
+        "File (CSV)": "파일(CSV)",
+        "First Row Value": "첫 번째 행 값",
+        "Skip": "건너뛰기",
+        "Header Row Value": "헤더 행 값",
+        "Field": "필드",
+        "What to Import?": "무엇을 가져올까요?",
+        "Entity Type": "엔터티 유형",
+        "What to do?": "수행할 작업",
+        "Header Row": "머리글 행",
+        "Person Name Format": "사람 이름 형식",
+        "John Smith": "존 스미스",
+        "Smith John": "스미스 존",
+        "Smith, John": "스미스, 존",
+        "Field Delimiter": "필드 구분 기호",
+        "Date Format": "날짜 형식",
+        "Decimal Mark": "소수점 기호",
+        "Text Qualifier": "텍스트 한정자",
+        "Time Format": "시간 형식",
+        "Currency": "통화",
+        "Preview": "미리보기",
+        "Next": "다음",
+        "Step 1": "1단계",
+        "Step 2": "2단계",
+        "Double Quote": "큰따옴표",
+        "Single Quote": "작은따옴표",
+        "Imported": "가져옴",
+        "Duplicates": "중복",
+        "Skip searching for duplicates": "중복 검색 건너뛰기",
+        "Timezone": "시간대",
+        "Remove Import Log": "가져오기 로그 제거",
+        "New Import": "새 가져오기",
+        "Import Results": "가져오기 결과",
+        "Silent Mode": "사일런트 모드",
+        "New import with same params": "동일한 매개변수를 사용하여 새 가져오기",
+        "Run Manually": "수동으로 실행",
+        "Export": "내보내기",
+        "Parameters": "매개변수"
+    },
+    "messages": {
+        "utf8": "UTF-8로 인코딩되어야 합니다.",
+        "duplicatesRemoved": "중복 항목이 제거되었습니다.",
+        "inIdle": "유휴 상태에서 실행(빅 데이터의 경우 cron을 통해)",
+        "revert": "이렇게 하면 가져온 모든 기록이 영구적으로 제거됩니다.",
+        "removeDuplicates": "중복으로 인식된 가져온 모든 기록을 영구적으로 제거합니다.",
+        "confirmRevert": "이렇게 하면 가져온 모든 기록이 영구적으로 제거됩니다. 확실합니까?",
+        "confirmRemoveDuplicates": "중복으로 인식된 가져온 모든 기록을 영구적으로 제거합니다. 확실합니까?",
+        "removeImportLog": "가져오기 로그가 제거됩니다. 가져온 모든 기록은 보관됩니다. 가져오기가 괜찮다고 확신하는 경우 사용하세요.",
+        "confirmRemoveImportLog": "가져오기 로그가 제거됩니다. 가져온 모든 기록은 보관됩니다. 가져오기 결과는 되돌릴 수 없습니다. 확실합니까?",
+        "importRunning": "가져오기 실행 중...",
+        "noErrors": "오류 없음"
+    },
+    "fields": {
+        "file": "파일",
+        "entityType": "엔터티 유형",
+        "imported": "가져온 레코드",
+        "duplicates": "중복 기록",
+        "updated": "업데이트된 기록",
+        "status": "상태"
+    },
+    "options": {
+        "status": {
+            "Failed": "실패",
+            "In Process": "처리 중",
+            "Complete": "완료",
+            "Standby": "대기",
+            "Pending": "대기"
+        },
+        "personNameFormat": {
+            "f l": "이름 성",
+            "l f": "성 이름",
+            "f m l": "이름 중간 이름 성",
+            "l f m": "성 이름 중간 이름",
+            "l, f": "성, 이름"
+        }
+    },
+    "strings": {
+        "commandToRun": "실행 명령(CLI에서)",
+        "saveAsDefault": "기본값으로 저장"
+    },
+    "tooltips": {
+        "manualMode": "선택한 경우 CLI에서 수동으로 가져오기를 실행해야 합니다. 가져오기를 설정한 후 명령이 표시됩니다.",
+        "silentMode": "저장 후 스크립트의 대부분을 건너뛰고 활동 피드 노트가 생성되지 않습니다. 가져오기가 더 빠르게 실행됩니다."
+    },
+    "links": {
+        "errors": "오류"
+    },
+    "params": {
+        "phoneNumberCountry": "전화 국가번호"
+    }
+}

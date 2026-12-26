@@ -1,33 +1,35 @@
 {
     "labels": {
+        "New import with same params": "Novi uvoz s istim parametrima",
         "Revert Import": "Poništi uvoz",
         "Return to Import": "Povratak na uvoz",
         "Run Import": "Pokreni uvoz",
-        "Back": "Nazad",
+        "Back": "Natrag",
         "Field Mapping": "Mapiranje polja",
-        "Default Values": "Početne vrijednosti",
+        "Default Values": "Zadane vrijednosti",
         "Add Field": "Dodaj polje",
         "Created": "Napravljeno",
         "Updated": "Ažurirano",
         "Result": "Rezultat",
-        "Show records": "Prikazani unosi",
+        "Show records": "Prikaži zapise",
         "Remove Duplicates": "Ukloni duplikate",
         "importedCount": "Uvezeno (broj)",
         "duplicateCount": "Duplikati (broj)",
         "updatedCount": "Ažurirano (broj)",
         "Create Only": "Samo kreiraj",
-        "Create and Update": "Kreiraj i izmijeni",
-        "Update Only": "Samo izmijeni",
-        "Update by": "Izmjena od",
+        "Create and Update": "Kreiraj i ažuriraj",
+        "Update Only": "Samo ažuriraj",
+        "Update by": "Ažuriraj po",
         "Set as Not Duplicate": "Odredi da nije duplikat",
-        "File (CSV)": "Datoteka (CSV);",
+        "File (CSV)": "Datoteka (CSV)",
         "First Row Value": "Vrijednost prvog reda",
         "Skip": "Preskoči",
         "Header Row Value": "Vrijednost naslovnog reda",
         "Field": "Polje",
-        "What to Import?": "Šta da uvozi?",
+        "What to Import?": "Što uvesti?",
         "Entity Type": "Tip entiteta",
-        "What to do?": "Šta da radim?",
+        "What to do?": "Što učiniti?",
+        "Parameters": "Parametri",
         "Header Row": "Naslovni red",
         "Person Name Format": "Format imena osobe",
         "John Smith": "Pero Perić",
@@ -39,43 +41,72 @@
         "Text Qualifier": "Kvalifikator teksta",
         "Time Format": "Format vremena",
         "Currency": "Valuta",
-        "Preview": "Pregledaj",
-        "Next": "Slijedeća",
+        "Preview": "Pregled",
+        "Next": "Dalje",
         "Step 1": "Korak 1",
         "Step 2": "Korak 2",
         "Double Quote": "Navodnici",
         "Single Quote": "Apostrof",
-        "Imported": "Uvezeni",
+        "Imported": "Uvezeno",
         "Duplicates": "Duplikati",
-        "Skip searching for duplicates": "Preskočite potragu za duplikatima",
+        "Skip searching for duplicates": "Preskoči traženje duplikata",
         "Timezone": "Vremenska zona",
         "Remove Import Log": "Obriši dnevnik uvoza",
-        "New Import": "Novi Import",
-        "Import Results": "Rezultat Importa"
+        "New Import": "Novi uvoz",
+        "Import Results": "Rezultati uvoza",
+        "Run Manually": "Pokreni ručno",
+        "Silent Mode": "Tihi način rada",
+        "Export": "Izvoz"
     },
     "messages": {
-        "utf8": "Trebalo bi biti UTF-8 kodiranje",
+        "importRunning": "Uvoz u tijeku...",
+        "noErrors": "Nema grešaka",
+        "utf8": "Kodiranje treba biti UTF-8",
         "duplicatesRemoved": "Duplikati uklonjeni",
-        "inIdle": "Izvršava se u praznom hodu (za velike podatke; preko cron)",
+        "inIdle": "Izvrši u praznom hodu (za velike podatke; putem crona)",
         "revert": "Ova radnja će trajno obrisati sve uvezene zapise.",
-        "removeDuplicates": "Ova radnja će obrisati sve uvezene zapise koji su protumačeni kao duplikati.",
+        "removeDuplicates": "Ova radnja će trajno obrisati sve uvezene zapise koji su prepoznati kao duplikati.",
         "confirmRevert": "Ova radnja će trajno obrisati sve uvezene zapise. Jeste li sigurni?",
-        "confirmRemoveDuplicates": "Ova radnja će obrisati sve uvezene zapise koji su protumačeni kao duplikati. Jeste li sigurni?",
-        "confirmRemoveImportLog": "Ova radnja briše dnevnik uvoza. Svi uvezeni zapisi će biti zadržani. Nećete moći vratiti zapise dnevnika. Jeste li sigurni?",
-        "removeImportLog": "Ova radnja briše dnevnik uvoza. Svi uvezeni zapisi će biti zadržani. Koristiti samo ako ste sigurni da je uvoz prošao bez greške."
+        "confirmRemoveDuplicates": "Ova radnja će trajno obrisati sve uvezene zapise koji su prepoznati kao duplikati. Jeste li sigurni?",
+        "confirmRemoveImportLog": "Ova radnja briše dnevnik uvoza. Svi uvezeni zapisi bit će zadržani. Nećete moći poništiti rezultate uvoza. Jeste li sigurni?",
+        "removeImportLog": "Ova radnja briše dnevnik uvoza. Svi uvezeni zapisi bit će zadržani. Koristite je ako ste sigurni da je uvoz ispravan."
+    },
+    "params": {
+        "phoneNumberCountry": "Pozivni broj države"
     },
     "fields": {
         "file": "Datoteka",
         "entityType": "Tip entiteta",
         "imported": "Uvezeni zapisi",
         "duplicates": "Duplirani zapisi",
-        "updated": "Ažurirani zapisi"
+        "updated": "Ažurirani zapisi",
+        "status": "Status"
+    },
+    "links": {
+        "errors": "Greške"
     },
     "options": {
         "status": {
             "Failed": "Neuspješno",
+            "Standby": "U pripravnosti",
+            "Pending": "Čeka",
             "In Process": "U procesu",
             "Complete": "Gotovo"
+        },
+        "personNameFormat": {
+            "f l": "Ime Prezime",
+            "l f": "Prezime Ime",
+            "f m l": "Ime Srednje ime Prezime",
+            "l f m": "Prezime Ime Srednje ime",
+            "l, f": "Prezime, Ime"
         }
+    },
+    "strings": {
+        "commandToRun": "Naredba za pokretanje (iz CLI-ja)",
+        "saveAsDefault": "Spremi kao zadano"
+    },
+    "tooltips": {
+        "manualMode": "Ako je označeno, uvoz ćete trebati pokrenuti ručno iz CLI-ja. Naredba će se prikazati nakon postavljanja uvoza.",
+        "silentMode": "Većina skripti nakon spremanja bit će preskočena, bilješke u toku vijesti neće se kreirati. Uvoz će se izvršiti brže."
     }
 }

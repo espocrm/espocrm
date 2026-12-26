@@ -1,0 +1,15 @@
+{
+    "labels": {
+        "Create CurrencyRecordRate": "צור שער חליפין"
+    },
+    "fields": {
+        "record": "מטבע",
+        "baseCode": "בסיס",
+        "date": "תאריך",
+        "rate": "שער",
+        "number": "מספר"
+    },
+    "links": {
+        "record": "מטבע"
+    }
+}

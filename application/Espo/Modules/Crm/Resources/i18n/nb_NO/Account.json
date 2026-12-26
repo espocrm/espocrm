@@ -1,20 +1,20 @@
 {
     "fields": {
         "name": "Navn",
-        "emailAddress": "Epost",
+        "emailAddress": "E-post",
         "website": "Nettside",
         "phoneNumber": "Telefon",
         "billingAddress": "Faktureringsadresse",
         "shippingAddress": "Leveringsadresse",
         "description": "Beskrivelse",
         "sicCode": "SIC-kode",
-        "industry": "Industri",
+        "industry": "Bransje",
         "contactRole": "Tittel",
         "contactIsInactive": "Inaktiv",
         "campaign": "Kampanje",
         "targetLists": "Målgrupper",
         "targetList": "Målgruppe",
-        "originalLead": "Original ledetråd"
+        "originalLead": "Opprinnelig lead"
     },
     "links": {
         "contacts": "Kontakter",
@@ -25,22 +25,22 @@
         "meetingsPrimary": "Møter (utvidet)",
         "callsPrimary": "Samtaler (utvidet)",
         "tasksPrimary": "Gjøremål (utvidet)",
-        "emailsPrimary": "Eposter (utvidet)",
+        "emailsPrimary": "E-poster (utvidet)",
         "targetLists": "Målgrupper",
         "campaignLogRecords": "Kampanjelogg",
         "campaign": "Kampanje",
         "portalUsers": "Portalbrukere",
-        "originalLead": "Original ledetråd"
+        "originalLead": "Opprinnelig lead"
     },
     "options": {
         "type": {
-            "Customer": "Kunder",
+            "Customer": "Kunde",
             "Reseller": "Forhandler"
         },
         "industry": {
-            "Aerospace": "Romfart",
+            "Aerospace": "Luft- og romfart",
             "Agriculture": "Jordbruk",
-            "Advertising": "Markedsføring",
+            "Advertising": "Reklame",
             "Apparel & Accessories": "Klær & tilbehør",
             "Architecture": "Arkitektur",
             "Automotive": "Bilbransjen",
@@ -48,12 +48,12 @@
             "Biotechnology": "Bioteknologi",
             "Building Materials & Equipment": "Byggematerialer & utstyr",
             "Chemical": "Kjemisk",
-            "Construction": "Annleggsbygging",
+            "Construction": "Bygg og anlegg",
             "Computer": "Informasjonsteknologi",
             "Defense": "Forsvaret",
             "Creative": "Kreative fagfelt",
             "Culture": "Kultur",
-            "Consulting": "Konsultasjon",
+            "Consulting": "Rådgivning",
             "Education": "Utdanning",
             "Electronics": "Elektronikk",
             "Electric Power": "Elektrisk kraft",
@@ -62,7 +62,7 @@
             "Finance": "Finans",
             "Food & Beverage": "Mat & drikke",
             "Grocery": "Dagligvare",
-            "Hospitality": "Innlosjering",
+            "Hospitality": "Overnatting og servering",
             "Healthcare": "Helse",
             "Insurance": "Forsikring",
             "Legal": "Juridisk",
@@ -72,10 +72,11 @@
             "Music": "Musikk",
             "Marketing": "Markedsføring",
             "Publishing": "Forlag",
-            "Petroleum": "Olje- og gass",
+            "Petroleum": "Olje og gass",
             "Real Estate": "Eiendom",
             "Retail": "Detaljhandel",
             "Shipping": "Varelevering",
+            "Service": "Tjenester",
             "Support": "Kundestøtte",
             "Sports": "Sport",
             "Software": "Programvare",
@@ -98,10 +99,10 @@
     "presetFilters": {
         "customers": "Kunder",
         "partners": "Partnere",
-        "recentlyCreated": "Nylig opprette"
+        "recentlyCreated": "Nylig opprettet"
     },
     "tabs": {
         "Account": "Konto",
-        "Support": "Støtte"
+        "Support": "Kundestøtte"
     }
 }

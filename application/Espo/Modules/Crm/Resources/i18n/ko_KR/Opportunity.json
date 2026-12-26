@@ -1,0 +1,53 @@
+{
+    "fields": {
+        "name": "이름",
+        "account": "고객사",
+        "stage": "영업 단계",
+        "amount": "예상 매출",
+        "probability": "성공 확률(%)",
+        "leadSource": "유입 경로",
+        "doNotCall": "전화 수신 거부",
+        "closeDate": "예상 종료일",
+        "contacts": "담당자",
+        "description": "설명",
+        "amountConverted": "예상 매출(환산)",
+        "amountWeightedConverted": "가중 예상 매출",
+        "campaign": "캠페인",
+        "originalLead": "최초 잠재 고객",
+        "amountCurrency": "매출 통화",
+        "contactRole": "담당자 역할",
+        "lastStage": "이전 영업 단계",
+        "contact": "기본 담당자"
+    },
+    "links": {
+        "contacts": "담당자",
+        "documents": "문서",
+        "campaign": "캠페인",
+        "originalLead": "최초 잠재 고객",
+        "contact": "기본 담당자"
+    },
+    "options": {
+        "stage": {
+            "Prospecting": "잠재 고객 발굴",
+            "Qualification": "자격 검토",
+            "Needs Analysis": "요구사항 분석",
+            "Value Proposition": "가치 제안",
+            "Id. Decision Makers": "의사결정권자 확인",
+            "Perception Analysis": "고객 인식 분석",
+            "Proposal/Price Quote": "제안/견적",
+            "Negotiation/Review": "협상/검토",
+            "Closed Won": "수주",
+            "Closed Lost": "실주",
+            "Proposal": "제안",
+            "Negotiation": "협상"
+        }
+    },
+    "labels": {
+        "Create Opportunity": "영업 기회 등록"
+    },
+    "presetFilters": {
+        "open": "진행 중",
+        "won": "수주",
+        "lost": "실주"
+    }
+}

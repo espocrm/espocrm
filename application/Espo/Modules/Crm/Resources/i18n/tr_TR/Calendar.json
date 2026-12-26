@@ -16,6 +16,8 @@
         "time": "saat",
         "User List": "Kullanıcı Listesi",
         "View Calendar": "Takvimi Göster",
-        "Create Shared View": "Paylaşılan Görünüm Oluştur"
+        "Create Shared View": "Paylaşılan Görünüm Oluştur",
+        "Edit Shared View": "Paylaşılan Görünümü Düzenle",
+        "Shared Mode Options": "Paylaşılan Mod Seçenekleri"
     }
 }

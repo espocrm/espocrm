@@ -1,0 +1,24 @@
+{
+    "labels": {
+        "Check Syntax": "ตรวจสอบไวยากรณ์",
+        "Run": "เรียกใช้"
+    },
+    "fields": {
+        "target": "เป้าหมาย",
+        "targetType": "ประเภทเป้าหมาย",
+        "script": "สคริปต์",
+        "output": "เอาต์พุต",
+        "error": "ข้อผิดพลาด"
+    },
+    "messages": {
+        "runSuccess": "ดำเนินการสำเร็จ",
+        "runError": "ข้อผิดพลาด",
+        "checkSyntaxSuccess": "ไวยากรณ์ถูกต้อง",
+        "checkSyntaxError": "ไวยากรณ์ผิดพลาด",
+        "emptyScript": "สคริปต์ว่างเปล่า",
+        "checkSyntaxErrorPosition": "บรรทัด: `{line}`\nคอลัมน์: `{column}`"
+    },
+    "tooltips": {
+        "output": "พิมพ์ค่าด้วยฟังก์ชัน `output\\printLine`"
+    }
+}

@@ -1,1 +1,22 @@
-{}
+{
+    "fields": {
+        "event": "事件",
+        "webhook": "Webhook",
+        "target": "目标",
+        "data": "数据",
+        "status": "状态",
+        "processedAt": "处理完成时间",
+        "attempts": "尝试次数",
+        "processAt": "计划处理时间"
+    },
+    "links": {
+        "webhook": "Webhook"
+    },
+    "options": {
+        "status": {
+            "Pending": "等待中",
+            "Success": "成功",
+            "Failed": "失败"
+        }
+    }
+}

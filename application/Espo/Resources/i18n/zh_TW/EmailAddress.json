@@ -1,7 +1,15 @@
 {
     "labels": {
         "Primary": "主要",
-        "Opted Out": "排除",
+        "Opted Out": "已退訂",
         "Invalid": "無效"
+    },
+    "fields": {
+        "optOut": "已退訂",
+        "invalid": "無效",
+        "lower": "小寫名稱"
+    },
+    "presetFilters": {
+        "orphan": "無關聯"
     }
 }

@@ -6,9 +6,12 @@
         "dateSent": "Дата відправки",
         "from": "Від",
         "to": "До",
+        "cc": "Копія",
+        "bcc": "Прихована копія",
         "replyTo": "Куди відповідати",
         "replyToString": "Куди відповідати (рядок)",
         "personStringData": "Дані особи у форматі string",
+        "isHtml": "HTML",
         "body": "Тіло",
         "bodyPlain": "Тіло (просте)",
         "subject": "Тема",
@@ -26,8 +29,10 @@
         "isImportant": "Важливо",
         "isReplied": "Є відповідь",
         "isNotReplied": "Без відповіді",
-        "isUsers": "Користувачі",
+        "isUsers": "Належить користувачу",
+        "isUsersSent": "Надіслано користувачем",
         "inTrash": "В кошику",
+        "inArchive": "В архіві",
         "folder": "Папка",
         "folderString": "Папка",
         "inboundEmails": "Групові облікові записи",
@@ -35,7 +40,10 @@
         "hasAttachment": "Має вкладення",
         "assignedUsers": "Відповідальні користувачі",
         "sentBy": "Надіслав (Користувач)",
+        "toEmailAddresses": "Електронні адреси одержувачів",
         "ccEmailAddresses": "CC Електронні адреси",
+        "bccEmailAddresses": "BCC Електронні адреси",
+        "replyToEmailAddresses": "Електронні адреси для відповіді",
         "messageId": "Id повідомлення",
         "messageIdInternal": "Id повідомлення (внутрішній)",
         "folderId": "Id папки",
@@ -51,7 +59,10 @@
         "createdEvent": "Створена подія",
         "event": "Подія",
         "icsEventDateStart": "Дата початку події ICS",
-        "groupFolder": "Групова папка"
+        "groupFolder": "Групова папка",
+        "groupStatusFolder": "Групова папка статусу",
+        "sendAt": "Час надсилання",
+        "isAutoReply": "Автовідповідь"
     },
     "links": {
         "replied": "Відповіли",
@@ -62,6 +73,11 @@
         "sentBy": "Надіслав (Користувач)",
         "attachments": "Вкладення",
         "fromEmailAddress": "Електронна адреса відправника",
+        "toEmailAddresses": "Електронні адреси одержувачів",
+        "ccEmailAddresses": "CC Електронні адреси",
+        "bccEmailAddresses": "BCC Електронні адреси",
+        "replyToEmailAddresses": "Електронні адреси для відповіді",
+        "createdEvent": "Створена подія",
         "groupFolder": "Групова папка"
     },
     "options": {
@@ -69,13 +85,19 @@
             "Draft": "Чернетка",
             "Sending": "Надсилається",
             "Sent": "Надіслано",
+            "Archived": "Імпортовано",
             "Received": "Отримано",
             "Failed": "Невдало"
+        },
+        "groupStatusFolder": {
+            "Archive": "Архів",
+            "Trash": "Кошик"
         }
     },
     "labels": {
         "Create Email": "Архівувати листа",
         "Archive Email": "Архівувати листа",
+        "Import EML": "Імпортувати EML",
         "Compose": "Написати",
         "Reply": "Відповісти",
         "Reply to All": "Відповісти всім",
@@ -100,22 +122,33 @@
         "Retrieve from Trash": "Відновити з кошика",
         "Move to Folder": "Перемістити в папку",
         "Moved to Archive": "Переміщено до архіву",
+        "No Records Moved": "Жодного запису не переміщено",
         "Filters": "Фільтри",
-        "Folders": "Папка",
+        "Folders": "Папки",
         "Group Folders": "Групові папки",
         "No Subject": "Без теми",
         "View Users": "Переглянути користувачів",
         "Event": "Подія",
+        "View Attachments": "Переглянути вкладення",
         "Moved to Trash": "Переміщено в кошик",
         "Retrieved from Trash": "Отримано з кошика",
         "Schedule Send": "Запланувати надсилання"
     },
     "strings": {
-        "sendingFailed": "Не вдалося надіслати електронний лист"
+        "sendingFailed": "Не вдалося надіслати електронний лист",
+        "group": "Група"
     },
     "messages": {
         "confirmSend": "Надіслати емейл?",
         "sendConfirm": "Надіслати емейл?",
+        "couldNotSentScheduledEmail": "Не вдалося надіслати запланований [електронний лист]({link})",
+        "notEditAccess": "Немає доступу до редагування електронного листа.",
+        "groupFolderNoAccess": "Немає доступу до групової папки.",
+        "groupMoveOutNoEditAccess": "Неможливо перемістити з групової папки. Немає доступу до редагування електронного листа.",
+        "groupMoveToNoEditAccess": "Неможливо перемістити до групової папки. Немає доступу до редагування електронного листа.",
+        "groupMoveToTrashNoEditAccess": "Неможливо перемістити електронний лист з групової папки в кошик. Немає доступу до редагування електронного листа.",
+        "groupMoveToArchiveNoEditAccess": "Неможливо перемістити з групової папки до архіву. Немає доступу до редагування електронного листа.",
+        "alreadyImported": "Цей [електронний лист]({link}) вже існує в системі.",
         "invalidCredentials": "Невірні облікові дані.",
         "unknownError": "Невідома помилка.",
         "recipientAddressRejected": "Адреса одержувача відхилена.",
@@ -133,7 +166,11 @@
         "inbox": "Вхідні",
         "drafts": "Чернетки",
         "trash": "Кошик",
+        "archive": "Архів",
         "important": "Важливо"
+    },
+    "actions": {
+        "moveToArchive": "Архівувати"
     },
     "massActions": {
         "markAsRead": "Позначити прочитаним",
@@ -142,6 +179,7 @@
         "markAsNotImportant": "Позначити як неважливе",
         "moveToTrash": "Перемістити в кошик",
         "moveToFolder": "Перемістити в папку",
+        "moveToArchive": "Архівувати",
         "retrieveFromTrash": "Відновити з кошика"
     },
     "otherFields": {

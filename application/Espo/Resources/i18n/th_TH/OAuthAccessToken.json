@@ -1,0 +1,27 @@
+{
+    "fields": {
+        "identifier": "ตัวระบุ",
+        "status": "สถานะ",
+        "client": "ไคลเอนต์",
+        "user": "ผู้ใช้",
+        "expiresAt": "หมดอายุเมื่อ",
+        "scopes": "ขอบเขต"
+    },
+    "links": {
+        "client": "ไคลเอนต์",
+        "user": "ผู้ใช้"
+    },
+    "options": {
+        "status": {
+            "Active": "ใช้งานอยู่",
+            "Revoked": "เพิกถอนแล้ว",
+            "Expired": "หมดอายุ"
+        }
+    },
+    "massActions": {
+        "revoke": "เพิกถอน"
+    },
+    "messages": {
+        "massRevokeDone": "เพิกถอนแล้ว {count} รายการ"
+    }
+}

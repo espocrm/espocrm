@@ -4,13 +4,23 @@
         "clientId": "客户端ID",
         "clientSecret": "客户端密钥",
         "redirectUri": "重定向URI",
-        "apiKey": "接口密匙"
+        "apiKey": "API 密钥",
+        "siteKey": "站点密钥",
+        "secretKey": "密钥",
+        "scoreThreshold": "分数阈值",
+        "mapId": "地图 ID"
     },
     "titles": {
-        "GoogleMaps": "谷歌地图"
+        "GoogleMaps": "谷歌地图",
+        "GoogleReCaptcha": "Google reCAPTCHA"
     },
     "messages": {
-        "selectIntegration": "从菜单中选择一个积分。",
+        "selectIntegration": "从菜单中选择一个集成。",
         "noIntegrations": "没有集成可用。"
+    },
+    "help": {
+        "GoogleReCaptcha": "从 [Google](https://www.google.com/recaptcha/) 获取站点密钥和密钥。",
+        "Google": "**从 Google 开发者控制台获取 OAuth 2.0 凭据。**\n\n访问 [Google 开发者控制台](https://console.developers.google.com/project)以获取 Google 和 EspoCRM 应用程序均已知的 OAuth 2.0 凭据，例如客户端 ID 和客户端密钥。",
+        "GoogleMaps": "在[此处](https://developers.google.com/maps/documentation/javascript/get-api-key)获取 API 密钥。"
     }
 }

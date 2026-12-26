@@ -1,0 +1,58 @@
+{
+    "fields": {
+        "link": "링크",
+        "notSortable": "정렬할 수 없음",
+        "align": "정렬",
+        "panelName": "패널 이름",
+        "style": "스타일",
+        "isLarge": "큰 글꼴 크기",
+        "dynamicLogicVisible": "패널을 표시하는 조건",
+        "hidden": "숨겨진",
+        "dynamicLogicStyled": "스타일을 적용하는 조건",
+        "noLabel": "레이블 없음",
+        "tabLabel": "탭 라벨",
+        "tabBreak": "탭 나누기",
+        "width": "너비",
+        "noteText": "노트 텍스트",
+        "noteStyle": "노트 스타일",
+        "isMuted": "흐린 색상",
+        "sticked": "위 패널에 붙이기"
+    },
+    "options": {
+        "align": {
+            "left": "왼쪽",
+            "right": "오른쪽"
+        },
+        "style": {
+            "default": "기본값",
+            "success": "성공",
+            "danger": "위험",
+            "info": "정보",
+            "warning": "경고",
+            "primary": "기본"
+        }
+    },
+    "labels": {
+        "New panel": "새 패널",
+        "Layout": "레이아웃"
+    },
+    "tooltips": {
+        "link": "선택하면 필드 값이 레코드의 세부정보 보기를 가리키는 링크로 표시됩니다. 일반적으로 *이름* 필드에 사용됩니다.",
+        "hiddenPanel": "패널을 보려면 '더 보기'를 클릭해야 합니다.",
+        "sticked": "패널이 위 패널에 붙게 됩니다. 패널 사이에 간격이 없습니다.",
+        "panelStyle": "패널의 색상입니다.",
+        "dynamicLogicVisible": "설정하면 조건이 충족되지 않는 한 패널이 숨겨집니다.",
+        "dynamicLogicStyled": "특정 조건을 만족하면 색상이 적용됩니다. 색상은 *스타일* 매개변수에 의해 정의됩니다.",
+        "tabBreak": "다음 탭 구분까지 패널과 모든 후속 패널에 대한 별도의 탭입니다.",
+        "noLabel": "헤더에 열 레이블을 표시하지 않습니다.",
+        "notSortable": "열 기준으로 정렬하는 기능을 비활성화합니다.",
+        "width": "열 너비입니다. 지정된 너비 없이 하나의 열을 갖는 것이 좋습니다. 일반적으로 *이름* 필드여야 합니다.",
+        "noteText": "패널에 표시할 텍스트입니다. 마크다운이 지원됩니다."
+    },
+    "messages": {
+        "cantBeEmpty": "레이아웃은 비워둘 수 없습니다.",
+        "fieldsIncompatible": "필드는 레이아웃에 함께 있을 수 없습니다: {fields}.",
+        "alreadyExists": "`{name}` 레이아웃이 이미 존재합니다.",
+        "createInfo": "관계 패널에서 사용자 정의 목록 레이아웃을 사용할 수 있습니다."
+    }
+}

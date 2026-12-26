@@ -1,0 +1,13 @@
+{
+    "labels": {
+        "Create CurrencyRecordRate": "Créer un taux de change"
+    },
+    "fields": {
+        "record": "Devise",
+        "rate": "Taux",
+        "number": "Numéro"
+    },
+    "links": {
+        "record": "Devise"
+    }
+}

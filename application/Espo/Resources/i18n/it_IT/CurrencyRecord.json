@@ -1,0 +1,20 @@
+{
+    "fields": {
+        "code": "Codice",
+        "status": "Stato",
+        "label": "Etichetta",
+        "symbol": "Simbolo",
+        "isBase": "È Valuta di Base",
+        "rate": "Tasso",
+        "rateDate": "Data Tasso"
+    },
+    "links": {
+        "rates": "Tassi"
+    },
+    "options": {
+        "status": {
+            "Active": "Attiva",
+            "Inactive": "Inattiva"
+        }
+    }
+}

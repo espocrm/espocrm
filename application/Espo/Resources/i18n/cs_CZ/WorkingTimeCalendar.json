@@ -18,9 +18,14 @@
         "weekday3TimeRanges": "Rozvrh středa",
         "weekday4TimeRanges": "Rozvrh čtvrtek",
         "weekday5TimeRanges": "Rozvrh pátek",
-        "weekday6TimeRanges": "Rozvrh sobota"
+        "weekday6TimeRanges": "Rozvrh sobota",
+        "isDefault": "Je výchozí"
     },
     "links": {
+        "users": "Uživatelé",
         "ranges": "Výjimky"
+    },
+    "tooltips": {
+        "isDefault": "Udává, zda je tento kalendář výchozím kalendářem systému. Výchozí pracovní kalendář lze nastavit v: Administrace > Nastavení > Pracovní kalendář."
     }
 }

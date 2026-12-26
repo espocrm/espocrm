@@ -2,6 +2,6 @@
     "fields": {
         "status": "Stanje",
         "executionTime": "Čas izvedbe",
-        "target": "Tarča"
+        "target": "Cilj"
     }
 }

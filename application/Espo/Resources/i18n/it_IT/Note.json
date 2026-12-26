@@ -8,9 +8,9 @@
         "type": "Tipo",
         "isGlobal": "Globale",
         "isInternal": "Interno (per utenti interni)",
-        "isPinned": "è Fissato",
+        "isPinned": "È Fissato",
         "related": "Correlato",
-        "createdByGender": "Creato da genere",
+        "createdByGender": "Genere dell'Autore",
         "data": "Dati",
         "number": "Numero"
     },

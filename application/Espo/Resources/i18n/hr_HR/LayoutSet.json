@@ -1,0 +1,9 @@
+{
+    "fields": {
+        "layoutList": "Izgledi"
+    },
+    "labels": {
+        "Create LayoutSet": "Napravi skup izgleda",
+        "Edit Layouts": "Uredi izglede"
+    }
+}

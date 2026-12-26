@@ -1,1 +1,14 @@
-{}
+{
+    "fields": {
+        "activityStatusList": "活动状态",
+        "historyStatusList": "历史状态",
+        "completedStatusList": "已完成状态",
+        "canceledStatusList": "已取消状态"
+    },
+    "tooltips": {
+        "activityStatusList": "用于确定活动记录应显示在活动面板中并被视为当前有效的状态值。",
+        "historyStatusList": "用于确定活动记录应显示在历史面板中的状态值。",
+        "completedStatusList": "用于确定活动已完成的状态值。",
+        "canceledStatusList": "用于确定活动已取消且不计入忙/闲时间范围的状态值。"
+    }
+}

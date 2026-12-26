@@ -1,0 +1,13 @@
+{
+    "fields": {
+        "event": "Događaj",
+        "target": "Meta",
+        "data": "Podaci",
+        "isProcessed": "Obrađeno",
+        "user": "Korisnik"
+    },
+    "links": {
+        "target": "Meta",
+        "user": "Korisnik"
+    }
+}

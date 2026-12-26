@@ -1,0 +1,20 @@
+{
+    "fields": {
+        "code": "Kód",
+        "status": "Állapot",
+        "label": "Címke",
+        "symbol": "Szimbólum",
+        "isBase": "Alap pénznem",
+        "rate": "Árfolyam",
+        "rateDate": "Árfolyam dátuma"
+    },
+    "links": {
+        "rates": "Árfolyamok"
+    },
+    "options": {
+        "status": {
+            "Active": "Aktív",
+            "Inactive": "Inaktív"
+        }
+    }
+}

@@ -1,0 +1,22 @@
+{
+    "labels": {
+        "Create Webhook": "צור Webhook"
+    },
+    "fields": {
+        "event": "אירוע",
+        "url": "כתובת URL",
+        "isActive": "פעיל",
+        "user": "משתמש API",
+        "entityType": "סוג ישות",
+        "field": "שדה",
+        "secretKey": "מפתח סודי",
+        "skipOwn": "דלג על אירועים עצמיים"
+    },
+    "links": {
+        "user": "משתמש",
+        "queueItems": "פריטי תור"
+    },
+    "tooltips": {
+        "skipOwn": "אל תשלח אם האירוע הופעל על ידי המשתמש שבבעלותו ה-Webhook."
+    }
+}

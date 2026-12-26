@@ -1,5 +1,6 @@
 {
     "labels": {
+        "headerTitle": "Inštalácia EspoCRM",
         "Main page title": "Vitajte v EspoCRM",
         "Start page title": "Licenčné podmienky",
         "Step1 page title": "Licenčné podmienky",
@@ -12,8 +13,8 @@
         "Errors page title": "Chyby",
         "Finish page title": "Inštalácia je ukončená",
         "Congratulation! Welcome to EspoCRM": "Gratulujeme! EspoCRM bolo úspešne nainštalované.",
-        "More Information": "Pre viac informácií, prosím navštívte náš  {BLOG}, sledujde nás na {TWITTER}.<br><br>Ak máte nejaké návrhy alebo otázky, pýtajte sa na {FORUM}.",
-        "share": "Ak sa Vám EspoCRM páči, povedzte to priateľom. Dajte im vediet o tomto produkte.",
+        "More Information": "Pre viac informácií, prosím, navštívte náš {BLOG}, sledujte nás na {TWITTER}.<br><br>Ak máte nejaké návrhy alebo otázky, pýtajte sa na {FORUM}.",
+        "share": "Ak sa Vám EspoCRM páči, povedzte to priateľom. Dajte im vedieť o tomto produkte.",
         "forum": "fórum",
         "Installation Guide": "Inštalačný návod",
         "Locale": "Národné nastavenia",
@@ -21,26 +22,38 @@
         "Start": "Štart",
         "Back": "Späť",
         "Next": "Ďalej",
-        "Go to EspoCRM": "Choď na EspoCRM",
+        "Go to EspoCRM": "Prejsť na EspoCRM",
         "Re-check": "Zopakovať kontrolu",
         "Version": "Verzia",
         "Test settings": "Test spojenia",
         "Database Settings Description": "Vložte informáciu o pripojení na MySQL databázu (názov servera, používateľské meno a heslo). Môžete uviesť port za názvom servera takto: localhost:3306.",
         "Install": "Inštalovať",
-        "Permission Requirements": "Povolenie",
+        "SetupConfirmation page title": "Systémové požiadavky",
+        "PHP Configuration": "Nastavenia PHP",
+        "MySQL Configuration": "Nastavenia databázy",
+        "Permission Requirements": "Povolenia",
         "Configuration Instructions": "Konfiguračné inštrukcie",
         "phpVersion": "Verzia PHP",
         "requiredMysqlVersion": "Verzia MySQL",
+        "requiredMariadbVersion": "Verzia MariaDB",
+        "requiredPostgresqlVersion": "Verzia PostgreSQL",
         "dbHostName": "Názov servera",
         "dbName": "Názov databázy",
-        "dbUserName": "Meno používateľa databázy"
+        "dbUserName": "Meno používateľa databázy",
+        "Success": "Úspech",
+        "Fail": "Zlyhanie",
+        "is recommended": "je odporúčané",
+        "extension is missing": "rozšírenie chýba",
+        "Crontab setup instructions": "Bez spustených plánovaných behov nebudú fungovať prichádzajúce emaily, upozornenia a pripomienky. Tu si môžete prečítať {SETUP_INSTRUCTIONS}.",
+        "Setup instructions": "pokyny na nastavenie"
     },
     "fields": {
         "Choose your language": "Vyberte jazyk",
         "Database Name": "Názov databázy",
+        "Platform": "Platforma",
         "Host Name": "Názov servera",
-        "Database User Name": "Meno používateľa databázy ",
-        "Database User Password": "Heslo používateľa databázy ",
+        "Database User Name": "Meno používateľa databázy",
+        "Database User Password": "Heslo používateľa databázy",
         "Database driver": "Databázový ovládač",
         "User Name": "Používateľské meno",
         "Password": "Heslo",
@@ -58,6 +71,7 @@
         "Default Currency": "Predvolená mena",
         "Currency List": "Zoznam mien",
         "Language": "Jazyk",
+        "smtpAuth": "Overenie",
         "smtpSecurity": "Bezpečnosť",
         "smtpUsername": "Používateľské meno"
     },
@@ -65,10 +79,12 @@
         "1045": "Prístup zamietnutý pre daného používateľa",
         "1049": "Neznáma databáza",
         "2005": "Neznámy MySQL server",
+        "Bad init Permission": "Prístup k adresáru \"{*}\" bol zakázaný. Nastavte pre \"{*}\" práva 775 alebo spustite v termináli tento príkaz: <pre>{C}</pre> Operácia nie je povolená? Skúste tento: <pre>{CSU}</pre>",
         "Some errors occurred!": "Vyskytli sa nejaké chyby!",
-        "phpVersion": "Vaša verzia PHP nie je podporovaná EspoCRM, prosím nainštalujte PHP minimálne verziu {minVersion} ",
+        "phpVersion": "Vaša verzia PHP nie je podporovaná EspoCRM, prosím nainštalujte minimálne verziu PHP {minVersion}",
         "requiredMysqlVersion": "Vaša verzia MySQL nie je podporovaná EspoCRM, prosím nainštalujte minimálne verziu {minVersion}",
-        "The PHP extension was not found...": "Chyba PHP: Rozširenie <b>{extName}</b> sa nenašlo.",
+        "requiredMariadbVersion": "Vaša verzia MariaDB nie je podporovaná EspoCRM, prosím nainštalujte minimálne verziu MariaDB {minVersion}",
+        "The PHP extension was not found...": "Chyba PHP: Rozšírenie <b>{extName}</b> sa nenašlo.",
         "All Settings correct": "Všetky nastavenia sú správne",
         "Failed to connect to database": "Zlyhalo spojenie s databázou",
         "PHP version": "Verzia PHP",
@@ -80,9 +96,12 @@
         "buildDatabase error": "chyba buildDatabase",
         "createUser error": "chyba createUser",
         "checkAjaxPermission error": "chyba checkAjaxPermission",
+        "Ajax failed": "Vyskytla sa neočakávaná chyba",
         "Cannot create user": "Nepodarilo sa vytvoriť používateľa",
         "Permission denied": "Prístup zakázaný",
         "Permission denied to": "Prístup zakázaný",
+        "permissionInstruction": "<br>Spustite tento príkaz v termináli:<pre><b>\"{C}\"</b></pre>",
+        "operationNotPermitted": "Operácia nie je povolená? Skúste tento príkaz: <br><br>{CSU}",
         "Can not save settings": "Nastavenia sa nepodarilo uložiť",
         "Cannot save preferences": "Nastavenia sa nepodarilo uložiť",
         "Thousand Separator and Decimal Mark equal": "Oddeľovač tisícov a desatinných miest nesmú byť rovnaké",
@@ -90,11 +109,31 @@
         "option": "Odporúčaná hodnota je {0}",
         "mysqlSettingError": "EspoCRM vyžaduje aby nastavenie MySQL \"{NAME}\" bolo nastavené na {VALUE}"
     },
+    "options": {
+        "modRewriteTitle": {
+            "apache": "<h3>Chyba API: EspoCRM API nie je dostupné.</h3><br>Vykonajte len potrebné kroky. Po každom kroku skontrolujte, či je problém vyriešený.",
+            "nginx": "<h3>Chyba API: EspoCRM API nie je dostupné.</h3>",
+            "microsoft-iis": "<h3>Chyba API: EspoCRM API nie je dostupné.</h3><br> Možný problém: zakázaný \"URL Rewrite\". Skontrolujte a povoľte modul \"URL Rewrite\" na serveri IIS",
+            "default": "<h3>Chyba API: EspoCRM API nie je dostupné.</h3><br> Možné problémy: zakázaný modul Rewrite. Skontrolujte a povoľte modul Rewrite na svojom serveri (napr. mod_rewrite v Apache) a podporu .htaccess."
+        },
+        "modRewriteInstruction": {
+            "apache": {
+                "linux": "<br><br><h4>1. Povoľte \"mod_rewrite\".</h4>Na povolenie <i>mod_rewrite</i> spustite v termináli tieto príkazy:<br><br><pre>{APACHE1}</pre><hr><h4>2. Ak predchádzajúci krok nepomohol, skúste povoliť podporu .htaccess.</h4> Pridajte/upravte nastavenia konfigurácie servera <code>{APACHE2_PATH1}</code> alebo <code>{APACHE2_PATH2}</code> (alebo <code>{APACHE2_PATH3}</code>):<br><br><pre>{APACHE2}</pre>\n Potom spustite v termináli tento príkaz:<br><br><pre>{APACHE3}</pre><hr><h4>3. Ak predchádzajúci krok nepomohol, skúste pridať cestu RewriteBase.</h4>Otvorte súbor <code>{API_PATH}.htaccess</code> a nahraďte nasledujúci riadok:<br><br><pre>{APACHE4}</pre>Riadkom<br><br><pre>{APACHE5}</pre><hr>Viac informácií nájdete v príručke <a href=\"{APACHE_LINK}\" target=\"_blank\">Konfigurácia servera Apache pre EspoCRM</a>.<br><br>",
+                "windows": "<br><br> <h4>1. Nájdite súbor httpd.conf.</h4>Zvyčajne sa nachádza v priečinku s názvom \"conf\", \"config\" alebo podobným.<br><br><h4>2. Upravte súbor httpd.conf.</h4> V súbore httpd.conf odkomentujte riadok <code>{WINDOWS_APACHE1}</code> (odstráňte znak '#' na začiatku riadku).<br><br><h4>3. Skontrolujte ostatné parametre.</h4>Skontrolujte tiež, či je riadok <code>ClearModuleList</code> odkomentovaný, a uistite sa, že riadok <code>AddModule mod_rewrite.c</code> nie je zakomentovaný.\n"
+            },
+            "nginx": {
+                "linux": "<br> Pridajte tento kód do konfiguračného súboru servera Nginx <code>{NGINX_PATH}</code> do sekcie \"server\":<br><br><pre>{NGINX}</pre> <br> Viac informácií nájdete v príručke <a href=\"{NGINX_LINK}\" target=\"_blank\">Konfigurácia servera Nginx pre EspoCRM</a>.<br><br>"
+            }
+        }
+    },
     "systemRequirements": {
         "requiredPhpVersion": "Verzia PHP",
         "requiredMysqlVersion": "Verzia MySQL",
+        "requiredMariadbVersion": "Verzia MariaDB",
         "host": "Názov servera",
         "dbname": "Názov databázy",
-        "user": "Používateľské meno"
+        "user": "Používateľské meno",
+        "writable": "Zapisovateľné",
+        "readable": "Čitateľné"
     }
 }

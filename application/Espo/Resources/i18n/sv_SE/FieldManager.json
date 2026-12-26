@@ -3,7 +3,8 @@
         "Dynamic Logic": "Dynamisk logik",
         "Name": "Namn",
         "Label": "Etikett",
-        "Type": "Typ"
+        "Type": "Typ",
+        "View Details": "Visa detaljer"
     },
     "options": {
         "dateTimeDefault": {
@@ -45,8 +46,9 @@
             "javascript: return this.dateTime.getDateShiftedFromToday(8, 'days');": "+8 dagar",
             "javascript: return this.dateTime.getDateShiftedFromToday(9, 'days');": "+9 dagar",
             "javascript: return this.dateTime.getDateShiftedFromToday(10, 'days');": "+10 dagar",
+            "javascript: return this.dateTime.getDateShiftedFromToday(30, 'days');": "+30 dagar",
             "javascript: return this.dateTime.getDateShiftedFromToday(1, 'weeks');": "+1 vecka",
-            "javascript: return this.dateTime.getDateShiftedFromToday(2, 'weeks');": "+ 2 veckor",
+            "javascript: return this.dateTime.getDateShiftedFromToday(2, 'weeks');": "+2 veckor",
             "javascript: return this.dateTime.getDateShiftedFromToday(3, 'weeks');": "+3 veckor",
             "javascript: return this.dateTime.getDateShiftedFromToday(1, 'months');": "+1 månad",
             "javascript: return this.dateTime.getDateShiftedFromToday(2, 'months');": "+2 månader",
@@ -62,44 +64,67 @@
             "javascript: return this.dateTime.getDateShiftedFromToday(1, 'year');": "+1 år"
         },
         "barcodeType": {
-            "UPCE": "UPC (C)",
-            "pharmacode": "Farmakod",
-            "QRcode": "QR kod"
+            "QRcode": "QR-kod"
+        },
+        "globalRestrictions": {
+            "forbidden": "Förbjuden",
+            "internal": "Intern",
+            "onlyAdmin": "Endast administratör",
+            "readOnly": "Skrivskyddad",
+            "nonAdminReadOnly": "Skrivskyddad för icke-administratörer"
         }
     },
     "tooltips": {
+        "notLockable": "Om aktiverat förblir detta fält redigerbart när posten är låst.",
+        "imageCapture": "Anger vilken kamera som ska användas för att ta bilder.",
+        "optionsReference": "Återanvänd alternativ från ett annat fält.",
+        "currencyDecimal": "Använd databastypen Decimal. I applikationen representeras värden som strängar. Markera denna parameter om precision krävs.",
+        "cutHeight": "En text som är högre än det angivna värdet kortas av och knappen 'visa mer' visas.",
+        "urlStrip": "Ta bort protokollet och det avslutande snedstrecket.",
         "audited": "Uppdateringar kommer att loggas i flödet.",
         "required": "Fältet är obligatoriskt. Kan inte vara tomt.",
         "default": "Värdet kommer att sättas till standard när det skapas.",
-        "min": "Min accepterat värde",
-        "max": "Max accepterat värde",
-        "seeMoreDisabled": "Om inte ifylld då kommer långa texter att bli förkortade.",
-        "lengthOfCut": "Hur lång en text kan vara innan den den kortas av.",
-        "maxLength": "Max accepterad textlängd.",
-        "before": "Datumet måste vara före datumet i det specifika fältet.",
-        "after": "Datumet måste vara efter datumet av det specificerade fältet.",
-        "readOnly": "Fältvärde kan inte specificeras av en användare. Men kan räknas med en formel.",
-        "fileAccept": "Vilka filtyper är accepterade. Det är möjligt att lägga till egna objekt.",
+        "min": "Minsta godkända värde.",
+        "max": "Högsta godkända värde.",
+        "seeMoreDisabled": "Om det inte är markerat förkortas långa texter.",
+        "lengthOfCut": "Hur lång en text kan vara innan den kortas av.",
+        "maxLength": "Största godkända textlängd.",
+        "before": "Datumet ska vara före datumet i det angivna fältet.",
+        "after": "Datumet ska vara efter datumet i det angivna fältet.",
+        "readOnly": "Fältets värde kan inte anges av användaren. Men det kan beräknas med en formel.",
+        "readOnlyAfterCreate": "Fältets värde kan anges när en ny post skapas. Därefter blir fältet skrivskyddat. Det kan fortfarande beräknas med en formel.",
+        "preview": "Visa förhandsgranskningsknappen. Gäller om Markdown är aktiverat.",
+        "fileAccept": "Vilka filtyper som accepteras. Det är möjligt att lägga till egna objekt.",
         "barcodeLastChar": "För EAN-13-typ.",
-        "maxFileSize": "Om tom eller 0, obegränsat."
+        "maxFileSize": "Om tomt eller 0 finns ingen begränsning.",
+        "conversionDisabled": "Åtgärden för valutakonvertering tillämpas inte på detta fält.",
+        "pattern": "Ett reguljärt uttryck som fältets värde kontrolleras mot. Ange ett uttryck eller välj ett fördefinierat.",
+        "options": "En lista med möjliga värden och deras etiketter.",
+        "itemsEditable": "Objekt kan redigeras. Gäller endast om inga alternativ har angetts.",
+        "optionsArray": "En lista med möjliga värden och deras etiketter. Om den är tom kan egna värden anges i fältet.",
+        "maxCount": "Högsta antal objekt som får väljas.",
+        "displayAsList": "Varje objekt på en ny rad.",
+        "optionsVarchar": "En lista med värden för automatisk komplettering.",
+        "linkReadOnly": "Fältets värde kan inte anges av användaren. Men det kan beräknas med en formel.\n\nDet inaktiverar även möjligheten att skapa en relaterad post från relationspaneler.",
+        "relateOnImport": "Vid import med detta fält relateras posten automatiskt till en matchande främmande post. Använd funktionen endast om det främmande fältet anses vara unikt."
     },
     "fieldParts": {
         "address": {
             "street": "Gata",
             "city": "Stad",
-            "state": "Stat",
+            "state": "Delstat",
             "country": "Land",
             "postalCode": "Postnummer",
             "map": "Karta"
         },
         "personName": {
-            "salutation": "Hälsning",
-            "first": "Först",
-            "middle": "Mitten",
-            "last": "Sist"
+            "salutation": "Tilltal",
+            "first": "Förnamn",
+            "middle": "Mellannamn",
+            "last": "Efternamn"
         },
         "currency": {
-            "converted": "(konverterad)",
+            "converted": "(Konverterad)",
             "currency": "(Valuta)"
         },
         "datetimeOptional": {
@@ -108,30 +133,44 @@
     },
     "fieldInfo": {
         "varchar": "En enradig text.",
+        "decimal": "Ett decimaltal med fast precision.",
         "enum": "Rullgardinsmeny, endast ett värde kan väljas.",
         "text": "En text med flera rader med markdown-stöd.",
-        "date": "Datum utan tid",
+        "date": "Datum utan tid.",
         "datetime": "Datum och tid",
-        "currency": "Ett valutavärde. Ett flytnummer med en valutakod.",
+        "currency": "Ett valutavärde. Ett flyttal med en valutakod.",
         "int": "Ett heltal.",
         "float": "Ett tal med en decimaldel.",
         "bool": "En kryssruta. Två möjliga värden: sant och falskt.",
         "multiEnum": "En lista med värden, flera värden kan väljas. Listan är ordnad.",
         "checklist": "En lista med kryssrutor.",
         "array": "En lista med värden, som liknar fältet Multi-Enum.",
-        "address": "En adress med gata, stad, stat, postnummer och land.",
+        "address": "En adress med gata, stad, delstat, postnummer och land.",
         "url": "För att lagra länkar.",
-        "wysiwyg": "En text med HTML stöd.",
+        "urlMultiple": "Flera länkar.",
+        "wysiwyg": "En text med HTML-stöd.",
         "file": "För filuppladdning.",
         "image": "För bilduppladdning.",
         "attachmentMultiple": "Gör det möjligt att ladda upp flera filer.",
-        "number": "Ett automatiskt ökande antal strängtyper med ett möjligt prefix och specifik längd.",
+        "number": "Ett automatiskt ökande nummer av strängtyp med ett möjligt prefix och en bestämd längd.",
         "autoincrement": "Ett genererat skrivskyddat automatiskt ökande heltal.",
         "barcode": "En streckkod. Kan skrivas ut till PDF.",
-        "email": "En uppsättning e-postadresser med deras parametrar: Opted-out, Ogiltig, Primär.",
-        "phone": "En uppsättning telefonnummer med deras parametrar: Typ, Opted-out, Ogiltig, Primär.",
-        "foreign": "Ett fält med en relaterad post. Skrivskyddad.",
-        "link": "En post relaterad genom tillhör-till-förhållande (många-till-en eller en-till-en).",
-        "linkParent": "En post relaterad till förhållandet mellan föräldrar. Kan vara av olika enhetstyper."
+        "email": "En uppsättning e-postadresser med deras parametrar: Avregistrerad, Ogiltig, Primär.",
+        "phone": "En uppsättning telefonnummer med deras parametrar: Typ, Avregistrerad, Ogiltig, Primär.",
+        "foreign": "Ett fält från en relaterad post. Skrivskyddat.",
+        "link": "En post relaterad via en tillhör-relation (många-till-en eller en-till-en).",
+        "linkParent": "En post relaterad via en tillhör-förälder-relation. Kan vara av olika enhetstyper.",
+        "linkMultiple": "En uppsättning poster relaterade via en har-många-relation (många-till-många eller en-till-många). Alla relationer har inte fält för flera länkar. Det har bara de där en eller flera parametrar för flera länkar är aktiverade."
+    },
+    "messages": {
+        "fieldCreatedAddToLayouts": "Fältet har skapats. Nu kan du lägga till det i [layouter]({link})",
+        "confirmRemove": "Är du säker på att du vill ta bort fältet *{field}*?\n\nAtt ta bort fältet tar inte bort data från databasen. Data tas bort från databasen om du kör en hård återskapning.",
+        "fieldNameIsNotAllowed": "Fältnamnet '{field}' är inte tillåtet.",
+        "fieldAlreadyExists": "Fältet '{field}' finns redan i '{entityType}'.",
+        "linkWithSameNameAlreadyExists": "En länk med namnet '{field}' finns redan i '{entityType}'.",
+        "namingFieldLinkConflict": "Namnet '{field}' är i konflikt med en länk."
+    },
+    "otherFields": {
+        "attributes": "Attribut"
     }
 }

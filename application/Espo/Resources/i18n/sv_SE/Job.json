@@ -1,22 +1,25 @@
 {
     "fields": {
-        "executeTime": "Kör",
-        "executedAt": "Exekverad",
+        "executeTime": "Körs den",
+        "executedAt": "Kördes den",
         "startedAt": "Startad",
         "attempts": "Försök kvar",
         "failedAttempts": "Misslyckade försök",
         "scheduledJob": "Schemalagt jobb",
-        "scheduledJobJob": "Schemalagt jobbnamn",
+        "scheduledJobJob": "Namn på schemalagt jobb",
         "targetType": "Måltyp",
         "targetId": "Mål-ID",
         "number": "Nummer",
         "queue": "Kö",
+        "group": "Grupp",
+        "className": "Klassnamn",
+        "targetGroup": "Målgrupp",
         "job": "Jobb"
     },
     "options": {
         "status": {
-            "Pending": "I väntan på",
-            "Success": "Framgångsrikt",
+            "Pending": "Väntande",
+            "Success": "Lyckades",
             "Running": "Körs",
             "Failed": "Misslyckades"
         }

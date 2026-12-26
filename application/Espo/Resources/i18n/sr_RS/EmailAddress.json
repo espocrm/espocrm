@@ -1,7 +1,15 @@
 {
     "labels": {
         "Primary": "Primarna",
-        "Opted Out": "Ne želi",
-        "Invalid": "Netačno"
+        "Opted Out": "Odjavljena",
+        "Invalid": "Neispravna"
+    },
+    "fields": {
+        "optOut": "Odjavljena",
+        "invalid": "Neispravna",
+        "lower": "Naziv malim slovima"
+    },
+    "presetFilters": {
+        "orphan": "Bez nadređenog"
     }
 }

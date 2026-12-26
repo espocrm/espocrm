@@ -4,24 +4,45 @@
         "roles": "Role",
         "assignmentPermission": "Práva na priradenie",
         "userPermission": "Používateľské práva",
+        "messagePermission": "Práva na správy",
         "portalPermission": "Portálové práva",
         "groupEmailAccountPermission": "Práva ku skupinovým emailovým účtom",
-        "exportPermission": "Exportovať oprávnenie",
-        "dataPrivacyPermission": "Práva pre súkromie dát"
+        "exportPermission": "Práva na export",
+        "massUpdatePermission": "Práva na hromadnú zmenu",
+        "followerManagementPermission": "Práva na správu sledujúcich",
+        "dataPrivacyPermission": "Práva pre súkromie dát",
+        "auditPermission": "Práva na protokol zmien",
+        "mentionPermission": "Práva na zmienky",
+        "userCalendarPermission": "Práva na kalendáre používateľov",
+        "lockPermission": "Práva na uzamykanie",
+        "data": "Dáta",
+        "fieldData": "Dáta polí"
     },
     "links": {
         "users": "Používatelia",
         "teams": "Tímy"
     },
     "tooltips": {
-        "groupEmailAccountPermission": "Prístup k skupinovým e-mailovým účtom , možnosť odosielať e-maily zo skupinového SMTP.",
-        "dataPrivacyPermission": "Povoľuje prezerať a mazať osobné údaje."
+        "lockPermission": "Umožňuje uzamykať a odomykať záznamy.",
+        "messagePermission": "Umožňuje posielať správy iným používateľom.\n\n* všetko – môže posielať všetkým\n* tím – môže posielať len členom tímu\n* nie – nemôže posielať",
+        "assignmentPermission": "Umožňuje priraďovať záznamy iným používateľom.\n\n* všetko – bez obmedzenia\n* tím – môže priraďovať len členom tímu\n* nie – môže priraďovať len sebe",
+        "userPermission": "Umožňuje prezerať stream iných používateľov. Umožňuje používateľom zobraziť úrovne prístupu, ktoré majú iní používatelia ku konkrétnym záznamom.",
+        "userCalendarPermission": "Umožňuje prezerať kalendáre iných používateľov.",
+        "portalPermission": "Prístup k informáciám portálu, možnosť posielať správy portálovým používateľom.",
+        "groupEmailAccountPermission": "Prístup k skupinovým e-mailovým účtom, možnosť odosielať e-maily zo skupinového SMTP.",
+        "exportPermission": "Umožňuje exportovať záznamy.",
+        "massUpdatePermission": "Možnosť vykonávať hromadnú zmenu záznamov.",
+        "followerManagementPermission": "Umožňuje spravovať sledujúcich konkrétnych záznamov.",
+        "dataPrivacyPermission": "Povoľuje prezerať a mazať osobné údaje.",
+        "auditPermission": "Umožňuje prezerať protokol zmien.",
+        "mentionPermission": "Umožňuje spomínať iných používateľov v streame.\n\n* všetko – môže spomenúť všetkých\n* tím – môže spomenúť len členov tímu\n* nie – nemôže spomínať"
     },
     "labels": {
         "Access": "Prístup",
         "Create Role": "Vytvoriť rolu",
         "Scope Level": "Úroveň rozsahu",
-        "Field Level": "Úroveň poľa"
+        "Field Level": "Úroveň poľa",
+        "Baseline": "Základná"
     },
     "options": {
         "accessList": {
@@ -32,7 +53,7 @@
         "levelList": {
             "all": "všetko",
             "team": "tím",
-            "account": "účet",
+            "account": "organizácia",
             "contact": "kontakt",
             "own": "vlastný",
             "no": "nie",
@@ -47,6 +68,8 @@
         "create": "Vytvoriť"
     },
     "messages": {
-        "changesAfterClearCache": "Všetky zmeny v riadení prístupu budú aplikované po vymazaní vyrovnávacej pamäte."
+        "changesAfterClearCache": "Všetky zmeny v riadení prístupu budú aplikované po vymazaní vyrovnávacej pamäte.",
+        "cannotRemoveWithUsers": "Rolu nie je možné odstrániť, pretože má používateľov.",
+        "cannotRemoveWithTeams": "Rolu nie je možné odstrániť, pretože má tímy."
     }
 }

@@ -1,0 +1,20 @@
+{
+    "fields": {
+        "code": "コード",
+        "status": "状態",
+        "label": "ラベル",
+        "symbol": "記号",
+        "isBase": "基準通貨",
+        "rate": "レート",
+        "rateDate": "レート日付"
+    },
+    "links": {
+        "rates": "レート"
+    },
+    "options": {
+        "status": {
+            "Active": "アクティブ",
+            "Inactive": "非アクティブ"
+        }
+    }
+}

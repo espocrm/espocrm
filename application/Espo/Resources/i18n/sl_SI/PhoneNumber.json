@@ -2,9 +2,10 @@
     "fields": {
         "type": "Vrsta",
         "optOut": "Izključeno",
-        "invalid": "Neveljavno"
+        "invalid": "Neveljavno",
+        "numeric": "Številska vrednost"
     },
     "presetFilters": {
-        "orphan": "sirota"
+        "orphan": "Osirotelo"
     }
 }

@@ -1,7 +1,7 @@
 {
     "fields": {
         "acceptanceStatus": "Κατάσταση αποδοχής",
-        "acceptanceStatusMeetings": "Κατάσταση Αποδοχής (Meetings)",
+        "acceptanceStatusMeetings": "Κατάσταση Αποδοχής (Συναντήσεις)",
         "acceptanceStatusCalls": "Κατάσταση αποδοχής (κλήσεις)"
     },
     "links": {

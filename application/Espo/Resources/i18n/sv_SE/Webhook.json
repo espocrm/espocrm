@@ -5,12 +5,17 @@
     "fields": {
         "event": "Händelse",
         "isActive": "Är aktiv",
-        "user": "API-anvädare",
+        "user": "API-användare",
         "entityType": "Enhetstyp",
         "field": "Fält",
-        "secretKey": "Hemlig nyckel"
+        "secretKey": "Hemlig nyckel",
+        "skipOwn": "Hoppa över egna"
     },
     "links": {
-        "user": "Användare"
+        "user": "Användare",
+        "queueItems": "Köobjekt"
+    },
+    "tooltips": {
+        "skipOwn": "Skicka inte om händelsen utlöstes av användaren som äger webhooken."
     }
 }

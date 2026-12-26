@@ -1,0 +1,10 @@
+{
+    "labels": {
+        "Create KnowledgeBaseCategory": "카테고리 생성",
+        "Manage Categories": "카테고리 관리",
+        "Articles": "지식 문서"
+    },
+    "links": {
+        "articles": "지식 문서"
+    }
+}

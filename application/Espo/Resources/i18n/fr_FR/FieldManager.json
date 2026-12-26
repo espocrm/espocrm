@@ -6,7 +6,49 @@
         "View Details": "Voir Détails"
     },
     "options": {
+        "dateTimeDefault": {
+            "": "Aucun",
+            "javascript: return this.dateTime.getNow(1);": "Maintenant",
+            "javascript: return this.dateTime.getNow(5);": "Maintenant (5 min)",
+            "javascript: return this.dateTime.getNow(15);": "Maintenant (15 min)",
+            "javascript: return this.dateTime.getNow(30);": "Maintenant (30 min)",
+            "javascript: return this.dateTime.getDateTimeShiftedFromNow(1, 'hours', 15);": "+1 heure",
+            "javascript: return this.dateTime.getDateTimeShiftedFromNow(2, 'hours', 15);": "+2 heures",
+            "javascript: return this.dateTime.getDateTimeShiftedFromNow(3, 'hours', 15);": "+3 heures",
+            "javascript: return this.dateTime.getDateTimeShiftedFromNow(4, 'hours', 15);": "+4 heures",
+            "javascript: return this.dateTime.getDateTimeShiftedFromNow(5, 'hours', 15);": "+5 heures",
+            "javascript: return this.dateTime.getDateTimeShiftedFromNow(6, 'hours', 15);": "+6 heures",
+            "javascript: return this.dateTime.getDateTimeShiftedFromNow(7, 'hours', 15);": "+7 heures",
+            "javascript: return this.dateTime.getDateTimeShiftedFromNow(8, 'hours', 15);": "+8 heures",
+            "javascript: return this.dateTime.getDateTimeShiftedFromNow(9, 'hours', 15);": "+9 heures",
+            "javascript: return this.dateTime.getDateTimeShiftedFromNow(10, 'hours', 15);": "+10 heures",
+            "javascript: return this.dateTime.getDateTimeShiftedFromNow(11, 'hours', 15);": "+11 heures",
+            "javascript: return this.dateTime.getDateTimeShiftedFromNow(12, 'hours', 15);": "+12 heures",
+            "javascript: return this.dateTime.getDateTimeShiftedFromNow(1, 'days', 15);": "+1 jour",
+            "javascript: return this.dateTime.getDateTimeShiftedFromNow(2, 'days', 15);": "+2 jours",
+            "javascript: return this.dateTime.getDateTimeShiftedFromNow(3, 'days', 15);": "+3 jours",
+            "javascript: return this.dateTime.getDateTimeShiftedFromNow(4, 'days', 15);": "+4 jours",
+            "javascript: return this.dateTime.getDateTimeShiftedFromNow(5, 'days', 15);": "+5 jours",
+            "javascript: return this.dateTime.getDateTimeShiftedFromNow(6, 'days', 15);": "+6 jours",
+            "javascript: return this.dateTime.getDateTimeShiftedFromNow(1, 'week', 15);": "+1 semaine"
+        },
         "dateDefault": {
+            "": "Aucun",
+            "javascript: return this.dateTime.getToday();": "Aujourd'hui",
+            "javascript: return this.dateTime.getDateShiftedFromToday(1, 'days');": "+1 jour",
+            "javascript: return this.dateTime.getDateShiftedFromToday(2, 'days');": "+2 jours",
+            "javascript: return this.dateTime.getDateShiftedFromToday(3, 'days');": "+3 jours",
+            "javascript: return this.dateTime.getDateShiftedFromToday(4, 'days');": "+4 jours",
+            "javascript: return this.dateTime.getDateShiftedFromToday(5, 'days');": "+5 jours",
+            "javascript: return this.dateTime.getDateShiftedFromToday(6, 'days');": "+6 jours",
+            "javascript: return this.dateTime.getDateShiftedFromToday(7, 'days');": "+7 jours",
+            "javascript: return this.dateTime.getDateShiftedFromToday(8, 'days');": "+8 jours",
+            "javascript: return this.dateTime.getDateShiftedFromToday(9, 'days');": "+9 jours",
+            "javascript: return this.dateTime.getDateShiftedFromToday(10, 'days');": "+10 jours",
+            "javascript: return this.dateTime.getDateShiftedFromToday(30, 'days');": "+30 jours",
+            "javascript: return this.dateTime.getDateShiftedFromToday(1, 'weeks');": "+1 semaine",
+            "javascript: return this.dateTime.getDateShiftedFromToday(2, 'weeks');": "+2 semaines",
+            "javascript: return this.dateTime.getDateShiftedFromToday(3, 'weeks');": "+3 semaines",
             "javascript: return this.dateTime.getDateShiftedFromToday(1, 'months');": "+1 mois",
             "javascript: return this.dateTime.getDateShiftedFromToday(2, 'months');": "+2 mois",
             "javascript: return this.dateTime.getDateShiftedFromToday(3, 'months');": "+3 mois",
@@ -16,7 +58,9 @@
             "javascript: return this.dateTime.getDateShiftedFromToday(7, 'months');": "+7 mois",
             "javascript: return this.dateTime.getDateShiftedFromToday(8, 'months');": "+8 mois",
             "javascript: return this.dateTime.getDateShiftedFromToday(9, 'months');": "+9 mois",
-            "javascript: return this.dateTime.getDateShiftedFromToday(11, 'months');": "+11 mois"
+            "javascript: return this.dateTime.getDateShiftedFromToday(10, 'months');": "+10 mois",
+            "javascript: return this.dateTime.getDateShiftedFromToday(11, 'months');": "+11 mois",
+            "javascript: return this.dateTime.getDateShiftedFromToday(1, 'year');": "+1 an"
         },
         "globalRestrictions": {
             "forbidden": "Interdit",
@@ -27,16 +71,22 @@
         }
     },
     "tooltips": {
+        "notLockable": "Si activé, ce champ reste modifiable lorsque l'enregistrement est verrouillé.",
+        "imageCapture": "Spécifie la caméra à utiliser pour la capture d'images.",
         "optionsReference": "Réutiliser les options d'un autre champ.",
         "currencyDecimal": "Utilisez le type de base de données décimale. Dans l'application, les valeurs seront représentées sous forme de chaînes de caractères (strings). Cochez ce paramètre si vous avez besoin de précision.",
         "cutHeight": "Un texte plus grand que la valeur spécifiée sera coupé avec l'affichage  d'un bouton supplémentaire.",
         "urlStrip": "Supprimer un protocole et une barre oblique finale.",
-        "audited": "Les mises à jour seront écrites dans le flux.\n",
+        "audited": "Les mises à jour seront écrites dans le flux.",
         "required": "Le champ sera obligatoire. On ne peut pas le laisser vide.",
         "default": "La valeur qui sera définie par défaut lors de la création.",
         "min": "Valeur minimale acceptée.",
         "max": "Valeur maximale acceptée.",
+        "seeMoreDisabled": "Si cette case n'est pas cochée, les textes longs seront abrégés.",
+        "lengthOfCut": "Longueur maximale du texte avant qu'il ne soit coupé.",
         "maxLength": "taille du texte maximale acceptée.",
+        "before": "La date doit être antérieure à celle du champ spécifié.",
+        "after": "La date doit être postérieure à celle du champ spécifié.",
         "readOnly": "La valeur du champ ne peut pas être spécifiée par l'utilisateur. Mais peut être calculée par formule.",
         "readOnlyAfterCreate": "La valeur du champ peut être spécifiée lors de la création d'un nouvel enregistrement. Après cela, le champ passe en lecture seule. Il peut toujours être calculé par formule.",
         "preview": "Affiche le bouton de prévisualisation. Applicable si l'option Markdown est activée.",
@@ -46,6 +96,7 @@
         "conversionDisabled": "L'action de conversion de devise ne sera pas appliquée à ce champ.",
         "pattern": "Une expression régulière pour vérifier la valeur d'un champ. Définissez une expression ou sélectionnez-en une prédéfinie.",
         "options": "Une liste de valeurs possibles et leurs étiquettes.",
+        "itemsEditable": "Les éléments peuvent être modifiés. Applicable uniquement si aucune option n'est spécifiée.",
         "optionsArray": "Une liste de valeurs possibles et leurs étiquettes. S'il est vide, le champ permettra de saisir des valeurs personnalisées.",
         "maxCount": "Nombre maximum d'éléments pouvant être sélectionnés.",
         "displayAsList": "Chaque élément est à mettre dans une nouvelle ligne.",
@@ -63,9 +114,10 @@
             "map": "Carte"
         },
         "personName": {
-            "first": "Première",
-            "middle": "Milieu",
-            "last": "Dernier"
+            "salutation": "Civilité",
+            "first": "Prénom",
+            "middle": "Second prénom",
+            "last": "Nom"
         },
         "currency": {
             "converted": "(Converti)",
@@ -74,6 +126,7 @@
     },
     "fieldInfo": {
         "varchar": "Texte sur une seule ligne.",
+        "decimal": "Un nombre décimal avec une précision à virgule fixe.",
         "enum": "Selectbox, une seule valeur peut être sélectionnée.",
         "text": "Un texte multiligne avec prise en charge des marques de formatage.",
         "date": "Date sans horaire.",
@@ -103,7 +156,7 @@
         "linkMultiple": "Ensemble d'enregistrements liés par une relation de type Has-Many (plusieurs à plusieurs ou un à plusieurs). Toutes les relations n'ont pas de champs lien-multiple. Seules celles pour lesquelles le paramètre Lien-Multiple est activé le possèdent."
     },
     "messages": {
-        "fieldCreatedAddToLayouts": "a été créé. Vous pouvez maintenant l'ajouter à [layouts]({link})",
+        "fieldCreatedAddToLayouts": "Le champ a été créé. Vous pouvez maintenant l'ajouter aux [mises en page]({link})",
         "confirmRemove": "Êtes-vous sûr de vouloir supprimer le champ *{field}* ?\n\nLa suppression de champ ne supprime pas les données de la base de données. Les données de la base de données seront supprimées si vous exécutez une reconstruction lourde.",
         "fieldNameIsNotAllowed": "Le nom '{field}' n'est pas autorisé.",
         "fieldAlreadyExists": "'{field}' existe déjà dans '{entityType}'.",

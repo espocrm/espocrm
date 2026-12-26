@@ -1,0 +1,51 @@
+{
+    "fields": {
+        "name": "שם",
+        "parent": "הורה",
+        "status": "סטטוס",
+        "dateStart": "תאריך התחלה",
+        "dateEnd": "תאריך סיום",
+        "direction": "כיוון",
+        "duration": "משך זמן",
+        "description": "תיאור",
+        "users": "משתמשים",
+        "contacts": "אנשי קשר",
+        "leads": "לידים",
+        "reminders": "תזכורות",
+        "account": "חשבון",
+        "acceptanceStatus": "סטטוס אישור השתתפות",
+        "uid": "UID"
+    },
+    "options": {
+        "status": {
+            "Planned": "מתוכננת",
+            "Held": "התקיימה",
+            "Not Held": "לא התקיימה"
+        },
+        "direction": {
+            "Outbound": "יוצאת",
+            "Inbound": "נכנסת"
+        },
+        "acceptanceStatus": {
+            "None": "ללא",
+            "Accepted": "אושר",
+            "Declined": "נדחה",
+            "Tentative": "אולי"
+        }
+    },
+    "massActions": {
+        "setHeld": "סמן כהתקיימה",
+        "setNotHeld": "סמן כלא התקיימה"
+    },
+    "labels": {
+        "Create Call": "צור שיחה",
+        "Set Held": "סמן כהתקיימה",
+        "Set Not Held": "סמן כלא התקיימה",
+        "Send Invitations": "שלח הזמנות"
+    },
+    "presetFilters": {
+        "planned": "מתוכננות",
+        "held": "התקיימו",
+        "todays": "של היום"
+    }
+}

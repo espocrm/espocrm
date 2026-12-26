@@ -11,7 +11,7 @@
             "greaterThanOrEquals": "Більше ніж або дорівнює",
             "lessThanOrEquals": "Менше ніж або дорівнює",
             "in": "В",
-            "notIn": "Не в\n",
+            "notIn": "Не в",
             "inPast": "В минулому",
             "inFuture": "В майбутньому",
             "isToday": "Сьогодні",
@@ -27,5 +27,10 @@
             "endsWith": "Закінчується на",
             "matches": "Співпадає (регулярний вираз)"
         }
+    },
+    "fields": {
+        "localField": "Локальне поле",
+        "foreignField": "Зовнішнє поле",
+        "matchRequired": "Збіг обов'язковий"
     }
 }

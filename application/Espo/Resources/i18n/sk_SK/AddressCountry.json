@@ -1,0 +1,20 @@
+{
+    "labels": {
+        "Create AddressCountry": "Vytvoriť krajinu adresy",
+        "Populate": "Naplniť"
+    },
+    "fields": {
+        "code": "Kód",
+        "isPreferred": "Je preferovaná"
+    },
+    "tooltips": {
+        "code": "Kód ISO 3166-1 alpha-2.",
+        "isPreferred": "Preferované krajiny sa v zozname zobrazujú ako prvé."
+    },
+    "messages": {
+        "confirmPopulateDefaults": "Všetky existujúce krajiny budú vymazané a vytvorí sa predvolený zoznam krajín. Túto operáciu nebude možné vrátiť späť.\n\nSte si istý?"
+    },
+    "strings": {
+        "populateDefaults": "Naplniť predvoleným zoznamom krajín"
+    }
+}

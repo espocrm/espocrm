@@ -1,1 +1,8 @@
-{}
+{
+    "labels": {
+        "Create TargetListCategory": "Ustvari kategorijo"
+    },
+    "links": {
+        "targetLists": "Ciljni seznami"
+    }
+}

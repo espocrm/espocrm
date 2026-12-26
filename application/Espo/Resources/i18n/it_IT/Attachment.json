@@ -4,7 +4,7 @@
         "related": "Correlato",
         "type": "Tipo",
         "field": "Campo",
-        "sourceId": "Sorgente ID",
+        "sourceId": "ID Sorgente",
         "storage": "Memorizzazione",
         "size": "Dimensione (byte)",
         "isBeingUploaded": "Upload in Corso"
@@ -13,9 +13,9 @@
         "role": {
             "Attachment": "Allegato",
             "Inline Attachment": "Allegato in linea",
-            "Import File": "Importa file",
-            "Export File": "Esporta",
-            "Mail Merge": "Unisci Mail",
+            "Import File": "File di importazione",
+            "Export File": "File di esportazione",
+            "Mail Merge": "Stampa unione",
             "Mass Pdf": "PDF di Massa"
         }
     },

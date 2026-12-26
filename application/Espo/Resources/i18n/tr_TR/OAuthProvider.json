@@ -1,0 +1,25 @@
+{
+    "labels": {
+        "Create OAuthProvider": "OAuth Sağlayıcısı Oluştur"
+    },
+    "fields": {
+        "isActive": "Etkin mi?",
+        "clientId": "İstemci Kimliği",
+        "clientSecret": "İstemci Gizli Anahtarı",
+        "authorizationEndpoint": "Yetkilendirme Uç Noktası",
+        "tokenEndpoint": "Belirteç Uç Noktası",
+        "authorizationRedirectUri": "Yetkilendirme Yönlendirme URI",
+        "scopes": "Kapsamlar",
+        "scopeSeparator": "Kapsam Ayırıcı",
+        "hasAccessToken": "Erişim Belirteci Var",
+        "authorizationPrompt": "Yetkilendirme İstemi",
+        "authorizationParams": "Yetkilendirme Parametreleri",
+        "authorizationPkce": "PKCE Kullan"
+    },
+    "links": {
+        "accounts": "Hesaplar"
+    },
+    "tooltips": {
+        "authorizationParams": "Yetkilendirme uç noktasına gönderilecek ek sorgu parametreleri. JSON biçiminde belirtilir."
+    }
+}

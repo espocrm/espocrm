@@ -2,7 +2,7 @@
     "fields": {
         "name": "名前",
         "status": "状態",
-        "job": "仕事",
+        "job": "ジョブ",
         "scheduling": "スケジュール"
     },
     "links": {
@@ -14,7 +14,7 @@
     },
     "options": {
         "job": {
-            "Cleanup": "掃除",
+            "Cleanup": "クリーンアップ",
             "CheckInboundEmails": "グループメールアカウントを確認する",
             "CheckEmailAccounts": "個人のメールアカウントを確認する",
             "SendEmailReminders": "メールリマインダーを送信",
@@ -36,6 +36,6 @@
         }
     },
     "tooltips": {
-        "scheduling": "Crontab 記法ジョブの実行頻度を定義します`*/5 * * * *` - 5 分ごと `0 */2 * * *` - 2 時間ごと `30 1 * * *` - 1 日 1 回 01:30 `0 0 1 * *` - 月の 1 日"
+        "scheduling": "Crontab 記法。ジョブの実行頻度を定義します。\n\n`*/5 * * * *` - 5 分ごと\n\n`0 */2 * * *` - 2 時間ごと\n\n`30 1 * * *` - 1 日 1 回 01:30\n\n`0 0 1 * *` - 毎月 1 日"
     }
 }

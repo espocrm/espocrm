@@ -1,0 +1,15 @@
+{
+    "labels": {
+        "Create CurrencyRecordRate": "Opret valutakurs"
+    },
+    "fields": {
+        "record": "Valuta",
+        "baseCode": "Basis",
+        "date": "Dato",
+        "rate": "Kurs",
+        "number": "Nummer"
+    },
+    "links": {
+        "record": "Valuta"
+    }
+}

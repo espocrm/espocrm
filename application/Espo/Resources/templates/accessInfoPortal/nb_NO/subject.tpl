@@ -1,1 +1,1 @@
-EspoCRM-brukerens tilgangsinformasjon
+Tilgangsinformasjon for EspoCRM-portalen

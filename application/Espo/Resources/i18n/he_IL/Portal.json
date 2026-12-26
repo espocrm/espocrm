@@ -1,0 +1,45 @@
+{
+    "fields": {
+        "name": "שם",
+        "logo": "לוגו החברה",
+        "companyLogo": "לוגו החברה",
+        "url": "כתובת URL",
+        "portalRoles": "תפקידים",
+        "isActive": "פעיל",
+        "isDefault": "ברירת מחדל",
+        "tabList": "רשימת טאבים",
+        "quickCreateList": "רשימת יצירה מהירה",
+        "theme": "ערכת נושא",
+        "language": "שפה",
+        "dashboardLayout": "פריסת לוח בקרה",
+        "dateFormat": "תבנית תאריך",
+        "timeFormat": "תבנית שעה",
+        "timeZone": "אזור זמן",
+        "weekStart": "היום הראשון בשבוע",
+        "defaultCurrency": "מטבע ברירת מחדל",
+        "customUrl": "כתובת URL מותאמת",
+        "customId": "מזהה מותאם",
+        "layoutSet": "ערכת פריסה",
+        "authenticationProvider": "ספק אימות",
+        "authTokenLifetime": "משך חיים של אסימון אימות (שעות)",
+        "authTokenMaxIdleTime": "זמן אי פעילות מרבי של אסימון אימות (שעות)",
+        "applicationName": "שם היישום"
+    },
+    "links": {
+        "users": "משתמשים",
+        "portalRoles": "תפקידים",
+        "notes": "הערות",
+        "layoutSet": "ערכת פריסה",
+        "authenticationProvider": "ספק אימות"
+    },
+    "tooltips": {
+        "portalRoles": "התפקידים שצוינו יוחלו על כל המשתמשים בפורטל זה.",
+        "layoutSet": "מאפשר להשתמש בפריסות שונות מהפריסה הסטנדרטית."
+    },
+    "labels": {
+        "Create Portal": "צור פורטל",
+        "User Interface": "ממשק משתמש",
+        "General": "כללי",
+        "Settings": "הגדרות"
+    }
+}

@@ -1,1 +1,11 @@
-{}
+{
+    "fields": {
+        "layout": "Raspored",
+        "append": "Dodaj (ne uklanjaj kartice korisnika)"
+    },
+    "labels": {
+        "Create DashboardTemplate": "Napravi šablon",
+        "Deploy to Users": "Postavi korisnicima",
+        "Deploy to Team": "Postavi timu"
+    }
+}

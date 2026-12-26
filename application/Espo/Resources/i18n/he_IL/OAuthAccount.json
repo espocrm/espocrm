@@ -1,0 +1,16 @@
+{
+    "labels": {
+        "Create OAuthAccount": "צור חשבון OAuth",
+        "Connection": "חיבור"
+    },
+    "fields": {
+        "provider": "ספק",
+        "hasAccessToken": "יש אסימון גישה",
+        "user": "משתמש",
+        "providerIsActive": "הספק פעיל",
+        "data": "נתונים"
+    },
+    "links": {
+        "provider": "ספק"
+    }
+}

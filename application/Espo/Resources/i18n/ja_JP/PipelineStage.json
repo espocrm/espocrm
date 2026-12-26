@@ -1,0 +1,13 @@
+{
+    "labels": {
+        "Create PipelineStage": "ステージを作成"
+    },
+    "fields": {
+        "order": "並び順",
+        "pipeline": "パイプライン",
+        "mappedStatus": "対応するステータス"
+    },
+    "links": {
+        "pipeline": "パイプライン"
+    }
+}

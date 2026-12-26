@@ -1,19 +1,21 @@
 {
     "links": {
-        "parent": "ผู้ปกครอง",
+        "parent": "รายการหลัก",
         "contacts": "ผู้ติดต่อ",
         "opportunities": "โอกาส",
         "leads": "ว่าที่ลูกค้า",
         "meetings": "การประชุม",
-        "calls": "โทร",
+        "calls": "การโทร",
         "tasks": "งาน",
         "emails": "อีเมล",
-        "accounts": "บัญชี",
+        "accounts": "ลูกค้า",
         "cases": "เรื่อง",
         "documents": "เอกสาร",
         "account": "ลูกค้า",
         "opportunity": "โอกาส",
-        "contact": "ผู้ติดต่อ"
+        "contact": "ผู้ติดต่อ",
+        "meetingsChildren": "การประชุมย่อย",
+        "callsChildren": "การโทรย่อย"
     },
     "scopeNames": {
         "Account": "ลูกค้า",
@@ -23,7 +25,7 @@
         "Opportunity": "โอกาส",
         "Meeting": "การประชุม",
         "Calendar": "ปฏิทิน",
-        "Call": "โทร",
+        "Call": "การโทร",
         "Task": "งาน",
         "Case": "เรื่อง",
         "Document": "เอกสาร",
@@ -35,18 +37,19 @@
         "CampaignTrackingUrl": "URL ติดตามผล",
         "Activities": "กิจกรรม",
         "KnowledgeBaseArticle": "บทความฐานความรู้",
-        "KnowledgeBaseCategory": "ประเภทฐานความรู้",
-        "CampaignLogRecord": "บันทึกบันทึกแคมเปญ"
+        "KnowledgeBaseCategory": "หมวดหมู่ฐานความรู้",
+        "CampaignLogRecord": "รายการบันทึกแคมเปญ",
+        "TargetListCategory": "หมวดหมู่รายการเป้าหมาย"
     },
     "scopeNamesPlural": {
-        "Account": "บัญชี",
+        "Account": "ลูกค้า",
         "Contact": "ผู้ติดต่อ",
         "Lead": "ว่าที่ลูกค้า",
         "Target": "เป้าหมาย",
         "Opportunity": "โอกาส",
         "Meeting": "การประชุม",
         "Calendar": "ปฏิทิน",
-        "Call": "โทร",
+        "Call": "การโทร",
         "Task": "งาน",
         "Case": "เรื่อง",
         "Document": "เอกสาร",
@@ -59,7 +62,8 @@
         "Activities": "กิจกรรม",
         "KnowledgeBaseArticle": "ฐานความรู้",
         "KnowledgeBaseCategory": "หมวดหมู่ฐานความรู้",
-        "CampaignLogRecord": "บันทึกบันทึกแคมเปญ"
+        "CampaignLogRecord": "รายการบันทึกแคมเปญ",
+        "TargetListCategory": "หมวดหมู่รายการเป้าหมาย"
     },
     "dashlets": {
         "Leads": "ว่าที่ลูกค้าของฉัน",
@@ -70,22 +74,24 @@
         "Calls": "การโทรของฉัน",
         "Meetings": "การประชุมของฉัน",
         "OpportunitiesByStage": "โอกาสตามขั้นตอน",
-        "OpportunitiesByLeadSource": "โอกาสตามแหล่งที่มาของลูกค้าเป้าหมาย",
+        "OpportunitiesByLeadSource": "โอกาสตามแหล่งที่มาของว่าที่ลูกค้า",
         "SalesByMonth": "ยอดขายตามเดือน",
-        "SalesPipeline": "ท่อส่งขาย",
+        "SalesPipeline": "ไปป์ไลน์การขาย",
         "Activities": "กิจกรรมของฉัน"
     },
     "labels": {
+        "Schedule": "กำหนดการ",
+        "Log": "บันทึก",
         "Scheduler": "เครื่องมือจัดกำหนดการ",
         "Create InboundEmail": "สร้างอีเมลขาเข้า",
         "Activities": "กิจกรรม",
-        "History": "ประวัติศาสตร์",
+        "History": "ประวัติ",
         "Attendees": "ผู้เข้าร่วม",
         "Schedule Meeting": "กำหนดการประชุม",
         "Schedule Call": "กำหนดการโทร",
         "Compose Email": "เขียนอีเมล",
         "Log Meeting": "บันทึกการประชุม",
-        "Log Call": "เข้าสู่ระบบโทร",
+        "Log Call": "บันทึกการโทร",
         "Archive Email": "เก็บอีเมล",
         "Create Task": "สร้างงาน",
         "Tasks": "งาน"
@@ -97,23 +103,34 @@
         "addressCountry": "ประเทศ",
         "billingAddressPostalCode": "รหัสไปรษณีย์",
         "addressPostalCode": "รหัสไปรษณีย์",
-        "billingAddressState": "สถานะ",
-        "addressState": "สถานะ",
+        "billingAddressState": "จังหวัด/รัฐ",
+        "addressState": "จังหวัด/รัฐ",
         "billingAddressStreet": "ถนน",
         "addressStreet": "ถนน",
         "billingAddressMap": "แผนที่",
         "addressMap": "แผนที่",
-        "shippingAddressCity": "เมือง (ชิปปิ้ง)",
-        "shippingAddressStreet": "ถนน (ขนส่ง)",
+        "shippingAddressCity": "เมือง (การจัดส่ง)",
+        "shippingAddressStreet": "ถนน (การจัดส่ง)",
         "shippingAddressCountry": "ประเทศ (การจัดส่ง)",
-        "shippingAddressState": "รัฐ (การจัดส่ง)",
+        "shippingAddressState": "จังหวัด/รัฐ (การจัดส่ง)",
         "shippingAddressPostalCode": "รหัสไปรษณีย์ (การจัดส่ง)",
         "shippingAddressMap": "แผนที่ (การจัดส่ง)"
     },
     "options": {
         "reminderTypes": {
-            "Popup": "ป๊อปอัพ",
-            "Email": "อีเมล์"
+            "Popup": "ป๊อปอัป",
+            "Email": "อีเมล"
         }
+    },
+    "notificationMessages": {
+        "eventAttendee": "{user} เพิ่มคุณใน {entityType} {entity}"
+    },
+    "streamMessages": {
+        "eventConfirmationAccepted": "{invitee} ตอบรับการเข้าร่วมใน {entityType} {entity}",
+        "eventConfirmationDeclined": "{invitee} ปฏิเสธการเข้าร่วมใน {entityType} {entity}",
+        "eventConfirmationTentative": "{invitee} ยังไม่แน่ใจเกี่ยวกับการเข้าร่วมใน {entityType} {entity}",
+        "eventConfirmationAcceptedThis": "{invitee} ตอบรับการเข้าร่วม",
+        "eventConfirmationDeclinedThis": "{invitee} ปฏิเสธการเข้าร่วม",
+        "eventConfirmationTentativeThis": "{invitee} ยังไม่แน่ใจเกี่ยวกับการเข้าร่วม"
     }
 }

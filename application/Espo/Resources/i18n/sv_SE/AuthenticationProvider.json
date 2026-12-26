@@ -1,0 +1,8 @@
+{
+    "fields": {
+        "method": "Metod"
+    },
+    "labels": {
+        "Create AuthenticationProvider": "Skapa leverantör"
+    }
+}

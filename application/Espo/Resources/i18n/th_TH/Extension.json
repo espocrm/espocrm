@@ -11,6 +11,7 @@
         "Install": "ติดตั้ง"
     },
     "messages": {
-        "uninstalled": "ถอนการติดตั้งส่วนขยาย {name} แล้ว"
+        "uninstalled": "ถอนการติดตั้งส่วนขยาย {name} แล้ว",
+        "fileExceedsMaxUploadSize": "ขนาดไฟล์เกินขนาดอัปโหลดสูงสุด {maxSize} ลองเพิ่มค่า `post_max_size` หรือติดตั้งส่วนขยายผ่าน CLI"
     }
 }

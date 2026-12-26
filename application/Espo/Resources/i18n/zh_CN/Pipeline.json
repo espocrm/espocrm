@@ -1,0 +1,22 @@
+{
+    "labels": {
+        "Create Pipeline": "创建管道"
+    },
+    "fields": {
+        "order": "顺序",
+        "status": "状态",
+        "entityType": "实体类型",
+        "field": "字段",
+        "isAvailableForAll": "对所有人可用",
+        "color": "颜色"
+    },
+    "links": {
+        "stages": "阶段"
+    },
+    "options": {
+        "status": {
+            "Active": "启用",
+            "Inactive": "未启用"
+        }
+    }
+}

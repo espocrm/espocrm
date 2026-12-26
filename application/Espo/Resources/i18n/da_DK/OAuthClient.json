@@ -1,0 +1,41 @@
+{
+    "labels": {
+        "Create OAuthClient": "Registrer OAuth-klient"
+    },
+    "fields": {
+        "clientType": "Klienttype",
+        "identifier": "Klient-ID",
+        "redirectUris": "Omdirigerings-URI'er"
+    },
+    "links": {
+        "secrets": "Klienthemmeligheder"
+    },
+    "options": {
+        "clientType": {
+            "Confidential": "Fortrolig",
+            "Public": "Offentlig"
+        },
+        "status": {
+            "Active": "Aktiv",
+            "Inactive": "Inaktiv"
+        }
+    },
+    "strings": {
+        "allow": "Tillad adgang",
+        "authorizationCodes": "Autorisationskoder",
+        "accessTokens": "Adgangstokens",
+        "refreshTokens": "Opdateringstokens",
+        "revoke": "Tilbagekald"
+    },
+    "scopeDescriptions": {
+        "Global": "Adgang til alt.",
+        "GlobalAdmin": "Adgang til alt (undtagen administrative funktioner).",
+        "Admin": "Adgang til administrative funktioner."
+    },
+    "tooltips": {
+        "scopes": "Særlige scopes:\n\n- `Global` – Giver alle mulige scopes undtagen Admin.\n- `Admin` – Administrative funktioner. Gælder kun for admin-brugere. Hvis en admin-bruger ikke har dette scope, vil deres admin-funktioner blive fjernet."
+    },
+    "messages": {
+        "allowAccessInfo": "**{clientName}** ønsker adgang til **{applicationName}** som *{username}*. Ved at give adgang tillader du, at {clientName} får adgang til de scopes, der er angivet nedenfor."
+    }
+}

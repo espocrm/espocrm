@@ -10,12 +10,14 @@
     "labels": {
         "Today": "今天",
         "Create": "新增",
-        "Shared": "己分享",
+        "Shared": "已共用",
         "Add User": "新增使用者",
-        "current": "現在",
+        "current": "目前",
         "time": "時間",
         "User List": "使用者列表",
         "View Calendar": "查看日曆",
-        "Create Shared View": "是否個人資料"
+        "Create Shared View": "新增共用檢視",
+        "Edit Shared View": "編輯共用檢視",
+        "Shared Mode Options": "共用模式選項"
     }
 }

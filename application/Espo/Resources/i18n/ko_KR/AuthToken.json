@@ -1,0 +1,23 @@
+{
+    "fields": {
+        "user": "사용자",
+        "ipAddress": "IP 주소",
+        "lastAccess": "마지막 액세스 날짜",
+        "createdAt": "로그인 날짜",
+        "isActive": "활성화됨",
+        "portal": "포털"
+    },
+    "links": {
+        "actionHistoryRecords": "액션 이력"
+    },
+    "presetFilters": {
+        "active": "활성",
+        "inactive": "비활성"
+    },
+    "labels": {
+        "Set Inactive": "비활성화 설정"
+    },
+    "massActions": {
+        "setInactive": "비활성화 설정"
+    }
+}

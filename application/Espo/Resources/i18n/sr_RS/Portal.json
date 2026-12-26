@@ -1,35 +1,45 @@
 {
     "fields": {
-        "name": "Ime",
+        "name": "Naziv",
+        "logo": "Logo",
+        "companyLogo": "Logo",
         "url": "URL adresa",
         "portalRoles": "Uloge",
         "isActive": "Aktivan",
-        "isDefault": "je podrazumevano",
+        "isDefault": "Podrazumevan",
         "tabList": "Lista kartica",
+        "applicationName": "Naziv aplikacije",
         "quickCreateList": "Lista za brzo pravljenje",
         "theme": "Tema",
         "language": "Jezik",
-        "dashboardLayout": "Kontrolna tabla raspored",
+        "dashboardLayout": "Raspored radne površine",
         "dateFormat": "Format datuma",
         "timeFormat": "Format vremena",
         "timeZone": "Vremenska zona",
         "weekStart": "Prvi dan sedmice",
-        "defaultCurrency": "Uobičajena valuta",
-        "customUrl": "Prilagođeni URL",
-        "customId": "Prilagođeni ID"
+        "defaultCurrency": "Podrazumevana valuta",
+        "layoutSet": "Skup izgleda",
+        "authenticationProvider": "Provajder autentikacije",
+        "customUrl": "Prilagođena URL adresa",
+        "customId": "Prilagođeni ID",
+        "authTokenLifetime": "Trajanje auth tokena (sati)",
+        "authTokenMaxIdleTime": "Maksimalno vreme neaktivnosti auth tokena (sati)"
     },
     "links": {
         "users": "Korisnici",
         "portalRoles": "Uloge",
+        "layoutSet": "Skup izgleda",
+        "authenticationProvider": "Provajder autentikacije",
         "notes": "Beleške"
     },
     "tooltips": {
-        "portalRoles": "Navedene Portal Uloge će se primeniti na sve korisnike ovog portala."
+        "layoutSet": "Omogućava izglede koji se razlikuju od standardnih.",
+        "portalRoles": "Navedene uloge za portal će se primeniti na sve korisnike ovog portala."
     },
     "labels": {
-        "Create Portal": "Napravite portal",
+        "Create Portal": "Napravi portal",
         "User Interface": "Korisnički interfejs",
-        "General": "Opšta",
+        "General": "Opšte",
         "Settings": "Podešavanja"
     }
 }

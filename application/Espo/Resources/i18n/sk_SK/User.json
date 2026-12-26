@@ -2,7 +2,8 @@
     "fields": {
         "name": "Meno",
         "userName": "Používateľské meno",
-        "title": "Titul",
+        "title": "Pracovná pozícia",
+        "type": "Typ",
         "isAdmin": "Je admin",
         "defaultTeam": "Predvolený tím",
         "phoneNumber": "Telefón",
@@ -15,9 +16,11 @@
         "passwordConfirm": "Potvrdiť heslo",
         "newPassword": "Nové heslo",
         "newPasswordConfirm": "Potvrdiť nové heslo",
+        "yourPassword": "Vaše súčasné heslo",
+        "avatarColor": "Farba avatara",
         "isActive": "Je aktívny",
         "isPortalUser": "Je portálový používateľ",
-        "contact": "Konktakt",
+        "contact": "Kontakt",
         "accounts": "Organizácie",
         "account": "Organizácia (primárna)",
         "sendAccessInfo": "Poslať používateľovi email s informáciou o prístupe",
@@ -28,9 +31,18 @@
         "passwordPreview": "Ukážka hesla",
         "isSuperAdmin": "Je super admin",
         "lastAccess": "Posledný prístup",
-        "layoutSet": "Nastavenie rozloženia"
+        "apiKey": "API kľúč",
+        "secretKey": "Tajný kľúč",
+        "dashboardTemplate": "Šablóna plochy",
+        "workingTimeCalendar": "Kalendár pracovného času",
+        "authMethod": "Metóda overovania",
+        "auth2FAEnable": "Povoliť dvojfaktorové overenie",
+        "auth2FAMethod": "Metóda 2FA",
+        "auth2FATotpSecret": "Tajný kľúč 2FA TOTP",
+        "layoutSet": "Sada rozložení"
     },
     "links": {
+        "defaultTeam": "Predvolený tím",
         "teams": "Tímy",
         "roles": "Role",
         "notes": "Poznámky",
@@ -40,7 +52,11 @@
         "accounts": "Organizácie",
         "account": "Organizácia (Primárna)",
         "tasks": "Úlohy",
-        "layoutSet": "Nastavenie rozloženia"
+        "userData": "Dáta používateľa",
+        "dashboardTemplate": "Šablóna plochy",
+        "workingTimeCalendar": "Kalendár pracovného času",
+        "workingTimeRanges": "Výnimky z pracovného času",
+        "layoutSet": "Sada rozložení"
     },
     "labels": {
         "Create User": "Vytvoriť používateľa",
@@ -56,30 +72,70 @@
         "Email Accounts": "Emailové účty",
         "Portal": "Portál",
         "Create Portal User": "Vytvoriť používateľa portálu",
-        "Proceed w/o Contact": "Pokračovať bez kontaktu"
+        "Proceed w/o Contact": "Pokračovať bez kontaktu",
+        "Generate New API Key": "Vygenerovať nový kľúč API",
+        "Generate New Password": "Vygenerovať nové heslo",
+        "Send Password Change Link": "Odoslať odkaz na zmenu hesla",
+        "Back to login form": "Späť na prihlasovací formulár",
+        "Requirements": "Požiadavky",
+        "Security": "Bezpečnosť",
+        "Reset 2FA": "Resetovať 2FA",
+        "Code": "Kód",
+        "Secret": "Tajný kľúč",
+        "Send Code": "Odoslať kód",
+        "Login Link": "Prihlasovací odkaz",
+        "Connected Apps": "Pripojené aplikácie"
     },
     "tooltips": {
-        "defaultTeam": "Všetky záznamy vytvorené týmto používateľom budú štandartne súvisieť s týmto tímom.",
-        "userName": "Písmená a-z, čísla 0-9, bodky, pomlčky, znak @ a podtrhovník sú povolené.",
+        "defaultTeam": "Všetky záznamy vytvorené týmto používateľom budú štandardne súvisieť s týmto tímom.",
+        "userName": "Povolené znaky: `a-z`, `0-9`, `-_@.`.",
         "isAdmin": "Administrátor má prístup ku všetkému.",
         "isActive": "Ak je toto neoznačené, tak používateľ sa nebude môcť prihlásiť.",
         "teams": "Tímy, ku ktorým tento používateľ patrí. Systém riadenia prístupu je zdedený z tímových rolí.",
         "roles": "Role na dodatočný prístup. Použite ich ak používateľ nepatrí k žiadnemu tímu alebo potrebujete rozšíriť systém riadenia prístupu výnimočne len pre tohoto používateľa.",
         "portalRoles": "Dodatočné portálové role. Použite ich ak potrebujete rozšíriť systém riadenia prístupu výnimočne len pre tohoto používateľa.",
-        "portals": "Portály, do ktorých má tento používateľ prístup."
+        "portals": "Portály, do ktorých má tento používateľ prístup.",
+        "layoutSet": "Pre používateľa sa použijú rozloženia z uvedenej sady rozložení. Predvolené rozloženia budú prepísané."
     },
     "messages": {
+        "2faMethodNotConfigured": "Metóda 2FA nie je v systéme úplne nakonfigurovaná.",
+        "loginAs": "Prihlasovací odkaz otvorte v anonymnom okne, aby ste zachovali svoju súčasnú reláciu. Na prihlásenie použite svoje administrátorské údaje.",
+        "sendPasswordChangeLinkConfirmation": "Používateľovi bude odoslaný email s jedinečným odkazom, ktorý mu umožní zmeniť si heslo. Platnosť odkazu po určitom čase vyprší.",
         "passwordRecoverySentIfMatched": "Za predpokladu, že zadané údaje sa zhodujú s ľubovoľným používateľským účtom.",
+        "passwordStrengthLength": "Musí mať aspoň {length} znakov.",
+        "passwordStrengthLetterCount": "Minimálny počet písmen: {count}.",
+        "passwordStrengthNumberCount": "Minimálny počet číslic: {count}.",
+        "passwordStrengthSpecialCharacterCount": "Minimálny počet špeciálnych znakov: {count}.",
+        "passwordStrengthBothCases": "Musí obsahovať veľké aj malé písmená.",
         "passwordWillBeSent": "Heslo bude poslané na používateľov email.",
         "passwordChanged": "Heslo bolo zmenené",
         "userCantBeEmpty": "Používateľské meno nesmie byť prázdne",
         "wrongUsernamePassword": "Nesprávne meno/heslo",
+        "failedToLogIn": "Prihlásenie zlyhalo",
         "emailAddressCantBeEmpty": "Emailová adresa nesmie byť prázdna",
         "userNameEmailAddressNotFound": "Používateľské meno/Emailová adresa sa nenašla",
         "forbidden": "Odmietnutý prístup, skúste neskôr",
         "uniqueLinkHasBeenSent": "Jedinečná URL bola odoslaná na uvedenú emailovú adresu.",
         "passwordChangedByRequest": "Heslo bolo zmenené.",
-        "userNameExists": "Používateľské meno už existuje"
+        "setupSmtpBefore": "Aby mohol systém odoslať heslo emailom, je potrebné nastaviť [SMTP]({url}).",
+        "userNameExists": "Používateľské meno už existuje",
+        "loginError": "Vyskytla sa chyba",
+        "wrongCode": "Nesprávny kód",
+        "codeIsRequired": "Kód je povinný",
+        "yourAuthenticationCode": "Váš overovací kód: {code}.",
+        "choose2FaSmsPhoneNumber": "Vyberte telefónne číslo, ktoré sa použije na 2FA.",
+        "choose2FaEmailAddress": "Vyberte emailovú adresu, ktorá sa použije na 2FA. Dôrazne sa odporúča použiť inú ako primárnu emailovú adresu.",
+        "enterCodeSentInEmail": "Zadajte kód odoslaný na vašu emailovú adresu.",
+        "enterCodeSentBySms": "Zadajte kód odoslaný cez SMS na vaše telefónne číslo.",
+        "enterTotpCode": "Zadajte kód zo svojej overovacej aplikácie.",
+        "verifyTotpCode": "Naskenujte QR kód pomocou mobilnej overovacej aplikácie. Ak máte problém so skenovaním, môžete tajný kľúč zadať ručne. Potom sa vám v aplikácii zobrazí 6-miestny kód. Zadajte ho do poľa nižšie.",
+        "generateAndSendNewPassword": "Vygeneruje sa nové heslo a odošle sa na emailovú adresu používateľa.",
+        "security2FaResetConfirmation": "Ste si istý, že chcete resetovať súčasné nastavenia 2FA?",
+        "auth2FARequiredHeader": "Vyžaduje sa dvojfaktorové overenie",
+        "auth2FARequired": "Je potrebné nastaviť dvojfaktorové overenie. Použite overovaciu aplikáciu v mobilnom telefóne (napr. Google Authenticator).",
+        "ldapUserInEspoNotFound": "Používateľ sa v EspoCRM nenašiel. Požiadajte administrátora o vytvorenie používateľa.",
+        "passwordChangeRequestNotFound": "Požiadavka na zmenu hesla sa nenašla. Jej platnosť mohla vypršať. Skúste znova požiadať o obnovenie hesla na [prihlasovacej stránke]({url}).",
+        "defaultTeamIsNotUsers": "Predvolený tím by mal byť jedným z tímov používateľa"
     },
     "options": {
         "gender": {
@@ -87,13 +143,31 @@
             "Male": "Muž",
             "Female": "Žena",
             "Neutral": "Neutrálny"
+        },
+        "type": {
+            "regular": "Bežný",
+            "admin": "Administrátor",
+            "portal": "Portál",
+            "system": "Systém",
+            "super-admin": "Super administrátor"
+        },
+        "authMethod": {
+            "ApiKey": "API kľúč"
         }
     },
     "boolFilters": {
-        "onlyMyTeam": "Len môj tím"
+        "onlyMyTeam": "Len môj tím",
+        "onlyMe": "Len ja"
     },
     "presetFilters": {
         "active": "Aktívny",
-        "activePortal": "Portál aktívny"
+        "activePortal": "Aktívni portáloví používatelia",
+        "activeApi": "Aktívni API používatelia"
+    },
+    "actions": {
+        "changePosition": "Zmeniť pozíciu"
+    },
+    "strings": {
+        "revokeAllAuthenticationTokens": "Odvolať všetky auth tokeny"
     }
 }

@@ -1,0 +1,84 @@
+{
+    "fields": {
+        "dateFormat": "날짜 형식",
+        "timeFormat": "시간 형식",
+        "timeZone": "시간대",
+        "weekStart": "한 주의 시작 요일",
+        "thousandSeparator": "천 단위 구분 기호",
+        "decimalMark": "소수점 기호",
+        "defaultCurrency": "기본 통화",
+        "currencyList": "통화 목록",
+        "language": "언어",
+        "exportDelimiter": "내보내기 구분자",
+        "signature": "이메일 서명",
+        "dashboardTabList": "탭 목록",
+        "tabList": "탭 목록",
+        "defaultReminders": "기본 미리 알림",
+        "theme": "테마",
+        "useCustomTabList": "사용자 정의 탭 목록",
+        "receiveAssignmentEmailNotifications": "할당 시 이메일 알림",
+        "receiveMentionEmailNotifications": "게시물 멘션에 대한 이메일 알림",
+        "receiveStreamEmailNotifications": "게시물 및 상태 업데이트에 대한 이메일 알림",
+        "dashboardLayout": "대시보드 레이아웃",
+        "emailReplyForceHtml": "HTML로 이메일 답장",
+        "autoFollowEntityTypeList": "전역 자동 팔로우",
+        "emailReplyToAllByDefault": "기본적으로 모두에게 이메일 답장",
+        "doNotFillAssignedUserIfNotRequired": "레코드 생성 시 담당 사용자를 미리 채우지 않음",
+        "followEntityOnStreamPost": "활동 피드에 게시한 후 기록 자동 팔로우",
+        "followCreatedEntities": "생성된 기록 자동 팔로우",
+        "followCreatedEntityTypeList": "특정 엔터티 유형의 생성된 레코드 자동 팔로우",
+        "emailUseExternalClient": "외부 이메일 클라이언트를 사용하세요",
+        "assignmentNotificationsIgnoreEntityTypeList": "인앱 할당 알림",
+        "assignmentEmailNotificationsIgnoreEntityTypeList": "이메일 할당 알림",
+        "dashboardLocked": "대시보드 잠금",
+        "textSearchStoringDisabled": "텍스트 필터 저장 비활성화",
+        "calendarSlotDuration": "캘린더 시간 간격",
+        "calendarScrollHour": "캘린더 스크롤 시작 시간",
+        "defaultRemindersTask": "할 일에 대한 기본 미리 알림",
+        "addCustomTabs": "사용자 정의 탭 추가",
+        "reactionNotifications": "반응에 대한 인앱 알림",
+        "pageContentWidth": "컨텐츠 너비",
+        "reactionNotificationsNotFollowed": "팔로우되지 않은 기록에 대한 반응 알림",
+        "followAsCollaborator": "협력자로 추가되면 자동 팔로우",
+        "notificationGrouping": "알림 그룹화",
+        "notificationSound": "알림음",
+        "recordContentWidth": "레코드 콘텐츠 너비"
+    },
+    "options": {
+        "weekStart": {
+            "0": "일요일",
+            "1": "월요일"
+        },
+        "pageContentWidth": {
+            "": "보통",
+            "Wide": "와이드",
+            "Full": "전체"
+        },
+        "recordContentWidth": {
+            "": "보통",
+            "Wide": "와이드",
+            "Full": "전체"
+        }
+    },
+    "labels": {
+        "Notifications": "알림",
+        "User Interface": "사용자 인터페이스",
+        "Misc": "기타",
+        "Locale": "지역 설정",
+        "Reset Dashboard to Default": "대시보드를 기본값으로 재설정"
+    },
+    "tooltips": {
+        "autoFollowEntityTypeList": "선택한 엔터티 유형의 모든 새 레코드(생성한 사용자와 무관)를 자동으로 팔로우합니다. 활동 피드에서 정보를 확인하고 시스템의 모든 레코드에 대한 알림을 받을 수 있습니다.",
+        "addCustomTabs": "선택하면 사용자 정의 탭이 기본 탭에 추가됩니다. 그렇지 않으면 기본 탭 대신 사용자 정의 탭이 사용됩니다.",
+        "doNotFillAssignedUserIfNotRequired": "새 레코드를 생성할 때 담당 사용자가 자신으로 미리 채워지지 않습니다. 담당 사용자 필드가 필수인 경우 이 매개변수는 효과가 없습니다.",
+        "followCreatedEntities": "생성한 레코드는 누구에게 할당되었든 자동으로 팔로우됩니다.",
+        "followCreatedEntityTypeList": "선택한 엔터티 유형의 레코드는 누구에게 할당되었는지에 관계없이 자동으로 팔로우됩니다. 특정 엔터티 유형만 팔로우하려면 이 매개변수를 사용하세요.",
+        "pageContentWidth": "콘텐츠 영역의 최대 너비입니다. '보통'은 내용을 훑어보기 쉽고, '와이드'는 목록에 더 많은 열을 표시할 수 있습니다.",
+        "recordContentWidth": "레코드 상세 보기 영역의 최대 너비입니다. '전체'는 페이지 콘텐츠 영역 전체에 맞춥니다."
+    },
+    "tabFields": {
+        "label": "레이블",
+        "iconClass": "아이콘",
+        "color": "색상"
+    }
+}

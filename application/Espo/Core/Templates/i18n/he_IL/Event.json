@@ -1,0 +1,39 @@
+{
+    "fields": {
+        "parent": "הורה",
+        "dateStart": "תאריך התחלה",
+        "dateEnd": "תאריך סיום",
+        "duration": "משך זמן",
+        "status": "סטטוס",
+        "reminders": "תזכורות",
+        "dateStartDate": "תאריך התחלה (כל היום)",
+        "dateEndDate": "תאריך סיום (כל היום)",
+        "isAllDay": "כל היום"
+    },
+    "links": {
+        "parent": "הורה"
+    },
+    "options": {
+        "status": {
+            "Planned": "מתוכנן",
+            "Held": "התקיים",
+            "Not Held": "לא התקיים"
+        }
+    },
+    "labels": {
+        "Create {entityType}": "צור {entityTypeTranslated}",
+        "Schedule {entityType}": "תזמן {entityTypeTranslated}",
+        "Log {entityType}": "תעד {entityTypeTranslated}",
+        "Set Held": "סמן כהתקיים",
+        "Set Not Held": "סמן כלא התקיים"
+    },
+    "massActions": {
+        "setHeld": "סמן כהתקיים",
+        "setNotHeld": "סמן כלא התקיים"
+    },
+    "presetFilters": {
+        "planned": "מתוכנן",
+        "held": "התקיים",
+        "todays": "של היום"
+    }
+}

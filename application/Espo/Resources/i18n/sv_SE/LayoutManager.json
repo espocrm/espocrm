@@ -1,15 +1,22 @@
 {
     "fields": {
-        "width": "Bred (%)",
+        "width": "Bredd",
         "link": "Länk",
-        "notSortable": "Ej sorterbar",
+        "notSortable": "Inte sorterbar",
         "align": "Justera",
         "panelName": "Panelnamn",
         "style": "Stil",
-        "sticked": "Fäst",
-        "isLarge": "Stor fontstorlek",
+        "sticked": "Fäst överst",
+        "isMuted": "Dämpad färg",
+        "isLarge": "Stor teckenstorlek",
         "hidden": "Gömd",
-        "dynamicLogicVisible": "Villkor som gör panelen synlig"
+        "noLabel": "Ingen etikett",
+        "dynamicLogicVisible": "Villkor som gör panelen synlig",
+        "dynamicLogicStyled": "Villkor som gör att stilen tillämpas",
+        "tabLabel": "Flikens etikett",
+        "tabBreak": "Flikbrytning",
+        "noteText": "Anteckningstext",
+        "noteStyle": "Anteckningsstil"
     },
     "options": {
         "align": {
@@ -18,7 +25,7 @@
         },
         "style": {
             "default": "Standard",
-            "success": "Framgångsrikt",
+            "success": "Lyckat",
             "danger": "Fara",
             "warning": "Varning",
             "primary": "Primär"
@@ -27,8 +34,23 @@
     "labels": {
         "New panel": "Ny panel"
     },
+    "messages": {
+        "alreadyExists": "Layouten `{name}` finns redan.",
+        "createInfo": "Anpassade listlayouter kan användas av relationspaneler.",
+        "cantBeEmpty": "Layouten kan inte vara tom.",
+        "fieldsIncompatible": "Fälten kan inte finnas i layouten samtidigt: {fields}."
+    },
     "tooltips": {
-        "hiddenPanel": "Behöver klicka på 'visa mer' för att se panelen.",
-        "link": "Om det är markerat visas ett fältvärde som en länk som pekar på detaljvyn för posten. Vanligtvis används den för *Namn* -fält."
+        "noteText": "En text som ska visas i panelen. Markdown stöds.",
+        "tabBreak": "En separat flik för panelen och alla efterföljande paneler fram till nästa flikbrytning.",
+        "noLabel": "Visa inte kolumnens etikett i sidhuvudet.",
+        "notSortable": "Inaktiverar möjligheten att sortera efter kolumnen.",
+        "width": "En kolumnbredd. Det rekommenderas att ha en kolumn utan angiven bredd, vanligtvis bör det vara fältet *Namn*.",
+        "sticked": "Panelen fästs vid panelen ovanför. Inget mellanrum mellan panelerna.",
+        "hiddenPanel": "Man måste klicka på 'visa mer' för att se panelen.",
+        "panelStyle": "Panelens färg.",
+        "dynamicLogicVisible": "Om detta anges döljs panelen om inte villkoret är uppfyllt.",
+        "dynamicLogicStyled": "En färg tillämpas om ett visst villkor är uppfyllt. Färgen anges av parametern *Stil*.",
+        "link": "Om det är markerat visas ett fältvärde som en länk som pekar på detaljvyn för posten. Vanligtvis används det för *Namn*-fält."
     }
 }

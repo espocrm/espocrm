@@ -1,1 +1,14 @@
-{}
+{
+    "fields": {
+        "number": "Szám",
+        "data": "Adatok",
+        "target": "Cél",
+        "leadCapture": "Leadgyűjtés",
+        "createdAt": "Beérkezés ideje",
+        "isCreated": "Lead létrehozva"
+    },
+    "links": {
+        "leadCapture": "Leadgyűjtés",
+        "target": "Cél"
+    }
+}

@@ -11,7 +11,7 @@
         "title": "Посада",
         "website": "Вебсайт",
         "phoneNumber": "Телефон",
-        "accountName": "Ім'я контрагента",
+        "accountName": "Назва контрагента",
         "doNotCall": "Не дзвонити",
         "address": "Адреса",
         "status": "Статус",
@@ -22,7 +22,7 @@
         "createdAccount": "Контрагент",
         "createdContact": "Контакт",
         "createdOpportunity": "Угода",
-        "convertedAt": "Конвертований в",
+        "convertedAt": "Дата конвертації",
         "campaign": "Кампанія",
         "targetLists": "Цільові списки",
         "targetList": "Цільовий список",
@@ -30,7 +30,9 @@
         "acceptanceStatus": "Статус підтвердження",
         "opportunityAmountCurrency": "Валюта суми угоди",
         "acceptanceStatusMeetings": "Статус підтвердження (Зустрічі)",
-        "acceptanceStatusCalls": "Статус підтвердження (Дзвінки)"
+        "acceptanceStatusCalls": "Статус підтвердження (Дзвінки)",
+        "originalEmail": "Початковий лист",
+        "pipeline": "Воронка"
     },
     "links": {
         "targetLists": "Цільові списки",
@@ -40,15 +42,16 @@
         "createdContact": "Контакт",
         "createdOpportunity": "Угода",
         "cases": "Звернення",
-        "documents": "Документи"
+        "documents": "Документи",
+        "pipeline": "Воронка"
     },
     "options": {
         "status": {
             "New": "Новий",
-            "Assigned": "На розгляді",
+            "Assigned": "Призначений",
             "In Process": "У процесі",
             "Converted": "Конвертований",
-            "Recycled": "У кошику",
+            "Recycled": "Повернений у роботу",
             "Dead": "Недійсний"
         },
         "source": {
@@ -59,7 +62,7 @@
             "Public Relations": "Зв'язки із громадськістю",
             "Web Site": "Вебсайт",
             "Campaign": "Кампанія",
-            "Other": "Додатково"
+            "Other": "Інше"
         }
     },
     "presetFilters": {

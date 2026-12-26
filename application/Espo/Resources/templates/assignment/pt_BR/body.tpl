@@ -3,4 +3,4 @@
 <br>
 <strong>{{name}}</strong>
 <br><br>
-<a href="{{recordUrl}}">{{recordUrl}</a>
+<a href="{{recordUrl}}">{{recordUrl}}</a>

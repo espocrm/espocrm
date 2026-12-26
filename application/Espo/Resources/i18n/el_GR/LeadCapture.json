@@ -3,34 +3,63 @@
         "name": "Όνομα",
         "campaign": "Καμπάνια",
         "isActive": "Είναι ενεργό",
+        "subscribeToTargetList": "Εγγραφή σε Λίστα Στόχων",
+        "subscribeContactToTargetList": "Εγγραφή Επαφής αν υπάρχει",
+        "targetList": "Λίστα Στόχων",
+        "fieldList": "Πεδία Φορτίου Δεδομένων",
+        "optInConfirmation": "Διπλό Opt-In",
+        "optInConfirmationEmailTemplate": "Πρότυπο email επιβεβαίωσης opt-in",
+        "optInConfirmationLifetime": "Διάρκεια ισχύος επιβεβαίωσης opt-in (ώρες)",
         "optInConfirmationSuccessMessage": "Κείμενο που θα εμφανίζεται μετά την επιβεβαίωση opt-in",
         "leadSource": "Πηγή Lead",
         "apiKey": "Κλειδί API",
         "targetTeam": "Ομάδα Στόχος",
         "exampleRequestMethod": "Μέθοδος",
+        "exampleRequestUrl": "URL",
         "exampleRequestPayload": "Φορτίο Δεδομένων",
+        "exampleRequestHeaders": "Κεφαλίδες",
+        "createLeadBeforeOptInConfirmation": "Δημιουργία Lead πριν από την επιβεβαίωση",
+        "skipOptInConfirmationIfSubscribed": "Παράλειψη επιβεβαίωσης αν το lead βρίσκεται ήδη στη λίστα στόχων",
+        "smtpAccount": "Λογαριασμός SMTP",
+        "inboundEmail": "Ομαδικός Λογαριασμός Email",
         "duplicateCheck": "Έλεγχος διπλοτύπων",
-        "phoneNumberCountry": "Τηλεφωνικός κωδικός Χώρας"
+        "phoneNumberCountry": "Τηλεφωνικός κωδικός Χώρας",
+        "fieldParams": "Παράμετροι Πεδίων",
+        "formId": "ID Φόρμας",
+        "formEnabled": "Φόρμα Ιστού",
+        "formUrl": "URL Φόρμας",
+        "formTitle": "Τίτλος Φόρμας",
+        "formTheme": "Θέμα Φόρμας",
+        "formSuccessText": "Κείμενο που θα εμφανίζεται μετά την υποβολή της φόρμας",
+        "formText": "Κείμενο που θα εμφανίζεται στη φόρμα",
+        "formSuccessRedirectUrl": "URL ανακατεύθυνσης μετά την υποβολή της φόρμας",
+        "formLanguage": "Γλώσσα που χρησιμοποιείται στη φόρμα",
+        "formFrameAncestors": "Επιτρεπόμενοι κεντρικοί υπολογιστές για ενσωμάτωση της φόρμας",
+        "formCaptcha": "Χρήση Captcha"
     },
     "links": {
         "targetList": "Λίστα Στόχων",
         "campaign": "Καμπάνια",
         "optInConfirmationEmailTemplate": "Πρότυπο email επιβεβαίωσης opt-in",
         "targetTeam": "Ομάδα Στόχος",
+        "inboundEmail": "Ομαδικός Λογαριασμός Email",
         "logRecords": "Καταγραφή"
     },
     "labels": {
         "Create LeadCapture": "Δημιουργία Σημείου Εισόδου",
         "Generate New API Key": "Δημιουργία Νέου Κλειδιού API",
         "Request": "Αίτημα",
-        "Confirm Opt-In": "Επιβεβαίωση Opt-In"
+        "Confirm Opt-In": "Επιβεβαίωση Opt-In",
+        "Generate New Form ID": "Δημιουργία Νέου ID Φόρμας",
+        "Web Form": "Φόρμα Ιστού"
     },
     "messages": {
-        "generateApiKey": "Δημιουργία νέου API key",
+        "generateApiKey": "Δημιουργία νέου Κλειδιού API",
         "optInConfirmationExpired": "Ο σύνδεσμος επιβεβαίωσης opt-in έχει λήξει.",
         "optInIsConfirmed": "Το opt-in επιβεβαιώθηκε."
     },
     "tooltips": {
+        "formCaptcha": "Για να μπορείτε να χρησιμοποιήσετε το Captcha, πρέπει να το διαμορφώσετε από **Διαχείριση** > **Ενσωματώσεις**.",
         "optInConfirmationSuccessMessage": "Υποστηρίζεται το Markdown."
     }
 }

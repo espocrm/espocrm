@@ -1,6 +1,27 @@
 {
     "fields": {
         "exportAllFields": "Exportera alla fält",
-        "fieldList": "Fältlista"
+        "fieldList": "Fältlista",
+        "xlsxRecordLinks": "Postlänkar",
+        "xlsxTitle": "Titel"
+    },
+    "options": {
+        "format": {
+            "xlsx": "XLSX · Kalkylblad"
+        },
+        "status": {
+            "Pending": "Väntande",
+            "Running": "Körs",
+            "Success": "Lyckades",
+            "Failed": "Misslyckades"
+        }
+    },
+    "tooltips": {
+        "xlsxLite": "Förbrukar mycket mindre minne. Rekommenderas om ett stort antal poster exporteras.",
+        "xlsxTitle": "Skriv ut en titel och dagens datum i sidhuvudet."
+    },
+    "messages": {
+        "exportProcessed": "Exporten har bearbetats. Ladda ner [filen]({url}).",
+        "infoText": "Exporten bearbetas i bakgrunden av cron. Det kan ta en stund innan den är klar. Att stänga den här dialogrutan påverkar inte processen."
     }
 }

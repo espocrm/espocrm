@@ -1,1 +1,9 @@
-{}
+{
+    "fields": {
+        "layoutList": "Διατάξεις"
+    },
+    "labels": {
+        "Create LayoutSet": "Δημιουργία Σετ Διατάξεων",
+        "Edit Layouts": "Επεξεργασία Διατάξεων"
+    }
+}

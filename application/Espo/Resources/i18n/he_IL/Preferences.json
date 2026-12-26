@@ -1,0 +1,84 @@
+{
+    "fields": {
+        "dateFormat": "תבנית תאריך",
+        "timeFormat": "תבנית שעה",
+        "timeZone": "אזור זמן",
+        "weekStart": "יום תחילת השבוע",
+        "thousandSeparator": "מפריד אלפים",
+        "decimalMark": "סימן עשרוני",
+        "defaultCurrency": "מטבע ברירת מחדל",
+        "currencyList": "רשימת מטבעות",
+        "language": "שפה",
+        "exportDelimiter": "תו מפריד בקובץ ייצוא",
+        "signature": "חתימת מייל",
+        "dashboardTabList": "רשימת לשוניות",
+        "tabList": "רשימת לשוניות",
+        "defaultReminders": "תזכורות ברירת מחדל",
+        "theme": "ערכת נושא",
+        "useCustomTabList": "השתמש ברשימת לשוניות מותאמת אישית",
+        "receiveAssignmentEmailNotifications": "קבל התראות במייל על הקצאות",
+        "receiveMentionEmailNotifications": "קבל התראות במייל על אזכורים בפוסטים",
+        "receiveStreamEmailNotifications": "קבל התראות במייל על פוסטים ועדכוני סטטוס",
+        "dashboardLayout": "פריסת לוח בקרה",
+        "emailReplyForceHtml": "השב במייל בפורמט HTML",
+        "autoFollowEntityTypeList": "מעקב אוטומטי גלובלי",
+        "emailReplyToAllByDefault": "השב לכולם כברירת מחדל",
+        "doNotFillAssignedUserIfNotRequired": "אל תמלא משתמש מוקצה אוטומטית אם לא חובה",
+        "followEntityOnStreamPost": "מעקב אוטומטי אחרי רשומה לאחר פרסום בזרם",
+        "followCreatedEntities": "מעקב אוטומטי אחרי רשומות חדשות",
+        "followCreatedEntityTypeList": "מעקב אוטומטי אחרי סוגי רשומות מסוימים",
+        "emailUseExternalClient": "השתמש בתוכנת מייל חיצונית",
+        "assignmentNotificationsIgnoreEntityTypeList": "התראות הקצאה בתוך המערכת",
+        "assignmentEmailNotificationsIgnoreEntityTypeList": "התראות הקצאה במייל",
+        "dashboardLocked": "נעל לוח בקרה",
+        "textSearchStoringDisabled": "בטל שמירת מסנני טקסט",
+        "calendarSlotDuration": "משך משבצת ביומן",
+        "calendarScrollHour": "שעת גלילה ביומן",
+        "defaultRemindersTask": "תזכורות ברירת מחדל למשימות",
+        "addCustomTabs": "הוסף לשוניות מותאמות",
+        "reactionNotifications": "התראות על תגובות בתוך המערכת",
+        "pageContentWidth": "רוחב תוכן",
+        "reactionNotificationsNotFollowed": "התראות על תגובות עבור רשומות שאינן במעקב",
+        "followAsCollaborator": "מעקב אוטומטי כאשר נוספתי כמשתף פעולה",
+        "notificationGrouping": "קבץ התראות",
+        "notificationSound": "צליל התראה",
+        "recordContentWidth": "רוחב תוכן הרשומה"
+    },
+    "options": {
+        "weekStart": {
+            "0": "ראשון",
+            "1": "שני"
+        },
+        "pageContentWidth": {
+            "": "רגיל",
+            "Wide": "רחב",
+            "Full": "מלא"
+        },
+        "recordContentWidth": {
+            "": "רגיל",
+            "Wide": "רחב",
+            "Full": "מלא"
+        }
+    },
+    "labels": {
+        "Notifications": "התראות",
+        "User Interface": "ממשק משתמש",
+        "Misc": "שונות",
+        "Locale": "אזוריות",
+        "Reset Dashboard to Default": "איפוס לוח הבקרה לברירת מחדל"
+    },
+    "tooltips": {
+        "autoFollowEntityTypeList": "עקוב אוטומטית אחר כל הרשומות החדשות (שנוצרו על ידי כל משתמש) מהסוגים שנבחרו. כך תוכל לצפות במידע בזרם ולקבל התראות על כל הרשומות במערכת.",
+        "addCustomTabs": "אם מסומן, לשוניות מותאמות אישית יתווספו ללשוניות ברירת המחדל. אחרת, רק הלשוניות המותאמות יוצגו.",
+        "doNotFillAssignedUserIfNotRequired": "בעת יצירת רשומה, לא ימולא משתמש מוקצה אלא אם השדה חובה.",
+        "followCreatedEntities": "בעת יצירת רשומות חדשות, הן ייכנסו למעקב אוטומטי גם אם הוקצו למשתמש אחר.",
+        "followCreatedEntityTypeList": "בעת יצירת רשומות מסוגים נבחרים, הן ייכנסו למעקב אוטומטי גם אם הוקצו למשתמש אחר.",
+        "pageContentWidth": "הרוחב המרבי של אזור התוכן. 'רגיל' מספק קריאות טובה יותר, בעוד ש'רחב' מאפשר להציג יותר עמודות ברשימות.",
+        "recordContentWidth": "הרוחב המרבי של אזור תצוגת פרטי הרשומה. 'מלא' ממלא את כל אזור התוכן של הדף."
+    },
+    "tabFields": {
+        "label": "תווית",
+        "iconClass": "איקון",
+        "color": "צבע"
+    }
+}

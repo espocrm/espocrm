@@ -5,16 +5,16 @@
         "stage": "Στάδιο",
         "amount": "Ποσό",
         "probability": "Πιθανότητα, %",
-        "leadSource": "Πηγή Υποψηφίου",
-        "doNotCall": "Μην Καλέσετε",
+        "leadSource": "Πηγή Δυνητικού Πελάτη",
+        "doNotCall": "Να Μην Κληθεί",
         "closeDate": "Ημερομηνία Κλεισίματος",
         "contacts": "Επαφές",
         "contact": "Επαφή (Κύρια)",
         "description": "Περιγραφή",
         "amountConverted": "Ποσό (με μετατροπή)",
-        "amountWeightedConverted": "Ποσό κάτω αναλογία",
+        "amountWeightedConverted": "Σταθμισμένο Ποσό",
         "campaign": "Καμπάνια",
-        "originalLead": "Αρχικος δυνητικός Πελάτης",
+        "originalLead": "Αρχικός Δυνητικός Πελάτης",
         "amountCurrency": "Νόμισμα Ποσού",
         "contactRole": "Ρόλος Επαφής",
         "lastStage": "Τελευταίο Στάδιο"
@@ -22,9 +22,9 @@
     "links": {
         "contacts": "Επαφές",
         "contact": "Επαφή (Κύρια)",
-        "documents": "Αρχεία",
+        "documents": "Έγγραφα",
         "campaign": "Καμπάνια",
-        "originalLead": "Αρχικος δυνητικός Πελάτης"
+        "originalLead": "Αρχικός Δυνητικός Πελάτης"
     },
     "options": {
         "stage": {
@@ -39,7 +39,7 @@
             "Proposal/Price Quote": "Πρόταση/Προσφορά Τιμής",
             "Negotiation/Review": "Διαπραγμάτευση/Αναθεώρηση",
             "Closed Won": "Έκλεισε Επιτυχώς",
-            "Closed Lost": "Έκλεισε ανεπιτυχώς"
+            "Closed Lost": "Έκλεισε Ανεπιτυχώς"
         }
     },
     "labels": {

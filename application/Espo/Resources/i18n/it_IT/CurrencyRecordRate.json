@@ -1,0 +1,14 @@
+{
+    "labels": {
+        "Create CurrencyRecordRate": "Crea Tasso di Cambio"
+    },
+    "fields": {
+        "record": "Valuta",
+        "date": "Data",
+        "rate": "Tasso",
+        "number": "Numero"
+    },
+    "links": {
+        "record": "Valuta"
+    }
+}

@@ -1,20 +1,24 @@
 {
     "fields": {
+        "post": "Inlägg",
         "attachments": "Bilagor",
         "targetType": "Mål",
+        "teams": "Team",
         "users": "Användare",
         "portals": "Portaler",
         "type": "Typ",
         "isGlobal": "Är global",
         "isInternal": "Är intern (för interna användare)",
-        "related": "Relaterade",
-        "createdByGender": "Skapad av kön",
+        "isPinned": "Är fäst",
+        "related": "Relaterad",
+        "createdByGender": "Skaparens kön",
         "number": "Nummer"
     },
     "filters": {
         "all": "Alla",
-        "posts": "Poster",
-        "updates": "Uppdateringar"
+        "posts": "Inlägg",
+        "updates": "Uppdateringar",
+        "activity": "Aktivitet"
     },
     "options": {
         "targetType": {
@@ -23,13 +27,39 @@
             "teams": "till vissa team",
             "all": "till alla interna användare",
             "portals": "till portalanvändare"
+        },
+        "type": {
+            "Post": "Inlägg",
+            "Create": "Skapande",
+            "CreateRelated": "Skapande av relaterad",
+            "Update": "Uppdatering",
+            "Assign": "Tilldelning",
+            "Relate": "Länkning",
+            "Unrelate": "Borttagen länk",
+            "EmailReceived": "E-post mottagen",
+            "EmailSent": "E-post skickad"
         }
     },
+    "labels": {
+        "View Posts": "Visa inlägg",
+        "View Attachments": "Visa bilagor",
+        "View Activity": "Visa aktivitet",
+        "Pin": "Fäst",
+        "Unpin": "Lossa",
+        "Pinned": "Fäst",
+        "Quote Reply": "Citera i svar"
+    },
     "messages": {
-        "writeMessage": "Skriv ditt meddelande här"
+        "writeMessage": "Skriv ditt meddelande här",
+        "pinnedMaxCountExceeded": "Det går inte att fästa fler anteckningar. Högsta tillåtna antal är {count}."
     },
     "links": {
-        "superParent": "Super förälder",
+        "portals": "Portaler",
+        "attachments": "Bilagor",
+        "superParent": "Överordnad förälder",
         "related": "Relaterad"
+    },
+    "otherFields": {
+        "to": "Till"
     }
 }

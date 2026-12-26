@@ -9,11 +9,18 @@
         "mode": "模式",
         "enabledScopeList": "显示内容",
         "users": "用户",
-        "entityType": "功能类型",
+        "entityType": "实体类型",
         "primaryFilter": "基础筛选器",
         "boolFilterList": "扩展筛选器",
+        "sortBy": "排序依据",
+        "sortDirection": "排序方向",
         "expandedLayout": "布局",
-        "dateFilter": "日期筛选器"
+        "skipOwn": "不显示自己的记录",
+        "url": "网址",
+        "dateFilter": "日期筛选器",
+        "text": "文本",
+        "folder": "文件夹",
+        "includeShared": "包括共享"
     },
     "options": {
         "mode": {
@@ -23,9 +30,20 @@
             "basicDay": "日",
             "agendaDay": "日 (日程)",
             "timeline": "时间线"
+        },
+        "sortDirection": {
+            "asc": "升序",
+            "desc": "降序"
         }
     },
     "messages": {
-        "selectEntityType": "在看板设置里选择实体类型。"
+        "selectEntityType": "在仪表板组件选项中选择实体类型。"
+    },
+    "tooltips": {
+        "skipOwn": "您的用户账户执行的操作将不会显示。"
+    },
+    "otherFields": {
+        "soft": "柔和颜色",
+        "small": "小字体"
     }
 }

@@ -40,7 +40,7 @@
         },
         "industry": {
             "Aerospace": "Aerospaziale",
-            "Agriculture": "Agricultura",
+            "Agriculture": "Agricoltura",
             "Advertising": "Pubblicità",
             "Apparel & Accessories": "Abbigliamento e Accessori",
             "Architecture": "Architettura",
@@ -54,7 +54,7 @@
             "Creative": "Creatività",
             "Culture": "Cultura",
             "Consulting": "Consulenza",
-            "Education": "Insegnante",
+            "Education": "Istruzione",
             "Electronics": "Elettronica",
             "Electric Power": "Energia elettrica",
             "Energy": "Energia",
@@ -78,12 +78,12 @@
             "Service": "Servizi",
             "Support": "Supporto",
             "Sports": "Sport",
-            "Technology": "Technologia",
+            "Technology": "Tecnologia",
             "Telecommunications": "Telecommunicazioni",
             "Television": "Televisione",
             "Testing, Inspection & Certification": "Test, ispezione e certificazione",
             "Transportation": "Trasporti",
-            "Travel": "Viaggio",
+            "Travel": "Viaggi",
             "Venture Capital": "Capitale di rischio",
             "Wholesale": "Vendita all'ingrosso",
             "Water": "Acqua"
@@ -91,7 +91,7 @@
     },
     "labels": {
         "Create Account": "Crea Account",
-        "Copy Billing": "Copia de Fatturazione",
+        "Copy Billing": "Copia da Fatturazione",
         "Set Primary": "Imposta primario"
     },
     "presetFilters": {

@@ -12,7 +12,9 @@
         "documents": "Dokument",
         "account": "Konto",
         "opportunity": "Möjlighet",
-        "contact": "Kontakt"
+        "contact": "Kontakt",
+        "meetingsChildren": "Underordnade möten",
+        "callsChildren": "Underordnade samtal"
     },
     "scopeNames": {
         "Account": "Konto",
@@ -30,11 +32,12 @@
         "TargetList": "Mållista",
         "MassEmail": "Massutskick",
         "EmailQueueItem": "E-postköobjekt",
-        "CampaignTrackingUrl": "Spårnings URL",
+        "CampaignTrackingUrl": "Spårnings-URL",
         "Activities": "Aktiviteter",
         "KnowledgeBaseArticle": "Kunskapsbasartikel",
         "KnowledgeBaseCategory": "Kunskapsbaskategori",
-        "CampaignLogRecord": "Kampanjloggpost"
+        "CampaignLogRecord": "Kampanjloggpost",
+        "TargetListCategory": "Mållistekategori"
     },
     "scopeNamesPlural": {
         "Account": "Konton",
@@ -52,11 +55,12 @@
         "TargetList": "Mållistor",
         "MassEmail": "Massutskick",
         "EmailQueueItem": "E-postköobjekt",
-        "CampaignTrackingUrl": "Spårnings URL:er",
+        "CampaignTrackingUrl": "Spårnings-URL:er",
         "Activities": "Aktiviteter",
         "KnowledgeBaseArticle": "Kunskapsbas",
         "KnowledgeBaseCategory": "Kunskapsbaskategorier",
-        "CampaignLogRecord": "Kampanjloggposter"
+        "CampaignLogRecord": "Kampanjloggposter",
+        "TargetListCategory": "Mållistekategorier"
     },
     "dashlets": {
         "Leads": "Mina leads",
@@ -67,12 +71,14 @@
         "Calls": "Mina samtal",
         "Meetings": "Mina möten",
         "OpportunitiesByStage": "Möjligheter efter fas",
-        "OpportunitiesByLeadSource": "Möjligheter från lead",
-        "SalesByMonth": "Månadsförsäljning",
-        "SalesPipeline": "Försäljnings pipeline",
+        "OpportunitiesByLeadSource": "Möjligheter efter leadkälla",
+        "SalesByMonth": "Försäljning per månad",
+        "SalesPipeline": "Försäljningspipeline",
         "Activities": "Mina aktiviteter"
     },
     "labels": {
+        "Schedule": "Schemalägg",
+        "Log": "Logga",
         "Scheduler": "Schemaläggare",
         "Create InboundEmail": "Skapa inkommande e-post",
         "Activities": "Aktiviteter",
@@ -80,7 +86,7 @@
         "Attendees": "Deltagare",
         "Schedule Meeting": "Boka möte",
         "Schedule Call": "Boka samtal",
-        "Compose Email": "Skapa e-post",
+        "Compose Email": "Skriv e-post",
         "Log Meeting": "Logga möte",
         "Log Call": "Logga samtal",
         "Archive Email": "Arkivera e-post",
@@ -94,8 +100,8 @@
         "addressCountry": "Land",
         "billingAddressPostalCode": "Postnummer",
         "addressPostalCode": "Postnummer",
-        "billingAddressState": "Stat",
-        "addressState": "Stat",
+        "billingAddressState": "Delstat",
+        "addressState": "Delstat",
         "billingAddressStreet": "Gata",
         "addressStreet": "Gata",
         "billingAddressMap": "Karta",
@@ -103,13 +109,25 @@
         "shippingAddressCity": "Stad (leverans)",
         "shippingAddressStreet": "Gata (leverans)",
         "shippingAddressCountry": "Land (leverans)",
-        "shippingAddressState": "Stat (leverans)",
+        "shippingAddressState": "Delstat (leverans)",
         "shippingAddressPostalCode": "Postnummer (leverans)",
         "shippingAddressMap": "Karta (leverans)"
     },
     "options": {
         "reminderTypes": {
+            "Popup": "Popupfönster",
             "Email": "E-post"
         }
+    },
+    "notificationMessages": {
+        "eventAttendee": "{user} lade till dig i {entityType} {entity}"
+    },
+    "streamMessages": {
+        "eventConfirmationAccepted": "{invitee} accepterade deltagande i {entityType} {entity}",
+        "eventConfirmationDeclined": "{invitee} avböjde deltagande i {entityType} {entity}",
+        "eventConfirmationTentative": "{invitee} svarade preliminärt om deltagande i {entityType} {entity}",
+        "eventConfirmationAcceptedThis": "{invitee} accepterade deltagande",
+        "eventConfirmationDeclinedThis": "{invitee} avböjde deltagande",
+        "eventConfirmationTentativeThis": "{invitee} svarade preliminärt om deltagande"
     }
 }

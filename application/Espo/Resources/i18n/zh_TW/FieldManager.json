@@ -1,13 +1,14 @@
 {
     "labels": {
         "Dynamic Logic": "動態邏輯",
-        "Name": "標籤",
-        "Label": "類型",
-        "Type": "擴展"
+        "Name": "名稱",
+        "Label": "標籤",
+        "Type": "類型",
+        "View Details": "檢視詳細資料"
     },
     "options": {
         "dateTimeDefault": {
-            "": "沒有",
+            "": "無",
             "javascript: return this.dateTime.getNow(1);": "現在",
             "javascript: return this.dateTime.getNow(5);": "現在 (5m)",
             "javascript: return this.dateTime.getNow(15);": "現在 (15m)",
@@ -45,6 +46,7 @@
             "javascript: return this.dateTime.getDateShiftedFromToday(8, 'days');": "+8天",
             "javascript: return this.dateTime.getDateShiftedFromToday(9, 'days');": "+9天",
             "javascript: return this.dateTime.getDateShiftedFromToday(10, 'days');": "+10天",
+            "javascript: return this.dateTime.getDateShiftedFromToday(30, 'days');": "+30天",
             "javascript: return this.dateTime.getDateShiftedFromToday(1, 'weeks');": "+1週",
             "javascript: return this.dateTime.getDateShiftedFromToday(2, 'weeks');": "+2週",
             "javascript: return this.dateTime.getDateShiftedFromToday(3, 'weeks');": "+3週",
@@ -60,43 +62,122 @@
             "javascript: return this.dateTime.getDateShiftedFromToday(10, 'months');": "+10個月",
             "javascript: return this.dateTime.getDateShiftedFromToday(11, 'months');": "+11個月",
             "javascript: return this.dateTime.getDateShiftedFromToday(1, 'year');": "+1年"
+        },
+        "barcodeType": {
+            "EAN13": "EAN-13",
+            "EAN8": "EAN-8",
+            "EAN5": "EAN-5",
+            "EAN2": "EAN-2",
+            "UPC": "UPC (A)",
+            "UPCE": "UPC (E)",
+            "pharmacode": "Pharmacode",
+            "QRcode": "QR 碼"
+        },
+        "globalRestrictions": {
+            "forbidden": "禁止",
+            "internal": "內部",
+            "onlyAdmin": "僅限管理員",
+            "readOnly": "唯讀",
+            "nonAdminReadOnly": "非管理員唯讀"
         }
     },
     "tooltips": {
+        "notLockable": "如果啟用，記錄鎖定時此欄位仍可編輯。",
+        "imageCapture": "指定用於擷取影像資料的相機。",
+        "optionsReference": "重複使用另一個欄位的選項。",
+        "currencyDecimal": "使用 Decimal 資料庫類型。在應用程式中，值將以字串表示。如果需要精確度，請勾選此參數。",
+        "cutHeight": "高度超過指定值的文字將被截斷，並顯示「顯示更多」按鈕。",
+        "urlStrip": "去除通訊協定和結尾的斜線。",
         "audited": "更新將記錄在動態中。",
         "required": "欄位必填。不能留空。",
         "default": "數值將在新增時使用預設值。",
         "min": "最小可接受值。",
         "max": "最高可接受值。",
-        "seeMoreDisabled": "如果未選中，則長文字將被截斷。",
-        "lengthOfCut": "文字將依多長被截斷。",
+        "seeMoreDisabled": "如果未勾選，則長文字將被縮短。",
+        "lengthOfCut": "文字超過多長時將被截斷。",
         "maxLength": "文字最大可接受的長度。",
         "before": "日期應在指定欄位的日期之前。",
         "after": "日期應在指定欄位的日期之後。",
         "readOnly": "使用者無法指定欄位值。但是可以透過公式計算。",
-        "fileAccept": "主控台模板",
-        "maxFileSize": "如果為空或0，則沒有限制。"
+        "readOnlyAfterCreate": "欄位值可在新增記錄時指定。之後，此欄位變為唯讀，但仍可透過公式計算。",
+        "preview": "顯示預覽按鈕。在啟用 Markdown 時適用。",
+        "fileAccept": "接受哪些檔案類型。可以新增自訂項目。",
+        "barcodeLastChar": "適用於 EAN-13 類型。",
+        "maxFileSize": "如果為空或0，則沒有限制。",
+        "conversionDisabled": "貨幣換算動作將不會套用至此欄位。",
+        "pattern": "用於檢查欄位值的正規表示式。可自訂表示式或選擇預先定義的表示式。",
+        "options": "可能的值及其標籤的清單。",
+        "itemsEditable": "項目可以編輯。僅在未指定任何選項時適用。",
+        "optionsArray": "可能的值及其標籤的清單。如果為空，此欄位將允許輸入自訂值。",
+        "maxCount": "允許選擇的最大項目數。",
+        "displayAsList": "每個項目佔一行。",
+        "optionsVarchar": "自動完成值的清單。",
+        "linkReadOnly": "使用者無法指定欄位值，但可以透過公式計算。\n\n這也會停用從關係面板新增相關記錄的功能。",
+        "relateOnImport": "使用此欄位匯入時，會自動將記錄與相符的外部記錄建立關聯。僅在外部欄位被視為唯一時才使用此功能。"
     },
     "fieldParts": {
         "address": {
-            "street": "街",
-            "city": "市",
-            "state": "州",
+            "street": "街道",
+            "city": "城市",
+            "state": "州/省",
             "country": "國家",
-            "postalCode": "郵政編碼",
+            "postalCode": "郵遞區號",
             "map": "地圖"
         },
         "personName": {
             "salutation": "稱呼",
             "first": "名",
+            "middle": "中間名",
             "last": "姓"
         },
         "currency": {
-            "converted": "日期",
-            "currency": "如果未勾選，則會使用「開始於」篩選。您可以使用萬用字元'％'。"
+            "converted": "(已換算)",
+            "currency": " (貨幣)"
         },
         "datetimeOptional": {
-            "date": "檔案不得超過{max} Mb"
+            "date": "日期"
         }
+    },
+    "fieldInfo": {
+        "varchar": "單行文字。",
+        "decimal": "具有定點精度的十進位數。",
+        "enum": "下拉選單，只能選擇一個值。",
+        "text": "支援 Markdown 的多行文字。",
+        "date": "不含時間的日期。",
+        "datetime": "日期和時間",
+        "currency": "貨幣值。帶有貨幣代碼的浮點數。",
+        "int": "整數。",
+        "float": "帶有小數部分的數字。",
+        "bool": "核取方塊。兩個可能的值：true 和 false。",
+        "multiEnum": "值的清單，可選擇多個值。清單是有順序的。",
+        "checklist": "核取方塊清單。",
+        "array": "值的清單，類似於多項列舉欄位。",
+        "address": "包含街道、城市、州/省、郵遞區號和國家的地址。",
+        "url": "用於儲存連結。",
+        "urlMultiple": "多個連結。",
+        "wysiwyg": "支援 HTML 的文字。",
+        "file": "用於上傳檔案。",
+        "image": "用於上傳圖片。",
+        "attachmentMultiple": "允許上傳多個檔案。",
+        "number": "字串類型的自動遞增編號，可帶前綴並具有特定長度。",
+        "autoincrement": "自動產生的唯讀遞增整數。",
+        "barcode": "條碼。可列印到 PDF。",
+        "email": "一組電子郵件地址及其參數：已退訂、無效、主要。",
+        "phone": "一組電話號碼及其參數：類型、已退訂、無效、主要。",
+        "foreign": "相關記錄的欄位。唯讀。",
+        "link": "透過「屬於」(多對一或一對一) 關係關聯的記錄。",
+        "linkParent": "透過「屬於上層」關係關聯的記錄。可以是不同的實體類型。",
+        "linkMultiple": "透過「擁有多個」(多對多或一對多) 關係關聯的一組記錄。並非所有關係都有連結多個欄位，只有啟用了「連結多個」參數的關係才有。"
+    },
+    "messages": {
+        "fieldCreatedAddToLayouts": "欄位已建立。現在，您可以將其新增到[版面配置]({link})",
+        "confirmRemove": "您確定要移除 *{field}* 欄位嗎？\n\n移除欄位不會將資料從資料庫中移除。如果您執行硬重建，資料庫中的資料將被移除。",
+        "fieldNameIsNotAllowed": "不允許使用欄位名稱「{field}」。",
+        "fieldAlreadyExists": "欄位「{field}」已存在於「{entityType}」中。",
+        "linkWithSameNameAlreadyExists": "名為「{field}」的連結已存在於「{entityType}」中。",
+        "namingFieldLinkConflict": "名稱「{field}」與連結衝突。"
+    },
+    "otherFields": {
+        "attributes": "屬性"
     }
 }

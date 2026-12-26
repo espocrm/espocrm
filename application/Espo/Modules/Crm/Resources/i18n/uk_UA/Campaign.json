@@ -1,6 +1,6 @@
 {
     "fields": {
-        "name": "Ім'я",
+        "name": "Назва",
         "description": "Опис",
         "status": "Статус",
         "type": "Тип",
@@ -46,6 +46,7 @@
     "options": {
         "type": {
             "Email": "Електронна пошта",
+            "Informational Email": "Інформаційний лист",
             "Web": "Веб",
             "Television": "Телебачення",
             "Radio": "Радіо",
@@ -78,6 +79,7 @@
         "active": "Активні"
     },
     "messages": {
+        "cannotChangeType": "Неможливо змінити тип.",
         "unsubscribed": "Ви відписалися зі списку розсилки.",
         "subscribedAgain": "Ви підписані знову"
     },

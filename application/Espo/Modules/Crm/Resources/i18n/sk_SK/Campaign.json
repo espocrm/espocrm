@@ -6,13 +6,14 @@
         "type": "Typ",
         "startDate": "Začiatočný dátum",
         "endDate": "Konečný dátum",
-        "targetLists": "Cieľový zoznam",
+        "targetLists": "Cieľové zoznamy",
         "excludingTargetLists": "Vylúčiť cieľové zoznamy",
         "sentCount": "Poslaný",
         "openedCount": "Otvorený",
         "clickedCount": "Kliknutý",
         "optedOutCount": "Odregistrovaný",
         "bouncedCount": "Odrazený",
+        "optedInCount": "Prihlásený na odber",
         "hardBouncedCount": "Tvrdo odrazený",
         "softBouncedCount": "Ľahko odrazený",
         "leadCreatedCount": "Prvé kontakty vytvorené",
@@ -20,10 +21,11 @@
         "revenueConverted": "Príjem (konvertovaný)",
         "budget": "Rozpočet",
         "budgetConverted": "Rozpočet (konvertovaný)",
-        "contactsTemplate": "Šablona kontaktov",
-        "leadsTemplate": "Šablona prvých kontaktov",
-        "accountsTemplate": "Šablona účtov",
-        "usersTemplate": "Šablona používateľov",
+        "budgetCurrency": "Mena rozpočtu",
+        "contactsTemplate": "Šablóna kontaktov",
+        "leadsTemplate": "Šablóna prvých kontaktov",
+        "accountsTemplate": "Šablóna organizácií",
+        "usersTemplate": "Šablóna používateľov",
         "mailMergeOnlyWithAddress": "Preskoč záznamy bez vyplnenej adresy"
     },
     "links": {
@@ -35,15 +37,16 @@
         "opportunities": "Príležitosti",
         "campaignLogRecords": "Protokol",
         "massEmails": "Hromadné emaily",
-        "trackingUrls": "Sledovacie URLs",
-        "contactsTemplate": "Šablona kontaktov",
-        "leadsTemplate": "Šablona prvých kontaktov",
-        "accountsTemplate": "Šablona účtov",
-        "usersTemplate": "Šablona používateľov"
+        "trackingUrls": "Sledovacie URL",
+        "contactsTemplate": "Šablóna kontaktov",
+        "leadsTemplate": "Šablóna prvých kontaktov",
+        "accountsTemplate": "Šablóna organizácií",
+        "usersTemplate": "Šablóna používateľov"
     },
     "options": {
         "type": {
-            "Television": "Televíza",
+            "Informational Email": "Informačný email",
+            "Television": "Televízia",
             "Radio": "Rozhlas",
             "Newsletter": "Novinky",
             "Mail": "Pošta"
@@ -66,14 +69,15 @@
         "Email Templates": "Emailové šablóny",
         "Unsubscribe again": "Odhlásiť odber znova",
         "Subscribe again": "Prihlásiť odber znova",
-        "Create Target List": "Vytvoriť cieľový list",
-        "Mail Merge": "Spojenie mailov",
-        "Generate Mail Merge PDF": "Generovanie spojených mailov do PDF"
+        "Create Target List": "Vytvoriť zoznam cieľov",
+        "Mail Merge": "Hromadná korešpondencia",
+        "Generate Mail Merge PDF": "Generovať PDF hromadnej korešpondencie"
     },
     "presetFilters": {
         "active": "Aktívny"
     },
     "messages": {
+        "cannotChangeType": "Typ nie je možné zmeniť.",
         "unsubscribed": "Boli ste odstránený z nášho emailového zoznamu.",
         "subscribedAgain": "Ste znova prihlásený na odber."
     },

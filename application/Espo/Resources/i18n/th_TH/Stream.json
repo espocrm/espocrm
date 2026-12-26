@@ -1,14 +1,16 @@
 {
     "messages": {
-        "infoMention": "พิมพ์ ** @ username ** เพื่อระบุผู้ใช้ในโพสต์",
-        "infoSyntax": "ไวยากรณ์ markdown ที่ใช้ได้"
+        "infoMention": "พิมพ์ **@username** เพื่อกล่าวถึงผู้ใช้ในโพสต์",
+        "infoSyntax": "ไวยากรณ์ markdown ที่ใช้ได้",
+        "couldNotAddFollowerUserHasNoAccessToStream": "ไม่สามารถเพิ่มผู้ใช้ '{userName}' เป็นผู้ติดตามได้ ผู้ใช้ไม่มีสิทธิ์เข้าถึง 'สตรีม' ของบันทึกนี้"
     },
     "syntaxItems": {
-        "code": "รหัส",
-        "multilineCode": "รหัสหลายสาย",
-        "strongText": "ข้อความที่ชัดเจน",
-        "emphasizedText": "เน้นข้อความ",
+        "code": "โค้ด",
+        "multilineCode": "โค้ดหลายบรรทัด",
+        "strongText": "ข้อความตัวหนา",
+        "emphasizedText": "ข้อความเน้น",
         "deletedText": "ข้อความที่ถูกลบ",
-        "link": "ลิงค์"
+        "blockquote": "ข้อความอ้างอิง",
+        "link": "ข้อความลิงก์"
     }
 }

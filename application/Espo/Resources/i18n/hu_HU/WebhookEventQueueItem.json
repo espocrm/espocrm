@@ -1,0 +1,13 @@
+{
+    "fields": {
+        "event": "Esemény",
+        "target": "Cél",
+        "data": "Adatok",
+        "isProcessed": "Feldolgozva",
+        "user": "Felhasználó"
+    },
+    "links": {
+        "target": "Cél",
+        "user": "Felhasználó"
+    }
+}

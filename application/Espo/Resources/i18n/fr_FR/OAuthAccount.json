@@ -7,7 +7,8 @@
         "provider": "Prestataire",
         "hasAccessToken": "A un jeton d'accès",
         "user": "Utilisateur",
-        "providerIsActive": "Le prestataire est actif"
+        "providerIsActive": "Le prestataire est actif",
+        "data": "Données"
     },
     "links": {
         "provider": "Prestataire"

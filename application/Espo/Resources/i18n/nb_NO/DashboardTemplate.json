@@ -6,6 +6,6 @@
     "labels": {
         "Create DashboardTemplate": "Opprett mal",
         "Deploy to Users": "Distribuer til brukere",
-        "Deploy to Team": "Distribuer til team"
+        "Deploy to Team": "Distribuer til gruppe"
     }
 }

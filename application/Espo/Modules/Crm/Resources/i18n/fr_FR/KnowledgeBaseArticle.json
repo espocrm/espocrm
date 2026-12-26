@@ -1,7 +1,12 @@
 {
     "labels": {
         "Create KnowledgeBaseArticle": "Créer un article",
-        "Send in Email": "Envoyer par mail"
+        "Any": "Toutes",
+        "Send in Email": "Envoyer par mail",
+        "Move Up": "Monter",
+        "Move Down": "Descendre",
+        "Move to Top": "Déplacer en haut",
+        "Move to Bottom": "Déplacer en bas"
     },
     "fields": {
         "name": "Nom",
@@ -13,7 +18,7 @@
         "categories": "Catégories",
         "language": "Langue",
         "portals": "Portails",
-        "bodyPlain": "Corps Plaine"
+        "bodyPlain": "Corps (texte brut)"
     },
     "links": {
         "cases": "Tickets",
@@ -23,10 +28,14 @@
     },
     "options": {
         "status": {
+            "In Review": "En cours de révision",
             "Draft": "Brouillon",
             "Archived": "Archivé",
             "Published": "Publié"
         }
+    },
+    "tooltips": {
+        "portals": "L'article sera disponible uniquement dans les portails spécifiés."
     },
     "presetFilters": {
         "published": "Publié"

@@ -1,46 +1,56 @@
 {
     "fields": {
-        "name": "Ime",
+        "name": "Naziv",
         "description": "Opis",
+        "status": "Status",
         "type": "Tip",
         "startDate": "Datum početka",
-        "endDate": "Završni datum",
+        "endDate": "Datum završetka",
         "targetLists": "Liste meta",
-        "excludingTargetLists": "Isključujući liste meta",
+        "excludingTargetLists": "Isključene liste meta",
         "sentCount": "Poslano",
-        "openedCount": "Otvoren",
+        "openedCount": "Otvoreno",
         "clickedCount": "Kliknuto",
-        "optedOutCount": "Ne želi",
-        "leadCreatedCount": "Kreiran izvor",
+        "optedOutCount": "Odjavljeno",
+        "bouncedCount": "Odbijeno",
+        "optedInCount": "Prijavljeno",
+        "hardBouncedCount": "Trajno odbijeno",
+        "softBouncedCount": "Privremeno odbijeno",
+        "leadCreatedCount": "Kreirani potencijalni klijenti",
         "revenue": "Prihod",
         "revenueConverted": "Prihod (konvertiran)",
-        "budget": "Budžet",
-        "budgetConverted": "Budžet (konvertiran)",
-        "contactsTemplate": "Template Kontakata",
-        "leadsTemplate": "Template Prilika",
-        "accountsTemplate": "Template Klijenata",
-        "usersTemplate": "Template Korisnika",
+        "budget": "Proračun",
+        "budgetConverted": "Proračun (konvertiran)",
+        "budgetCurrency": "Valuta proračuna",
+        "contactsTemplate": "Šablona za kontakte",
+        "leadsTemplate": "Šablona za potencijalne klijente",
+        "accountsTemplate": "Šablona za tvrtke",
+        "usersTemplate": "Šablona za korisnike",
         "mailMergeOnlyWithAddress": "Preskoči zapise bez popunjene adrese"
     },
     "links": {
         "targetLists": "Liste meta",
-        "excludingTargetLists": "Isključujući liste meta",
+        "excludingTargetLists": "Isključene liste meta",
         "accounts": "Tvrtke",
         "contacts": "Kontakti",
-        "leads": "Izvori",
+        "leads": "Potencijalni klijenti",
         "opportunities": "Prilike",
         "campaignLogRecords": "Dnevnik",
         "massEmails": "Masovna e-pošta",
-        "trackingUrls": "Praćenje URL-ova",
-        "contactsTemplate": "Template Kontakata",
-        "leadsTemplate": "Template Prilika",
-        "accountsTemplate": "Template Klijenata",
-        "usersTemplate": "Template Korisnika"
+        "trackingUrls": "URL-ovi za praćenje",
+        "contactsTemplate": "Šablona za kontakte",
+        "leadsTemplate": "Šablona za potencijalne klijente",
+        "accountsTemplate": "Šablona za tvrtke",
+        "usersTemplate": "Šablona za korisnike"
     },
     "options": {
         "type": {
             "Email": "E-pošta",
+            "Informational Email": "Informativna e-pošta",
+            "Web": "Web",
             "Television": "Televizija",
+            "Radio": "Radio",
+            "Newsletter": "Bilten",
             "Mail": "Pošta"
         },
         "status": {
@@ -51,7 +61,7 @@
         }
     },
     "labels": {
-        "Create Campaign": "Napravite kampanju",
+        "Create Campaign": "Napravi kampanju",
         "Target Lists": "Liste meta",
         "Statistics": "Statistika",
         "hard": "tvrd",
@@ -59,17 +69,19 @@
         "Unsubscribe": "Odjavi se",
         "Mass Emails": "Masovna e-pošta",
         "Email Templates": "Šablone e-pošte",
-        "Unsubscribe again": "Ponovo se odjavite",
-        "Subscribe again": "Ponovo se prijavite",
-        "Create Target List": "Napravite listu meta",
-        "Generate Mail Merge PDF": "Generiranje Mail Merge PDF-a"
+        "Unsubscribe again": "Ponovo se odjavi",
+        "Subscribe again": "Ponovo se prijavi",
+        "Create Target List": "Napravi listu meta",
+        "Mail Merge": "Cirkularna pisma",
+        "Generate Mail Merge PDF": "Generiraj PDF za cirkularna pisma"
     },
     "presetFilters": {
         "active": "Aktivne"
     },
     "messages": {
-        "unsubscribed": "Odjavljeni ste sa naše liste.",
-        "subscribedAgain": "Ponovo ste pretplaćeni."
+        "cannotChangeType": "Nije moguće promijeniti vrstu.",
+        "unsubscribed": "Odjavljeni ste s naše liste e-pošte.",
+        "subscribedAgain": "Ponovo ste prijavljeni."
     },
     "tooltips": {
         "targetLists": "Mete koje trebaju primati poruke.",

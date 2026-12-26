@@ -3,22 +3,22 @@
         "name": "Ad",
         "status": "Durum",
         "storeSentEmails": "Gönderilen Epostaları Sakla",
-        "startAt": "Başlangıç ​​Tarihi",
+        "startAt": "Başlangıç Tarihi",
         "fromAddress": "Gönderen Adresi",
-        "fromName": "İsimden",
-        "replyToAddress": "Yanıtlama Adresiniz",
-        "replyToName": "Yanıtla İsim",
+        "fromName": "Gönderen Adı",
+        "replyToAddress": "Yanıt Adresi",
+        "replyToName": "Yanıt Adı",
         "campaign": "Kampanya",
         "emailTemplate": "Eposta Şablonu",
         "inboundEmail": "Eposta hesabı",
         "targetLists": "Hedef Listeler",
-        "excludingTargetLists": "Hariç Tutulan Hedef Listeleri",
-        "optOutEntirely": "Tamamından Vazgeç",
+        "excludingTargetLists": "Hariç Tutulan Hedef Listeler",
+        "optOutEntirely": "Abonelikten Tamamen Çık",
         "smtpAccount": "SMTP Hesabı"
     },
     "links": {
         "targetLists": "Hedef Listeler",
-        "excludingTargetLists": "Hariç Tutulan Hedef Listeleri",
+        "excludingTargetLists": "Hariç Tutulan Hedef Listeler",
         "queueItems": "Sıra Öğeleri",
         "campaign": "Kampanya",
         "emailTemplate": "Eposta Şablonu",
@@ -27,7 +27,7 @@
     "options": {
         "status": {
             "Draft": "Taslak",
-            "Pending": "kadar",
+            "Pending": "Beklemede",
             "In Process": "Süreç İçinde",
             "Complete": "Tamamlandı",
             "Canceled": "İptal edildi",
@@ -43,16 +43,16 @@
     },
     "messages": {
         "selectAtLeastOneTarget": "En az bir hedef seçin.",
-        "testSent": "Gönderilmesi beklenen eposta (lar) testi"
+        "testSent": "Test epostalarının gönderilmiş olması gerekiyor"
     },
     "tooltips": {
-        "optOutEntirely": "Aboneliğini kaldıran alıcıların e-posta adresleri devre dışı bırakılmış olarak işaretlenecek ve artık toplu epostalar almazlar.",
+        "optOutEntirely": "Abonelikten çıkan alıcıların eposta adresleri abonelikten çıkmış olarak işaretlenecek ve artık toplu eposta almayacaklardır.",
         "targetLists": "Mesaj alması gereken hedefler.",
         "excludingTargetLists": "Mesaj almaması gereken hedefler.",
         "storeSentEmails": "Epostalar CRM'de saklanacaktır."
     },
     "presetFilters": {
-        "actual": "Gerçek",
+        "actual": "Etkin",
         "complete": "Tamamlandı"
     }
 }

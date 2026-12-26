@@ -2,9 +2,9 @@
     "fields": {
         "name": "名前",
         "campaign": "キャンペーン",
-        "isActive": "アクティブです",
-        "subscribeToTargetList": "ターゲットリストを購読する",
-        "subscribeContactToTargetList": "登録する連絡先が存在する場合",
+        "isActive": "アクティブ",
+        "subscribeToTargetList": "ターゲットリストに登録する",
+        "subscribeContactToTargetList": "連絡先が存在する場合は登録する",
         "targetList": "ターゲットリスト",
         "fieldList": "ペイロードフィールド",
         "optInConfirmation": "ダブルオプトイン",
@@ -12,7 +12,7 @@
         "optInConfirmationLifetime": "オプトイン確認の有効期間（時間）",
         "optInConfirmationSuccessMessage": "オプトイン確認後に表示されるテキスト",
         "leadSource": "リードソース",
-        "apiKey": " APIキー",
+        "apiKey": "APIキー",
         "targetTeam": "対象チーム",
         "exampleRequestMethod": "方法",
         "exampleRequestPayload": "ペイロード",
@@ -59,6 +59,6 @@
     },
     "tooltips": {
         "formCaptcha": "Captcha を使用できるようにするには、**管理** > **統合** で設定する必要があります",
-        "optInConfirmationSuccessMessage": " Markdown がサポートされています"
+        "optInConfirmationSuccessMessage": "Markdown がサポートされています"
     }
 }

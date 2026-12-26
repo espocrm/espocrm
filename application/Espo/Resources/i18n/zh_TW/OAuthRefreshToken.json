@@ -1,0 +1,25 @@
+{
+    "fields": {
+        "hash": "雜湊",
+        "status": "狀態",
+        "client": "用戶端",
+        "user": "使用者",
+        "accessToken": "存取權杖",
+        "expiresAt": "到期時間"
+    },
+    "links": {
+        "accessToken": "存取權杖",
+        "client": "用戶端",
+        "user": "使用者"
+    },
+    "options": {
+        "status": {
+            "Active": "有效",
+            "Revoked": "已撤銷",
+            "Expired": "已過期"
+        }
+    },
+    "massActions": {
+        "revoke": "撤銷"
+    }
+}

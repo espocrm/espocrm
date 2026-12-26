@@ -3,18 +3,19 @@
         "name": "Nome",
         "portalRoles": "Ruoli",
         "isActive": "Attivo",
-        "isDefault": "URL Predefinito",
+        "isDefault": "Predefinito",
         "tabList": "Elenco Schede",
         "applicationName": "Nome dell'applicazione",
         "quickCreateList": "Elenco Creazione Rapida",
         "theme": "Tema",
         "language": "Lingua",
+        "dashboardLayout": "Layout Dashboard",
         "dateFormat": "Formato Data",
         "timeFormat": "Formato Ora",
         "timeZone": "Fuso Orario",
         "weekStart": "Primo Giorno della Settimana",
         "defaultCurrency": "Valuta Predefinita",
-        "layoutSet": "Layout",
+        "layoutSet": "Gruppo di Layout",
         "authenticationProvider": "Provider di Autenticazione",
         "customUrl": "URL personalizzato",
         "customId": "ID personalizzato",
@@ -24,9 +25,9 @@
     "links": {
         "users": "Utenti",
         "portalRoles": "Ruoli",
-        "layoutSet": "Layout",
+        "layoutSet": "Gruppo di Layout",
         "authenticationProvider": "Provider di Autenticazione",
-        "notes": "Appunti"
+        "notes": "Note"
     },
     "tooltips": {
         "layoutSet": "Fornisce la possibilità di avere layout diversi da quelli standard.",

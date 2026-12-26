@@ -1,0 +1,17 @@
+{
+    "fields": {
+        "name": "이름",
+        "version": "버전",
+        "description": "설명",
+        "isInstalled": "설치됨",
+        "checkVersionUrl": "새 버전을 확인하기 위한 URL"
+    },
+    "labels": {
+        "Uninstall": "제거",
+        "Install": "설치"
+    },
+    "messages": {
+        "uninstalled": "확장 {name}이(가) 제거되었습니다",
+        "fileExceedsMaxUploadSize": "파일 크기가 최대 업로드 크기 {maxSize}를 초과했습니다. `post_max_size`를 늘리거나 CLI를 통해 확장 프로그램을 설치하는 것을 고려해보세요."
+    }
+}

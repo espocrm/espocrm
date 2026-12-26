@@ -3,40 +3,49 @@
         "name": "Név",
         "parent": "Szülő",
         "status": "Állapot",
-        "dateStart": "Dátum kezdete",
-        "dateEnd": "Dátum vége",
+        "dateStart": "Kezdés dátuma",
+        "dateEnd": "Befejezés dátuma",
         "direction": "Irány",
-        "duration": "tartam",
+        "duration": "Időtartam",
         "description": "Leírás",
-        "users": "felhasználók",
+        "users": "Felhasználók",
         "contacts": "Kapcsolatok",
         "leads": "Leadek",
         "reminders": "Emlékeztetők",
-        "account": "számla",
-        "acceptanceStatus": "Átvételi állapot"
+        "account": "Fiók",
+        "acceptanceStatus": "Elfogadási állapot",
+        "uid": "UID"
     },
     "options": {
         "status": {
             "Planned": "Tervezett",
-            "Not Held": "Nem tartott"
+            "Held": "Megtartott",
+            "Not Held": "Elmaradt"
         },
         "direction": {
-            "Outbound": "induló",
+            "Outbound": "Kimenő",
             "Inbound": "Bejövő"
         },
         "acceptanceStatus": {
-            "None": "Egyik sem",
-            "Accepted": "Elfogadott",
-            "Declined": "Elutasította",
-            "Tentative": "Kísérleti"
+            "None": "Nincs",
+            "Accepted": "Elfogadva",
+            "Declined": "Elutasítva",
+            "Tentative": "Feltételes"
         }
+    },
+    "massActions": {
+        "setHeld": "Megjelölés megtartottként",
+        "setNotHeld": "Megjelölés elmaradtként"
     },
     "labels": {
         "Create Call": "Hívás létrehozása",
-        "Send Invitations": "Küldjön meghívókat"
+        "Set Held": "Megjelölés megtartottként",
+        "Set Not Held": "Megjelölés elmaradtként",
+        "Send Invitations": "Meghívók küldése"
     },
     "presetFilters": {
         "planned": "Tervezett",
-        "todays": "A mai"
+        "held": "Megtartott",
+        "todays": "Mai"
     }
 }

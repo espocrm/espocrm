@@ -1,7 +1,15 @@
 {
     "labels": {
         "Primary": "Primárne",
-        "Opted Out": "Neuplatnené",
-        "Invalid": "Vadný"
+        "Opted Out": "Odregistrované",
+        "Invalid": "Neplatné"
+    },
+    "fields": {
+        "optOut": "Odregistrovaná",
+        "invalid": "Neplatná",
+        "lower": "Názov malými písmenami"
+    },
+    "presetFilters": {
+        "orphan": "Osirelé"
     }
 }

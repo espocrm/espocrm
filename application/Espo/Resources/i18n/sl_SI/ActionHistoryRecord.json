@@ -3,18 +3,18 @@
         "user": "Uporabnik",
         "action": "Akcija",
         "createdAt": "Datum",
-        "target": "Tarča",
+        "userType": "Vrsta uporabnika",
+        "target": "Cilj",
         "targetType": "Ciljna vrsta",
         "authToken": "Auth Token",
         "ipAddress": "IP naslov",
-        "authLogRecord": "Zapis dnevnika avtorizacije",
-        "userType": "Vrsta uporabnika"
+        "authLogRecord": "Zapis dnevnika avtorizacije"
     },
     "links": {
         "authToken": "Auth Token",
+        "authLogRecord": "Zapis dnevnika avtorizacije",
         "user": "Uporabnik",
-        "target": "Tarča",
-        "authLogRecord": "Zapis dnevnika avtorizacije"
+        "target": "Cilj"
     },
     "presetFilters": {
         "onlyMy": "Samo moj"
@@ -22,7 +22,7 @@
     "options": {
         "action": {
             "read": "Preberi",
-            "update": "Nadgradnja",
+            "update": "Posodobi",
             "delete": "Izbriši",
             "create": "Ustvari"
         }

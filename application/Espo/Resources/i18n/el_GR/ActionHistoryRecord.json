@@ -7,10 +7,12 @@
         "target": "Στόχος",
         "targetType": "Τύπος Στόχου",
         "authToken": "Token Εξουσιοδότησης",
-        "ipAddress": "Διεύθυνση IP"
+        "ipAddress": "Διεύθυνση IP",
+        "authLogRecord": "Εγγραφή Καταγραφής Ταυτοποίησης"
     },
     "links": {
         "authToken": "Token Εξουσιοδότησης",
+        "authLogRecord": "Εγγραφή Καταγραφής Ταυτοποίησης",
         "user": "Χρήστης",
         "target": "Στόχος"
     },

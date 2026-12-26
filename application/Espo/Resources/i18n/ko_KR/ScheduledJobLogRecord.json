@@ -1,0 +1,7 @@
+{
+    "fields": {
+        "status": "상태",
+        "executionTime": "실행 시간",
+        "target": "대상"
+    }
+}

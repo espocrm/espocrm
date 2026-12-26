@@ -1,6 +1,7 @@
 {
     "fields": {
         "name": "Nome",
+        "stage": "Fase",
         "amount": "Importo",
         "probability": "Probabilità, %",
         "leadSource": "Provenienza Lead",
@@ -15,7 +16,7 @@
         "originalLead": "Lead originale",
         "amountCurrency": "Valuta dell'importo",
         "contactRole": "Ruolo Contatto",
-        "lastStage": "Ultimo Stadio"
+        "lastStage": "Ultima Fase"
     },
     "links": {
         "contacts": "Contatti",
@@ -30,10 +31,10 @@
             "Qualification": "Qualifica",
             "Proposal": "Proposta",
             "Negotiation": "Negoziazione",
-            "Needs Analysis": "Necessita di analisi",
+            "Needs Analysis": "Analisi dei Bisogni",
             "Value Proposition": "Proposta di valore",
-            "Id. Decision Makers": "Id. responsabile",
-            "Perception Analysis": "Percezione dell'Analisi",
+            "Id. Decision Makers": "Id. Responsabili",
+            "Perception Analysis": "Analisi della Percezione",
             "Proposal/Price Quote": "Proposta / preventivo",
             "Negotiation/Review": "Negoziazione/revisione",
             "Closed Won": "Chiuso Positivamente",
@@ -46,6 +47,6 @@
     "presetFilters": {
         "open": "Aperta",
         "won": "Vinta",
-        "lost": "Perso"
+        "lost": "Persa"
     }
 }

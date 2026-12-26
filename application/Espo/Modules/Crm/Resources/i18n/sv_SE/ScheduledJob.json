@@ -2,7 +2,7 @@
     "options": {
         "job": {
             "ProcessMassEmail": "Skicka massutskick",
-            "ControlKnowledgeBaseArticleStatus": "Kontrollera kunskapsbas artikelstatus"
+            "ControlKnowledgeBaseArticleStatus": "Kontrollera status för kunskapsbasartiklar"
         }
     }
 }

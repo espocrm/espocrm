@@ -1,1 +1,8 @@
-{}
+{
+    "labels": {
+        "Create TargetListCategory": "Створити категорію"
+    },
+    "links": {
+        "targetLists": "Цільові списки"
+    }
+}

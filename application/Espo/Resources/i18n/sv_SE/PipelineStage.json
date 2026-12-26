@@ -1,0 +1,9 @@
+{
+    "labels": {
+        "Create PipelineStage": "Skapa fas"
+    },
+    "fields": {
+        "order": "Sortering",
+        "mappedStatus": "Kopplad status"
+    }
+}

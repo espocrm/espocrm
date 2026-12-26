@@ -1,0 +1,31 @@
+{
+    "labels": {
+        "Create WorkingTimeRange": "Napravi iznimku",
+        "Calendars": "Kalendari"
+    },
+    "fields": {
+        "timeRanges": "Raspored",
+        "dateStart": "Početni datum",
+        "dateEnd": "Završni datum",
+        "type": "Vrsta",
+        "calendars": "Kalendari",
+        "users": "Korisnici"
+    },
+    "links": {
+        "calendars": "Kalendari",
+        "users": "Korisnici"
+    },
+    "options": {
+        "type": {
+            "Non-working": "Neradno",
+            "Working": "Radno"
+        }
+    },
+    "presetFilters": {
+        "actual": "Aktualne"
+    },
+    "tooltips": {
+        "calendars": "Kalendari na koje se primjenjuje iznimka. Iznimka će se primijeniti na sve korisnike odabranih kalendara.\n\nOstavite polje prazno ako iznimku trebate primijeniti samo na određene korisnike.",
+        "users": "Određeni korisnici na koje se primjenjuje iznimka."
+    }
+}

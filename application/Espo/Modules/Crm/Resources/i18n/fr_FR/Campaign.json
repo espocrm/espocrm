@@ -33,6 +33,7 @@
         "opportunities": "Opportunités",
         "campaignLogRecords": "Logs",
         "massEmails": "Emails groupés",
+        "trackingUrls": "URL de suivi",
         "contactsTemplate": "Modèle de contacts",
         "leadsTemplate": "Modèle de pistes",
         "accountsTemplate": "Modèle de comptes",
@@ -41,12 +42,14 @@
     "options": {
         "type": {
             "Informational Email": "Email d'information",
-            "Television": "Télévision"
+            "Television": "Télévision",
+            "Mail": "Courrier"
         },
         "status": {
+            "Planning": "En préparation",
             "Active": "Actif",
             "Inactive": "Inactif",
-            "Complete": "Terminer"
+            "Complete": "Terminée"
         }
     },
     "labels": {
@@ -60,6 +63,7 @@
         "Email Templates": "Modèles d'email",
         "Unsubscribe again": "Se re-désabonner",
         "Subscribe again": "Se réinscrire",
+        "Create Target List": "Créer une liste de diffusion",
         "Mail Merge": "Fusion et publipostage",
         "Generate Mail Merge PDF": "Générer un PDF de publipostage"
     },

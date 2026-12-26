@@ -1,0 +1,25 @@
+{
+    "labels": {
+        "Create OAuthProvider": "OAuth 제공자 생성"
+    },
+    "fields": {
+        "isActive": "활성화됨",
+        "clientId": "클라이언트 ID",
+        "clientSecret": "클라이언트 비밀번호",
+        "authorizationEndpoint": "인증 엔드포인트",
+        "tokenEndpoint": "토큰 엔드포인트",
+        "authorizationRedirectUri": "인증 리디렉션 URI",
+        "scopes": "범위",
+        "scopeSeparator": "범위 구분 기호",
+        "hasAccessToken": "액세스 토큰 있음",
+        "authorizationPrompt": "인증 프롬프트",
+        "authorizationParams": "인증 매개변수",
+        "authorizationPkce": "PKCE 사용"
+    },
+    "links": {
+        "accounts": "계정"
+    },
+    "tooltips": {
+        "authorizationParams": "인증 엔드포인트로 전송될 추가 쿼리 매개변수입니다. JSON 형식으로 지정됩니다."
+    }
+}

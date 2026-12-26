@@ -1,0 +1,25 @@
+{
+    "labels": {
+        "Create OAuthProvider": "OAuth-szolgáltató létrehozása"
+    },
+    "fields": {
+        "isActive": "Aktív",
+        "clientId": "Kliensazonosító",
+        "clientSecret": "Klienstitok",
+        "authorizationEndpoint": "Hitelesítési végpont",
+        "tokenEndpoint": "Tokenvégpont",
+        "authorizationRedirectUri": "Hitelesítési átirányítási URI",
+        "scopes": "Hatókörök",
+        "scopeSeparator": "Hatókör-elválasztó",
+        "hasAccessToken": "Van hozzáférési tokenje",
+        "authorizationPrompt": "Hitelesítési prompt",
+        "authorizationParams": "Hitelesítési paraméterek",
+        "authorizationPkce": "PKCE használata"
+    },
+    "links": {
+        "accounts": "Fiókok"
+    },
+    "tooltips": {
+        "authorizationParams": "A hitelesítési végpontnak küldendő további lekérdezési paraméterek. JSON formátumban kell megadni."
+    }
+}

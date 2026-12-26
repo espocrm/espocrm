@@ -14,8 +14,8 @@
         "role": {
             "Attachment": "Anexo",
             "Inline Attachment": "Anexo Inline",
-            "Import File": "Importar Arquivo",
-            "Export File": "Exportar Arquivo",
+            "Import File": "Arquivo de importação",
+            "Export File": "Arquivo de exportação",
             "Mail Merge": "Mala Direta",
             "Mass Pdf": "PDF em Massa"
         }

@@ -8,7 +8,6 @@
         "description": "Beskrivelse",
         "users": "Brukere",
         "contacts": "Kontakter",
-        "leads": "Ledetråder",
         "reminders": "Påminnelser",
         "account": "Konto",
         "acceptanceStatus": "Akseptstatus",
@@ -16,7 +15,8 @@
         "dateEndDate": "Sluttdato (hele dagen)",
         "isAllDay": "Er heldags",
         "sourceEmail": "Kilde-e-post",
-        "joinUrl": "Bli med-URL"
+        "joinUrl": "Bli med-URL",
+        "externalService": "Nettmøtested"
     },
     "options": {
         "status": {
@@ -28,7 +28,7 @@
             "None": "Ingen",
             "Accepted": "Akseptert",
             "Declined": "Avslått",
-            "Tentative": "Førsøkt"
+            "Tentative": "Foreløpig"
         }
     },
     "massActions": {
@@ -55,6 +55,7 @@
         "sendInvitationsToSelectedAttendees": "Invitasjons-e-poster vil bli sendt til de valgte deltakerne.",
         "sendCancellationsToSelectedAttendees": "Avlysnings-e-poster vil bli sendt til de valgte deltakerne.",
         "selectAcceptanceStatus": "Angi akseptstatusen din.",
-        "nothingHasBeenSent": "Ingenting ble sendt"
+        "nothingHasBeenSent": "Ingenting ble sendt",
+        "invitationsSentTo": "Invitasjons-e-poster er sendt til: {recipients}.\n\nKunne ikke sendes til: {failedRecipients}."
     }
 }

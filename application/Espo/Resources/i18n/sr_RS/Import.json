@@ -1,5 +1,6 @@
 {
     "labels": {
+        "New import with same params": "Novi uvoz sa istim parametrima",
         "Revert Import": "Poništi uvoz",
         "Return to Import": "Povratak na uvoz",
         "Run Import": "Pokreni uvoz",
@@ -10,24 +11,25 @@
         "Created": "Napravljeno",
         "Updated": "Izmenjeno",
         "Result": "Rezultat",
-        "Show records": "Prikazani unosi",
+        "Show records": "Prikaži zapise",
         "Remove Duplicates": "Ukloni duplikate",
         "importedCount": "Uvezeno (broj)",
         "duplicateCount": "Duplikati (broj)",
         "updatedCount": "Izmenjeno (broj)",
-        "Create Only": "Samo napravi",
+        "Create Only": "Samo napravi nove",
         "Create and Update": "Napravi i izmeni",
         "Update Only": "Samo izmeni",
-        "Update by": "Izmeni od",
+        "Update by": "Izmeni prema",
         "Set as Not Duplicate": "Odredi da nije duplikat",
-        "File (CSV)": "Datoteka (CSV);",
+        "File (CSV)": "Datoteka (CSV)",
         "First Row Value": "Vrednost prvog reda",
         "Skip": "Preskoči",
         "Header Row Value": "Vrednost naslovnog reda",
         "Field": "Polje",
-        "What to Import?": "Šta da uvozi?",
+        "What to Import?": "Šta uvesti?",
         "Entity Type": "Tip entiteta",
-        "What to do?": "Šta da radim?",
+        "What to do?": "Šta uraditi?",
+        "Parameters": "Parametri",
         "Header Row": "Naslovni red",
         "Person Name Format": "Format imena lica",
         "John Smith": "Pero Perić",
@@ -40,33 +42,71 @@
         "Time Format": "Format vremena",
         "Currency": "Valuta",
         "Preview": "Pregledaj",
-        "Next": "Sledeća",
+        "Next": "Dalje",
         "Step 1": "Korak 1",
         "Step 2": "Korak 2",
         "Double Quote": "Navodnici",
         "Single Quote": "Apostrof",
         "Imported": "Uvezeni",
         "Duplicates": "Duplikati",
-        "Skip searching for duplicates": "Preskočite potragu za duplikatima",
-        "Timezone": "Vremenska zona"
+        "Skip searching for duplicates": "Preskoči traženje duplikata",
+        "Timezone": "Vremenska zona",
+        "Remove Import Log": "Ukloni dnevnik uvoza",
+        "New Import": "Novi uvoz",
+        "Import Results": "Rezultati uvoza",
+        "Run Manually": "Pokreni ručno",
+        "Silent Mode": "Tihi režim",
+        "Export": "Izvoz"
     },
     "messages": {
-        "utf8": "Trebalo bi da bude UTF-8 kodiranje",
+        "importRunning": "Uvoz u toku...",
+        "noErrors": "Nema grešaka",
+        "utf8": "Treba da bude u UTF-8 kodiranju",
         "duplicatesRemoved": "Duplikati uklonjeni",
-        "inIdle": "Izvršava se u praznom hodu (za velike podatke; preko cron)"
+        "inIdle": "Izvrši u praznom hodu (za velike podatke; preko cron-a)",
+        "revert": "Ovo će trajno ukloniti sve uvezene zapise.",
+        "removeDuplicates": "Ovo će trajno ukloniti sve uvezene zapise koji su prepoznati kao duplikati.",
+        "confirmRevert": "Ovo će trajno ukloniti sve uvezene zapise. Da li ste sigurni?",
+        "confirmRemoveDuplicates": "Ovo će trajno ukloniti sve uvezene zapise koji su prepoznati kao duplikati. Da li ste sigurni?",
+        "confirmRemoveImportLog": "Ovo će ukloniti dnevnik uvoza. Svi uvezeni zapisi će biti zadržani. Nećete moći da poništite rezultate uvoza. Da li ste sigurni?",
+        "removeImportLog": "Ovo će ukloniti dnevnik uvoza. Svi uvezeni zapisi će biti zadržani. Koristite ako ste sigurni da je uvoz ispravan."
+    },
+    "params": {
+        "phoneNumberCountry": "Pozivni broj države"
     },
     "fields": {
         "file": "Datoteka",
         "entityType": "Tip entiteta",
-        "imported": "Uvezeni upisi",
-        "duplicates": "Duplirani upisi",
-        "updated": "Izmenjeni upisi"
+        "imported": "Uvezeni zapisi",
+        "duplicates": "Duplirani zapisi",
+        "updated": "Izmenjeni zapisi",
+        "status": "Status"
+    },
+    "links": {
+        "errors": "Greške"
     },
     "options": {
         "status": {
             "Failed": "Neuspešno",
+            "Standby": "U pripravnosti",
+            "Pending": "Na čekanju",
             "In Process": "U procesu",
             "Complete": "Gotovo"
+        },
+        "personNameFormat": {
+            "f l": "Ime Prezime",
+            "l f": "Prezime Ime",
+            "f m l": "Ime Srednje ime Prezime",
+            "l f m": "Prezime Ime Srednje ime",
+            "l, f": "Prezime, Ime"
         }
+    },
+    "strings": {
+        "commandToRun": "Komanda za pokretanje (iz komandne linije)",
+        "saveAsDefault": "Sačuvaj kao podrazumevano"
+    },
+    "tooltips": {
+        "manualMode": "Ako je označeno, uvoz ćete morati da pokrenete ručno iz komandne linije (CLI). Komanda će biti prikazana nakon podešavanja uvoza.",
+        "silentMode": "Većina skripti koje se izvršavaju nakon snimanja biće preskočena, beleške u toku vesti neće biti napravljene. Uvoz će se izvršiti brže."
     }
 }

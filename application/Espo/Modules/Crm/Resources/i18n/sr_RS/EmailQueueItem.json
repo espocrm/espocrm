@@ -1,27 +1,28 @@
 {
     "fields": {
-        "name": "Ime",
+        "name": "Naziv",
+        "status": "Status",
         "target": "Meta",
         "sentAt": "Datum slanja",
         "attemptCount": "Pokušaji",
-        "emailAddress": "Email adresa",
+        "emailAddress": "Adresa e-pošte",
         "massEmail": "Masovna e-pošta",
-        "isTest": "je test"
+        "isTest": "Test"
     },
     "links": {
-        "target": "meta",
+        "target": "Meta",
         "massEmail": "Masovna e-pošta"
     },
     "options": {
         "status": {
-            "Pending": "Čeka",
+            "Pending": "Na čekanju",
             "Sent": "Poslato",
             "Failed": "Neuspešno",
-            "Sending": "slanje"
+            "Sending": "Slanje"
         }
     },
     "presetFilters": {
-        "pending": "Čeka",
+        "pending": "Na čekanju",
         "sent": "Poslato",
         "failed": "Neuspešno"
     }

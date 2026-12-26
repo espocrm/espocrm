@@ -1,0 +1,27 @@
+{
+    "fields": {
+        "identifier": "識別碼",
+        "status": "狀態",
+        "client": "用戶端",
+        "user": "使用者",
+        "expiresAt": "到期時間",
+        "scopes": "範圍"
+    },
+    "links": {
+        "client": "用戶端",
+        "user": "使用者"
+    },
+    "options": {
+        "status": {
+            "Active": "有效",
+            "Revoked": "已撤銷",
+            "Expired": "已過期"
+        }
+    },
+    "massActions": {
+        "revoke": "撤銷"
+    },
+    "messages": {
+        "massRevokeDone": "{count} 個已撤銷"
+    }
+}

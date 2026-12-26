@@ -1,30 +1,48 @@
 {
     "fields": {
-        "name": "Ime",
+        "name": "Naziv",
         "roles": "Uloge",
-        "assignmentPermission": "Dozvola zaduživanja",
+        "assignmentPermission": "Dozvola dodjele",
         "userPermission": "Dozvola korisnika",
+        "messagePermission": "Dozvola za poruke",
         "portalPermission": "Dozvola za portal",
-        "groupEmailAccountPermission": "Prava pristupa Grupnom računu E-pošte",
-        "exportPermission": "Dozvola Izvoza",
-        "dataPrivacyPermission": "Privole Privatnosti podataka"
+        "groupEmailAccountPermission": "Dozvola za grupne račune e-pošte",
+        "exportPermission": "Dozvola izvoza",
+        "massUpdatePermission": "Dozvola masovne izmjene",
+        "followerManagementPermission": "Dozvola upravljanja pratiteljima",
+        "dataPrivacyPermission": "Dozvola za privatnost podataka",
+        "auditPermission": "Dozvola revizije",
+        "mentionPermission": "Dozvola spominjanja",
+        "userCalendarPermission": "Dozvola za kalendar korisnika",
+        "lockPermission": "Dozvola zaključavanja",
+        "data": "Podaci",
+        "fieldData": "Podaci polja"
     },
     "links": {
         "users": "Korisnici",
         "teams": "Timovi"
     },
     "tooltips": {
-        "assignmentPermission": "Omogućuje ograničavanje pristupa za dodjeljivanje zapisa i poruka drugim korisnicima.\nsve - Nikakvo ograničenje\ntim- može zadužiti i pisati samo članovima tima\nne- može zadužiti i pisati samo sebi",
-        "userPermission": "Omogućava ograničavanje sposobnosti korisnicima da vide aktivnosti, kalendar i tok drugima \nsve - da vide sve\ntim - mogu vidjeti aktivnosti samo članova tima\nne - ne vide.",
-        "portalPermission": "Definira se pristup informacijama sa portala, mogućnost postavljanja poruka korisnicima portala.",
-        "groupEmailAccountPermission": "Određuje pristup grupnim računima E-pošte, kao i mogućnost slanja grupnih SMTP poruka.",
-        "dataPrivacyPermission": "Dozvoljava pregled i brisanje osobnih podataka."
+        "lockPermission": "Omogućuje zaključavanje i otključavanje zapisa.",
+        "messagePermission": "Omogućuje slanje poruka drugim korisnicima.\n\n* sve – može slati svima\n* tim – može slati samo članovima tima\n* ne – ne može slati",
+        "assignmentPermission": "Omogućuje dodjeljivanje zapisa drugim korisnicima.\n\n* sve – bez ograničenja\n* tim – može dodijeliti samo članovima tima\n* ne – može dodijeliti samo sebi",
+        "userPermission": "Omogućuje pregled toka vijesti drugih korisnika. Omogućuje korisnicima da vide razine pristupa koje drugi korisnici imaju za određene zapise.",
+        "userCalendarPermission": "Omogućuje pregled kalendara drugih korisnika.",
+        "portalPermission": "Pristup informacijama portala, mogućnost objavljivanja poruka korisnicima portala.",
+        "groupEmailAccountPermission": "Pristup grupnim računima e-pošte, mogućnost slanja e-pošte s grupnog SMTP-a.",
+        "exportPermission": "Omogućuje izvoz zapisa.",
+        "massUpdatePermission": "Mogućnost masovne izmjene zapisa.",
+        "followerManagementPermission": "Omogućuje upravljanje pratiteljima određenih zapisa.",
+        "dataPrivacyPermission": "Omogućuje pregled i brisanje osobnih podataka.",
+        "auditPermission": "Omogućuje pregled dnevnika revizije.",
+        "mentionPermission": "Omogućuje spominjanje drugih korisnika u toku vijesti.\n\n* sve – može spominjati sve\n* tim – može spominjati samo članove tima\n* ne – ne može spominjati"
     },
     "labels": {
         "Access": "Pristup",
-        "Create Role": "Pravljenje uloge",
-        "Scope Level": "Nivo obuhvata",
-        "Field Level": "Nivo polja"
+        "Create Role": "Napravi ulogu",
+        "Scope Level": "Razina opsega",
+        "Field Level": "Razina polja",
+        "Baseline": "Osnovna"
     },
     "options": {
         "accessList": {
@@ -51,6 +69,8 @@
         "create": "Kreiranje"
     },
     "messages": {
-        "changesAfterClearCache": "Sve promjene u vidu kontrole pristupa će se primjenjivati nakon što se cache očisti."
+        "changesAfterClearCache": "Sve promjene u kontroli pristupa primijenit će se nakon što se cache očisti.",
+        "cannotRemoveWithUsers": "Nije moguće obrisati ulogu jer ima korisnike.",
+        "cannotRemoveWithTeams": "Nije moguće obrisati ulogu jer ima timove."
     }
 }

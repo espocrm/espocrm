@@ -1,0 +1,25 @@
+{
+    "fields": {
+        "hash": "Hash",
+        "status": "Status",
+        "client": "Klijent",
+        "user": "Korisnik",
+        "expiresAt": "Istječe u",
+        "redirectUri": "URI za preusmjeravanje",
+        "scopes": "Opsezi"
+    },
+    "links": {
+        "client": "Klijent",
+        "user": "Korisnik"
+    },
+    "options": {
+        "status": {
+            "Active": "Aktivan",
+            "Revoked": "Opozvan",
+            "Expired": "Istekao"
+        }
+    },
+    "massActions": {
+        "revoke": "Opozovi"
+    }
+}

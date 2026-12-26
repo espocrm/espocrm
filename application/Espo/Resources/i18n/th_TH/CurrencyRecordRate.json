@@ -1,0 +1,15 @@
+{
+    "labels": {
+        "Create CurrencyRecordRate": "สร้างอัตราแลกเปลี่ยน"
+    },
+    "fields": {
+        "record": "สกุลเงิน",
+        "baseCode": "สกุลเงินหลัก",
+        "date": "วันที่",
+        "rate": "อัตรา",
+        "number": "หมายเลข"
+    },
+    "links": {
+        "record": "สกุลเงิน"
+    }
+}

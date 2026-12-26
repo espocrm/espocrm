@@ -1,0 +1,24 @@
+{
+    "fields": {
+        "type": "ประเภท",
+        "validationFailures": "การตรวจสอบความถูกต้องที่ล้มเหลว",
+        "import": "การนำเข้า",
+        "rowIndex": "ดัชนีแถว",
+        "exportRowIndex": "ดัชนีแถวที่ส่งออก",
+        "lineNumber": "หมายเลขบรรทัด",
+        "exportLineNumber": "หมายเลขบรรทัดที่ส่งออก",
+        "row": "แถว",
+        "entityType": "ประเภทเอนทิตี"
+    },
+    "options": {
+        "type": {
+            "Validation": "การตรวจสอบความถูกต้อง",
+            "Access": "การเข้าถึง",
+            "Not-Found": "ไม่พบ"
+        }
+    },
+    "tooltips": {
+        "lineNumber": "หมายเลขบรรทัดใน CSV ต้นฉบับ",
+        "exportLineNumber": "หมายเลขบรรทัดใน CSV ที่ส่งออก"
+    }
+}

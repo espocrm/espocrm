@@ -4,7 +4,8 @@
         "ipAddress": "IP Adresi",
         "lastAccess": "Son Erişim Tarihi",
         "createdAt": "Giriş Tarihi",
-        "isActive": "Etkin mi?"
+        "isActive": "Etkin mi?",
+        "portal": "Portal"
     },
     "links": {
         "actionHistoryRecords": "Eylem Tarihçesi"

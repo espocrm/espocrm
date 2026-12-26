@@ -9,6 +9,7 @@
         "roles": "Rôles",
         "portals": "Portails",
         "portalRoles": "Rôles de Portail",
+        "teamRole": "Poste",
         "password": "Mot de passe",
         "currentPassword": "Mot de passe actuel",
         "passwordConfirm": "Confirmer le mot de passe",
@@ -23,6 +24,9 @@
         "sendAccessInfo": "Envoyer un email avec ses accès à l'utilisateur",
         "portal": "Portail",
         "gender": "Genre",
+        "position": "Poste dans l'équipe",
+        "ipAddress": "Adresse IP",
+        "passwordPreview": "Aperçu du mot de passe",
         "isSuperAdmin": "Est super admin",
         "lastAccess": "Dernier accès",
         "apiKey": "clé API",
@@ -32,7 +36,8 @@
         "authMethod": "Méthode d'authentification",
         "auth2FAEnable": "Activer l'authentification à 2 facteurs",
         "auth2FAMethod": "Méthode 2FA",
-        "layoutSet": "Thèmes"
+        "auth2FATotpSecret": "Secret TOTP 2FA",
+        "layoutSet": "Jeu de mises en page"
     },
     "links": {
         "defaultTeam": "Équipe par défaut",
@@ -42,11 +47,12 @@
         "portalRoles": "Rôles Portail",
         "accounts": "Comptes",
         "account": "Compte (principal)",
+        "tasks": "Tâches",
         "userData": "Donnée utilisateur",
         "dashboardTemplate": "Modèle de tableau de bord",
         "workingTimeCalendar": "Calendriers des jours travaillés",
         "workingTimeRanges": "Exceptions au temps de travail",
-        "layoutSet": "Thèmes"
+        "layoutSet": "Jeu de mises en page"
     },
     "labels": {
         "Create User": "Créer un utilisateur",
@@ -62,6 +68,7 @@
         "Email Accounts": "Comptes email",
         "Portal": "Portail",
         "Create Portal User": "Créer un utilisateur de Portail",
+        "Proceed w/o Contact": "Continuer sans contact",
         "Generate New API Key": "Générer une nouvelle clé API",
         "Generate New Password": "Générer un nouveau mot de passe",
         "Send Password Change Link": "Envoyer le lien de changement de mot de passe",
@@ -70,29 +77,30 @@
         "Security": "Sécurité",
         "Reset 2FA": "Réinitialiser 2FA",
         "Send Code": "Envois du code",
-        "Login Link": "Lien de connexion"
+        "Login Link": "Lien de connexion",
+        "Connected Apps": "Applications connectées"
     },
     "tooltips": {
         "defaultTeam": "Toutes les données créées par cet utilisateur seront liés à cette équipe par défaut.",
-        "userName": "Lettres a-z, nombres 0-9 et underscores autorisés.",
+        "userName": "Caractères autorisés : `a-z`, `0-9`, `-_@.`.",
         "isAdmin": "Un administrateur accède à tout.",
         "isActive": "Si décoché, alors l'utilisateur ne pourra plus se connecter.",
         "teams": "Les équipes auxquelles l'utilisateur appartient. Permissions héritées de celles de l'équipe.",
         "roles": "Rôles d'accès supplémentaires. Utilisez-les si l'utilisateur ne fait pas partie d'une équipe ou si vous avez besoin d'étendre le niveau des permissions uniquement pour cet utilisateur.",
         "portalRoles": "Rôles de Portail additionnels",
         "portals": "Portails auxquels cet utilisateur a accès",
-        "layoutSet": "Les thèmes d'un ensemble seront appliqués à l'utilisateur au lieu de celui par défaut."
+        "layoutSet": "Les mises en page du jeu spécifié seront appliquées à l'utilisateur. Elles remplaceront les mises en page par défaut."
     },
     "messages": {
         "2faMethodNotConfigured": "La méthode d'authentification à 2 facteurs (2FA) n'est pas complètement configurée dans le système",
         "loginAs": "Ouvrez le lien de connexion dans une fenêtre de navigation privée pour conserver votre session en cours. Utilisez vos informations d'identification d'administrateur pour vous connecter.",
-        "sendPasswordChangeLinkConfirmation": "Un email avec un lien unique sera envoyé à l'utilisateur lui permettant de modifier son mot de passe. Le lien expirera après un laps de temps déterminé.\n",
+        "sendPasswordChangeLinkConfirmation": "Un email avec un lien unique sera envoyé à l'utilisateur lui permettant de modifier son mot de passe. Le lien expirera après un laps de temps déterminé.",
         "passwordRecoverySentIfMatched": "En supposant que les données saisies correspondent à n’importe quel compte utilisateur.",
-        "passwordStrengthLength": "Doit comporter au moins {longueur} caractères.",
+        "passwordStrengthLength": "Doit comporter au moins {length} caractères.",
         "passwordStrengthLetterCount": "Doit contenir au moins {count} lettre (s).",
-        "passwordStrengthNumberCount": "Doit contenir au moins {count} digit (s).",
+        "passwordStrengthNumberCount": "Doit contenir au moins {count} chiffre(s).",
         "passwordStrengthSpecialCharacterCount": "Doit contenir au moins {count} caractère(s) spécial(s).",
-        "passwordStrengthBothCases": "Doit contenir des lettres des majuscules et des minuscules.",
+        "passwordStrengthBothCases": "Doit contenir des lettres majuscules et minuscules.",
         "passwordWillBeSent": "Les identifiants (y compris le mot de passe) seront envoyés à l'adresse email de l'utilisateur.",
         "passwordChanged": "Le mot de passe a été modifié",
         "userCantBeEmpty": "Le nom d'utilisateur ne peut être laissé vide",
@@ -120,7 +128,7 @@
         "auth2FARequiredHeader": "Authentification à deux facteurs exigée",
         "auth2FARequired": "Activez l'authentification à deux facteurs. Utilisez une application d'authentification dans votre mobile (comme Google Authentificator).",
         "ldapUserInEspoNotFound": "Utilisateur introuvable dans EspoCRM. Veuillez contacter votre administrateur pour en créer un.",
-        "passwordChangeRequestNotFound": "La demande de changement de mot de passe est introuvable. Il est peut-être expiré. Essayez de lancer une nouvelle récupération de mot de passe à partir de la [login page] ({url}).",
+        "passwordChangeRequestNotFound": "La demande de changement de mot de passe est introuvable. Il est peut-être expiré. Essayez de lancer une nouvelle récupération de mot de passe à partir de la [page de connexion]({url}).",
         "defaultTeamIsNotUsers": "L'équipe par défaut doit être l'une des équipes de l'utilisateur."
     },
     "options": {
@@ -151,5 +159,8 @@
     },
     "actions": {
         "changePosition": "Changer de position"
+    },
+    "strings": {
+        "revokeAllAuthenticationTokens": "Révoquer tous les jetons d'authentification"
     }
 }

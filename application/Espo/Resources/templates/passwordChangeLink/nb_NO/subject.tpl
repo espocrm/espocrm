@@ -1,1 +1,1 @@
-Spør om å få bytte passord
+Forespørsel om passordendring

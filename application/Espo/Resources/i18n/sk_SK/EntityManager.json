@@ -2,17 +2,20 @@
     "labels": {
         "Fields": "Polia",
         "Relationships": "Väzby",
+        "Layouts": "Rozloženia",
         "Schedule": "Plánované",
         "Log": "Protokol",
-        "Formula": "Vzorec"
+        "Formula": "Vzorec",
+        "Parameters": "Parametre"
     },
     "fields": {
         "name": "Názov",
         "type": "Typ",
-        "labelSingular": "Jenotné číslo popisku",
+        "labelSingular": "Jednotné číslo popisku",
         "labelPlural": "Množné číslo popisku",
         "label": "Popisok",
         "linkType": "Typ linky",
+        "entity": "Entita",
         "entityForeign": "Cudzia entita",
         "linkForeign": "Cudzia linka",
         "link": "Odkaz",
@@ -20,23 +23,41 @@
         "sortBy": "Predvolené poradie (pole)",
         "sortDirection": "Predvolené poradie (smer)",
         "relationName": "Názov strednej tabuľky",
-        "linkMultipleField": "Zlinkovať viaceré polia",
-        "linkMultipleFieldForeign": "Cudzia linka viacerých polí",
+        "linkMultipleField": "Pole s viacnásobným odkazom",
+        "linkMultipleFieldForeign": "Cudzie pole s viacnásobným odkazom",
         "disabled": "Zablokované",
         "textFilterFields": "Polia textového filtra",
         "audited": "Sledované",
         "auditedForeign": "Cudzí sledovaný",
         "statusField": "Pole stavu",
-        "beforeSaveCustomScript": "Pred uložením vlastného skriptu",
+        "beforeSaveCustomScript": "Vlastný skript pred uložením",
+        "beforeSaveApiScript": "API skript pred uložením",
         "color": "Farba",
         "kanbanViewMode": "Pohľad Kanban",
         "kanbanStatusIgnoreList": "Ignorované skupiny v pohľade Kanban",
         "iconClass": "Ikona",
+        "countDisabled": "Zakázať počítanie záznamov",
         "fullTextSearch": "Full-Textové vyhľadávanie",
+        "parentEntityTypeList": "Typy rodičovských entít",
+        "foreignLinkEntityTypeList": "Cudzie odkazy",
+        "optimisticConcurrencyControl": "Optimistické riadenie súbežnosti",
+        "preserveAuditLog": "Zachovať protokol zmien",
+        "updateDuplicateCheck": "Kontrola duplikátov pri aktualizácii",
+        "duplicateCheckFieldList": "Polia na kontrolu duplikátov",
+        "stars": "Hviezdičky",
         "layout": "Rozloženie",
+        "selectFilter": "Filter výberu",
         "author": "Autor",
-        "module": "modul",
-        "version": "Verzia"
+        "module": "Modul",
+        "version": "Verzia",
+        "primaryFilters": "Primárne filtre",
+        "assignedUsers": "Viacerí priradení používatelia",
+        "collaborators": "Spolupracovníci",
+        "aclContactLink": "ACL odkaz na kontakt",
+        "aclAccountLink": "ACL odkaz na organizáciu",
+        "categories": "Kategórie",
+        "lockable": "Uzamykateľné",
+        "transactionalSave": "Transakčné ukladanie"
     },
     "options": {
         "type": {
@@ -48,29 +69,69 @@
             "BasePlus": "Základ plus",
             "Company": "Spoločnosť"
         },
+        "linkType": {
+            "manyToMany": "Mnoho k mnohým",
+            "oneToMany": "Jeden k mnohým",
+            "manyToOne": "Mnoho k jednému",
+            "oneToOneRight": "Jeden k jednému (pravá strana)",
+            "oneToOneLeft": "Jeden k jednému (ľavá strana)",
+            "parentToChildren": "Rodič k potomkom",
+            "childrenToParent": "Potomkovia k rodičovi"
+        },
         "sortDirection": {
             "asc": "Vzostupne",
             "desc": "Zostupne"
+        },
+        "module": {
+            "Custom": "Vlastný"
         }
     },
     "messages": {
+        "urlHashCopiedToClipboard": "Fragment URL pre filter *{name}* je skopírovaný do schránky. Môžete ho pridať do navigačného panela.",
+        "confirmRemoveLink": "Ste si istý, že chcete odstrániť väzbu *{link}*?",
         "nameIsAlreadyUsed": "Názov '{name}' sa už používa.",
         "nameIsNotAllowed": "Názov '{name}' nie je povolený.",
         "nameIsTooLong": "Názov je príliš dlhý.",
+        "confirmRemove": "Ste si istý, že chcete odstrániť typ entity zo systému?",
         "entityCreated": "Entita bola vytvorená",
         "linkAlreadyExists": "Konflikt v názve linky.",
-        "linkConflict": "Konflikt v názve: linka alebo pole s rovnakým názvom už existuje."
+        "linkConflict": "Konflikt v názve: linka alebo pole s rovnakým názvom už existuje.",
+        "beforeSaveCustomScript": "Skript volaný vždy pred uložením entity. Použite ho na nastavenie vypočítaných polí.",
+        "beforeSaveApiScript": "Skript volaný pri API požiadavkách na vytvorenie a zmenu pred uložením entity. Použite ho na vlastnú validáciu a kontrolu duplikátov.",
+        "cannotEnablePipelinesWithNoStatusField": "Pipeline nie je možné povoliť, pretože typ entity nemá pole stavu. Ak je to potrebné, vytvorte pre stav pole typu Výber a potom ho vyberte v parametri Pole stavu.",
+        "cannotEnableCategoriesWithKanbanViewMode": "Kategórie nie sú kompatibilné s pohľadom Kanban. Zakážte jedno alebo druhé."
     },
     "tooltips": {
+        "pipelines": "Umožňuje viaceré pipeline. Pipeline je možné nastaviť v časti Správa > Pipeline.",
+        "transactionalSave": "Ukladanie a odstraňovanie záznamov bude zabalené do databázových transakcií.",
+        "lockable": "Umožňuje uzamykať záznamy.",
+        "categories": "Povolí strom kategórií. Záznamy je možné zaraďovať do kategórií.",
+        "aclContactLink": "Odkaz na kontakt, ktorý sa použije pri riadení prístupu portálových používateľov.",
+        "aclAccountLink": "Odkaz na organizáciu, ktorý sa použije pri riadení prístupu portálových používateľov.",
+        "collaborators": "Možnosť zdieľať záznamy s konkrétnymi používateľmi.",
+        "assignedUsers": "Možnosť priradiť k záznamu viacerých používateľov.\n\nUpozorňujeme, že po povolení tohto parametra sa existujúci priradení používatelia neprenesú do nového poľa *Priradení používatelia*.",
         "duplicateCheckFieldList": "Ktoré polia skontrolovať pri kontrole duplikátov.",
         "updateDuplicateCheck": "Pri aktualizácii záznamu vykonajte kontrolu duplikátov.",
+        "optimisticConcurrencyControl": "Zabraňuje konfliktom pri zápise.",
+        "preserveAuditLog": "Zakáže čistenie protokolu zmien. Tento parameter sa uplatní, len ak je stream zakázaný. Ak je stream povolený, záznamy protokolu zmien sa nemažú.",
+        "stars": "Možnosť označovať záznamy hviezdičkou. Používatelia si tak môžu záznamy ukladať medzi záložky.",
         "statusField": "Zmeny tohoto poľa sú zapisované do streamu",
         "textFilterFields": "Polia použité v textovom vyhľadávaní",
         "stream": "Či má entita stream",
         "disabled": "Označte ak nepotrebujete túto entitu vo svojom systéme.",
         "linkAudited": "Vytvorenie súvisiaceho záznamu a zlinkovanie s existujúcim záznamom bude zaznamenané v streame.",
-        "linkMultipleField": "Pole \"Link Multiple\" poskytuje šikovný spôsob ako editovať relácie. Nepoužívajte ho ak chcete mať veľké množstvo súvisiacich záznamov (relácií).",
-        "entityType": "Base Plus - má panely a aktivitami, históroiu a s úlohami.\n\nUdalosť - dostupná v kalendári a v paneli aktivít.",
-        "fullTextSearch": "Spustenie prestavby je vyžadované"
+        "linkMultipleField": "Pole \"Link Multiple\" poskytuje šikovný spôsob ako editovať relácie. Nepoužívajte ho, ak môžete mať veľké množstvo súvisiacich záznamov.",
+        "linkSelectFilter": "Primárny filter, ktorý sa predvolene použije pri výbere záznamu.",
+        "entityType": "Base Plus - má panely Aktivity, História a Úlohy.\n\nUdalosť - dostupná v kalendári a v paneli aktivít.",
+        "countDisabled": "Celkový počet sa v zobrazení zoznamu nezobrazí. Môže skrátiť čas načítania, ak je databázová tabuľka veľká.",
+        "fullTextSearch": "Je potrebné spustiť rekompiláciu.",
+        "linkParamReadOnly": "Odkaz len na čítanie nie je možné upravovať cez API požiadavky *link* a *unlink*. Záznamy nebude možné prepájať ani odpájať cez panel vzťahov. Odkazy len na čítanie je však stále možné upravovať cez polia odkazu a viacnásobného odkazu.",
+        "linkParamCascadeRemoval": "Ak je povolené, pri odstránení rodičovského záznamu sa odstránia aj súvisiace záznamy."
+    },
+    "entityNameParts": {
+        "Category": "Kategória"
+    },
+    "entityNamePartsPlural": {
+        "Category": "Kategórie"
     }
 }

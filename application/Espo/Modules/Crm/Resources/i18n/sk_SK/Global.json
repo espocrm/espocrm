@@ -10,10 +10,12 @@
         "emails": "Emaily",
         "accounts": "Organizácie",
         "cases": "Prípady",
-        "documents": "Dokumemty",
+        "documents": "Dokumenty",
         "account": "Organizácia",
-        "opportunity": "Príležitosti",
-        "contact": "Kontakt"
+        "opportunity": "Príležitosť",
+        "contact": "Kontakt",
+        "meetingsChildren": "Stretnutia (podradené)",
+        "callsChildren": "Hovory (podradené)"
     },
     "scopeNames": {
         "Account": "Organizácia",
@@ -36,7 +38,8 @@
         "Activities": "Aktivity",
         "KnowledgeBaseArticle": "Článok znalostnej databázy",
         "KnowledgeBaseCategory": "Kategória znalostnej databázy",
-        "CampaignLogRecord": "Záznam protokolu kampane"
+        "CampaignLogRecord": "Záznam protokolu kampane",
+        "TargetListCategory": "Kategória zoznamu cieľov"
     },
     "scopeNamesPlural": {
         "Account": "Organizácie",
@@ -55,11 +58,12 @@
         "TargetList": "Cieľové zoznamy",
         "MassEmail": "Hromadné emaily",
         "EmailQueueItem": "Položky emailovej fronty",
-        "CampaignTrackingUrl": "Sledovacie URLs",
+        "CampaignTrackingUrl": "Sledovacie URL",
         "Activities": "Aktivity",
         "KnowledgeBaseArticle": "Databáza znalostí",
         "KnowledgeBaseCategory": "Kategórie databázy znalostí",
-        "CampaignLogRecord": "Záznamy protokolu kampane"
+        "CampaignLogRecord": "Záznamy protokolu kampane",
+        "TargetListCategory": "Kategórie zoznamov cieľov"
     },
     "dashlets": {
         "Leads": "Moje prvé kontakty",
@@ -70,13 +74,16 @@
         "Calls": "Moje hovory",
         "Meetings": "Moje stretnutia",
         "OpportunitiesByStage": "Príležitosti podľa fázy",
-        "OpportunitiesByLeadSource": "Príležitosti podľa zdroja stopy",
+        "OpportunitiesByLeadSource": "Príležitosti podľa zdroja prvého kontaktu",
         "SalesByMonth": "Predaje po mesiacoch",
         "SalesPipeline": "Predajná reťaz",
         "Activities": "Moje aktivity"
     },
     "labels": {
-        "Create InboundEmail": "Vytvorit prichádzajúci email",
+        "Schedule": "Naplánovať",
+        "Log": "Zaznamenať",
+        "Scheduler": "Plánovač",
+        "Create InboundEmail": "Vytvoriť prichádzajúci email",
         "Activities": "Aktivity",
         "History": "História",
         "Attendees": "Zúčastnení",
@@ -113,5 +120,16 @@
         "reminderTypes": {
             "Popup": "Vyskakovacie okno"
         }
+    },
+    "notificationMessages": {
+        "eventAttendee": "{user} vás pridal do {entityType} {entity}"
+    },
+    "streamMessages": {
+        "eventConfirmationAccepted": "{invitee} prijal účasť na {entityType} {entity}",
+        "eventConfirmationDeclined": "{invitee} odmietol účasť na {entityType} {entity}",
+        "eventConfirmationTentative": "{invitee} predbežne potvrdil účasť na {entityType} {entity}",
+        "eventConfirmationAcceptedThis": "{invitee} prijal účasť",
+        "eventConfirmationDeclinedThis": "{invitee} odmietol účasť",
+        "eventConfirmationTentativeThis": "{invitee} predbežne potvrdil účasť"
     }
 }

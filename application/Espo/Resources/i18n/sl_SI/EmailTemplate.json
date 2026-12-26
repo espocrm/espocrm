@@ -3,8 +3,8 @@
         "name": "Ime",
         "status": "Stanje",
         "body": "Telo",
-        "subject": "Predmet",
-        "attachments": "priloge",
+        "subject": "Zadeva",
+        "attachments": "Priloge",
         "oneOff": "Enkratno",
         "category": "Kategorija",
         "insertField": "Nadomestni znaki"
@@ -14,17 +14,26 @@
         "Info": "Informacije",
         "Available placeholders": "Oznake mesta, ki so na voljo"
     },
+    "options": {
+        "status": {
+            "Active": "Aktivna",
+            "Inactive": "Neaktivna"
+        }
+    },
+    "messages": {
+        "infoText": "Razpoložljivi nadomestni znaki:\n\n{optOutUrl} &#8211; URL za povezavo za odjavo;\n\n{optOutLink} &#8211; povezava za odjavo."
+    },
     "tooltips": {
-        "oneOff": "Preverite, ali boste to predlogo uporabili samo enkrat. Npr. za množično elektronsko pošto."
+        "oneOff": "Označite, če boste to predlogo uporabili samo enkrat. Npr. za množično e-pošto."
+    },
+    "presetFilters": {
+        "actual": "Aktivne"
     },
     "placeholderTexts": {
-        "optOutLink": "povezava za odjavo",
         "today": "Današnji datum",
         "now": "Trenutni datum in čas",
         "currentYear": "Trenutno leto",
-        "optOutUrl": "URL za povezavo za odjavo"
-    },
-    "messages": {
-        "infoText": "Razpoložljivi nadomestni znaki: {optOutUrl} &#8211; URL za povezavo za odjavo; {optOutLink} &#8211; povezava za odjavo."
+        "optOutUrl": "URL za povezavo za odjavo",
+        "optOutLink": "povezava za odjavo"
     }
 }

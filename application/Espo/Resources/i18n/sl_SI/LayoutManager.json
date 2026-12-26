@@ -1,19 +1,27 @@
 {
     "fields": {
+        "width": "Širina",
         "link": "Povezava",
         "notSortable": "Ni mogoče razvrstiti",
         "align": "Poravnaj",
         "panelName": "Ime plošče",
         "style": "Slog",
+        "sticked": "Pritrdi na vrh",
+        "isMuted": "Zamolkla barva",
         "isLarge": "Velika velikost pisave",
-        "dynamicLogicVisible": "Pogoji, zaradi katerih je plošča vidna",
         "hidden": "Skrito",
-        "dynamicLogicStyled": "Pogoji, zaradi katerih je uporabljen slog"
+        "noLabel": "Brez oznake",
+        "dynamicLogicVisible": "Pogoji, zaradi katerih je plošča vidna",
+        "dynamicLogicStyled": "Pogoji, zaradi katerih je uporabljen slog",
+        "tabLabel": "Oznaka zavihka",
+        "tabBreak": "Prelom zavihka",
+        "noteText": "Besedilo opombe",
+        "noteStyle": "Slog opombe"
     },
     "options": {
         "align": {
-            "left": "levo",
-            "right": "Prav"
+            "left": "Levo",
+            "right": "Desno"
         },
         "style": {
             "default": "Privzeto",
@@ -28,16 +36,23 @@
         "New panel": "Nova plošča",
         "Layout": "Postavitev"
     },
-    "tooltips": {
-        "link": "Če je označeno, bo vrednost polja prikazana kot povezava, ki kaže na podroben pogled zapisa. Običajno se uporablja za polja *Ime*.",
-        "hiddenPanel": "Za ogled plošče morate klikniti 'pokaži več'.",
-        "sticked": "Plošča bo prilepljena na zgornjo ploščo. Brez vrzeli med ploščami.",
-        "panelStyle": "Barva plošče.",
-        "dynamicLogicVisible": "Če je nastavljeno, bo plošča skrita, razen če je pogoj izpolnjen.",
-        "dynamicLogicStyled": "Barva bo uporabljena, če je izpolnjen določen pogoj. Barva je definirana s parametrom *Slog*."
-    },
     "messages": {
+        "alreadyExists": "Postavitev `{name}` že obstaja.",
+        "createInfo": "Postavitve seznama po meri je mogoče uporabiti na ploščah odnosov.",
         "cantBeEmpty": "Postavitev ne sme biti prazna.",
         "fieldsIncompatible": "Polja ne morejo biti skupaj na postavitvi: {fields}."
+    },
+    "tooltips": {
+        "noteText": "Besedilo, ki bo prikazano na plošči. Markdown je podprt.",
+        "tabBreak": "Ločen zavihek za to ploščo in vse naslednje plošče do naslednjega preloma zavihka.",
+        "noLabel": "Ne prikaži oznake stolpca v glavi.",
+        "notSortable": "Onemogoči razvrščanje po tem stolpcu.",
+        "width": "Širina stolpca. Priporočljivo je, da en stolpec nima določene širine; običajno je to polje *Ime*.",
+        "sticked": "Plošča bo prilepljena na zgornjo ploščo. Brez vrzeli med ploščami.",
+        "hiddenPanel": "Za ogled plošče morate klikniti 'pokaži več'.",
+        "panelStyle": "Barva plošče.",
+        "dynamicLogicVisible": "Če je nastavljeno, bo plošča skrita, razen če je pogoj izpolnjen.",
+        "dynamicLogicStyled": "Barva bo uporabljena, če je izpolnjen določen pogoj. Barva je definirana s parametrom *Slog*.",
+        "link": "Če je označeno, bo vrednost polja prikazana kot povezava, ki kaže na podroben pogled zapisa. Običajno se uporablja za polja *Ime*."
     }
 }

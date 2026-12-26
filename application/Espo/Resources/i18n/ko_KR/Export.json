@@ -1,0 +1,31 @@
+{
+    "fields": {
+        "fieldList": "필드 목록",
+        "exportAllFields": "모든 필드 내보내기",
+        "format": "형식",
+        "status": "상태",
+        "xlsxLite": "라이트",
+        "xlsxRecordLinks": "레코드 링크",
+        "xlsxTitle": "제목"
+    },
+    "options": {
+        "format": {
+            "csv": "CSV",
+            "xlsx": "XLSX · 스프레드시트"
+        },
+        "status": {
+            "Pending": "대기",
+            "Running": "실행 중",
+            "Success": "성공",
+            "Failed": "실패"
+        }
+    },
+    "messages": {
+        "exportProcessed": "내보내기가 처리되었습니다. [파일]({url})을 다운로드하세요.",
+        "infoText": "내보내기가 cron에 의해 유휴 상태로 처리되고 있습니다. 완료하는 데 시간이 좀 걸릴 수 있습니다. 이 모달 대화 상자를 닫아도 실행 프로세스에는 영향을 미치지 않습니다."
+    },
+    "tooltips": {
+        "xlsxLite": "메모리를 훨씬 적게 소비합니다. 많은 수의 레코드를 내보내는 경우 권장됩니다.",
+        "xlsxTitle": "헤더에 제목과 현재 날짜를 인쇄합니다."
+    }
+}

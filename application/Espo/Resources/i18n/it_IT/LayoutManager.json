@@ -1,8 +1,9 @@
 {
     "fields": {
         "width": "Larghezza",
+        "link": "Collegamento",
         "notSortable": "Non Ordinabile",
-        "align": "Allinea",
+        "align": "Allineamento",
         "panelName": "Nome del pannello",
         "style": "Stile",
         "sticked": "Attaccato alla parte superiore",
@@ -11,7 +12,7 @@
         "hidden": "Nascosto",
         "noLabel": "Nessuna Etichetta",
         "dynamicLogicVisible": "Condizioni che rendono visibile il pannello",
-        "dynamicLogicStyled": "Condizioni che applicano lo stile.",
+        "dynamicLogicStyled": "Condizioni per applicare lo stile",
         "tabLabel": "Etichetta Scheda",
         "tabBreak": "Interruzione Scheda",
         "noteText": "Testo Nota",
@@ -48,7 +49,7 @@
         "width": "Larghezza della colonna. Si raccomanda di avere una colonna senza larghezza specificata, di solito dovrebbe essere il campo *Nome*.",
         "sticked": "Il pannello sarà attaccato a quello sovrastante. Non ci saranno spazi tra i pannelli.",
         "hiddenPanel": "È necessario fare clic su \"Mostra altro\" per visualizzare il pannello.",
-        "panelStyle": "Un colore per il pannello",
+        "panelStyle": "Un colore per il pannello.",
         "dynamicLogicVisible": "Se impostato, il pannello sarà nascosto a meno che la condizione non sia soddisfatta.",
         "dynamicLogicStyled": "Un colore verrà applicato se viene soddisfatta una condizione specifica. Il colore è definito dal parametro *Stile*.",
         "link": "Se selezionato, il valore del campo verrà visualizzato come collegamento che punta alla vista dettaglio del record. Di solito è usato per i campi *Nome*."

@@ -1,0 +1,43 @@
+{
+    "labels": {
+        "Create OAuthClient": "Registruj OAuth klijenta"
+    },
+    "fields": {
+        "status": "Status",
+        "clientType": "Vrsta klijenta",
+        "identifier": "ID klijenta",
+        "redirectUris": "URI-ji za preusmeravanje",
+        "scopes": "Opsezi"
+    },
+    "links": {
+        "secrets": "Tajne klijenta"
+    },
+    "options": {
+        "clientType": {
+            "Confidential": "Poverljiv",
+            "Public": "Javni"
+        },
+        "status": {
+            "Active": "Aktivan",
+            "Inactive": "Neaktivan"
+        }
+    },
+    "strings": {
+        "allow": "Dozvoli pristup",
+        "authorizationCodes": "Autorizacioni kodovi",
+        "accessTokens": "Pristupni tokeni",
+        "refreshTokens": "Tokeni za osvežavanje",
+        "revoke": "Opozovi"
+    },
+    "scopeDescriptions": {
+        "Global": "Pristup svemu.",
+        "GlobalAdmin": "Pristup svemu (osim administratorskih mogućnosti).",
+        "Admin": "Pristup administratorskim mogućnostima."
+    },
+    "tooltips": {
+        "scopes": "Posebni opsezi:\n\n- `Global` – Daje sve moguće opsege osim Admin.\n- `Admin` – Administratorske mogućnosti. Primenljivo samo za administratore. Ako administrator nema ovaj opseg, njegove administratorske mogućnosti će biti uklonjene."
+    },
+    "messages": {
+        "allowAccessInfo": "**{clientName}** želi da pristupi aplikaciji **{applicationName}** kao *{username}*. Davanjem pristupa dozvoljavate aplikaciji {clientName} pristup dole navedenim opsezima."
+    }
+}

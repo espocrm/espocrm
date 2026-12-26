@@ -1,5 +1,7 @@
 {
     "fields": {
-        "futureDays": "Következő X napok"
+        "team": "Csapat",
+        "futureDays": "Következő X nap",
+        "useLastStage": "Csoportosítás az utoljára elért szakasz szerint"
     }
 }

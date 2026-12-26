@@ -1,6 +1,6 @@
 {
     "fields": {
-        "name": "Ime",
+        "name": "Naziv",
         "body": "Telo",
         "entityType": "Tip entiteta",
         "header": "Heder",
@@ -10,20 +10,45 @@
         "rightMargin": "Desna margina",
         "bottomMargin": "Donja margina",
         "printFooter": "Štampaj futer",
+        "printHeader": "Štampaj heder",
         "footerPosition": "Pozicija futera",
-        "variables": "Dostupni upisi",
-        "pageOrientation": "Orijentacija Stranice",
-        "pageFormat": "Format papria"
+        "headerPosition": "Pozicija hedera",
+        "variables": "Dostupni čuvari mesta",
+        "pageOrientation": "Orijentacija stranice",
+        "pageFormat": "Format papira",
+        "pageWidth": "Širina stranice (mm)",
+        "pageHeight": "Visina stranice (mm)",
+        "fontFace": "Font",
+        "title": "Naslov",
+        "style": "Stil",
+        "status": "Status",
+        "filename": "Naziv datoteke"
     },
     "labels": {
         "Create Template": "Napravi šablon"
     },
     "options": {
+        "status": {
+            "Active": "Aktivan",
+            "Inactive": "Neaktivan"
+        },
         "pageOrientation": {
-            "Portrait": "Portret"
+            "Portrait": "Portret",
+            "Landscape": "Pejzaž"
+        },
+        "pageFormat": {
+            "Custom": "Prilagođeno"
+        },
+        "placeholders": {
+            "pagebreak": "Prelom stranice",
+            "today": "Danas (datum)",
+            "now": "Sada (datum-vreme)"
         }
     },
     "tooltips": {
-        "footer": "Koristiti {pageNumber} za štampanje broja stranice."
+        "body": "Pogledajte [dokumentaciju](https://docs.espocrm.com/user-guide/printing-to-pdf/#templates).\n\nKoristite pregled koda za precizno uređivanje oznaka.\n\nDodatni atributi oznaka:\n- `x-if`\n- `iterate`",
+        "filename": "Opcioni naziv datoteke. Atributi entiteta mogu se koristiti kao čuvari mesta.\n\nDodatni čuvar mesta:\n- `{{today}}`\n\nPrimer:\n`Document_{{today}}_{{name}}`",
+        "footer": "Koristite {pageNumber} za štampanje broja stranice.",
+        "variables": "Kopirajte i nalepite potreban čuvar mesta u heder, telo ili futer."
     }
 }

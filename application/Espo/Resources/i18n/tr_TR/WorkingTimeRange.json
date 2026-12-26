@@ -1,1 +1,31 @@
-{}
+{
+    "labels": {
+        "Create WorkingTimeRange": "İstisna Oluştur",
+        "Calendars": "Takvimler"
+    },
+    "fields": {
+        "timeRanges": "Program",
+        "dateStart": "Başlangıç Tarihi",
+        "dateEnd": "Bitiş Tarihi",
+        "type": "Tip",
+        "calendars": "Takvimler",
+        "users": "Kullanıcılar"
+    },
+    "links": {
+        "calendars": "Takvimler",
+        "users": "Kullanıcılar"
+    },
+    "options": {
+        "type": {
+            "Non-working": "Çalışma dışı",
+            "Working": "Çalışma"
+        }
+    },
+    "presetFilters": {
+        "actual": "Güncel"
+    },
+    "tooltips": {
+        "calendars": "İstisnanın uygulanacağı takvimler. İstisna, seçilen takvimlerin tüm kullanıcılarına uygulanır.\n\nİstisnayı yalnızca belirli kullanıcılara uygulamanız gerekiyorsa alanı boş bırakın.",
+        "users": "İstisnanın uygulanacağı belirli kullanıcılar."
+    }
+}

@@ -1,12 +1,12 @@
 {
     "fields": {
         "status": "Stanje",
-        "processedCount": "Obdelano štetje"
+        "processedCount": "Število obdelanih"
     },
     "options": {
         "status": {
-            "Pending": "V teku",
-            "Running": "tek",
+            "Pending": "Na čakanju",
+            "Running": "Se izvaja",
             "Success": "Uspeh",
             "Failed": "Ni uspelo"
         }

@@ -13,18 +13,20 @@
         "dateCompleted": "Datum slutfört",
         "attachments": "Bilagor",
         "reminders": "Påminnelser",
-        "contact": "Kontakt"
+        "contact": "Kontakt",
+        "originalEmail": "Ursprungligt e-postmeddelande"
     },
     "links": {
         "attachments": "Bilagor",
         "account": "Konto",
-        "contact": "Kontakt"
+        "contact": "Kontakt",
+        "email": "E-post"
     },
     "options": {
         "status": {
             "Not Started": "Inte påbörjad",
             "Started": "Påbörjad",
-            "Completed": "Avslutad",
+            "Completed": "Slutförd",
             "Canceled": "Avbruten",
             "Deferred": "Uppskjuten"
         },
@@ -40,10 +42,13 @@
         "overdue": "försenad"
     },
     "presetFilters": {
-        "actual": "Aktuell",
-        "completed": "Slutförd",
-        "deferred": "Uppskjuten",
-        "todays": "Idag",
-        "overdue": "Försenad"
+        "actual": "Öppna",
+        "completed": "Slutförda",
+        "deferred": "Uppskjutna",
+        "todays": "Dagens",
+        "overdue": "Försenade"
+    },
+    "nameOptions": {
+        "replyToEmail": "Svara på e-post"
     }
 }

@@ -1,11 +1,12 @@
 {
     "layouts": {
-        "detailConvert": "เปลี่ยนลูกค้าเป้าหมาย",
+        "detailConvert": "แปลงว่าที่ลูกค้า",
         "listForAccount": "รายการ (สำหรับลูกค้า)",
-        "listForContact": "รายชื่อ (สำหรับผู้ติดต่อ)"
+        "listForContact": "รายการ (สำหรับผู้ติดต่อ)"
     },
     "templates": {
         "invitation": "คำเชิญ",
-        "reminder": "การแจ้งเตือน"
+        "cancellation": "การยกเลิก",
+        "reminder": "การช่วยเตือน"
     }
 }

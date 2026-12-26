@@ -1,19 +1,20 @@
 {
     "fields": {
         "name": "名前",
-        "roles": "役割",
+        "roles": "ロール",
         "assignmentPermission": "割り当て権限",
         "userPermission": "ユーザー権限",
-        "messagePermission": "メッセージの許可",
+        "messagePermission": "メッセージ権限",
         "portalPermission": "ポータル権限",
         "groupEmailAccountPermission": "グループメールアカウントの権限",
-        "exportPermission": "輸出許可",
+        "exportPermission": "エクスポート権限",
         "massUpdatePermission": "一括更新権限",
         "followerManagementPermission": "フォロワー管理権限",
-        "dataPrivacyPermission": "データプライバシー許可",
+        "dataPrivacyPermission": "データプライバシー権限",
         "auditPermission": "監査権限",
-        "mentionPermission": "メンション許可",
+        "mentionPermission": "メンション権限",
         "userCalendarPermission": "ユーザーカレンダー権限",
+        "lockPermission": "ロック権限",
         "data": "データ",
         "fieldData": "フィールドデータ"
     },
@@ -22,9 +23,10 @@
         "teams": "チーム"
     },
     "tooltips": {
-        "messagePermission": "他のユーザーにメッセージを送信できます * all – 全員に送信できます * team – チームメイトにのみ送信できます * no – 送信できません",
-        "assignmentPermission": "他のユーザーにレコードを割り当てることができます * all – 制限なし * team – チームメイトにのみ割り当て可能 * no – 自分にのみ割り当て可能",
-        "userPermission": "他のユーザーのストリームを表示できます特定のレコードに対する他のユーザーのアクセスレベルを表示できます",
+        "lockPermission": "レコードのロックとロック解除を許可します",
+        "messagePermission": "他のユーザーにメッセージを送信できます。\n\n* 全て – 全員に送信できます\n* チーム – チームメイトにのみ送信できます\n* いいえ – 送信できません",
+        "assignmentPermission": "他のユーザーにレコードを割り当てることができます。\n\n* 全て – 制限なし\n* チーム – チームメイトにのみ割り当て可能\n* いいえ – 自分にのみ割り当て可能",
+        "userPermission": "他のユーザーのストリームを表示できます。特定のレコードに対する他のユーザーのアクセスレベルを表示できます。",
         "userCalendarPermission": "他のユーザーのカレンダーを表示できます",
         "portalPermission": "ポータル情報へのアクセス、ポータル ユーザーにメッセージを投稿する機能",
         "groupEmailAccountPermission": "グループ電子メール アカウントへのアクセス、グループ SMTP から電子メールを送信する機能",
@@ -33,13 +35,14 @@
         "followerManagementPermission": "特定のレコードのフォロワーを管理できます",
         "dataPrivacyPermission": "個人データの表示と消去を許可します",
         "auditPermission": "監査ログを表示できます",
-        "mentionPermission": "ストリーム内の他のユーザーをメンションできます * all – 全員をメンションできます * team – チームメイトのみをメンションできます * no – メンションできません"
+        "mentionPermission": "ストリームで他のユーザーをメンションできます。\n\n* 全て – 全員をメンションできます\n* チーム – チームメイトのみをメンションできます\n* いいえ – メンションできません"
     },
     "labels": {
         "Access": "アクセス",
         "Create Role": "ロールの作成",
         "Scope Level": "スコープレベル",
-        "Field Level": "フィールドレベル"
+        "Field Level": "フィールドレベル",
+        "Baseline": "ベースライン"
     },
     "options": {
         "accessList": {
@@ -51,21 +54,23 @@
             "all": "全て",
             "team": "チーム",
             "account": "アカウント",
-            "contact": "取引先担当者",
-            "own": "自分の",
+            "contact": "連絡先",
+            "own": "自分",
             "no": "いいえ",
             "yes": "はい",
             "not-set": "未設定"
         }
     },
     "actions": {
-        "read": "読む",
+        "read": "閲覧",
         "edit": "編集",
-        "delete": "消去",
+        "delete": "削除",
         "stream": "ストリーム",
         "create": "作成する"
     },
     "messages": {
-        "changesAfterClearCache": "アクセス制御のすべての変更は、キャッシュがクリアされた後に適用されます"
+        "changesAfterClearCache": "アクセス制御のすべての変更は、キャッシュがクリアされた後に適用されます",
+        "cannotRemoveWithUsers": "ユーザーが割り当てられているため、ロールを削除できません",
+        "cannotRemoveWithTeams": "チームが割り当てられているため、ロールを削除できません"
     }
 }

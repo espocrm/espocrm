@@ -1,1 +1,23 @@
-{}
+{
+    "fields": {
+        "type": "Typ",
+        "validationFailures": "Zlyhania validácie",
+        "rowIndex": "Index riadku",
+        "exportRowIndex": "Index riadku exportu",
+        "lineNumber": "Číslo riadku",
+        "exportLineNumber": "Číslo riadku exportu",
+        "row": "Riadok",
+        "entityType": "Typ entity"
+    },
+    "options": {
+        "type": {
+            "Validation": "Validácia",
+            "Access": "Prístup",
+            "Not-Found": "Nenájdené"
+        }
+    },
+    "tooltips": {
+        "lineNumber": "Číslo riadku v pôvodnom CSV.",
+        "exportLineNumber": "Číslo riadku v exportovanom CSV."
+    }
+}

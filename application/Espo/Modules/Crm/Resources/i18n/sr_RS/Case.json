@@ -1,33 +1,38 @@
 {
     "fields": {
-        "name": "Ime",
+        "name": "Naziv",
         "number": "Broj",
-        "account": "Pravno lice",
+        "status": "Status",
+        "account": "Kompanija",
         "contact": "Kontakt",
         "contacts": "Kontakti",
         "priority": "Prioritet",
         "type": "Tip",
         "description": "Opis",
-        "lead": "Izvor",
-        "attachments": "Prilozi"
+        "inboundEmail": "Grupni nalog e-pošte",
+        "lead": "Potencijalni klijent",
+        "attachments": "Prilozi",
+        "originalEmail": "Originalna e-poruka",
+        "isInternal": "Skriveno na portalu"
     },
     "links": {
-        "account": "Pravno lice",
+        "inboundEmail": "Grupni nalog e-pošte",
+        "account": "Kompanija",
         "contact": "Kontakt (osnovni)",
         "Contacts": "Kontakti",
-        "meetings": "Ročišta",
+        "meetings": "Sastanci",
         "calls": "Pozivi",
         "tasks": "Zadaci",
         "emails": "E-poruke",
-        "articles": "Baza znanja",
-        "lead": "Izvor",
+        "articles": "Članci baze znanja",
+        "lead": "Potencijalni klijent",
         "attachments": "Prilozi"
     },
     "options": {
         "status": {
             "New": "Novi",
             "Assigned": "Dodeljen",
-            "Pending": "Nerešen",
+            "Pending": "Na čekanju",
             "Closed": "Zatvoren",
             "Rejected": "Odbijen",
             "Duplicate": "Duplikat"
@@ -39,18 +44,20 @@
             "Urgent": "Hitan"
         },
         "type": {
-            "Question": "Pitanje"
+            "Question": "Pitanje",
+            "Incident": "Incident",
+            "Problem": "Problem"
         }
     },
     "labels": {
         "Create Case": "Napravi predmet",
         "Close": "Zatvori",
-        "Reject": "Odbijen",
+        "Reject": "Odbij",
         "Closed": "Zatvoren",
         "Rejected": "Odbijen"
     },
     "presetFilters": {
-        "open": "Otvoren",
-        "closed": "Zatvoren"
+        "open": "Otvoreni",
+        "closed": "Zatvoreni"
     }
 }

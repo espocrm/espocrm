@@ -2,37 +2,41 @@
     "fields": {
         "name": "Namn",
         "description": "Beskrivning",
-        "entryCount": "Deltagarantal",
-        "optedOutCount": "Opt-out antal",
+        "entryCount": "Antal poster",
+        "optedOutCount": "Antal avregistrerade",
         "campaigns": "Kampanjer",
         "endDate": "Slutdatum",
         "targetLists": "Mållistor",
         "includingActionList": "Inkluderar",
         "excludingActionList": "Exkluderar",
         "targetStatus": "Målstatus",
-        "isOptedOut": "Är opt-out"
+        "isOptedOut": "Är avregistrerad",
+        "sourceCampaign": "Källkampanj",
+        "category": "Kategori"
     },
     "links": {
         "accounts": "Konton",
         "contacts": "Kontakter",
         "campaigns": "Kampanjer",
-        "massEmails": "Massutskick"
+        "massEmails": "Massutskick",
+        "category": "Kategori"
     },
     "options": {
         "type": {
             "Email": "E-post",
             "Web": "Webb",
+            "Television": "TV",
             "Newsletter": "Nyhetsbrev"
         },
         "targetStatus": {
-            "Opted Out": "Opt-out",
+            "Opted Out": "Avregistrerad",
             "Listed": "Listad"
         }
     },
     "labels": {
         "Create TargetList": "Skapa mållista",
-        "Opted Out": "Valt bort",
-        "Cancel Opt-Out": "Avbryt opt-out",
-        "Opt-Out": "Opt-out"
+        "Opted Out": "Avregistrerade",
+        "Cancel Opt-Out": "Ångra avregistrering",
+        "Opt-Out": "Avregistrera"
     }
 }

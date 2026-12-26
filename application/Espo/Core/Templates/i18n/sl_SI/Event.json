@@ -1,39 +1,39 @@
 {
     "fields": {
-        "parent": "starš",
-        "dateStart": "Začetek datuma",
-        "dateEnd": "Konec datuma",
+        "parent": "Nadrejeni zapis",
+        "dateStart": "Datum začetka",
+        "dateEnd": "Datum konca",
         "duration": "Trajanje",
         "status": "Stanje",
         "reminders": "Opomniki",
         "dateStartDate": "Datum začetka (ves dan)",
-        "dateEndDate": "Konec datuma (ves dan)",
-        "isAllDay": "Je celodnevna"
+        "dateEndDate": "Datum konca (ves dan)",
+        "isAllDay": "Celodnevno"
     },
     "links": {
-        "parent": "starš"
+        "parent": "Nadrejeni zapis"
     },
     "options": {
         "status": {
             "Planned": "Načrtovano",
-            "Held": "Zadržano",
-            "Not Held": "Ni zadržano"
+            "Held": "Izvedeno",
+            "Not Held": "Ni izvedeno"
         }
     },
     "labels": {
         "Create {entityType}": "Ustvari {entityTypeTranslated}",
-        "Schedule {entityType}": "Razpored {entityTypeTranslated}",
-        "Log {entityType}": "Dnevnik {entityTypeTranslated}",
-        "Set Held": "Nastavitev Zadržano",
-        "Set Not Held": "Set ni zadržan"
+        "Schedule {entityType}": "Načrtuj {entityTypeTranslated}",
+        "Log {entityType}": "Zabeleži {entityTypeTranslated}",
+        "Set Held": "Označi kot izvedeno",
+        "Set Not Held": "Označi kot neizvedeno"
     },
     "massActions": {
-        "setHeld": "Nastavitev Zadržano",
-        "setNotHeld": "Set ni zadržan"
+        "setHeld": "Označi kot izvedeno",
+        "setNotHeld": "Označi kot neizvedeno"
     },
     "presetFilters": {
         "planned": "Načrtovano",
-        "held": "Zadržano",
+        "held": "Izvedeno",
         "todays": "Današnji"
     }
 }

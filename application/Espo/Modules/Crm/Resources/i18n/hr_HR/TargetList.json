@@ -1,31 +1,44 @@
 {
     "fields": {
-        "name": "Ime",
+        "name": "Naziv",
         "description": "Opis",
-        "entryCount": "Točka unosa",
+        "entryCount": "Broj unosa",
+        "optedOutCount": "Broj odjavljenih",
         "campaigns": "Kampanje",
-        "endDate": "Krajnji datum",
+        "endDate": "Datum završetka",
         "targetLists": "Liste meta",
-        "includingActionList": "Uključujući",
-        "excludingActionList": "Isključujući"
+        "includingActionList": "Uključuje",
+        "excludingActionList": "Isključuje",
+        "targetStatus": "Status mete",
+        "isOptedOut": "Odjavljeno",
+        "sourceCampaign": "Izvorna kampanja",
+        "category": "Kategorija"
     },
     "links": {
         "accounts": "Tvrtke",
         "contacts": "Kontakti",
-        "leads": "Izvori",
+        "leads": "Potencijalni klijenti",
         "campaigns": "Kampanje",
-        "massEmails": "Masovne e-pošta"
+        "massEmails": "Masovna e-pošta",
+        "category": "Kategorija"
     },
     "options": {
         "type": {
-            "Email": "E-mail",
-            "Television": "Televizija"
+            "Email": "E-pošta",
+            "Web": "Web",
+            "Television": "Televizija",
+            "Radio": "Radio",
+            "Newsletter": "Bilten"
+        },
+        "targetStatus": {
+            "Opted Out": "Odjavljeno",
+            "Listed": "Na listi"
         }
     },
     "labels": {
         "Create TargetList": "Napravi listu meta",
-        "Opted Out": "Ne želi",
-        "Cancel Opt-Out": "Odbaci \"ne želi\"",
-        "Opt-Out": "Mogućnost odbijanja"
+        "Opted Out": "Odjavljeno",
+        "Cancel Opt-Out": "Poništi odjavu",
+        "Opt-Out": "Odjavi"
     }
 }

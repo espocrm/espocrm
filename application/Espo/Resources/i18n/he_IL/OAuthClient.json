@@ -1,0 +1,43 @@
+{
+    "labels": {
+        "Create OAuthClient": "רשום לקוח OAuth"
+    },
+    "fields": {
+        "status": "סטטוס",
+        "clientType": "סוג לקוח",
+        "identifier": "מזהה לקוח (Client ID)",
+        "redirectUris": "כתובות להפניה (Redirect URIs)",
+        "scopes": "תחומים"
+    },
+    "links": {
+        "secrets": "סודות לקוח"
+    },
+    "options": {
+        "clientType": {
+            "Confidential": "חסוי",
+            "Public": "ציבורי"
+        },
+        "status": {
+            "Active": "פעיל",
+            "Inactive": "לא פעיל"
+        }
+    },
+    "strings": {
+        "allow": "אפשר גישה",
+        "authorizationCodes": "קודי הרשאה",
+        "accessTokens": "אסימוני גישה",
+        "refreshTokens": "אסימוני רענון",
+        "revoke": "בטל"
+    },
+    "scopeDescriptions": {
+        "Global": "גישה להכל.",
+        "GlobalAdmin": "גישה להכל (למעט יכולות ניהול).",
+        "Admin": "גישה ליכולות ניהול."
+    },
+    "tooltips": {
+        "scopes": "תחומים מיוחדים:\n\n- `Global` – מעניק את כל התחומים האפשריים מלבד Admin.\n- `Admin` – יכולות ניהול. ישים רק למשתמשי מנהל. אם למשתמש מנהל אין תחום זה, יכולות הניהול שלו יוסרו."
+    },
+    "messages": {
+        "allowAccessInfo": "**{clientName}** מבקש לגשת אל **{applicationName}** בתור *{username}*. בהענקת הגישה, תאפשר ל-{clientName} לגשת לתחומים המפורטים להלן."
+    }
+}

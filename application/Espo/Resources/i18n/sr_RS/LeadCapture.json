@@ -1,1 +1,65 @@
-{}
+{
+    "fields": {
+        "name": "Naziv",
+        "campaign": "Kampanja",
+        "isActive": "Aktivan",
+        "subscribeToTargetList": "Prijavi na listu meta",
+        "subscribeContactToTargetList": "Prijavi kontakt ako postoji",
+        "targetList": "Lista meta",
+        "fieldList": "Polja podataka zahteva",
+        "optInConfirmation": "Dvostruka potvrda prijave",
+        "optInConfirmationEmailTemplate": "Šablon e-pošte za potvrdu prijave",
+        "optInConfirmationLifetime": "Trajanje potvrde prijave (sati)",
+        "optInConfirmationSuccessMessage": "Tekst koji se prikazuje nakon potvrde prijave",
+        "leadSource": "Izvor potencijalnog klijenta",
+        "apiKey": "API ključ",
+        "targetTeam": "Ciljani tim",
+        "exampleRequestMethod": "Metod",
+        "exampleRequestUrl": "URL adresa",
+        "exampleRequestPayload": "Podaci zahteva",
+        "exampleRequestHeaders": "Zaglavlja",
+        "createLeadBeforeOptInConfirmation": "Napravi potencijalnog klijenta pre potvrde",
+        "skipOptInConfirmationIfSubscribed": "Preskoči potvrdu ako je potencijalni klijent već na listi meta",
+        "smtpAccount": "SMTP nalog",
+        "inboundEmail": "Grupni nalog e-pošte",
+        "duplicateCheck": "Provera duplikata",
+        "phoneNumberCountry": "Pozivni broj države",
+        "fieldParams": "Parametri polja",
+        "formId": "ID formulara",
+        "formEnabled": "Veb formular",
+        "formUrl": "URL adresa formulara",
+        "formTitle": "Naslov formulara",
+        "formTheme": "Tema formulara",
+        "formSuccessText": "Tekst koji se prikazuje nakon slanja formulara",
+        "formText": "Tekst koji se prikazuje na formularu",
+        "formSuccessRedirectUrl": "URL adresa za preusmeravanje nakon slanja formulara",
+        "formLanguage": "Jezik formulara",
+        "formFrameAncestors": "Dozvoljeni hostovi za ugradnju formulara",
+        "formCaptcha": "Koristi Captcha"
+    },
+    "links": {
+        "targetList": "Lista meta",
+        "campaign": "Kampanja",
+        "optInConfirmationEmailTemplate": "Šablon e-pošte za potvrdu prijave",
+        "targetTeam": "Ciljani tim",
+        "inboundEmail": "Grupni nalog e-pošte",
+        "logRecords": "Dnevnik"
+    },
+    "labels": {
+        "Create LeadCapture": "Napravi ulaznu tačku",
+        "Generate New API Key": "Generiši novi API ključ",
+        "Request": "Zahtev",
+        "Confirm Opt-In": "Potvrdi prijavu",
+        "Generate New Form ID": "Generiši novi ID formulara",
+        "Web Form": "Veb formular"
+    },
+    "messages": {
+        "generateApiKey": "Napravi novi API ključ",
+        "optInConfirmationExpired": "Link za potvrdu prijave je istekao.",
+        "optInIsConfirmed": "Prijava je potvrđena."
+    },
+    "tooltips": {
+        "formCaptcha": "Da biste mogli da koristite Captcha, potrebno je da je podesite u **Administracija** > **Integracije**.",
+        "optInConfirmationSuccessMessage": "Markdown je podržan."
+    }
+}

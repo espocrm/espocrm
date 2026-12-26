@@ -6,9 +6,10 @@
     },
     "fields": {
         "optOut": "オプトアウト",
-        "invalid": "無効"
+        "invalid": "無効",
+        "lower": "小文字の名前"
     },
     "presetFilters": {
-        "orphan": "孤児"
+        "orphan": "孤立"
     }
 }

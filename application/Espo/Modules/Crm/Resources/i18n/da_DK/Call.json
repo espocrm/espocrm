@@ -9,7 +9,7 @@
         "description": "Beskrivelse",
         "users": "Brugere",
         "contacts": "Kontakter",
-        "reminders": "Underretninger",
+        "reminders": "Påmindelser",
         "account": "Konto",
         "acceptanceStatus": "Acceptstatus"
     },
@@ -26,7 +26,7 @@
         "acceptanceStatus": {
             "None": "Ingen",
             "Accepted": "Accepteret",
-            "Declined": "Nægtet",
+            "Declined": "Afslået",
             "Tentative": "Med Forbehold"
         }
     },
@@ -43,6 +43,6 @@
     "presetFilters": {
         "planned": "Planlagt",
         "held": "Gennemført",
-        "todays": "For Idag"
+        "todays": "Dagens"
     }
 }

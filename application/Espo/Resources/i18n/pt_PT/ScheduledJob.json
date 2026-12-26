@@ -3,7 +3,7 @@
         "name": "Nome",
         "status": "Estado",
         "job": "Trabalho",
-        "scheduling": "Agendando"
+        "scheduling": "Agendamento"
     },
     "links": {
         "log": "Registo"
@@ -25,10 +25,10 @@
             "SendScheduledEmails": "Enviar emails agendados"
         },
         "cronSetup": {
-            "linux": "Nota: Adicione esta linha ao arquivo crontab para executar o Espo Scheduled Jobs:",
-            "mac": "Nota: Adicione esta linha ao arquivo crontab para executar o Espo Scheduled Jobs:",
-            "windows": "Nota: Crie um arquivo em lote com os seguintes comandos para executar o Espo Scheduled Jobs usando as Tarefas Agendadas do Windows:",
-            "default": "Nota: Adicione este comando ao Cron Job (tarefa programada):"
+            "linux": "Linha do [Crontab](https://docs.espocrm.com/administration/jobs/#cron):",
+            "mac": "Linha do [Crontab](https://docs.espocrm.com/administration/jobs/#cron):",
+            "default": "Linha do [Crontab](https://docs.espocrm.com/administration/jobs/#cron):",
+            "windows": "Crie um ficheiro batch com os seguintes comandos para executar os trabalhos agendados através das Tarefas Agendadas do Windows:"
         },
         "status": {
             "Active": "Ativo",

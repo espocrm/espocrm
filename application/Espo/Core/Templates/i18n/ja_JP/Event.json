@@ -3,11 +3,11 @@
         "parent": "親",
         "dateStart": "開始日",
         "dateEnd": "終了日",
-        "duration": "間隔",
+        "duration": "所要時間",
         "status": "状態",
         "reminders": "リマインダー",
         "dateStartDate": "開始日（終日）",
-        "dateEndDate": "日付終了（終日）",
+        "dateEndDate": "終了日（終日）",
         "isAllDay": "終日"
     },
     "links": {
@@ -15,25 +15,25 @@
     },
     "options": {
         "status": {
-            "Planned": "計画済み",
-            "Held": "開催",
-            "Not Held": "開催されなかった"
+            "Planned": "予定",
+            "Held": "実施済み",
+            "Not Held": "未実施"
         }
     },
     "labels": {
         "Create {entityType}": "{entityTypeTranslated} を作成する",
-        "Schedule {entityType}": "スケジュール {entityTypeTranslated}",
-        "Log {entityType}": "ログ {entityTypeTranslated}",
-        "Set Held": "セットホールド",
-        "Set Not Held": "セットは保持されません"
+        "Schedule {entityType}": "{entityTypeTranslated} を予定",
+        "Log {entityType}": "{entityTypeTranslated} を記録",
+        "Set Held": "実施済みに設定",
+        "Set Not Held": "未実施に設定"
     },
     "massActions": {
-        "setHeld": "セットホールド",
-        "setNotHeld": "セットは保持されません"
+        "setHeld": "実施済みに設定",
+        "setNotHeld": "未実施に設定"
     },
     "presetFilters": {
-        "planned": "計画済み",
-        "held": "開催",
+        "planned": "予定",
+        "held": "実施済み",
         "todays": "今日の"
     }
 }

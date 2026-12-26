@@ -1,1 +1,1 @@
-EspoCRM codice di autenticazione
+Codice di autenticazione EspoCRM

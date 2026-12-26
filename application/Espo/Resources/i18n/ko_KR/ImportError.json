@@ -1,0 +1,24 @@
+{
+    "fields": {
+        "type": "유형",
+        "validationFailures": "검증 실패",
+        "import": "가져오기",
+        "rowIndex": "행 인덱스",
+        "exportRowIndex": "내보내기 행 인덱스",
+        "lineNumber": "줄 번호",
+        "exportLineNumber": "내보내기 줄 번호",
+        "row": "행",
+        "entityType": "엔터티 유형"
+    },
+    "options": {
+        "type": {
+            "Validation": "검증",
+            "Access": "접근 권한",
+            "Not-Found": "찾을 수 없음"
+        }
+    },
+    "tooltips": {
+        "lineNumber": "원본 CSV의 줄 번호입니다.",
+        "exportLineNumber": "내보내기 CSV의 줄 번호입니다."
+    }
+}

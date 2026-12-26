@@ -12,7 +12,7 @@
         "isPreferred": "Preferované země se zobrazují v horní části seznamu"
     },
     "messages": {
-        "confirmPopulateDefaults": "Opravdu chcete naplnit výchozí země?"
+        "confirmPopulateDefaults": "Všechny existující země budou smazány a bude vytvořen výchozí seznam zemí. Tuto operaci nebude možné vrátit zpět.\n\nOpravdu chcete pokračovat?"
     },
     "strings": {
         "populateDefaults": "Naplnit výchozí země"

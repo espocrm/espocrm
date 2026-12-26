@@ -1,0 +1,22 @@
+{
+    "labels": {
+        "Create Pipeline": "Napravi levak"
+    },
+    "fields": {
+        "order": "Redosled",
+        "status": "Status",
+        "entityType": "Tip entiteta",
+        "field": "Polje",
+        "isAvailableForAll": "Dostupno svima",
+        "color": "Boja"
+    },
+    "links": {
+        "stages": "Faze"
+    },
+    "options": {
+        "status": {
+            "Active": "Aktivan",
+            "Inactive": "Neaktivan"
+        }
+    }
+}

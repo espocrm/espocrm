@@ -1,17 +1,22 @@
 {
     "fields": {
         "enabled": "Aktiv",
-        "clientId": "Klient ID",
-        "clientSecret": "Klient hemlighet",
-        "redirectUri": "Omdirigera URL",
-        "apiKey": "API-nyckel"
+        "clientId": "Klient-ID",
+        "clientSecret": "Klienthemlighet",
+        "redirectUri": "Omdirigerings-URI",
+        "apiKey": "API-nyckel",
+        "siteKey": "Webbplatsnyckel",
+        "secretKey": "Hemlig nyckel",
+        "scoreThreshold": "Tröskelvärde för poäng",
+        "mapId": "Kart-ID"
     },
     "messages": {
-        "selectIntegration": "Välj integration från meny.",
-        "noIntegrations": "Inga integrationer tillgängliga."
+        "selectIntegration": "Välj en integration från menyn.",
+        "noIntegrations": "Inga integrationer är tillgängliga."
     },
     "help": {
-        "Google": "** Skaffa OAuth 2.0-uppgifter från Google Developers Console. **\n\nBesök [Google Developers Console] (https://console.developers.google.com/project) för att skaffa OAuth 2.0 uppgifter såsom ett klient-ID och klienthemlighet som är kända för både Google och EspoCRM-applikationen.",
-        "GoogleMaps": "Skaffa API-nyckel [här] (https://developers.google.com/maps/documentation/javascript/get-api-key)."
+        "GoogleReCaptcha": "Skaffa webbplatsnyckeln och den hemliga nyckeln från [Google](https://www.google.com/recaptcha/).",
+        "Google": "**Skaffa OAuth 2.0-uppgifter från Google Developers Console.**\n\nBesök [Google Developers Console](https://console.developers.google.com/project) för att skaffa OAuth 2.0-uppgifter såsom ett klient-ID och en klienthemlighet som är kända för både Google och EspoCRM-applikationen.",
+        "GoogleMaps": "Skaffa en API-nyckel [här](https://developers.google.com/maps/documentation/javascript/get-api-key)."
     }
 }

@@ -1,17 +1,22 @@
 {
     "fields": {
         "enabled": "Activé",
+        "clientId": "ID client",
+        "clientSecret": "Secret client",
+        "redirectUri": "URI de redirection",
+        "apiKey": "Clé API",
         "siteKey": "Clé du site",
         "secretKey": "Clé Secrète",
-        "scoreThreshold": "Seuil du score"
+        "scoreThreshold": "Seuil du score",
+        "mapId": "ID de carte"
     },
     "messages": {
         "selectIntegration": "Sélectionnez une intégration à partir du menu.",
         "noIntegrations": "Aucune intégration n'est disponible."
     },
     "help": {
-        "GoogleReCaptcha": "Obtenez la clé du site et la clé secrète auprès de [Google] (https://www.google.com/recaptcha/).",
-        "Google": "** Obtenez les informations d'identification OAuth 2.0 auprès de Google Developers Console. ** \n\nVisitez [Console Google Developers](https://console.developers.google.com/project) pour obtenir des informations d'identification OAuth 2.0, telles qu'un ID client et un client. Des secrets connus des applications Google et EspoCRM.",
+        "GoogleReCaptcha": "Obtenez la clé du site et la clé secrète auprès de [Google](https://www.google.com/recaptcha/).",
+        "Google": "**Obtenez les informations d'identification OAuth 2.0 auprès de la Google Developers Console.**\n\nVisitez la [Google Developers Console](https://console.developers.google.com/project) pour obtenir des informations d'identification OAuth 2.0, telles qu'un ID client et un secret client, connues à la fois de Google et de l'application EspoCRM.",
         "GoogleMaps": "Obtenir la clé d'API [ici](https://developers.google.com/maps/documentation/javascript/get-api-key)."
     }
 }

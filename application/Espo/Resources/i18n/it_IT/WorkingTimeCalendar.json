@@ -18,9 +18,14 @@
         "weekday3TimeRanges": "Orario Mer",
         "weekday4TimeRanges": "Orario Gio",
         "weekday5TimeRanges": "Orario Ven",
-        "weekday6TimeRanges": "Orario Sab"
+        "weekday6TimeRanges": "Orario Sab",
+        "isDefault": "Predefinito"
     },
     "links": {
+        "users": "Utenti",
         "ranges": "Eccezioni"
+    },
+    "tooltips": {
+        "isDefault": "Indica se questo calendario è quello predefinito del sistema. Il calendario lavorativo predefinito può essere configurato in: Amministrazione > Impostazioni > Calendario Lavorativo."
     }
 }

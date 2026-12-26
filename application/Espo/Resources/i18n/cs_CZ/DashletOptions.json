@@ -15,7 +15,7 @@
         "sortBy": "Pořadí podle",
         "sortDirection": "Typ řazení",
         "expandedLayout": "Vzhled",
-        "skipOwn": "Nezobrazovat záznamy",
+        "skipOwn": "Nezobrazovat vlastní záznamy",
         "dateFilter": "Filtr datumů",
         "folder": "Složka",
         "includeShared": "Zahrnout sdílené"

@@ -9,13 +9,15 @@
     },
     "labels": {
         "Today": "Ma",
-        "Create": "Létrehoz",
-        "Shared": "megosztott",
+        "Create": "Létrehozás",
+        "Shared": "Megosztott",
         "Add User": "Felhasználó hozzáadása",
         "current": "jelenlegi",
         "time": "idő",
         "User List": "Felhasználói lista",
         "View Calendar": "Naptár megtekintése",
-        "Create Shared View": "Megosztott nézet létrehozása"
+        "Create Shared View": "Megosztott nézet létrehozása",
+        "Edit Shared View": "Megosztott nézet szerkesztése",
+        "Shared Mode Options": "Megosztott mód beállításai"
     }
 }

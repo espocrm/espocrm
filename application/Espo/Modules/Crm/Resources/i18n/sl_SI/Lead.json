@@ -1,27 +1,28 @@
 {
     "labels": {
         "Converted To": "Pretvorjeno v",
-        "Create Lead": "Ustvari možno stranko",
-        "Convert": "Pretvorba",
-        "convert": "Pretvorba"
+        "Create Lead": "Ustvari potencialno stranko",
+        "Convert": "Pretvori",
+        "convert": "pretvori"
     },
     "fields": {
         "name": "Ime",
         "emailAddress": "E-naslov",
-        "title": "Naslov",
+        "title": "Naziv",
         "website": "Spletna stran",
         "phoneNumber": "Telefon",
-        "accountName": "Ime računa",
+        "accountName": "Ime podjetja",
         "doNotCall": "Ne kliči",
         "address": "Naslov",
         "status": "Stanje",
         "source": "Vir",
-        "opportunityAmount": "Priložnostni znesek",
+        "opportunityAmount": "Znesek priložnosti",
         "opportunityAmountConverted": "Znesek priložnosti (pretvorjen)",
         "description": "Opis",
-        "createdAccount": "račun",
+        "createdAccount": "Podjetje",
         "createdContact": "Kontakt",
         "createdOpportunity": "Priložnost",
+        "convertedAt": "Pretvorjeno ob",
         "campaign": "Kampanja",
         "targetLists": "Seznami ciljev",
         "targetList": "Ciljni seznam",
@@ -30,17 +31,19 @@
         "opportunityAmountCurrency": "Valuta zneska priložnosti",
         "acceptanceStatusMeetings": "Status sprejema (sestanki)",
         "acceptanceStatusCalls": "Stanje sprejema (klici)",
-        "convertedAt": "Pretvorjeno At"
+        "originalEmail": "Izvirna e-pošta",
+        "pipeline": "Lijak"
     },
     "links": {
         "targetLists": "Seznami ciljev",
-        "campaignLogRecords": "Dnevnik akcije",
+        "campaignLogRecords": "Dnevnik kampanje",
         "campaign": "Kampanja",
-        "createdAccount": "račun",
+        "createdAccount": "Podjetje",
         "createdContact": "Kontakt",
         "createdOpportunity": "Priložnost",
         "cases": "Primeri",
-        "documents": "Dokumenti"
+        "documents": "Dokumenti",
+        "pipeline": "Lijak"
     },
     "options": {
         "status": {
@@ -52,18 +55,19 @@
             "Dead": "Mrtev"
         },
         "source": {
-            "Call": "Pokliči",
-            "Email": "E-naslov",
+            "Call": "Klic",
+            "Email": "E-pošta",
             "Existing Customer": "Obstoječa stranka",
             "Partner": "Partner",
             "Public Relations": "Odnosi z javnostjo",
             "Web Site": "Spletna stran",
             "Campaign": "Kampanja",
-            "Other": "drugo"
+            "Other": "Drugo"
         }
     },
     "presetFilters": {
         "active": "Aktiven",
+        "actual": "Odprto",
         "converted": "Pretvorjeno"
     }
 }

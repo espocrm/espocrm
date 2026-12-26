@@ -1,6 +1,22 @@
 {
+    "labels": {
+        "Create Webhook": "创建 Webhook"
+    },
     "fields": {
+        "event": "事件",
         "url": "网址",
-        "isActive": "已启用"
+        "isActive": "已启用",
+        "user": "API 用户",
+        "entityType": "实体类型",
+        "field": "字段",
+        "secretKey": "密钥",
+        "skipOwn": "跳过自己的"
+    },
+    "links": {
+        "user": "用户",
+        "queueItems": "队列项"
+    },
+    "tooltips": {
+        "skipOwn": "如果事件由拥有该 Webhook 的用户触发，则不发送。"
     }
 }

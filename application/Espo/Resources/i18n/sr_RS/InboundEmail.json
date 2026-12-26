@@ -1,42 +1,72 @@
 {
     "fields": {
-        "name": "Ime",
+        "name": "Naziv",
         "emailAddress": "Adresa e-pošte",
         "team": "Ciljani tim",
-        "assignToUser": "Zaduži korisnika",
+        "status": "Status",
+        "assignToUser": "Dodeli korisniku",
+        "host": "Host",
         "username": "Korisničko ime",
         "password": "Lozinka",
-        "monitoredFolders": "Nadgledani folderi",
-        "trashFolder": "Folder za otpad",
+        "port": "Port",
+        "monitoredFolders": "Nadgledane fascikle",
+        "trashFolder": "Fascikla za otpad",
+        "security": "Bezbednost",
         "createCase": "Napravi predmet",
         "reply": "Automatski odgovor",
         "caseDistribution": "Distribucija predmeta",
         "replyEmailTemplate": "Šablon odgovora na e-poruku",
-        "replyFromAddress": "Odgovor sa adrese",
+        "replyFromAddress": "Adresa pošiljaoca odgovora",
         "replyToAddress": "Adresa za slanje odgovora",
-        "replyFromName": "Ko šalje odgovor",
+        "replyFromName": "Ime pošiljaoca odgovora",
         "targetUserPosition": "Pozicija ciljanog korisnika",
         "fetchSince": "Preuzmi od",
         "addAllTeamUsers": "Za sve korisnike tima",
         "teams": "Timovi",
-        "sentFolder": "Poslato",
-        "storeSentEmails": "Sačuvaj poslat email"
+        "sentFolder": "Fascikla poslatih",
+        "storeSentEmails": "Čuvaj poslate e-poruke",
+        "keepFetchedEmailsUnread": "Drži preuzete poruke kao nepročitane",
+        "connectedAt": "Povezano u",
+        "excludeFromReply": "Izuzmi iz odgovora",
+        "useImap": "Preuzimaj e-poštu",
+        "useSmtp": "Koristi SMTP",
+        "smtpHost": "SMTP host",
+        "smtpPort": "SMTP port",
+        "smtpAuth": "SMTP autentikacija",
+        "smtpSecurity": "SMTP bezbednost",
+        "smtpAuthMechanism": "Mehanizam SMTP autentikacije",
+        "smtpUsername": "SMTP korisničko ime",
+        "smtpPassword": "SMTP lozinka",
+        "fromName": "Ime pošiljaoca",
+        "smtpIsShared": "SMTP je deljen",
+        "smtpIsForMassEmail": "SMTP je za masovnu e-poštu",
+        "groupEmailFolder": "Grupna fascikla e-pošte",
+        "isSystem": "Sistemski"
     },
     "tooltips": {
-        "reply": "Obavesti e-pošiljaoce da je primljena e-pošta. \n\n Samo jedna poruka će biti poslata određenom primaocu u određenom vremenskom periodu da se spreči ponavljanje.",
-        "createCase": "Automatski napravi predmet za sve dolazne e-poruke.",
-        "replyToAddress": "Navedite adresu ovog sandučeta kako bi odgovori stizali ovamo.",
-        "caseDistribution": "Kako će predmeti biti zadužavani. Zadužavati direktno korisnika ili unutar tima.",
-        "assignToUser": "Korisnički predmeti će biti dodeljeni",
-        "team": "Predmeti tima će biti dodeljeni.",
-        "teams": "E-pošta timova će biti dodeljena.",
-        "targetUserPosition": "Korisnicima sa određenim položajem će dodeljeni predmeti.",
-        "addAllTeamUsers": "E-pošta će se pojaviti u Primljenim svih korisnika navedenih timova.",
-        "monitoredFolders": "Više fascikli mora biti odeljeno zapetom."
+        "isSystem": "Da li je ovo sistemski nalog e-pošte.",
+        "useSmtp": "Mogućnost slanja e-poruka.",
+        "reply": "Obavesti pošiljaoce da je njihova e-poruka primljena.\n\n Samo jedna e-poruka će biti poslata određenom primaocu u određenom vremenskom periodu da bi se sprečilo ponavljanje.",
+        "createCase": "Automatski pravi predmete od dolaznih e-poruka.",
+        "replyToAddress": "Navedite adresu e-pošte ovog naloga kako bi odgovori stizali na njega.",
+        "caseDistribution": "Kako će predmeti biti dodeljivani. Direktno korisniku ili unutar tima.",
+        "assignToUser": "Korisnik kome će predmeti biti dodeljeni.",
+        "team": "Tim kome će predmeti biti dodeljeni.",
+        "teams": "Timovi kojima će e-poruke biti dodeljene.",
+        "targetUserPosition": "Predmeti će biti raspoređivani korisnicima sa navedenom pozicijom.",
+        "addAllTeamUsers": "E-poruke će se pojavljivati u fascikli Primljeno svih korisnika navedenih timova.",
+        "monitoredFolders": "Više fascikli treba odvojiti zarezom.",
+        "smtpIsShared": "Ako je označeno, korisnici će moći da šalju e-poruke koristeći ovaj SMTP. Dostupnost se kontroliše ulogama putem dozvole za grupne naloge e-pošte.",
+        "smtpIsForMassEmail": "Ako je označeno, SMTP će biti dostupan za masovnu e-poštu.",
+        "storeSentEmails": "Poslate e-poruke će biti sačuvane na IMAP serveru.",
+        "groupEmailFolder": "Stavi dolazne e-poruke u grupnu fasciklu.",
+        "excludeFromReply": "Pri odgovaranju na e-poruke poslate na adresu ovog naloga, njegova adresa e-pošte neće biti dodata u CC.\n\nImajte u vidu da će uključivanjem ovog parametra adresa e-pošte ovog naloga biti vidljiva korisnicima koji imaju pristup slanju e-poruka."
     },
     "links": {
         "filters": "Filteri",
-        "emails": "E-poruke"
+        "emails": "E-poruke",
+        "assignToUser": "Dodeli korisniku",
+        "groupEmailFolder": "Grupna fascikla e-pošte"
     },
     "options": {
         "status": {
@@ -45,17 +75,32 @@
         },
         "caseDistribution": {
             "": "Nema",
-            "Direct-Assignment": "Dirktna dodela",
-            "Round-Robin": "U krug",
+            "Direct-Assignment": "Direktna dodela",
+            "Round-Robin": "Kružna dodela",
             "Least-Busy": "Najmanje zauzet"
+        },
+        "smtpAuthMechanism": {
+            "plain": "PLAIN",
+            "login": "LOGIN",
+            "crammd5": "CRAM-MD5"
+        },
+        "smtpSecurity": {
+            "SSL": "SSL/TLS",
+            "TLS": "STARTTLS"
+        },
+        "security": {
+            "SSL": "SSL/TLS",
+            "TLS": "STARTTLS"
         }
     },
     "labels": {
-        "Create InboundEmail": "Stvoriti nalog e-pošte",
+        "Create InboundEmail": "Napravi nalog e-pošte",
+        "IMAP": "IMAP",
         "Actions": "Akcije",
         "Main": "Glavni"
     },
     "messages": {
-        "couldNotConnectToImap": "Ne može da se poveže na IMAP server"
+        "couldNotConnectToImap": "Nije moguće povezati se sa IMAP serverom",
+        "imapNotConnected": "Nije moguće povezati se sa grupnim [IMAP nalogom](#InboundEmail/view/{id})."
     }
 }

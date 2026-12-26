@@ -1,0 +1,42 @@
+{
+    "labels": {
+        "Create Document": "문서 작성",
+        "Details": "상세 정보"
+    },
+    "fields": {
+        "name": "이름",
+        "status": "상태",
+        "file": "파일",
+        "type": "유형",
+        "publishDate": "게시일",
+        "expirationDate": "만료일",
+        "description": "설명",
+        "accounts": "고객사",
+        "folder": "폴더"
+    },
+    "links": {
+        "accounts": "고객사",
+        "opportunities": "영업 기회",
+        "folder": "폴더",
+        "leads": "잠재 고객",
+        "contacts": "담당자"
+    },
+    "options": {
+        "status": {
+            "Active": "활성",
+            "Draft": "임시 저장",
+            "Expired": "만료됨",
+            "Canceled": "취소"
+        },
+        "type": {
+            "Contract": "계약서",
+            "NDA": "NDA",
+            "EULA": "EULA",
+            "License Agreement": "사용권 계약서"
+        }
+    },
+    "presetFilters": {
+        "active": "활성",
+        "draft": "임시 저장"
+    }
+}

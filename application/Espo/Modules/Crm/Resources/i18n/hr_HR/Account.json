@@ -1,25 +1,27 @@
 {
     "fields": {
         "name": "Naziv",
-        "website": "Site",
+        "emailAddress": "E-pošta",
+        "website": "Web stranica",
         "phoneNumber": "Telefon",
         "billingAddress": "Adresa za naplatu",
         "shippingAddress": "Adresa za dostavu",
         "description": "Opis",
-        "sicCode": "Sic kod",
+        "sicCode": "SIC kod",
         "industry": "Industrija",
         "type": "Vrsta",
-        "contactRole": "Naslov",
+        "contactRole": "Radno mjesto",
         "contactIsInactive": "Neaktivno",
         "campaign": "Kampanja",
         "targetLists": "Liste meta",
         "targetList": "Lista meta",
-        "originalLead": "Originalni izvor"
+        "originalLead": "Originalni potencijalni klijent"
     },
     "links": {
         "contacts": "Kontakti",
+        "contactsPrimary": "Kontakti (primarni)",
         "opportunities": "Prilike",
-        "cases": "Predmeti",
+        "cases": "Prijave problema",
         "documents": "Dokumenti",
         "meetingsPrimary": "Sastanci (prošireno)",
         "callsPrimary": "Pozivi (prošireno)",
@@ -29,16 +31,17 @@
         "campaignLogRecords": "Dnevnik kampanje",
         "campaign": "Kampanja",
         "portalUsers": "Korisnici portala",
-        "originalLead": "Originalni izvor"
+        "originalLead": "Originalni potencijalni klijent"
     },
     "options": {
         "type": {
             "Customer": "Klijent",
             "Investor": "Investitor",
-            "Reseller": "Distributer"
+            "Partner": "Partner",
+            "Reseller": "Preprodavač"
         },
         "industry": {
-            "Aerospace": "Avijacija",
+            "Aerospace": "Zrakoplovstvo i svemirska industrija",
             "Agriculture": "Poljoprivreda",
             "Advertising": "Oglašavanje",
             "Apparel & Accessories": "Odjeća i pribor",
@@ -47,56 +50,62 @@
             "Banking": "Bankarstvo",
             "Biotechnology": "Biotehnologija",
             "Building Materials & Equipment": "Građevinski materijal i oprema",
-            "Chemical": "Kemijska",
-            "Construction": "Izgradnja",
+            "Chemical": "Kemijska industrija",
+            "Construction": "Građevinarstvo",
             "Computer": "Računala",
             "Defense": "Obrana",
-            "Creative": "Kreativna ind",
+            "Creative": "Kreativna industrija",
             "Culture": "Kultura",
+            "Consulting": "Savjetovanje",
             "Education": "Obrazovanje",
             "Electronics": "Elektronika",
             "Electric Power": "Električna energija",
             "Energy": "Energija",
-            "Entertainment & Leisure": "Zabava & opuštanje",
+            "Entertainment & Leisure": "Zabava i slobodno vrijeme",
             "Finance": "Financije",
             "Food & Beverage": "Hrana i piće",
             "Grocery": "Mješovita roba",
-            "Hospitality": "Uslužna djelatnost",
-            "Healthcare": "Zdravstvena zaštita",
+            "Hospitality": "Ugostiteljstvo",
+            "Healthcare": "Zdravstvo",
             "Insurance": "Osiguranje",
             "Legal": "Pravni poslovi",
             "Manufacturing": "Proizvodnja",
             "Mass Media": "Masovni mediji",
             "Mining": "Rudarstvo",
-            "Music": "Muzika",
+            "Music": "Glazba",
+            "Marketing": "Marketing",
             "Publishing": "Izdavaštvo",
-            "Petroleum": "Naftna",
+            "Petroleum": "Naftna industrija",
             "Real Estate": "Nekretnine",
             "Retail": "Maloprodaja",
             "Shipping": "Dostava",
             "Service": "Usluge",
             "Support": "Podrška",
-            "Sports": "Sportovi",
+            "Sports": "Sport",
             "Software": "Softver",
             "Technology": "Tehnologija",
             "Telecommunications": "Telekomunikacije",
             "Television": "Televizija",
             "Testing, Inspection & Certification": "Testiranje, inspekcija i certificiranje",
-            "Transportation": "Transport",
-            "Travel": "Putovanje",
-            "Venture Capital": "Preduzetnički kapital",
+            "Transportation": "Prijevoz",
+            "Travel": "Putovanja",
+            "Venture Capital": "Rizični kapital",
             "Wholesale": "Veleprodaja",
             "Water": "Voda"
         }
     },
     "labels": {
-        "Create Account": "Kreiraj Tvrtku",
-        "Copy Billing": "Kopiranje Naplatne adrese",
-        "Set Primary": "Podesi kao primarno"
+        "Create Account": "Kreiraj tvrtku",
+        "Copy Billing": "Kopiraj adresu za naplatu",
+        "Set Primary": "Postavi kao primarno"
     },
     "presetFilters": {
         "customers": "Klijenti",
         "partners": "Partneri",
         "recentlyCreated": "Nedavno kreirano"
+    },
+    "tabs": {
+        "Account": "Tvrtka",
+        "Support": "Podrška"
     }
 }

@@ -2,11 +2,19 @@
     "fields": {
         "from": "Od",
         "to": "Za",
-        "subject": "Predmet",
+        "subject": "Zadeva",
         "bodyContains": "Telo vsebuje",
+        "bodyContainsAll": "Telo vsebuje vse",
         "action": "Akcija",
         "isGlobal": "Je globalno",
-        "emailFolder": "Mapa"
+        "emailFolder": "Mapa",
+        "groupEmailFolder": "Skupinska e-poštna mapa",
+        "markAsRead": "Označi kot prebrano",
+        "skipNotification": "Preskoči obvestilo"
+    },
+    "links": {
+        "emailFolder": "Mapa",
+        "groupEmailFolder": "Skupinska e-poštna mapa"
     },
     "labels": {
         "Create EmailFilter": "Ustvari e-poštni filter",
@@ -14,13 +22,19 @@
     },
     "options": {
         "action": {
+            "None": "Brez",
             "Skip": "Ignoriraj",
-            "Move to Folder": "Daj v mapo"
+            "Move to Folder": "Daj v mapo",
+            "Move to Group Folder": "Daj v skupinsko mapo"
         }
     },
     "tooltips": {
         "name": "Filtru dajte opisno ime.",
+        "subject": "Uporabite nadomestni znak (`*`): \n\n * `besedilo*` – se začne z besedilom\n * `*besedilo*` – vsebuje besedilo\n * `*besedilo` – se konča z besedilom",
         "bodyContains": "Telo e-poštnega sporočila vsebuje katero koli od navedenih besed ali besednih zvez.",
+        "bodyContainsAll": "Telo e-poštnega sporočila vsebuje vse navedene besede ali besedne zveze.",
+        "from": "E-pošta, poslana z navedenega naslova, bo filtrirana. Če ni potrebno, pustite prazno. Uporabite lahko nadomestni znak (`*`).",
+        "to": "E-pošta, poslana na navedeni naslov, bo filtrirana. Če ni potrebno, pustite prazno. Uporabite lahko nadomestni znak (`*`).",
         "isGlobal": "Ta filter uporabi za vso e-pošto, ki prihaja v sistem."
     }
 }

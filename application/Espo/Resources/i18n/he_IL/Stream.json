@@ -1,0 +1,16 @@
+{
+    "messages": {
+        "infoMention": "הקלד **@username** כדי לתייג משתמש בפוסט.",
+        "infoSyntax": "תחביר Markdown זמין",
+        "couldNotAddFollowerUserHasNoAccessToStream": "לא ניתן להוסיף את המשתמש '{userName}' לעוקבים. למשתמש אין גישת 'זרם' לרשומה."
+    },
+    "syntaxItems": {
+        "code": "קוד",
+        "multilineCode": "קוד רב-שורות",
+        "strongText": "טקסט מודגש",
+        "emphasizedText": "טקסט נטוי",
+        "deletedText": "טקסט שנמחק",
+        "blockquote": "ציטוט",
+        "link": "טקסט קישור"
+    }
+}

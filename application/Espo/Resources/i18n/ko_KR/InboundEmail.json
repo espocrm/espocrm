@@ -1,0 +1,106 @@
+{
+    "fields": {
+        "name": "이름",
+        "emailAddress": "이메일 주소",
+        "status": "상태",
+        "assignToUser": "사용자에게 할당",
+        "host": "호스트",
+        "username": "사용자 이름",
+        "password": "비밀번호",
+        "port": "포트",
+        "monitoredFolders": "모니터링되는 폴더",
+        "trashFolder": "휴지통 폴더",
+        "createCase": "장애 처리 등록",
+        "reply": "자동 회신",
+        "caseDistribution": "장애 처리 배정",
+        "replyEmailTemplate": "답장 이메일 템플릿",
+        "replyFromAddress": "회신 발신 주소",
+        "replyToAddress": "회신 주소",
+        "replyFromName": "회신 발신자 이름",
+        "targetUserPosition": "대상 사용자 직위",
+        "fetchSince": "가져오기 시작 날짜",
+        "addAllTeamUsers": "모든 팀 사용자용",
+        "team": "대상 팀",
+        "teams": "팀",
+        "sentFolder": "보낸 편지함 폴더",
+        "storeSentEmails": "보낸 이메일 저장",
+        "useSmtp": "SMTP 사용",
+        "smtpHost": "SMTP 호스트",
+        "smtpPort": "SMTP 포트",
+        "smtpAuth": "SMTP 인증",
+        "smtpSecurity": "SMTP 보안",
+        "smtpUsername": "SMTP 사용자 이름",
+        "smtpPassword": "SMTP 비밀번호",
+        "fromName": "보내는 사람 이름",
+        "smtpIsShared": "SMTP가 공유됨",
+        "smtpIsForMassEmail": "SMTP는 대량 이메일용입니다.",
+        "useImap": "이메일 가져오기",
+        "keepFetchedEmailsUnread": "가져온 이메일을 읽지 않은 상태로 유지",
+        "smtpAuthMechanism": "SMTP 인증 메커니즘",
+        "security": "보안",
+        "groupEmailFolder": "그룹 이메일 폴더",
+        "connectedAt": "연결 시간",
+        "excludeFromReply": "답장에서 제외",
+        "isSystem": "시스템 여부"
+    },
+    "tooltips": {
+        "reply": "이메일 보낸 사람에게 이메일이 수신되었음을 알립니다.\n\n반복 방지를 위해 일정 기간 동안 특정 수신자에게 하나의 이메일만 전송됩니다.",
+        "caseDistribution": "장애 처리의 할당 방식입니다. 사용자에게 직접 할당하거나 팀 내에서 할당합니다.",
+        "assignToUser": "장애 처리가 할당될 사용자입니다.",
+        "team": "장애 처리가 할당될 팀입니다.",
+        "teams": "이메일이 할당될 팀입니다.",
+        "addAllTeamUsers": "이메일은 지정된 팀의 모든 사용자의 받은 편지함에 표시됩니다.",
+        "targetUserPosition": "지정된 직위의 사용자에게 장애 처리가 배정됩니다.",
+        "monitoredFolders": "여러 폴더는 쉼표로 구분해야 합니다.",
+        "storeSentEmails": "보낸 이메일은 IMAP 서버에 저장됩니다.",
+        "useSmtp": "이메일을 보내는 기능입니다.",
+        "groupEmailFolder": "수신 이메일을 그룹 폴더에 넣습니다.",
+        "excludeFromReply": "이 계정의 이메일 주소로 보낸 이메일에 답장을 보낼 때 해당 이메일 주소가 참조에 추가되지 않습니다.\n\n이 매개변수를 활성화하면 이메일 전송 권한이 있는 사용자에게 이 계정의 이메일 주소가 노출됩니다.",
+        "isSystem": "시스템 이메일 계정입니다.",
+        "createCase": "수신 이메일에서 자동으로 장애 처리를 생성합니다.",
+        "replyToAddress": "이 이메일 계정으로 응답을 라우팅하려면 이 계정의 이메일 주소를 지정하세요.",
+        "smtpIsShared": "선택한 경우 사용자는 이 SMTP를 사용하여 이메일을 보낼 수 있습니다. 가용성은 그룹 이메일 계정 권한을 통해 역할에 따라 제어됩니다.",
+        "smtpIsForMassEmail": "선택한 경우 대량 이메일에 SMTP를 사용할 수 있습니다."
+    },
+    "links": {
+        "filters": "필터",
+        "emails": "이메일",
+        "assignToUser": "사용자에게 할당",
+        "groupEmailFolder": "그룹 이메일 폴더"
+    },
+    "options": {
+        "status": {
+            "Active": "활성",
+            "Inactive": "비활성"
+        },
+        "caseDistribution": {
+            "": "없음",
+            "Direct-Assignment": "직접 할당",
+            "Round-Robin": "라운드 로빈",
+            "Least-Busy": "업무량이 가장 적은 사용자"
+        },
+        "smtpAuthMechanism": {
+            "plain": "PLAIN",
+            "login": "LOGIN",
+            "crammd5": "CRAM-MD5"
+        },
+        "smtpSecurity": {
+            "SSL": "SSL/TLS",
+            "TLS": "STARTTLS"
+        },
+        "security": {
+            "SSL": "SSL/TLS",
+            "TLS": "STARTTLS"
+        }
+    },
+    "labels": {
+        "Create InboundEmail": "이메일 계정 만들기",
+        "IMAP": "IMAP",
+        "Actions": "작업",
+        "Main": "메인"
+    },
+    "messages": {
+        "couldNotConnectToImap": "IMAP 서버에 연결할 수 없습니다.",
+        "imapNotConnected": "그룹 [IMAP 계정](#InboundEmail/view/{id})에 연결할 수 없습니다."
+    }
+}

@@ -1,9 +1,9 @@
 {
     "labels": {
-        "Create Lead": "Vytvořit akvizici",
+        "Create Lead": "Vytvořit potenciál",
         "Create Contact": "Vytvořit kontakt",
         "Add to Contact": "Přidat ke kontaktu",
-        "Add to Lead": "Přidat k akvizici",
+        "Add to Lead": "Přidat k potenciálu",
         "Create Task": "Vytvořit úkol",
         "Create Case": "Vytvořit servisní požadavek"
     },

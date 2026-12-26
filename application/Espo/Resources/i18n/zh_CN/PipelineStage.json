@@ -1,0 +1,13 @@
+{
+    "labels": {
+        "Create PipelineStage": "创建阶段"
+    },
+    "fields": {
+        "order": "顺序",
+        "pipeline": "管道",
+        "mappedStatus": "映射的状态"
+    },
+    "links": {
+        "pipeline": "管道"
+    }
+}

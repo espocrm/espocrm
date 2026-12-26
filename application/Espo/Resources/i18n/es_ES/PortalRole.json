@@ -13,5 +13,8 @@
         "Create PortalRole": "Crear rol del portal",
         "Scope Level": "Nivel de acceso a entidades",
         "Field Level": "Nivel de acceso a campos"
+    },
+    "messages": {
+        "cannotRemoveWithUsers": "No se puede eliminar el rol porque tiene usuarios."
     }
 }

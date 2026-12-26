@@ -5,7 +5,7 @@
         "level": "レベル",
         "exceptionClass": "例外クラス",
         "file": "ファイル",
-        "line": "ライン",
+        "line": "行",
         "requestMethod": "リクエスト方法",
         "requestResourcePath": "リクエストリソースパス"
     },

@@ -13,49 +13,58 @@
         "createCase": "Skapa ärende",
         "reply": "Autosvar",
         "caseDistribution": "Ärendefördelning",
-        "replyEmailTemplate": "Svara e-postmall",
-        "replyFromAddress": "Svara från adress",
-        "replyToAddress": "Svara till adress",
-        "replyFromName": "Svara från namn",
-        "targetUserPosition": "Mål användarposition",
-        "fetchSince": "Hämtat sedan",
+        "replyEmailTemplate": "E-postmall för svar",
+        "replyFromAddress": "Från-adress för svar",
+        "replyToAddress": "Svara till-adress",
+        "replyFromName": "Från-namn för svar",
+        "targetUserPosition": "Målanvändarens position",
+        "fetchSince": "Hämta sedan",
         "addAllTeamUsers": "För alla teamanvändare",
         "teams": "Team",
-        "sentFolder": "Mappen skickat",
+        "sentFolder": "Mapp för skickat",
         "storeSentEmails": "Lagra skickade e-postmeddelanden",
         "keepFetchedEmailsUnread": "Behåll hämtade E-postmeddelanden som olästa",
+        "connectedAt": "Ansluten den",
+        "excludeFromReply": "Exkludera från svar",
         "useImap": "Hämta e-postmeddelanden",
         "useSmtp": "Använd SMTP",
-        "smtpPort": "STP Port",
-        "smtpAuth": "SMTP-värd",
-        "smtpSecurity": "SMTP säkerhet",
+        "smtpHost": "SMTP-värd",
+        "smtpPort": "SMTP-port",
+        "smtpAuth": "SMTP-autentisering",
+        "smtpSecurity": "SMTP-säkerhet",
         "smtpAuthMechanism": "SMTP-autentiseringsmekanism",
-        "smtpUsername": "SMTP användarnamn",
-        "smtpPassword": "SMTP lösenord",
-        "fromName": "Från namn",
+        "smtpUsername": "SMTP-användarnamn",
+        "smtpPassword": "SMTP-lösenord",
+        "fromName": "Från-namn",
         "smtpIsShared": "SMTP är delad",
-        "smtpIsForMassEmail": "SMTP är för massutskick"
+        "smtpIsForMassEmail": "SMTP är för massutskick",
+        "groupEmailFolder": "Gruppmapp för e-post",
+        "isSystem": "Är system"
     },
     "tooltips": {
+        "isSystem": "Är systemets e-postkonto.",
         "useSmtp": "Möjligheten att skicka e-post.",
         "reply": "Meddela e-postavsändare att deras e-post har mottagits.\n\nEndast ett e-postmeddelande skickas till en viss mottagare under en viss tidsperiod för att förhindra loopning.",
         "createCase": "Skapa ärende automatiskt från inkommande e-postmeddelanden.",
-        "replyToAddress": "Ange e-postadressen för den här brevlådan för att få svar här.",
+        "replyToAddress": "Ange e-postadressen för det här kontot för att svar ska komma till det.",
         "caseDistribution": "Hur ärenden tilldelas. Tilldelas direkt till användaren eller till någon i teamet.",
-        "assignToUser": "Användarcase kommer att tilldelas.",
-        "team": "Teamcase kommer att tilldelas.",
-        "teams": "Teamets e-post kommer att tilldelas.",
-        "targetUserPosition": "Användare med angiven position kommer att distribueras med ärenden.",
+        "assignToUser": "Användare som ärenden tilldelas.",
+        "team": "Team som ärenden tilldelas.",
+        "teams": "Team som e-postmeddelanden tilldelas.",
+        "targetUserPosition": "Ärenden fördelas till användare med den angivna positionen.",
         "addAllTeamUsers": "E-postmeddelanden kommer att visas i inkorgen för alla användare av angivna team.",
-        "monitoredFolders": "Flera mappar ska separeras med komma.",
+        "monitoredFolders": "Flera mappar ska separeras med kommatecken.",
         "smtpIsShared": "Om det är markerat kan användare skicka e-postmeddelanden med denna SMTP. Tillgänglighet styrs av roller via behörigheten för gruppens e-postkonto.",
         "smtpIsForMassEmail": "Om markerat är SMTP tillgängligt för massutskick.",
-        "storeSentEmails": "Skickade e-postmeddelanden lagras på IMAP-servern."
+        "storeSentEmails": "Skickade e-postmeddelanden lagras på IMAP-servern.",
+        "groupEmailFolder": "Lägg inkommande e-postmeddelanden i en gruppmapp.",
+        "excludeFromReply": "När du svarar på e-post som skickats till detta kontos e-postadress läggs dess adress inte till i CC.\n\nObservera att om du aktiverar denna parameter blir kontots e-postadress synlig för användare som har åtkomst att skicka e-post."
     },
     "links": {
         "filters": "Filter",
         "emails": "E-post",
-        "assignToUser": "Tilldela till användare"
+        "assignToUser": "Tilldela till användare",
+        "groupEmailFolder": "Gruppmapp för e-post"
     },
     "options": {
         "status": {
@@ -65,15 +74,17 @@
         "caseDistribution": {
             "": "Ingen",
             "Direct-Assignment": "Direkttilldelning",
+            "Round-Robin": "Turordning",
             "Least-Busy": "Minst upptagen"
         }
     },
     "labels": {
-        "Create InboundEmail": "Skapa e-postadress",
+        "Create InboundEmail": "Skapa e-postkonto",
         "Actions": "Åtgärder",
-        "Main": "Huvud"
+        "Main": "Huvudsakligt"
     },
     "messages": {
-        "couldNotConnectToImap": "Kan inte ansluta till IMAP-server"
+        "couldNotConnectToImap": "Kunde inte ansluta till IMAP-servern",
+        "imapNotConnected": "Kunde inte ansluta till gruppens [IMAP-konto](#InboundEmail/view/{id})."
     }
 }

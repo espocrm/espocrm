@@ -1,13 +1,21 @@
 {
     "fields": {
-        "width": "Bredde (%)",
+        "width": "Bredde",
         "notSortable": "Kan ikke sorteres",
-        "align": "Tilpas",
+        "align": "Justering",
         "panelName": "Panelnavn",
         "style": "Stil",
         "sticked": "Fæstnet",
+        "isMuted": "Dæmpet farve",
         "isLarge": "Stor skriftstørrelse",
-        "dynamicLogicVisible": "Betingelser, som gør panelet synligt"
+        "hidden": "Skjult",
+        "noLabel": "Ingen betegnelse",
+        "dynamicLogicVisible": "Betingelser, som gør panelet synligt",
+        "dynamicLogicStyled": "Betingelser for anvendelse af stil",
+        "tabLabel": "Fanebetegnelse",
+        "tabBreak": "Faneskift",
+        "noteText": "Notattekst",
+        "noteStyle": "Notatstil"
     },
     "options": {
         "align": {
@@ -24,5 +32,24 @@
     },
     "labels": {
         "New panel": "Nyt panel"
+    },
+    "messages": {
+        "alreadyExists": "Layoutet `{name}` findes allerede.",
+        "createInfo": "Brugerdefinerede listelayouts kan bruges af relationspaneler.",
+        "cantBeEmpty": "Layoutet må ikke være tomt.",
+        "fieldsIncompatible": "Felterne kan ikke være i layoutet sammen: {fields}."
+    },
+    "tooltips": {
+        "noteText": "En tekst, der vises i panelet. Markdown understøttes.",
+        "tabBreak": "En separat fane til panelet og alle efterfølgende paneler indtil næste faneskift.",
+        "noLabel": "Vis ikke kolonnens betegnelse i overskriften.",
+        "notSortable": "Deaktiverer muligheden for at sortere efter kolonnen.",
+        "width": "En kolonnebredde. Det anbefales at have én kolonne uden angivet bredde. Normalt bør det være feltet *Navn*.",
+        "sticked": "Panelet vil blive fæstnet til panelet ovenover. Ingen afstand mellem panelerne.",
+        "hiddenPanel": "Det er nødvendigt at klikke på 'vis mere' for at se panelet.",
+        "panelStyle": "Panelets farve.",
+        "dynamicLogicVisible": "Hvis angivet, vil panelet være skjult, medmindre betingelsen er opfyldt.",
+        "dynamicLogicStyled": "En farve vil blive anvendt, hvis en bestemt betingelse er opfyldt. Farven defineres af parameteren *Stil*.",
+        "link": "Hvis markeret, vil feltværdien blive vist som et link til postens detaljevisning. Det bruges normalt til *Navn*-felter."
     }
 }

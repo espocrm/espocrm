@@ -1,22 +1,22 @@
 {
     "fields": {
         "username": "Brugernavn",
-        "ipAddress": "IP adresse",
-        "requestTime": "Forespørgelstid",
+        "ipAddress": "IP-adresse",
+        "requestTime": "Forespørgselstid",
         "createdAt": "Forespurgt",
         "isDenied": "Afvist",
         "denialReason": "Afslagsgrund",
         "user": "Bruger",
-        "authToken": "Auth token oprettet",
-        "requestUrl": "Andmodet URL",
-        "requestMethod": "Forespørgelsmetode",
-        "authTokenIsActive": "Auth token er aktiv",
+        "authToken": "Auth-token oprettet",
+        "requestUrl": "Forespørgsels-URL",
+        "requestMethod": "Forespørgselsmetode",
+        "authTokenIsActive": "Auth-token er aktiv",
         "authenticationMethod": "Godkendelsesmetode"
     },
     "links": {
-        "authToken": "Auth token oprettet",
+        "authToken": "Auth-token oprettet",
         "user": "Bruger",
-        "actionHistoryRecords": "Handlingshistorie"
+        "actionHistoryRecords": "Handlingshistorik"
     },
     "presetFilters": {
         "denied": "Nægtet",
@@ -24,11 +24,14 @@
     },
     "options": {
         "denialReason": {
-            "CREDENTIALS": "Ugyldige legitimationsoplysnigner",
-            "INACTIVE_USER": "Inaktive brugere",
-            "IS_PORTAL_USER": "Portal bruger",
-            "IS_NOT_PORTAL_USER": "Ikke en portal bruger",
-            "USER_IS_NOT_IN_PORTAL": "Bruger er ikke relateret til portalen"
+            "CREDENTIALS": "Ugyldige loginoplysninger",
+            "WRONG_CODE": "Forkert kode",
+            "INACTIVE_USER": "Inaktiv bruger",
+            "IS_PORTAL_USER": "Portalbruger",
+            "IS_NOT_PORTAL_USER": "Ikke en portalbruger",
+            "USER_IS_NOT_IN_PORTAL": "Bruger er ikke relateret til portalen",
+            "IS_SYSTEM_USER": "Er systembruger",
+            "FORBIDDEN": "Forbudt"
         }
     }
 }

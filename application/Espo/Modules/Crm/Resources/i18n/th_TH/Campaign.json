@@ -7,31 +7,31 @@
         "startDate": "วันที่เริ่มต้น",
         "endDate": "วันที่สิ้นสุด",
         "targetLists": "รายการเป้าหมาย",
-        "excludingTargetLists": "ไม่รวมรายการเป้าหมาย",
+        "excludingTargetLists": "รายการเป้าหมายที่ยกเว้น",
         "sentCount": "ส่งแล้ว",
         "openedCount": "เปิดแล้ว",
         "clickedCount": "คลิกแล้ว",
         "optedOutCount": "เลือกไม่ใช้",
-        "bouncedCount": "เด้ง",
+        "bouncedCount": "ตีกลับ",
         "optedInCount": "เลือกใช้",
-        "hardBouncedCount": "เด้งยาก",
-        "softBouncedCount": "นุ่มเด้ง",
-        "leadCreatedCount": "สร้างว่าที่ลูกค้า",
+        "hardBouncedCount": "ตีกลับถาวร",
+        "softBouncedCount": "ตีกลับชั่วคราว",
+        "leadCreatedCount": "ว่าที่ลูกค้าที่สร้าง",
         "revenue": "รายได้",
-        "revenueConverted": "รายได้ (ขายแล้ว)",
+        "revenueConverted": "รายได้ (แปลงแล้ว)",
         "budget": "งบประมาณ",
-        "budgetConverted": "งบประมาณ (ขายแล้ว)",
+        "budgetConverted": "งบประมาณ (แปลงแล้ว)",
         "budgetCurrency": "สกุลเงินของงบประมาณ",
         "contactsTemplate": "เทมเพลตผู้ติดต่อ",
-        "leadsTemplate": "เทมเพลตลูกค้าเป้าหมาย",
-        "accountsTemplate": "เทมเพลตบัญชี",
+        "leadsTemplate": "เทมเพลตว่าที่ลูกค้า",
+        "accountsTemplate": "เทมเพลตลูกค้า",
         "usersTemplate": "เทมเพลตผู้ใช้",
-        "mailMergeOnlyWithAddress": "ข้ามบันทึกโดยไม่กรอกที่อยู่"
+        "mailMergeOnlyWithAddress": "ข้ามบันทึกที่ไม่ได้กรอกที่อยู่"
     },
     "links": {
         "targetLists": "รายการเป้าหมาย",
-        "excludingTargetLists": "ไม่รวมรายการเป้าหมาย",
-        "accounts": "บัญชี",
+        "excludingTargetLists": "รายการเป้าหมายที่ยกเว้น",
+        "accounts": "ลูกค้า",
         "contacts": "ผู้ติดต่อ",
         "leads": "ว่าที่ลูกค้า",
         "opportunities": "โอกาส",
@@ -39,13 +39,14 @@
         "massEmails": "อีเมลจำนวนมาก",
         "trackingUrls": "URL ติดตามผล",
         "contactsTemplate": "เทมเพลตผู้ติดต่อ",
-        "leadsTemplate": "เทมเพลตลูกค้าเป้าหมาย",
-        "accountsTemplate": "เทมเพลตบัญชี",
+        "leadsTemplate": "เทมเพลตว่าที่ลูกค้า",
+        "accountsTemplate": "เทมเพลตลูกค้า",
         "usersTemplate": "เทมเพลตผู้ใช้"
     },
     "options": {
         "type": {
-            "Email": "อีเมล์",
+            "Email": "อีเมล",
+            "Informational Email": "อีเมลให้ข้อมูล",
             "Web": "เว็บ",
             "Television": "โทรทัศน์",
             "Radio": "วิทยุ",
@@ -54,7 +55,7 @@
         },
         "status": {
             "Planning": "การวางแผน",
-            "Active": "คล่องแคล่ว",
+            "Active": "ใช้งานอยู่",
             "Inactive": "ไม่ใช้งาน",
             "Complete": "เสร็จสมบูรณ์"
         }
@@ -63,8 +64,8 @@
         "Create Campaign": "สร้างแคมเปญ",
         "Target Lists": "รายการเป้าหมาย",
         "Statistics": "สถิติ",
-        "hard": "ยาก",
-        "soft": "อ่อนนุ่ม",
+        "hard": "ถาวร",
+        "soft": "ชั่วคราว",
         "Unsubscribe": "ยกเลิกการสมัคร",
         "Mass Emails": "อีเมลจำนวนมาก",
         "Email Templates": "เทมเพลตอีเมล",
@@ -72,14 +73,15 @@
         "Subscribe again": "สมัครสมาชิกอีกครั้ง",
         "Create Target List": "สร้างรายการเป้าหมาย",
         "Mail Merge": "จดหมายเวียน",
-        "Generate Mail Merge PDF": "สร้างจดหมายเวียน PDF"
+        "Generate Mail Merge PDF": "สร้าง PDF จดหมายเวียน"
     },
     "presetFilters": {
-        "active": "คล่องแคล่ว"
+        "active": "ใช้งานอยู่"
     },
     "messages": {
+        "cannotChangeType": "ไม่สามารถเปลี่ยนประเภทได้",
         "unsubscribed": "คุณได้ยกเลิกการสมัครรับข้อมูลจากรายชื่ออีเมลของเรา",
-        "subscribedAgain": "คุณสมัครรับข้อมูลอีกครั้ง"
+        "subscribedAgain": "คุณสมัครรับข้อมูลอีกครั้งแล้ว"
     },
     "tooltips": {
         "targetLists": "เป้าหมายที่ควรได้รับข้อความ",

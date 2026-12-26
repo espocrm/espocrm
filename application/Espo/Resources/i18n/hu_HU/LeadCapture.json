@@ -1,1 +1,65 @@
-{}
+{
+    "fields": {
+        "name": "Név",
+        "campaign": "Kampány",
+        "isActive": "Aktív",
+        "subscribeToTargetList": "Feliratkoztatás céllistára",
+        "subscribeContactToTargetList": "Kapcsolat feliratkoztatása, ha létezik",
+        "targetList": "Céllista",
+        "fieldList": "Adatcsomag mezői",
+        "optInConfirmation": "Kétlépcsős feliratkozás",
+        "optInConfirmationEmailTemplate": "Feliratkozást megerősítő e-mail sablonja",
+        "optInConfirmationLifetime": "Feliratkozás megerősítésének érvényessége (óra)",
+        "optInConfirmationSuccessMessage": "A feliratkozás megerősítése után megjelenő szöveg",
+        "leadSource": "Lead forrása",
+        "apiKey": "API-kulcs",
+        "targetTeam": "Célcsapat",
+        "exampleRequestMethod": "Metódus",
+        "exampleRequestUrl": "URL",
+        "exampleRequestPayload": "Adatcsomag",
+        "exampleRequestHeaders": "Fejlécek",
+        "createLeadBeforeOptInConfirmation": "Lead létrehozása a megerősítés előtt",
+        "skipOptInConfirmationIfSubscribed": "Megerősítés kihagyása, ha a lead már szerepel a céllistán",
+        "smtpAccount": "SMTP-fiók",
+        "inboundEmail": "Csoportos e-mail fiók",
+        "duplicateCheck": "Duplikátumellenőrzés",
+        "phoneNumberCountry": "Telefonos országkód",
+        "fieldParams": "Mezőparaméterek",
+        "formId": "Űrlap azonosítója",
+        "formEnabled": "Webes űrlap",
+        "formUrl": "Űrlap URL-je",
+        "formTitle": "Űrlap címe",
+        "formTheme": "Űrlap témája",
+        "formSuccessText": "Az űrlap beküldése után megjelenő szöveg",
+        "formText": "Az űrlapon megjelenő szöveg",
+        "formSuccessRedirectUrl": "Átirányítási URL az űrlap beküldése után",
+        "formLanguage": "Az űrlap nyelve",
+        "formFrameAncestors": "Az űrlap beágyazására jogosult kiszolgálók",
+        "formCaptcha": "Captcha használata"
+    },
+    "links": {
+        "targetList": "Céllista",
+        "campaign": "Kampány",
+        "optInConfirmationEmailTemplate": "Feliratkozást megerősítő e-mail sablonja",
+        "targetTeam": "Célcsapat",
+        "inboundEmail": "Csoportos e-mail fiók",
+        "logRecords": "Napló"
+    },
+    "labels": {
+        "Create LeadCapture": "Belépési pont létrehozása",
+        "Generate New API Key": "Új API-kulcs generálása",
+        "Request": "Kérés",
+        "Confirm Opt-In": "Feliratkozás megerősítése",
+        "Generate New Form ID": "Új űrlapazonosító generálása",
+        "Web Form": "Webes űrlap"
+    },
+    "messages": {
+        "generateApiKey": "Új API-kulcs létrehozása",
+        "optInConfirmationExpired": "A feliratkozást megerősítő link lejárt.",
+        "optInIsConfirmed": "A feliratkozás megerősítve."
+    },
+    "tooltips": {
+        "formCaptcha": "A Captcha használatához be kell állítania azt itt: **Adminisztráció** > **Integrációk**.",
+        "optInConfirmationSuccessMessage": "A Markdown támogatott."
+    }
+}

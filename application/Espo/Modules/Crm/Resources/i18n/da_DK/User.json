@@ -1,7 +1,8 @@
 {
     "fields": {
-        "acceptanceStatusMeetings": "Accept satus (Møde)",
-        "acceptanceStatusCalls": "Accept status (Opkald)"
+        "acceptanceStatus": "Acceptstatus",
+        "acceptanceStatusMeetings": "Acceptstatus (møder)",
+        "acceptanceStatusCalls": "Acceptstatus (opkald)"
     },
     "links": {
         "targetLists": "Kontaktlister"

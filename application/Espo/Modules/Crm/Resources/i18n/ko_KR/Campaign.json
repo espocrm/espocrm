@@ -1,0 +1,90 @@
+{
+    "fields": {
+        "name": "이름",
+        "description": "설명",
+        "status": "상태",
+        "type": "유형",
+        "startDate": "시작일",
+        "endDate": "종료일",
+        "targetLists": "대상 목록",
+        "excludingTargetLists": "제외 대상 목록",
+        "sentCount": "발송",
+        "openedCount": "열람",
+        "clickedCount": "클릭",
+        "optedOutCount": "수신 거부",
+        "bouncedCount": "반송",
+        "hardBouncedCount": "영구 반송",
+        "softBouncedCount": "일시 반송",
+        "leadCreatedCount": "생성된 잠재 고객",
+        "revenue": "매출",
+        "revenueConverted": "매출(환산)",
+        "budget": "예산",
+        "budgetConverted": "예산(환산)",
+        "contactsTemplate": "담당자 템플릿",
+        "leadsTemplate": "잠재 고객 템플릿",
+        "accountsTemplate": "고객사 템플릿",
+        "usersTemplate": "사용자 템플릿",
+        "mailMergeOnlyWithAddress": "주소가 없는 레코드 제외",
+        "optedInCount": "수신 동의",
+        "budgetCurrency": "예산 통화"
+    },
+    "links": {
+        "targetLists": "대상 목록",
+        "excludingTargetLists": "제외 대상 목록",
+        "accounts": "고객사",
+        "contacts": "담당자",
+        "leads": "잠재 고객",
+        "opportunities": "영업 기회",
+        "campaignLogRecords": "로그",
+        "massEmails": "대량 이메일",
+        "trackingUrls": "추적 URL",
+        "contactsTemplate": "담당자 템플릿",
+        "leadsTemplate": "잠재 고객 템플릿",
+        "accountsTemplate": "고객사 템플릿",
+        "usersTemplate": "사용자 템플릿"
+    },
+    "options": {
+        "type": {
+            "Email": "이메일",
+            "Web": "웹",
+            "Television": "TV",
+            "Radio": "라디오",
+            "Newsletter": "뉴스레터",
+            "Mail": "우편",
+            "Informational Email": "안내 이메일"
+        },
+        "status": {
+            "Planning": "계획 중",
+            "Active": "활성",
+            "Inactive": "비활성",
+            "Complete": "완료"
+        }
+    },
+    "labels": {
+        "Create Campaign": "캠페인 등록",
+        "Target Lists": "대상 목록",
+        "Statistics": "통계",
+        "hard": "영구",
+        "soft": "일시",
+        "Unsubscribe": "수신 거부",
+        "Mass Emails": "대량 이메일",
+        "Email Templates": "이메일 템플릿",
+        "Unsubscribe again": "다시 수신 거부",
+        "Subscribe again": "다시 수신 동의",
+        "Create Target List": "대상 목록 생성",
+        "Mail Merge": "메일 병합",
+        "Generate Mail Merge PDF": "메일 병합 PDF 생성"
+    },
+    "presetFilters": {
+        "active": "활성"
+    },
+    "messages": {
+        "unsubscribed": "메일 수신이 거부되었습니다.",
+        "subscribedAgain": "메일 수신에 다시 동의했습니다.",
+        "cannotChangeType": "유형을 변경할 수 없습니다."
+    },
+    "tooltips": {
+        "targetLists": "메시지를 받을 대상입니다.",
+        "excludingTargetLists": "메시지 발송에서 제외할 대상입니다."
+    }
+}

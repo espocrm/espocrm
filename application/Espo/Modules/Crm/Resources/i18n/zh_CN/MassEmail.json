@@ -5,7 +5,7 @@
         "storeSentEmails": "存储发送的电子邮件",
         "startAt": "开始日期",
         "fromAddress": "发件人地址",
-        "fromName": "发件人",
+        "fromName": "发件人姓名",
         "replyToAddress": "回复地址",
         "replyToName": "回复名称",
         "campaign": "营销活动",
@@ -13,7 +13,7 @@
         "inboundEmail": "邮件帐户",
         "targetLists": "目标列表",
         "excludingTargetLists": "排除目标列表",
-        "optOutEntirely": "完全选择退出",
+        "optOutEntirely": "完全退订",
         "smtpAccount": "SMTP帐户"
     },
     "links": {
@@ -27,7 +27,7 @@
     "options": {
         "status": {
             "Draft": "草稿",
-            "Pending": "待定",
+            "Pending": "待处理",
             "In Process": "处理中",
             "Complete": "完成",
             "Canceled": "已取消",
@@ -43,13 +43,13 @@
     },
     "messages": {
         "selectAtLeastOneTarget": "至少选择一个目标。",
-        "testSent": "测试电子邮件应该发送"
+        "testSent": "测试邮件应已发送"
     },
     "tooltips": {
-        "optOutEntirely": "已取消订阅的收件人的电子邮件地址将被标记为已停用，他们将不会再收到任何群发电子邮件。",
+        "optOutEntirely": "已退订的收件人的邮箱地址将被标记为已退订，他们将不会再收到任何群发邮件。",
         "targetLists": "应该接收消息的目标。",
         "excludingTargetLists": "不应该接收消息的目标。",
-        "storeSentEmails": "邮件将存储在CRM中."
+        "storeSentEmails": "邮件将存储在 CRM 中。"
     },
     "presetFilters": {
         "actual": "启用",

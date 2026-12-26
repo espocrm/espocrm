@@ -8,7 +8,7 @@
         "user": "API Uživatel",
         "entityType": "Typ entity",
         "field": "Pole",
-        "secretKey": "Soukromý klíč",
+        "secretKey": "Tajný klíč",
         "skipOwn": "Přeskočit vlastní"
     },
     "links": {

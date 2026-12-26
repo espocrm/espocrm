@@ -12,13 +12,13 @@
         "emailTemplate": "メールテンプレート",
         "inboundEmail": "メールアカウント",
         "targetLists": "ターゲットリスト",
-        "excludingTargetLists": "ターゲットリストの除外",
+        "excludingTargetLists": "除外するターゲットリスト",
         "optOutEntirely": "完全にオプトアウトする",
         "smtpAccount": "SMTPアカウント"
     },
     "links": {
         "targetLists": "ターゲットリスト",
-        "excludingTargetLists": "ターゲットリストの除外",
+        "excludingTargetLists": "除外するターゲットリスト",
         "queueItems": "キューアイテム",
         "campaign": "キャンペーン",
         "emailTemplate": "メールテンプレート",
@@ -31,7 +31,7 @@
             "In Process": "処理中",
             "Complete": "完了",
             "Canceled": "キャンセル",
-            "Failed": "失敗した"
+            "Failed": "失敗"
         }
     },
     "labels": {
@@ -43,15 +43,16 @@
     },
     "messages": {
         "selectAtLeastOneTarget": "少なくとも 1 つのターゲットを選択してください",
-        "testSent": "送信されるはずのテストメール"
+        "testSent": "テストメールが送信されたはずです"
     },
     "tooltips": {
-        "optOutEntirely": "登録を解除した受信者のメール アドレスはオプトアウトとしてマークされ、今後大量のメールは受信されなくなります",
+        "optOutEntirely": "登録を解除した受信者のメールアドレスはオプトアウトとしてマークされ、今後一括メールは配信されなくなります",
         "targetLists": "メッセージを受信するターゲット",
         "excludingTargetLists": "メッセージを受信してはいけないターゲット",
         "storeSentEmails": "メールは CRM に保存されます"
     },
     "presetFilters": {
+        "actual": "アクティブ",
         "complete": "完了"
     }
 }

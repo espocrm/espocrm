@@ -2,7 +2,7 @@
     "options": {
         "job": {
             "ProcessMassEmail": "Αποστολή μαζικών email",
-            "ControlKnowledgeBaseArticleStatus": "Έλεγχος Κατάστασης Άρθρου Βάσης Γνώσεων"
+            "ControlKnowledgeBaseArticleStatus": "Έλεγχος Κατάστασης Άρθρων Γνωσιακής Βάσης"
         }
     }
 }

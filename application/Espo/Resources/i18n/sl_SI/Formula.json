@@ -1,10 +1,10 @@
 {
     "labels": {
         "Check Syntax": "Preverite sintakso",
-        "Run": "Teči"
+        "Run": "Zaženi"
     },
     "fields": {
-        "target": "Tarča",
+        "target": "Cilj",
         "targetType": "Ciljna vrsta",
         "script": "Skripta",
         "output": "Izhod",
@@ -15,7 +15,8 @@
         "runError": "Napaka.",
         "checkSyntaxSuccess": "Sintaksa je pravilna.",
         "checkSyntaxError": "Sintaksna napaka.",
-        "emptyScript": "Skript je prazen."
+        "emptyScript": "Skript je prazen.",
+        "checkSyntaxErrorPosition": "Vrstica: `{line}`\nStolpec: `{column}`"
     },
     "tooltips": {
         "output": "Natisnite vrednosti s funkcijo `output\\printLine`."

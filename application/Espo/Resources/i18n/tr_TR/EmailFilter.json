@@ -4,11 +4,13 @@
         "to": "Kime",
         "subject": "Konu",
         "bodyContains": "Mesaj İçeriği",
+        "bodyContainsAll": "Mesajın Tümünü İçerdiği",
         "action": "Eylem",
-        "isGlobal": "Küresel mi",
+        "isGlobal": "Genel mi?",
         "emailFolder": "Klasör",
         "groupEmailFolder": "Grup Eposta Klasörü",
-        "markAsRead": "Okundu olarak işaretle"
+        "markAsRead": "Okundu olarak işaretle",
+        "skipNotification": "Bildirimi Atla"
     },
     "links": {
         "emailFolder": "Klasör",
@@ -20,15 +22,19 @@
     },
     "options": {
         "action": {
+            "None": "Yok",
             "Skip": "Yoksay",
-            "Move to Folder": "Klasöre Yaz"
+            "Move to Folder": "Klasöre Koy",
+            "Move to Group Folder": "Grup Klasörüne Koy"
         }
     },
     "tooltips": {
         "name": "Filtreye açıklayıcı bir ad verin.",
-        "bodyContains": "E-postanın gövdesi belirtilen kelimeleri veya cümleleri içerir.",
-        "from": "Belirtilen adreslere eposta gönderilir. İhtiyaç yok ise boş bırakın. Joker karakter de kullanabilirsiniz *.",
-        "to": "Belirtilen adrese gönderilen epostalar. Gerekirse boş bırakın. Joker karakteri * kullanabilirsiniz.",
+        "subject": "Joker karakter (`*`) kullanın: \n\n * `metin*` – metin ile başlar\n * `*metin*` – metni içerir\n * `*metin` – metin ile biter",
+        "bodyContains": "Eposta gövdesi, belirtilen kelime veya ifadelerden herhangi birini içerir.",
+        "bodyContainsAll": "Eposta gövdesi, belirtilen kelime veya ifadelerin tümünü içerir.",
+        "from": "Belirtilen adresten gönderilen epostalar filtrelenir. Gerekli değilse boş bırakın. Joker karakter (`*`) kullanabilirsiniz.",
+        "to": "Belirtilen adrese gönderilen epostalar filtrelenir. Gerekli değilse boş bırakın. Joker karakter (`*`) kullanabilirsiniz.",
         "isGlobal": "Bu filtre, sisteme gelen tüm e-postalara uygulanır."
     }
 }

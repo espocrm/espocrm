@@ -2,23 +2,27 @@
     "fields": {
         "action": "Azione",
         "actionDate": "Data",
+        "data": "Dati",
         "campaign": "Campagna",
-        "parent": "Obiettivo",
+        "parent": "Destinatario",
         "object": "Oggetto",
         "application": "Applicazione",
-        "queueItem": "Articolo in coda",
+        "queueItem": "Elemento in coda",
+        "stringData": "Dati Stringa",
+        "stringAdditionalData": "Dati Aggiuntivi Stringa",
         "isTest": "È un Test"
     },
     "links": {
-        "queueItem": "Articolo in coda",
+        "queueItem": "Elemento in coda",
         "parent": "Genitore",
-        "object": "Oggetto"
+        "object": "Oggetto",
+        "campaign": "Campagna"
     },
     "options": {
         "action": {
             "Sent": "Inviato",
             "Opened": "Aperto",
-            "Opted Out": "Cancella",
+            "Opted Out": "Disiscritto",
             "Bounced": "Respinto",
             "Clicked": "Cliccato",
             "Lead Created": "Lead Creato",
@@ -31,7 +35,7 @@
     "presetFilters": {
         "sent": "Inviato",
         "opened": "Aperto",
-        "optedOut": "Cancellati",
+        "optedOut": "Disiscritti",
         "optedIn": "Iscritto",
         "bounced": "Respinto",
         "clicked": "Cliccato",

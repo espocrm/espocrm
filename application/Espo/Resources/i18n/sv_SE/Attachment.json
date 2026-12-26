@@ -7,15 +7,17 @@
         "field": "Fält",
         "sourceId": "Käll-ID",
         "storage": "Lagring",
-        "size": "Storlek (bytes)"
+        "size": "Storlek (bytes)",
+        "isBeingUploaded": "Laddas upp"
     },
     "options": {
         "role": {
             "Attachment": "Bilaga",
-            "Inline Attachment": "Inline bilaga",
-            "Import File": "Importera fil",
-            "Export File": "Exportera fil",
-            "Mail Merge": "Sammanslagning av e-post"
+            "Inline Attachment": "Infogad bilaga",
+            "Import File": "Importfil",
+            "Export File": "Exportfil",
+            "Mail Merge": "Kopplad utskrift",
+            "Mass Pdf": "Mass-PDF"
         }
     },
     "insertFromSourceLabels": {

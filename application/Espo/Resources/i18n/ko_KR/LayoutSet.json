@@ -1,0 +1,9 @@
+{
+    "fields": {
+        "layoutList": "레이아웃"
+    },
+    "labels": {
+        "Create LayoutSet": "레이아웃 세트 생성",
+        "Edit Layouts": "레이아웃 편집"
+    }
+}

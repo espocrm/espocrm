@@ -4,13 +4,14 @@
         "version": "版本",
         "description": "描述",
         "isInstalled": "已安裝",
-        "checkVersionUrl": "潛在客戶抓取入口點"
+        "checkVersionUrl": "用於檢查新版本的網址"
     },
     "labels": {
-        "Uninstall": "卸載",
+        "Uninstall": "解除安裝",
         "Install": "安裝"
     },
     "messages": {
-        "uninstalled": "附加元件 {name} 已卸載"
+        "uninstalled": "附加元件 {name} 已解除安裝",
+        "fileExceedsMaxUploadSize": "檔案大小超過上傳上限 {maxSize}。請考慮增加 `post_max_size` 或透過命令列安裝附加元件。"
     }
 }

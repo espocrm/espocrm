@@ -1,0 +1,44 @@
+{
+    "fields": {
+        "name": "이름",
+        "description": "설명",
+        "entryCount": "항목 수",
+        "campaigns": "캠페인",
+        "endDate": "종료일",
+        "targetLists": "대상 목록",
+        "includingActionList": "포함",
+        "excludingActionList": "제외",
+        "optedOutCount": "수신 거부 수",
+        "targetStatus": "대상 상태",
+        "isOptedOut": "수신 거부 여부",
+        "sourceCampaign": "유입 캠페인",
+        "category": "카테고리"
+    },
+    "links": {
+        "accounts": "고객사",
+        "contacts": "담당자",
+        "leads": "잠재 고객",
+        "campaigns": "캠페인",
+        "massEmails": "대량 이메일",
+        "category": "카테고리"
+    },
+    "options": {
+        "type": {
+            "Email": "이메일",
+            "Web": "웹",
+            "Television": "TV",
+            "Radio": "라디오",
+            "Newsletter": "뉴스레터"
+        },
+        "targetStatus": {
+            "Opted Out": "수신 거부",
+            "Listed": "목록 포함"
+        }
+    },
+    "labels": {
+        "Create TargetList": "대상 목록 생성",
+        "Opted Out": "수신 거부",
+        "Cancel Opt-Out": "수신 거부 취소",
+        "Opt-Out": "수신 거부"
+    }
+}

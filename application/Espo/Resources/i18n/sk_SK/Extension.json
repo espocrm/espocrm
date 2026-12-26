@@ -3,13 +3,15 @@
         "name": "Názov",
         "version": "Verzia",
         "description": "Popis",
-        "isInstalled": "Nainštalovaný"
+        "isInstalled": "Nainštalovaný",
+        "checkVersionUrl": "URL na kontrolu nových verzií"
     },
     "labels": {
-        "Uninstall": "Odinštalovaný",
+        "Uninstall": "Odinštalovať",
         "Install": "Inštalovať"
     },
     "messages": {
-        "uninstalled": "Rozšírenie {name} bolo odinštalované"
+        "uninstalled": "Rozšírenie {name} bolo odinštalované",
+        "fileExceedsMaxUploadSize": "Veľkosť súboru presahuje maximálnu veľkosť nahrávania {maxSize}. Zvážte zvýšenie hodnoty `post_max_size` alebo nainštalujte rozšírenie cez CLI."
     }
 }

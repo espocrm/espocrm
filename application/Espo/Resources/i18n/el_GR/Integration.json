@@ -1,19 +1,26 @@
 {
     "fields": {
-        "enabled": "Ενεργοποιήθηκε",
-        "clientId": "Κωδικός πελάτη",
-        "clientSecret": "Μυστικός πελάτης",
-        "redirectUri": "Ανακατεύθυνση",
-        "apiKey": "API key"
+        "enabled": "Ενεργοποιημένο",
+        "clientId": "Client ID",
+        "clientSecret": "Client Secret",
+        "redirectUri": "URI Ανακατεύθυνσης",
+        "apiKey": "Κλειδί API",
+        "siteKey": "Κλειδί Ιστότοπου",
+        "secretKey": "Μυστικό Κλειδί",
+        "scoreThreshold": "Κατώφλι Βαθμολογίας",
+        "mapId": "ID Χάρτη"
     },
     "titles": {
-        "GoogleMaps": "Χάρτες Google"
+        "GoogleMaps": "Χάρτες Google",
+        "GoogleReCaptcha": "Google reCAPTCHA"
     },
     "messages": {
-        "selectIntegration": "Επιλέξτε μια ενοποίηση από το μενού.",
+        "selectIntegration": "Επιλέξτε μια ενσωμάτωση από το μενού.",
         "noIntegrations": "Δεν υπάρχουν ενσωματώσεις."
     },
     "help": {
-        "Google": "**Αποκτήστε τα OAuth 2.0 credentials απο την Developers Console της Google.**\n\nΕπισκεφθείτε την [Google Developers Console](https://console.developers.google.com/project) για να προμηθευτείτε τα OAuth 2.0 credentials , όπως το Client Secret και το Client ID που είναι γνωστά και στην Google και στην αφαρμογη του EspoCRM."
+        "GoogleReCaptcha": "Αποκτήστε το Κλειδί Ιστότοπου και το Μυστικό Κλειδί από την [Google](https://www.google.com/recaptcha/).",
+        "Google": "**Αποκτήστε διαπιστευτήρια OAuth 2.0 από το Google Developers Console.**\n\nΕπισκεφθείτε το [Google Developers Console](https://console.developers.google.com/project) για να αποκτήσετε διαπιστευτήρια OAuth 2.0, όπως Client ID και Client Secret, που είναι γνωστά τόσο στην Google όσο και στην εφαρμογή EspoCRM.",
+        "GoogleMaps": "Αποκτήστε κλειδί API [εδώ](https://developers.google.com/maps/documentation/javascript/get-api-key)."
     }
 }

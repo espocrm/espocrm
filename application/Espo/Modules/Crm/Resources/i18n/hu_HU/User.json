@@ -1,10 +1,10 @@
 {
     "fields": {
-        "acceptanceStatus": "Átvételi állapot",
-        "acceptanceStatusMeetings": "Átvételi állapot (ülések)",
-        "acceptanceStatusCalls": "Átvételi állapot (hívások)"
+        "acceptanceStatus": "Elfogadási állapot",
+        "acceptanceStatusMeetings": "Elfogadási állapot (találkozók)",
+        "acceptanceStatusCalls": "Elfogadási állapot (hívások)"
     },
     "links": {
-        "targetLists": "Céllista"
+        "targetLists": "Céllisták"
     }
 }

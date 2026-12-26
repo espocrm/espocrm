@@ -1,1 +1,22 @@
-{}
+{
+    "labels": {
+        "Create Webhook": "Webhook létrehozása"
+    },
+    "fields": {
+        "event": "Esemény",
+        "url": "URL",
+        "isActive": "Aktív",
+        "user": "API-felhasználó",
+        "entityType": "Entitástípus",
+        "field": "Mező",
+        "secretKey": "Titkos kulcs",
+        "skipOwn": "Sajátok kihagyása"
+    },
+    "links": {
+        "user": "Felhasználó",
+        "queueItems": "Várólista-elemek"
+    },
+    "tooltips": {
+        "skipOwn": "Ne küldje el, ha az eseményt a webhookot birtokló felhasználó váltotta ki."
+    }
+}

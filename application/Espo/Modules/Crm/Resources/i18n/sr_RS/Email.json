@@ -1,10 +1,13 @@
 {
     "labels": {
-        "Create Lead": "Napraviti izvor",
-        "Create Contact": "Napraviti kontakt",
-        "Add to Contact": "Dodaj u Kontakt",
-        "Add to Lead": "Dodaj u Izvor",
-        "Create Task": "Napraviti zadatak",
-        "Create Case": "Napraviti predmet"
+        "Create Lead": "Napravi potencijalnog klijenta",
+        "Create Contact": "Napravi kontakt",
+        "Add to Contact": "Dodaj kontaktu",
+        "Add to Lead": "Dodaj potencijalnom klijentu",
+        "Create Task": "Napravi zadatak",
+        "Create Case": "Napravi predmet"
+    },
+    "fields": {
+        "tasks": "Zadaci"
     }
 }

@@ -1,0 +1,16 @@
+{
+    "labels": {
+        "Create OAuthAccount": "Vytvoriť OAuth účet",
+        "Connection": "Pripojenie"
+    },
+    "fields": {
+        "provider": "Poskytovateľ",
+        "hasAccessToken": "Má prístupový token",
+        "user": "Používateľ",
+        "providerIsActive": "Poskytovateľ je aktívny",
+        "data": "Dáta"
+    },
+    "links": {
+        "provider": "Poskytovateľ"
+    }
+}

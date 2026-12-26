@@ -1,14 +1,14 @@
 {
     "labels": {
-        "Create EmailTemplateCategory": "Lav kategori",
+        "Create EmailTemplateCategory": "Opret kategori",
         "Manage Categories": "Administrer kategorier",
-        "EmailTemplates": "Email skabelon"
+        "EmailTemplates": "Emailskabeloner"
     },
     "fields": {
-        "order": "Ordre",
-        "childList": "Børneliste"
+        "order": "Rækkefølge",
+        "childList": "Underordnet liste"
     },
     "links": {
-        "emailTemplates": "Email skabelon"
+        "emailTemplates": "Emailskabeloner"
     }
 }

@@ -1,0 +1,1 @@
+Hatırlatma: {{{entityTypeLowerFirst}}} '{{{name}}}'

@@ -1,33 +1,54 @@
 {
     "fields": {
         "name": "Név",
-        "body": "Test",
+        "body": "Törzs",
+        "entityType": "Entitástípus",
         "header": "Fejléc",
-        "footer": "Lábjegyzet",
-        "leftMargin": "Bal margó",
+        "footer": "Lábléc",
+        "leftMargin": "Bal oldali margó",
         "topMargin": "Felső margó",
-        "rightMargin": "Jobb margó",
+        "rightMargin": "Jobb oldali margó",
         "bottomMargin": "Alsó margó",
-        "printFooter": "Nyomtatási Lábléc",
-        "variables": "Szabad helyfoglalók",
+        "printFooter": "Lábléc nyomtatása",
+        "printHeader": "Fejléc nyomtatása",
+        "footerPosition": "Lábléc helyzete",
+        "headerPosition": "Fejléc helyzete",
+        "variables": "Elérhető helyőrzők",
         "pageOrientation": "Oldal tájolása",
-        "pageFormat": "Papírformátum"
+        "pageFormat": "Papírformátum",
+        "pageWidth": "Oldal szélessége (mm)",
+        "pageHeight": "Oldal magassága (mm)",
+        "fontFace": "Betűtípus",
+        "title": "Cím",
+        "style": "Stílus",
+        "status": "Állapot",
+        "filename": "Fájlnév"
     },
     "labels": {
         "Create Template": "Sablon létrehozása"
     },
     "options": {
+        "status": {
+            "Active": "Aktív",
+            "Inactive": "Inaktív"
+        },
         "pageOrientation": {
-            "Portrait": "portré",
-            "Landscape": "Tájkép"
+            "Portrait": "Álló",
+            "Landscape": "Fekvő"
+        },
+        "pageFormat": {
+            "Custom": "Egyéni"
         },
         "placeholders": {
+            "pagebreak": "Oldaltörés",
             "today": "Ma (dátum)",
             "now": "Most (dátum-idő)"
         }
     },
     "tooltips": {
-        "footer": "Használja a {pageNumber} gombot az oldalszám nyomtatásához.",
-        "variables": "Másolja be a szükséges helyőrzőt a fejlécre, a testre vagy a láblécre."
+        "body": "Lásd a [dokumentációt](https://docs.espocrm.com/user-guide/printing-to-pdf/#templates).\n\nA jelölőkód pontos szerkesztéséhez használja a Kódnézetet.\n\nTovábbi címkeattribútumok:\n- `x-if`\n- `iterate`",
+        "filename": "Opcionális fájlnév. Az entitás attribútumai helyőrzőként használhatók.\n\nTovábbi helyőrző:\n- `{{today}}`\n\nPélda:\n`Document_{{today}}_{{name}}`",
+        "footer": "Használja a {pageNumber} helyőrzőt az oldalszám nyomtatásához.",
+        "variables": "Másolja be a szükséges helyőrzőt a fejlécbe, a törzsbe vagy a láblécbe."
     }
 }

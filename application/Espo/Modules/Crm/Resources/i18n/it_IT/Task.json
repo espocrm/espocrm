@@ -26,18 +26,18 @@
             "Started": "Iniziato",
             "Completed": "Completato",
             "Canceled": "Annullato",
-            "Deferred": "Prorogare"
+            "Deferred": "Prorogato"
         },
         "priority": {
-            "Low": "Basso",
+            "Low": "Bassa",
             "Normal": "Normale",
-            "High": "Alto",
+            "High": "Alta",
             "Urgent": "Urgente"
         }
     },
     "labels": {
         "Create Task": "Crea Compito",
-        "Complete": "Completato",
+        "Complete": "Completa",
         "overdue": "In Ritardo"
     },
     "presetFilters": {

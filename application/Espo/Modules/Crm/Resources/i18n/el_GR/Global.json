@@ -1,17 +1,21 @@
 {
     "links": {
-        "parent": "Γονείς",
+        "parent": "Γονικό",
         "contacts": "Επαφές",
         "opportunities": "Ευκαιρίες",
         "leads": "Δυνητικοί Πελάτες",
+        "meetings": "Συναντήσεις",
         "calls": "Κλήσεις",
         "tasks": "Εργασίες",
+        "emails": "Email",
         "accounts": "Εταιρίες",
         "cases": "Υποθέσεις",
         "documents": "Έγγραφα",
         "account": "Εταιρία",
         "opportunity": "Ευκαιρία",
-        "contact": "Επαφή"
+        "contact": "Επαφή",
+        "meetingsChildren": "Θυγατρικές Συναντήσεις",
+        "callsChildren": "Θυγατρικές Κλήσεις"
     },
     "scopeNames": {
         "Account": "Εταιρία",
@@ -19,7 +23,7 @@
         "Lead": "Δυνητικός πελάτης",
         "Target": "Στόχος",
         "Opportunity": "Ευκαιρία",
-        "Meeting": "Συνάντηση (meeting)",
+        "Meeting": "Συνάντηση",
         "Calendar": "Ημερολόγιο",
         "Call": "Κλήση",
         "Task": "Εργασία",
@@ -27,14 +31,15 @@
         "Document": "Έγγραφο",
         "DocumentFolder": "Φάκελος Εγγράφων",
         "Campaign": "Καμπάνια",
-        "TargetList": "Λίστα στόχου",
-        "MassEmail": "Μαζικά email",
+        "TargetList": "Λίστα Στόχων",
+        "MassEmail": "Μαζικό Email",
         "EmailQueueItem": "Στοιχείο Ουράς Email",
-        "CampaignTrackingUrl": "Σύνδεσμοι Παρακολούθησης",
+        "CampaignTrackingUrl": "Σύνδεσμος Παρακολούθησης",
         "Activities": "Δραστηριότητες",
         "KnowledgeBaseArticle": "Άρθρο Γνωσιακής Βάσης",
         "KnowledgeBaseCategory": "Κατηγορία Γνωσιακής Βάσης",
-        "CampaignLogRecord": "Εγγραφή Αρχείου Καταγραφής Καμπάνιας"
+        "CampaignLogRecord": "Εγγραφή Αρχείου Καταγραφής Καμπάνιας",
+        "TargetListCategory": "Κατηγορία Λιστών Στόχων"
     },
     "scopeNamesPlural": {
         "Account": "Εταιρίες",
@@ -42,7 +47,7 @@
         "Lead": "Δυνητικοί Πελάτες",
         "Target": "Στόχοι",
         "Opportunity": "Ευκαιρίες",
-        "Meeting": "Συναντήσεις (meetings)",
+        "Meeting": "Συναντήσεις",
         "Calendar": "Ημερολόγιο",
         "Call": "Κλήσεις",
         "Task": "Εργασίες",
@@ -57,7 +62,8 @@
         "Activities": "Δραστηριότητες",
         "KnowledgeBaseArticle": "Γνωσιακή Βάση",
         "KnowledgeBaseCategory": "Κατηγορίες θεμάτων Γνωσιακής Βάσης",
-        "CampaignLogRecord": "Εγγραφές Αρχείου Καταγραφής Καμπάνιας"
+        "CampaignLogRecord": "Εγγραφές Αρχείου Καταγραφής Καμπάνιας",
+        "TargetListCategory": "Κατηγορίες Λιστών Στόχων"
     },
     "dashlets": {
         "Leads": "Οι Δυνητικοί μου Πελάτες",
@@ -66,11 +72,11 @@
         "Cases": "Οι Υποθέσεις Μου",
         "Calendar": "Ημερολόγιο",
         "Calls": "Οι κλήσεις μου",
-        "Meetings": "Τα meetings μου",
+        "Meetings": "Οι συναντήσεις μου",
         "OpportunitiesByStage": "Ευκαιρίες ανά στάδιο",
-        "OpportunitiesByLeadSource": "Ευκαιρίες ανά πηγή δημιουργίας Επαφών",
+        "OpportunitiesByLeadSource": "Ευκαιρίες ανά Πηγή Δυνητικού Πελάτη",
         "SalesByMonth": "Πωλήσεις ανά μήνα",
-        "SalesPipeline": "Κανάλι πωλήσεων",
+        "SalesPipeline": "Pipeline Πωλήσεων",
         "Activities": "Οι δραστηριότητες μου"
     },
     "labels": {
@@ -81,7 +87,7 @@
         "Activities": "Δραστηριότητες",
         "History": "Ιστορικό",
         "Attendees": "Συμμετέχοντες",
-        "Schedule Meeting": "Προγραμματισμός Meeting",
+        "Schedule Meeting": "Προγραμματισμός Συνάντησης",
         "Schedule Call": "Προγραμματισμός Κλήσης",
         "Compose Email": "Σύνταξη email",
         "Log Meeting": "Καταγραφή συνάντησης",
@@ -110,7 +116,21 @@
         "shippingAddressPostalCode": "Τ.Κ. (αποστολής)",
         "shippingAddressMap": "Χάρτης (αποστολής)"
     },
+    "options": {
+        "reminderTypes": {
+            "Popup": "Αναδυόμενο παράθυρο",
+            "Email": "Email"
+        }
+    },
+    "notificationMessages": {
+        "eventAttendee": "{user} σας πρόσθεσε στο {entityType} {entity}"
+    },
     "streamMessages": {
-        "eventConfirmationAcceptedThis": "{invitee} αποδέχτηκε την συμμετοχή."
+        "eventConfirmationAccepted": "{invitee} αποδέχτηκε τη συμμετοχή στο {entityType} {entity}",
+        "eventConfirmationDeclined": "{invitee} απέρριψε τη συμμετοχή στο {entityType} {entity}",
+        "eventConfirmationTentative": "{invitee} δεν έχει επιβεβαιώσει οριστικά τη συμμετοχή στο {entityType} {entity}",
+        "eventConfirmationAcceptedThis": "{invitee} αποδέχτηκε τη συμμετοχή",
+        "eventConfirmationDeclinedThis": "{invitee} απέρριψε τη συμμετοχή",
+        "eventConfirmationTentativeThis": "{invitee} δεν έχει επιβεβαιώσει οριστικά τη συμμετοχή"
     }
 }

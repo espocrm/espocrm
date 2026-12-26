@@ -10,44 +10,75 @@
         "currencyList": "Para Birimi Listesi",
         "language": "Dil",
         "exportDelimiter": "Dışa Aktarma Sınırlayıcısı",
-        "receiveAssignmentEmailNotifications": "Ödev sırasında eposta bildirimleri",
-        "receiveMentionEmailNotifications": "Yayınlarda bahsedilen bildirimlerle ilgili eposta bildirimleri",
+        "receiveAssignmentEmailNotifications": "Atama yapıldığında eposta bildirimleri",
+        "receiveMentionEmailNotifications": "Gönderilerde bahsedilmelerle ilgili eposta bildirimleri",
         "receiveStreamEmailNotifications": "Yayınlar ve durum güncellemeleri ile ilgili eposta bildirimleri",
-        "autoFollowEntityTypeList": "Oto-Takip",
+        "assignmentNotificationsIgnoreEntityTypeList": "Uygulama içi atama bildirimleri",
+        "assignmentEmailNotificationsIgnoreEntityTypeList": "Eposta atama bildirimleri",
+        "reactionNotifications": "Tepkiler hakkında uygulama içi bildirimler",
+        "reactionNotificationsNotFollowed": "Takip edilmeyen kayıtlar için tepki bildirimleri",
+        "notificationGrouping": "Bildirimleri grupla",
+        "notificationSound": "Bildirim Sesi",
+        "autoFollowEntityTypeList": "Genel Otomatik Takip",
         "signature": "Eposta İmzası",
         "dashboardTabList": "Sekme Listesi",
         "tabList": "Sekme Listesi",
         "defaultReminders": "Ön Tanımlı Hatırlatıcılar",
+        "defaultRemindersTask": "Görevler için Varsayılan Hatırlatıcılar",
         "theme": "Tema",
+        "pageContentWidth": "İçerik Genişliği",
+        "recordContentWidth": "Kayıt İçeriği Genişliği",
         "useCustomTabList": "Özel Sekme Listesi",
+        "addCustomTabs": "Özel Sekmeler Ekle",
         "emailReplyToAllByDefault": "Ön Tanımlı Olarak Tümünü Yanıtla",
         "dashboardLayout": "Kontrol Paneli Düzeni",
         "dashboardLocked": "Kontrol Panelini Kilitle",
-        "emailReplyForceHtml": "HTML'de Yanıtla Epostasını Yanıtla",
-        "doNotFillAssignedUserIfNotRequired": "Gerekli değilse, Atanmış Kullanıcıyı doldurmayın",
-        "followEntityOnStreamPost": "Akışta yayınlandıktan sonra varlığı otomatik olarak takip etme",
+        "emailReplyForceHtml": "Epostaları HTML olarak yanıtla",
+        "doNotFillAssignedUserIfNotRequired": "Kayıt oluştururken atanmış kullanıcıyı önceden doldurma",
+        "followEntityOnStreamPost": "Akışta gönderi yazdıktan sonra kaydı otomatik takip et",
         "followCreatedEntities": "Oluşturulan kayıtları otomatik takip et",
         "followCreatedEntityTypeList": "Belirli varlık türlerinin kayıtlarını otomatik takip et",
+        "followAsCollaborator": "Ortak çalışan olarak eklendiğimde otomatik takip et",
         "emailUseExternalClient": "Harici bir eposta istemcisi kullanın",
-        "textSearchStoringDisabled": "Metin filtre saklamayı devre dışı bırak"
+        "textSearchStoringDisabled": "Metin filtre saklamayı devre dışı bırak",
+        "calendarSlotDuration": "Takvim Zaman Aralığı Süresi",
+        "calendarScrollHour": "Takvimin Kaydırılacağı Saat"
     },
     "options": {
         "weekStart": {
             "0": "Pazar",
             "1": "Pazartesi"
+        },
+        "pageContentWidth": {
+            "": "Normal",
+            "Wide": "Geniş",
+            "Full": "Tam"
+        },
+        "recordContentWidth": {
+            "": "Normal",
+            "Wide": "Geniş",
+            "Full": "Tam"
         }
     },
     "labels": {
         "Notifications": "Bildirimler",
         "User Interface": "Kullanıcı Arayüzü",
-        "Misc": "Tür",
-        "Locale": "Ayarlar",
+        "Misc": "Diğer",
+        "Locale": "Yerel Ayarlar",
         "Reset Dashboard to Default": "Panoyu Varsayılan Ayarlara Sıfırla"
     },
     "tooltips": {
-        "autoFollowEntityTypeList": "Kullanıcı, seçili varlık türlerinin tüm yeni kayıtlarını otomatik olarak izleyecek, akışta bilgi görecek ve bildirim alacaktır.",
-        "doNotFillAssignedUserIfNotRequired": "Kayıt oluştururken atanan kullanıcı, zorunlu olmadıkça kendi kullanıcısıyla doldurulmaz.",
+        "pageContentWidth": "İçerik alanının maksimum genişliği. Normal, daha kolay göz gezdirmeyi sağlarken Geniş, listelerde daha fazla sütun görüntülenmesine olanak tanır.",
+        "recordContentWidth": "Kayıt detay görünümü alanının maksimum genişliği. Tam, sayfanın tüm içerik alanını kaplar.",
+        "addCustomTabs": "İşaretlenirse, özel sekmeler varsayılan sekmelere eklenir. Aksi halde varsayılan sekmeler yerine özel sekmeler kullanılır.",
+        "autoFollowEntityTypeList": "Seçili varlık türlerinin (herhangi bir kullanıcı tarafından oluşturulan) TÜM yeni kayıtlarını otomatik olarak takip edin. Böylece akışta bilgileri görebilir ve sistemdeki tüm kayıtlar hakkında bildirim alabilirsiniz.",
+        "doNotFillAssignedUserIfNotRequired": "Yeni kayıt oluştururken atanmış kullanıcı alanı kendi kullanıcınızla önceden doldurulmaz. Atanmış kullanıcı alanı zorunluysa bu parametrenin etkisi yoktur.",
         "followCreatedEntities": "Yeni kayıtlar oluşturulduğunda, başka bir kullanıcıya atansa bile otomatik olarak takip edilecektir.",
         "followCreatedEntityTypeList": "Seçilen varlık türlerinin yeni kayıtları oluşturulduğunda, başka bir kullanıcıya atansa bile otomatik olarak takip edilecektir."
+    },
+    "tabFields": {
+        "label": "Etiket",
+        "iconClass": "Simge",
+        "color": "Renk"
     }
 }

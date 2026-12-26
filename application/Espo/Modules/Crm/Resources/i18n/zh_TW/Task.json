@@ -7,26 +7,28 @@
         "dateEnd": "截止日期",
         "dateStartDate": "開始日期 (全天)",
         "dateEndDate": "結束日期 (全天)",
-        "priority": "優先",
+        "priority": "優先順序",
         "description": "描述",
-        "isOverdue": "是否過期",
+        "isOverdue": "已逾期",
         "account": "帳戶",
         "dateCompleted": "完成日期",
         "attachments": "附件",
-        "reminders": "提醒事項",
-        "contact": "帳戶"
+        "reminders": "提醒",
+        "contact": "聯絡人",
+        "originalEmail": "原始電子郵件"
     },
     "links": {
         "attachments": "附件",
-        "account": "聯繫",
-        "contact": "從電子郵件地址"
+        "account": "帳戶",
+        "contact": "聯絡人",
+        "email": "電子郵件"
     },
     "options": {
         "status": {
             "Not Started": "尚未開始",
             "Started": "已開始",
             "Completed": "已完成",
-            "Canceled": "取消",
+            "Canceled": "已取消",
             "Deferred": "遞延"
         },
         "priority": {
@@ -42,10 +44,13 @@
         "overdue": "逾期"
     },
     "presetFilters": {
-        "actual": "實際",
+        "actual": "進行中",
         "completed": "已完成",
         "deferred": "遞延",
         "todays": "今天的",
         "overdue": "逾期"
+    },
+    "nameOptions": {
+        "replyToEmail": "回覆電子郵件"
     }
 }

@@ -1,14 +1,15 @@
 {
     "fields": {
         "name": "Navn",
+        "website": "Websted",
         "phoneNumber": "Telefon",
         "billingAddress": "Betalingsadresse",
         "shippingAddress": "Leveringsadresse",
         "description": "Beskrivelse",
-        "sicCode": "Sic Kode",
-        "industry": "Industri",
+        "sicCode": "SIC-kode",
+        "industry": "Branche",
         "contactRole": "Titel",
-        "contactIsInactive": "inaktiv",
+        "contactIsInactive": "Inaktiv",
         "campaign": "Kampagne",
         "targetLists": "Kontaktlister",
         "targetList": "Kontaktliste",
@@ -16,6 +17,7 @@
     },
     "links": {
         "contacts": "Kontakter",
+        "contactsPrimary": "Kontakter (primære)",
         "opportunities": "Muligheder",
         "cases": "Sager",
         "documents": "Dokumenter",
@@ -45,19 +47,19 @@
             "Biotechnology": "Bioteknologi",
             "Building Materials & Equipment": "Byggematerialer og Boligudstyr",
             "Chemical": "Kemiindustri",
-            "Construction": "Konstruktion",
-            "Computer": "Komputer",
+            "Construction": "Byggeri",
             "Defense": "Forsvar",
             "Creative": "Kreativ",
             "Culture": "Kultur",
+            "Consulting": "Rådgivning",
             "Education": "Uddannelse",
             "Electronics": "Elektronik",
-            "Electric Power": "Elektroenergi",
+            "Electric Power": "Elforsyning",
             "Energy": "Energi",
             "Entertainment & Leisure": "Underholdning og Fritid",
             "Finance": "Finanssektoren",
             "Food & Beverage": "Føde- og Drikkevarer",
-            "Grocery": "Detailhandel",
+            "Grocery": "Dagligvarer",
             "Hospitality": "Hotel og Restaurant",
             "Healthcare": "Sundhed",
             "Insurance": "Forsikring",
@@ -66,10 +68,11 @@
             "Mass Media": "Massemedier",
             "Mining": "Mineindustri",
             "Music": "Musik",
-            "Publishing": "Medien",
+            "Publishing": "Forlagsvirksomhed",
             "Petroleum": "Olieindustri",
             "Real Estate": "Ejendom",
-            "Support": "Service",
+            "Retail": "Detailhandel",
+            "Shipping": "Fragt",
             "Sports": "Sport",
             "Technology": "Teknologi",
             "Telecommunications": "Telekommunikation",
@@ -85,11 +88,14 @@
     "labels": {
         "Create Account": "Opret Konto",
         "Copy Billing": "Kopier Betalingsadresse",
-        "Set Primary": "Sæt primær"
+        "Set Primary": "Angiv som primær"
     },
     "presetFilters": {
         "customers": "Kunder",
         "partners": "Partnere",
         "recentlyCreated": "Nyligt Oprettet"
+    },
+    "tabs": {
+        "Account": "Konto"
     }
 }

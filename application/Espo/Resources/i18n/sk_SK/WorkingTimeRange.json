@@ -1,1 +1,31 @@
-{}
+{
+    "labels": {
+        "Create WorkingTimeRange": "Vytvoriť výnimku",
+        "Calendars": "Kalendáre"
+    },
+    "fields": {
+        "timeRanges": "Rozvrh",
+        "dateStart": "Dátum začiatku",
+        "dateEnd": "Dátum konca",
+        "type": "Typ",
+        "calendars": "Kalendáre",
+        "users": "Používatelia"
+    },
+    "links": {
+        "calendars": "Kalendáre",
+        "users": "Používatelia"
+    },
+    "options": {
+        "type": {
+            "Non-working": "Nepracovný",
+            "Working": "Pracovný"
+        }
+    },
+    "presetFilters": {
+        "actual": "Aktuálne"
+    },
+    "tooltips": {
+        "calendars": "Kalendáre, na ktoré sa má výnimka vzťahovať. Výnimka sa použije pre všetkých používateľov vybraných kalendárov.\n\nPole ponechajte prázdne, ak sa má výnimka vzťahovať len na konkrétnych používateľov.",
+        "users": "Konkrétni používatelia, na ktorých sa má výnimka vzťahovať."
+    }
+}

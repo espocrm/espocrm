@@ -7,10 +7,10 @@
         "billingAddress": "Fatura Adresi",
         "shippingAddress": "Teslimat Adresi",
         "description": "Açıklama",
-        "sicCode": "Firma Kodu",
+        "sicCode": "SIC Kodu",
         "industry": "Sektör",
         "type": "Tür",
-        "contactRole": "Başlık",
+        "contactRole": "Unvan",
         "contactIsInactive": "Pasif",
         "campaign": "Kampanya",
         "targetLists": "Hedef Listeler",
@@ -38,7 +38,7 @@
             "Customer": "Müşteri",
             "Investor": "Yatırımcı",
             "Partner": "Ortak",
-            "Reseller": "Satıcı"
+            "Reseller": "Bayi"
         },
         "industry": {
             "Aerospace": "Havacılık",
@@ -65,11 +65,11 @@
             "Finance": "Finans",
             "Food & Beverage": "Gıda",
             "Grocery": "Bakkal",
-            "Hospitality": "Ağırlama",
+            "Hospitality": "Konaklama ve Ağırlama",
             "Healthcare": "Sağlık Hizmeti",
             "Insurance": "Sigortacılık",
             "Legal": "Hukuk",
-            "Manufacturing": "Imalat",
+            "Manufacturing": "İmalat",
             "Mass Media": "Kitle İletişim Araçları",
             "Mining": "Madencilik",
             "Music": "Müzik",
@@ -80,28 +80,32 @@
             "Retail": "Perakende",
             "Shipping": "Nakliye",
             "Service": "Hizmet",
-            "Support": "Destek ",
+            "Support": "Destek",
             "Sports": "Spor",
             "Software": "Yazılım",
             "Technology": "Teknoloji",
             "Telecommunications": "Telekomünikasyon",
-            "Television": "Televizyon!",
+            "Television": "Televizyon",
             "Testing, Inspection & Certification": "Test, Muayene ve Belgelendirme",
             "Transportation": "Taşımacılık",
             "Travel": "Seyahat",
-            "Venture Capital": "Yatırımcı",
+            "Venture Capital": "Girişim Sermayesi",
             "Wholesale": "Toptan",
             "Water": "Su"
         }
     },
     "labels": {
-        "Create Account": "Firma Oluştur",
-        "Copy Billing": "Faturalamayı Kopyala",
+        "Create Account": "Hesap Oluştur",
+        "Copy Billing": "Fatura Adresini Kopyala",
         "Set Primary": "Birincil Yap"
     },
     "presetFilters": {
         "customers": "Müşteriler",
-        "partners": "İş Ortaklarımı",
+        "partners": "İş Ortakları",
         "recentlyCreated": "Yakın Zamanda Oluşturuldu"
+    },
+    "tabs": {
+        "Account": "Hesap",
+        "Support": "Destek"
     }
 }

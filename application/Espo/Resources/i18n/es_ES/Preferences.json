@@ -32,7 +32,7 @@
         "addCustomTabs": "Agregar pestañas personalizadas",
         "emailReplyToAllByDefault": "Correo: responder a todos por defecto",
         "dashboardLayout": "Diseño del escritorio",
-        "dashboardLocked": "Bloquear el tablero",
+        "dashboardLocked": "Bloquear el escritorio",
         "emailReplyForceHtml": "Correo: responder en formato HTML",
         "doNotFillAssignedUserIfNotRequired": "No precompletar usuario asignado en la creación de registros",
         "followEntityOnStreamPost": "Seguimiento automático después de publicar en la historia",
@@ -51,7 +51,7 @@
         },
         "pageContentWidth": {
             "": "Normal",
-            "Wide": "Ancho",
+            "Wide": "Amplio",
             "Full": "Completo"
         },
         "recordContentWidth": {

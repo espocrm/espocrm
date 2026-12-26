@@ -7,23 +7,26 @@
         "parent": "Meta",
         "object": "Objekat",
         "application": "Aplikacija",
-        "queueItem": "U redu čekanja",
-        "stringData": "String podatci",
-        "stringAdditionalData": "String dodatnih podataka"
+        "queueItem": "Stavka u redu čekanja",
+        "stringData": "Tekstualni podaci",
+        "stringAdditionalData": "Dodatni tekstualni podaci",
+        "isTest": "Test"
     },
     "links": {
-        "queueItem": "U redu čekanja",
-        "parent": "Roditelj",
-        "object": "Objekat"
+        "queueItem": "Stavka u redu čekanja",
+        "parent": "Nadređeni",
+        "object": "Objekat",
+        "campaign": "Kampanja"
     },
     "options": {
         "action": {
             "Sent": "Poslato",
-            "Opened": "Otvorna",
-            "Opted Out": "Ne želi",
-            "Bounced": "bounced",
+            "Opened": "Otvoreno",
+            "Opted Out": "Odjavljeno",
+            "Bounced": "Odbijeno",
             "Clicked": "Kliknuto",
-            "Lead Created": "Izvor kreiran"
+            "Lead Created": "Kreiran potencijalni klijent",
+            "Opted In": "Prijavljeno"
         }
     },
     "labels": {
@@ -31,10 +34,11 @@
     },
     "presetFilters": {
         "sent": "Poslato",
-        "opened": "Otvorena",
-        "optedOut": "Ne želi",
-        "bounced": "bounced",
+        "opened": "Otvoreno",
+        "optedOut": "Odjavljeno",
+        "optedIn": "Prijavljeno",
+        "bounced": "Odbijeno",
         "clicked": "Kliknuto",
-        "leadCreated": "Izvor Kreiran"
+        "leadCreated": "Kreiran potencijalni klijent"
     }
 }

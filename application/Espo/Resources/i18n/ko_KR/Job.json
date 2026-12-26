@@ -1,0 +1,30 @@
+{
+    "fields": {
+        "status": "상태",
+        "executeTime": "실행 시간",
+        "attempts": "남은 시도 횟수",
+        "failedAttempts": "실패한 시도",
+        "scheduledJob": "예약된 작업",
+        "data": "데이터",
+        "scheduledJobJob": "예약된 작업 이름",
+        "executedAt": "실행 날짜",
+        "startedAt": "시작 날짜",
+        "targetType": "대상 유형",
+        "targetId": "대상 ID",
+        "number": "번호",
+        "queue": "큐",
+        "job": "백그라운드 작업",
+        "group": "그룹",
+        "className": "클래스 이름",
+        "targetGroup": "대상 그룹",
+        "pid": "PID"
+    },
+    "options": {
+        "status": {
+            "Pending": "대기",
+            "Success": "성공",
+            "Running": "실행 중",
+            "Failed": "실패"
+        }
+    }
+}

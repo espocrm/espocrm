@@ -2,7 +2,7 @@
     "fields": {
         "billingAddress": "Adresa za naplatu",
         "shippingAddress": "Adresa za dostavu",
-        "website": "Sajt"
+        "website": "Web stranica"
     },
     "links": {
         "meetings": "Sastanci",

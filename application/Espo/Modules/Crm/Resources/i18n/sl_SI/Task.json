@@ -1,52 +1,54 @@
 {
     "fields": {
         "name": "Ime",
-        "parent": "starš",
+        "parent": "Nadrejeni zapis",
         "status": "Stanje",
-        "dateStart": "Začetek datuma",
+        "dateStart": "Datum začetka",
         "dateEnd": "Datum zapadlosti",
         "dateStartDate": "Datum začetka (ves dan)",
-        "dateEndDate": "Konec datuma (ves dan)",
+        "dateEndDate": "Datum konca (ves dan)",
         "priority": "Prioriteta",
         "description": "Opis",
         "isOverdue": "Je zamujen",
-        "account": "račun",
+        "account": "Podjetje",
         "dateCompleted": "Datum dokončanja",
-        "attachments": "priloge",
+        "attachments": "Priloge",
         "reminders": "Opomniki",
-        "contact": "Kontakt"
+        "contact": "Kontakt",
+        "originalEmail": "Izvirna e-pošta"
     },
     "links": {
-        "attachments": "priloge",
-        "account": "račun",
+        "attachments": "Priloge",
+        "account": "Podjetje",
         "contact": "Kontakt",
-        "email": "E-naslov"
+        "email": "E-pošta"
     },
     "options": {
         "status": {
             "Not Started": "Ni se začelo",
             "Started": "Začelo",
             "Completed": "Dokončano",
-            "Canceled": "Prekinjeno",
+            "Canceled": "Preklicano",
             "Deferred": "Odloženo"
         },
         "priority": {
             "Low": "Nizka",
-            "Normal": "normalno",
-            "High": "visoko",
-            "Urgent": "Nujno"
+            "Normal": "Normalna",
+            "High": "Visoka",
+            "Urgent": "Nujna"
         }
     },
     "labels": {
         "Create Task": "Ustvari nalogo",
-        "Complete": "Popolna",
-        "overdue": "zapadel"
+        "Complete": "Dokončaj",
+        "overdue": "zapadlo"
     },
     "presetFilters": {
+        "actual": "Odprto",
         "completed": "Dokončano",
+        "deferred": "Odloženo",
         "todays": "Današnji",
-        "overdue": "Zamujen rok",
-        "deferred": "Odloženo"
+        "overdue": "Zamujen rok"
     },
     "nameOptions": {
         "replyToEmail": "Odgovor na e-pošto"

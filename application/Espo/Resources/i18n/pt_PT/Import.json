@@ -45,15 +45,15 @@
         "Next": "Seguinte",
         "Step 1": "Passo 1",
         "Step 2": "Passo 2",
-        "Double Quote": "Citação dupla",
-        "Single Quote": "Citação única",
+        "Double Quote": "Aspas",
+        "Single Quote": "Plicas",
         "Imported": "Importado",
         "Duplicates": "Duplicados",
         "Skip searching for duplicates": "Ignorar pesquisa por duplicatas",
         "Timezone": "Fuso horário",
         "Remove Import Log": "Remover log de importação",
         "New Import": "Nova importação",
-        "Import Results": "Importar Resultados",
+        "Import Results": "Resultados da importação",
         "Run Manually": "Correr de forma manual",
         "Silent Mode": "Modo silencioso",
         "Export": "Exportar"
@@ -107,6 +107,6 @@
     },
     "tooltips": {
         "manualMode": "Se marcado, terá de executar a importação manualmente desde a linha de comandos. O comando será mostrado após configurar a importação. ",
-        "silentMode": "A maioria dos scripts será ignorada após a execução. As notas de transmissão não serão criadas. A importação será executada mais rapidamente"
+        "silentMode": "A maioria dos scripts executados após a gravação será ignorada e as notas do fluxo não serão criadas. A importação será executada mais rapidamente."
     }
 }

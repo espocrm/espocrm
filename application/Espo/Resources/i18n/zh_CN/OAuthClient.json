@@ -1,0 +1,43 @@
+{
+    "labels": {
+        "Create OAuthClient": "注册 OAuth 客户端"
+    },
+    "fields": {
+        "status": "状态",
+        "clientType": "客户端类型",
+        "identifier": "客户端 ID",
+        "redirectUris": "重定向 URI",
+        "scopes": "范围"
+    },
+    "links": {
+        "secrets": "客户端密钥"
+    },
+    "options": {
+        "clientType": {
+            "Confidential": "机密",
+            "Public": "公开"
+        },
+        "status": {
+            "Active": "启用",
+            "Inactive": "未启用"
+        }
+    },
+    "strings": {
+        "allow": "允许访问",
+        "authorizationCodes": "授权码",
+        "accessTokens": "访问令牌",
+        "refreshTokens": "刷新令牌",
+        "revoke": "撤销"
+    },
+    "scopeDescriptions": {
+        "Global": "访问所有内容。",
+        "GlobalAdmin": "访问所有内容（管理功能除外）。",
+        "Admin": "访问管理功能。"
+    },
+    "tooltips": {
+        "scopes": "特殊范围：\n\n- `Global` – 授予除 Admin 之外的所有可能范围。\n- `Admin` – 管理功能。仅适用于管理员用户。如果管理员用户没有此范围，其管理功能将被移除。"
+    },
+    "messages": {
+        "allowAccessInfo": "**{clientName}** 希望以 *{username}* 的身份访问 **{applicationName}**。授予访问权限后，您将允许 {clientName} 访问下列范围。"
+    }
+}

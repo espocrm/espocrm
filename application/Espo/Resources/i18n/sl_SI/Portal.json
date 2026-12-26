@@ -8,32 +8,38 @@
         "isActive": "Je aktiven",
         "isDefault": "Je privzeto",
         "tabList": "Seznam zavihkov",
+        "applicationName": "Ime aplikacije",
         "quickCreateList": "Seznam za hitro ustvarjanje",
         "theme": "Tema",
         "language": "Jezik",
-        "dashboardLayout": "Postavitev armaturne plošče",
+        "dashboardLayout": "Postavitev nadzorne plošče",
         "dateFormat": "Format datuma",
         "timeFormat": "Format časa",
         "timeZone": "Časovni pas",
         "weekStart": "Prvi dan v tednu",
         "defaultCurrency": "Privzeta valuta",
+        "layoutSet": "Nabor postavitev",
+        "authenticationProvider": "Ponudnik avtentikacije",
         "customUrl": "URL po meri",
         "customId": "ID po meri",
-        "layoutSet": "Nabor postavitve"
+        "authTokenLifetime": "Življenjska doba žetona za avtorizacijo (ure)",
+        "authTokenMaxIdleTime": "Največji čas nedejavnosti žetona za avtorizacijo (ure)"
     },
     "links": {
         "users": "Uporabniki",
         "portalRoles": "Vloge",
-        "notes": "Opombe",
-        "layoutSet": "Nabor postavitve"
+        "layoutSet": "Nabor postavitev",
+        "authenticationProvider": "Ponudnik avtentikacije",
+        "notes": "Opombe"
     },
     "tooltips": {
+        "layoutSet": "Omogoča uporabo postavitev, ki se razlikujejo od standardnih.",
         "portalRoles": "Določene vloge portala bodo uporabljene za vse uporabnike tega portala."
     },
     "labels": {
         "Create Portal": "Ustvari portal",
         "User Interface": "Uporabniški vmesnik",
         "General": "Splošno",
-        "Settings": "nastavitve"
+        "Settings": "Nastavitve"
     }
 }

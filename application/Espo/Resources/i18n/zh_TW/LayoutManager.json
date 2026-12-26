@@ -1,14 +1,22 @@
 {
     "fields": {
-        "width": "寬  (%)",
-        "link": "鏈接",
+        "width": "寬度",
+        "link": "連結",
         "notSortable": "無法排序",
         "align": "對齊",
         "panelName": "面板名稱",
         "style": "樣式",
-        "sticked": "己黏貼",
-        "isLarge": "停用範圍顏色",
-        "dynamicLogicVisible": "按最後到達階段分組"
+        "sticked": "貼齊頂端",
+        "isMuted": "柔和色彩",
+        "isLarge": "大字型",
+        "hidden": "隱藏",
+        "noLabel": "無標籤",
+        "dynamicLogicVisible": "使面板顯示的條件",
+        "dynamicLogicStyled": "套用樣式的條件",
+        "tabLabel": "分頁標籤",
+        "tabBreak": "分頁分隔",
+        "noteText": "附註文字",
+        "noteStyle": "附註樣式"
     },
     "options": {
         "align": {
@@ -19,16 +27,32 @@
             "default": "預設",
             "success": "成功",
             "danger": "危險",
-            "info": "訊息",
+            "info": "資訊",
             "warning": "警告",
             "primary": "主要"
         }
     },
     "labels": {
-        "New panel": "配置",
-        "Layout": "細節 (導覧)"
+        "New panel": "新面板",
+        "Layout": "版面配置"
+    },
+    "messages": {
+        "alreadyExists": "版面配置 `{name}` 已存在。",
+        "createInfo": "自訂清單版面配置可用於關係面板。",
+        "cantBeEmpty": "版面配置不能為空。",
+        "fieldsIncompatible": "以下欄位不能同時出現在版面配置中：{fields}。"
     },
     "tooltips": {
-        "link": "不要顯示自己的記錄"
+        "noteText": "要在面板中顯示的文字。支援 Markdown。",
+        "tabBreak": "此面板及其後所有面板 (直到下一個分頁分隔) 使用獨立的分頁。",
+        "noLabel": "不在標題列中顯示欄標籤。",
+        "notSortable": "停用依此欄排序的功能。",
+        "width": "欄寬。建議保留一欄不指定寬度，通常應為*名稱*欄位。",
+        "sticked": "此面板將貼齊上方的面板，面板之間沒有間隙。",
+        "hiddenPanel": "需要點選「顯示更多」才能看到此面板。",
+        "panelStyle": "面板的顏色。",
+        "dynamicLogicVisible": "如果設定，則面板將隱藏，除非符合條件。",
+        "dynamicLogicStyled": "符合特定條件時將套用顏色。顏色由*樣式*參數定義。",
+        "link": "如果勾選，欄位值將顯示為指向記錄詳細資料檢視的連結。通常用於*名稱*欄位。"
     }
 }

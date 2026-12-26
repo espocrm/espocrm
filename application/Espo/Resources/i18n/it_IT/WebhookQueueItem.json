@@ -4,9 +4,9 @@
         "target": "Destinazione",
         "data": "Dati",
         "status": "Stato",
-        "processedAt": "Elaborato",
+        "processedAt": "Elaborato il",
         "attempts": "Tentativi",
-        "processAt": "Elaborazione"
+        "processAt": "Elabora il"
     },
     "options": {
         "status": {

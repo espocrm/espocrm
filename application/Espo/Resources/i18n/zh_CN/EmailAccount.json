@@ -6,47 +6,71 @@
         "username": "用户名",
         "password": "密码",
         "port": "端口",
-        "monitoredFolders": "监视的文件夹",
-        "fetchSince": "获取从",
+        "monitoredFolders": "监控的文件夹",
+        "security": "安全",
+        "fetchSince": "获取起始日期",
         "emailAddress": "邮件地址",
         "sentFolder": "发送文件夹",
         "storeSentEmails": "存储发送的邮件",
         "keepFetchedEmailsUnread": "保持获取的邮件为未读",
         "emailFolder": "放入文件夹",
+        "connectedAt": "连接时间",
         "useImap": "获取邮件",
         "useSmtp": "使用SMTP",
         "smtpHost": "SMTP主机",
         "smtpPort": "SMTP端口",
         "smtpAuth": "SMTP授权",
         "smtpSecurity": "SMTP安全协议",
+        "smtpAuthMechanism": "SMTP 验证机制",
         "smtpUsername": "SMTP用户名",
-        "smtpPassword": "SMTP密码"
+        "smtpPassword": "SMTP密码",
+        "folderMap": "文件夹映射"
     },
     "links": {
         "filters": "筛选器",
-        "emails": "邮箱"
+        "emails": "邮件"
     },
     "options": {
         "status": {
             "Active": "启用",
             "Inactive": "未启用"
+        },
+        "smtpAuthMechanism": {
+            "plain": "PLAIN",
+            "login": "LOGIN",
+            "crammd5": "CRAM-MD5"
+        },
+        "smtpSecurity": {
+            "SSL": "SSL/TLS",
+            "TLS": "STARTTLS"
+        },
+        "security": {
+            "SSL": "SSL/TLS",
+            "TLS": "STARTTLS"
         }
     },
     "labels": {
         "Create EmailAccount": "创建邮件帐户",
+        "IMAP": "IMAP",
         "Main": "主要",
         "Test Connection": "测试连接",
-        "Send Test Email": "发送编辑邮件",
-        "SMTP": "简单邮件传输协议"
+        "Send Test Email": "发送测试邮件",
+        "SMTP": "SMTP"
     },
     "presetFilters": {
         "active": "启用"
     },
     "messages": {
+        "resetFetchData": "将从指定日期开始重新获取邮件。现有邮件不会重复。",
+        "noFolder": "映射的文件夹不存在。",
         "couldNotConnectToImap": "无法连接到IMAP服务器",
-        "connectionIsOk": "连接正常"
+        "connectionIsOk": "连接正常",
+        "imapNotConnected": "无法连接到 [IMAP 帐户](#EmailAccount/view/{id})。"
     },
     "tooltips": {
+        "useSmtp": "发送邮件的功能。",
+        "emailAddress": "用户记录（已指派用户）应具有相同的邮箱地址，才能使用此邮件帐户发送邮件。",
+        "monitoredFolders": "选择要导入的 IMAP 文件夹。您也可以将其映射到 Espo 文件夹。\n\n您可以添加“已发送”文件夹，以同步从外部邮件客户端发送的邮件。",
         "storeSentEmails": "发送的电子邮件将存储在IMAP服务器上,电子邮件地址字段应该与将要发送的电子邮件地址匹配。"
     }
 }

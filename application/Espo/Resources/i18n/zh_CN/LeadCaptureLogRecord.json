@@ -1,11 +1,14 @@
 {
     "fields": {
-        "number": "号码",
+        "number": "编号",
         "data": "数据",
         "target": "目标",
+        "leadCapture": "潜在客户捕获",
+        "createdAt": "录入时间",
         "isCreated": "潜在客户已创建"
     },
     "links": {
+        "leadCapture": "潜在客户捕获",
         "target": "目标"
     }
 }

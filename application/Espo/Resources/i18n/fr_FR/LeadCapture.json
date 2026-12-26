@@ -9,9 +9,9 @@
         "fieldList": "Champs de charge utile",
         "optInConfirmation": "Double opt-in",
         "optInConfirmationEmailTemplate": "Modèle d'e-mail de confirmation d'adhésion",
-        "optInConfirmationLifetime": "Opt-in confirmation à vie (heures)",
+        "optInConfirmationLifetime": "Durée de validité de la confirmation d'adhésion (heures)",
         "optInConfirmationSuccessMessage": "Texte à afficher après la confirmation d'adhésion",
-        "leadSource": "Source principale",
+        "leadSource": "Source du prospect",
         "apiKey": "clé API",
         "targetTeam": "Équipe cible",
         "exampleRequestMethod": "Méthode",
@@ -21,7 +21,7 @@
         "skipOptInConfirmationIfSubscribed": "Ignorer la confirmation si le prospect est déjà dans la liste des cibles",
         "smtpAccount": "Compte SMTP",
         "inboundEmail": "Compte de messagerie de groupe",
-        "duplicateCheck": "Contrôle en double",
+        "duplicateCheck": "Contrôle des doublons",
         "phoneNumberCountry": "Indicatif téléphonique national",
         "fieldParams": "Paramètres du champ",
         "formId": "Formulaire ID",
@@ -41,7 +41,8 @@
         "campaign": "Campagne",
         "optInConfirmationEmailTemplate": "Modèle d'e-mail de confirmation d'adhésion",
         "targetTeam": "Équipe cible",
-        "inboundEmail": "Compte de messagerie de groupe"
+        "inboundEmail": "Compte de messagerie de groupe",
+        "logRecords": "Journal"
     },
     "labels": {
         "Create LeadCapture": "Créer un point d'entrée",

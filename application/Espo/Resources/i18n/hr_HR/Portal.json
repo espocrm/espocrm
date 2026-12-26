@@ -1,33 +1,43 @@
 {
     "fields": {
-        "name": "Ime",
+        "name": "Naziv",
+        "logo": "Logo",
+        "companyLogo": "Logo",
         "url": "URL adresa",
         "portalRoles": "Uloge",
         "isActive": "Aktivan",
-        "isDefault": "Je podrazumijevano",
+        "isDefault": "Zadani",
         "tabList": "Lista kartica",
-        "quickCreateList": "Lista za brzo pravljenje",
+        "applicationName": "Naziv aplikacije",
+        "quickCreateList": "Lista za brzo kreiranje",
         "theme": "Tema",
         "language": "Jezik",
-        "dashboardLayout": "Kontrolna tabela raspored",
+        "dashboardLayout": "Izgled radne površine",
         "dateFormat": "Format datuma",
         "timeFormat": "Format vremena",
         "timeZone": "Vremenska zona",
         "weekStart": "Prvi dan tjedna",
-        "defaultCurrency": "Uobičajena valuta",
+        "defaultCurrency": "Zadana valuta",
+        "layoutSet": "Skup izgleda",
+        "authenticationProvider": "Pružatelj autentikacije",
         "customUrl": "Prilagođeni URL",
-        "customId": "Prilagođeni ID"
+        "customId": "Prilagođeni ID",
+        "authTokenLifetime": "Trajanje pristupnog tokena (sati)",
+        "authTokenMaxIdleTime": "Maksimalno vrijeme neaktivnosti pristupnog tokena (sati)"
     },
     "links": {
         "users": "Korisnici",
         "portalRoles": "Uloge",
+        "layoutSet": "Skup izgleda",
+        "authenticationProvider": "Pružatelj autentikacije",
         "notes": "Bilješke"
     },
     "tooltips": {
-        "portalRoles": "Navedene Portal Uloge će se primijeniti na sve korisnike ovog portala."
+        "layoutSet": "Omogućuje izglede koji se razlikuju od standardnih.",
+        "portalRoles": "Navedene uloge za portal primijenit će se na sve korisnike ovog portala."
     },
     "labels": {
-        "Create Portal": "Napravite portal",
+        "Create Portal": "Napravi portal",
         "User Interface": "Korisničko sučelje",
         "General": "Općenito",
         "Settings": "Postavke"

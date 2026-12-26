@@ -1,8 +1,22 @@
 {
     "labels": {
-        "Create Webhook": "Δημιουργία Webhook "
+        "Create Webhook": "Δημιουργία Webhook"
     },
     "fields": {
-        "entityType": "Τύπος Οντότητας"
+        "event": "Συμβάν",
+        "url": "URL",
+        "isActive": "Είναι Ενεργό",
+        "user": "Χρήστης API",
+        "entityType": "Τύπος Οντότητας",
+        "field": "Πεδίο",
+        "secretKey": "Μυστικό Κλειδί",
+        "skipOwn": "Παράλειψη Δικών του"
+    },
+    "links": {
+        "user": "Χρήστης",
+        "queueItems": "Στοιχεία Ουράς"
+    },
+    "tooltips": {
+        "skipOwn": "Να μην αποστέλλεται αν το συμβάν προκλήθηκε από τον χρήστη στον οποίο ανήκει το webhook."
     }
 }

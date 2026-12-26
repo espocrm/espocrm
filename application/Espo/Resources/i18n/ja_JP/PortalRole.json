@@ -1,6 +1,6 @@
 {
     "fields": {
-        "exportPermission": "輸出許可",
+        "exportPermission": "エクスポート権限",
         "massUpdatePermission": "一括更新権限",
         "data": "データ",
         "fieldData": "フィールドデータ"
@@ -13,5 +13,8 @@
         "Create PortalRole": "ポータルロールの作成",
         "Scope Level": "スコープレベル",
         "Field Level": "フィールドレベル"
+    },
+    "messages": {
+        "cannotRemoveWithUsers": "ユーザーが割り当てられているため、ロールを削除できません"
     }
 }

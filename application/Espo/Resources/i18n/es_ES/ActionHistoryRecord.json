@@ -22,7 +22,7 @@
     "options": {
         "action": {
             "read": "Leer",
-            "update": "Guardar",
+            "update": "Actualizar",
             "delete": "Eliminar",
             "create": "Crear"
         }

@@ -2,9 +2,9 @@
     "labels": {
         "Create DocumentFolder": "ドキュメントフォルダを作成",
         "Manage Categories": "フォルダの管理",
-        "Documents": "文書"
+        "Documents": "ドキュメント"
     },
     "links": {
-        "documents": "文書"
+        "documents": "ドキュメント"
     }
 }

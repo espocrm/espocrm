@@ -14,9 +14,10 @@
         "role": {
             "Attachment": "Вкладення",
             "Inline Attachment": "Вбудоване вкладення",
-            "Import File": "Імпортувати файл",
-            "Export File": "Експортувати файл",
-            "Mail Merge": "Злиття листів"
+            "Import File": "Файл імпорту",
+            "Export File": "Файл експорту",
+            "Mail Merge": "Злиття листів",
+            "Mass Pdf": "Масовий PDF"
         }
     },
     "insertFromSourceLabels": {

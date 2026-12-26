@@ -2,30 +2,33 @@
     "fields": {
         "name": "名稱",
         "status": "狀態",
-        "host": "主辦",
-        "username": "使用者名",
+        "host": "主機",
+        "username": "使用者名稱",
         "password": "密碼",
-        "port": "埠",
-        "monitoredFolders": "關注資料夾",
-        "fetchSince": "最後抓取",
+        "port": "連接埠",
+        "monitoredFolders": "監控的資料夾",
+        "security": "安全性",
+        "fetchSince": "擷取起始日期",
         "emailAddress": "電子郵件地址",
-        "sentFolder": "寄件備份",
-        "storeSentEmails": "存放己發送郵件",
-        "keepFetchedEmailsUnread": "保持抓取信件未讀",
+        "sentFolder": "寄件備份資料夾",
+        "storeSentEmails": "儲存已傳送的電子郵件",
+        "keepFetchedEmailsUnread": "保持擷取的電子郵件為未讀",
         "emailFolder": "放入資料夾",
-        "useImap": "上傳中",
+        "connectedAt": "連線時間",
+        "useImap": "擷取電子郵件",
         "useSmtp": "使用SMTP",
         "smtpHost": "SMTP主機",
-        "smtpPort": "SMTP埠",
+        "smtpPort": "SMTP 連接埠",
         "smtpAuth": "SMTP驗證",
-        "smtpSecurity": "SMTP安全",
-        "smtpAuthMechanism": "純文字",
-        "smtpUsername": "SMTP登入",
-        "smtpPassword": "SMTP密碼"
+        "smtpSecurity": "SMTP 安全性",
+        "smtpAuthMechanism": "SMTP 驗證機制",
+        "smtpUsername": "SMTP 使用者名稱",
+        "smtpPassword": "SMTP密碼",
+        "folderMap": "資料夾對應"
     },
     "links": {
         "filters": "過濾器",
-        "emails": "電子信箱"
+        "emails": "電子郵件"
     },
     "options": {
         "status": {
@@ -33,23 +36,41 @@
             "Inactive": "停用"
         },
         "smtpAuthMechanism": {
-            "plain": "登錄",
-            "login": "CRAM-MD5",
-            "crammd5": "接受哪種文件類型。可以添加自定義項目。"
+            "plain": "PLAIN",
+            "login": "LOGIN",
+            "crammd5": "CRAM-MD5"
+        },
+        "smtpSecurity": {
+            "SSL": "SSL/TLS",
+            "TLS": "STARTTLS"
+        },
+        "security": {
+            "SSL": "SSL/TLS",
+            "TLS": "STARTTLS"
         }
     },
     "labels": {
-        "Create EmailAccount": "新增電子郵件帳戶",
+        "Create EmailAccount": "新增電子郵件帳號",
+        "IMAP": "IMAP",
         "Main": "主要",
         "Test Connection": "測試連線",
-        "Send Test Email": "發送測試電子郵件"
+        "Send Test Email": "傳送測試電子郵件",
+        "SMTP": "SMTP"
+    },
+    "presetFilters": {
+        "active": "啟用"
     },
     "messages": {
-        "couldNotConnectToImap": "無法連接到IMAP服務器",
-        "connectionIsOk": "連接正常"
+        "resetFetchData": "將從指定日期開始重新擷取電子郵件。現有的電子郵件不會重複。",
+        "noFolder": "對應的資料夾不存在。",
+        "couldNotConnectToImap": "無法連線到 IMAP 伺服器",
+        "connectionIsOk": "連線正常",
+        "imapNotConnected": "無法連線到 [IMAP 帳號](#EmailAccount/view/{id})。"
     },
     "tooltips": {
-        "monitoredFolders": "多個資料夾應以逗號分隔。\n\n您可以新增「已發送」資料夾來同步外部電子郵件發送的電子郵件。",
-        "storeSentEmails": "發送的電子郵件將儲存在IMAP伺服器上。電子郵件地址欄位應與發送電子郵件的地址相符。"
+        "useSmtp": "傳送電子郵件的功能。",
+        "emailAddress": "使用者記錄 (已指派使用者) 應具有相同的電子郵件地址，才能使用此電子郵件帳號傳送郵件。",
+        "monitoredFolders": "選擇要匯入的 IMAP 資料夾。您也可以將其對應到 Espo 資料夾。\n\n您可以新增「已傳送」資料夾，以同步從外部電子郵件用戶端傳送的電子郵件。",
+        "storeSentEmails": "傳送的電子郵件將儲存在IMAP伺服器上。電子郵件地址欄位應與傳送電子郵件的地址相符。"
     }
 }

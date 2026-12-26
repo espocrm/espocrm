@@ -3,7 +3,8 @@
         "Dynamic Logic": "Динамічна логіка",
         "Name": "Ім'я",
         "Label": "Мітка",
-        "Type": "Тип"
+        "Type": "Тип",
+        "View Details": "Переглянути деталі"
     },
     "options": {
         "dateTimeDefault": {
@@ -29,7 +30,7 @@
             "javascript: return this.dateTime.getDateTimeShiftedFromNow(3, 'days', 15);": "+3 дні",
             "javascript: return this.dateTime.getDateTimeShiftedFromNow(4, 'days', 15);": "+4 дні",
             "javascript: return this.dateTime.getDateTimeShiftedFromNow(5, 'days', 15);": "+5 днів",
-            "javascript: return this.dateTime.getDateTimeShiftedFromNow(6, 'days', 15);": "+6 годин",
+            "javascript: return this.dateTime.getDateTimeShiftedFromNow(6, 'days', 15);": "+6 днів",
             "javascript: return this.dateTime.getDateTimeShiftedFromNow(1, 'week', 15);": "+1 тиждень"
         },
         "dateDefault": {
@@ -45,6 +46,7 @@
             "javascript: return this.dateTime.getDateShiftedFromToday(8, 'days');": "+8 днів",
             "javascript: return this.dateTime.getDateShiftedFromToday(9, 'days');": "+9 днів",
             "javascript: return this.dateTime.getDateShiftedFromToday(10, 'days');": "+10 днів",
+            "javascript: return this.dateTime.getDateShiftedFromToday(30, 'days');": "+30 днів",
             "javascript: return this.dateTime.getDateShiftedFromToday(1, 'weeks');": "+1 тиждень",
             "javascript: return this.dateTime.getDateShiftedFromToday(2, 'weeks');": "+2 тижні",
             "javascript: return this.dateTime.getDateShiftedFromToday(3, 'weeks');": "+3 тижні",
@@ -62,6 +64,12 @@
             "javascript: return this.dateTime.getDateShiftedFromToday(1, 'year');": "+1 рік"
         },
         "barcodeType": {
+            "EAN13": "EAN-13",
+            "EAN8": "EAN-8",
+            "EAN5": "EAN-5",
+            "EAN2": "EAN-2",
+            "UPC": "UPC (A)",
+            "UPCE": "UPC (E)",
             "pharmacode": "Фармакод",
             "QRcode": "QR код"
         },
@@ -74,8 +82,10 @@
         }
     },
     "tooltips": {
+        "notLockable": "Якщо ввімкнено, це поле можна редагувати, навіть коли запис заблоковано.",
+        "imageCapture": "Визначає, яку камеру використовувати для зйомки зображення.",
         "optionsReference": "Повторно використовувати опції з іншого поля.",
-        "currencyDecimal": "Використовуйте тип Decimal DB. У додатку значення будуть представлені у вигляді рядків. Позначте цей параметр, якщо потрібна точність.",
+        "currencyDecimal": "Використовувати тип БД Decimal. У додатку значення будуть представлені у вигляді рядків. Позначте цей параметр, якщо потрібна точність.",
         "cutHeight": "Текст, що перевищує певне значення, буде обрізано, а на екрані буде відображатися кнопка \"Показати більше\".",
         "urlStrip": "Вилучити протокол та кінцеву косу риску.",
         "audited": "Оновлення будуть реєструватися в потоці.",
@@ -83,24 +93,27 @@
         "default": "Значення буде встановлено за замовчуванням при створенні.",
         "min": "Мінімально допустиме значення.",
         "max": "Максимально допустиме значення.",
+        "seeMoreDisabled": "Якщо не позначено, довгі тексти буде скорочено.",
         "lengthOfCut": "Наскільки довгим може бути текст, перш ніж він буде скорочений.",
         "maxLength": "Максимально допустима довжина тексту.",
         "before": "Значення дати має бути перед значенням дати у вказаному полі.",
         "after": "Значення дати має бути після значення дати у вказаному полі.",
-        "readOnly": "Користувач не може визначати значення поля. Воно буде задане формулою.",
+        "readOnly": "Користувач не може вказувати значення поля. Але його можна обчислити за формулою.",
         "readOnlyAfterCreate": "Значення поля можна вказати при створенні нового запису. Після цього поле стає доступним тільки для читання. Його все ще можна обчислити за формулою.",
+        "preview": "Показувати кнопку попереднього перегляду. Застосовується, якщо ввімкнено Markdown.",
         "fileAccept": "Які типи файлів приймати. Можна додати власні елементи.",
         "barcodeLastChar": "Для типу EAN-13.",
         "maxFileSize": "Якщо порожній або 0, то необмежений",
         "conversionDisabled": "Дія конвертації валюти не буде застосована до цього поля.",
         "pattern": "Регулярний вираз для перевірки значення поля. Визначте вираз або виберіть попередньо визначений.",
         "options": "Список можливих значень і їх міток.",
+        "itemsEditable": "Елементи можна редагувати. Застосовується, лише якщо не вказано жодної опції.",
         "optionsArray": "Список можливих значень та їх міток. Якщо пусто, поле дозволить вводити власні значення.",
         "maxCount": "Максимальна кількість елементів, які можна вибрати.",
         "displayAsList": "Кожний елемент у новому рядку.",
         "optionsVarchar": "Список значень автозаповнення.",
         "linkReadOnly": "Значення поля не може бути вказано користувачем. Але його можна обчислити за формулою.\n\nЦе також вимкне можливість створення пов'язаного запису з панелей зв'язків.",
-        "relateOnImport": "При імпорті з цим полем запис буде автоматично зв'язано з відповідним зовнішнім записом. Використовуйте цей функціонал, тільки якщо зовнішне поле вважається унікальним."
+        "relateOnImport": "При імпорті з цим полем запис буде автоматично зв'язано з відповідним зовнішнім записом. Використовуйте цей функціонал, тільки якщо зовнішнє поле вважається унікальним."
     },
     "fieldParts": {
         "address": {
@@ -112,7 +125,7 @@
             "map": "Карта"
         },
         "personName": {
-            "salutation": "Привітання",
+            "salutation": "Звертання",
             "first": "Ім'я",
             "middle": "По батькові",
             "last": "Прізвище"
@@ -127,6 +140,7 @@
     },
     "fieldInfo": {
         "varchar": "Однорядковий текст.",
+        "decimal": "Десяткове число з фіксованою точністю.",
         "enum": "Селектбокс, можна вибрати лише одне значення.",
         "text": "Багаторядковий текст із підтримкою Markdown.",
         "date": "Дата без часу.",
@@ -156,9 +170,14 @@
         "linkMultiple": "Набір записів, пов'язаних через зв'язок \"Має багато\" (багато-до-багатьох або один-до-багатьох). Не всі зв’язки мають поля Link-Multiple. Лише ті, де ввімкнено параметр(и) Link-Multiple."
     },
     "messages": {
-        "confirmRemove": "Ви впевнені, що хочете видалити поле *{поле}*?\n\nВидалення поля не видаляє дані з бази даних. Дані з бази даних буде видалено, якщо ви запустите жорстку перебудову.",
+        "fieldCreatedAddToLayouts": "Поле створено. Тепер ви можете додати його до [макетів]({link})",
+        "confirmRemove": "Ви впевнені, що хочете видалити поле *{field}*?\n\nВидалення поля не видаляє дані з бази даних. Дані з бази даних буде видалено, якщо ви запустите жорстку перебудову.",
         "fieldNameIsNotAllowed": "Ім'я поля '{field}' не допускається.",
         "fieldAlreadyExists": "Поле '{field}' вже існує в '{entityType}'.",
-        "linkWithSameNameAlreadyExists": "Посилання з іменем '{field}' вже існує в '{entityType}'."
+        "linkWithSameNameAlreadyExists": "Зв'язок з іменем '{field}' вже існує в '{entityType}'.",
+        "namingFieldLinkConflict": "Ім'я '{field}' конфліктує зі зв'язком."
+    },
+    "otherFields": {
+        "attributes": "Атрибути"
     }
 }

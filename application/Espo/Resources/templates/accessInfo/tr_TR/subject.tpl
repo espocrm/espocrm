@@ -1,1 +1,1 @@
-Account info
+EspoCRM Kullanıcı Erişim Bilgisi

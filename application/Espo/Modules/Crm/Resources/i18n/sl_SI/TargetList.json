@@ -2,28 +2,31 @@
     "fields": {
         "name": "Ime",
         "description": "Opis",
-        "entryCount": "Število vstopov",
-        "campaigns": "Akcije",
+        "entryCount": "Število vnosov",
+        "optedOutCount": "Število odjavljenih",
+        "campaigns": "Kampanje",
         "endDate": "Končni datum",
         "targetLists": "Seznami ciljev",
         "includingActionList": "Vključno z",
         "excludingActionList": "Izključitev",
-        "optedOutCount": "Izključeno štetje",
         "targetStatus": "Ciljni status",
-        "isOptedOut": "Je izključen"
+        "isOptedOut": "Je izključen",
+        "sourceCampaign": "Izvorna kampanja",
+        "category": "Kategorija"
     },
     "links": {
-        "accounts": "Računi",
+        "accounts": "Podjetja",
         "contacts": "Kontakti",
-        "leads": "vodi",
-        "campaigns": "Akcije",
-        "massEmails": "Množična e-poštna sporočila"
+        "leads": "Potencialne stranke",
+        "campaigns": "Kampanje",
+        "massEmails": "Množična e-poštna sporočila",
+        "category": "Kategorija"
     },
     "options": {
         "type": {
-            "Email": "E-naslov",
+            "Email": "E-pošta",
             "Web": "Splet",
-            "Television": "televizija",
+            "Television": "Televizija",
             "Radio": "Radio",
             "Newsletter": "Glasilo"
         },
@@ -35,7 +38,7 @@
     "labels": {
         "Create TargetList": "Ustvari ciljni seznam",
         "Opted Out": "Izključeno",
-        "Cancel Opt-Out": "Prekliči zavrnitev",
+        "Cancel Opt-Out": "Prekliči odjavo",
         "Opt-Out": "Odjava"
     }
 }

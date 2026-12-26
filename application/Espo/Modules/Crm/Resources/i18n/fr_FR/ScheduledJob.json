@@ -1,7 +1,8 @@
 {
     "options": {
         "job": {
-            "ProcessMassEmail": "Envoyer emails groupés"
+            "ProcessMassEmail": "Envoyer emails groupés",
+            "ControlKnowledgeBaseArticleStatus": "Contrôler le statut des articles de la base de connaissance"
         }
     }
 }

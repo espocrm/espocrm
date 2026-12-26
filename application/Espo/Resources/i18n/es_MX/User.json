@@ -2,7 +2,7 @@
     "fields": {
         "name": "Nombre",
         "userName": "Nombre de Usuario",
-        "title": "Título",
+        "title": "Cargo",
         "type": "Tipo",
         "isAdmin": "Es Administrador",
         "defaultTeam": "Equipo Default",
@@ -94,7 +94,7 @@
         "userName": "Caracteres permitidos: `a-z`, `0-9`, `-_@.`.",
         "isAdmin": "El usuario administrador puede tener acceso a todo.",
         "isActive": "Si lo desmarca, el usuario no podrá iniciar sesión.",
-        "teams": "Equipos a los que este usuario pertenece. Nivel de control de acceso se hereda de los roles de equipo.",
+        "teams": "Equipos a los que este usuario pertenece. El nivel de control de acceso se hereda de los roles del equipo.",
         "roles": "Roles de acceso adicionales. Úselo si el usuario no pertenece a ningún equipo o si necesita ampliar el nivel de control de acceso sólo para este usuario.",
         "portalRoles": "Roles adicionales del portal.  Utilícelos para extender el nivel de acceso exclusivamente para este Usuario",
         "portals": "Portales a los que este Usuario tiene acceso",
@@ -170,7 +170,7 @@
         "activeApi": "API activa"
     },
     "actions": {
-        "changePosition": "Cambiar de posición"
+        "changePosition": "Cambiar puesto"
     },
     "strings": {
         "revokeAllAuthenticationTokens": "Revocar todas las claves de autorización"

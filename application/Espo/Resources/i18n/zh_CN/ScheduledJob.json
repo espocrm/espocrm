@@ -9,7 +9,8 @@
         "log": "日志"
     },
     "labels": {
-        "Create ScheduledJob": "创建计划作业"
+        "As often as possible": "尽可能频繁",
+        "Create ScheduledJob": "创建计划任务"
     },
     "options": {
         "job": {
@@ -19,17 +20,22 @@
             "SendEmailReminders": "发送邮件提醒",
             "AuthTokenControl": "授权令牌控制",
             "SendEmailNotifications": "发送邮件通知",
-            "CheckNewVersion": "检查新版本"
+            "CheckNewVersion": "检查新版本",
+            "ProcessWebhookQueue": "处理 Webhook 队列",
+            "SendScheduledEmails": "发送计划邮件"
         },
         "cronSetup": {
-            "linux": "注意：将此行添加到crontab文件以运行Espo计划作业：",
-            "mac": "注意：将此行添加到crontab文件以运行Espo计划作业：",
-            "windows": "注意：使用以下命令创建批处理文件以使用Windows计划任务运行Espo计划作业：",
+            "linux": "注意：将此行添加到 crontab 文件以运行 Espo 计划任务：",
+            "mac": "注意：将此行添加到 crontab 文件以运行 Espo 计划任务：",
+            "windows": "注意：使用以下命令创建批处理文件，以便通过 Windows 计划任务运行 Espo 计划任务：",
             "default": "注意：将此命令添加到Cron Job（计划任务）："
         },
         "status": {
             "Active": "启用",
             "Inactive": "未启用"
         }
+    },
+    "tooltips": {
+        "scheduling": "Crontab 表示法。定义任务运行的频率。\n\n`*/5 * * * *` - 每 5 分钟\n\n`0 */2 * * *` - 每 2 小时\n\n`30 1 * * *` - 每天 01:30 一次\n\n`0 0 1 * *` - 每月第一天"
     }
 }

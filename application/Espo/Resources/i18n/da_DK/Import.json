@@ -1,11 +1,12 @@
 {
     "labels": {
+        "New import with same params": "Ny import med samme parametre",
         "Revert Import": "Fortryd Import",
         "Return to Import": "Gå tilbage til Import",
         "Run Import": "Kør Import",
         "Back": "Tilbage",
         "Field Mapping": "Mapning af Felter",
-        "Default Values": "Standard værdier",
+        "Default Values": "Standardværdier",
         "Add Field": "Tilføj Felt",
         "Created": "Oprettet",
         "Updated": "Opdateret",
@@ -15,28 +16,29 @@
         "importedCount": "Importeret (Antal)",
         "duplicateCount": "Dubletter (Antal)",
         "updatedCount": "Opdateret (Antal)",
-        "Create Only": "Opret Kun",
+        "Create Only": "Kun opret",
         "Create and Update": "Opret og Opdater",
-        "Update Only": "Opdater Kun",
-        "Update by": "Opdateret af",
+        "Update Only": "Kun opdater",
+        "Update by": "Opdater efter",
         "Set as Not Duplicate": "Marker som Ikke Dublet",
         "File (CSV)": "Fil (CSV)",
         "First Row Value": "Værdi første række",
         "Skip": "Spring over",
         "Header Row Value": "Værdi Overskriftsrække",
         "Field": "Felt",
-        "What to Import?": "Hvad skal Importeres",
+        "What to Import?": "Hvad skal importeres?",
         "Entity Type": "Entitetstype",
-        "What to do?": "Hvad skal gøres",
+        "What to do?": "Hvad skal gøres?",
+        "Parameters": "Parametre",
         "Header Row": "Overskriftsrække",
-        "Person Name Format": "Personnavn format",
+        "Person Name Format": "Personnavnsformat",
         "Field Delimiter": "Feltafgrænser",
         "Date Format": "Datoformat",
         "Decimal Mark": "Decimaltegn",
-        "Text Qualifier": "Tekstbegrænser",
+        "Text Qualifier": "Tekstkvalifikator",
         "Time Format": "Tidsformat",
         "Currency": "Valuta",
-        "Preview": "Eksempel",
+        "Preview": "Forhåndsvisning",
         "Next": "Næste",
         "Step 1": "Trin 1",
         "Step 2": "Trin 2",
@@ -46,34 +48,60 @@
         "Duplicates": "Dubletter",
         "Skip searching for duplicates": "Drop søgning efter dubletter",
         "Timezone": "Tidszone",
-        "Remove Import Log": "Fjern Import log",
+        "Remove Import Log": "Fjern importlog",
         "New Import": "Ny import",
-        "Import Results": "Import resultater",
-        "Silent Mode": "Stille mode"
+        "Import Results": "Importresultater",
+        "Run Manually": "Kør manuelt",
+        "Silent Mode": "Stille tilstand",
+        "Export": "Eksporter"
     },
     "messages": {
+        "importRunning": "Import kører...",
+        "noErrors": "Ingen fejl",
         "utf8": "Kodning skal være UTF-8",
         "duplicatesRemoved": "Dubletter fjernet",
         "inIdle": "Kør når kapacitet er ledig. (for store datamængder via cron)",
         "revert": "Dette vil fjerne alle importerede poster permanent",
-        "removeDuplicates": "Dette vil fjerne alle importerede poster, som blev genkendt som dublikater",
+        "removeDuplicates": "Dette vil permanent fjerne alle importerede poster, som blev genkendt som dubletter.",
         "confirmRevert": "Dette vil fjerne alle importerede poster permanent. Er du sikker?",
-        "confirmRemoveDuplicates": "Dette vil fjerne alle importerede poster, som blev genkendt som dublikater. Er du sikker?",
-        "confirmRemoveImportLog": "Dette fjerner importliggen. Alle importerede poster vil blive gemt. Du kan ikke vende tilbage til importresultaterne. Er du sikker?",
-        "removeImportLog": "Dette vil fjerner importloggen. Alle importerede poster vil blive gemt. Brug dette hvis du er sikker på at importen er god."
+        "confirmRemoveDuplicates": "Dette vil permanent fjerne alle importerede poster, som blev genkendt som dubletter. Er du sikker?",
+        "confirmRemoveImportLog": "Dette vil fjerne importloggen. Alle importerede poster vil blive beholdt. Du vil ikke kunne fortryde importresultaterne. Er du sikker?",
+        "removeImportLog": "Dette vil fjerne importloggen. Alle importerede poster vil blive beholdt. Brug dette, hvis du er sikker på, at importen er god."
+    },
+    "params": {
+        "phoneNumberCountry": "Landekode for telefon"
     },
     "fields": {
         "file": "Fil",
         "entityType": "Entitetstype",
-        "imported": "Imprterede Poster",
+        "imported": "Importerede Poster",
         "duplicates": "Dobbelte Poster",
         "updated": "Opdaterede Poster"
+    },
+    "links": {
+        "errors": "Fejl"
     },
     "options": {
         "status": {
             "Failed": "Fejlet",
+            "Pending": "Afventer",
             "In Process": "Behandles",
             "Complete": "Fuldført"
+        },
+        "personNameFormat": {
+            "f l": "Fornavn Efternavn",
+            "l f": "Efternavn Fornavn",
+            "f m l": "Fornavn Mellemnavn Efternavn",
+            "l f m": "Efternavn Fornavn Mellemnavn",
+            "l, f": "Efternavn, Fornavn"
         }
+    },
+    "strings": {
+        "commandToRun": "Kommando til kørsel (fra CLI)",
+        "saveAsDefault": "Gem som standard"
+    },
+    "tooltips": {
+        "manualMode": "Hvis markeret, skal du køre importen manuelt fra CLI. Kommandoen vil blive vist efter opsætning af importen.",
+        "silentMode": "Størstedelen af de scripts, der køres efter lagring, vil blive sprunget over, og der oprettes ikke notater i aktivitetsstrømmen. Importen vil køre hurtigere."
     }
 }

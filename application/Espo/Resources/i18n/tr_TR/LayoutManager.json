@@ -6,9 +6,17 @@
         "align": "Hizala",
         "panelName": "Panel Adı",
         "style": "Stil",
-        "sticked": "Yapışmış",
+        "sticked": "Üste Yapıştır",
+        "isMuted": "Soluk renk",
         "isLarge": "Büyük yazı boyutu",
-        "dynamicLogicVisible": "Paneli görünür kılan koşullar"
+        "hidden": "Gizli",
+        "noLabel": "Etiketsiz",
+        "dynamicLogicVisible": "Paneli görünür kılan koşullar",
+        "dynamicLogicStyled": "Stilin uygulanmasını sağlayan koşullar",
+        "tabLabel": "Sekme Etiketi",
+        "tabBreak": "Sekme Sonu",
+        "noteText": "Not Metni",
+        "noteStyle": "Not Stili"
     },
     "options": {
         "align": {
@@ -17,19 +25,34 @@
         },
         "style": {
             "default": "Varsayılan",
-            "success": "Başarılı ",
-            "danger": "Uyarı",
+            "success": "Başarılı",
+            "danger": "Tehlike",
             "info": "Bilgi",
             "warning": "Uyarı",
-            "primary": "Öncelikli"
+            "primary": "Birincil"
         }
     },
     "labels": {
-        "New panel": "Yeni Pano",
-        "Layout": "Görünüm"
+        "New panel": "Yeni Panel",
+        "Layout": "Düzen"
     },
     "messages": {
         "alreadyExists": "`{name}` düzeni zaten var.",
-        "createInfo": "Özel liste düzenleri, ilişki panelleri tarafından kullanılabilir."
+        "createInfo": "Özel liste düzenleri, ilişki panelleri tarafından kullanılabilir.",
+        "cantBeEmpty": "Düzen boş olamaz.",
+        "fieldsIncompatible": "Şu alanlar düzende birlikte bulunamaz: {fields}."
+    },
+    "tooltips": {
+        "noteText": "Panelde görüntülenecek metin. Markdown desteklenir.",
+        "tabBreak": "Bu panel ve bir sonraki sekme sonuna kadar izleyen tüm paneller için ayrı bir sekme.",
+        "noLabel": "Başlıkta sütun etiketini gösterme.",
+        "notSortable": "Sütuna göre sıralamayı devre dışı bırakır.",
+        "width": "Sütun genişliği. Genişliği belirtilmemiş bir sütun bulunması önerilir, bu genellikle *Ad* alanı olmalıdır.",
+        "sticked": "Panel, üstündeki panele yapıştırılır. Paneller arasında boşluk olmaz.",
+        "hiddenPanel": "Paneli görmek için 'daha fazla göster' düğmesine tıklamak gerekir.",
+        "panelStyle": "Panelin rengi.",
+        "dynamicLogicVisible": "Ayarlanırsa, koşul karşılanmadıkça panel gizlenir.",
+        "dynamicLogicStyled": "Belirli bir koşul karşılanırsa renk uygulanır. Renk, *Stil* parametresiyle tanımlanır.",
+        "link": "İşaretlenirse, alan değeri kaydın detay görünümüne giden bir bağlantı olarak görüntülenir. Genellikle *Ad* alanları için kullanılır."
     }
 }

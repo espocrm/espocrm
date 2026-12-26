@@ -1,28 +1,39 @@
 {
     "fields": {
         "name": "Ime",
-        "isHtml": "Je HTML",
+        "status": "Status",
+        "isHtml": "HTML",
         "body": "Sadržaj",
         "subject": "Predmet",
         "attachments": "Prilozi",
         "oneOff": "Jednokratno",
         "category": "Kategorija",
-        "insertField": "Ubaci polje"
+        "insertField": "Zamjenska polja"
     },
     "labels": {
         "Create EmailTemplate": "Kreiraj šablonu e-pošte",
-        "Available placeholders": "Dostupni placeholderi"
+        "Info": "Info",
+        "Available placeholders": "Dostupna zamjenska polja"
+    },
+    "options": {
+        "status": {
+            "Active": "Aktivna",
+            "Inactive": "Neaktivna"
+        }
     },
     "messages": {
-        "infoText": "Dostupni placeholderi:\n{optOutUrl} &#8211; URL za poveznicu odjave s liste;\n{optOutLink} &#8211; poveznica za odjavu s liste."
+        "infoText": "Dostupna zamjenska polja:\n\n{optOutUrl} &#8211; URL za poveznicu odjave s liste;\n\n{optOutLink} &#8211; poveznica za odjavu s liste."
     },
     "tooltips": {
-        "oneOff": "Označite ako namjeravate da koristite ovu šablonu samo jednom. Npr. masovna poruka."
+        "oneOff": "Označite ako namjeravate koristiti ovu šablonu samo jednom. Npr. za masovnu e-poštu."
     },
     "presetFilters": {
-        "actual": "Trenutni"
+        "actual": "Aktivne"
     },
     "placeholderTexts": {
+        "today": "Današnji datum",
+        "now": "Trenutni datum i vrijeme",
+        "currentYear": "Tekuća godina",
         "optOutUrl": "URL za poveznicu odjave s liste",
         "optOutLink": "poveznica za odjavu s liste"
     }

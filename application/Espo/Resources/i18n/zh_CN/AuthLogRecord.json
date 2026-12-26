@@ -11,13 +11,14 @@
         "authToken": "授权令牌已创建",
         "requestUrl": "请求网址",
         "requestMethod": "请求方法",
-        "authTokenIsActive": "授权令牌已启用"
+        "authTokenIsActive": "授权令牌已启用",
+        "authenticationMethod": "身份验证方法"
     },
     "links": {
         "authToken": "授权令牌已创建",
         "user": "用户",
         "portal": "门户",
-        "actionHistoryRecords": "操作历史"
+        "actionHistoryRecords": "动作历史"
     },
     "presetFilters": {
         "denied": "已拒绝",
@@ -25,11 +26,14 @@
     },
     "options": {
         "denialReason": {
-            "CREDENTIALS": "无效的证书",
+            "CREDENTIALS": "无效的凭据",
+            "WRONG_CODE": "代码错误",
             "INACTIVE_USER": "未启用用户",
             "IS_PORTAL_USER": "门户用户",
             "IS_NOT_PORTAL_USER": "不是门户用户",
-            "USER_IS_NOT_IN_PORTAL": "用户与门户无关"
+            "USER_IS_NOT_IN_PORTAL": "用户与门户无关",
+            "IS_SYSTEM_USER": "是系统用户",
+            "FORBIDDEN": "禁止访问"
         }
     }
 }

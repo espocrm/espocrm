@@ -1,10 +1,10 @@
 {
     "fields": {
         "role": "役割",
-        "related": "関連している",
+        "related": "関連先",
         "file": "ファイル",
         "type": "タイプ",
-        "field": "分野",
+        "field": "フィールド",
         "sourceId": "ソースID",
         "storage": "ストレージ",
         "size": "サイズ（バイト）",
@@ -14,16 +14,16 @@
         "role": {
             "Attachment": "添付ファイル",
             "Inline Attachment": "インライン添付ファイル",
-            "Import File": "ファイルのインポート",
-            "Export File": "ファイルのエクスポート",
+            "Import File": "インポートファイル",
+            "Export File": "エクスポートファイル",
             "Mail Merge": "差し込み印刷",
-            "Mass Pdf": "マスPDF"
+            "Mass Pdf": "一括PDF"
         }
     },
     "insertFromSourceLabels": {
         "Document": "ドキュメントを挿入"
     },
     "presetFilters": {
-        "orphan": "孤児"
+        "orphan": "孤立"
     }
 }

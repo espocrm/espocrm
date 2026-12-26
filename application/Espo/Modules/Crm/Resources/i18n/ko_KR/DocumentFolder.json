@@ -1,0 +1,10 @@
+{
+    "labels": {
+        "Create DocumentFolder": "문서 폴더 생성",
+        "Manage Categories": "폴더 관리",
+        "Documents": "문서"
+    },
+    "links": {
+        "documents": "문서"
+    }
+}

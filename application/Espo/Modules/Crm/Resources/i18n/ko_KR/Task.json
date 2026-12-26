@@ -1,0 +1,56 @@
+{
+    "fields": {
+        "name": "이름",
+        "parent": "관련 항목",
+        "status": "상태",
+        "dateStart": "시작 일시",
+        "dateEnd": "마감일",
+        "dateStartDate": "시작일(종일)",
+        "dateEndDate": "종료일(종일)",
+        "priority": "우선순위",
+        "description": "설명",
+        "isOverdue": "기한 초과 여부",
+        "account": "고객사",
+        "dateCompleted": "완료일",
+        "attachments": "첨부파일",
+        "reminders": "미리 알림",
+        "contact": "담당자",
+        "originalEmail": "원본 이메일"
+    },
+    "links": {
+        "attachments": "첨부파일",
+        "account": "고객사",
+        "contact": "담당자",
+        "email": "이메일"
+    },
+    "options": {
+        "status": {
+            "Not Started": "시작 전",
+            "Started": "진행 중",
+            "Completed": "완료",
+            "Canceled": "취소",
+            "Deferred": "보류"
+        },
+        "priority": {
+            "Low": "낮음",
+            "Normal": "보통",
+            "High": "높음",
+            "Urgent": "긴급"
+        }
+    },
+    "labels": {
+        "Create Task": "할 일 등록",
+        "Complete": "완료",
+        "overdue": "기한 초과"
+    },
+    "presetFilters": {
+        "completed": "완료",
+        "todays": "오늘",
+        "overdue": "기한 초과",
+        "deferred": "보류",
+        "actual": "진행 중"
+    },
+    "nameOptions": {
+        "replyToEmail": "이메일 답장"
+    }
+}

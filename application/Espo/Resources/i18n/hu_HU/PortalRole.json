@@ -1,14 +1,20 @@
 {
     "fields": {
-        "exportPermission": "Exportengedély"
+        "exportPermission": "Exportálási jogosultság",
+        "massUpdatePermission": "Tömeges frissítési jogosultság",
+        "data": "Adatok",
+        "fieldData": "Mezőadatok"
     },
     "links": {
-        "users": "felhasználók"
+        "users": "Felhasználók"
     },
     "labels": {
         "Access": "Hozzáférés",
-        "Create PortalRole": "Portál szerep létrehozása",
-        "Scope Level": "Teljesítményszint",
-        "Field Level": "Térségi szint"
+        "Create PortalRole": "Portálszerepkör létrehozása",
+        "Scope Level": "Hatókörszint",
+        "Field Level": "Mezőszint"
+    },
+    "messages": {
+        "cannotRemoveWithUsers": "A szerepkör nem távolítható el, mert vannak felhasználói."
     }
 }

@@ -1,7 +1,7 @@
 {
     "fields": {
         "status": "Állapot",
-        "executionTime": "Végrehajtási idő",
+        "executionTime": "Végrehajtás ideje",
         "target": "Cél"
     }
 }

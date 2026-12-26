@@ -3,15 +3,16 @@
         "name": "Názov",
         "account": "Organizácia",
         "stage": "Fáza",
-        "amount": "Množstvo",
-        "probability": "Uskutočniteľnosť, %",
+        "amount": "Obnos",
+        "probability": "Pravdepodobnosť, %",
         "leadSource": "Zdroj prvého kontaktu",
         "doNotCall": "Nevolať",
         "closeDate": "Dátum uzatvorenia",
         "contacts": "Kontakty",
+        "contact": "Kontakt (Primárny)",
         "description": "Popis",
-        "amountConverted": "Množstvo (konvertované)",
-        "amountWeightedConverted": "Množstvo vážené",
+        "amountConverted": "Obnos (konvertovaný)",
+        "amountWeightedConverted": "Vážený obnos",
         "campaign": "Kampaň",
         "originalLead": "Pôvodný prvý kontakt",
         "amountCurrency": "Mena obnosu",
@@ -20,6 +21,7 @@
     },
     "links": {
         "contacts": "Kontakty",
+        "contact": "Kontakt (Primárny)",
         "documents": "Dokumenty",
         "campaign": "Kampaň",
         "originalLead": "Pôvodný prvý kontakt"
@@ -30,22 +32,22 @@
             "Qualification": "Kvalifikácia",
             "Proposal": "Návrh",
             "Negotiation": "Vyjednávanie",
-            "Needs Analysis": "Potrebuje analýzu",
-            "Value Proposition": "Navrhovaná hodnota",
+            "Needs Analysis": "Analýza potrieb",
+            "Value Proposition": "Hodnotová ponuka",
             "Id. Decision Makers": "Kto rozhoduje",
             "Perception Analysis": "Analýza vnímania",
             "Proposal/Price Quote": "Návrh/Uvedenie ceny",
             "Negotiation/Review": "Vyjednávanie/Revízia",
-            "Closed Won": "Uzavreté \"Zisk\"",
-            "Closed Lost": "Uzavreté \"Strata\""
+            "Closed Won": "Uzavreté – vyhraté",
+            "Closed Lost": "Uzavreté – prehraté"
         }
     },
     "labels": {
         "Create Opportunity": "Vytvoriť príležitosť"
     },
     "presetFilters": {
-        "open": "Otvoriť",
-        "won": "Zisk",
-        "lost": "Strata"
+        "open": "Otvorené",
+        "won": "Vyhraté",
+        "lost": "Prehraté"
     }
 }

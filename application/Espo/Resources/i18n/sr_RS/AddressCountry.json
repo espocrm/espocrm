@@ -1,0 +1,20 @@
+{
+    "labels": {
+        "Create AddressCountry": "Napravi državu za adrese",
+        "Populate": "Popuni"
+    },
+    "fields": {
+        "code": "Kod",
+        "isPreferred": "Preferirana"
+    },
+    "tooltips": {
+        "code": "ISO 3166-1 alpha-2 kod.",
+        "isPreferred": "Preferirane države se prikazuju prve u padajućoj listi."
+    },
+    "messages": {
+        "confirmPopulateDefaults": "Sve postojeće države će biti obrisane i biće napravljena podrazumevana lista država. Ovu radnju neće biti moguće poništiti.\n\nDa li ste sigurni?"
+    },
+    "strings": {
+        "populateDefaults": "Popuni podrazumevanom listom država"
+    }
+}

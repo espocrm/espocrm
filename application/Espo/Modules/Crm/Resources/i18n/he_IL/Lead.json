@@ -1,0 +1,73 @@
+{
+    "labels": {
+        "Converted To": "הומר ל",
+        "Create Lead": "צור ליד",
+        "Convert": "המר",
+        "convert": "המר"
+    },
+    "fields": {
+        "name": "שם",
+        "emailAddress": "דוא\"ל",
+        "title": "תפקיד",
+        "website": "אתר אינטרנט",
+        "phoneNumber": "טלפון",
+        "accountName": "שם חשבון",
+        "doNotCall": "אין להתקשר",
+        "address": "כתובת",
+        "status": "סטטוס",
+        "source": "מקור",
+        "opportunityAmount": "סכום הזדמנות",
+        "opportunityAmountConverted": "סכום הזדמנות (מומר)",
+        "description": "תיאור",
+        "createdAccount": "חשבון",
+        "createdContact": "איש קשר",
+        "createdOpportunity": "הזדמנות",
+        "campaign": "קמפיין",
+        "targetLists": "רשימות יעד",
+        "targetList": "רשימת יעד",
+        "industry": "ענף",
+        "acceptanceStatus": "סטטוס אישור השתתפות",
+        "opportunityAmountCurrency": "מטבע סכום ההזדמנות",
+        "acceptanceStatusMeetings": "סטטוס אישור השתתפות (פגישות)",
+        "acceptanceStatusCalls": "סטטוס אישור השתתפות (שיחות)",
+        "convertedAt": "הומר ב",
+        "originalEmail": "דוא\"ל מקורי",
+        "pipeline": "פייפליין"
+    },
+    "links": {
+        "targetLists": "רשימות יעד",
+        "campaignLogRecords": "יומן קמפיין",
+        "campaign": "קמפיין",
+        "createdAccount": "חשבון",
+        "createdContact": "איש קשר",
+        "createdOpportunity": "הזדמנות",
+        "cases": "פניות",
+        "documents": "מסמכים",
+        "pipeline": "פייפליין"
+    },
+    "options": {
+        "status": {
+            "New": "חדש",
+            "Assigned": "הוקצה",
+            "In Process": "בתהליך",
+            "Converted": "הומר",
+            "Recycled": "מוחזר",
+            "Dead": "אבוד"
+        },
+        "source": {
+            "Call": "שיחה",
+            "Email": "דוא\"ל",
+            "Existing Customer": "לקוח קיים",
+            "Partner": "שותף",
+            "Public Relations": "יחסי ציבור",
+            "Web Site": "אתר אינטרנט",
+            "Campaign": "קמפיין",
+            "Other": "אחר"
+        }
+    },
+    "presetFilters": {
+        "active": "פעיל",
+        "converted": "הומר",
+        "actual": "פתוח"
+    }
+}

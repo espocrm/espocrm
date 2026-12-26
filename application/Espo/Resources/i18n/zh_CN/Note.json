@@ -9,27 +9,59 @@
         "type": "类型",
         "isGlobal": "全局",
         "isInternal": "内部（用于内部用户）",
+        "isPinned": "已置顶",
         "related": "相关的",
+        "createdByGender": "创建者性别",
         "data": "数据",
-        "number": "数字"
+        "number": "编号"
     },
     "filters": {
         "all": "所有",
         "posts": "帖子",
-        "updates": "更新"
+        "updates": "更新",
+        "activity": "活动"
     },
     "options": {
+        "targetType": {
+            "self": "自己",
+            "users": "用户",
+            "teams": "团队",
+            "all": "所有内部用户",
+            "portals": "门户用户"
+        },
         "type": {
-            "Post": "帖子"
+            "Post": "帖子",
+            "Create": "创建",
+            "CreateRelated": "创建相关记录",
+            "Update": "更新",
+            "Status": "状态",
+            "Assign": "指派",
+            "Relate": "关联",
+            "Unrelate": "取消关联",
+            "EmailReceived": "收到邮件",
+            "EmailSent": "发送邮件"
         }
     },
+    "labels": {
+        "View Posts": "查看帖子",
+        "View Attachments": "查看附件",
+        "View Activity": "查看活动",
+        "Pin": "置顶",
+        "Unpin": "取消置顶",
+        "Pinned": "已置顶",
+        "Quote Reply": "引用回复"
+    },
     "messages": {
-        "writeMessage": "在这里写信息"
+        "writeMessage": "在这里写信息",
+        "pinnedMaxCountExceeded": "无法置顶更多备注。允许的最大数量为 {count}。"
     },
     "links": {
         "portals": "门户",
         "attachments": "附件",
         "superParent": "最高层级",
-        "related": "相关链接"
+        "related": "相关"
+    },
+    "otherFields": {
+        "to": "至"
     }
 }

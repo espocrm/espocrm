@@ -1,0 +1,40 @@
+{
+    "fields": {
+        "name": "שם",
+        "status": "סטטוס",
+        "body": "תוכן",
+        "subject": "נושא",
+        "attachments": "קבצים מצורפים",
+        "oneOff": "חד פעמי",
+        "category": "קטגוריה",
+        "insertField": "שדות להוספה",
+        "isHtml": "HTML"
+    },
+    "labels": {
+        "Create EmailTemplate": "צור תבנית דוא\"ל",
+        "Info": "מידע",
+        "Available placeholders": "שדות זמינים להוספה"
+    },
+    "tooltips": {
+        "oneOff": "סמן אם אתה מתכוון להשתמש בתבנית זו פעם אחת בלבד. למשל, עבור דיוור המוני."
+    },
+    "placeholderTexts": {
+        "optOutLink": "קישור לביטול הרשמה",
+        "today": "תאריך היום",
+        "now": "תאריך ושעה נוכחיים",
+        "currentYear": "שנה נוכחית",
+        "optOutUrl": "כתובת URL לביטול הרשמה"
+    },
+    "messages": {
+        "infoText": "שדות זמינים להוספה:\n\n{optOutUrl} &#8211; כתובת URL לביטול הרשמה;\n\n{optOutLink} &#8211; קישור לביטול הרשמה."
+    },
+    "options": {
+        "status": {
+            "Active": "פעיל",
+            "Inactive": "לא פעיל"
+        }
+    },
+    "presetFilters": {
+        "actual": "פעיל"
+    }
+}

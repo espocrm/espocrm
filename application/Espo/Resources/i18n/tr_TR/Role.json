@@ -1,15 +1,20 @@
 {
     "fields": {
         "name": "Ad",
-        "roles": "Görevler",
+        "roles": "Roller",
         "assignmentPermission": "Görevlendirme Yetkisi",
         "userPermission": "Kullanıcı Yetkisi",
         "messagePermission": "Mesaj İzni",
         "portalPermission": "Portal Yetkisi",
         "groupEmailAccountPermission": "Grup Eposta Erişim İzni",
-        "exportPermission": "Yetkileri Dışa Aktar",
+        "exportPermission": "Dışa Aktarma Yetkisi",
         "massUpdatePermission": "Toplu Güncelleme Yetkisi",
+        "followerManagementPermission": "Takipçi Yönetimi Yetkisi",
         "dataPrivacyPermission": "Veri Gizliliği İzni",
+        "auditPermission": "Denetim Yetkisi",
+        "mentionPermission": "Bahsetme Yetkisi",
+        "userCalendarPermission": "Kullanıcı Takvimi Yetkisi",
+        "lockPermission": "Kilitleme Yetkisi",
         "data": "Veri",
         "fieldData": "Alan Verileri"
     },
@@ -18,15 +23,26 @@
         "teams": "Takımlar"
     },
     "tooltips": {
+        "lockPermission": "Kayıtları kilitlemeye ve kilidini açmaya izin verir.",
+        "messagePermission": "Diğer kullanıcılara mesaj göndermeye izin verir.\n\n* tümü – herkese gönderebilir\n* takım – yalnızca takım arkadaşlarına gönderebilir\n* yok – gönderemez",
+        "assignmentPermission": "Kayıtları diğer kullanıcılara atamaya izin verir.\n\n* tümü – kısıtlama yok\n* takım – yalnızca takım arkadaşlarına atayabilir\n* yok – yalnızca kendisine atayabilir",
+        "userPermission": "Diğer kullanıcıların akışını görüntülemeye izin verir. Kullanıcıların, diğer kullanıcıların belirli kayıtlar için sahip olduğu erişim düzeylerini görüntülemesine izin verir.",
+        "userCalendarPermission": "Diğer kullanıcıların takvimlerini görüntülemeye izin verir.",
+        "portalPermission": "Portal bilgilerine erişim, portal kullanıcılarına mesaj yazabilme.",
+        "groupEmailAccountPermission": "Grup eposta hesaplarına erişim, grup SMTP üzerinden eposta gönderebilme.",
         "exportPermission": "Kayıtların dışa aktarılmasına izin ver.",
-        "massUpdatePermission": "Kayıtlar toplu olarak güncellenir",
-        "dataPrivacyPermission": "Kişisel verileri görüntülemeye ve silmeye izin verir."
+        "massUpdatePermission": "Kayıtların toplu olarak güncellenmesine izin verir.",
+        "followerManagementPermission": "Belirli kayıtların takipçilerini yönetmeye izin verir.",
+        "dataPrivacyPermission": "Kişisel verileri görüntülemeye ve silmeye izin verir.",
+        "auditPermission": "Denetim günlüğünü görüntülemeye izin verir.",
+        "mentionPermission": "Akışta diğer kullanıcılardan bahsetmeye izin verir.\n\n* tümü – herkesten bahsedebilir\n* takım – yalnızca takım arkadaşlarından bahsedebilir\n* yok – bahsedemez"
     },
     "labels": {
-        "Access": "Giriş",
-        "Create Role": "Görev Oluştur",
+        "Access": "Erişim",
+        "Create Role": "Rol Oluştur",
         "Scope Level": "Kapsam Düzeyi",
-        "Field Level": "Alan Düzeyi"
+        "Field Level": "Alan Düzeyi",
+        "Baseline": "Temel"
     },
     "options": {
         "accessList": {
@@ -53,6 +69,8 @@
         "create": "Oluştur"
     },
     "messages": {
-        "changesAfterClearCache": "Erişim kontrolündeki tüm değişiklikler, önbellek silindikten sonra uygulanır."
+        "changesAfterClearCache": "Erişim kontrolündeki tüm değişiklikler, önbellek silindikten sonra uygulanır.",
+        "cannotRemoveWithUsers": "Rol, kullanıcıları olduğu için silinemiyor.",
+        "cannotRemoveWithTeams": "Rol, takımları olduğu için silinemiyor."
     }
 }

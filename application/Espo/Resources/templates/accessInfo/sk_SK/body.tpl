@@ -1,6 +1,6 @@
-<h3>Vaš prístupové informácie</h3>
+<h3>Vaše prístupové informácie</h3>
 
-<p>Username: {{userName}}</p>
-<p>{{#if password}}Password: {{password}}{{/if}}</p>
+<p>Používateľské meno: {{userName}}</p>
+<p>{{#if password}}Heslo: {{password}}{{/if}}</p>
 
 <p><a href="{{siteUrl}}">{{siteUrl}}</a></p>

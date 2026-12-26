@@ -1,7 +1,7 @@
 {
     "fields": {
         "name": "ชื่อ",
-        "emailAddress": "อีเมล์",
+        "emailAddress": "อีเมล",
         "website": "เว็บไซต์",
         "phoneNumber": "โทรศัพท์",
         "billingAddress": "ที่อยู่เรียกเก็บเงิน",
@@ -10,7 +10,7 @@
         "sicCode": "รหัส Sic",
         "industry": "อุตสาหกรรม",
         "type": "ประเภท",
-        "contactRole": "หัวข้อ",
+        "contactRole": "ตำแหน่งงาน",
         "contactIsInactive": "ไม่ใช้งาน",
         "campaign": "แคมเปญ",
         "targetLists": "รายการเป้าหมาย",
@@ -19,6 +19,7 @@
     },
     "links": {
         "contacts": "ผู้ติดต่อ",
+        "contactsPrimary": "ผู้ติดต่อ (หลัก)",
         "opportunities": "โอกาส",
         "cases": "เรื่อง",
         "documents": "เอกสาร",
@@ -52,10 +53,10 @@
             "Chemical": "สารเคมี",
             "Construction": "การก่อสร้าง",
             "Computer": "คอมพิวเตอร์",
-            "Defense": "ป้องกัน",
+            "Defense": "การป้องกันประเทศ",
             "Creative": "สร้างสรรค์",
             "Culture": "วัฒนธรรม",
-            "Consulting": "ให้คำปรึกษา",
+            "Consulting": "การให้คำปรึกษา",
             "Education": "การศึกษา",
             "Electronics": "อิเล็กทรอนิกส์",
             "Electric Power": "พลังงานไฟฟ้า",
@@ -65,42 +66,46 @@
             "Food & Beverage": "อาหารและเครื่องดื่ม",
             "Grocery": "ร้านขายของชำ",
             "Hospitality": "การต้อนรับ",
-            "Healthcare": "ดูแลสุขภาพ",
+            "Healthcare": "การดูแลสุขภาพ",
             "Insurance": "ประกันภัย",
             "Legal": "กฎหมาย",
             "Manufacturing": "การผลิต",
             "Mass Media": "สื่อมวลชน",
-            "Mining": "การขุด",
-            "Music": "เพลง",
+            "Mining": "การทำเหมือง",
+            "Music": "ดนตรี",
             "Marketing": "การตลาด",
-            "Publishing": "การเผยแพร่",
+            "Publishing": "สิ่งพิมพ์",
             "Petroleum": "ปิโตรเลียม",
             "Real Estate": "อสังหาริมทรัพย์",
             "Retail": "ขายปลีก",
             "Shipping": "การส่งสินค้า",
             "Service": "บริการ",
-            "Support": "สนับสนุน",
+            "Support": "การสนับสนุน",
             "Sports": "กีฬา",
             "Software": "ซอฟต์แวร์",
             "Technology": "เทคโนโลยี",
             "Telecommunications": "โทรคมนาคม",
             "Television": "โทรทัศน์",
-            "Testing, Inspection & Certification": "การทดสอบการตรวจสอบและการรับรอง",
+            "Testing, Inspection & Certification": "การทดสอบ การตรวจสอบ และการรับรอง",
             "Transportation": "การขนส่ง",
             "Travel": "การท่องเที่ยว",
-            "Venture Capital": "กลุ่มทุน",
+            "Venture Capital": "เงินร่วมลงทุน",
             "Wholesale": "ขายส่ง",
             "Water": "น้ำ"
         }
     },
     "labels": {
-        "Create Account": "สร้างบัญชี",
-        "Copy Billing": "คัดลอกการเรียกเก็บเงิน",
-        "Set Primary": "ตั้งค่าหลัก"
+        "Create Account": "สร้างลูกค้า",
+        "Copy Billing": "คัดลอกจากที่อยู่เรียกเก็บเงิน",
+        "Set Primary": "ตั้งเป็นหลัก"
     },
     "presetFilters": {
         "customers": "ลูกค้า",
         "partners": "พันธมิตร",
         "recentlyCreated": "สร้างล่าสุด"
+    },
+    "tabs": {
+        "Account": "ลูกค้า",
+        "Support": "การสนับสนุน"
     }
 }

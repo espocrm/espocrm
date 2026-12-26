@@ -1,0 +1,8 @@
+{
+    "fields": {
+        "method": "방법"
+    },
+    "labels": {
+        "Create AuthenticationProvider": "공급자 생성"
+    }
+}

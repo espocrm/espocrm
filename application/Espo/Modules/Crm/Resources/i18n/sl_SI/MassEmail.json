@@ -3,23 +3,23 @@
         "name": "Ime",
         "status": "Stanje",
         "storeSentEmails": "Shranjujte poslana e-poštna sporočila",
-        "startAt": "Začetek datuma",
-        "fromAddress": "Od naslova",
-        "fromName": "Od imena",
+        "startAt": "Datum začetka",
+        "fromAddress": "Naslov pošiljatelja",
+        "fromName": "Ime pošiljatelja",
         "replyToAddress": "Naslov za odgovor",
-        "replyToName": "Ime odgovora",
+        "replyToName": "Ime za odgovor",
         "campaign": "Kampanja",
         "emailTemplate": "E-poštna predloga",
         "inboundEmail": "E-poštni račun",
         "targetLists": "Seznami ciljev",
-        "excludingTargetLists": "Izključitev ciljnih seznamov",
+        "excludingTargetLists": "Izključeni ciljni seznami",
         "optOutEntirely": "Popolna zavrnitev",
         "smtpAccount": "Račun SMTP"
     },
     "links": {
         "targetLists": "Seznami ciljev",
-        "excludingTargetLists": "Izključitev ciljnih seznamov",
-        "queueItems": "Predmeti čakalne vrste",
+        "excludingTargetLists": "Izključeni ciljni seznami",
+        "queueItems": "Elementi čakalne vrste",
         "campaign": "Kampanja",
         "emailTemplate": "E-poštna predloga",
         "inboundEmail": "E-poštni račun"
@@ -27,10 +27,10 @@
     "options": {
         "status": {
             "Draft": "Osnutek",
-            "Pending": "V teku",
+            "Pending": "Na čakanju",
             "In Process": "V teku",
-            "Complete": "Popolna",
-            "Canceled": "Prekinjeno",
+            "Complete": "Končano",
+            "Canceled": "Preklicano",
             "Failed": "Ni uspelo"
         }
     },
@@ -47,11 +47,12 @@
     },
     "tooltips": {
         "optOutEntirely": "E-poštni naslovi prejemnikov, ki so se odjavili, bodo označeni kot zavrnjeni in ne bodo več prejemali množičnih e-poštnih sporočil.",
-        "targetLists": "Tarče, ki bi morale prejemati sporočila.",
-        "excludingTargetLists": "Tarče, ki ne smejo prejemati sporočil.",
+        "targetLists": "Cilji, ki naj prejmejo sporočila.",
+        "excludingTargetLists": "Cilji, ki ne smejo prejeti sporočil.",
         "storeSentEmails": "E-poštna sporočila bodo shranjena v CRM."
     },
     "presetFilters": {
-        "complete": "Popolna"
+        "actual": "Aktivno",
+        "complete": "Končano"
     }
 }

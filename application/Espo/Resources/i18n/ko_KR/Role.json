@@ -1,0 +1,76 @@
+{
+    "fields": {
+        "name": "이름",
+        "roles": "역할",
+        "assignmentPermission": "할당 권한",
+        "userPermission": "사용자 권한",
+        "portalPermission": "포털 권한",
+        "groupEmailAccountPermission": "그룹 이메일 계정 권한",
+        "exportPermission": "내보내기 권한",
+        "dataPrivacyPermission": "데이터 개인정보 보호 권한",
+        "massUpdatePermission": "일괄 수정 권한",
+        "followerManagementPermission": "팔로워 관리 권한",
+        "data": "데이터",
+        "fieldData": "필드 데이터",
+        "messagePermission": "메시지 권한",
+        "auditPermission": "변경 이력 권한",
+        "mentionPermission": "멘션 권한",
+        "userCalendarPermission": "사용자 캘린더 권한",
+        "lockPermission": "잠금 권한"
+    },
+    "links": {
+        "users": "사용자",
+        "teams": "팀"
+    },
+    "labels": {
+        "Access": "접근 권한",
+        "Create Role": "역할 생성",
+        "Scope Level": "범위 수준",
+        "Field Level": "필드 레벨",
+        "Baseline": "기준"
+    },
+    "options": {
+        "accessList": {
+            "not-set": "설정 안 함",
+            "enabled": "활성화됨",
+            "disabled": "비활성화됨"
+        },
+        "levelList": {
+            "all": "전체",
+            "team": "팀",
+            "account": "고객사",
+            "contact": "담당자",
+            "own": "본인",
+            "no": "아니요",
+            "yes": "예",
+            "not-set": "설정 안 함"
+        }
+    },
+    "actions": {
+        "read": "조회",
+        "edit": "수정",
+        "delete": "삭제",
+        "stream": "활동 피드",
+        "create": "등록"
+    },
+    "messages": {
+        "changesAfterClearCache": "액세스 제어의 모든 변경 사항은 캐시가 지워진 후에 적용됩니다.",
+        "cannotRemoveWithUsers": "사용자가 있는 역할은 제거할 수 없습니다.",
+        "cannotRemoveWithTeams": "팀이 있는 역할은 제거할 수 없습니다."
+    },
+    "tooltips": {
+        "dataPrivacyPermission": "개인 데이터를 보고 삭제할 수 있습니다.",
+        "followerManagementPermission": "특정 기록의 팔로워를 관리할 수 있습니다.",
+        "messagePermission": "다른 사용자에게 메시지를 보낼 수 있습니다.\n\n* all – 모두에게 보낼 수 있음\n* team – 팀원에게만 보낼 수 있음\n* no – 보낼 수 없음",
+        "assignmentPermission": "다른 사용자에게 레코드를 할당할 수 있습니다.\n\n* all – 제한 없음\n* team – 팀원에게만 할당 가능\n* no – 자신에게만 할당 가능",
+        "portalPermission": "포털 정보에 대한 액세스, 포털 사용자에게 메시지를 게시하는 기능.",
+        "groupEmailAccountPermission": "그룹 이메일 계정에 대한 액세스, 그룹 SMTP에서 이메일을 보내는 기능.",
+        "exportPermission": "레코드 내보내기를 허용합니다.",
+        "massUpdatePermission": "레코드의 일괄 수정을 수행하는 기능입니다.",
+        "auditPermission": "변경 이력을 볼 수 있습니다.",
+        "mentionPermission": "활동 피드에서 다른 사용자를 멘션할 수 있습니다.\n\n* all – 모두 멘션 가능\n* team – 팀원만 멘션 가능\n* no – 멘션 불가",
+        "userPermission": "다른 사용자의 활동 피드를 볼 수 있습니다. 사용자가 특정 기록에 대해 다른 사용자가 갖고 있는 액세스 수준을 볼 수 있습니다.",
+        "userCalendarPermission": "다른 사용자의 캘린더를 볼 수 있습니다.",
+        "lockPermission": "기록을 잠그거나 잠금 해제할 수 있습니다."
+    }
+}

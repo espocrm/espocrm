@@ -1,0 +1,1 @@
+Davet: {{entityTypeLowerFirst}} '{{name}}'

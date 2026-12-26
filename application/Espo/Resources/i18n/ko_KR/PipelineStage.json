@@ -1,0 +1,13 @@
+{
+    "labels": {
+        "Create PipelineStage": "단계 생성"
+    },
+    "fields": {
+        "order": "순서",
+        "pipeline": "파이프라인",
+        "mappedStatus": "매핑된 상태"
+    },
+    "links": {
+        "pipeline": "파이프라인"
+    }
+}

@@ -5,9 +5,9 @@
         "Add to Contact": "Kişilere Ekle",
         "Add to Lead": "Potansiyellere Ekle",
         "Create Task": "Görev oluştur",
-        "Create Case": "Dosya Oluştur"
+        "Create Case": "Olay Oluştur"
     },
     "fields": {
-        "tasks": "Görev"
+        "tasks": "Görevler"
     }
 }

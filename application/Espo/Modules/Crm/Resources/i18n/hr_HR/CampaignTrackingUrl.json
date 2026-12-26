@@ -1,13 +1,25 @@
 {
     "fields": {
         "url": "URL adresa",
-        "urlToUse": "Kod za ubacivanje umjesto URL",
+        "action": "Akcija",
+        "urlToUse": "Kod za umetanje umjesto URL-a",
+        "message": "Poruka",
         "campaign": "Kampanja"
     },
     "links": {
         "campaign": "Kampanja"
     },
     "labels": {
-        "Create CampaignTrackingUrl": "Kreirati URL za praćenje"
+        "Create CampaignTrackingUrl": "Napravi URL za praćenje"
+    },
+    "options": {
+        "action": {
+            "Redirect": "Preusmjeri",
+            "Show Message": "Prikaži poruku"
+        }
+    },
+    "tooltips": {
+        "url": "Primatelj će biti preusmjeren na ovu lokaciju nakon što otvori poveznicu.",
+        "message": "Poruka će se prikazati primatelju nakon što otvori poveznicu. Markdown je podržan."
     }
 }

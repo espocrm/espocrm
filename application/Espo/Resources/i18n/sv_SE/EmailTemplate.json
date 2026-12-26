@@ -1,8 +1,7 @@
 {
     "fields": {
         "name": "Namn",
-        "isHtml": "Är HTML",
-        "body": "Text",
+        "body": "Innehåll",
         "subject": "Ämne",
         "attachments": "Bilagor",
         "oneOff": "Engångs",
@@ -13,19 +12,26 @@
         "Create EmailTemplate": "Skapa e-postmall",
         "Available placeholders": "Tillgängliga platshållare"
     },
+    "options": {
+        "status": {
+            "Active": "Aktiv",
+            "Inactive": "Inaktiv"
+        }
+    },
     "messages": {
         "infoText": "Tillgängliga platshållare:\n\n{optOutUrl} &#8211; URL för en avanmälningslänk;\n\n{optOutLink} &#8211; en avanmälningslänk."
     },
     "tooltips": {
-        "oneOff": "Kontrollera om du bara ska använda denna mall en gång. T ex för massmail."
+        "oneOff": "Markera om du bara ska använda denna mall en gång. T.ex. för massutskick."
     },
     "presetFilters": {
-        "actual": "Faktist"
+        "actual": "Aktiva"
     },
     "placeholderTexts": {
         "today": "Dagens datum",
         "now": "Nuvarande datum & tid",
         "currentYear": "Nuvarande år",
+        "optOutUrl": "URL för en avanmälningslänk",
         "optOutLink": "en avanmälningslänk"
     }
 }

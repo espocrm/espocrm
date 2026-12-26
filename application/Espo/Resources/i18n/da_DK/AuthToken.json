@@ -2,7 +2,21 @@
     "fields": {
         "user": "Bruger",
         "ipAddress": "IP-adresse",
-        "lastAccess": "Sidste adgangsdato.",
-        "createdAt": "Logindato"
+        "lastAccess": "Sidste adgangsdato",
+        "createdAt": "Logindato",
+        "isActive": "Er aktiv"
+    },
+    "links": {
+        "actionHistoryRecords": "Handlingshistorik"
+    },
+    "presetFilters": {
+        "active": "Aktive",
+        "inactive": "Inaktive"
+    },
+    "labels": {
+        "Set Inactive": "Gør inaktiv"
+    },
+    "massActions": {
+        "setInactive": "Gør inaktiv"
     }
 }

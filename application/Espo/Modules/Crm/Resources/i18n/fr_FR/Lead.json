@@ -24,6 +24,7 @@
         "targetList": "Liste de diffusion",
         "industry": "Industrie",
         "acceptanceStatus": "Statut d'acceptation",
+        "opportunityAmountCurrency": "Devise du montant de l'opportunité",
         "acceptanceStatusMeetings": "Statut d'acceptation (Rendez-vous)",
         "acceptanceStatusCalls": "Statut d'acceptation (Appels)",
         "originalEmail": "Email original"

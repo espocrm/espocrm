@@ -1,16 +1,22 @@
 {
     "labels": {
-        "Create Webhook": "สร้าง Webhook"
+        "Create Webhook": "สร้างเว็บฮุค"
     },
     "fields": {
         "event": "เหตุการณ์",
+        "url": "URL",
         "isActive": "ใช้งานอยู่",
         "user": "ผู้ใช้ API",
         "entityType": "ประเภทเอนทิตี",
         "field": "ฟิลด์",
-        "secretKey": "คีย์ลับ"
+        "secretKey": "คีย์ลับ",
+        "skipOwn": "ข้ามรายการของตนเอง"
     },
     "links": {
-        "user": "ผู้ใช้"
+        "user": "ผู้ใช้",
+        "queueItems": "รายการคิว"
+    },
+    "tooltips": {
+        "skipOwn": "ไม่ส่งหากเหตุการณ์เกิดจากผู้ใช้ที่เป็นเจ้าของเว็บฮุค"
     }
 }

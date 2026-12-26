@@ -1,0 +1,10 @@
+{
+    "fields": {
+        "optOut": "Fravalgt",
+        "invalid": "Ugyldig",
+        "numeric": "Numerisk værdi"
+    },
+    "presetFilters": {
+        "orphan": "Forældreløse"
+    }
+}

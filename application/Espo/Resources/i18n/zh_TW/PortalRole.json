@@ -1,15 +1,20 @@
 {
     "fields": {
         "exportPermission": "匯出權限",
-        "massUpdatePermission": "指定導覧使用者是否有權限大量更新記錄。"
+        "massUpdatePermission": "大量更新權限",
+        "data": "資料",
+        "fieldData": "欄位資料"
     },
     "links": {
         "users": "使用者"
     },
     "labels": {
         "Access": "存取",
-        "Create PortalRole": "新增導覧權限",
+        "Create PortalRole": "新增入口網站角色",
         "Scope Level": "範圍階層",
         "Field Level": "欄位階層"
+    },
+    "messages": {
+        "cannotRemoveWithUsers": "無法移除此角色，因為仍有使用者使用它。"
     }
 }

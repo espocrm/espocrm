@@ -1,10 +1,10 @@
 {
     "modes": {
-        "month": "mesec",
-        "week": "teden",
-        "agendaWeek": "teden",
-        "day": "dan",
-        "agendaDay": "dan",
+        "month": "Mesec",
+        "week": "Teden",
+        "agendaWeek": "Teden",
+        "day": "Dan",
+        "agendaDay": "Dan",
         "timeline": "Časovnica"
     },
     "labels": {
@@ -16,6 +16,8 @@
         "time": "čas",
         "User List": "Seznam uporabnikov",
         "View Calendar": "Ogled koledarja",
-        "Create Shared View": "Ustvari pogled v skupni rabi"
+        "Create Shared View": "Ustvari pogled v skupni rabi",
+        "Edit Shared View": "Uredi pogled v skupni rabi",
+        "Shared Mode Options": "Možnosti skupnega načina"
     }
 }

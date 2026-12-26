@@ -13,10 +13,11 @@
     "links": {
         "authToken": "Token di Autenticazione",
         "authLogRecord": "Record Registro Autenticazioni",
+        "user": "Utente",
         "target": "Destinazione"
     },
     "presetFilters": {
-        "onlyMy": "Solo il mio"
+        "onlyMy": "Solo i miei"
     },
     "options": {
         "action": {

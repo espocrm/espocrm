@@ -1,0 +1,54 @@
+{
+    "fields": {
+        "name": "이름",
+        "body": "본문",
+        "entityType": "엔터티 유형",
+        "header": "헤더",
+        "footer": "바닥글",
+        "leftMargin": "왼쪽 여백",
+        "topMargin": "상단 여백",
+        "rightMargin": "오른쪽 여백",
+        "bottomMargin": "하단 여백",
+        "printFooter": "바닥글 인쇄",
+        "footerPosition": "바닥글 위치",
+        "variables": "사용 가능한 자리 표시자",
+        "pageOrientation": "페이지 방향",
+        "pageFormat": "종이 형식",
+        "fontFace": "글꼴",
+        "pageWidth": "페이지 너비(mm)",
+        "pageHeight": "페이지 높이(mm)",
+        "headerPosition": "헤더 위치",
+        "printHeader": "머리글 인쇄",
+        "title": "제목",
+        "style": "스타일",
+        "status": "상태",
+        "filename": "파일 이름"
+    },
+    "labels": {
+        "Create Template": "템플릿 생성"
+    },
+    "tooltips": {
+        "footer": "페이지 번호를 인쇄하려면 {pageNumber}를 사용하세요.",
+        "variables": "머리글, 본문 또는 바닥글에 필요한 자리 표시자를 복사하여 붙여넣습니다.",
+        "filename": "선택적인 파일 이름입니다. 엔터티 특성을 자리 표시자로 사용할 수 있습니다.\n\n추가 자리표시자:\n- `{{today}}`\n\n예:\n`Document_{{today}}_{{name}}`",
+        "body": "[문서](https://docs.espocrm.com/user-guide/printing-to-pdf/#templates)를 참조하세요.\n\n정확한 마크업 편집을 위해 코드 보기를 사용하세요.\n\n추가 태그 속성:\n- `x-if`\n- `iterate`"
+    },
+    "options": {
+        "pageOrientation": {
+            "Portrait": "세로",
+            "Landscape": "가로"
+        },
+        "placeholders": {
+            "today": "오늘(날짜)",
+            "now": "현재(날짜-시간)",
+            "pagebreak": "페이지 나누기"
+        },
+        "pageFormat": {
+            "Custom": "사용자 정의"
+        },
+        "status": {
+            "Active": "활성",
+            "Inactive": "비활성"
+        }
+    }
+}

@@ -90,7 +90,7 @@
         "urlStrip": "Quitar el protocolo y la barra diagonal final.",
         "audited": "Las actualizaciones se registrarán en la historia.",
         "required": "El campo será obligatorio. No se puede dejar vacío.",
-        "default": "El valor se establecerá de forma predeterminada al guardar.",
+        "default": "El valor se establecerá de forma predeterminada al crear.",
         "min": "Valor mínimo aceptado.",
         "max": "Valor máximo aceptado.",
         "seeMoreDisabled": "Si no se marca, los textos largos se cortarán.",
@@ -105,7 +105,7 @@
         "barcodeLastChar": "Para el tipo EAN-13.",
         "maxFileSize": "Si está vacío o es 0, entonces no limitar",
         "conversionDisabled": "La acción de conversión de moneda no se aplicará a este campo.",
-        "pattern": "Una expresión regular para comparar el valor de un campo. Define una expresión o selecciona una predefinida.",
+        "pattern": "Una expresión regular para comparar el valor de un campo. Defina una expresión o seleccione una predefinida.",
         "options": "Una lista de posibles valores y sus etiquetas.",
         "itemsEditable": "Los elementos se pueden editar. Solo se aplica si no se especifican opciones.",
         "optionsArray": "Una lista de posibles valores y sus etiquetas. Si está vacío, el campo permitirá introducir valores personalizados.",
@@ -125,7 +125,7 @@
             "map": "Mapa"
         },
         "personName": {
-            "salutation": "Saludo",
+            "salutation": "Tratamiento",
             "first": "Nombre",
             "middle": "Segundo nombre",
             "last": "Apellido"
@@ -170,7 +170,7 @@
         "linkMultiple": "Un conjunto de registros relacionados mediante una relación Has-Many (many-to-many o one-to-many). No todas las relaciones tienen campos de enlace múltiple. Solo los tienen aquellas donde el parámetro de enlace múltiple está habilitado."
     },
     "messages": {
-        "fieldCreatedAddToLayouts": "Se ha creado el campo. Ahora puedes añadirlo a [Diseño]({link})",
+        "fieldCreatedAddToLayouts": "Se ha creado el campo. Ahora puede añadirlo a los [diseños]({link})",
         "confirmRemove": "¿Está seguro de que desea eliminar el campo *{field}*?\n\nLa eliminación del campo no elimina los datos de la base de datos. Los datos se eliminarán si realiza una reconstrucción completa.",
         "fieldNameIsNotAllowed": "El nombre de campo '{field}' no está permitido.",
         "fieldAlreadyExists": "El campo '{field}' ya existe en '{entityType}'.",

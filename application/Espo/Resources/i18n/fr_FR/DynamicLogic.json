@@ -4,13 +4,33 @@
     },
     "options": {
         "operators": {
+            "equals": "Égale",
             "notEquals": "N'est pas égale",
+            "greaterThan": "Supérieur à",
+            "lessThan": "Inférieur à",
+            "greaterThanOrEquals": "Supérieur ou égal à",
+            "lessThanOrEquals": "Inférieur ou égal à",
+            "in": "Parmi",
+            "notIn": "Pas parmi",
+            "inPast": "Dans le passé",
+            "inFuture": "Dans le futur",
+            "isToday": "Est aujourd'hui",
+            "isTrue": "Est vrai",
+            "isFalse": "Est faux",
             "isEmpty": "Est vide",
+            "isNotEmpty": "N'est pas vide",
+            "contains": "Contient",
+            "has": "Contient",
             "notContains": "Ne contient pas",
             "notHas": "Ne contient pas",
             "startsWith": "Commence avec",
             "endsWith": "Termine avec",
             "matches": "Correspondance (reg exp)"
         }
+    },
+    "fields": {
+        "localField": "Champ local",
+        "foreignField": "Champ externe",
+        "matchRequired": "Correspondance requise"
     }
 }

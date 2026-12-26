@@ -1,1 +1,9 @@
-{}
+{
+    "fields": {
+        "layoutList": "版面配置"
+    },
+    "labels": {
+        "Create LayoutSet": "新增版面配置集",
+        "Edit Layouts": "編輯版面配置"
+    }
+}

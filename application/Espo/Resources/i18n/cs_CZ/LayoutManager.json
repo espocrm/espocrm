@@ -47,12 +47,12 @@
         "tabBreak": "Samostatná záložka pro panel a všechny následující panely až do dalšího zalomení záložky.",
         "noLabel": "Nezobrazovat popisek sloupce v záhlaví.",
         "notSortable": "Zakáže možnost řazení podle sloupce.",
-        "width": "Šířka sloupce. Doporučuje se mít jeden sloupec bez zadané šířky, obvykle by to mělo být pole *Jméno*.",
+        "width": "Šířka sloupce. Doporučuje se mít jeden sloupec bez zadané šířky, obvykle by to mělo být pole *Název*.",
         "sticked": "Panel bude přilepen k panelu nad ním. Žádná mezera mezi panely.",
         "hiddenPanel": "Chcete-li zobrazit panel, musíte kliknout na 'zobrazit více'.",
         "panelStyle": "Barva panelu.",
         "dynamicLogicVisible": "Pokud je nastaveno, panel bude skrytý, dokud nebude splněna podmínka.",
         "dynamicLogicStyled": "Barva bude použita, pokud je splněna určitá podmínka. Barva je definována parametrem *Styl*.",
-        "link": "Pokud je zaškrtnuto, zobrazí se hodnota pole jako odkaz směřující na detailní pohled na záznam. Obvykle se používá pro pole * Jméno *."
+        "link": "Pokud je zaškrtnuto, zobrazí se hodnota pole jako odkaz směřující na detailní pohled na záznam. Obvykle se používá pro pole *Název*."
     }
 }

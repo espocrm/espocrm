@@ -1,0 +1,43 @@
+{
+    "labels": {
+        "Create OAuthClient": "OAuthクライアントを登録"
+    },
+    "fields": {
+        "status": "状態",
+        "clientType": "クライアントタイプ",
+        "identifier": "クライアントID",
+        "redirectUris": "リダイレクトURI",
+        "scopes": "スコープ"
+    },
+    "links": {
+        "secrets": "クライアントシークレット"
+    },
+    "options": {
+        "clientType": {
+            "Confidential": "コンフィデンシャル",
+            "Public": "パブリック"
+        },
+        "status": {
+            "Active": "アクティブ",
+            "Inactive": "非アクティブ"
+        }
+    },
+    "strings": {
+        "allow": "アクセスを許可",
+        "authorizationCodes": "認可コード",
+        "accessTokens": "アクセストークン",
+        "refreshTokens": "リフレッシュトークン",
+        "revoke": "取り消す"
+    },
+    "scopeDescriptions": {
+        "Global": "すべてへのアクセス",
+        "GlobalAdmin": "すべてへのアクセス（管理機能を除く）",
+        "Admin": "管理機能へのアクセス"
+    },
+    "tooltips": {
+        "scopes": "特別なスコープ:\n\n- `Global` – Admin を除くすべてのスコープを付与します。\n- `Admin` – 管理機能。管理者ユーザーにのみ適用されます。管理者ユーザーにこのスコープがない場合、管理機能は無効になります。"
+    },
+    "messages": {
+        "allowAccessInfo": "**{clientName}** が *{username}* として **{applicationName}** へのアクセスを求めています。アクセスを許可すると、{clientName} は以下のスコープにアクセスできるようになります。"
+    }
+}

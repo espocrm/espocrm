@@ -1,0 +1,25 @@
+{
+    "fields": {
+        "hash": "Hash",
+        "status": "Állapot",
+        "client": "Kliens",
+        "user": "Felhasználó",
+        "accessToken": "Hozzáférési token",
+        "expiresAt": "Lejárat"
+    },
+    "links": {
+        "accessToken": "Hozzáférési token",
+        "client": "Kliens",
+        "user": "Felhasználó"
+    },
+    "options": {
+        "status": {
+            "Active": "Aktív",
+            "Revoked": "Visszavonva",
+            "Expired": "Lejárt"
+        }
+    },
+    "massActions": {
+        "revoke": "Visszavonás"
+    }
+}

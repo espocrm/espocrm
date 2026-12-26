@@ -1,12 +1,31 @@
 {
     "fields": {
-        "exportAllFields": "Izvesti sva polja",
-        "fieldList": "Polje lista"
+        "exportAllFields": "Izvezi sva polja",
+        "fieldList": "Lista polja",
+        "format": "Format",
+        "status": "Status",
+        "xlsxLite": "Lagani",
+        "xlsxRecordLinks": "Veze do zapisa",
+        "xlsxTitle": "Naslov"
     },
     "options": {
         "format": {
-            "csv": "CSV datoteke",
-            "xlsx": "XLSX (Excel),"
+            "csv": "CSV",
+            "xlsx": "XLSX · Tabela"
+        },
+        "status": {
+            "Pending": "Na čekanju",
+            "Running": "Izvršava se",
+            "Success": "Uspešno",
+            "Failed": "Neuspešno"
         }
+    },
+    "tooltips": {
+        "xlsxLite": "Troši mnogo manje memorije. Preporučuje se ako se izvozi veliki broj zapisa.",
+        "xlsxTitle": "Štampaj naslov i trenutni datum u zaglavlju."
+    },
+    "messages": {
+        "exportProcessed": "Izvoz je obrađen. Preuzmite [datoteku]({url}).",
+        "infoText": "Izvoz se obrađuje u pozadini putem cron-a. Može potrajati neko vreme. Zatvaranje ovog prozora neće uticati na izvršavanje."
     }
 }

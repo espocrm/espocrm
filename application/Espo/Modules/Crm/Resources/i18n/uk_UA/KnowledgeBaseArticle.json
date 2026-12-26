@@ -14,12 +14,14 @@
         "type": "Тип",
         "attachments": "Вкладення",
         "publishDate": "Дата публікації",
-        "expirationDate": "Термін придатності",
+        "expirationDate": "Дата закінчення терміну дії",
         "description": "Опис",
         "body": "Тіло",
         "categories": "Категорії",
         "language": "Мова",
-        "portals": "Портали"
+        "portals": "Портали",
+        "bodyPlain": "Тіло (просте)",
+        "isHtml": "HTML"
     },
     "links": {
         "cases": "Звернення",

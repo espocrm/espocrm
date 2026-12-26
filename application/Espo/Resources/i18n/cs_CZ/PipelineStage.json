@@ -1,1 +1,9 @@
-{}
+{
+    "labels": {
+        "Create PipelineStage": "Vytvořit fázi"
+    },
+    "fields": {
+        "order": "Pořadí",
+        "mappedStatus": "Mapovaný stav"
+    }
+}

@@ -4,13 +4,13 @@
         "body": "Brødtekst",
         "subject": "Emne",
         "attachments": "Vedlegg",
-        "oneOff": "Bruk en gang",
+        "oneOff": "Engangsbruk",
         "category": "Kategori",
         "insertField": "Plassholdere"
     },
     "labels": {
-        "Create EmailTemplate": "Ny epostmal",
-        "Available placeholders": "Tiljengelige Stedfortredere"
+        "Create EmailTemplate": "Ny e-postmal",
+        "Available placeholders": "Tilgjengelige plassholdere"
     },
     "options": {
         "status": {
@@ -22,7 +22,7 @@
         "infoText": "Tilgjengelige plassholdere:\n\n{optOutUrl} &#8211; URL for en avmeldingslenke;\n\n{optOutLink} &#8211; en avmeldingslenke."
     },
     "tooltips": {
-        "oneOff": "Velg denne hvis du kun skal bruke malen en gang, f.eks. til masseutsendt epost."
+        "oneOff": "Velg denne hvis du kun skal bruke malen en gang, f.eks. til masseutsendt e-post."
     },
     "presetFilters": {
         "actual": "Aktiv"
@@ -30,7 +30,7 @@
     "placeholderTexts": {
         "today": "Dagens dato",
         "now": "Gjeldende dato og klokkeslett",
-        "currentYear": "Gjeldende År",
+        "currentYear": "Gjeldende år",
         "optOutUrl": "URL for en avmeldingslenke",
         "optOutLink": "en avmeldingslenke"
     }

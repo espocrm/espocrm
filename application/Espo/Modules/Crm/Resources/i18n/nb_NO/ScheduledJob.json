@@ -1,7 +1,7 @@
 {
     "options": {
         "job": {
-            "ProcessMassEmail": "Send epost til mange",
+            "ProcessMassEmail": "Send e-post til mange",
             "ControlKnowledgeBaseArticleStatus": "Kontrollér kunnskapsbaseartikkelens status"
         }
     }

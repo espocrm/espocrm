@@ -1,0 +1,31 @@
+{
+    "labels": {
+        "Create WorkingTimeRange": "Kivétel létrehozása",
+        "Calendars": "Naptárak"
+    },
+    "fields": {
+        "timeRanges": "Beosztás",
+        "dateStart": "Kezdés dátuma",
+        "dateEnd": "Befejezés dátuma",
+        "type": "Típus",
+        "calendars": "Naptárak",
+        "users": "Felhasználók"
+    },
+    "links": {
+        "calendars": "Naptárak",
+        "users": "Felhasználók"
+    },
+    "options": {
+        "type": {
+            "Non-working": "Munkaszüneti",
+            "Working": "Munkanap"
+        }
+    },
+    "presetFilters": {
+        "actual": "Aktuális"
+    },
+    "tooltips": {
+        "calendars": "Naptárak, amelyekre a kivétel vonatkozik. A kivétel a kiválasztott naptárak összes felhasználójára érvényes lesz.\n\nHagyja üresen a mezőt, ha a kivételt csak meghatározott felhasználókra szeretné alkalmazni.",
+        "users": "Meghatározott felhasználók, akikre a kivétel vonatkozik."
+    }
+}

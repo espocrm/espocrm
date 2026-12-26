@@ -8,7 +8,7 @@
         "reminders": "Нагадування",
         "dateStartDate": "Дата початку (цілий день)",
         "dateEndDate": "Дата завершення (цілий день)",
-        "isAllDay": "Є цілий день"
+        "isAllDay": "Цілий день"
     },
     "links": {
         "parent": "Батько"
@@ -22,8 +22,8 @@
     },
     "labels": {
         "Create {entityType}": "Створити {entityTypeTranslated}",
-        "Schedule {entityType}": "Розклад {entityTypeTranslated}",
-        "Log {entityType}": "Журнал {entityTypeTranslated}",
+        "Schedule {entityType}": "Запланувати {entityTypeTranslated}",
+        "Log {entityType}": "Записати {entityTypeTranslated}",
         "Set Held": "Позначити проведеним",
         "Set Not Held": "Позначити непроведеним"
     },

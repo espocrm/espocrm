@@ -1,0 +1,42 @@
+{
+    "labels": {
+        "Create Document": "צור מסמך",
+        "Details": "פרטים"
+    },
+    "fields": {
+        "name": "שם",
+        "status": "סטטוס",
+        "file": "קובץ",
+        "type": "סוג",
+        "publishDate": "תאריך פרסום",
+        "expirationDate": "תאריך תפוגה",
+        "description": "תיאור",
+        "accounts": "חשבונות",
+        "folder": "תיקייה"
+    },
+    "links": {
+        "accounts": "חשבונות",
+        "opportunities": "הזדמנויות",
+        "folder": "תיקייה",
+        "leads": "לידים",
+        "contacts": "אנשי קשר"
+    },
+    "options": {
+        "status": {
+            "Active": "פעיל",
+            "Draft": "טיוטה",
+            "Expired": "פג תוקף",
+            "Canceled": "בוטל"
+        },
+        "type": {
+            "Contract": "חוזה",
+            "NDA": "הסכם סודיות (NDA)",
+            "EULA": "הסכם משתמש קצה (EULA)",
+            "License Agreement": "הסכם רישיון"
+        }
+    },
+    "presetFilters": {
+        "active": "פעיל",
+        "draft": "טיוטה"
+    }
+}

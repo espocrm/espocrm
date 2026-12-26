@@ -1,0 +1,16 @@
+{
+    "fields": {
+        "processedCount": "Antal bearbetade"
+    },
+    "options": {
+        "status": {
+            "Pending": "Väntande",
+            "Running": "Körs",
+            "Success": "Lyckades",
+            "Failed": "Misslyckades"
+        }
+    },
+    "messages": {
+        "infoText": "Massåtgärden bearbetas i bakgrunden av cron. Det kan ta en stund innan den är klar. Att stänga den här dialogrutan påverkar inte processen."
+    }
+}

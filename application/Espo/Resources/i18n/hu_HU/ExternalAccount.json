@@ -1,6 +1,11 @@
 {
     "labels": {
         "Connect": "Csatlakozás",
-        "Connected": "csatlakoztatva"
+        "Disconnect": "Kapcsolat bontása",
+        "Disconnected": "Kapcsolat bontva",
+        "Connected": "Csatlakoztatva"
+    },
+    "messages": {
+        "externalAccountNoConnectDisabled": "A(z) '{integration}' integráció külső fiókja le lett tiltva, mert nem sikerült csatlakozni."
     }
 }

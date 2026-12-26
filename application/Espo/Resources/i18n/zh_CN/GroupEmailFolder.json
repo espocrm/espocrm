@@ -1,1 +1,8 @@
-{}
+{
+    "links": {
+        "emails": "邮件"
+    },
+    "labels": {
+        "Create GroupEmailFolder": "创建文件夹"
+    }
+}

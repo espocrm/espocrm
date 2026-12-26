@@ -1,41 +1,67 @@
 {
     "fields": {
         "post": "發文",
-        "attachments": "附加元件",
+        "attachments": "附件",
         "targetType": "目標",
         "teams": "團隊",
         "users": "使用者",
-        "portals": "導覧",
+        "portals": "入口網站",
         "type": "類型",
         "isGlobal": "是否全域",
         "isInternal": "是否內部 (供內部使用者使用)",
+        "isPinned": "已釘選",
         "related": "有關的",
-        "createdByGender": "由性別新增",
-        "data": "數據",
-        "number": "數字"
+        "createdByGender": "建立者性別",
+        "data": "資料",
+        "number": "編號"
     },
     "filters": {
         "all": "全部",
         "posts": "發文",
-        "updates": "更新"
+        "updates": "更新",
+        "activity": "活動"
     },
     "options": {
         "targetType": {
-            "self": "給自己",
-            "users": "給特定使用者",
-            "teams": "特定團隊",
-            "all": "給所有內部使用者",
-            "portals": "導覧使用者"
+            "self": "自己",
+            "users": "使用者",
+            "teams": "團隊",
+            "all": "所有內部使用者",
+            "portals": "入口網站使用者"
         },
         "type": {
-            "Post": "最上層"
+            "Post": "發文",
+            "Create": "新增",
+            "CreateRelated": "新增相關記錄",
+            "Update": "更新",
+            "Status": "狀態",
+            "Assign": "指派",
+            "Relate": "建立關聯",
+            "Unrelate": "取消關聯",
+            "EmailReceived": "收到電子郵件",
+            "EmailSent": "傳送電子郵件"
         }
     },
+    "labels": {
+        "View Posts": "檢視發文",
+        "View Attachments": "檢視附件",
+        "View Activity": "檢視活動",
+        "Pin": "釘選",
+        "Unpin": "取消釘選",
+        "Pinned": "已釘選",
+        "Quote Reply": "引用回覆"
+    },
     "messages": {
-        "writeMessage": "在此寫下訊息"
+        "writeMessage": "在此寫下訊息",
+        "pinnedMaxCountExceeded": "無法釘選更多附註。允許的最大數量為 {count}。"
     },
     "links": {
-        "superParent": "有關的",
-        "related": "群組電子郵件帳戶"
+        "portals": "入口網站",
+        "attachments": "附件",
+        "superParent": "最上層",
+        "related": "相關"
+    },
+    "otherFields": {
+        "to": "至"
     }
 }

@@ -1,7 +1,12 @@
 {
     "layouts": {
         "detailConvert": "Konvertovať prvý kontakt",
-        "listForAccount": "Zoznam (pre účet)",
+        "listForAccount": "Zoznam (pre organizáciu)",
         "listForContact": "Zoznam (pre kontakt)"
+    },
+    "templates": {
+        "invitation": "Pozvánka",
+        "cancellation": "Zrušenie",
+        "reminder": "Pripomienka"
     }
 }

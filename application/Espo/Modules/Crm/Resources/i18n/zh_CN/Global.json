@@ -10,10 +10,12 @@
         "emails": "电子邮件",
         "accounts": "客户",
         "cases": "工单",
-        "documents": "文件",
+        "documents": "文档",
         "account": "客户",
         "opportunity": "商机",
-        "contact": "联系人"
+        "contact": "联系人",
+        "meetingsChildren": "会议（下级）",
+        "callsChildren": "通话（下级）"
     },
     "scopeNames": {
         "Account": "客户",
@@ -26,7 +28,7 @@
         "Call": "通话",
         "Task": "任务",
         "Case": "工单",
-        "Document": "文件",
+        "Document": "文档",
         "DocumentFolder": "文档文件夹",
         "Campaign": "营销活动",
         "TargetList": "目标列表",
@@ -50,7 +52,7 @@
         "Call": "通话",
         "Task": "任务",
         "Case": "工单",
-        "Document": "文件",
+        "Document": "文档",
         "DocumentFolder": "文档文件夹",
         "Campaign": "营销活动",
         "TargetList": "目标列表",
@@ -71,23 +73,26 @@
         "Calendar": "日历",
         "Calls": "我的通话",
         "Meetings": "我的会议",
-        "OpportunitiesByStage": "商机阶段",
-        "OpportunitiesByLeadSource": "源自潜在客户的商机",
+        "OpportunitiesByStage": "按阶段划分的商机",
+        "OpportunitiesByLeadSource": "按客户来源划分的商机",
         "SalesByMonth": "按月销售",
-        "SalesPipeline": "销售渠道",
+        "SalesPipeline": "销售管道",
         "Activities": "我的活动"
     },
     "labels": {
+        "Schedule": "安排",
+        "Log": "记录",
+        "Scheduler": "日程安排器",
         "Create InboundEmail": "创建入站邮件",
         "Activities": "活动",
         "History": "历史",
-        "Attendees": "参加者",
+        "Attendees": "参与者",
         "Schedule Meeting": "安排会议",
         "Schedule Call": "计划通话",
         "Compose Email": "写邮件",
         "Log Meeting": "记录会议",
-        "Log Call": "通话记录",
-        "Archive Email": "存档邮件",
+        "Log Call": "记录通话",
+        "Archive Email": "归档邮件",
         "Create Task": "创建任务",
         "Tasks": "任务"
     },
@@ -113,8 +118,19 @@
     },
     "options": {
         "reminderTypes": {
-            "Popup": "通知",
+            "Popup": "弹窗",
             "Email": "电子邮件"
         }
+    },
+    "notificationMessages": {
+        "eventAttendee": "{user} 将您添加到 {entityType} {entity}"
+    },
+    "streamMessages": {
+        "eventConfirmationAccepted": "{invitee} 已接受参加 {entityType} {entity}",
+        "eventConfirmationDeclined": "{invitee} 已拒绝参加 {entityType} {entity}",
+        "eventConfirmationTentative": "{invitee} 暂定参加 {entityType} {entity}",
+        "eventConfirmationAcceptedThis": "{invitee} 已接受参加",
+        "eventConfirmationDeclinedThis": "{invitee} 已拒绝参加",
+        "eventConfirmationTentativeThis": "{invitee} 暂定参加"
     }
 }

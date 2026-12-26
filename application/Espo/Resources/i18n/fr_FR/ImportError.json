@@ -3,9 +3,9 @@
         "validationFailures": "Échecs de validation",
         "import": "Importation",
         "rowIndex": "Index des lignes",
-        "exportRowIndex": "Exporter l'index des lignes",
+        "exportRowIndex": "Index de ligne dans l'export",
         "lineNumber": "Numéro de ligne",
-        "exportLineNumber": "Exporter le numéro de ligne",
+        "exportLineNumber": "Numéro de ligne dans l'export",
         "row": "Ligne",
         "entityType": "Type d'entité"
     },

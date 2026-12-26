@@ -1,1 +1,22 @@
-{}
+{
+    "labels": {
+        "Create Pipeline": "Створити воронку"
+    },
+    "fields": {
+        "order": "Порядок",
+        "status": "Статус",
+        "entityType": "Тип сутності",
+        "field": "Поле",
+        "isAvailableForAll": "Доступна для всіх",
+        "color": "Колір"
+    },
+    "links": {
+        "stages": "Стадії"
+    },
+    "options": {
+        "status": {
+            "Active": "Активна",
+            "Inactive": "Неактивна"
+        }
+    }
+}

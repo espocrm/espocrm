@@ -2,26 +2,47 @@
     "fields": {
         "name": "名称",
         "roles": "角色",
-        "assignmentPermission": "分配许可",
+        "assignmentPermission": "指派权限",
         "userPermission": "用户权限",
+        "messagePermission": "消息权限",
         "portalPermission": "门户权限",
-        "groupEmailAccountPermission": "群组邮件账户权限",
+        "groupEmailAccountPermission": "群组邮件帐户权限",
         "exportPermission": "导出权限",
         "massUpdatePermission": "批量更新权限",
-        "dataPrivacyPermission": "数据隐私权限"
+        "followerManagementPermission": "关注者管理权限",
+        "dataPrivacyPermission": "数据隐私权限",
+        "auditPermission": "审计权限",
+        "mentionPermission": "提及权限",
+        "userCalendarPermission": "用户日历权限",
+        "lockPermission": "锁定权限",
+        "data": "数据",
+        "fieldData": "字段数据"
     },
     "links": {
         "users": "用户",
         "teams": "团队"
     },
     "tooltips": {
-        "dataPrivacyPermission": "允许查看和删除个人数据。"
+        "lockPermission": "允许锁定和解锁记录。",
+        "messagePermission": "允许向其他用户发送消息。\n\n* 全部 – 可以发送给所有人\n* 团队 – 只能发送给团队成员\n* 无 – 不能发送",
+        "assignmentPermission": "允许将记录指派给其他用户。\n\n* 全部 – 无限制\n* 团队 – 只能指派给团队成员\n* 无 – 只能指派给自己",
+        "userPermission": "允许查看其他用户的信息流。允许用户查看其他用户对特定记录的访问级别。",
+        "userCalendarPermission": "允许查看其他用户的日历。",
+        "portalPermission": "访问门户信息，以及向门户用户发布消息的功能。",
+        "groupEmailAccountPermission": "访问群组邮件帐户，以及通过群组 SMTP 发送邮件的功能。",
+        "exportPermission": "允许导出记录。",
+        "massUpdatePermission": "批量更新记录的功能。",
+        "followerManagementPermission": "允许管理特定记录的关注者。",
+        "dataPrivacyPermission": "允许查看和抹除个人数据。",
+        "auditPermission": "允许查看审计日志。",
+        "mentionPermission": "允许在信息流中提及其他用户。\n\n* 全部 – 可以提及所有人\n* 团队 – 只能提及团队成员\n* 无 – 不能提及"
     },
     "labels": {
         "Access": "访问",
         "Create Role": "创建角色",
         "Scope Level": "范围级别",
-        "Field Level": "场级"
+        "Field Level": "字段级别",
+        "Baseline": "基线"
     },
     "options": {
         "accessList": {
@@ -33,9 +54,9 @@
             "all": "全部",
             "team": "团队",
             "account": "客户",
-            "contact": "联系",
-            "own": "所有者",
-            "no": "没有",
+            "contact": "联系人",
+            "own": "自己",
+            "no": "无",
             "yes": "是",
             "not-set": "未设置"
         }
@@ -48,6 +69,8 @@
         "create": "创建"
     },
     "messages": {
-        "changesAfterClearCache": "访问控制中的所有更改将在缓存清除后应用。"
+        "changesAfterClearCache": "访问控制中的所有更改将在缓存清除后应用。",
+        "cannotRemoveWithUsers": "无法移除该角色，因为仍有用户使用它。",
+        "cannotRemoveWithTeams": "无法移除该角色，因为仍有团队使用它。"
     }
 }

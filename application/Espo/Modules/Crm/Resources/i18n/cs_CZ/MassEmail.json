@@ -28,7 +28,7 @@
         "status": {
             "Draft": "Návrh",
             "Pending": "Čekající",
-            "In Process": "V přípravě",
+            "In Process": "Probíhá",
             "Complete": "Kompletní",
             "Canceled": "Zrušeno",
             "Failed": "Selhalo"

@@ -1,0 +1,14 @@
+{
+    "fields": {
+        "activityStatusList": "活動狀態",
+        "historyStatusList": "歷史狀態",
+        "completedStatusList": "已完成狀態",
+        "canceledStatusList": "已取消狀態"
+    },
+    "tooltips": {
+        "activityStatusList": "用於判斷活動記錄應顯示在活動面板中並視為目前有效的狀態值。",
+        "historyStatusList": "用於判斷活動記錄應顯示在歷史面板中的狀態值。",
+        "completedStatusList": "用於判斷活動已完成的狀態值。",
+        "canceledStatusList": "用於判斷活動已取消且不計入空閒/忙碌時間範圍的狀態值。"
+    }
+}

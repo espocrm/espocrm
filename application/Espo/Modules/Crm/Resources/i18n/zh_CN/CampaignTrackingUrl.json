@@ -1,7 +1,9 @@
 {
     "fields": {
         "url": "网址",
-        "urlToUse": "要插入代码而不是网址",
+        "action": "操作",
+        "urlToUse": "用于代替网址插入的代码",
+        "message": "消息",
         "campaign": "营销活动"
     },
     "links": {
@@ -9,5 +11,15 @@
     },
     "labels": {
         "Create CampaignTrackingUrl": "创建跟踪网址"
+    },
+    "options": {
+        "action": {
+            "Redirect": "重定向",
+            "Show Message": "显示消息"
+        }
+    },
+    "tooltips": {
+        "url": "收件人点击链接后将被重定向到此位置。",
+        "message": "收件人点击链接后将向其显示该消息。支持 Markdown。"
     }
 }

@@ -2,6 +2,7 @@
     "fields": {
         "name": "Nome",
         "status": "Stato",
+        "job": "Lavoro",
         "scheduling": "Programmazione"
     },
     "labels": {

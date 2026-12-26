@@ -2,35 +2,40 @@
     "fields": {
         "name": "Ad",
         "status": "Durum",
-        "job": "Görev",
+        "job": "İş",
         "scheduling": "Zamanlama"
     },
     "links": {
         "log": "Kayıt"
     },
     "labels": {
-        "Create ScheduledJob": "Zamanlanmış Görev Oluştur"
+        "As often as possible": "Mümkün olduğunca sık",
+        "Create ScheduledJob": "Zamanlanmış İş Oluştur"
     },
     "options": {
         "job": {
             "Cleanup": "Temizle",
-            "CheckInboundEmails": "Gelen Epostaları Kontrol Et",
+            "CheckInboundEmails": "Grup Eposta Hesaplarını Kontrol Et",
             "CheckEmailAccounts": "Kişisel eposta hesaplarını kontrol et",
             "SendEmailReminders": "Hatırlatıcı Eposta Gönder",
-            "AuthTokenControl": "Kimlik Doğrulama Simgesi Kontrolü",
+            "AuthTokenControl": "Kimlik Doğrulama Belirteci Kontrolü",
             "SendEmailNotifications": "Eposta Bildirimleri gönder",
             "CheckNewVersion": "Yeni versiyon denetleme",
-            "ProcessWebhookQueue": "Web Oltası Kuyruğunu İşlet"
+            "ProcessWebhookQueue": "Webhook Kuyruğunu İşle",
+            "SendScheduledEmails": "Zamanlanmış Epostaları Gönder"
         },
         "cronSetup": {
             "linux": "Not: Espo'nun planlanmış işleri çalıştırabilmesi için şu kodları crontab dosyasına ekleyin:",
             "mac": "Not: Espo'nun planlanmış işleri çalıştırabilmesi için şu kodları crontab dosyasına ekleyin:",
             "windows": "Not: Espo'nun planlanmış işleri Windows Scheduled Task ile kullanabilmesi için şu kodlarla bir BATCH dosyası oluşturun:",
-            "default": "Not: Bu komutu CronTab'a ekleyin:"
+            "default": "Not: Bu komutu Cron Görevine (Zamanlanmış Görev) ekleyin:"
         },
         "status": {
             "Active": "Etkin",
             "Inactive": "Pasif"
         }
+    },
+    "tooltips": {
+        "scheduling": "Crontab gösterimi. İşlerin çalışma sıklığını tanımlar.\n\n`*/5 * * * *` - her 5 dakikada bir\n\n`0 */2 * * *` - her 2 saatte bir\n\n`30 1 * * *` - günde bir kez 01:30'da\n\n`0 0 1 * *` - ayın ilk gününde"
     }
 }

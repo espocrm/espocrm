@@ -1,7 +1,7 @@
 {
     "fields": {
         "name": "Navn",
-        "storeSentEmails": "Lager Sendte Emails",
+        "storeSentEmails": "Gem sendte emails",
         "startAt": "Startdato",
         "fromAddress": "Fra Adresse",
         "fromName": "Fra Navn",
@@ -11,13 +11,13 @@
         "emailTemplate": "Emailskabelon",
         "inboundEmail": "Emailkonto",
         "targetLists": "Kontaktlister",
-        "excludingTargetLists": "Ekskluderer Kontaktlister",
-        "optOutEntirely": "Fuldstændig Opt-Out",
-        "smtpAccount": "SMTP konto"
+        "excludingTargetLists": "Ekskluderede kontaktlister",
+        "optOutEntirely": "Afmeld fuldstændigt",
+        "smtpAccount": "SMTP-konto"
     },
     "links": {
         "targetLists": "Kontaktlister",
-        "excludingTargetLists": "Ekskluderer Kontaktlister",
+        "excludingTargetLists": "Ekskluderede kontaktlister",
         "queueItems": "Objekter i Kø",
         "campaign": "Kampagne",
         "emailTemplate": "Emailskabelon",
@@ -29,12 +29,14 @@
             "Pending": "Afventer",
             "In Process": "Under Behandling",
             "Complete": "Færdig",
-            "Canceled": "Afbrudt",
+            "Canceled": "Annulleret",
             "Failed": "Fejlet"
         }
     },
     "labels": {
         "Create MassEmail": "Opret Masse-Email",
+        "Send Test": "Send test",
+        "System SMTP": "Systemets SMTP",
         "group": "gruppe"
     },
     "messages": {
@@ -48,7 +50,7 @@
         "storeSentEmails": "Emails vil blive gemt i CRM"
     },
     "presetFilters": {
-        "actual": "Aktuel",
+        "actual": "Aktiv",
         "complete": "Færdig"
     }
 }

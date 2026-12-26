@@ -23,7 +23,7 @@
         "BRL": "Brazilski Real",
         "BSD": "Bahamski dolar",
         "BTN": "Butanski Ngultrum",
-        "BWP": "Bocvanski Pulj",
+        "BWP": "bocvanska pula",
         "BYN": "Beloruski rubelj",
         "BZD": "Belizejski dolar",
         "CAD": "kanadski dolar",
@@ -87,7 +87,7 @@
         "LBP": "Libanonski funt",
         "LKR": "šrilanška rupija",
         "LRD": "Liberijski dolar",
-        "LSL": "Lesoto Loti",
+        "LSL": "lesotski loti",
         "LYD": "Libijski dinar",
         "MAD": "maroški dirham",
         "MDL": "moldavski lev",
@@ -112,7 +112,7 @@
         "OMR": "omanski rial",
         "PAB": "panamska balboa",
         "PEN": "perujski sol",
-        "PGK": "Papua Nova Gvineja Kina",
+        "PGK": "papuanska kina",
         "PHP": "filipinski piso",
         "PKR": "pakistanska rupija",
         "PLN": "poljski zlot",
@@ -129,7 +129,7 @@
         "SEK": "švedska krona",
         "SGD": "singapurski dolar",
         "SHP": "Funt Svete Helene",
-        "SLL": "Sierra Leone Leone",
+        "SLL": "sierraleonski leone",
         "SOS": "somalski šiling",
         "SRD": "Surinamski dolar",
         "SSP": "južnosudanski funt",
@@ -164,5 +164,8 @@
         "ZAR": "južnoafriški rand",
         "ZMW": "zambijska kvača",
         "ZWL": "zimbabvejski dolar"
+    },
+    "messages": {
+        "rateOnDateAlreadyExists": "Tečaj za ta datum že obstaja."
     }
 }

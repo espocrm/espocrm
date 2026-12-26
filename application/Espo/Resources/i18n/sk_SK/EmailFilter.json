@@ -4,9 +4,17 @@
         "to": "Komu",
         "subject": "Predmet",
         "bodyContains": "Telo obsahuje",
+        "bodyContainsAll": "Telo obsahuje všetko",
         "action": "Akcia",
         "isGlobal": "Je globálny",
-        "emailFolder": "Priečinok"
+        "emailFolder": "Priečinok",
+        "groupEmailFolder": "Skupinový emailový priečinok",
+        "markAsRead": "Označiť ako prečítané",
+        "skipNotification": "Preskočiť upozornenie"
+    },
+    "links": {
+        "emailFolder": "Priečinok",
+        "groupEmailFolder": "Skupinový emailový priečinok"
     },
     "labels": {
         "Create EmailFilter": "Vytvoriť emailový filter",
@@ -14,15 +22,19 @@
     },
     "options": {
         "action": {
+            "None": "Žiadna",
             "Skip": "Ignorovať",
-            "Move to Folder": "Vložiť do priečinka"
+            "Move to Folder": "Vložiť do priečinka",
+            "Move to Group Folder": "Vložiť do skupinového priečinka"
         }
     },
     "tooltips": {
         "name": "Zadajte filtru popisný názov.",
+        "subject": "Použite zástupný znak (`*`): \n\n * `text*` – začína sa textom\n * `*text*` – obsahuje text\n * `*text` – končí sa textom",
         "bodyContains": "Telo emailu obsahuje akékoľvek zadané slová alebo frázy.",
-        "from": "Emaily odoslané zo špecifikovanej adresy. Ponechaj prázdne nie je potrebné. Môžeš použiť zástupný znak *.",
-        "to": "Emaily odoslané na špecifikovanú adresu. Ponechaj prázdne nie je potrebné. Môžeš použiť zástupný znak *.",
+        "bodyContainsAll": "Telo emailu obsahuje všetky zadané slová alebo frázy.",
+        "from": "Emaily odoslané z uvedenej adresy budú filtrované. Ak to nie je potrebné, ponechajte prázdne. Môžete použiť zástupný znak (`*`).",
+        "to": "Emaily odoslané na uvedenú adresu budú filtrované. Ak to nie je potrebné, ponechajte prázdne. Môžete použiť zástupný znak (`*`).",
         "isGlobal": "Aplikuje tento filter na všetky emaily prichádzajúce do systému."
     }
 }

@@ -1,13 +1,22 @@
 {
     "fields": {
-        "width": "Širina (%)",
-        "link": "Veza",
-        "notSortable": "Nije sortabilno",
+        "width": "Širina",
+        "link": "Poveznica",
+        "notSortable": "Ne može se sortirati",
         "align": "Poravnavanje",
-        "panelName": "Ime panela",
+        "panelName": "Naziv panela",
         "style": "Stil",
-        "sticked": "Ljepljivo",
-        "isLarge": "Velika veličina slova"
+        "sticked": "Spoji s gornjim panelom",
+        "isMuted": "Prigušena boja",
+        "isLarge": "Veliki font",
+        "hidden": "Skriveno",
+        "noLabel": "Bez natpisa",
+        "dynamicLogicVisible": "Uvjeti da panel bude vidljiv",
+        "dynamicLogicStyled": "Uvjeti za primjenu stila",
+        "tabLabel": "Natpis kartice",
+        "tabBreak": "Prijelom kartice",
+        "noteText": "Tekst napomene",
+        "noteStyle": "Stil napomene"
     },
     "options": {
         "align": {
@@ -17,7 +26,8 @@
         "style": {
             "default": "Podrazumijevano",
             "success": "Uspješno",
-            "danger": "Opasnost",
+            "danger": "Zadano",
+            "info": "Informacija",
             "warning": "Upozorenje",
             "primary": "Primarno"
         }
@@ -25,5 +35,24 @@
     "labels": {
         "New panel": "Novi panel",
         "Layout": "Izgled"
+    },
+    "messages": {
+        "alreadyExists": "Izgled `{name}` već postoji.",
+        "createInfo": "Prilagođeni izgledi liste mogu se koristiti u panelima odnosa.",
+        "cantBeEmpty": "Izgled ne može biti prazan.",
+        "fieldsIncompatible": "Polja ne mogu zajedno biti na izgledu: {fields}."
+    },
+    "tooltips": {
+        "noteText": "Tekst koji se prikazuje u panelu. Markdown je podržan.",
+        "tabBreak": "Zasebna kartica za ovaj panel i sve sljedeće panele do sljedećeg prijeloma kartice.",
+        "noLabel": "Ne prikazuj natpis stupca u zaglavlju.",
+        "notSortable": "Isključuje mogućnost sortiranja po stupcu.",
+        "width": "Širina stupca. Preporučuje se imati jedan stupac bez navedene širine, obično bi to trebalo biti polje *Naziv*.",
+        "sticked": "Panel će biti spojen s panelom iznad. Bez razmaka između panela.",
+        "hiddenPanel": "Potrebno je kliknuti 'prikaži više' za prikaz panela.",
+        "panelStyle": "Boja panela.",
+        "dynamicLogicVisible": "Ako je postavljeno, panel će biti skriven osim ako je uvjet ispunjen.",
+        "dynamicLogicStyled": "Boja će se primijeniti ako je ispunjen određeni uvjet. Boja je definirana parametrom *Stil*.",
+        "link": "Ako je označeno, vrijednost polja prikazat će se kao poveznica na detaljni prikaz zapisa. Obično se koristi za polja *Naziv*."
     }
 }

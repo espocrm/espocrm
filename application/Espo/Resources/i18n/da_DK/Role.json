@@ -4,29 +4,43 @@
         "roles": "Roller",
         "assignmentPermission": "Tilladelse til tildeling",
         "userPermission": "Brugertilladelse",
+        "messagePermission": "Tilladelse til meddelelser",
         "portalPermission": "Portaltilladelse",
-        "groupEmailAccountPermission": "Gruppe email konto tilladelser",
-        "exportPermission": "Eksporter tilladelse",
-        "massUpdatePermission": "Tilladelse til masse opdatering",
-        "dataPrivacyPermission": "Privat data tilladelse"
+        "groupEmailAccountPermission": "Tilladelse til gruppe-emailkonto",
+        "exportPermission": "Eksporttilladelse",
+        "massUpdatePermission": "Tilladelse til masseopdatering",
+        "followerManagementPermission": "Tilladelse til administration af følgere",
+        "dataPrivacyPermission": "Tilladelse til persondata",
+        "auditPermission": "Tilladelse til revisionslog",
+        "mentionPermission": "Tilladelse til omtaler",
+        "userCalendarPermission": "Tilladelse til brugerkalender",
+        "lockPermission": "Tilladelse til låsning",
+        "fieldData": "Feltdata"
     },
     "links": {
         "users": "Brugere"
     },
     "tooltips": {
-        "assignmentPermission": "Tillader at begrænse mulighed for at tildele optegnelser og sende meddelelser til andre brugere.\n\nalle - ingen begrænsninger\n\nteam - kan kun tildele og sende til andre teammedlemmer\n\nnej - kan kun tildele og sende til sig selv",
-        "userPermission": "Tillader at begrænse brugeres mulighed for at se andre brugeres aktiviteter og kalender.\n\nalle - kan se alt\n\nteam - kan kun se teammedlemmers aktiviteter\n\nnej - kan ikke se",
-        "portalPermission": "Definerer adgang til portalinformation, mulighed for at konvertere kontakter til portalbrugere og sende meddelelser til portalbrugere.",
-        "groupEmailAccountPermission": "Definerer en adgang til gruppe Email-konti, en mulighed for at sende Emails fra gruppens SMTP",
-        "exportPermission": "Definerer om brugere har rettigheder til at eksportere poster",
-        "massUpdatePermission": "Definerer om brugere har adgang til at masse opdaterer poster",
-        "dataPrivacyPermission": "Tilladelser til visning og slette privat data"
+        "lockPermission": "Tillader at låse poster og låse dem op.",
+        "messagePermission": "Tillader at sende meddelelser til andre brugere.\n\n* alle – kan sende til alle\n* team – kan kun sende til teammedlemmer\n* nej – kan ikke sende",
+        "assignmentPermission": "Tillader at tildele poster til andre brugere.\n\n* alle – ingen begrænsning\n* team – kan kun tildele til teammedlemmer\n* nej – kan kun tildele til sig selv",
+        "userPermission": "Tillader at se andre brugeres aktivitetsstrøm. Tillader brugere at se, hvilke adgangsniveauer andre brugere har til bestemte poster.",
+        "userCalendarPermission": "Tillader at se andre brugeres kalendere.",
+        "portalPermission": "Adgang til portalinformation, mulighed for at sende meddelelser til portalbrugere.",
+        "groupEmailAccountPermission": "Adgang til gruppe-emailkonti, mulighed for at sende emails fra gruppens SMTP.",
+        "exportPermission": "Tillader at eksportere poster.",
+        "massUpdatePermission": "Mulighed for at masseopdatere poster.",
+        "followerManagementPermission": "Tillader at administrere følgere af bestemte poster.",
+        "dataPrivacyPermission": "Tillader at se og slette personlige data.",
+        "auditPermission": "Tillader at se revisionsloggen.",
+        "mentionPermission": "Tillader at omtale andre brugere i aktivitetsstrømmen.\n\n* alle – kan omtale alle\n* team – kan kun omtale teammedlemmer\n* nej – kan ikke omtale"
     },
     "labels": {
         "Access": "Adgang",
         "Create Role": "Opret Rolle",
         "Scope Level": "Adgangsniveau",
-        "Field Level": "Feltniveau"
+        "Field Level": "Feltniveau",
+        "Baseline": "Basis"
     },
     "options": {
         "accessList": {
@@ -52,6 +66,8 @@
         "create": "Opret"
     },
     "messages": {
-        "changesAfterClearCache": "Alle ændringer i adgangskontrol bliver aktiveret efter cache er tømt."
+        "changesAfterClearCache": "Alle ændringer i adgangskontrol bliver aktiveret efter cache er tømt.",
+        "cannotRemoveWithUsers": "Rollen kan ikke fjernes, da den har brugere.",
+        "cannotRemoveWithTeams": "Rollen kan ikke fjernes, da den har teams."
     }
 }

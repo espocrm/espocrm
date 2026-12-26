@@ -1,0 +1,24 @@
+{
+    "labels": {
+        "Create OAuthProvider": "Opret OAuth-udbyder"
+    },
+    "fields": {
+        "isActive": "Er aktiv",
+        "clientId": "Klient-ID",
+        "clientSecret": "Klienthemmelighed",
+        "authorizationEndpoint": "Autorisations-endpoint",
+        "tokenEndpoint": "Token-endpoint",
+        "authorizationRedirectUri": "Omdirigerings-URI for autorisation",
+        "scopeSeparator": "Scope-separator",
+        "hasAccessToken": "Har adgangstoken",
+        "authorizationPrompt": "Autorisationsprompt",
+        "authorizationParams": "Autorisationsparametre",
+        "authorizationPkce": "Brug PKCE"
+    },
+    "links": {
+        "accounts": "Konti"
+    },
+    "tooltips": {
+        "authorizationParams": "Yderligere forespørgselsparametre, der sendes til autorisations-endpointet. Angives i JSON-format."
+    }
+}

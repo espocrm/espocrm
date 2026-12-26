@@ -1,6 +1,7 @@
 {
     "fields": {
+        "team": "Tím",
         "futureDays": "Ďalších X dní",
-        "useLastStage": "Zoskupiť podľa posleného dosiahnutého štádia"
+        "useLastStage": "Zoskupiť podľa posledného dosiahnutého štádia"
     }
 }

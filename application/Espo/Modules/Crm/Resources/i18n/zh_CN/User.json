@@ -1,8 +1,8 @@
 {
     "fields": {
-        "acceptanceStatus": "验收状态",
-        "acceptanceStatusMeetings": "接受状态(Meetings)",
-        "acceptanceStatusCalls": "接受状态(Calls)"
+        "acceptanceStatus": "接受状态",
+        "acceptanceStatusMeetings": "接受状态（会议）",
+        "acceptanceStatusCalls": "接受状态（通话）"
     },
     "links": {
         "targetLists": "目标列表"

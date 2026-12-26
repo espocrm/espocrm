@@ -1,0 +1,30 @@
+{
+    "fields": {
+        "user": "משתמש",
+        "action": "פעולה",
+        "createdAt": "תאריך",
+        "target": "יעד",
+        "targetType": "סוג יעד",
+        "authToken": "אסימון אימות",
+        "ipAddress": "כתובת IP",
+        "authLogRecord": "רשומת יומן אימות",
+        "userType": "סוג משתמש"
+    },
+    "links": {
+        "authToken": "אסימון אימות",
+        "user": "משתמש",
+        "target": "יעד",
+        "authLogRecord": "רשומת יומן אימות"
+    },
+    "presetFilters": {
+        "onlyMy": "רק שלי"
+    },
+    "options": {
+        "action": {
+            "read": "קריאה",
+            "update": "עדכון",
+            "delete": "מחיקה",
+            "create": "יצירה"
+        }
+    }
+}

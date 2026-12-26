@@ -1,0 +1,13 @@
+{
+    "labels": {
+        "Create PipelineStage": "צור שלב"
+    },
+    "fields": {
+        "order": "סדר",
+        "pipeline": "פייפליין",
+        "mappedStatus": "סטטוס ממופה"
+    },
+    "links": {
+        "pipeline": "פייפליין"
+    }
+}

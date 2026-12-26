@@ -33,7 +33,7 @@
             "New": "Nuevo",
             "Assigned": "Asignado",
             "Pending": "Pendiente",
-            "Closed": "Cerrados",
+            "Closed": "Cerrado",
             "Rejected": "Rechazado",
             "Duplicate": "Duplicado"
         },
@@ -53,7 +53,7 @@
         "Create Case": "Crear ticket",
         "Close": "Cerrar",
         "Reject": "Rechazar",
-        "Closed": "Cerrados",
+        "Closed": "Cerrado",
         "Rejected": "Rechazado"
     },
     "presetFilters": {

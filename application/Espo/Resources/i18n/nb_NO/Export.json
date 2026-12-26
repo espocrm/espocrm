@@ -2,10 +2,14 @@
     "fields": {
         "exportAllFields": "Eksporter alle felt",
         "fieldList": "Feltliste",
+        "xlsxLite": "Lett",
         "xlsxRecordLinks": "Postkoblinger",
         "xlsxTitle": "Tittel"
     },
     "options": {
+        "format": {
+            "xlsx": "XLSX · Regneark"
+        },
         "status": {
             "Pending": "Venter",
             "Running": "Kjører",

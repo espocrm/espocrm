@@ -1,7 +1,7 @@
 {
     "fields": {
-        "exportPermission": "Eksporter Tillatelser",
-        "massUpdatePermission": "Endre utvalgte Tillatelse",
+        "exportPermission": "Eksporttillatelse",
+        "massUpdatePermission": "Tillatelse for masseoppdatering",
         "fieldData": "Feltdata"
     },
     "links": {
@@ -12,5 +12,8 @@
         "Create PortalRole": "Opprett portalrolle",
         "Scope Level": "Omfangsnivå",
         "Field Level": "Feltnivå"
+    },
+    "messages": {
+        "cannotRemoveWithUsers": "Kan ikke fjerne rollen fordi den har brukere."
     }
 }
