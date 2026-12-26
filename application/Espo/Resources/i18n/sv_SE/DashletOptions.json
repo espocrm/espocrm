@@ -3,8 +3,8 @@
         "title": "Titel",
         "dateFrom": "Datum från",
         "dateTo": "Datum till",
-        "autorefreshInterval": "Auto-förnya intervall",
-        "displayRecords": "Visa uppgifter",
+        "autorefreshInterval": "Intervall för automatisk uppdatering",
+        "displayRecords": "Visa poster",
         "isDoubleHeight": "Höjd 2x",
         "mode": "Läge",
         "enabledScopeList": "Vad som skall visas",
@@ -15,7 +15,9 @@
         "sortBy": "Sortering (fält)",
         "sortDirection": "Sortering (riktning)",
         "skipOwn": "Visa inte egna poster",
-        "dateFilter": "Datumfilter"
+        "dateFilter": "Datumfilter",
+        "folder": "Mapp",
+        "includeShared": "Inkludera delade"
     },
     "options": {
         "mode": {
@@ -25,12 +27,20 @@
             "basicDay": "Dag",
             "agendaDay": "Dag (agenda)",
             "timeline": "Tidslinje"
+        },
+        "sortDirection": {
+            "asc": "Stigande",
+            "desc": "Fallande"
         }
     },
     "messages": {
-        "selectEntityType": "Välj enhetstyp i dashlet inställningar."
+        "selectEntityType": "Välj enhetstyp i dashletinställningarna."
     },
     "tooltips": {
         "skipOwn": "Åtgärder som görs av ditt användarkonto visas inte."
+    },
+    "otherFields": {
+        "soft": "Mjuk färg",
+        "small": "Liten text"
     }
 }

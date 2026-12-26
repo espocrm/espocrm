@@ -1,0 +1,23 @@
+{
+    "fields": {
+        "client": "Klient",
+        "user": "Användare",
+        "expiresAt": "Upphör den",
+        "redirectUri": "Omdirigerings-URI",
+        "scopes": "Omfång"
+    },
+    "links": {
+        "client": "Klient",
+        "user": "Användare"
+    },
+    "options": {
+        "status": {
+            "Active": "Aktiv",
+            "Revoked": "Återkallad",
+            "Expired": "Utgången"
+        }
+    },
+    "massActions": {
+        "revoke": "Återkalla"
+    }
+}

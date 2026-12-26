@@ -4,9 +4,17 @@
         "to": "Till",
         "subject": "Ämne",
         "bodyContains": "Text innehåller",
+        "bodyContainsAll": "Innehållet innehåller alla",
         "action": "Åtgärd",
         "isGlobal": "Är global",
-        "emailFolder": "Mapp"
+        "emailFolder": "Mapp",
+        "groupEmailFolder": "Gruppmapp för e-post",
+        "markAsRead": "Markera som läst",
+        "skipNotification": "Hoppa över avisering"
+    },
+    "links": {
+        "emailFolder": "Mapp",
+        "groupEmailFolder": "Gruppmapp för e-post"
     },
     "labels": {
         "Create EmailFilter": "Skapa e-postfilter",
@@ -14,16 +22,19 @@
     },
     "options": {
         "action": {
+            "None": "Ingen",
             "Skip": "Ignorera",
-            "Move to Folder": "Lägg i mapp"
+            "Move to Folder": "Lägg i mapp",
+            "Move to Group Folder": "Lägg i gruppmapp"
         }
     },
     "tooltips": {
         "name": "Ge filtret ett beskrivande namn.",
-        "subject": "Använd wildcard *:\n\n* `text*` – börjar med text,\n * `*text*` – innehåller text,\n * `*text` – slutar med text.",
+        "subject": "Använd jokertecken (`*`):\n\n * `text*` – börjar med text\n * `*text*` – innehåller text\n * `*text` – slutar med text",
         "bodyContains": "Innehållet i meddelandet innehåller något av de angivna orden eller fraserna.",
-        "from": "E-post som skickats från den specificerade adressen. Lämna tom om den inte behövs. Du kan använda wildcard *.",
-        "to": "E-post som skickats från den specificerade adressen. Lämna tom om den inte behövs. Du kan använda wildcard *.",
-        "isGlobal": "Implementerar detta filter på all inkommande e-post till systemet."
+        "bodyContainsAll": "E-postmeddelandets innehåll innehåller alla angivna ord eller fraser.",
+        "from": "E-postmeddelanden som skickats från den angivna adressen filtreras. Lämna tomt om det inte behövs. Du kan använda jokertecken (`*`).",
+        "to": "E-postmeddelanden som skickats till den angivna adressen filtreras. Lämna tomt om det inte behövs. Du kan använda jokertecken (`*`).",
+        "isGlobal": "Tillämpar detta filter på all inkommande e-post till systemet."
     }
 }

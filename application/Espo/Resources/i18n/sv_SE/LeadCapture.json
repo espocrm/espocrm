@@ -4,14 +4,14 @@
         "campaign": "Kampanj",
         "isActive": "Är aktiv",
         "subscribeToTargetList": "Prenumerera på målista",
-        "subscribeContactToTargetList": "Prenumerera på kontakter om de existerar",
+        "subscribeContactToTargetList": "Prenumerera kontakt om den finns",
         "targetList": "Mållista",
         "fieldList": "Nyttolastfält",
         "optInConfirmation": "Dubbel opt-in",
-        "optInConfirmationEmailTemplate": "Opt-in e-postmall för bekräftelse",
-        "optInConfirmationLifetime": "Opt-in bekräftelse livslängd (timmar)",
-        "optInConfirmationSuccessMessage": "Text som ska visas efter bekräftelse av opt-in",
-        "leadSource": "Lead källa",
+        "optInConfirmationEmailTemplate": "E-postmall för opt-in-bekräftelse",
+        "optInConfirmationLifetime": "Livslängd för opt-in-bekräftelse (timmar)",
+        "optInConfirmationSuccessMessage": "Text som ska visas efter opt-in-bekräftelse",
+        "leadSource": "Leadkälla",
         "apiKey": "API-nyckel",
         "targetTeam": "Målteam",
         "exampleRequestMethod": "Metod",
@@ -19,29 +19,45 @@
         "createLeadBeforeOptInConfirmation": "Skapa lead innan bekräftelse",
         "skipOptInConfirmationIfSubscribed": "Hoppa över bekräftelse om lead redan finns i mållistan",
         "smtpAccount": "SMTP-konto",
-        "inboundEmail": "E-post guppkonto",
-        "duplicateCheck": "Dublettkontroll"
+        "inboundEmail": "Gruppkonto för e-post",
+        "duplicateCheck": "Dubblettkontroll",
+        "phoneNumberCountry": "Landskod för telefon",
+        "fieldParams": "Fältparametrar",
+        "formId": "Formulär-ID",
+        "formEnabled": "Webbformulär",
+        "formUrl": "Formulärets URL",
+        "formTitle": "Formulärets titel",
+        "formTheme": "Formulärets tema",
+        "formSuccessText": "Text som visas efter att formuläret har skickats",
+        "formText": "Text som visas i formuläret",
+        "formSuccessRedirectUrl": "URL att omdirigera till efter att formuläret har skickats",
+        "formLanguage": "Språk som används i formuläret",
+        "formFrameAncestors": "Tillåtna värdar för inbäddning av formuläret",
+        "formCaptcha": "Använd Captcha"
     },
     "links": {
         "targetList": "Mållista",
         "campaign": "Kampanj",
-        "optInConfirmationEmailTemplate": "Opt-in e-postmall för bekräftelse",
+        "optInConfirmationEmailTemplate": "E-postmall för opt-in-bekräftelse",
         "targetTeam": "Målteam",
-        "inboundEmail": "E-post gruppkonto",
+        "inboundEmail": "Gruppkonto för e-post",
         "logRecords": "Logg"
     },
     "labels": {
-        "Create LeadCapture": "Skapa startpunkt",
-        "Generate New API Key": "Generera en ny API-nyckel",
+        "Create LeadCapture": "Skapa ingångspunkt",
+        "Generate New API Key": "Generera ny API-nyckel",
         "Request": "Förfrågan",
-        "Confirm Opt-In": "Bekräfta opt-in"
+        "Confirm Opt-In": "Bekräfta opt-in",
+        "Generate New Form ID": "Generera nytt formulär-ID",
+        "Web Form": "Webbformulär"
     },
     "messages": {
-        "generateApiKey": "Skapa en ny API-nyckel",
+        "generateApiKey": "Skapa ny API-nyckel",
         "optInConfirmationExpired": "Länken för bekräftelse av opt-in har upphört.",
         "optInIsConfirmed": "Opt-in har bekräftats."
     },
     "tooltips": {
-        "optInConfirmationSuccessMessage": "Markdown stöds"
+        "formCaptcha": "För att kunna använda Captcha måste du konfigurera det under **Administration** > **Integreringar**.",
+        "optInConfirmationSuccessMessage": "Markdown stöds."
     }
 }

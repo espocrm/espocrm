@@ -2,9 +2,12 @@
     "labels": {
         "Create Lead": "Skapa lead",
         "Create Contact": "Skapa kontakt",
-        "Add to Contact": "Lägg till kontakt",
-        "Add to Lead": "Lägg till lead",
+        "Add to Contact": "Lägg till i kontakt",
+        "Add to Lead": "Lägg till i lead",
         "Create Task": "Skapa uppgift",
         "Create Case": "Skapa ärende"
+    },
+    "fields": {
+        "tasks": "Uppgifter"
     }
 }

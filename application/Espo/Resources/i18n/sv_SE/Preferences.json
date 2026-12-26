@@ -4,50 +4,77 @@
         "timeFormat": "Tidsformat",
         "timeZone": "Tidszon",
         "weekStart": "Första veckodagen",
-        "thousandSeparator": "Tusen separator",
+        "thousandSeparator": "Tusentalsavgränsare",
         "decimalMark": "Decimaltecken",
         "defaultCurrency": "Standardvaluta",
         "currencyList": "Valutalista",
         "language": "Språk",
-        "exportDelimiter": "Exporteringsavskiljare",
-        "receiveAssignmentEmailNotifications": "E-postaviseringar vid uppdrag",
-        "receiveMentionEmailNotifications": "E-postaviseringar om nämnd i inlägg",
+        "exportDelimiter": "Exportavgränsare",
+        "receiveAssignmentEmailNotifications": "E-postaviseringar vid tilldelning",
+        "receiveMentionEmailNotifications": "E-postaviseringar om omnämnanden i inlägg",
         "receiveStreamEmailNotifications": "E-postaviseringar om inlägg och statusuppdateringar",
-        "assignmentNotificationsIgnoreEntityTypeList": "I appen tilldelade aviseringar",
-        "assignmentEmailNotificationsIgnoreEntityTypeList": "E-post tilldelade aviseringar",
-        "autoFollowEntityTypeList": "Global Auto-följ",
+        "assignmentNotificationsIgnoreEntityTypeList": "Tilldelningsaviseringar i appen",
+        "assignmentEmailNotificationsIgnoreEntityTypeList": "Tilldelningsaviseringar via e-post",
+        "reactionNotifications": "Aviseringar i appen om reaktioner",
+        "reactionNotificationsNotFollowed": "Aviseringar om reaktioner för poster som inte följs",
+        "notificationGrouping": "Gruppera aviseringar",
+        "notificationSound": "Aviseringsljud",
+        "autoFollowEntityTypeList": "Global automatisk följning",
         "signature": "E-postsignatur",
-        "dashboardTabList": "Tabblista",
-        "tabList": "Tabblista",
+        "dashboardTabList": "Fliklista",
+        "tabList": "Fliklista",
         "defaultReminders": "Standardpåminnelser",
+        "defaultRemindersTask": "Standardpåminnelser för uppgifter",
         "theme": "Tema",
+        "pageContentWidth": "Innehållsbredd",
+        "recordContentWidth": "Bredd på postens innehåll",
         "useCustomTabList": "Anpassad fliklista",
+        "addCustomTabs": "Lägg till anpassade flikar",
         "emailReplyToAllByDefault": "Svara alla som standard",
-        "dashboardLayout": "Dashboard layout",
+        "dashboardLayout": "Dashboardlayout",
+        "dashboardLocked": "Lås dashboard",
         "emailReplyForceHtml": "E-postsvar i HTML",
-        "doNotFillAssignedUserIfNotRequired": "Fyll inte tilldelad användare i förväg när posten skapas.",
+        "doNotFillAssignedUserIfNotRequired": "Fyll inte i tilldelad användare i förväg när en post skapas",
         "followEntityOnStreamPost": "Följ automatiskt posten efter publicering i flöde",
         "followCreatedEntities": "Följ automatiskt skapade poster",
-        "followCreatedEntityTypeList": "Följ automatiskt skapade poster med specifika enhetstyper",
-        "emailUseExternalClient": "Använd en extern e-postklient"
+        "followCreatedEntityTypeList": "Följ automatiskt skapade poster av specifika enhetstyper",
+        "followAsCollaborator": "Följ automatiskt när jag läggs till som medarbetare",
+        "emailUseExternalClient": "Använd en extern e-postklient",
+        "textSearchStoringDisabled": "Inaktivera lagring av textfilter",
+        "calendarSlotDuration": "Längd på kalenderns tidsluckor",
+        "calendarScrollHour": "Kalendern rullas till timme"
     },
     "options": {
         "weekStart": {
             "0": "Söndag",
             "1": "Måndag"
+        },
+        "pageContentWidth": {
+            "Wide": "Bred"
+        },
+        "recordContentWidth": {
+            "Wide": "Bred"
         }
     },
     "labels": {
         "Notifications": "Aviseringar",
         "User Interface": "Användargränssnitt",
         "Misc": "Övrigt",
-        "Locale": "Plats",
+        "Locale": "Språk och region",
         "Reset Dashboard to Default": "Återställ dashboard till standard"
     },
     "tooltips": {
+        "pageContentWidth": "Innehållsområdets maximala bredd. Normal ger bättre överskådlighet, medan Bred gör att fler kolumner kan visas i listor.",
+        "recordContentWidth": "Den maximala bredden på området för postens detaljvy. Full fyller hela sidans innehållsområde.",
+        "addCustomTabs": "Om det är markerat läggs anpassade flikar till efter standardflikarna. Annars används anpassade flikar i stället för standardflikarna.",
         "autoFollowEntityTypeList": "Följ automatiskt ALLA nya poster (skapade av alla användare) av de valda enhetstyperna. För att kunna se information i flödet och ta emot aviseringar om alla poster i systemet.",
-        "doNotFillAssignedUserIfNotRequired": "När skapa post tilldelas användaren inte med egen användare om inte fältet krävs.",
-        "followCreatedEntities": "När du skapar nya poster följs de automatiskt även om de tilldelas en annan användare.",
-        "followCreatedEntityTypeList": "När du skapar nya poster för utvalda enhetstyper följs de automatiskt även om de tilldelas en annan användare."
+        "doNotFillAssignedUserIfNotRequired": "När en ny post skapas fylls den tilldelade användaren inte i med den egna användaren. Om fältet för tilldelad användare är obligatoriskt har denna parameter ingen effekt.",
+        "followCreatedEntities": "Skapade poster följs automatiskt, oavsett vem de är tilldelade till.",
+        "followCreatedEntityTypeList": "Poster av de valda enhetstyperna följs automatiskt, oavsett vem de är tilldelade till. Använd denna parameter för att endast följa specifika enhetstyper."
+    },
+    "tabFields": {
+        "label": "Etikett",
+        "iconClass": "Ikon",
+        "color": "Färg"
     }
 }

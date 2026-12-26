@@ -8,11 +8,13 @@
         "priority": "Prioritet",
         "type": "Typ",
         "description": "Beskrivning",
-        "inboundEmail": "Grupp e-postkonto",
-        "attachments": "Bilagor"
+        "inboundEmail": "Gruppkonto för e-post",
+        "attachments": "Bilagor",
+        "originalEmail": "Ursprungligt e-postmeddelande",
+        "isInternal": "Dold i portalen"
     },
     "links": {
-        "inboundEmail": "Grupp e-postkonto",
+        "inboundEmail": "Gruppkonto för e-post",
         "account": "Konto",
         "contact": "Kontakt (primär)",
         "Contacts": "Kontakter",
@@ -27,15 +29,15 @@
         "status": {
             "New": "Ny",
             "Assigned": "Tilldelad",
-            "Pending": "Pågående",
+            "Pending": "Väntande",
             "Closed": "Stängd",
             "Rejected": "Avslagen",
-            "Duplicate": "Duplicera"
+            "Duplicate": "Dubblett"
         },
         "priority": {
             "Low": "Låg",
             "High": "Hög",
-            "Urgent": "Bråttom"
+            "Urgent": "Brådskande"
         },
         "type": {
             "Question": "Fråga"

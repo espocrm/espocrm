@@ -1,0 +1,12 @@
+{
+    "fields": {
+        "event": "Händelse",
+        "target": "Mål",
+        "isProcessed": "Är bearbetad",
+        "user": "Användare"
+    },
+    "links": {
+        "target": "Mål",
+        "user": "Användare"
+    }
+}

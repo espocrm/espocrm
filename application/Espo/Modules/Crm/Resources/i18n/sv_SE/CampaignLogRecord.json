@@ -6,13 +6,13 @@
         "parent": "Mål",
         "object": "Objekt",
         "application": "Applikation",
-        "queueItem": "Köa objekt",
+        "queueItem": "Köobjekt",
         "stringData": "Strängdata",
         "stringAdditionalData": "Ytterligare strängdata",
         "isTest": "Är test"
     },
     "links": {
-        "queueItem": "Köa objekt",
+        "queueItem": "Köobjekt",
         "parent": "Förälder",
         "object": "Objekt",
         "campaign": "Kampanj"
@@ -20,11 +20,11 @@
     "options": {
         "action": {
             "Sent": "Skickat",
-            "Opened": "Öppnad",
-            "Opted Out": "Bortvald",
+            "Opened": "Öppnat",
+            "Opted Out": "Avregistrerad",
             "Bounced": "Studsat",
-            "Clicked": "Klickad",
-            "Lead Created": "Lead skapad",
+            "Clicked": "Klickat",
+            "Lead Created": "Lead skapat",
             "Opted In": "Opt-in"
         }
     },
@@ -33,11 +33,11 @@
     },
     "presetFilters": {
         "sent": "Skickat",
-        "opened": "Öppnad",
-        "optedOut": "Bortvald",
+        "opened": "Öppnat",
+        "optedOut": "Avregistrerad",
         "optedIn": "Opt-in",
         "bounced": "Studsat",
-        "clicked": "Klickad",
-        "leadCreated": "Lead skapad"
+        "clicked": "Klickat",
+        "leadCreated": "Lead skapat"
     }
 }

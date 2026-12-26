@@ -3,7 +3,7 @@
         "Converted To": "Konverterad till",
         "Create Lead": "Skapa lead",
         "Convert": "Konvertera",
-        "convert": "Konvertera"
+        "convert": "konvertera"
     },
     "fields": {
         "name": "Namn",
@@ -15,25 +15,26 @@
         "doNotCall": "Ring inte",
         "address": "Adress",
         "source": "Källa",
-        "opportunityAmount": "Antal möjligheter",
-        "opportunityAmountConverted": "Antal möjligheter (konverterade)",
+        "opportunityAmount": "Möjlighetens belopp",
+        "opportunityAmountConverted": "Möjlighetens belopp (konverterat)",
         "description": "Beskrivning",
         "createdAccount": "Konto",
         "createdContact": "Kontakt",
         "createdOpportunity": "Möjlighet",
-        "convertedAt": "Konverterad",
+        "convertedAt": "Konverterad den",
         "campaign": "Kampanj",
         "targetLists": "Mållistor",
         "targetList": "Mållista",
-        "industry": "Industri",
+        "industry": "Bransch",
         "acceptanceStatus": "Godkännandestatus",
-        "opportunityAmountCurrency": "Möjlighetsbeloppsvaluta",
+        "opportunityAmountCurrency": "Valuta för möjlighetens belopp",
         "acceptanceStatusMeetings": "Godkännandestatus (möten)",
-        "acceptanceStatusCalls": "Godkännandestatus (samtal)"
+        "acceptanceStatusCalls": "Godkännandestatus (samtal)",
+        "originalEmail": "Ursprungligt e-postmeddelande"
     },
     "links": {
         "targetLists": "Mållistor",
-        "campaignLogRecords": "Kanpanjlogg",
+        "campaignLogRecords": "Kampanjlogg",
         "campaign": "Kampanj",
         "createdAccount": "Konto",
         "createdContact": "Kontakt",
@@ -62,7 +63,7 @@
     },
     "presetFilters": {
         "active": "Aktiv",
-        "actual": "Aktuell",
+        "actual": "Öppna",
         "converted": "Konverterad"
     }
 }

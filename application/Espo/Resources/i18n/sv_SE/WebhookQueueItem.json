@@ -1,0 +1,16 @@
+{
+    "fields": {
+        "event": "Händelse",
+        "target": "Mål",
+        "processedAt": "Bearbetad den",
+        "attempts": "Försök",
+        "processAt": "Bearbetas den"
+    },
+    "options": {
+        "status": {
+            "Pending": "Väntande",
+            "Success": "Lyckades",
+            "Failed": "Misslyckades"
+        }
+    }
+}

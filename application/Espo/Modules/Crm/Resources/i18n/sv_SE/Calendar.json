@@ -12,10 +12,12 @@
         "Create": "Skapa",
         "Shared": "Delat",
         "Add User": "Lägg till användare",
-        "current": "Nuvarande",
-        "time": "Tid",
+        "current": "nuvarande",
+        "time": "tid",
         "User List": "Användarlista",
         "View Calendar": "Visa kalender",
-        "Create Shared View": "Skapa delad vy"
+        "Create Shared View": "Skapa delad vy",
+        "Edit Shared View": "Redigera delad vy",
+        "Shared Mode Options": "Alternativ för delat läge"
     }
 }

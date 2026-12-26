@@ -10,10 +10,10 @@
             "lessThan": "Mindre än",
             "greaterThanOrEquals": "Större än eller lika med",
             "lessThanOrEquals": "Mindre än eller lika med",
-            "in": "Inne",
-            "notIn": "Inte inne",
-            "inPast": "Tidigare",
-            "inFuture": "Är framtid",
+            "in": "Ingår i",
+            "notIn": "Ingår inte i",
+            "inPast": "I det förflutna",
+            "inFuture": "I framtiden",
             "isToday": "Är idag",
             "isTrue": "Är sant",
             "isFalse": "Är falskt",
@@ -22,7 +22,15 @@
             "contains": "Innehåller",
             "has": "Innehåller",
             "notContains": "Innehåller inte",
-            "notHas": "Innehåller inte"
+            "notHas": "Innehåller inte",
+            "startsWith": "Börjar med",
+            "endsWith": "Slutar med",
+            "matches": "Matchar (reguljärt uttryck)"
         }
+    },
+    "fields": {
+        "localField": "Lokalt fält",
+        "foreignField": "Främmande fält",
+        "matchRequired": "Matchning krävs"
     }
 }

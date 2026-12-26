@@ -1,7 +1,7 @@
 {
     "labels": {
         "Create KnowledgeBaseArticle": "Skapa artikel",
-        "Any": "Något",
+        "Any": "Alla",
         "Send in Email": "Skicka med e-post",
         "Move Up": "Flytta upp",
         "Move Down": "Flytta ner",
@@ -11,14 +11,15 @@
     "fields": {
         "name": "Namn",
         "type": "Typ",
-        "attachments": "Bilaga",
+        "attachments": "Bilagor",
         "publishDate": "Publiceringsdatum",
         "expirationDate": "Utgångsdatum",
         "description": "Beskrivning",
         "body": "Innehåll",
         "categories": "Kategorier",
         "language": "Språk",
-        "portals": "Portaler"
+        "portals": "Portaler",
+        "bodyPlain": "Innehåll (enkel text)"
     },
     "links": {
         "cases": "Ärenden",
@@ -28,7 +29,7 @@
     },
     "options": {
         "status": {
-            "In Review": "Under utvärdering",
+            "In Review": "Under granskning",
             "Draft": "Utkast",
             "Archived": "Arkiverad",
             "Published": "Publicerad"

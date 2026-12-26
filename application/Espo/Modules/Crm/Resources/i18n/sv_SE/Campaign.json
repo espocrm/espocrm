@@ -5,12 +5,12 @@
         "type": "Typ",
         "startDate": "Startdatum",
         "endDate": "Slutdatum",
-        "targetLists": "Mållista",
-        "excludingTargetLists": "Exkluderingslista",
+        "targetLists": "Mållistor",
+        "excludingTargetLists": "Exkluderade mållistor",
         "sentCount": "Skickat",
         "openedCount": "Öppnat",
         "clickedCount": "Klickat",
-        "optedOutCount": "Bortvald",
+        "optedOutCount": "Avregistrerade",
         "bouncedCount": "Studsat",
         "optedInCount": "Opt-in",
         "hardBouncedCount": "Studsat (hårt)",
@@ -27,8 +27,8 @@
         "mailMergeOnlyWithAddress": "Hoppa över poster utan ifylld adress"
     },
     "links": {
-        "targetLists": "Mållista",
-        "excludingTargetLists": "Exkluderad mållista",
+        "targetLists": "Mållistor",
+        "excludingTargetLists": "Exkluderade mållistor",
         "accounts": "Konton",
         "contacts": "Kontakter",
         "opportunities": "Möjligheter",
@@ -43,9 +43,11 @@
     "options": {
         "type": {
             "Email": "E-post",
+            "Informational Email": "Informationsutskick via e-post",
             "Web": "Webb",
+            "Television": "TV",
             "Newsletter": "Nyhetsbrev",
-            "Mail": "E-post"
+            "Mail": "Brevutskick"
         },
         "status": {
             "Planning": "Planering",
@@ -56,24 +58,25 @@
     },
     "labels": {
         "Create Campaign": "Skapa kampanj",
-        "Target Lists": "Mållista",
+        "Target Lists": "Mållistor",
         "Statistics": "Statistik",
         "hard": "hård",
         "soft": "mjuk",
-        "Unsubscribe": "Avbryt prenumeration",
+        "Unsubscribe": "Avsluta prenumeration",
         "Mass Emails": "Massutskick",
         "Email Templates": "E-postmallar",
-        "Unsubscribe again": "Ta bort prenumeration igen",
+        "Unsubscribe again": "Avsluta prenumeration igen",
         "Subscribe again": "Prenumerera igen",
         "Create Target List": "Skapa mållista",
-        "Mail Merge": "Sammanslagning av e-post",
-        "Generate Mail Merge PDF": "Generera sammanslagning av e-post PDF"
+        "Mail Merge": "Kopplad utskrift",
+        "Generate Mail Merge PDF": "Generera PDF för kopplad utskrift"
     },
     "presetFilters": {
         "active": "Aktiv"
     },
     "messages": {
-        "unsubscribed": "Du har valt att avbryta prenumerationen från vår e-postlista.",
+        "cannotChangeType": "Det går inte att ändra typ.",
+        "unsubscribed": "Du har avslutat prenumerationen på vår e-postlista.",
         "subscribedAgain": "Du prenumererar igen."
     },
     "tooltips": {

@@ -8,8 +8,8 @@
         "denialReason": "Skäl för nekande",
         "user": "Användare",
         "authToken": "Auth-token skapad",
-        "requestUrl": "Förfrågan URL",
-        "requestMethod": "Förfrågan metod",
+        "requestUrl": "URL för förfrågan",
+        "requestMethod": "Metod för förfrågan",
         "authTokenIsActive": "Auth-token är aktiv",
         "authenticationMethod": "Autentiseringsmetod"
     },
@@ -25,10 +25,13 @@
     "options": {
         "denialReason": {
             "CREDENTIALS": "Felaktiga uppgifter",
+            "WRONG_CODE": "Fel kod",
             "INACTIVE_USER": "Inaktiv användare",
             "IS_PORTAL_USER": "Portalanvändare",
             "IS_NOT_PORTAL_USER": "Inte en portalanvändare",
-            "USER_IS_NOT_IN_PORTAL": "Användaren är inte relaterad till portalen"
+            "USER_IS_NOT_IN_PORTAL": "Användaren är inte relaterad till portalen",
+            "IS_SYSTEM_USER": "Är systemanvändare",
+            "FORBIDDEN": "Förbjudet"
         }
     }
 }

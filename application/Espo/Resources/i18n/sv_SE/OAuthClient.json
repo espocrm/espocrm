@@ -1,0 +1,42 @@
+{
+    "labels": {
+        "Create OAuthClient": "Registrera OAuth-klient"
+    },
+    "fields": {
+        "clientType": "Klienttyp",
+        "identifier": "Klient-ID",
+        "redirectUris": "Omdirigerings-URI:er",
+        "scopes": "Omfång"
+    },
+    "links": {
+        "secrets": "Klienthemligheter"
+    },
+    "options": {
+        "clientType": {
+            "Confidential": "Konfidentiell",
+            "Public": "Offentlig"
+        },
+        "status": {
+            "Active": "Aktiv",
+            "Inactive": "Inaktiv"
+        }
+    },
+    "strings": {
+        "allow": "Tillåt åtkomst",
+        "authorizationCodes": "Auktoriseringskoder",
+        "accessTokens": "Åtkomsttokens",
+        "refreshTokens": "Uppdateringstokens",
+        "revoke": "Återkalla"
+    },
+    "scopeDescriptions": {
+        "Global": "Åtkomst till allt.",
+        "GlobalAdmin": "Åtkomst till allt (utom administrativa funktioner).",
+        "Admin": "Åtkomst till administrativa funktioner."
+    },
+    "tooltips": {
+        "scopes": "Särskilda omfång:\n\n- `Global` – Ger alla möjliga omfång utom Admin.\n- `Admin` – Administrativa funktioner. Gäller endast administratörer. Om en administratör inte har detta omfång tas deras administrativa funktioner bort."
+    },
+    "messages": {
+        "allowAccessInfo": "**{clientName}** vill ha åtkomst till **{applicationName}** som *{username}*. Genom att bevilja åtkomst tillåter du {clientName} att komma åt omfången som listas nedan."
+    }
+}

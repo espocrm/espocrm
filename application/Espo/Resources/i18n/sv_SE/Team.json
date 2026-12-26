@@ -3,21 +3,29 @@
         "name": "Namn",
         "roles": "Roller",
         "layoutSet": "Layoutuppsättning",
-        "positionList": "Positionslista"
+        "workingTimeCalendar": "Arbetstidskalender",
+        "positionList": "Positionslista",
+        "userRole": "Användarroll"
     },
     "links": {
         "users": "Användare",
-        "notes": "Noteringar",
+        "notes": "Anteckningar",
         "roles": "Roller",
         "layoutSet": "Layoutuppsättning",
-        "inboundEmails": "Grupp e-postkonton"
+        "workingTimeCalendar": "Arbetstidskalender",
+        "inboundEmails": "Gruppkonton för e-post",
+        "groupEmailFolders": "Gruppmappar för e-post"
     },
     "tooltips": {
-        "layoutSet": "Ger möjligheten att ha layouter som skiljer sig från standard. Layoutuppsättning kommer att tillämpas på användare som har laget som standardteam.",
-        "roles": "Åtkomstroller. Användare av detta team får åtkomstkontrollnivå från utvalda roller.",
+        "workingTimeCalendar": "En kalender tillämpas på användare som har detta team som standardteam.",
+        "layoutSet": "Ger möjligheten att ha layouter som skiljer sig från standard. Layoutuppsättningen tillämpas på användare som har detta team som standardteam.",
+        "roles": "Åtkomstroller. Användare i detta team får åtkomstkontrollnivå från de angivna rollerna.",
         "positionList": "Tillgängliga positioner i detta team. T.ex. Säljare, chef."
     },
     "labels": {
         "Create Team": "Skapa team"
+    },
+    "messages": {
+        "cannotRemoveWithUsers": "Teamet kan inte tas bort eftersom det har användare."
     }
 }

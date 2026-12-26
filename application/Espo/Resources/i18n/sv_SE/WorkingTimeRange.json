@@ -1,0 +1,31 @@
+{
+    "labels": {
+        "Create WorkingTimeRange": "Skapa undantag",
+        "Calendars": "Kalendrar"
+    },
+    "fields": {
+        "timeRanges": "Schema",
+        "dateStart": "Startdatum",
+        "dateEnd": "Slutdatum",
+        "type": "Typ",
+        "calendars": "Kalendrar",
+        "users": "Användare"
+    },
+    "links": {
+        "calendars": "Kalendrar",
+        "users": "Användare"
+    },
+    "options": {
+        "type": {
+            "Non-working": "Arbetsfri",
+            "Working": "Arbete"
+        }
+    },
+    "presetFilters": {
+        "actual": "Aktuella"
+    },
+    "tooltips": {
+        "calendars": "Kalendrar som undantaget ska tillämpas på. Undantaget tillämpas på alla användare av de valda kalendrarna.\n\nLämna fältet tomt om du bara behöver tillämpa undantaget på specifika användare.",
+        "users": "Specifika användare som undantaget ska tillämpas på."
+    }
+}

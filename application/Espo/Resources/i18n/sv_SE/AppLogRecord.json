@@ -1,0 +1,15 @@
+{
+    "fields": {
+        "message": "Meddelande",
+        "code": "Kod",
+        "level": "Nivå",
+        "exceptionClass": "Undantagsklass",
+        "file": "Fil",
+        "line": "Rad",
+        "requestMethod": "Metod för förfrågan",
+        "requestResourcePath": "Resurssökväg för förfrågan"
+    },
+    "presetFilters": {
+        "errors": "Fel"
+    }
+}

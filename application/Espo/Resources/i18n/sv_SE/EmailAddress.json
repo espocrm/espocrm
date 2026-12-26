@@ -1,12 +1,13 @@
 {
     "labels": {
         "Primary": "Primär",
-        "Opted Out": "Valt bort",
+        "Opted Out": "Avregistrerad",
         "Invalid": "Ogiltig"
     },
     "fields": {
-        "optOut": "Opt-out",
-        "invalid": "Ogiltig"
+        "optOut": "Avregistrerad",
+        "invalid": "Ogiltig",
+        "lower": "Namn med små bokstäver"
     },
     "presetFilters": {
         "orphan": "Föräldralös"

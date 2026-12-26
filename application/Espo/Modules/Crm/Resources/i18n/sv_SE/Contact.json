@@ -7,9 +7,9 @@
         "accounts": "Konton",
         "phoneNumber": "Telefon",
         "accountType": "Kontotyp",
-        "doNotCall": "Ring Inte",
+        "doNotCall": "Ring inte",
         "address": "Adress",
-        "opportunityRole": "Möjlighetsroll",
+        "opportunityRole": "Roll i möjlighet",
         "accountRole": "Titel",
         "description": "Beskrivning",
         "campaign": "Kampanj",
@@ -17,11 +17,12 @@
         "targetList": "Mållista",
         "portalUser": "Portalanvändare",
         "hasPortalUser": "Har portalanvändare",
-        "originalLead": "Original lead",
+        "originalLead": "Ursprungligt lead",
         "acceptanceStatus": "Godkännandestatus",
         "accountIsInactive": "Konto inaktivt",
         "acceptanceStatusMeetings": "Godkännandestatus (möten)",
-        "acceptanceStatusCalls": "Godkännandestatus (samtal)"
+        "acceptanceStatusCalls": "Godkännandestatus (samtal)",
+        "originalEmail": "Ursprungligt e-postmeddelande"
     },
     "links": {
         "opportunities": "Möjligheter",
@@ -32,10 +33,10 @@
         "account": "Konto (primärt)",
         "accounts": "Konton",
         "casesPrimary": "Ärenden (primära)",
-        "tasksPrimary": "Uppgifter",
+        "tasksPrimary": "Uppgifter (utökad)",
         "opportunitiesPrimary": "Möjligheter (primär)",
         "portalUser": "Portalanvändare",
-        "originalLead": "Original lead",
+        "originalLead": "Ursprungligt lead",
         "documents": "Dokument"
     },
     "labels": {
@@ -44,12 +45,13 @@
     "options": {
         "opportunityRole": {
             "Decision Maker": "Beslutsfattare",
-            "Evaluator": "Utvärderare"
+            "Evaluator": "Utvärderare",
+            "Influencer": "Påverkare"
         }
     },
     "presetFilters": {
         "portalUsers": "Portalanvändare",
         "notPortalUsers": "Inte portalanvändare",
-        "accountActive": "Aktiv"
+        "accountActive": "Aktiv relation"
     }
 }

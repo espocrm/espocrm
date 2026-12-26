@@ -3,7 +3,7 @@
         "append": "Lägg till (ta inte bort användarens flikar)"
     },
     "labels": {
-        "Create DashboardTemplate": "Skapa Mall",
+        "Create DashboardTemplate": "Skapa mall",
         "Deploy to Users": "Distribuera till användare",
         "Deploy to Team": "Distribuera till team"
     }

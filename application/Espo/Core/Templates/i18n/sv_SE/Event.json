@@ -5,8 +5,8 @@
         "dateEnd": "Slutdatum",
         "duration": "Varaktighet",
         "reminders": "Påminnelser",
-        "dateStartDate": "Startdatum",
-        "dateEndDate": "Slutdatum",
+        "dateStartDate": "Startdatum (hela dagen)",
+        "dateEndDate": "Slutdatum (hela dagen)",
         "isAllDay": "Är heldag"
     },
     "links": {
@@ -14,25 +14,25 @@
     },
     "options": {
         "status": {
-            "Planned": "Planerad",
-            "Held": "Stoppad",
-            "Not Held": "Inte stoppad"
+            "Planned": "Planerat",
+            "Held": "Genomfört",
+            "Not Held": "Inte genomfört"
         }
     },
     "labels": {
         "Create {entityType}": "Skapa {entityTypeTranslated}",
         "Schedule {entityType}": "Schemalägg {entityTypeTranslated}",
         "Log {entityType}": "Logga {entityTypeTranslated}",
-        "Set Held": "Stoppa",
-        "Set Not Held": "Stoppa inte"
+        "Set Held": "Markera som genomfört",
+        "Set Not Held": "Markera som inte genomfört"
     },
     "massActions": {
-        "setHeld": "Stoppa",
-        "setNotHeld": "Stoppa inte"
+        "setHeld": "Markera som genomfört",
+        "setNotHeld": "Markera som inte genomfört"
     },
     "presetFilters": {
-        "planned": "Planerad",
-        "held": "Stoppad",
-        "todays": "Idag"
+        "planned": "Planerade",
+        "held": "Genomförda",
+        "todays": "Dagens"
     }
 }

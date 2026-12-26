@@ -1,8 +1,11 @@
 {
     "labels": {
-        "Connect": "Ansluter",
-        "Disconnect": "Koppla ned",
-        "Disconnected": "Nedkopplad",
+        "Connect": "Anslut",
+        "Disconnect": "Koppla från",
+        "Disconnected": "Frånkopplad",
         "Connected": "Ansluten"
+    },
+    "messages": {
+        "externalAccountNoConnectDisabled": "Det externa kontot för integrationen '{integration}' har inaktiverats eftersom det inte gick att ansluta."
     }
 }

@@ -1,15 +1,16 @@
 {
     "messages": {
-        "infoMention": "Skriv **@användarnamn** för att nämna användaren i posten.",
-        "infoSyntax": "Tillgänglig markdown syntax"
+        "infoMention": "Skriv **@användarnamn** för att nämna en användare i inlägget.",
+        "infoSyntax": "Tillgänglig markdown-syntax",
+        "couldNotAddFollowerUserHasNoAccessToStream": "Det gick inte att lägga till användaren '{userName}' bland följarna. Användaren har inte åtkomsten 'flöde' till posten."
     },
     "syntaxItems": {
-        "code": "Kod",
-        "multilineCode": "Flerradig kod",
-        "strongText": "Fet text",
-        "emphasizedText": "Betonad text",
-        "deletedText": "Borttagen text",
-        "blockquote": "Block citat",
-        "link": "Länk"
+        "code": "kod",
+        "multilineCode": "flerradig kod",
+        "strongText": "fet text",
+        "emphasizedText": "betonad text",
+        "deletedText": "borttagen text",
+        "blockquote": "blockcitat",
+        "link": "länktext"
     }
 }
