@@ -27,6 +27,7 @@
  ************************************************************************/
 
 import EnumFieldView from 'views/fields/enum';
+import Ajax from 'ajax';
 
 export default class LeadCaptureSmtpAccountFieldView extends EnumFieldView {
 
@@ -37,7 +38,7 @@ export default class LeadCaptureSmtpAccountFieldView extends EnumFieldView {
     dataUrl = 'LeadCapture/smtpAccountDataList'
 
     getAttributeList() {
-        return [this.name, 'inboundEmailId'];
+        return ['inboundEmailId', 'inboundEmailName'];
     }
 
     data() {
@@ -87,19 +88,9 @@ export default class LeadCaptureSmtpAccountFieldView extends EnumFieldView {
     }
 
     getValueForDisplay() {
-        if (!this.model.has(this.name)) {
-            if (this.model.has('inboundEmailId')) {
-                if (this.model.get('inboundEmailId')) {
-                    return 'inboundEmail:' + this.model.get('inboundEmailId');
-                } else {
-                    return '';
-                }
-            } else {
-                return '';
-            }
-        }
+        const id = this.model.attributes.inboundEmailId;
 
-        return this.model.get(this.name);
+        return id ? `inboundEmail:${id}` : '';
     }
 
     setup() {
@@ -109,7 +100,7 @@ export default class LeadCaptureSmtpAccountFieldView extends EnumFieldView {
             this.getAcl().checkScope('MassEmail', 'create') ||
             this.getAcl().checkScope('MassEmail', 'edit')
         ) {
-            Espo.Ajax.getRequest(this.dataUrl).then(dataList => {
+            Ajax.getRequest(this.dataUrl).then(dataList => {
                 if (!dataList.length) {
                     return;
                 }
@@ -134,24 +125,34 @@ export default class LeadCaptureSmtpAccountFieldView extends EnumFieldView {
         }
     }
 
-    fetch() {
-        const data = {};
-        const value = this.$element.val();
-
-        data[this.name] = value;
-
-        if (!value || value === '') {
-            data.inboundEmailId = null;
-            data.inboundEmailName = null;
-        } else {
-            const arr = value.split(':');
-
-            if (arr.length > 1) {
-                data.inboundEmailId = arr[1];
-                data.inboundEmailName = this.translatedOptions[data.inboundEmailId] || data.inboundEmailId;
-            }
+    validateRequired() {
+        if (!this.isRequired() || this.model.attributes.inboundEmailId) {
+            return false;
         }
 
-        return data;
+        const msg = this.translate('fieldIsRequired', 'messages')
+            .replace('{field}', this.getLabelText());
+
+        this.showValidationMessage(msg);
+
+        return true;
+    }
+
+    fetch() {
+        const value = this.mainInputElement?.value;
+        const id = value ? value.split(':')[1] : null;
+
+        let name = null;
+
+        if (id && id === this.model.attributes.inboundEmailId) {
+            name = this.model.attributes.inboundEmailName;
+        } else if (id) {
+            name = this.loadedOptionTranslations?.[value] ?? id;
+        }
+
+        return {
+            inboundEmailId: id,
+            inboundEmailName: name,
+        };
     }
 }

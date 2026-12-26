@@ -37,17 +37,19 @@ export default class MassEmailEditRecordView extends EditRecordView {
     }
 
     initFieldsControl() {
-        this.listenTo(this.model, 'change:smtpAccount', (model, value, o) => {
+        this.listenTo(this.model, 'change:inboundEmailId', (model, id, o) => {
             if (!o.ui) {
                 return;
             }
 
-            if (!value || value === 'system') {
+            if (!id) {
                 this.model.set('fromAddress', this.getConfig().get('outboundEmailFromAddress') || '');
                 this.model.set('fromName', this.getConfig().get('outboundEmailFromName') || '');
 
                 return;
             }
+
+            const value = `inboundEmail:${id}`;
 
             const smtpAccountView = this.getFieldView('smtpAccount');
 
