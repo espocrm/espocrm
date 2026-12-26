@@ -1,0 +1,1 @@
+Υπενθύμιση: {{{entityTypeLowerFirst}}} '{{{name}}}'

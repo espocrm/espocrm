@@ -1,0 +1,1 @@
+Anulare: {{entityTypeLowerFirst}} '{{name}}'

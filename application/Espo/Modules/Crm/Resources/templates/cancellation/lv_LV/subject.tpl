@@ -1,0 +1,1 @@
+Atcelšana: {{entityTypeLowerFirst}} '{{name}}'

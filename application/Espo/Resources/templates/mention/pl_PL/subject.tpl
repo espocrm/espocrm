@@ -1,0 +1,1 @@
+Wzmianka o Tobie

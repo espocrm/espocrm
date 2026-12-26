@@ -1,0 +1,1 @@
+Atšaukimas: {{entityTypeLowerFirst}} '{{name}}'

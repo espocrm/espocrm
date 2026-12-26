@@ -1,0 +1,1 @@
+Correo recibido: [{{entityType}}] {{name}}

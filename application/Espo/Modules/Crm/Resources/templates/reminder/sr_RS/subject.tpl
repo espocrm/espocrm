@@ -1,0 +1,1 @@
+Podsetnik: {{{entityTypeLowerFirst}}} '{{{name}}}'

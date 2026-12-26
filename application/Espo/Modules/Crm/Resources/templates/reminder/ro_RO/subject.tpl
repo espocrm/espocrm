@@ -1,0 +1,1 @@
+Memento: {{{entityTypeLowerFirst}}} '{{{name}}}'

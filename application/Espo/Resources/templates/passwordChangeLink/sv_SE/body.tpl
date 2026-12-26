@@ -1,0 +1,1 @@
+<p>Du kan ändra ditt lösenord via länken <a href="{{link}}">{{link}}</a>. Den här unika länken upphör snart att gälla.</p>

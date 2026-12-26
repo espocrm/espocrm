@@ -1,0 +1,1 @@
+Otkazivanje: {{entityTypeLowerFirst}} '{{name}}'

@@ -1,0 +1,1 @@
+תזכורת: {{{entityTypeLowerFirst}}} '{{{name}}}'

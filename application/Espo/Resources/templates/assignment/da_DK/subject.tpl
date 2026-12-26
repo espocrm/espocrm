@@ -1,0 +1,1 @@
+Tildelt dig: [{{entityType}}] {{name}}

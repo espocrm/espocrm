@@ -1,0 +1,1 @@
+Uitnodiging: {{entityTypeLowerFirst}} '{{name}}'

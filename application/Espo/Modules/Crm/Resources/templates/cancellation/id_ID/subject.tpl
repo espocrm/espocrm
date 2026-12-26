@@ -1,0 +1,1 @@
+Pembatalan: {{entityTypeLowerFirst}} '{{name}}'

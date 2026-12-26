@@ -1,0 +1,1 @@
+Pripomienka: {{{entityTypeLowerFirst}}} '{{{name}}}'

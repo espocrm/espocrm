@@ -1,0 +1,1 @@
+Dados de acesso do utilizador ao EspoCRM

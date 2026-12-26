@@ -1,0 +1,1 @@
+Připomenutí: {{{entityTypeLowerFirst}}} '{{{name}}}'

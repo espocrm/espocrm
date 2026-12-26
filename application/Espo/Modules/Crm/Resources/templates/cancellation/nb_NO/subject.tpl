@@ -1,0 +1,1 @@
+Avlysning: {{entityTypeLowerFirst}} '{{name}}'

@@ -1,0 +1,1 @@
+Отмена: {{entityTypeLowerFirst}} '{{name}}'

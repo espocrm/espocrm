@@ -1,0 +1,1 @@
+Vabilo: {{entityTypeLowerFirst}} '{{name}}'

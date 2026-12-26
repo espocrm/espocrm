@@ -1,0 +1,1 @@
+Postingan: [{{entityType}}] {{name}}

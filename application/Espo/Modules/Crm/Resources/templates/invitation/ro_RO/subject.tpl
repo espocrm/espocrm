@@ -1,0 +1,1 @@
+Invitație: {{entityTypeLowerFirst}} '{{name}}'

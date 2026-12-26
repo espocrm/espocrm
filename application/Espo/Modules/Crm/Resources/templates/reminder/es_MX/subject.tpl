@@ -1,0 +1,1 @@
+Recordatorio: {{{entityTypeLowerFirst}}} '{{{name}}}'

@@ -1,0 +1,1 @@
+Напомняне: {{{entityTypeLowerFirst}}} '{{{name}}}'

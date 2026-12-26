@@ -1,0 +1,1 @@
+Скасування: {{entityTypeLowerFirst}} '{{name}}'

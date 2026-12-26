@@ -1,0 +1,1 @@
+Νέο email: [{{entityType}}] {{name}}

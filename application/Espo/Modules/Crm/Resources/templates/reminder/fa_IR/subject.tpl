@@ -1,0 +1,1 @@
+یادآوری: {{{entityTypeLowerFirst}}} '{{{name}}}'

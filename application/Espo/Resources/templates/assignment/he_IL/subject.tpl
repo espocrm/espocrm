@@ -1,0 +1,1 @@
+הוקצה לך: [{{entityType}}] {{name}}

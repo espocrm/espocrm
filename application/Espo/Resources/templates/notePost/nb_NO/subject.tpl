@@ -1,0 +1,1 @@
+Innlegg: [{{entityType}}] {{name}}

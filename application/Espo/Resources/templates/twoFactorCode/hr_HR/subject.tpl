@@ -1,0 +1,1 @@
+Kod za provjeru autentičnosti za EspoCRM

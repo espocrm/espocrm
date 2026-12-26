@@ -1,0 +1,1 @@
+Preklic: {{entityTypeLowerFirst}} '{{name}}'

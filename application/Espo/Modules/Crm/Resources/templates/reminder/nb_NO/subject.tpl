@@ -1,0 +1,1 @@
+Påminnelse: {{{entityTypeLowerFirst}}} '{{{name}}}'

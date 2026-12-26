@@ -1,0 +1,1 @@
+Convite: {{entityTypeLowerFirst}} '{{name}}'

@@ -1,0 +1,1 @@
+Tildelt deg: [{{entityType}}] {{name}}

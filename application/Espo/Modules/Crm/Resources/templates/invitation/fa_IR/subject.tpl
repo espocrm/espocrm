@@ -1,0 +1,1 @@
+دعوت‌نامه: {{entityTypeLowerFirst}} '{{name}}'
