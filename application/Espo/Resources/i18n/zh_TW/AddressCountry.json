@@ -1,0 +1,20 @@
+{
+    "labels": {
+        "Create AddressCountry": "新增地址國家",
+        "Populate": "填入"
+    },
+    "fields": {
+        "code": "代碼",
+        "isPreferred": "偏好"
+    },
+    "tooltips": {
+        "code": "ISO 3166-1 alpha-2 代碼。",
+        "isPreferred": "偏好的國家會優先顯示在選擇清單中。"
+    },
+    "messages": {
+        "confirmPopulateDefaults": "所有現有的國家將被刪除，並建立預設的國家清單。此操作無法復原。\n\n您確定嗎？"
+    },
+    "strings": {
+        "populateDefaults": "以預設國家清單填入"
+    }
+}

@@ -1,1 +1,15 @@
-{}
+{
+    "fields": {
+        "message": "消息",
+        "code": "代码",
+        "level": "级别",
+        "exceptionClass": "异常类",
+        "file": "文件",
+        "line": "行",
+        "requestMethod": "请求方法",
+        "requestResourcePath": "请求资源路径"
+    },
+    "presetFilters": {
+        "errors": "错误"
+    }
+}

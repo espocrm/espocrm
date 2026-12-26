@@ -2,16 +2,30 @@
     "fields": {
         "name": "名称",
         "roles": "角色",
-        "positionList": "位置列表"
+        "layoutSet": "布局集",
+        "workingTimeCalendar": "工作时间日历",
+        "positionList": "职位列表",
+        "userRole": "用户角色"
     },
     "links": {
         "users": "用户",
-        "notes": "笔记",
+        "notes": "备注",
         "roles": "角色",
+        "layoutSet": "布局集",
+        "workingTimeCalendar": "工作时间日历",
         "inboundEmails": "群组邮件帐户",
         "groupEmailFolders": "群组邮件文件夹"
     },
+    "tooltips": {
+        "workingTimeCalendar": "该日历将应用于将此团队设为默认团队的用户。",
+        "layoutSet": "提供使用与标准布局不同的布局的功能。布局集将应用于将此团队设为默认团队的用户。",
+        "roles": "访问角色。该团队的用户将从指定的角色获得访问控制级别。",
+        "positionList": "此团队中可用的职位。例如：销售员、经理。"
+    },
     "labels": {
         "Create Team": "创建团队"
+    },
+    "messages": {
+        "cannotRemoveWithUsers": "无法移除该团队，因为其中仍有用户。"
     }
 }

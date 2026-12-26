@@ -2,16 +2,18 @@
     "fields": {
         "name": "名称",
         "status": "状态",
+        "isHtml": "HTML",
         "body": "正文",
         "subject": "主题",
         "attachments": "附件",
         "oneOff": "一次性",
-        "category": "分类"
+        "category": "分类",
+        "insertField": "占位符"
     },
     "labels": {
         "Create EmailTemplate": "创建邮件模板",
         "Info": "信息",
-        "Available placeholders": "可用变量"
+        "Available placeholders": "可用占位符"
     },
     "options": {
         "status": {
@@ -19,8 +21,11 @@
             "Inactive": "未启用"
         }
     },
+    "messages": {
+        "infoText": "可用占位符：\n\n{optOutUrl} &#8211; 退订链接的网址；\n\n{optOutLink} &#8211; 退订链接。"
+    },
     "tooltips": {
-        "oneOff": "如果此模板你仅用一次则选中此项。例如，批量邮件。"
+        "oneOff": "如果您仅打算使用此模板一次，请勾选。例如用于群发邮件。"
     },
     "presetFilters": {
         "actual": "启用"
@@ -29,6 +34,7 @@
         "today": "今天的日期",
         "now": "当前日期 & 时间",
         "currentYear": "今年",
+        "optOutUrl": "退订链接的网址",
         "optOutLink": "取消订阅链接"
     }
 }

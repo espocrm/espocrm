@@ -2,9 +2,30 @@
     "fields": {
         "exportAllFields": "导出所有字段",
         "fieldList": "字段列表",
-        "format": "格式"
+        "format": "格式",
+        "status": "状态",
+        "xlsxLite": "精简",
+        "xlsxRecordLinks": "记录链接",
+        "xlsxTitle": "标题"
+    },
+    "options": {
+        "format": {
+            "csv": "CSV",
+            "xlsx": "XLSX · 电子表格"
+        },
+        "status": {
+            "Pending": "等待中",
+            "Running": "运行中",
+            "Success": "成功",
+            "Failed": "失败"
+        }
+    },
+    "tooltips": {
+        "xlsxLite": "占用的内存少得多。建议在导出大量记录时使用。",
+        "xlsxTitle": "在页眉中打印标题和当前日期。"
     },
     "messages": {
-        "exportProcessed": "导出已被处理。下载[文件]({url})。"
+        "exportProcessed": "导出已处理完毕。下载[文件]({url})。",
+        "infoText": "导出正由 cron 在空闲时处理，可能需要一些时间才能完成。关闭此对话框不会影响执行过程。"
     }
 }

@@ -2,40 +2,53 @@
     "fields": {
         "name": "名稱",
         "body": "內文",
-        "entityType": "模組類型",
-        "header": "標頭",
-        "footer": "底部",
+        "entityType": "實體類型",
+        "header": "頁首",
+        "footer": "頁尾",
         "leftMargin": "左邊界",
         "topMargin": "上邊界",
         "rightMargin": "右邊界",
         "bottomMargin": "下邊界",
-        "printFooter": "列印底部",
-        "footerPosition": "底部位置",
-        "variables": "可用的保留位置",
-        "pageOrientation": "頁面格式",
-        "pageFormat": "直向",
-        "pageWidth": "頁面高度 (毫米)",
-        "pageHeight": "自訂",
-        "fontFace": "阿拉比亞"
+        "printFooter": "列印頁尾",
+        "printHeader": "列印頁首",
+        "footerPosition": "頁尾位置",
+        "headerPosition": "頁首位置",
+        "variables": "可用的預留位置",
+        "pageOrientation": "頁面方向",
+        "pageFormat": "紙張格式",
+        "pageWidth": "頁面寬度 (公釐)",
+        "pageHeight": "頁面高度 (公釐)",
+        "fontFace": "字型",
+        "title": "標題",
+        "style": "樣式",
+        "status": "狀態",
+        "filename": "檔案名稱"
     },
     "labels": {
         "Create Template": "建立範本"
     },
     "options": {
+        "status": {
+            "Active": "啟用",
+            "Inactive": "未啟用"
+        },
         "pageOrientation": {
-            "Portrait": "橫向",
-            "Landscape": "您確定要卸載附加元件嗎？"
+            "Portrait": "直向",
+            "Landscape": "橫向"
         },
         "pageFormat": {
-            "Custom": "PDF模板"
+            "Custom": "自訂"
         },
         "placeholders": {
-            "today": "現在 (日期時間)",
-            "now": "最後存取"
+            "pagebreak": "分頁符號",
+            "today": "今天 (日期)",
+            "now": "現在 (日期時間)"
         }
     },
     "tooltips": {
-        "footer": "使用 {pageNumber} 來印頁次。",
-        "variables": "將所需的保留位置複製貼上到頁首，內文或頁尾。"
+        "body": "請參閱[文件](https://docs.espocrm.com/user-guide/printing-to-pdf/#templates)。\n\n使用原始碼檢視進行精確的標記編輯。\n\n附加標籤屬性：\n- `x-if`\n- `iterate`",
+        "filename": "選填的檔案名稱。可以使用實體屬性作為預留位置。\n\n附加預留位置：\n- `{{today}}`\n\n範例：\n`Document_{{today}}_{{name}}`",
+        "footer": "使用 {pageNumber} 列印頁碼。",
+        "variables": "將所需的預留位置複製貼上到頁首、內文或頁尾。"
     }
 }

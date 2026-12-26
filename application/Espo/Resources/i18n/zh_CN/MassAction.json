@@ -1,1 +1,17 @@
-{}
+{
+    "fields": {
+        "status": "状态",
+        "processedCount": "已处理数量"
+    },
+    "options": {
+        "status": {
+            "Pending": "等待中",
+            "Running": "运行中",
+            "Success": "成功",
+            "Failed": "失败"
+        }
+    },
+    "messages": {
+        "infoText": "批量操作正由 cron 在空闲时处理，可能需要一些时间才能完成。关闭此对话框不会影响执行过程。"
+    }
+}

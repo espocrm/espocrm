@@ -1,21 +1,31 @@
 {
     "fields": {
         "name": "名稱",
-        "roles": "權限",
-        "layoutSet": "版面設定",
-        "positionList": "職位清單"
+        "roles": "角色",
+        "layoutSet": "版面配置集",
+        "workingTimeCalendar": "工作時間日曆",
+        "positionList": "職位清單",
+        "userRole": "使用者角色"
     },
     "links": {
         "users": "使用者",
-        "notes": "筆記",
-        "roles": "權限",
-        "inboundEmails": "組電子郵件帳戶"
+        "notes": "附註",
+        "roles": "角色",
+        "layoutSet": "版面配置集",
+        "workingTimeCalendar": "工作時間日曆",
+        "inboundEmails": "群組電子郵件帳號",
+        "groupEmailFolders": "群組電子郵件資料夾"
     },
     "tooltips": {
-        "roles": "存取權限。勾選的權限會使團隊中的使用者得到存取權限。",
-        "positionList": "團隊中可用的位階。如：銷售員、經理。"
+        "workingTimeCalendar": "此日曆將套用至將此團隊設為預設團隊的使用者。",
+        "layoutSet": "提供使用與標準版面配置不同的版面配置的功能。版面配置集將套用至將此團隊設為預設團隊的使用者。",
+        "roles": "存取角色。此團隊的使用者將從指定的角色取得存取控制層級。",
+        "positionList": "此團隊中可用的職位。例如：銷售員、經理。"
     },
     "labels": {
         "Create Team": "新增團隊"
+    },
+    "messages": {
+        "cannotRemoveWithUsers": "無法移除此團隊，因為其中仍有使用者。"
     }
 }

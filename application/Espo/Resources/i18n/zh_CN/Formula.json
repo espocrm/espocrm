@@ -1,5 +1,24 @@
 {
     "labels": {
-        "Check Syntax": "检查语法"
+        "Check Syntax": "检查语法",
+        "Run": "运行"
+    },
+    "fields": {
+        "target": "目标",
+        "targetType": "目标类型",
+        "script": "脚本",
+        "output": "输出",
+        "error": "错误"
+    },
+    "messages": {
+        "runSuccess": "执行成功。",
+        "runError": "错误。",
+        "checkSyntaxSuccess": "语法正确。",
+        "checkSyntaxError": "语法错误。",
+        "emptyScript": "脚本为空。",
+        "checkSyntaxErrorPosition": "行：`{line}`\n列：`{column}`"
+    },
+    "tooltips": {
+        "output": "使用函数 `output\\printLine` 打印值。"
     }
 }

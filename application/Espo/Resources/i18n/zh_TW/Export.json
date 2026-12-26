@@ -2,6 +2,30 @@
     "fields": {
         "exportAllFields": "匯出全部欄位",
         "fieldList": "欄位清單",
-        "format": "格式"
+        "format": "格式",
+        "status": "狀態",
+        "xlsxLite": "精簡",
+        "xlsxRecordLinks": "記錄連結",
+        "xlsxTitle": "標題"
+    },
+    "options": {
+        "format": {
+            "csv": "CSV",
+            "xlsx": "XLSX · 試算表"
+        },
+        "status": {
+            "Pending": "等待中",
+            "Running": "執行中",
+            "Success": "成功",
+            "Failed": "失敗"
+        }
+    },
+    "tooltips": {
+        "xlsxLite": "使用的記憶體少得多。建議在匯出大量記錄時使用。",
+        "xlsxTitle": "在頁首列印標題和目前日期。"
+    },
+    "messages": {
+        "exportProcessed": "匯出已處理完畢。下載[檔案]({url})。",
+        "infoText": "匯出正由 cron 在閒置時處理，可能需要一些時間才能完成。關閉此對話框不會影響執行過程。"
     }
 }

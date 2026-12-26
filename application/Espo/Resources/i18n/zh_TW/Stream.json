@@ -1,15 +1,16 @@
 {
     "messages": {
-        "infoMention": "可用的markdown語法",
-        "infoSyntax": "代碼"
+        "infoMention": "輸入 **@username** 可在發文中提及使用者。",
+        "infoSyntax": "可用的 Markdown 語法",
+        "couldNotAddFollowerUserHasNoAccessToStream": "無法將使用者「{userName}」新增為追蹤者。此使用者沒有對此記錄的「動態」存取權限。"
     },
     "syntaxItems": {
-        "code": "多行代碼",
-        "multilineCode": "強調文字",
-        "strongText": "強調文字",
-        "emphasizedText": "刪除的文字",
-        "deletedText": "引用區塊",
-        "blockquote": "鏈接",
-        "link": "您需要設置[SMTP設置]({url})才能使系統能夠通過電子郵件發送密碼。"
+        "code": "程式碼",
+        "multilineCode": "多行程式碼",
+        "strongText": "粗體文字",
+        "emphasizedText": "強調文字",
+        "deletedText": "刪除的文字",
+        "blockquote": "引用區塊",
+        "link": "連結文字"
     }
 }

@@ -1,51 +1,53 @@
 {
     "fields": {
         "name": "名稱",
-        "account": "帳號",
+        "account": "帳戶",
         "stage": "階段",
-        "amount": "量",
-        "probability": "機率，％",
+        "amount": "金額",
+        "probability": "機率, %",
         "leadSource": "潛在客戶來源",
-        "doNotCall": "不要通話",
-        "closeDate": "截止日期",
+        "doNotCall": "請勿致電",
+        "closeDate": "結案日期",
         "contacts": "聯絡人",
+        "contact": "聯絡人 (主要)",
         "description": "描述",
         "amountConverted": "金額 (換算)",
         "amountWeightedConverted": "加權金額",
-        "campaign": "活動",
+        "campaign": "行銷活動",
         "originalLead": "原始潛在客戶",
         "amountCurrency": "金額貨幣",
-        "contactRole": "聯繫人權限",
-        "lastStage": "全文搜索"
+        "contactRole": "聯絡人角色",
+        "lastStage": "最後階段"
     },
     "links": {
         "contacts": "聯絡人",
+        "contact": "聯絡人 (主要)",
         "documents": "文件",
-        "campaign": "活動",
+        "campaign": "行銷活動",
         "originalLead": "原始潛在客戶"
     },
     "options": {
         "stage": {
-            "Prospecting": "勘探",
-            "Qualification": "資質",
-            "Proposal": "談判",
-            "Negotiation": "日",
+            "Prospecting": "尋找客戶",
+            "Qualification": "資格評估",
+            "Proposal": "提案",
+            "Negotiation": "談判",
             "Needs Analysis": "需求分析",
             "Value Proposition": "價值主張",
-            "Id. Decision Makers": "決定者ID",
-            "Perception Analysis": "知覺分析",
+            "Id. Decision Makers": "識別決策者",
+            "Perception Analysis": "認知分析",
             "Proposal/Price Quote": "提案/報價",
             "Negotiation/Review": "談判/審查",
-            "Closed Won": "關閉贏得",
-            "Closed Lost": "關閉失去"
+            "Closed Won": "成交",
+            "Closed Lost": "未成交"
         }
     },
     "labels": {
         "Create Opportunity": "建立商機"
     },
     "presetFilters": {
-        "open": "開啟中",
-        "won": "贏得",
-        "lost": "失去"
+        "open": "進行中",
+        "won": "已成交",
+        "lost": "未成交"
     }
 }

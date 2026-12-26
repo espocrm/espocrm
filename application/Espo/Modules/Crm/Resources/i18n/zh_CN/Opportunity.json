@@ -3,12 +3,13 @@
         "name": "名称",
         "account": "客户",
         "stage": "阶段",
-        "amount": "项目预算",
+        "amount": "金额",
         "probability": "概率, %",
         "leadSource": "客户来源",
-        "doNotCall": "不要电联",
-        "closeDate": "关闭日期",
+        "doNotCall": "请勿致电",
+        "closeDate": "成交日期",
         "contacts": "联系人",
+        "contact": "联系人（主要）",
         "description": "描述",
         "amountConverted": "金额（转换）",
         "amountWeightedConverted": "金额加权",
@@ -20,22 +21,23 @@
     },
     "links": {
         "contacts": "联系人",
-        "documents": "文件",
-        "campaign": "营销活动运动",
+        "contact": "联系人（主要）",
+        "documents": "文档",
+        "campaign": "营销活动",
         "originalLead": "原始潜在客户"
     },
     "options": {
         "stage": {
-            "Prospecting": "预期",
-            "Qualification": "评价",
+            "Prospecting": "寻找客户",
+            "Qualification": "资格评估",
             "Proposal": "提案",
-            "Negotiation": "协商",
+            "Negotiation": "谈判",
             "Needs Analysis": "需求分析",
             "Value Proposition": "价值主张",
-            "Id. Decision Makers": "Id决策者",
-            "Perception Analysis": "感性分析",
+            "Id. Decision Makers": "识别决策者",
+            "Perception Analysis": "认知分析",
             "Proposal/Price Quote": "提案/报价",
-            "Negotiation/Review": "协商/审核",
+            "Negotiation/Review": "谈判/审核",
             "Closed Won": "赢得并结束",
             "Closed Lost": "失去并结束"
         }
@@ -44,7 +46,7 @@
         "Create Opportunity": "创建商机"
     },
     "presetFilters": {
-        "open": "打开",
+        "open": "进行中",
         "won": "赢单",
         "lost": "失单"
     }

@@ -1,5 +1,7 @@
 {
     "fields": {
-        "futureDays": "接下来的 X 天"
+        "team": "团队",
+        "futureDays": "接下来的 X 天",
+        "useLastStage": "按最后到达的阶段分组"
     }
 }

@@ -1,5 +1,6 @@
 {
     "labels": {
-        "Create ApiUser": "创建 API 用户"
+        "Create ApiUser": "创建 API 用户",
+        "OpenAPI spec": "OpenAPI 规范"
     }
 }

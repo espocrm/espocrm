@@ -1,0 +1,20 @@
+{
+    "fields": {
+        "code": "代码",
+        "status": "状态",
+        "label": "标签",
+        "symbol": "符号",
+        "isBase": "是基准货币",
+        "rate": "汇率",
+        "rateDate": "汇率日期"
+    },
+    "links": {
+        "rates": "汇率"
+    },
+    "options": {
+        "status": {
+            "Active": "启用",
+            "Inactive": "未启用"
+        }
+    }
+}

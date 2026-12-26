@@ -1,0 +1,20 @@
+{
+    "fields": {
+        "code": "代碼",
+        "status": "狀態",
+        "label": "標籤",
+        "symbol": "符號",
+        "isBase": "為基底貨幣",
+        "rate": "匯率",
+        "rateDate": "匯率日期"
+    },
+    "links": {
+        "rates": "匯率"
+    },
+    "options": {
+        "status": {
+            "Active": "啟用",
+            "Inactive": "未啟用"
+        }
+    }
+}

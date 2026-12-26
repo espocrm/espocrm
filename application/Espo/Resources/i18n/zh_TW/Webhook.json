@@ -1,17 +1,22 @@
 {
     "labels": {
-        "Create Webhook": "事件"
+        "Create Webhook": "新增 Webhook"
     },
     "fields": {
-        "event": "網址",
-        "url": "啟用",
-        "isActive": "API使用者",
-        "user": "模組類型",
-        "entityType": "欄位",
-        "field": "密鑰",
-        "secretKey": "使用者"
+        "event": "事件",
+        "url": "網址",
+        "isActive": "啟用中",
+        "user": "API 使用者",
+        "entityType": "實體類型",
+        "field": "欄位",
+        "secretKey": "密鑰",
+        "skipOwn": "跳過自己的"
     },
     "links": {
-        "user": "EspoCRM安裝"
+        "user": "使用者",
+        "queueItems": "佇列項目"
+    },
+    "tooltips": {
+        "skipOwn": "如果事件由擁有此 Webhook 的使用者觸發，則不傳送。"
     }
 }

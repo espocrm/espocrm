@@ -3,34 +3,39 @@
         "name": "名稱",
         "status": "狀態",
         "job": "工作",
-        "scheduling": "排程中"
+        "scheduling": "排程"
     },
     "links": {
-        "log": "日誌記錄"
+        "log": "日誌"
     },
     "labels": {
-        "Create ScheduledJob": "新增排定工作"
+        "As often as possible": "盡可能頻繁",
+        "Create ScheduledJob": "新增排程工作"
     },
     "options": {
         "job": {
-            "Cleanup": "清除",
-            "CheckInboundEmails": "檢查組電子郵件帳戶",
-            "CheckEmailAccounts": "檢查個人電子郵件帳戶",
-            "SendEmailReminders": "發送電子郵件提醒",
-            "AuthTokenControl": "授權憑信控制",
-            "SendEmailNotifications": "發送電子郵件通知",
-            "CheckNewVersion": "此使用者已存在",
-            "ProcessWebhookQueue": "停用密碼回復"
+            "Cleanup": "清理",
+            "CheckInboundEmails": "檢查群組電子郵件帳號",
+            "CheckEmailAccounts": "檢查個人電子郵件帳號",
+            "SendEmailReminders": "傳送電子郵件提醒",
+            "AuthTokenControl": "驗證權杖控制",
+            "SendEmailNotifications": "傳送電子郵件通知",
+            "CheckNewVersion": "檢查新版本",
+            "ProcessWebhookQueue": "處理 Webhook 佇列",
+            "SendScheduledEmails": "傳送已排程的電子郵件"
         },
         "cronSetup": {
-            "linux": "註：新增這行到 crontab 以排定 Espo 的工作：",
-            "mac": "註：新增這行到 crontab 以排定 Espo 的工作：",
-            "windows": "註：為下列指令新增一個批次檔並用 Windows 排定的工作以排定 Espo 的工作：",
-            "default": "註：新增這行指令到 Cron 工作  (排定的工作)："
+            "linux": "註：將此行新增到 crontab 檔案以執行 Espo 排程工作：",
+            "mac": "註：將此行新增到 crontab 檔案以執行 Espo 排程工作：",
+            "windows": "註：使用以下命令建立批次檔，以便透過 Windows 排定的工作執行 Espo 排程工作：",
+            "default": "註：將此命令新增到 Cron 工作 (排程工作)："
         },
         "status": {
             "Active": "啟用",
-            "Inactive": "不活躍"
+            "Inactive": "未啟用"
         }
+    },
+    "tooltips": {
+        "scheduling": "Crontab 表示法。定義工作執行的頻率。\n\n`*/5 * * * *` - 每 5 分鐘\n\n`0 */2 * * *` - 每 2 小時\n\n`30 1 * * *` - 每天 01:30 一次\n\n`0 0 1 * *` - 每月第一天"
     }
 }

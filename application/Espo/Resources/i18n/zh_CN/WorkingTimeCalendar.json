@@ -1,1 +1,31 @@
-{}
+{
+    "labels": {
+        "Create WorkingTimeCalendar": "创建日历"
+    },
+    "fields": {
+        "timeZone": "时区",
+        "timeRanges": "工作日时间表",
+        "weekday0": "周日",
+        "weekday1": "周一",
+        "weekday2": "周二",
+        "weekday3": "周三",
+        "weekday4": "周四",
+        "weekday5": "周五",
+        "weekday6": "周六",
+        "weekday0TimeRanges": "周日时间表",
+        "weekday1TimeRanges": "周一时间表",
+        "weekday2TimeRanges": "周二时间表",
+        "weekday3TimeRanges": "周三时间表",
+        "weekday4TimeRanges": "周四时间表",
+        "weekday5TimeRanges": "周五时间表",
+        "weekday6TimeRanges": "周六时间表",
+        "isDefault": "是默认值"
+    },
+    "links": {
+        "users": "用户",
+        "ranges": "例外"
+    },
+    "tooltips": {
+        "isDefault": "指示此日历是否为系统默认日历。默认工作时间日历可在以下位置配置：管理 > 设置 > 工作时间日历。"
+    }
+}

@@ -2,22 +2,25 @@
     "fields": {
         "name": "名稱",
         "description": "描述",
-        "entryCount": "進入收量",
-        "optedOutCount": "目標狀態",
-        "campaigns": "活動",
+        "entryCount": "項目數量",
+        "optedOutCount": "已退訂數量",
+        "campaigns": "行銷活動",
         "endDate": "結束日期",
         "targetLists": "目標清單",
         "includingActionList": "包含",
         "excludingActionList": "排除",
-        "targetStatus": "是否排除",
-        "isOptedOut": "排除"
+        "targetStatus": "目標狀態",
+        "isOptedOut": "已退訂",
+        "sourceCampaign": "來源行銷活動",
+        "category": "類別"
     },
     "links": {
         "accounts": "帳戶",
         "contacts": "聯絡人",
         "leads": "潛在客戶",
-        "campaigns": "活動",
-        "massEmails": "大量電子郵件"
+        "campaigns": "行銷活動",
+        "massEmails": "大量電子郵件",
+        "category": "類別"
     },
     "options": {
         "type": {
@@ -25,17 +28,17 @@
             "Web": "網頁",
             "Television": "電視",
             "Radio": "廣播",
-            "Newsletter": "報章"
+            "Newsletter": "電子報"
         },
         "targetStatus": {
-            "Opted Out": "己列表",
-            "Listed": "子清單"
+            "Opted Out": "已退訂",
+            "Listed": "已列出"
         }
     },
     "labels": {
         "Create TargetList": "新增目標清單",
-        "Opted Out": "退出",
-        "Cancel Opt-Out": "取消退出",
-        "Opt-Out": "退出"
+        "Opted Out": "已退訂",
+        "Cancel Opt-Out": "取消退訂",
+        "Opt-Out": "退訂"
     }
 }

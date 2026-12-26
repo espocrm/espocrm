@@ -5,53 +5,66 @@
         "team": "目标团队",
         "status": "状态",
         "assignToUser": "指派给用户",
-        "host": "SMTP服务器",
+        "host": "主机",
         "username": "用户名",
         "password": "密码",
         "port": "端口",
         "monitoredFolders": "监视文件夹",
         "trashFolder": "回收站文件夹",
+        "security": "安全",
         "createCase": "创建工单",
         "reply": "自动回复",
         "caseDistribution": "工单分发",
         "replyEmailTemplate": "回复邮件模板",
-        "replyFromAddress": "回复发件地址",
-        "replyToAddress": "回复收件地址",
-        "replyFromName": "回复发件名",
-        "targetUserPosition": "目标用户位置",
-        "fetchSince": "获取自",
+        "replyFromAddress": "回复发件人地址",
+        "replyToAddress": "回复收件人地址",
+        "replyFromName": "回复发件人姓名",
+        "targetUserPosition": "目标用户职位",
+        "fetchSince": "获取起始日期",
         "addAllTeamUsers": "为所有团队用户",
         "teams": "团队",
-        "sentFolder": "发件箱",
+        "sentFolder": "已发送文件夹",
         "storeSentEmails": "保存发送邮件",
+        "keepFetchedEmailsUnread": "保持获取的邮件为未读",
+        "connectedAt": "连接时间",
+        "excludeFromReply": "从回复中排除",
         "useImap": "获取邮件",
         "useSmtp": "使用SMTP",
         "smtpHost": "SMTP主机",
         "smtpPort": "SMTP端口",
         "smtpAuth": "SMTP验证",
         "smtpSecurity": "SMTP安全协议",
+        "smtpAuthMechanism": "SMTP 验证机制",
         "smtpUsername": "SMTP用户名",
         "smtpPassword": "SMTP密码",
-        "fromName": "发件人",
-        "smtpIsShared": "共享",
-        "smtpIsForMassEmail": "SMTP可用于大规模电子邮件",
-        "groupEmailFolder": "群组邮件文件夹"
+        "fromName": "发件人姓名",
+        "smtpIsShared": "SMTP 已共享",
+        "smtpIsForMassEmail": "SMTP 用于群发邮件",
+        "groupEmailFolder": "群组邮件文件夹",
+        "isSystem": "是系统帐户"
     },
     "tooltips": {
+        "isSystem": "是系统邮件帐户。",
+        "useSmtp": "发送邮件的功能。",
         "reply": "通知发件人他们的邮件已送达。\n\n为防止循环发送，在特定时间段内仅向每位收件人发送一封邮件。",
+        "createCase": "根据收到的邮件自动创建工单。",
+        "replyToAddress": "要将回复路由到此邮件帐户，请指定此帐户的邮箱地址。",
         "caseDistribution": "如何分配工单。直接指派给用户或团队。",
-        "assignToUser": "用户工单将会指派给。",
-        "team": "团队工单将会指派给。",
-        "teams": "团队电子邮件将会指派给。",
-        "targetUserPosition": "具有指定位置的用户将与工单一起分发。",
+        "assignToUser": "工单将指派给的用户。",
+        "team": "工单将指派给的团队。",
+        "teams": "邮件将指派给的团队。",
+        "targetUserPosition": "工单将分发给具有指定职位的用户。",
         "addAllTeamUsers": "电子邮件将出现在指定团队的所有用户的“收件箱”中。",
         "monitoredFolders": "多个文件夹用逗号分隔。",
-        "smtpIsShared": "如果勾选此选项，用户就可以使用SMTP发送电子邮件。可用性由角色通过群组邮件帐户权限控制。",
-        "storeSentEmails": "发送的电子邮件将存储在IMAP服务器上。"
+        "smtpIsShared": "如果勾选，用户就可以使用此 SMTP 发送电子邮件。可用性由角色通过群组邮件帐户权限控制。",
+        "smtpIsForMassEmail": "如果勾选，则 SMTP 可用于群发邮件。",
+        "storeSentEmails": "发送的电子邮件将存储在IMAP服务器上。",
+        "groupEmailFolder": "将收到的邮件放入群组文件夹。",
+        "excludeFromReply": "回复发送到此帐户邮箱地址的邮件时，该邮箱地址不会添加到抄送。\n\n请注意，启用此参数后，有权发送邮件的用户将能看到此帐户的邮箱地址。"
     },
     "links": {
         "filters": "筛选器",
-        "emails": "邮箱",
+        "emails": "邮件",
         "assignToUser": "分配给用户",
         "groupEmailFolder": "群组邮件文件夹"
     },
@@ -61,18 +74,33 @@
             "Inactive": "未启用"
         },
         "caseDistribution": {
-            "": "没有",
+            "": "无",
             "Direct-Assignment": "直接分配",
             "Round-Robin": "循环",
             "Least-Busy": "最不忙"
+        },
+        "smtpAuthMechanism": {
+            "plain": "PLAIN",
+            "login": "LOGIN",
+            "crammd5": "CRAM-MD5"
+        },
+        "smtpSecurity": {
+            "SSL": "SSL/TLS",
+            "TLS": "STARTTLS"
+        },
+        "security": {
+            "SSL": "SSL/TLS",
+            "TLS": "STARTTLS"
         }
     },
     "labels": {
         "Create InboundEmail": "创建邮箱帐户",
+        "IMAP": "IMAP",
         "Actions": "操作",
         "Main": "主要"
     },
     "messages": {
-        "couldNotConnectToImap": "无法连接到IMAP服务器"
+        "couldNotConnectToImap": "无法连接到IMAP服务器",
+        "imapNotConnected": "无法连接到群组 [IMAP 帐户](#InboundEmail/view/{id})。"
     }
 }

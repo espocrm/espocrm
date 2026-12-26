@@ -1,1 +1,11 @@
-{}
+{
+    "fields": {
+        "type": "類型",
+        "optOut": "已退訂",
+        "invalid": "無效",
+        "numeric": "數值"
+    },
+    "presetFilters": {
+        "orphan": "無關聯"
+    }
+}

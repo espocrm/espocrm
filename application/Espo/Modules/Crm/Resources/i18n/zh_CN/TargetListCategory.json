@@ -1,4 +1,7 @@
 {
+    "labels": {
+        "Create TargetListCategory": "创建类别"
+    },
     "links": {
         "targetLists": "目标列表"
     }

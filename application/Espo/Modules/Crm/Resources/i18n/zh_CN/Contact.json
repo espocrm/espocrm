@@ -2,24 +2,27 @@
     "fields": {
         "name": "名称",
         "emailAddress": "电子邮件",
+        "title": "客户职称",
         "account": "客户",
         "accounts": "客户",
         "phoneNumber": "电话",
         "accountType": "客户类型",
-        "doNotCall": "不要电联",
+        "doNotCall": "请勿致电",
         "address": "地址",
         "opportunityRole": "商机角色",
-        "accountRole": "标题",
+        "accountRole": "职称",
         "description": "描述",
         "campaign": "营销活动",
         "targetLists": "目标列表",
         "targetList": "目标列表",
-        "portalUser": "门户网站用户",
+        "portalUser": "门户用户",
+        "hasPortalUser": "有门户用户",
         "originalLead": "原始潜在客户",
-        "acceptanceStatus": "验收状态",
-        "accountIsInactive": "账户未启用",
-        "acceptanceStatusMeetings": "接受状态(Meetings)",
-        "acceptanceStatusCalls": "接受状态(Calls)"
+        "acceptanceStatus": "接受状态",
+        "accountIsInactive": "客户未启用",
+        "acceptanceStatusMeetings": "接受状态（会议）",
+        "acceptanceStatusCalls": "接受状态（通话）",
+        "originalEmail": "原始邮件"
     },
     "links": {
         "opportunities": "商机",
@@ -27,13 +30,14 @@
         "targetLists": "目标列表",
         "campaignLogRecords": "营销活动日志",
         "campaign": "营销活动",
-        "account": "帐户（主要）",
+        "account": "客户（主要）",
         "accounts": "客户",
         "casesPrimary": "工单（主要）",
-        "tasksPrimary": "任务（扩展）",
+        "tasksPrimary": "任务（已展开）",
+        "opportunitiesPrimary": "商机（主要）",
         "portalUser": "门户用户",
         "originalLead": "原始潜在客户",
-        "documents": "文件"
+        "documents": "文档"
     },
     "labels": {
         "Create Contact": "创建联系人"
@@ -48,6 +52,6 @@
     "presetFilters": {
         "portalUsers": "门户用户",
         "notPortalUsers": "非门户用户",
-        "accountActive": "启用"
+        "accountActive": "有效关系"
     }
 }

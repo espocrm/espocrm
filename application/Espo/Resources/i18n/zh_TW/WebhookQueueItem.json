@@ -1,0 +1,22 @@
+{
+    "fields": {
+        "event": "事件",
+        "webhook": "Webhook",
+        "target": "目標",
+        "data": "資料",
+        "status": "狀態",
+        "processedAt": "處理完成時間",
+        "attempts": "嘗試次數",
+        "processAt": "預定處理時間"
+    },
+    "links": {
+        "webhook": "Webhook"
+    },
+    "options": {
+        "status": {
+            "Pending": "等待中",
+            "Success": "成功",
+            "Failed": "失敗"
+        }
+    }
+}

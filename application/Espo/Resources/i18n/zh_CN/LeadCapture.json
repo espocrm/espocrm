@@ -1,39 +1,65 @@
 {
     "fields": {
         "name": "名称",
-        "campaign": "运动",
+        "campaign": "营销活动",
         "isActive": "已启用",
         "subscribeToTargetList": "订阅目标列表",
-        "subscribeContactToTargetList": "订阅目标列表",
+        "subscribeContactToTargetList": "如果联系人已存在则订阅",
         "targetList": "目标列表",
+        "fieldList": "负载字段",
+        "optInConfirmation": "双重确认订阅",
+        "optInConfirmationEmailTemplate": "订阅确认邮件模板",
+        "optInConfirmationLifetime": "订阅确认有效期（小时）",
+        "optInConfirmationSuccessMessage": "订阅确认后显示的文本",
+        "leadSource": "客户来源",
         "apiKey": "API 密钥",
         "targetTeam": "目标团队",
         "exampleRequestMethod": "方法",
         "exampleRequestUrl": "网址",
         "exampleRequestPayload": "负载",
-        "skipOptInConfirmationIfSubscribed": "跳过确认在目标列表中的潜在客户",
+        "exampleRequestHeaders": "请求头",
+        "createLeadBeforeOptInConfirmation": "确认前创建潜在客户",
+        "skipOptInConfirmationIfSubscribed": "如果潜在客户已在目标列表中则跳过确认",
         "smtpAccount": "SMTP 账户",
-        "inboundEmail": "群组邮件账户"
+        "inboundEmail": "群组邮件帐户",
+        "duplicateCheck": "重复检查",
+        "phoneNumberCountry": "电话国家代码",
+        "fieldParams": "字段参数",
+        "formId": "表单 ID",
+        "formEnabled": "网页表单",
+        "formUrl": "表单网址",
+        "formTitle": "表单标题",
+        "formTheme": "表单主题",
+        "formSuccessText": "表单提交后显示的文本",
+        "formText": "表单上显示的文本",
+        "formSuccessRedirectUrl": "表单提交后重定向到的网址",
+        "formLanguage": "表单使用的语言",
+        "formFrameAncestors": "允许嵌入表单的主机",
+        "formCaptcha": "使用验证码"
     },
     "links": {
         "targetList": "目标列表",
-        "campaign": "运行",
+        "campaign": "营销活动",
+        "optInConfirmationEmailTemplate": "订阅确认邮件模板",
         "targetTeam": "目标团队",
-        "inboundEmail": "群组邮件账户",
+        "inboundEmail": "群组邮件帐户",
         "logRecords": "日志"
     },
     "labels": {
         "Create LeadCapture": "创建入口点",
         "Generate New API Key": "生成新的 API 密钥",
         "Request": "请求",
-        "Confirm Opt-In": "确认选择"
+        "Confirm Opt-In": "确认订阅",
+        "Generate New Form ID": "生成新的表单 ID",
+        "Web Form": "网页表单"
     },
     "messages": {
-        "generateApiKey": "创建新的API KEY",
-        "optInConfirmationExpired": "选择确认链接已过期",
-        "optInIsConfirmed": "选择确认。"
+        "generateApiKey": "创建新的 API 密钥",
+        "optInConfirmationExpired": "订阅确认链接已过期。",
+        "optInIsConfirmed": "订阅已确认。"
     },
     "tooltips": {
-        "optInConfirmationSuccessMessage": "支持Markdown"
+        "formCaptcha": "要使用验证码，您需要在 **管理** > **集成** 中进行配置。",
+        "optInConfirmationSuccessMessage": "支持 Markdown。"
     }
 }

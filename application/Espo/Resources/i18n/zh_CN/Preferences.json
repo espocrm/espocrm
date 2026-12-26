@@ -5,37 +5,59 @@
         "timeZone": "时区",
         "weekStart": "每周始于",
         "thousandSeparator": "千位分隔符",
-        "decimalMark": "小数点标记",
+        "decimalMark": "小数点",
         "defaultCurrency": "默认货币",
         "currencyList": "货币列表",
         "language": "语言",
         "exportDelimiter": "导出分隔符",
-        "receiveAssignmentEmailNotifications": "任务邮件提醒",
-        "receiveMentionEmailNotifications": "邮寄时提及的邮件提醒",
-        "receiveStreamEmailNotifications": "关于邮寄和更新状态的邮件提醒",
-        "autoFollowEntityTypeList": "全局自动跟随",
+        "receiveAssignmentEmailNotifications": "指派时发送邮件通知",
+        "receiveMentionEmailNotifications": "在帖子中被提及时发送邮件通知",
+        "receiveStreamEmailNotifications": "关于帖子和状态更新的邮件通知",
+        "assignmentNotificationsIgnoreEntityTypeList": "应用内指派通知",
+        "assignmentEmailNotificationsIgnoreEntityTypeList": "邮件指派通知",
+        "reactionNotifications": "应用内回应通知",
+        "reactionNotificationsNotFollowed": "关于未关注记录的回应通知",
+        "notificationGrouping": "通知分组",
+        "notificationSound": "通知声音",
+        "autoFollowEntityTypeList": "全局自动关注",
         "signature": "邮件签名",
-        "dashboardTabList": "功能列表",
-        "tabList": "功能列表",
+        "dashboardTabList": "标签页列表",
+        "tabList": "标签页列表",
         "defaultReminders": "默认提醒",
+        "defaultRemindersTask": "任务的默认提醒",
         "theme": "主题",
         "pageContentWidth": "内容宽度",
-        "useCustomTabList": "启用自定义功能列表",
+        "recordContentWidth": "记录内容宽度",
+        "useCustomTabList": "自定义标签页列表",
         "addCustomTabs": "添加自定义标签页",
-        "emailReplyToAllByDefault": "此邮件签名默认用于所有回复邮件.",
+        "emailReplyToAllByDefault": "默认回复全部邮件",
         "dashboardLayout": "仪表板布局",
         "dashboardLocked": "锁定仪表盘",
         "emailReplyForceHtml": "以 HTML 格式回复邮件",
-        "doNotFillAssignedUserIfNotRequired": "不要在创建记录时预先填充指定的用户",
-        "followEntityOnStreamPost": "在信息流发信息后自动跟踪记录",
-        "followCreatedEntities": "自动跟踪创建的记录",
-        "followCreatedEntityTypeList": "自动跟踪特定功能创建的记录",
-        "emailUseExternalClient": "使用外部邮件客户端"
+        "doNotFillAssignedUserIfNotRequired": "不要在创建记录时预先填充已指派用户",
+        "followEntityOnStreamPost": "在信息流发布帖子后自动关注记录",
+        "followCreatedEntities": "自动关注创建的记录",
+        "followCreatedEntityTypeList": "自动关注创建的特定实体类型的记录",
+        "followAsCollaborator": "被添加为协作者时自动关注",
+        "emailUseExternalClient": "使用外部邮件客户端",
+        "textSearchStoringDisabled": "禁用文本筛选器存储",
+        "calendarSlotDuration": "日历时段时长",
+        "calendarScrollHour": "日历滚动到的小时"
     },
     "options": {
         "weekStart": {
             "0": "星期日",
             "1": "星期一"
+        },
+        "pageContentWidth": {
+            "": "正常",
+            "Wide": "宽",
+            "Full": "全宽"
+        },
+        "recordContentWidth": {
+            "": "正常",
+            "Wide": "宽",
+            "Full": "全宽"
         }
     },
     "labels": {
@@ -46,6 +68,17 @@
         "Reset Dashboard to Default": "将仪表盘重置为默认"
     },
     "tooltips": {
-        "autoFollowEntityTypeList": "自动跟随所选实体类型的所有新记录(由任何用户创建),能够在信息流中看到信息并接收关于系统中所有记录的通知。"
+        "pageContentWidth": "内容区域的最大宽度。“正常”便于快速浏览，而“宽”可以在列表中显示更多列。",
+        "recordContentWidth": "记录详情视图区域的最大宽度。“全宽”将填满整个页面内容区域。",
+        "addCustomTabs": "如果勾选，自定义标签页将附加到默认标签页之后。否则，将使用自定义标签页代替默认标签页。",
+        "autoFollowEntityTypeList": "自动关注所选实体类型的所有新记录（由任何用户创建），以便能够在信息流中查看信息并接收系统中所有记录的通知。",
+        "doNotFillAssignedUserIfNotRequired": "创建新记录时，已指派用户不会预先填充为自己。如果已指派用户字段为必填，则此参数无效。",
+        "followCreatedEntities": "创建的记录将被自动关注，无论它们被指派给谁。",
+        "followCreatedEntityTypeList": "所选实体类型的记录将被自动关注，无论它们被指派给谁。使用此参数可仅关注特定实体类型。"
+    },
+    "tabFields": {
+        "label": "标签",
+        "iconClass": "图标",
+        "color": "颜色"
     }
 }

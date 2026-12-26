@@ -6,5 +6,8 @@
         "Add to Lead": "添加至潜在客户",
         "Create Task": "创建任务",
         "Create Case": "创建工单"
+    },
+    "fields": {
+        "tasks": "任务"
     }
 }

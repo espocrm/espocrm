@@ -2,28 +2,39 @@
     "fields": {
         "name": "名稱",
         "status": "狀態",
-        "isHtml": "是HTML",
+        "isHtml": "HTML",
         "body": "內文",
         "subject": "主旨",
         "attachments": "附件",
         "oneOff": "一次性",
-        "category": "新增類別"
+        "category": "類別",
+        "insertField": "預留位置"
     },
     "labels": {
         "Create EmailTemplate": "新增電子郵件範本",
-        "Info": "訊息",
-        "Available placeholders": "可用的預留位置：\n\n{optOutUrl}＆＃8211; 取消訂閱鏈接的網址；\n\n{optOutLink}＆＃8211; 取消訂閱鏈接。"
+        "Info": "資訊",
+        "Available placeholders": "可用的預留位置"
+    },
+    "options": {
+        "status": {
+            "Active": "啟用",
+            "Inactive": "未啟用"
+        }
+    },
+    "messages": {
+        "infoText": "可用的預留位置：\n\n{optOutUrl} &#8211; 取消訂閱連結的網址；\n\n{optOutLink} &#8211; 取消訂閱連結。"
     },
     "tooltips": {
-        "oneOff": "如果只使用本樣版一次，請勾選。如：大量發送郵件。"
+        "oneOff": "如果您只打算使用此範本一次，請勾選。例如用於大量電子郵件。"
     },
     "presetFilters": {
-        "actual": "實際"
+        "actual": "啟用"
     },
     "placeholderTexts": {
-        "today": "當前日期和時間",
-        "now": "重複值",
-        "currentYear": "恢復",
-        "optOutLink": "電子郵件地址已選擇排除"
+        "today": "今天的日期",
+        "now": "目前日期和時間",
+        "currentYear": "今年",
+        "optOutUrl": "取消訂閱連結的網址",
+        "optOutLink": "取消訂閱連結"
     }
 }

@@ -1,0 +1,13 @@
+{
+    "labels": {
+        "Create PipelineStage": "新增階段"
+    },
+    "fields": {
+        "order": "順序",
+        "pipeline": "管道",
+        "mappedStatus": "對應的狀態"
+    },
+    "links": {
+        "pipeline": "管道"
+    }
+}

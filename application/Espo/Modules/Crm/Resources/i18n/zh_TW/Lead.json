@@ -1,6 +1,6 @@
 {
     "labels": {
-        "Converted To": "轉換成",
+        "Converted To": "轉換為",
         "Create Lead": "建立潛在客戶",
         "Convert": "轉換",
         "convert": "轉換"
@@ -8,44 +8,47 @@
     "fields": {
         "name": "名稱",
         "emailAddress": "電子郵件",
-        "title": "標題",
+        "title": "職稱",
         "website": "網站",
         "phoneNumber": "電話",
-        "accountName": "用戶名",
-        "doNotCall": "不要通話",
+        "accountName": "帳戶名稱",
+        "doNotCall": "請勿致電",
         "address": "地址",
         "status": "狀態",
-        "source": "資源",
+        "source": "來源",
         "opportunityAmount": "商機金額",
         "opportunityAmountConverted": "商機金額 (已轉換)",
         "description": "描述",
         "createdAccount": "帳戶",
         "createdContact": "聯絡人",
         "createdOpportunity": "商機",
-        "convertedAt": "您的使用者帳戶執行的操作不會顯示出來。",
-        "campaign": "活動",
+        "convertedAt": "轉換時間",
+        "campaign": "行銷活動",
         "targetLists": "目標清單",
         "targetList": "目標清單",
-        "industry": "工業",
+        "industry": "行業",
         "acceptanceStatus": "接受狀態",
         "opportunityAmountCurrency": "商機金額貨幣",
         "acceptanceStatusMeetings": "接受狀態 (會議)",
-        "acceptanceStatusCalls": "接受狀態 (通話)"
+        "acceptanceStatusCalls": "接受狀態 (通話)",
+        "originalEmail": "原始電子郵件",
+        "pipeline": "管道"
     },
     "links": {
         "targetLists": "目標清單",
-        "campaignLogRecords": "活動日誌",
-        "campaign": "活動",
+        "campaignLogRecords": "行銷活動日誌",
+        "campaign": "行銷活動",
         "createdAccount": "帳戶",
         "createdContact": "聯絡人",
         "createdOpportunity": "商機",
         "cases": "案件",
-        "documents": "文件"
+        "documents": "文件",
+        "pipeline": "管道"
     },
     "options": {
         "status": {
             "New": "新建",
-            "Assigned": "已指定",
+            "Assigned": "已指派",
             "In Process": "進行中",
             "Converted": "已轉換",
             "Recycled": "已回收",
@@ -58,13 +61,13 @@
             "Partner": "夥伴",
             "Public Relations": "公共關係",
             "Web Site": "網站",
-            "Campaign": "活動",
+            "Campaign": "行銷活動",
             "Other": "其他"
         }
     },
     "presetFilters": {
         "active": "啟用",
-        "actual": "實際",
+        "actual": "進行中",
         "converted": "已轉換"
     }
 }

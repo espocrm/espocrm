@@ -1,0 +1,16 @@
+{
+    "labels": {
+        "Create OAuthAccount": "新增 OAuth 帳號",
+        "Connection": "連線"
+    },
+    "fields": {
+        "provider": "提供者",
+        "hasAccessToken": "具有存取權杖",
+        "user": "使用者",
+        "providerIsActive": "提供者已啟用",
+        "data": "資料"
+    },
+    "links": {
+        "provider": "提供者"
+    }
+}

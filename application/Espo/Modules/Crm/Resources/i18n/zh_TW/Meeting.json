@@ -13,43 +13,52 @@
         "reminders": "提醒",
         "account": "帳戶",
         "acceptanceStatus": "接受狀態",
-        "dateStartDate": "結束日期 (全天)",
-        "dateEndDate": "是否全天",
-        "isAllDay": "一整天"
+        "dateStartDate": "開始日期 (全天)",
+        "dateEndDate": "結束日期 (全天)",
+        "isAllDay": "全天",
+        "sourceEmail": "來源電子郵件",
+        "uid": "UID",
+        "joinUrl": "加入連結",
+        "externalService": "線上地點"
     },
     "options": {
         "status": {
-            "Planned": "計劃",
-            "Held": "保留",
-            "Not Held": "未保留"
+            "Planned": "已計劃",
+            "Held": "已舉行",
+            "Not Held": "未舉行"
         },
         "acceptanceStatus": {
             "None": "無",
-            "Accepted": "己接受",
-            "Declined": "己拒絕",
+            "Accepted": "已接受",
+            "Declined": "已拒絕",
             "Tentative": "暫定"
         }
     },
     "massActions": {
-        "setHeld": "設定保留",
-        "setNotHeld": "設定未保留"
+        "setHeld": "設為已舉行",
+        "setNotHeld": "設為未舉行"
     },
     "labels": {
         "Create Meeting": "建立會議",
-        "Set Held": "設定保留",
-        "Set Not Held": "設定未保留",
-        "Send Invitations": "發送邀請",
+        "Set Held": "設為已舉行",
+        "Set Not Held": "設為未舉行",
+        "Send Invitations": "傳送邀請",
+        "Send Cancellation": "傳送取消通知",
         "on time": "準時",
         "before": "之前",
-        "All-Day": "最大項目數"
+        "All-Day": "全天",
+        "Acceptance": "接受狀態"
     },
     "presetFilters": {
-        "planned": "計劃的",
-        "held": "保留",
+        "planned": "已計劃",
+        "held": "已舉行",
         "todays": "今天的"
     },
     "messages": {
-        "selectAcceptanceStatus": "目前系統處於維護模式。只有管​​理員使用者有權存取。\n\n可以在管理→設置中停用維護模式。",
-        "nothingHasBeenSent": "沒有發送任何東西"
+        "sendInvitationsToSelectedAttendees": "邀請電子郵件將傳送給所選的參與者。",
+        "sendCancellationsToSelectedAttendees": "取消通知電子郵件將傳送給所選的參與者。",
+        "selectAcceptanceStatus": "設定您的接受狀態。",
+        "nothingHasBeenSent": "沒有傳送任何東西",
+        "invitationsSentTo": "邀請電子郵件已傳送給：{recipients}。\n\n無法傳送給：{failedRecipients}。"
     }
 }

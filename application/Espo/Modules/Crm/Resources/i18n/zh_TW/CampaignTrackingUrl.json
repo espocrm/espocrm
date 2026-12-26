@@ -1,13 +1,25 @@
 {
     "fields": {
         "url": "網址",
-        "urlToUse": "要取代網址而插入的代碼",
-        "campaign": "活動"
+        "action": "動作",
+        "urlToUse": "用於取代網址插入的程式碼",
+        "message": "訊息",
+        "campaign": "行銷活動"
     },
     "links": {
-        "campaign": "活動"
+        "campaign": "行銷活動"
     },
     "labels": {
-        "Create CampaignTrackingUrl": "新增跟蹤網址"
+        "Create CampaignTrackingUrl": "新增追蹤網址"
+    },
+    "options": {
+        "action": {
+            "Redirect": "重新導向",
+            "Show Message": "顯示訊息"
+        }
+    },
+    "tooltips": {
+        "url": "收件者點選連結後將被重新導向至此位置。",
+        "message": "收件者點選連結後將向其顯示此訊息。支援 Markdown。"
     }
 }

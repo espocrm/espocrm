@@ -2,36 +2,40 @@
     "fields": {
         "name": "名稱",
         "emailAddress": "電子郵件",
-        "account": "帳號",
-        "accounts": "帳號",
+        "title": "帳戶職稱",
+        "account": "帳戶",
+        "accounts": "帳戶",
         "phoneNumber": "電話",
-        "accountType": "帳號型態",
-        "doNotCall": "不要通話",
+        "accountType": "帳戶類型",
+        "doNotCall": "請勿致電",
         "address": "地址",
-        "opportunityRole": "商機權限",
-        "accountRole": "標題",
+        "opportunityRole": "商機角色",
+        "accountRole": "職稱",
         "description": "描述",
-        "campaign": "活動",
+        "campaign": "行銷活動",
         "targetLists": "目標清單",
         "targetList": "目標清單",
-        "portalUser": "導覧使用者",
+        "portalUser": "入口網站使用者",
+        "hasPortalUser": "有入口網站使用者",
         "originalLead": "原始潛在客戶",
         "acceptanceStatus": "接受狀態",
-        "accountIsInactive": "帳戶無效",
+        "accountIsInactive": "帳戶未啟用",
         "acceptanceStatusMeetings": "接受狀態 (會議)",
-        "acceptanceStatusCalls": "接受狀態 (通話)"
+        "acceptanceStatusCalls": "接受狀態 (通話)",
+        "originalEmail": "原始電子郵件"
     },
     "links": {
         "opportunities": "商機",
         "cases": "案件",
         "targetLists": "目標清單",
-        "campaignLogRecords": "活動日誌",
-        "campaign": "活動",
+        "campaignLogRecords": "行銷活動日誌",
+        "campaign": "行銷活動",
         "account": "帳戶 (主要)",
-        "accounts": "帳目",
+        "accounts": "帳戶",
         "casesPrimary": "案件 (主要)",
-        "tasksPrimary": "聯繫",
-        "portalUser": "導覧使用者",
+        "tasksPrimary": "任務 (已展開)",
+        "opportunitiesPrimary": "商機 (主要)",
+        "portalUser": "入口網站使用者",
         "originalLead": "原始潛在客戶",
         "documents": "文件資料"
     },
@@ -46,8 +50,8 @@
         }
     },
     "presetFilters": {
-        "portalUsers": "導覧使用者",
-        "notPortalUsers": "不是導覧使用者",
-        "accountActive": "啟用"
+        "portalUsers": "入口網站使用者",
+        "notPortalUsers": "不是入口網站使用者",
+        "accountActive": "有效關係"
     }
 }

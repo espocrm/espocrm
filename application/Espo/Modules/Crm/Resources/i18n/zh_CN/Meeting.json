@@ -15,7 +15,11 @@
         "acceptanceStatus": "接受状态",
         "dateStartDate": "开始日期 (全天)",
         "dateEndDate": "结束日期 (全天)",
-        "isAllDay": "全天"
+        "isAllDay": "全天",
+        "sourceEmail": "来源邮件",
+        "uid": "UID",
+        "joinUrl": "加入链接",
+        "externalService": "线上地点"
     },
     "options": {
         "status": {
@@ -25,8 +29,8 @@
         },
         "acceptanceStatus": {
             "None": "无",
-            "Accepted": "接受",
-            "Declined": "拒绝",
+            "Accepted": "已接受",
+            "Declined": "已拒绝",
             "Tentative": "暂定"
         }
     },
@@ -35,13 +39,15 @@
         "setNotHeld": "设为未举行"
     },
     "labels": {
-        "Create Meeting": "创建会晤",
-        "Set Held": "设为举行",
+        "Create Meeting": "创建会议",
+        "Set Held": "设为已举行",
         "Set Not Held": "设为未举行",
         "Send Invitations": "发送邀请",
+        "Send Cancellation": "发送取消通知",
         "on time": "准时",
         "before": "之前",
-        "All-Day": "全天"
+        "All-Day": "全天",
+        "Acceptance": "接受状态"
     },
     "presetFilters": {
         "planned": "已计划",
@@ -49,6 +55,10 @@
         "todays": "今天的"
     },
     "messages": {
-        "nothingHasBeenSent": "什么都没发送"
+        "sendInvitationsToSelectedAttendees": "邀请邮件将发送给所选参与者。",
+        "sendCancellationsToSelectedAttendees": "取消邮件将发送给所选参与者。",
+        "selectAcceptanceStatus": "设置您的接受状态。",
+        "nothingHasBeenSent": "什么都没发送",
+        "invitationsSentTo": "邀请邮件已发送给：{recipients}。\n\n无法发送给：{failedRecipients}。"
     }
 }

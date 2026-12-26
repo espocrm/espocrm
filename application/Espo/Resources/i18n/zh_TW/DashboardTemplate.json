@@ -1,11 +1,11 @@
 {
     "fields": {
-        "layout": "追加 (不刪除使用者的標籤)",
-        "append": "建立範本"
+        "layout": "版面配置",
+        "append": "附加 (不移除使用者的分頁)"
     },
     "labels": {
-        "Create DashboardTemplate": "部署到使用者",
-        "Deploy to Users": "部署到團隊",
-        "Deploy to Team": "SMTP認證機制"
+        "Create DashboardTemplate": "建立範本",
+        "Deploy to Users": "部署給使用者",
+        "Deploy to Team": "部署給團隊"
     }
 }

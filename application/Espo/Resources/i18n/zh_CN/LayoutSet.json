@@ -1,1 +1,9 @@
-{}
+{
+    "fields": {
+        "layoutList": "布局"
+    },
+    "labels": {
+        "Create LayoutSet": "创建布局集",
+        "Edit Layouts": "编辑布局"
+    }
+}

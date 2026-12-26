@@ -5,7 +5,9 @@
         "Invalid": "无效"
     },
     "fields": {
-        "optOut": "已退订"
+        "optOut": "已退订",
+        "invalid": "无效",
+        "lower": "小写名称"
     },
     "presetFilters": {
         "orphan": "孤立"

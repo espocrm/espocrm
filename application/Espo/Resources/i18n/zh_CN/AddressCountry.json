@@ -1,1 +1,20 @@
-{}
+{
+    "labels": {
+        "Create AddressCountry": "创建地址国家",
+        "Populate": "填充"
+    },
+    "fields": {
+        "code": "代码",
+        "isPreferred": "首选"
+    },
+    "tooltips": {
+        "code": "ISO 3166-1 alpha-2 代码。",
+        "isPreferred": "首选国家会优先显示在选择列表中。"
+    },
+    "messages": {
+        "confirmPopulateDefaults": "所有现有国家将被删除，并创建默认的国家列表。此操作无法撤销。\n\n您确定吗？"
+    },
+    "strings": {
+        "populateDefaults": "使用默认国家列表填充"
+    }
+}

@@ -1,18 +1,18 @@
 {
     "fields": {
         "user": "使用者",
-        "action": "行動",
+        "action": "動作",
         "createdAt": "日期",
-        "userType": "Webhooks",
+        "userType": "使用者類型",
         "target": "目標",
         "targetType": "目標類型",
-        "authToken": "驗證憑信",
-        "ipAddress": "IP地址",
-        "authLogRecord": "授權日誌記錄"
+        "authToken": "驗證權杖",
+        "ipAddress": "IP 位址",
+        "authLogRecord": "驗證日誌記錄"
     },
     "links": {
-        "authToken": "驗證憑信",
-        "authLogRecord": "授權日誌",
+        "authToken": "驗證權杖",
+        "authLogRecord": "驗證日誌記錄",
         "user": "使用者",
         "target": "目標"
     },
@@ -22,7 +22,7 @@
     "options": {
         "action": {
             "read": "讀取",
-            "update": "更新資料",
+            "update": "更新",
             "delete": "刪除",
             "create": "新增"
         }

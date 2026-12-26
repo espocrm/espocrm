@@ -1,6 +1,11 @@
 {
     "labels": {
         "Connect": "連線",
-        "Connected": "己連線"
+        "Disconnect": "中斷連線",
+        "Disconnected": "已中斷連線",
+        "Connected": "已連線"
+    },
+    "messages": {
+        "externalAccountNoConnectDisabled": "由於無法連線，整合「{integration}」的外部帳號已被停用。"
     }
 }

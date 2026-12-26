@@ -1,25 +1,29 @@
 {
     "fields": {
         "status": "狀態",
-        "executeTime": "執行於",
-        "executedAt": "開始於",
-        "startedAt": "目標類型",
-        "attempts": "嘗試剩",
-        "failedAttempts": "嘗試失敗",
-        "scheduledJob": "排定的工作",
-        "scheduledJobJob": "當有新的EspoCRM版本時顯示通知",
+        "executeTime": "預定執行時間",
+        "executedAt": "實際執行時間",
+        "startedAt": "開始於",
+        "attempts": "剩餘嘗試次數",
+        "failedAttempts": "失敗的嘗試次數",
+        "scheduledJob": "排程工作",
+        "scheduledJobJob": "排程工作名稱",
         "data": "資料",
-        "targetType": "目標編號",
-        "targetId": "數字",
-        "number": "佇列",
-        "queue": "作業並行執行",
-        "job": "電子郵件通知延遲 (以秒為單位)"
+        "targetType": "目標類型",
+        "targetId": "目標 ID",
+        "number": "編號",
+        "queue": "佇列",
+        "group": "群組",
+        "className": "類別名稱",
+        "targetGroup": "目標群組",
+        "job": "工作",
+        "pid": "PID"
     },
     "options": {
         "status": {
-            "Pending": "排定中",
+            "Pending": "等待中",
             "Success": "成功",
-            "Running": "運行中",
+            "Running": "執行中",
             "Failed": "失敗"
         }
     }

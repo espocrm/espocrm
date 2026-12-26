@@ -1,0 +1,15 @@
+{
+    "labels": {
+        "Create CurrencyRecordRate": "新增匯率"
+    },
+    "fields": {
+        "record": "貨幣",
+        "baseCode": "基底貨幣",
+        "date": "日期",
+        "rate": "匯率",
+        "number": "編號"
+    },
+    "links": {
+        "record": "貨幣"
+    }
+}

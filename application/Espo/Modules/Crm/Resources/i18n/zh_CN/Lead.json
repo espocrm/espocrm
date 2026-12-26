@@ -8,28 +8,31 @@
     "fields": {
         "name": "名称",
         "emailAddress": "电子邮件",
-        "title": "标题",
+        "title": "职称",
         "website": "网站",
         "phoneNumber": "电话",
         "accountName": "客户名称",
-        "doNotCall": "不要电联",
+        "doNotCall": "请勿致电",
         "address": "地址",
         "status": "状态",
-        "source": "客户来源",
-        "opportunityAmount": "项目预算",
-        "opportunityAmountConverted": "项目预算（转换）",
+        "source": "来源",
+        "opportunityAmount": "商机金额",
+        "opportunityAmountConverted": "商机金额（转换）",
         "description": "描述",
         "createdAccount": "客户",
         "createdContact": "联系人",
         "createdOpportunity": "商机",
+        "convertedAt": "转换时间",
         "campaign": "营销活动",
         "targetLists": "目标列表",
         "targetList": "目标列表",
         "industry": "行业",
-        "acceptanceStatus": "验收状态",
+        "acceptanceStatus": "接受状态",
         "opportunityAmountCurrency": "商机金额货币",
-        "acceptanceStatusMeetings": "接受状态(Meetings)",
-        "acceptanceStatusCalls": "接受状态(Calls)"
+        "acceptanceStatusMeetings": "接受状态（会议）",
+        "acceptanceStatusCalls": "接受状态（通话）",
+        "originalEmail": "原始邮件",
+        "pipeline": "管道"
     },
     "links": {
         "targetLists": "目标列表",
@@ -39,16 +42,17 @@
         "createdContact": "联系人",
         "createdOpportunity": "商机",
         "cases": "工单",
-        "documents": "文件"
+        "documents": "文档",
+        "pipeline": "管道"
     },
     "options": {
         "status": {
             "New": "新建",
-            "Assigned": "指派",
+            "Assigned": "已指派",
             "In Process": "处理中",
             "Converted": "已转换",
             "Recycled": "已回收",
-            "Dead": "没机会"
+            "Dead": "无效"
         },
         "source": {
             "Call": "通话",
@@ -63,6 +67,7 @@
     },
     "presetFilters": {
         "active": "启用",
+        "actual": "进行中",
         "converted": "已转换"
     }
 }

@@ -1,14 +1,14 @@
 {
     "labels": {
-        "Create EmailTemplateCategory": "管理類別",
-        "Manage Categories": "電子郵件範本",
-        "EmailTemplates": "訂閱目標清單"
+        "Create EmailTemplateCategory": "新增類別",
+        "Manage Categories": "管理類別",
+        "EmailTemplates": "電子郵件範本"
     },
     "fields": {
-        "order": "電子郵件範本",
-        "childList": "使面板顯示的條件"
+        "order": "順序",
+        "childList": "子清單"
     },
     "links": {
-        "emailTemplates": "電子郵件模板類別"
+        "emailTemplates": "電子郵件範本"
     }
 }

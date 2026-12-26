@@ -1,5 +1,31 @@
 {
+    "labels": {
+        "Create WorkingTimeRange": "创建例外",
+        "Calendars": "日历"
+    },
+    "fields": {
+        "timeRanges": "时间表",
+        "dateStart": "开始日期",
+        "dateEnd": "结束日期",
+        "type": "类型",
+        "calendars": "日历",
+        "users": "用户"
+    },
+    "links": {
+        "calendars": "日历",
+        "users": "用户"
+    },
+    "options": {
+        "type": {
+            "Non-working": "非工作",
+            "Working": "工作"
+        }
+    },
     "presetFilters": {
-        "actual": "实际"
+        "actual": "当前"
+    },
+    "tooltips": {
+        "calendars": "要应用例外的日历。该例外将应用于所选日历的所有用户。\n\n如果只需要将例外应用于特定用户，请将此字段留空。",
+        "users": "要应用例外的特定用户。"
     }
 }

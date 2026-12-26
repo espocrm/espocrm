@@ -1,0 +1,15 @@
+{
+    "fields": {
+        "message": "訊息",
+        "code": "代碼",
+        "level": "層級",
+        "exceptionClass": "例外類別",
+        "file": "檔案",
+        "line": "行",
+        "requestMethod": "請求方法",
+        "requestResourcePath": "請求資源路徑"
+    },
+    "presetFilters": {
+        "errors": "錯誤"
+    }
+}

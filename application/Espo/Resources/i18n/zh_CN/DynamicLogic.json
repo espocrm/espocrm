@@ -7,22 +7,30 @@
             "equals": "等于",
             "notEquals": "不等于",
             "greaterThan": "大于",
-            "lessThan": "少于",
+            "lessThan": "小于",
             "greaterThanOrEquals": "大于或等于",
-            "lessThanOrEquals": "少于或者等于",
-            "in": "在里面",
-            "notIn": "不在里面",
+            "lessThanOrEquals": "小于或等于",
+            "in": "属于",
+            "notIn": "不属于",
             "inPast": "过去",
-            "inFuture": "今后",
+            "inFuture": "将来",
             "isToday": "今天",
-            "isTrue": "正确",
-            "isFalse": "错误",
-            "isEmpty": "空",
+            "isTrue": "为真",
+            "isFalse": "为假",
+            "isEmpty": "为空",
             "isNotEmpty": "不为空",
             "contains": "包含",
             "has": "包含",
             "notContains": "不包含",
-            "notHas": "不包含"
+            "notHas": "不包含",
+            "startsWith": "开头为",
+            "endsWith": "结尾为",
+            "matches": "匹配（正则表达式）"
         }
+    },
+    "fields": {
+        "localField": "本地字段",
+        "foreignField": "外部字段",
+        "matchRequired": "必须匹配"
     }
 }

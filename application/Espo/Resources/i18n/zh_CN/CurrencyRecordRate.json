@@ -1,0 +1,15 @@
+{
+    "labels": {
+        "Create CurrencyRecordRate": "创建汇率"
+    },
+    "fields": {
+        "record": "货币",
+        "baseCode": "基准货币",
+        "date": "日期",
+        "rate": "汇率",
+        "number": "编号"
+    },
+    "links": {
+        "record": "货币"
+    }
+}

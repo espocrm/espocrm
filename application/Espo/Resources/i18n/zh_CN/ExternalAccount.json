@@ -1,6 +1,11 @@
 {
     "labels": {
         "Connect": "连接",
+        "Disconnect": "断开连接",
+        "Disconnected": "已断开连接",
         "Connected": "已连接"
+    },
+    "messages": {
+        "externalAccountNoConnectDisabled": "由于无法连接，集成“{integration}”的外部帐户已被禁用。"
     }
 }

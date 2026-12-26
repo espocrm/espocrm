@@ -1,0 +1,22 @@
+{
+    "labels": {
+        "Create Pipeline": "新增管道"
+    },
+    "fields": {
+        "order": "順序",
+        "status": "狀態",
+        "entityType": "實體類型",
+        "field": "欄位",
+        "isAvailableForAll": "所有人皆可使用",
+        "color": "顏色"
+    },
+    "links": {
+        "stages": "階段"
+    },
+    "options": {
+        "status": {
+            "Active": "啟用",
+            "Inactive": "未啟用"
+        }
+    }
+}

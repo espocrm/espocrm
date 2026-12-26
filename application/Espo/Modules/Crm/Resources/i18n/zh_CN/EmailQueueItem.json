@@ -4,7 +4,7 @@
         "status": "状态",
         "target": "目标",
         "sentAt": "发送日期",
-        "attemptCount": "尝试",
+        "attemptCount": "尝试次数",
         "emailAddress": "邮箱地址",
         "massEmail": "群发邮件",
         "isTest": "是测试"
@@ -15,14 +15,14 @@
     },
     "options": {
         "status": {
-            "Pending": "有待",
-            "Sent": "发送",
+            "Pending": "待处理",
+            "Sent": "已发送",
             "Failed": "失败",
             "Sending": "发送中"
         }
     },
     "presetFilters": {
-        "pending": "有待",
+        "pending": "待处理",
         "sent": "已发送",
         "failed": "失败"
     }

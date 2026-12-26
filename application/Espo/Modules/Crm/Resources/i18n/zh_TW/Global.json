@@ -7,13 +7,15 @@
         "meetings": "會議",
         "calls": "通話",
         "tasks": "任務",
-        "emails": "電子信箱",
-        "accounts": "帳號",
+        "emails": "電子郵件",
+        "accounts": "帳戶",
         "cases": "案件",
         "documents": "文件",
         "account": "帳戶",
         "opportunity": "商機",
-        "contact": "聯絡人"
+        "contact": "聯絡人",
+        "meetingsChildren": "會議 (下層)",
+        "callsChildren": "通話 (下層)"
     },
     "scopeNames": {
         "Account": "帳戶",
@@ -28,15 +30,16 @@
         "Case": "案件",
         "Document": "文件",
         "DocumentFolder": "文件資料夾",
-        "Campaign": "活動",
-        "TargetList": "目標列表",
+        "Campaign": "行銷活動",
+        "TargetList": "目標清單",
         "MassEmail": "大量電子郵件",
-        "EmailQueueItem": "電子郵件隊列項目",
+        "EmailQueueItem": "電子郵件佇列項目",
         "CampaignTrackingUrl": "追蹤網址",
         "Activities": "活動",
         "KnowledgeBaseArticle": "知識庫文章",
         "KnowledgeBaseCategory": "知識庫類別",
-        "CampaignLogRecord": "活動日誌記錄"
+        "CampaignLogRecord": "行銷活動日誌記錄",
+        "TargetListCategory": "目標清單類別"
     },
     "scopeNamesPlural": {
         "Account": "帳戶",
@@ -49,17 +52,18 @@
         "Call": "通話",
         "Task": "任務",
         "Case": "案件",
-        "Document": "文件資料",
+        "Document": "文件",
         "DocumentFolder": "文件資料夾",
-        "Campaign": "活動",
+        "Campaign": "行銷活動",
         "TargetList": "目標清單",
         "MassEmail": "大量電子郵件",
-        "EmailQueueItem": "電子郵件隊列項目",
+        "EmailQueueItem": "電子郵件佇列項目",
         "CampaignTrackingUrl": "追蹤網址",
-        "Activities": "活動項目",
+        "Activities": "活動",
         "KnowledgeBaseArticle": "知識庫",
-        "KnowledgeBaseCategory": "知識庫目錄",
-        "CampaignLogRecord": "活動日誌記錄"
+        "KnowledgeBaseCategory": "知識庫類別",
+        "CampaignLogRecord": "行銷活動日誌記錄",
+        "TargetListCategory": "目標清單類別"
     },
     "dashlets": {
         "Leads": "我的潛在客戶",
@@ -69,24 +73,26 @@
         "Calendar": "日曆",
         "Calls": "我的通話",
         "Meetings": "我的會議",
-        "OpportunitiesByStage": "依狀態排列的商機",
+        "OpportunitiesByStage": "依階段排列的商機",
         "OpportunitiesByLeadSource": "依潛在客戶來源排列的商機",
-        "SalesByMonth": "月業績",
-        "SalesPipeline": "銷售流程",
+        "SalesByMonth": "每月銷售額",
+        "SalesPipeline": "銷售管道",
         "Activities": "我的活動"
     },
     "labels": {
+        "Schedule": "排程",
+        "Log": "記錄",
         "Scheduler": "排程器",
         "Create InboundEmail": "新增內送電子郵件",
         "Activities": "活動",
         "History": "歷史",
-        "Attendees": "參會者",
-        "Schedule Meeting": "排程會議",
-        "Schedule Call": "排程通話",
-        "Compose Email": "編寫郵件",
+        "Attendees": "參與者",
+        "Schedule Meeting": "安排會議",
+        "Schedule Call": "安排通話",
+        "Compose Email": "撰寫電子郵件",
         "Log Meeting": "記錄會議",
         "Log Call": "記錄通話",
-        "Archive Email": "封存信箱",
+        "Archive Email": "封存電子郵件",
         "Create Task": "新增任務",
         "Tasks": "任務"
     },
@@ -97,23 +103,34 @@
         "addressCountry": "國家",
         "billingAddressPostalCode": "郵遞區號",
         "addressPostalCode": "郵遞區號",
-        "billingAddressState": "州",
-        "addressState": "州",
-        "billingAddressStreet": "街",
-        "addressStreet": "街",
+        "billingAddressState": "州/省",
+        "addressState": "州/省",
+        "billingAddressStreet": "街道",
+        "addressStreet": "街道",
         "billingAddressMap": "地圖",
         "addressMap": "地圖",
-        "shippingAddressCity": "城市  (寄送地址)",
-        "shippingAddressStreet": "街  (寄送地址)",
-        "shippingAddressCountry": "國家  (寄送地址)",
-        "shippingAddressState": "洲  (寄送地址)",
-        "shippingAddressPostalCode": "郵遞區號  (寄送地址)",
-        "shippingAddressMap": "地圖  (寄送地址)"
+        "shippingAddressCity": "城市 (寄送地址)",
+        "shippingAddressStreet": "街道 (寄送地址)",
+        "shippingAddressCountry": "國家 (寄送地址)",
+        "shippingAddressState": "州/省 (寄送地址)",
+        "shippingAddressPostalCode": "郵遞區號 (寄送地址)",
+        "shippingAddressMap": "地圖 (寄送地址)"
     },
     "options": {
         "reminderTypes": {
-            "Popup": "彈出",
+            "Popup": "彈出視窗",
             "Email": "電子郵件"
         }
+    },
+    "notificationMessages": {
+        "eventAttendee": "{user} 將您新增到 {entityType} {entity}"
+    },
+    "streamMessages": {
+        "eventConfirmationAccepted": "{invitee} 已接受參加 {entityType} {entity}",
+        "eventConfirmationDeclined": "{invitee} 已拒絕參加 {entityType} {entity}",
+        "eventConfirmationTentative": "{invitee} 暫定參加 {entityType} {entity}",
+        "eventConfirmationAcceptedThis": "{invitee} 已接受參加",
+        "eventConfirmationDeclinedThis": "{invitee} 已拒絕參加",
+        "eventConfirmationTentativeThis": "{invitee} 暫定參加"
     }
 }

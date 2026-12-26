@@ -1,0 +1,31 @@
+{
+    "labels": {
+        "Create WorkingTimeCalendar": "新增日曆"
+    },
+    "fields": {
+        "timeZone": "時區",
+        "timeRanges": "工作日時間表",
+        "weekday0": "週日",
+        "weekday1": "週一",
+        "weekday2": "週二",
+        "weekday3": "週三",
+        "weekday4": "週四",
+        "weekday5": "週五",
+        "weekday6": "週六",
+        "weekday0TimeRanges": "週日時間表",
+        "weekday1TimeRanges": "週一時間表",
+        "weekday2TimeRanges": "週二時間表",
+        "weekday3TimeRanges": "週三時間表",
+        "weekday4TimeRanges": "週四時間表",
+        "weekday5TimeRanges": "週五時間表",
+        "weekday6TimeRanges": "週六時間表",
+        "isDefault": "為預設值"
+    },
+    "links": {
+        "users": "使用者",
+        "ranges": "例外"
+    },
+    "tooltips": {
+        "isDefault": "指出此日曆是否為系統預設日曆。預設工作時間日曆可在以下位置設定：系統管理 > 設定 > 工作時間日曆。"
+    }
+}

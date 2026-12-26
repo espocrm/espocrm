@@ -1,0 +1,8 @@
+{
+    "fields": {
+        "method": "方法"
+    },
+    "labels": {
+        "Create AuthenticationProvider": "新增提供者"
+    }
+}

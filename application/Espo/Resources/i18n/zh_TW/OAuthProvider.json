@@ -1,0 +1,25 @@
+{
+    "labels": {
+        "Create OAuthProvider": "新增 OAuth 提供者"
+    },
+    "fields": {
+        "isActive": "啟用中",
+        "clientId": "用戶端 ID",
+        "clientSecret": "用戶端密鑰",
+        "authorizationEndpoint": "授權端點",
+        "tokenEndpoint": "權杖端點",
+        "authorizationRedirectUri": "授權重新導向 URI",
+        "scopes": "範圍",
+        "scopeSeparator": "範圍分隔符號",
+        "hasAccessToken": "具有存取權杖",
+        "authorizationPrompt": "授權提示",
+        "authorizationParams": "授權參數",
+        "authorizationPkce": "使用 PKCE"
+    },
+    "links": {
+        "accounts": "帳號"
+    },
+    "tooltips": {
+        "authorizationParams": "傳送到授權端點的附加查詢參數。以 JSON 格式指定。"
+    }
+}

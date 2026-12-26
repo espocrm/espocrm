@@ -13,13 +13,14 @@
         "leads": "潛在客戶",
         "reminders": "提醒",
         "account": "帳戶",
-        "acceptanceStatus": "接受狀態"
+        "acceptanceStatus": "接受狀態",
+        "uid": "UID"
     },
     "options": {
         "status": {
-            "Planned": "己計畫",
-            "Held": "己保留",
-            "Not Held": "未保留"
+            "Planned": "已計劃",
+            "Held": "已舉行",
+            "Not Held": "未舉行"
         },
         "direction": {
             "Outbound": "撥出",
@@ -27,24 +28,24 @@
         },
         "acceptanceStatus": {
             "None": "無",
-            "Accepted": "己接受",
-            "Declined": "己拒絕",
+            "Accepted": "已接受",
+            "Declined": "已拒絕",
             "Tentative": "暫定"
         }
     },
     "massActions": {
-        "setHeld": "設定保留",
-        "setNotHeld": "設定未保留"
+        "setHeld": "設為已舉行",
+        "setNotHeld": "設為未舉行"
     },
     "labels": {
         "Create Call": "建立通話",
-        "Set Held": "設定保留",
-        "Set Not Held": "設定未保留",
-        "Send Invitations": "發送邀請"
+        "Set Held": "設為已舉行",
+        "Set Not Held": "設為未舉行",
+        "Send Invitations": "傳送邀請"
     },
     "presetFilters": {
-        "planned": "己計畫",
-        "held": "保留",
+        "planned": "已計畫",
+        "held": "已舉行",
         "todays": "今天的"
     }
 }

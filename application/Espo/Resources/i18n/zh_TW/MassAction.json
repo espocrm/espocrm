@@ -1,0 +1,17 @@
+{
+    "fields": {
+        "status": "狀態",
+        "processedCount": "已處理數量"
+    },
+    "options": {
+        "status": {
+            "Pending": "等待中",
+            "Running": "執行中",
+            "Success": "成功",
+            "Failed": "失敗"
+        }
+    },
+    "messages": {
+        "infoText": "大量動作正由 cron 在閒置時處理，可能需要一些時間才能完成。關閉此對話框不會影響執行過程。"
+    }
+}

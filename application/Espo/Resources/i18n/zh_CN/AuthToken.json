@@ -4,11 +4,11 @@
         "ipAddress": "IP地址",
         "lastAccess": "最后访问日期",
         "createdAt": "登录日期",
-        "isActive": "已激活",
+        "isActive": "已启用",
         "portal": "门户"
     },
     "links": {
-        "actionHistoryRecords": "历史操作"
+        "actionHistoryRecords": "动作历史"
     },
     "presetFilters": {
         "active": "启用",
