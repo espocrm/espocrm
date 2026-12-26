@@ -28,7 +28,7 @@
 
 import EnumFieldView from 'views/fields/enum';
 
-export default class extends EnumFieldView {
+export default class LeadCaptureSmtpAccountFieldView extends EnumFieldView {
 
     /**
      * @private
