@@ -1,1 +1,8 @@
-{}
+{
+    "labels": {
+        "Create TargetListCategory": "إنشاء فئة"
+    },
+    "links": {
+        "targetLists": "قوائم الاستهداف"
+    }
+}

@@ -1,1 +1,22 @@
-{}
+{
+    "fields": {
+        "event": "الحدث",
+        "webhook": "Webhook",
+        "target": "الهدف",
+        "data": "البيانات",
+        "status": "الحالة",
+        "processedAt": "وقت المعالجة",
+        "attempts": "المحاولات",
+        "processAt": "موعد المعالجة"
+    },
+    "links": {
+        "webhook": "Webhook"
+    },
+    "options": {
+        "status": {
+            "Pending": "قيد الانتظار",
+            "Success": "نجاح",
+            "Failed": "فشل"
+        }
+    }
+}

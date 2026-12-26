@@ -2,35 +2,38 @@
     "fields": {
         "username": "اسم المستخدم",
         "ipAddress": "عنوان IP",
-        "requestTime": "طلب الوقت",
-        "createdAt": "مطلوب في",
+        "requestTime": "وقت الطلب",
+        "createdAt": "وقت الطلب",
         "isDenied": "مرفوض",
         "denialReason": "سبب الرفض",
-        "portal": "منفذ",
-        "user": "المستعمل",
+        "portal": "البوابة",
+        "user": "المستخدم",
         "authToken": "تم إنشاء رمز المصادقة",
-        "requestUrl": "طلب URL",
+        "requestUrl": "رابط الطلب",
         "requestMethod": "طريقة الطلب",
         "authTokenIsActive": "رمز المصادقة نشط",
         "authenticationMethod": "طريقة المصادقة"
     },
     "links": {
         "authToken": "تم إنشاء رمز المصادقة",
-        "user": "المستعمل",
-        "portal": "منفذ",
-        "actionHistoryRecords": "تاريخ العمل"
+        "user": "المستخدم",
+        "portal": "البوابة",
+        "actionHistoryRecords": "سجل الإجراءات"
     },
     "presetFilters": {
-        "denied": "رفض",
-        "accepted": "وافقت"
+        "denied": "مرفوض",
+        "accepted": "مقبول"
     },
     "options": {
         "denialReason": {
             "CREDENTIALS": "بيانات الاعتماد غير صالحة",
+            "WRONG_CODE": "رمز خاطئ",
             "INACTIVE_USER": "مستخدم غير نشط",
             "IS_PORTAL_USER": "مستخدم البوابة",
-            "IS_NOT_PORTAL_USER": "ليس مستخدم البوابة",
-            "USER_IS_NOT_IN_PORTAL": "لا يرتبط المستخدم بالبوابة الإلكترونية"
+            "IS_NOT_PORTAL_USER": "ليس مستخدم بوابة",
+            "USER_IS_NOT_IN_PORTAL": "المستخدم غير مرتبط بالبوابة",
+            "IS_SYSTEM_USER": "مستخدم نظام",
+            "FORBIDDEN": "محظور"
         }
     }
 }

@@ -1,23 +1,24 @@
 {
     "labels": {
-        "Check Syntax": "تحقق من النحو",
+        "Check Syntax": "التحقق من الصياغة",
         "Run": "تشغيل"
     },
     "fields": {
-        "target": "استهداف",
+        "target": "الهدف",
         "targetType": "نوع الهدف",
-        "script": "النصي",
-        "output": "مخرجات",
+        "script": "النص البرمجي",
+        "output": "المخرجات",
         "error": "خطأ"
     },
     "messages": {
         "runSuccess": "تم التنفيذ بنجاح.",
         "runError": "خطأ.",
-        "checkSyntaxSuccess": "النحو صحيح.",
-        "checkSyntaxError": "خطأ في بناء الجملة.",
-        "emptyScript": "البرنامج النصي فارغ."
+        "checkSyntaxSuccess": "الصياغة صحيحة.",
+        "checkSyntaxError": "خطأ في الصياغة.",
+        "emptyScript": "البرنامج النصي فارغ.",
+        "checkSyntaxErrorPosition": "السطر: `{line}`\nالعمود: `{column}`"
     },
     "tooltips": {
-        "output": "قم بطباعة القيم باستخدام الوظيفة \"output \\ printLine\"."
+        "output": "اطبع القيم باستخدام الدالة `output\\printLine`."
     }
 }

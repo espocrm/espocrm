@@ -4,18 +4,23 @@
         "dateFrom": "التاريخ من",
         "dateTo": "التاريخ إلى",
         "autorefreshInterval": "الفاصل الزمني للتحديث التلقائي",
-        "displayRecords": "سجلات العرض",
-        "isDoubleHeight": "ضعف الإرتفاع",
+        "displayRecords": "عدد السجلات المعروضة",
+        "isDoubleHeight": "ضعف الارتفاع",
         "mode": "النمط",
         "enabledScopeList": "ما يتم عرضه",
-        "users": "المستخدمين",
+        "users": "المستخدمون",
         "entityType": "نوع الكيان",
         "primaryFilter": "عامل التصفية الأساسي",
         "boolFilterList": "مرشحات إضافية",
-        "expandedLayout": "تَخطِيط",
+        "sortBy": "الترتيب حسب",
+        "sortDirection": "اتجاه الترتيب",
+        "expandedLayout": "التخطيط",
+        "skipOwn": "عدم إظهار سجلاتي الخاصة",
+        "url": "URL",
         "dateFilter": "مرشح التاريخ",
-        "skipOwn": "لا تظهر السجلات الخاصة",
-        "url": "URL"
+        "text": "النص",
+        "folder": "المجلد",
+        "includeShared": "تضمين المشتركة"
     },
     "options": {
         "mode": {
@@ -25,12 +30,20 @@
             "basicDay": "اليوم",
             "agendaDay": "اليوم (جدول الأعمال)",
             "timeline": "الجدول الزمني"
+        },
+        "sortDirection": {
+            "asc": "تصاعدي",
+            "desc": "تنازلي"
         }
     },
     "messages": {
-        "selectEntityType": "حدد نوع الكيان في خيارات dashlet."
+        "selectEntityType": "حدد نوع الكيان في خيارات عنصر اللوحة."
     },
     "tooltips": {
         "skipOwn": "لن يتم عرض الإجراءات التي قام بها حساب المستخدم الخاص بك."
+    },
+    "otherFields": {
+        "soft": "لون هادئ",
+        "small": "خط صغير"
     }
 }

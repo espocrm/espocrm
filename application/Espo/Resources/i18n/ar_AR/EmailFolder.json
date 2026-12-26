@@ -1,9 +1,9 @@
 {
     "fields": {
-        "skipNotifications": " تخطي الاشعارات"
+        "skipNotifications": "تخطي الإشعارات"
     },
     "labels": {
-        "Create EmailFolder": "أنشئ مجلد",
+        "Create EmailFolder": "إنشاء مجلد",
         "Manage Folders": "إدارة المجلدات",
         "Emails": "رسائل البريد الإلكتروني"
     }

@@ -1,1 +1,31 @@
-{}
+{
+    "labels": {
+        "Create WorkingTimeCalendar": "إنشاء تقويم"
+    },
+    "fields": {
+        "timeZone": "المنطقة الزمنية",
+        "timeRanges": "جدول أيام العمل",
+        "weekday0": "الأحد",
+        "weekday1": "الاثنين",
+        "weekday2": "الثلاثاء",
+        "weekday3": "الأربعاء",
+        "weekday4": "الخميس",
+        "weekday5": "الجمعة",
+        "weekday6": "السبت",
+        "weekday0TimeRanges": "جدول الأحد",
+        "weekday1TimeRanges": "جدول الاثنين",
+        "weekday2TimeRanges": "جدول الثلاثاء",
+        "weekday3TimeRanges": "جدول الأربعاء",
+        "weekday4TimeRanges": "جدول الخميس",
+        "weekday5TimeRanges": "جدول الجمعة",
+        "weekday6TimeRanges": "جدول السبت",
+        "isDefault": "افتراضي"
+    },
+    "links": {
+        "users": "المستخدمون",
+        "ranges": "الاستثناءات"
+    },
+    "tooltips": {
+        "isDefault": "يشير إلى ما إذا كان هذا التقويم هو التقويم الافتراضي للنظام. يمكن تكوين تقويم أوقات العمل الافتراضي من: الإدارة > الإعدادات > تقويم أوقات العمل."
+    }
+}

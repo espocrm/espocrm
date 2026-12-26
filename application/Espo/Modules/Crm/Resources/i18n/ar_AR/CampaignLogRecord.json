@@ -2,43 +2,43 @@
     "fields": {
         "action": "الإجراء",
         "actionDate": "تاريخ",
-        "data": "تاريخ",
-        "campaign": "حملة إعلانية",
-        "parent": "الإستهداف",
-        "object": "كائن",
+        "data": "البيانات",
+        "campaign": "الحملة",
+        "parent": "الهدف",
+        "object": "الكائن",
         "application": "تطبيق",
-        "queueItem": "قائمة انتظار البند",
-        "stringData": "سلسلة البيانات",
-        "stringAdditionalData": "سلسلة بيانات إضافية",
-        "isTest": "هو اختبار"
+        "queueItem": "عنصر قائمة الانتظار",
+        "stringData": "بيانات نصية",
+        "stringAdditionalData": "بيانات نصية إضافية",
+        "isTest": "اختباري"
     },
     "links": {
-        "queueItem": "بند قائمة الانتظار",
-        "parent": "الأب",
+        "queueItem": "عنصر قائمة الانتظار",
+        "parent": "الأصل",
         "object": "كائن",
-        "campaign": "الحملة الانتخابية"
+        "campaign": "الحملة"
     },
     "options": {
         "action": {
-            "Sent": "أرسلت",
-            "Opened": "افتتح",
-            "Opted Out": "انسحبت",
-            "Bounced": "اردتدت",
-            "Clicked": "النقر",
-            "Lead Created": "تم انشاء فرصة",
-            "Opted In": "اختارت في"
+            "Sent": "تم الإرسال",
+            "Opened": "تم الفتح",
+            "Opted Out": "تم إلغاء الاشتراك",
+            "Bounced": "ارتدت",
+            "Clicked": "تم النقر",
+            "Lead Created": "تم إنشاء عميل محتمل",
+            "Opted In": "تم الاشتراك"
         }
     },
     "labels": {
         "All": "الكل"
     },
     "presetFilters": {
-        "sent": "تم الارسال",
+        "sent": "تم الإرسال",
         "opened": "تم الفتح",
-        "optedOut": "انسحبت",
+        "optedOut": "تم إلغاء الاشتراك",
+        "optedIn": "تم الاشتراك",
         "bounced": "ارتدت",
         "clicked": "تم النقر",
-        "leadCreated": "تم انشاء فرصة",
-        "optedIn": "اختارت في"
+        "leadCreated": "تم إنشاء عميل محتمل"
     }
 }

@@ -2,7 +2,7 @@
     "fields": {
         "billingAddress": "عنوان وصول الفواتير",
         "shippingAddress": "عنوان الشحن",
-        "website": "موقع الكتروني"
+        "website": "موقع إلكتروني"
     },
     "links": {
         "meetings": "الاجتماعات",
@@ -10,6 +10,6 @@
         "tasks": "مهام"
     },
     "labels": {
-        "Create {entityType}": "إنشاء {الكيانTypeTranslated}"
+        "Create {entityType}": "إنشاء {entityTypeTranslated}"
     }
 }

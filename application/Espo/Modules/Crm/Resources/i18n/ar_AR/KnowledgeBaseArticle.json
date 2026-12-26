@@ -1,47 +1,49 @@
 {
     "labels": {
-        "Create KnowledgeBaseArticle": "أنشئ مقال",
+        "Create KnowledgeBaseArticle": "إنشاء مقالة",
         "Any": "أي",
         "Send in Email": "إرسال بالبريد الإلكتروني",
-        "Move Up": "تحرك",
-        "Move Down": "تحرك لأسفل",
-        "Move to Top": "الانتقال إلى الأعلى",
-        "Move to Bottom": "انتقل إلى الأسفل"
+        "Move Up": "تحريك لأعلى",
+        "Move Down": "تحريك لأسفل",
+        "Move to Top": "نقل إلى الأعلى",
+        "Move to Bottom": "نقل إلى الأسفل"
     },
     "fields": {
         "name": "الاسم",
         "status": "الحالة",
         "type": "نوع",
         "attachments": "المرفقات",
-        "publishDate": "تاريخ الإنشاء",
+        "publishDate": "تاريخ النشر",
         "expirationDate": "تاريخ الانتهاء",
         "description": "الوصف",
-        "body": "الجسم",
-        "categories": "الاقسام",
+        "body": "المحتوى",
+        "categories": "الفئات",
         "language": "اللغة",
-        "portals": "البوابات"
+        "portals": "البوابات",
+        "bodyPlain": "المحتوى (نص عادي)",
+        "isHtml": "HTML"
     },
     "links": {
         "cases": "تذاكر",
         "opportunities": "الفرص",
-        "categories": "الاقسام",
+        "categories": "الفئات",
         "portals": "البوابات"
     },
     "options": {
         "status": {
             "In Review": "تحت المراجعة",
             "Draft": "مسودة",
-            "Archived": "المؤرشفة",
+            "Archived": "مؤرشفة",
             "Published": "تم النشر"
         },
         "type": {
             "Article": "مقالة"
         }
     },
-    "presetFilters": {
-        "published": "تم الإنشاء"
-    },
     "tooltips": {
-        "portals": "المادة ستكون متاحة فقط في بوابات محددة."
+        "portals": "ستكون المقالة متاحة في البوابات المحددة فقط."
+    },
+    "presetFilters": {
+        "published": "تم النشر"
     }
 }

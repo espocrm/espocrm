@@ -1,23 +1,23 @@
 {
     "fields": {
         "user": "المستخدم",
-        "ipAddress": "عنوان الـ أي بي",
+        "ipAddress": "عنوان IP",
         "lastAccess": "تاريخ الدخول الأخير",
         "createdAt": "تاريخ تسجيل الدخول",
         "isActive": "نشط",
-        "portal": "منفذ"
+        "portal": "البوابة"
     },
     "links": {
-        "actionHistoryRecords": "تاريخ العمل"
+        "actionHistoryRecords": "سجل الإجراءات"
     },
     "presetFilters": {
         "active": "نشيط",
         "inactive": "غير نشط"
     },
     "labels": {
-        "Set Inactive": "تعيين غير نشط"
+        "Set Inactive": "تعيين كغير نشط"
     },
     "massActions": {
-        "setInactive": "تعيين غير نشط"
+        "setInactive": "تعيين كغير نشط"
     }
 }

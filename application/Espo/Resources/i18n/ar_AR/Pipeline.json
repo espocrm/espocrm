@@ -1,1 +1,22 @@
-{}
+{
+    "labels": {
+        "Create Pipeline": "إنشاء مسار"
+    },
+    "fields": {
+        "order": "الترتيب",
+        "status": "الحالة",
+        "entityType": "نوع الكيان",
+        "field": "الحقل",
+        "isAvailableForAll": "متاح للجميع",
+        "color": "اللون"
+    },
+    "links": {
+        "stages": "المراحل"
+    },
+    "options": {
+        "status": {
+            "Active": "نشط",
+            "Inactive": "غير نشط"
+        }
+    }
+}

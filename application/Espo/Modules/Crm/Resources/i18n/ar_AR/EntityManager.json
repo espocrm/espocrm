@@ -1,1 +1,14 @@
-{}
+{
+    "fields": {
+        "activityStatusList": "حالات النشاط",
+        "historyStatusList": "حالات السجل",
+        "completedStatusList": "حالات الاكتمال",
+        "canceledStatusList": "حالات الإلغاء"
+    },
+    "tooltips": {
+        "activityStatusList": "قيم الحالة التي تحدد أن قيد النشاط يجب أن يظهر في لوحة الأنشطة ويُعد حاليًا.",
+        "historyStatusList": "قيم الحالة التي تحدد أن قيد النشاط يجب أن يظهر في لوحة السجل.",
+        "completedStatusList": "قيم الحالة التي تحدد أن النشاط مكتمل.",
+        "canceledStatusList": "قيم الحالة التي تحدد أن النشاط ملغى ولن يؤخذ في الاعتبار ضمن فترات التفرغ/الانشغال."
+    }
+}

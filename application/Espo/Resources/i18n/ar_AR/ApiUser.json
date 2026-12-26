@@ -1,5 +1,6 @@
 {
     "labels": {
-        "Create ApiUser": "إنشاء مستخدم API"
+        "Create ApiUser": "إنشاء مستخدم API",
+        "OpenAPI spec": "مواصفات OpenAPI"
     }
 }

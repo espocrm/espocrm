@@ -1,8 +1,8 @@
 {
     "modes": {
         "month": "شهر",
-        "week": "إسبوع",
-        "agendaWeek": "إسبوع",
+        "week": "أسبوع",
+        "agendaWeek": "أسبوع",
         "day": "يوم",
         "agendaDay": "يوم",
         "timeline": "الجدول الزمني"
@@ -11,11 +11,13 @@
         "Today": "اليوم",
         "Create": "إنشاء",
         "Shared": "مشترك",
-        "Add User": "اضافة مستخدم",
+        "Add User": "إضافة مستخدم",
         "current": "الحالي",
         "time": "الوقت",
         "User List": "قائمة المستخدمين",
         "View Calendar": "مشاهدة التقويم",
-        "Create Shared View": "إنشاء طريقة عرض مشتركة"
+        "Create Shared View": "إنشاء طريقة عرض مشتركة",
+        "Edit Shared View": "تعديل طريقة العرض المشتركة",
+        "Shared Mode Options": "خيارات الوضع المشترك"
     }
 }

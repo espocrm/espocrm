@@ -1,1 +1,8 @@
-{}
+{
+    "links": {
+        "emails": "رسائل البريد الإلكتروني"
+    },
+    "labels": {
+        "Create GroupEmailFolder": "إنشاء مجلد"
+    }
+}

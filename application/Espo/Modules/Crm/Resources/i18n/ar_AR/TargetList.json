@@ -2,22 +2,25 @@
     "fields": {
         "name": "الاسم",
         "description": "الوصف",
-        "entryCount": "عدد الدخول",
+        "entryCount": "عدد المدخلات",
+        "optedOutCount": "عدد ملغي الاشتراك",
         "campaigns": "الحملات",
         "endDate": "تاريخ النهاية",
-        "targetLists": "القوائم الهدف",
-        "includingActionList": "مشتمل",
-        "excludingActionList": "ازالة",
-        "optedOutCount": "عدد المعوقين",
-        "targetStatus": "الوضع الهدف",
-        "isOptedOut": "تم الانسحاب"
+        "targetLists": "قوائم الاستهداف",
+        "includingActionList": "تضمين",
+        "excludingActionList": "استثناء",
+        "targetStatus": "حالة الهدف",
+        "isOptedOut": "تم إلغاء الاشتراك",
+        "sourceCampaign": "الحملة المصدر",
+        "category": "الفئة"
     },
     "links": {
         "accounts": "الحسابات",
         "contacts": "جهات الاتصال",
-        "leads": "الفرص",
+        "leads": "العملاء المحتملون",
         "campaigns": "الحملات",
-        "massEmails": " رسائل البريد الإلكتروني المتعددة"
+        "massEmails": "رسائل البريد الإلكتروني الجماعية",
+        "category": "الفئة"
     },
     "options": {
         "type": {
@@ -28,14 +31,14 @@
             "Newsletter": "النشرة الإخبارية"
         },
         "targetStatus": {
-            "Opted Out": "انسحبت",
+            "Opted Out": "تم إلغاء الاشتراك",
             "Listed": "مدرج"
         }
     },
     "labels": {
-        "Create TargetList": "إنشاء قائمة الهدف",
-        "Opted Out": "انسحبت",
-        "Cancel Opt-Out": "إلغاء الانسحاب",
-        "Opt-Out": "انسحب"
+        "Create TargetList": "إنشاء قائمة استهداف",
+        "Opted Out": "تم إلغاء الاشتراك",
+        "Cancel Opt-Out": "التراجع عن إلغاء الاشتراك",
+        "Opt-Out": "إلغاء الاشتراك"
     }
 }

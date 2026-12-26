@@ -1,8 +1,8 @@
 {
     "options": {
         "job": {
-            "ProcessMassEmail": " إرسال رسائل البريد الإلكتروني المتعددة",
-            "ControlKnowledgeBaseArticleStatus": "التحكّم في حالة مقالات القاعدة المعرفية"
+            "ProcessMassEmail": "إرسال رسائل البريد الإلكتروني الجماعية",
+            "ControlKnowledgeBaseArticleStatus": "التحكّم في حالة مقالات قاعدة المعرفة"
         }
     }
 }

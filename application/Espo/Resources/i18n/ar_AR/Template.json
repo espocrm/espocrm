@@ -1,45 +1,54 @@
 {
     "fields": {
         "name": "الاسم",
-        "body": "هيكل",
-        "entityType": "إسم المنشأه",
+        "body": "المحتوى",
+        "entityType": "نوع الكيان",
         "header": "رأس الصفحة",
         "footer": "ذيل الصفحة",
         "leftMargin": "الهامش الأيسر",
-        "topMargin": "الهامش الأعلي",
+        "topMargin": "الهامش الأعلى",
         "rightMargin": "الهامش الأيمن",
         "bottomMargin": "الهامش السفلي",
-        "printFooter": "اطبع ذيل الصفحة",
+        "printFooter": "طباعة ذيل الصفحة",
+        "printHeader": "طباعة رأس الصفحة",
         "footerPosition": "موضع ذيل الصفحة",
+        "headerPosition": "موضع رأس الصفحة",
         "variables": "العناصر النائبة المتاحة",
         "pageOrientation": "اتجاه الصفحة",
-        "pageFormat": "تنسيق الورق",
-        "fontFace": "الخط",
+        "pageFormat": "حجم الورق",
         "pageWidth": "عرض الصفحة (مم)",
         "pageHeight": "ارتفاع الصفحة (مم)",
-        "headerPosition": "موقف الرأس",
-        "printHeader": "رأس الطباعة",
-        "title": "عنوان"
+        "fontFace": "الخط",
+        "title": "عنوان",
+        "style": "النمط",
+        "status": "الحالة",
+        "filename": "اسم الملف"
     },
     "labels": {
         "Create Template": "إنشاء قالب"
     },
-    "tooltips": {
-        "footer": "استخدم {page Number} لطباعة رقم الصفحة.",
-        "variables": "نسخ ولصق العنصر النائب المطلوب إلى الرأس أو النص الأساسي أو التذييل."
-    },
     "options": {
-        "pageOrientation": {
-            "Portrait": "لَوحَة",
-            "Landscape": "المناظر الطبيعيه"
+        "status": {
+            "Active": "نشط",
+            "Inactive": "غير نشط"
         },
-        "placeholders": {
-            "today": "تاريخ اليوم)",
-            "now": "الآن (التاريخ والوقت)",
-            "pagebreak": "فاصل صفحة"
+        "pageOrientation": {
+            "Portrait": "عمودي",
+            "Landscape": "أفقي"
         },
         "pageFormat": {
-            "Custom": "العادة"
+            "Custom": "مخصص"
+        },
+        "placeholders": {
+            "pagebreak": "فاصل صفحة",
+            "today": "اليوم (التاريخ)",
+            "now": "الآن (التاريخ والوقت)"
         }
+    },
+    "tooltips": {
+        "body": "راجع [التوثيق](https://docs.espocrm.com/user-guide/printing-to-pdf/#templates).\n\nاستخدم عرض الرمز لتعديل الترميز بدقة.\n\nسمات إضافية للوسوم:\n- `x-if`\n- `iterate`",
+        "filename": "اسم ملف اختياري. يمكن استخدام سمات الكيان كعناصر نائبة.\n\nعنصر نائب إضافي:\n- `{{today}}`\n\nمثال:\n`Document_{{today}}_{{name}}`",
+        "footer": "استخدم {pageNumber} لطباعة رقم الصفحة.",
+        "variables": "انسخ العنصر النائب المطلوب وألصقه في رأس الصفحة أو المحتوى أو ذيل الصفحة."
     }
 }

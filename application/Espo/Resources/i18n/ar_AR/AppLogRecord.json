@@ -1,1 +1,15 @@
-{}
+{
+    "fields": {
+        "message": "الرسالة",
+        "code": "الرمز",
+        "level": "المستوى",
+        "exceptionClass": "فئة الاستثناء (Class)",
+        "file": "الملف",
+        "line": "السطر",
+        "requestMethod": "طريقة الطلب",
+        "requestResourcePath": "مسار مورد الطلب"
+    },
+    "presetFilters": {
+        "errors": "الأخطاء"
+    }
+}

@@ -1,10 +1,10 @@
 {
     "fields": {
         "url": "رابط",
+        "action": "الإجراء",
         "urlToUse": "رمز لإدراجه بدلاً من عنوان الرابط",
-        "campaign": "حملة اعلانية",
-        "action": "عمل",
-        "message": "رسالة"
+        "message": "رسالة",
+        "campaign": "الحملة"
     },
     "links": {
         "campaign": "الحملة"
@@ -15,7 +15,7 @@
     "options": {
         "action": {
             "Redirect": "إعادة توجيه",
-            "Show Message": "اظهر الرسالة"
+            "Show Message": "عرض الرسالة"
         }
     },
     "tooltips": {

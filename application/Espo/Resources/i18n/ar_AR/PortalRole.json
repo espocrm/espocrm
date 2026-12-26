@@ -1,15 +1,20 @@
 {
-    "links": {
-        "users": "المستخدمين"
-    },
-    "labels": {
-        "Access": "طريقة الدخول",
-        "Create PortalRole": "إنشاء دور علي البوابة",
-        "Scope Level": "مستوى النطاق",
-        "Field Level": "مستوي الخانات"
-    },
     "fields": {
         "exportPermission": "إذن التصدير",
-        "massUpdatePermission": "إذن التحديث الشامل"
+        "massUpdatePermission": "إذن التحديث الجماعي",
+        "data": "البيانات",
+        "fieldData": "بيانات الحقول"
+    },
+    "links": {
+        "users": "المستخدمون"
+    },
+    "labels": {
+        "Access": "الوصول",
+        "Create PortalRole": "إنشاء دور بوابة",
+        "Scope Level": "مستوى النطاق",
+        "Field Level": "مستوى الحقول"
+    },
+    "messages": {
+        "cannotRemoveWithUsers": "لا يمكن إزالة الدور لأنه مرتبط بمستخدمين."
     }
 }

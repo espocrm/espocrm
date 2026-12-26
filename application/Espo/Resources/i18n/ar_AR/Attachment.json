@@ -1,27 +1,27 @@
 {
-    "insertFromSourceLabels": {
-        "Document": "إدراج مستند"
-    },
     "fields": {
-        "role": "دور",
-        "related": "متعلق ب",
+        "role": "الدور",
+        "related": "مرتبط بـ",
         "file": "ملف",
-        "type": "يكتب",
-        "field": "مجال",
+        "type": "النوع",
+        "field": "الحقل",
         "sourceId": "معرف المصدر",
-        "storage": "تخزين",
+        "storage": "التخزين",
         "size": "الحجم (بايت)",
-        "isBeingUploaded": "قيد التحميل"
+        "isBeingUploaded": "قيد الرفع"
     },
     "options": {
         "role": {
             "Attachment": "المرفق",
             "Inline Attachment": "مرفق مضمن",
-            "Import File": "استيراد ملف",
+            "Import File": "ملف الاستيراد",
             "Export File": "ملف التصدير",
             "Mail Merge": "دمج المراسلات",
-            "Mass Pdf": "قداس Pdf"
+            "Mass Pdf": "PDF جماعي"
         }
+    },
+    "insertFromSourceLabels": {
+        "Document": "إدراج مستند"
     },
     "presetFilters": {
         "orphan": "يتيم"

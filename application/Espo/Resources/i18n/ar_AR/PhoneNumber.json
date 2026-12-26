@@ -1,8 +1,9 @@
 {
     "fields": {
-        "type": "يكتب",
-        "optOut": "انسحبت",
-        "invalid": "غير صالح"
+        "type": "النوع",
+        "optOut": "تم إلغاء الاشتراك",
+        "invalid": "غير صالح",
+        "numeric": "القيمة الرقمية"
     },
     "presetFilters": {
         "orphan": "يتيم"

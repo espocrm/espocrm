@@ -1,15 +1,16 @@
 {
     "messages": {
-        "infoMention": "اكتب ** @ username ** للإشارة إلى المستخدم في المنشور.",
-        "infoSyntax": "صيغة التخفيض المتاحة",
-        "couldNotAddFollowerUserHasNoAccessToStream": "تعذرت إضافة المستخدم '{userName}' إلى المتابعين. المستخدم ليس لديه وصول \"تدفق\" إلى السجل."
+        "infoMention": "اكتب **@username** للإشارة إلى مستخدم في المنشور.",
+        "infoSyntax": "صيغة Markdown المتاحة",
+        "couldNotAddFollowerUserHasNoAccessToStream": "تعذرت إضافة المستخدم '{userName}' إلى المتابعين. المستخدم ليس لديه صلاحية الوصول إلى 'الأحداث' في السجل."
     },
     "syntaxItems": {
-        "code": "الشفرة",
-        "multilineCode": "كود متعدد الأسطر",
-        "strongText": "نص قوي",
-        "emphasizedText": "كتابة بارزة",
+        "code": "شفرة برمجية",
+        "multilineCode": "شفرة برمجية متعددة الأسطر",
+        "strongText": "نص عريض",
+        "emphasizedText": "نص مائل",
         "deletedText": "نص محذوف",
-        "blockquote": "blockquote"
+        "blockquote": "اقتباس",
+        "link": "نص الرابط"
     }
 }

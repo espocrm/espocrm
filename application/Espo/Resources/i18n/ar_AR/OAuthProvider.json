@@ -1,1 +1,25 @@
-{}
+{
+    "labels": {
+        "Create OAuthProvider": "إنشاء مزود OAuth"
+    },
+    "fields": {
+        "isActive": "نشط",
+        "clientId": "معرّف العميل",
+        "clientSecret": "سر العميل",
+        "authorizationEndpoint": "نقطة نهاية التفويض",
+        "tokenEndpoint": "نقطة نهاية الرمز",
+        "authorizationRedirectUri": "رابط إعادة توجيه التفويض",
+        "scopes": "النطاقات",
+        "scopeSeparator": "فاصل النطاقات",
+        "hasAccessToken": "لديه رمز وصول",
+        "authorizationPrompt": "مطالبة التفويض",
+        "authorizationParams": "معلمات التفويض",
+        "authorizationPkce": "استخدام PKCE"
+    },
+    "links": {
+        "accounts": "الحسابات"
+    },
+    "tooltips": {
+        "authorizationParams": "معلمات استعلام إضافية تُرسل إلى نقطة نهاية التفويض. تُحدد بصيغة JSON."
+    }
+}
