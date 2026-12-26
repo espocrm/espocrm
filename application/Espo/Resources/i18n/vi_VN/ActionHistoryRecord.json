@@ -2,13 +2,22 @@
     "fields": {
         "user": "Người dùng",
         "action": "Hành động",
-        "createdAt": "Ngày"
+        "createdAt": "Ngày",
+        "userType": "Loại người dùng",
+        "target": "Đối tượng",
+        "targetType": "Loại đối tượng",
+        "authToken": "Mã xác thực",
+        "ipAddress": "Địa chỉ IP",
+        "authLogRecord": "Bản ghi nhật ký xác thực"
     },
     "links": {
-        "user": "Người dùng"
+        "authToken": "Mã xác thực",
+        "authLogRecord": "Bản ghi nhật ký xác thực",
+        "user": "Người dùng",
+        "target": "Đối tượng"
     },
     "presetFilters": {
-        "onlyMy": "Chỉ mình tôi"
+        "onlyMy": "Chỉ của tôi"
     },
     "options": {
         "action": {

@@ -1,0 +1,1 @@
+منسوخی: {{entityTypeLowerFirst}} '{{name}}'

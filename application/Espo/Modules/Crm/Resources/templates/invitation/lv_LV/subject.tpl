@@ -1,0 +1,1 @@
+Uzaicinājums: {{entityTypeLowerFirst}} '{{name}}'

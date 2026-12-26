@@ -1,0 +1,1 @@
+Zmínka o vás

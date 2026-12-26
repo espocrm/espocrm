@@ -1,8 +1,12 @@
 {
     "layouts": {
-        "detailConvert": "Chuyển đổi khách hàng tiềm năng"
+        "detailConvert": "Chuyển đổi khách hàng tiềm năng",
+        "listForAccount": "Danh sách (cho tài khoản)",
+        "listForContact": "Danh sách (cho người liên hệ)"
     },
     "templates": {
-        "reminder": "Nhắc nhở"
+        "invitation": "Lời mời",
+        "cancellation": "Thông báo hủy",
+        "reminder": "Lời nhắc"
     }
 }

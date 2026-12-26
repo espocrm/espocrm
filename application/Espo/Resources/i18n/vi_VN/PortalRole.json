@@ -1,11 +1,20 @@
 {
     "fields": {
-        "exportPermission": "Quyền xuất dữ liệu"
+        "exportPermission": "Quyền xuất dữ liệu",
+        "massUpdatePermission": "Quyền cập nhật hàng loạt",
+        "data": "Dữ liệu",
+        "fieldData": "Dữ liệu trường"
     },
     "links": {
-        "users": "Tài khoản"
+        "users": "Người dùng"
     },
     "labels": {
-        "Access": "Truy cập"
+        "Access": "Truy cập",
+        "Create PortalRole": "Tạo vai trò trên cổng thông tin",
+        "Scope Level": "Cấp phạm vi",
+        "Field Level": "Cấp trường"
+    },
+    "messages": {
+        "cannotRemoveWithUsers": "Không thể xóa vai trò vì vẫn có người dùng được gán vai trò này."
     }
 }

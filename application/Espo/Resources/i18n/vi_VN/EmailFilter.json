@@ -3,21 +3,38 @@
         "from": "Từ",
         "to": "Đến",
         "subject": "Chủ đề",
-        "bodyContains": "Nội dung",
+        "bodyContains": "Nội dung chứa",
+        "bodyContainsAll": "Nội dung chứa tất cả",
         "action": "Hành động",
-        "emailFolder": "Thư mục"
+        "isGlobal": "Áp dụng toàn hệ thống",
+        "emailFolder": "Thư mục",
+        "groupEmailFolder": "Thư mục email nhóm",
+        "markAsRead": "Đánh dấu đã đọc",
+        "skipNotification": "Bỏ qua thông báo"
+    },
+    "links": {
+        "emailFolder": "Thư mục",
+        "groupEmailFolder": "Thư mục email nhóm"
     },
     "labels": {
-        "Create EmailFilter": "Tạo bộ lọc thư"
+        "Create EmailFilter": "Tạo bộ lọc email",
+        "Emails": "Email"
     },
     "options": {
         "action": {
-            "Skip": "Đồng ý",
-            "Move to Folder": "Đặt tại thư mục"
+            "None": "Không có",
+            "Skip": "Bỏ qua",
+            "Move to Folder": "Đưa vào thư mục",
+            "Move to Group Folder": "Đưa vào thư mục nhóm"
         }
     },
     "tooltips": {
-        "from": "Email được gửi từ địa chỉ được chỉ định. Để trống nếu không cần thiết. Bạn có thể sử dụng ký tự đại diện *.",
-        "to": "Email được gửi đến địa chỉ được chỉ định. Để trống nếu không cần thiết. Bạn có thể sử dụng ký tự đại diện *."
+        "name": "Đặt tên mô tả rõ chức năng của bộ lọc.",
+        "subject": "Dùng ký tự đại diện (`*`):\n\n * `text*` – bắt đầu bằng text\n * `*text*` – chứa text\n * `*text` – kết thúc bằng text",
+        "bodyContains": "Nội dung email chứa ít nhất một trong các từ hoặc cụm từ đã chỉ định.",
+        "bodyContainsAll": "Nội dung email chứa tất cả các từ hoặc cụm từ đã chỉ định.",
+        "from": "Các email gửi từ địa chỉ đã chỉ định sẽ được lọc. Để trống nếu không cần. Có thể sử dụng ký tự đại diện (`*`).",
+        "to": "Các email gửi đến địa chỉ đã chỉ định sẽ được lọc. Để trống nếu không cần. Có thể sử dụng ký tự đại diện (`*`).",
+        "isGlobal": "Áp dụng bộ lọc này cho mọi email gửi đến hệ thống."
     }
 }

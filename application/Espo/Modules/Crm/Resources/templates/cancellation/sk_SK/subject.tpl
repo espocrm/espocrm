@@ -1,0 +1,1 @@
+Zrušenie: {{entityTypeLowerFirst}} '{{name}}'

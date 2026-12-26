@@ -1,0 +1,1 @@
+<p>Lai mainītu paroli, izmantojiet šo saiti: <a href="{{link}}">{{link}}</a>. Šīs unikālās saites derīguma termiņš drīz beigsies.</p>

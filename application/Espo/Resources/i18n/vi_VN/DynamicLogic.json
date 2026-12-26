@@ -4,23 +4,33 @@
     },
     "options": {
         "operators": {
-            "equals": "BẰNG",
-            "notEquals": "KHÔNG BẰNG",
-            "greaterThan": "LỚN HƠN",
-            "lessThan": "NHỎ HƠN",
-            "in": "trong",
-            "notIn": "không trong",
+            "equals": "Bằng",
+            "notEquals": "Không bằng",
+            "greaterThan": "Lớn hơn",
+            "lessThan": "Nhỏ hơn",
+            "greaterThanOrEquals": "Lớn hơn hoặc bằng",
+            "lessThanOrEquals": "Nhỏ hơn hoặc bằng",
+            "in": "Thuộc",
+            "notIn": "Không thuộc",
             "inPast": "Trong quá khứ",
             "inFuture": "Trong tương lai",
             "isToday": "Là hôm nay",
             "isTrue": "Là đúng",
             "isFalse": "Là sai",
-            "isEmpty": "Bị bỏ trống",
-            "isNotEmpty": "Không bị bỏ trống",
-            "contains": "Có chứa",
-            "has": "Có chứa",
-            "notContains": "Không có chứa",
-            "notHas": "Không có chứa"
+            "isEmpty": "Trống",
+            "isNotEmpty": "Không trống",
+            "contains": "Chứa",
+            "has": "Chứa",
+            "notContains": "Không chứa",
+            "notHas": "Không chứa",
+            "startsWith": "Bắt đầu bằng",
+            "endsWith": "Kết thúc bằng",
+            "matches": "Khớp (biểu thức chính quy)"
         }
+    },
+    "fields": {
+        "localField": "Trường cục bộ",
+        "foreignField": "Trường liên quan",
+        "matchRequired": "Bắt buộc khớp"
     }
 }

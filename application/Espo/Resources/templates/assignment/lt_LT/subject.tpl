@@ -1,0 +1,1 @@
+Jums priskirta: [{{entityType}}] {{name}}

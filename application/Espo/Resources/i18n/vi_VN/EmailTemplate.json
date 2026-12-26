@@ -1,22 +1,40 @@
 {
     "fields": {
         "name": "Tên",
-        "status": "Tình trạng",
-        "isHtml": "Chỉ Html",
+        "status": "Trạng thái",
+        "isHtml": "HTML",
         "body": "Nội dung",
         "subject": "Chủ đề",
-        "attachments": "Đính kèm",
-        "category": "Chuyên mục"
+        "attachments": "Tệp đính kèm",
+        "oneOff": "Dùng một lần",
+        "category": "Chuyên mục",
+        "insertField": "Biến giữ chỗ"
     },
     "labels": {
         "Create EmailTemplate": "Tạo mẫu email",
-        "Info": "Thông tin"
+        "Info": "Thông tin",
+        "Available placeholders": "Các biến giữ chỗ có sẵn"
+    },
+    "options": {
+        "status": {
+            "Active": "Đang hoạt động",
+            "Inactive": "Không hoạt động"
+        }
+    },
+    "messages": {
+        "infoText": "Các biến giữ chỗ có sẵn:\n\n{optOutUrl} &#8211; URL của liên kết hủy đăng ký;\n\n{optOutLink} &#8211; liên kết hủy đăng ký."
+    },
+    "tooltips": {
+        "oneOff": "Chọn nếu bạn chỉ dùng mẫu này một lần, chẳng hạn để gửi email hàng loạt."
     },
     "presetFilters": {
-        "actual": "Hiện thời"
+        "actual": "Đang hoạt động"
     },
     "placeholderTexts": {
         "today": "Ngày hôm nay",
-        "currentYear": "Năm hiện tại"
+        "now": "Ngày giờ hiện tại",
+        "currentYear": "Năm hiện tại",
+        "optOutUrl": "URL của liên kết hủy đăng ký",
+        "optOutLink": "liên kết hủy đăng ký"
     }
 }

@@ -1,0 +1,1 @@
+Ακύρωση: {{entityTypeLowerFirst}} '{{name}}'

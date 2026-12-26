@@ -1,0 +1,1 @@
+Zrušení: {{entityTypeLowerFirst}} '{{name}}'

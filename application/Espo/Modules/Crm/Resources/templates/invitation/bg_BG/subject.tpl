@@ -1,0 +1,1 @@
+Покана: {{entityTypeLowerFirst}} '{{name}}'

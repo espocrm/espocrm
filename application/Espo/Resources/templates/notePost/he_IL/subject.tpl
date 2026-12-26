@@ -1,0 +1,1 @@
+פוסט: [{{entityType}}] {{name}}

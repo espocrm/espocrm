@@ -1,5 +1,11 @@
 {
     "fields": {
-        "invalid": "Không hợp lệ"
+        "type": "Loại",
+        "optOut": "Đã từ chối nhận",
+        "invalid": "Không hợp lệ",
+        "numeric": "Giá trị số"
+    },
+    "presetFilters": {
+        "orphan": "Không có bản ghi cha"
     }
 }

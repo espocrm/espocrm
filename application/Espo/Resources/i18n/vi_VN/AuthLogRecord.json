@@ -2,16 +2,38 @@
     "fields": {
         "username": "Tên đăng nhập",
         "ipAddress": "Địa chỉ IP",
-        "requestTime": "Thời gian yêu cầu kết nối",
-        "createdAt": "Đã kết nối tại",
+        "requestTime": "Thời gian yêu cầu",
+        "createdAt": "Thời điểm yêu cầu",
+        "isDenied": "Bị từ chối",
+        "denialReason": "Lý do từ chối",
+        "portal": "Cổng thông tin",
+        "user": "Người dùng",
+        "authToken": "Đã tạo mã xác thực",
+        "requestUrl": "URL yêu cầu",
+        "requestMethod": "Phương thức yêu cầu",
+        "authTokenIsActive": "Mã xác thực đang hoạt động",
         "authenticationMethod": "Phương thức xác thực"
     },
     "links": {
+        "authToken": "Đã tạo mã xác thực",
         "user": "Người dùng",
-        "actionHistoryRecords": "Lịch sử hoạt động"
+        "portal": "Cổng thông tin",
+        "actionHistoryRecords": "Lịch sử thao tác"
     },
     "presetFilters": {
         "denied": "Đã từ chối",
         "accepted": "Đã chấp thuận"
+    },
+    "options": {
+        "denialReason": {
+            "CREDENTIALS": "Thông tin đăng nhập không hợp lệ",
+            "WRONG_CODE": "Sai mã",
+            "INACTIVE_USER": "Người dùng không hoạt động",
+            "IS_PORTAL_USER": "Người dùng cổng thông tin",
+            "IS_NOT_PORTAL_USER": "Không phải người dùng cổng thông tin",
+            "USER_IS_NOT_IN_PORTAL": "Người dùng không liên kết với cổng thông tin",
+            "IS_SYSTEM_USER": "Là người dùng hệ thống",
+            "FORBIDDEN": "Không được phép"
+        }
     }
 }

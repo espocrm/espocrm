@@ -1,1 +1,8 @@
-{}
+{
+    "options": {
+        "job": {
+            "ProcessMassEmail": "Gửi email hàng loạt",
+            "ControlKnowledgeBaseArticleStatus": "Kiểm soát trạng thái bài viết trong cơ sở kiến thức"
+        }
+    }
+}

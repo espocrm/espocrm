@@ -1,0 +1,31 @@
+{
+    "labels": {
+        "Create WorkingTimeRange": "Tạo ngoại lệ",
+        "Calendars": "Lịch"
+    },
+    "fields": {
+        "timeRanges": "Lịch làm việc",
+        "dateStart": "Ngày bắt đầu",
+        "dateEnd": "Ngày kết thúc",
+        "type": "Loại",
+        "calendars": "Lịch",
+        "users": "Người dùng"
+    },
+    "links": {
+        "calendars": "Lịch",
+        "users": "Người dùng"
+    },
+    "options": {
+        "type": {
+            "Non-working": "Nghỉ làm",
+            "Working": "Làm việc"
+        }
+    },
+    "presetFilters": {
+        "actual": "Đang có hiệu lực"
+    },
+    "tooltips": {
+        "calendars": "Các lịch áp dụng ngoại lệ. Ngoại lệ sẽ áp dụng cho tất cả người dùng của các lịch đã chọn.\n\nĐể trống trường này nếu bạn chỉ muốn áp dụng ngoại lệ cho một số người dùng cụ thể.",
+        "users": "Những người dùng cụ thể được áp dụng ngoại lệ."
+    }
+}

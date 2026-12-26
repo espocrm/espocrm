@@ -1,6 +1,8 @@
 {
     "labels": {
+        "Create KnowledgeBaseArticle": "Tạo bài viết",
         "Any": "Bất kỳ",
+        "Send in Email": "Gửi qua email",
         "Move Up": "Di chuyển lên",
         "Move Down": "Di chuyển xuống",
         "Move to Top": "Di chuyển lên đầu",
@@ -8,26 +10,38 @@
     },
     "fields": {
         "name": "Tên",
-        "status": "Tình trạng",
+        "status": "Trạng thái",
         "type": "Loại",
-        "attachments": "Đính  kèm",
+        "attachments": "Tệp đính kèm",
         "publishDate": "Ngày xuất bản",
         "expirationDate": "Ngày hết hạn",
         "description": "Mô tả",
         "body": "Nội dung",
         "categories": "Chuyên mục",
-        "language": "Ngôn ngữ"
+        "language": "Ngôn ngữ",
+        "portals": "Cổng thông tin",
+        "bodyPlain": "Nội dung văn bản thuần",
+        "isHtml": "HTML"
     },
     "links": {
+        "cases": "Yêu cầu hỗ trợ",
         "opportunities": "Cơ hội",
-        "categories": "Chuyên mục"
+        "categories": "Chuyên mục",
+        "portals": "Cổng thông tin"
     },
     "options": {
         "status": {
+            "In Review": "Đang xét duyệt",
             "Draft": "Bản nháp",
             "Archived": "Đã lưu trữ",
             "Published": "Đã xuất bản"
+        },
+        "type": {
+            "Article": "Bài viết"
         }
+    },
+    "tooltips": {
+        "portals": "Bài viết sẽ chỉ có trên các cổng thông tin đã chỉ định."
     },
     "presetFilters": {
         "published": "Đã xuất bản"

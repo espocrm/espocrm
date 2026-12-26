@@ -1,0 +1,14 @@
+{
+    "fields": {
+        "activityStatusList": "Trạng thái hoạt động",
+        "historyStatusList": "Trạng thái trong lịch sử",
+        "completedStatusList": "Trạng thái hoàn thành",
+        "canceledStatusList": "Trạng thái đã hủy"
+    },
+    "tooltips": {
+        "activityStatusList": "Các giá trị trạng thái xác định bản ghi hoạt động cần hiển thị trong bảng Hoạt động và được xem là còn hiệu lực.",
+        "historyStatusList": "Các giá trị trạng thái xác định bản ghi hoạt động cần hiển thị trong bảng Lịch sử.",
+        "completedStatusList": "Các giá trị trạng thái cho biết hoạt động đã hoàn thành.",
+        "canceledStatusList": "Các giá trị trạng thái cho biết hoạt động đã bị hủy và sẽ không được tính khi xác định khoảng thời gian rảnh/bận."
+    }
+}

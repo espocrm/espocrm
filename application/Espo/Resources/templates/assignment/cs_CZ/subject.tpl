@@ -1,0 +1,1 @@
+Přiřazeno vám: [{{entityType}}] {{name}}

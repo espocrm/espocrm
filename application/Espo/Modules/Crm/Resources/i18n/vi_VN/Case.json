@@ -4,30 +4,38 @@
         "number": "Số",
         "status": "Trạng thái",
         "account": "Tài khoản",
-        "contact": "Liên hệ",
-        "contacts": "Danh bạ",
+        "contact": "Người liên hệ",
+        "contacts": "Người liên hệ",
         "priority": "Ưu tiên",
         "type": "Loại",
         "description": "Mô tả",
-        "attachments": "Đính kèm"
+        "inboundEmail": "Tài khoản email nhóm",
+        "lead": "Khách hàng tiềm năng",
+        "attachments": "Tệp đính kèm",
+        "originalEmail": "Email gốc",
+        "isInternal": "Ẩn trên cổng thông tin"
     },
     "links": {
+        "inboundEmail": "Tài khoản email nhóm",
         "account": "Tài khoản",
-        "Contacts": "Danh bạ",
+        "contact": "Người liên hệ (chính)",
+        "Contacts": "Người liên hệ",
         "meetings": "Cuộc hẹn",
         "calls": "Cuộc gọi",
         "tasks": "Nhiệm vụ",
-        "articles": "Tài liệu kiến thức cơ bản",
-        "attachments": "Đính kèm"
+        "emails": "Email",
+        "articles": "Bài viết trong cơ sở kiến thức",
+        "lead": "Khách hàng tiềm năng",
+        "attachments": "Tệp đính kèm"
     },
     "options": {
         "status": {
             "New": "Mới",
-            "Assigned": "Chỉ định",
+            "Assigned": "Đã giao",
             "Pending": "Đang chờ",
             "Closed": "Đã đóng",
             "Rejected": "Đã từ chối",
-            "Duplicate": "Trùng"
+            "Duplicate": "Trùng lặp"
         },
         "priority": {
             "Low": "Thấp",
@@ -38,13 +46,15 @@
         "type": {
             "Question": "Câu hỏi",
             "Incident": "Sự cố",
-            "Problem": "Có vấn đề"
+            "Problem": "Vấn đề"
         }
     },
     "labels": {
-        "Create Case": "Tạo trường hợp",
+        "Create Case": "Tạo yêu cầu hỗ trợ",
         "Close": "Đóng",
-        "Closed": "Đã đóng"
+        "Reject": "Từ chối",
+        "Closed": "Đã đóng",
+        "Rejected": "Đã từ chối"
     },
     "presetFilters": {
         "open": "Mở",

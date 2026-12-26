@@ -1,0 +1,24 @@
+{
+    "labels": {
+        "Check Syntax": "Kiểm tra cú pháp",
+        "Run": "Chạy"
+    },
+    "fields": {
+        "target": "Đối tượng",
+        "targetType": "Loại đối tượng",
+        "script": "Tập lệnh",
+        "output": "Đầu ra",
+        "error": "Lỗi"
+    },
+    "messages": {
+        "runSuccess": "Đã thực thi thành công.",
+        "runError": "Lỗi.",
+        "checkSyntaxSuccess": "Cú pháp chính xác.",
+        "checkSyntaxError": "Lỗi cú pháp.",
+        "emptyScript": "Tập lệnh trống.",
+        "checkSyntaxErrorPosition": "Dòng: `{line}`\nCột: `{column}`"
+    },
+    "tooltips": {
+        "output": "In giá trị bằng hàm `output\\printLine`."
+    }
+}

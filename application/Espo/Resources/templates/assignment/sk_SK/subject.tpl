@@ -1,0 +1,1 @@
+Priradené vám: [{{entityType}}] {{name}}

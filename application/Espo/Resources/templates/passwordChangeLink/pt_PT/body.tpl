@@ -1,0 +1,1 @@
+<p>Pode alterar a sua palavra-passe através desta ligação: <a href="{{link}}">{{link}}</a>. Esta ligação única irá expirar em breve.</p>

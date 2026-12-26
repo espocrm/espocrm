@@ -3,13 +3,15 @@
         "name": "Tên",
         "version": "Phiên bản",
         "description": "Mô tả",
-        "isInstalled": "Đã cài đặt"
+        "isInstalled": "Đã cài đặt",
+        "checkVersionUrl": "URL để kiểm tra phiên bản mới"
     },
     "labels": {
         "Uninstall": "Gỡ cài đặt",
         "Install": "Cài đặt"
     },
     "messages": {
-        "uninstalled": "Tiện ích mở rộng  {name} đã được gỡ cài đặt"
+        "uninstalled": "Đã gỡ cài đặt tiện ích mở rộng {name}",
+        "fileExceedsMaxUploadSize": "Kích thước tệp vượt quá giới hạn tải lên {maxSize}. Hãy cân nhắc tăng `post_max_size` hoặc cài đặt tiện ích mở rộng qua giao diện dòng lệnh."
     }
 }

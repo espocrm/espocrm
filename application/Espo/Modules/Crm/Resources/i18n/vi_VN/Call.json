@@ -1,46 +1,51 @@
 {
     "fields": {
         "name": "Tên",
-        "parent": "Chủ",
+        "parent": "Bản ghi cha",
         "status": "Trạng thái",
         "dateStart": "Ngày bắt đầu",
         "dateEnd": "Ngày kết thúc",
         "direction": "Hướng",
-        "duration": "Thời gian",
+        "duration": "Thời lượng",
         "description": "Mô tả",
         "users": "Người dùng",
-        "contacts": "Sổ liên lạc",
-        "leads": "Trưởng nhóm",
-        "reminders": "Nhắc nhở",
+        "contacts": "Người liên hệ",
+        "leads": "Khách hàng tiềm năng",
+        "reminders": "Lời nhắc",
         "account": "Tài khoản",
-        "acceptanceStatus": "Trạng thái chấp nhận"
+        "acceptanceStatus": "Trạng thái phản hồi lời mời",
+        "uid": "UID"
     },
     "options": {
         "status": {
             "Planned": "Đã lên kế hoạch",
-            "Held": "Đã được tổ chức",
-            "Not Held": "Chưa được tổ chức"
+            "Held": "Đã diễn ra",
+            "Not Held": "Không diễn ra"
         },
         "direction": {
-            "Outbound": "Ra ngoài",
-            "Inbound": "Vào trong"
+            "Outbound": "Gọi đi",
+            "Inbound": "Gọi đến"
         },
         "acceptanceStatus": {
-            "None": "Trống",
+            "None": "Không có",
             "Accepted": "Đã đồng ý",
-            "Declined": "Không đồng ý",
-            "Tentative": "Dự định"
+            "Declined": "Đã từ chối",
+            "Tentative": "Chưa chắc chắn"
         }
+    },
+    "massActions": {
+        "setHeld": "Đánh dấu đã diễn ra",
+        "setNotHeld": "Đánh dấu không diễn ra"
     },
     "labels": {
         "Create Call": "Tạo cuộc gọi",
-        "Set Held": "Tổ chức",
-        "Set Not Held": "Không tổ chức",
-        "Send Invitations": "Gửi giấy mời"
+        "Set Held": "Đánh dấu đã diễn ra",
+        "Set Not Held": "Đánh dấu không diễn ra",
+        "Send Invitations": "Gửi lời mời"
     },
     "presetFilters": {
         "planned": "Đã lên kế hoạch",
-        "held": "Đã được tổ chức",
+        "held": "Đã diễn ra",
         "todays": "Hôm nay"
     }
 }

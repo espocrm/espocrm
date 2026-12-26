@@ -1,0 +1,1 @@
+Priminimas: {{{entityTypeLowerFirst}}} '{{{name}}}'

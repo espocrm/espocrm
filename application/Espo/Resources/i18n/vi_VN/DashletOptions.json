@@ -4,21 +4,46 @@
         "dateFrom": "Từ ngày",
         "dateTo": "Đến ngày",
         "autorefreshInterval": "Thời gian tự động tải lại",
-        "displayRecords": "Số dòng hiển thị",
+        "displayRecords": "Số bản ghi hiển thị",
         "isDoubleHeight": "Cao 2x",
+        "mode": "Chế độ",
         "enabledScopeList": "Những gì sẽ được hiển thị",
         "users": "Người dùng",
-        "entityType": "Loại Entity ",
-        "expandedLayout": "Bố cục"
+        "entityType": "Loại thực thể",
+        "primaryFilter": "Bộ lọc chính",
+        "boolFilterList": "Bộ lọc bổ sung",
+        "sortBy": "Sắp xếp theo",
+        "sortDirection": "Chiều sắp xếp",
+        "expandedLayout": "Bố cục",
+        "skipOwn": "Ẩn bản ghi của mình",
+        "url": "URL",
+        "dateFilter": "Bộ lọc ngày",
+        "text": "Văn bản",
+        "folder": "Thư mục",
+        "includeShared": "Bao gồm bản ghi được chia sẻ"
     },
     "options": {
         "mode": {
-            "agendaWeek": "Tuần (agenda)",
+            "agendaWeek": "Tuần (lịch trình)",
             "basicWeek": "Tuần",
             "month": "Tháng",
             "basicDay": "Ngày",
-            "agendaDay": "Ngày (agenda)",
+            "agendaDay": "Ngày (lịch trình)",
             "timeline": "Dòng thời gian"
+        },
+        "sortDirection": {
+            "asc": "Tăng dần",
+            "desc": "Giảm dần"
         }
+    },
+    "messages": {
+        "selectEntityType": "Chọn loại thực thể trong tùy chọn tiện ích."
+    },
+    "tooltips": {
+        "skipOwn": "Các thao tác do tài khoản của bạn thực hiện sẽ không hiển thị."
+    },
+    "otherFields": {
+        "soft": "Màu nhạt",
+        "small": "Phông chữ nhỏ"
     }
 }

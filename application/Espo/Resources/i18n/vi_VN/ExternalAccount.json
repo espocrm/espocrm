@@ -4,5 +4,8 @@
         "Disconnect": "Ngắt kết nối",
         "Disconnected": "Đã ngắt kết nối",
         "Connected": "Đã kết nối"
+    },
+    "messages": {
+        "externalAccountNoConnectDisabled": "Tài khoản bên ngoài dành cho tích hợp '{integration}' đã bị vô hiệu hóa do không thể kết nối."
     }
 }

@@ -1,10 +1,22 @@
 {
+    "labels": {
+        "Create Webhook": "Tạo webhook"
+    },
     "fields": {
         "event": "Sự kiện",
-        "url": "Url",
-        "isActive": "Kích hoạt"
+        "url": "URL",
+        "isActive": "Đang hoạt động",
+        "user": "Người dùng API",
+        "entityType": "Loại thực thể",
+        "field": "Trường",
+        "secretKey": "Khóa bí mật",
+        "skipOwn": "Bỏ qua sự kiện của chính mình"
     },
     "links": {
-        "user": "Người dùng"
+        "user": "Người dùng",
+        "queueItems": "Mục trong hàng đợi"
+    },
+    "tooltips": {
+        "skipOwn": "Không gửi nếu người dùng sở hữu webhook là người khởi tạo sự kiện."
     }
 }

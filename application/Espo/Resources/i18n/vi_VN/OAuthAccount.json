@@ -1,0 +1,16 @@
+{
+    "labels": {
+        "Create OAuthAccount": "Tạo tài khoản OAuth",
+        "Connection": "Kết nối"
+    },
+    "fields": {
+        "provider": "Nhà cung cấp",
+        "hasAccessToken": "Có mã truy cập",
+        "user": "Người dùng",
+        "providerIsActive": "Nhà cung cấp đang hoạt động",
+        "data": "Dữ liệu"
+    },
+    "links": {
+        "provider": "Nhà cung cấp"
+    }
+}

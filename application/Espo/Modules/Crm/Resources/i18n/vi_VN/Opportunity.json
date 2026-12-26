@@ -2,35 +2,44 @@
     "fields": {
         "name": "Tên",
         "account": "Tài khoản",
-        "stage": "Mức",
-        "amount": "Tổng",
+        "stage": "Giai đoạn",
+        "amount": "Số tiền",
         "probability": "Xác suất, %",
-        "leadSource": "Nguồn dẫn",
+        "leadSource": "Nguồn khách hàng tiềm năng",
         "doNotCall": "Không gọi",
         "closeDate": "Ngày kết thúc",
-        "contacts": "Sổ liên lạc",
+        "contacts": "Người liên hệ",
+        "contact": "Người liên hệ (chính)",
         "description": "Mô tả",
-        "campaign": "Chiến dịch"
+        "amountConverted": "Số tiền (đã quy đổi)",
+        "amountWeightedConverted": "Số tiền có trọng số",
+        "campaign": "Chiến dịch",
+        "originalLead": "Khách hàng tiềm năng ban đầu",
+        "amountCurrency": "Đơn vị tiền tệ",
+        "contactRole": "Vai trò của người liên hệ",
+        "lastStage": "Giai đoạn cuối"
     },
     "links": {
-        "contacts": "Sổ liên lạc",
+        "contacts": "Người liên hệ",
+        "contact": "Người liên hệ (chính)",
         "documents": "Tài liệu",
-        "campaign": "Chiến dịch"
+        "campaign": "Chiến dịch",
+        "originalLead": "Khách hàng tiềm năng ban đầu"
     },
     "options": {
         "stage": {
-            "Prospecting": "Khảo sát",
-            "Qualification": "Trình độ chuyên môn",
-            "Proposal": "Giá đưa ra",
+            "Prospecting": "Tìm kiếm khách hàng tiềm năng",
+            "Qualification": "Đánh giá tiềm năng",
+            "Proposal": "Đề xuất",
             "Negotiation": "Đàm phán",
             "Needs Analysis": "Phân tích nhu cầu",
             "Value Proposition": "Đề xuất giá trị",
-            "Id. Decision Makers": "Id. Người tạo quyết định",
-            "Perception Analysis": "Phân tích khả năng",
-            "Proposal/Price Quote": "Giá đưa ra/báo giá",
+            "Id. Decision Makers": "Xác định người ra quyết định",
+            "Perception Analysis": "Phân tích nhận thức",
+            "Proposal/Price Quote": "Đề xuất/Báo giá",
             "Negotiation/Review": "Đàm phán / đánh giá",
-            "Closed Won": "Chốt đơn",
-            "Closed Lost": "Thua thầu"
+            "Closed Won": "Đã chốt thành công",
+            "Closed Lost": "Đã mất cơ hội"
         }
     },
     "labels": {

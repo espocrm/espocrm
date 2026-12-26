@@ -1,7 +1,15 @@
 {
     "labels": {
         "Primary": "Chính",
-        "Opted Out": "Chọn ra",
+        "Opted Out": "Đã từ chối nhận",
         "Invalid": "Không hợp lệ"
+    },
+    "fields": {
+        "optOut": "Đã từ chối nhận",
+        "invalid": "Không hợp lệ",
+        "lower": "Tên viết thường"
+    },
+    "presetFilters": {
+        "orphan": "Không có bản ghi cha"
     }
 }

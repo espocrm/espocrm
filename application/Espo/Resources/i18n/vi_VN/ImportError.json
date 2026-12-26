@@ -1,0 +1,24 @@
+{
+    "fields": {
+        "type": "Loại",
+        "validationFailures": "Lỗi kiểm tra tính hợp lệ",
+        "import": "Nhập dữ liệu",
+        "rowIndex": "Chỉ mục hàng",
+        "exportRowIndex": "Chỉ mục hàng trong tệp xuất",
+        "lineNumber": "Số dòng",
+        "exportLineNumber": "Số dòng trong tệp xuất",
+        "row": "Hàng",
+        "entityType": "Loại thực thể"
+    },
+    "options": {
+        "type": {
+            "Validation": "Kiểm tra tính hợp lệ",
+            "Access": "Truy cập",
+            "Not-Found": "Không tìm thấy"
+        }
+    },
+    "tooltips": {
+        "lineNumber": "Số dòng trong tệp CSV gốc.",
+        "exportLineNumber": "Số dòng trong tệp CSV xuất ra."
+    }
+}

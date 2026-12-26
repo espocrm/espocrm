@@ -1,0 +1,1 @@
+یاد دہانی: {{{entityTypeLowerFirst}}} '{{{name}}}'

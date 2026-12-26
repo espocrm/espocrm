@@ -1,18 +1,30 @@
 {
     "fields": {
-        "status": "Tình trạng",
+        "status": "Trạng thái",
         "executeTime": "Thực thi lúc",
+        "executedAt": "Thực thi lúc",
         "startedAt": "Bắt đầu lúc",
-        "scheduledJob": "Bộ định thời công việc",
+        "attempts": "Số lần thử còn lại",
+        "failedAttempts": "Số lần thử thất bại",
+        "scheduledJob": "Công việc đã lên lịch",
+        "scheduledJobJob": "Tên công việc đã lên lịch",
         "data": "Dữ liệu",
-        "number": "Số"
+        "targetType": "Loại đối tượng",
+        "targetId": "ID đối tượng",
+        "number": "Số",
+        "queue": "Hàng đợi",
+        "group": "Nhóm",
+        "className": "Tên lớp",
+        "targetGroup": "Nhóm đích",
+        "job": "Công việc",
+        "pid": "PID"
     },
     "options": {
         "status": {
             "Pending": "Đang chờ",
             "Success": "Thành công",
             "Running": "Đang chạy",
-            "Failed": "Lỗi"
+            "Failed": "Thất bại"
         }
     }
 }

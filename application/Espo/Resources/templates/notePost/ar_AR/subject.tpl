@@ -1,0 +1,1 @@
+منشور: [{{entityType}}] {{name}}

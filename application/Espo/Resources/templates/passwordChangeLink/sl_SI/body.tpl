@@ -1,0 +1,1 @@
+<p>Geslo lahko spremenite na tej povezavi: <a href="{{link}}">{{link}}</a>. Ta edinstvena povezava bo kmalu potekla.</p>

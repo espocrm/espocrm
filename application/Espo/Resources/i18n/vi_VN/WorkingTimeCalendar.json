@@ -1,0 +1,31 @@
+{
+    "labels": {
+        "Create WorkingTimeCalendar": "Tạo lịch"
+    },
+    "fields": {
+        "timeZone": "Múi giờ",
+        "timeRanges": "Lịch ngày làm việc",
+        "weekday0": "CN",
+        "weekday1": "T2",
+        "weekday2": "T3",
+        "weekday3": "T4",
+        "weekday4": "T5",
+        "weekday5": "T6",
+        "weekday6": "T7",
+        "weekday0TimeRanges": "Lịch Chủ nhật",
+        "weekday1TimeRanges": "Lịch thứ Hai",
+        "weekday2TimeRanges": "Lịch thứ Ba",
+        "weekday3TimeRanges": "Lịch thứ Tư",
+        "weekday4TimeRanges": "Lịch thứ Năm",
+        "weekday5TimeRanges": "Lịch thứ Sáu",
+        "weekday6TimeRanges": "Lịch thứ Bảy",
+        "isDefault": "Mặc định"
+    },
+    "links": {
+        "users": "Người dùng",
+        "ranges": "Ngoại lệ"
+    },
+    "tooltips": {
+        "isDefault": "Cho biết lịch này có phải là lịch mặc định của hệ thống hay không. Có thể cấu hình lịch làm việc mặc định tại Quản trị > Cài đặt > Lịch làm việc."
+    }
+}

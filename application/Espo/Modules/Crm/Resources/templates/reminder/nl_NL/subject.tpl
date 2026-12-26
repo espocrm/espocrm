@@ -1,0 +1,1 @@
+Herinnering: {{{entityTypeLowerFirst}}} '{{{name}}}'

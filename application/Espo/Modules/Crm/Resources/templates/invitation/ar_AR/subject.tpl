@@ -1,0 +1,1 @@
+دعوة: {{entityTypeLowerFirst}} '{{name}}'

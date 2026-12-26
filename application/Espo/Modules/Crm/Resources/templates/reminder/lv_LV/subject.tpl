@@ -1,0 +1,1 @@
+Atgādinājums: {{{entityTypeLowerFirst}}} '{{{name}}}'

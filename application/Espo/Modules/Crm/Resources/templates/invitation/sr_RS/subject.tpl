@@ -1,0 +1,1 @@
+Poziv: {{entityTypeLowerFirst}} '{{name}}'

@@ -1,0 +1,1 @@
+การยกเลิก: {{entityTypeLowerFirst}} '{{name}}'

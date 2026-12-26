@@ -1,0 +1,1 @@
+Invitación: {{entityTypeLowerFirst}} '{{name}}'

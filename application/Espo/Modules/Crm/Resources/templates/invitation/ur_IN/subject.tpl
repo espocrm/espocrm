@@ -1,0 +1,1 @@
+دعوت: {{entityTypeLowerFirst}} '{{name}}'

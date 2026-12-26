@@ -1,9 +1,13 @@
 {
     "labels": {
-        "Create Lead": "Chuyển khách hàng tiềm năng",
-        "Create Contact": "Tạo khách hàng",
-        "Add to Contact": "Thêm liên hệ",
-        "Add to Lead": "Thêm Lead",
-        "Create Task": "Tạo nhiệm vụ"
+        "Create Lead": "Tạo khách hàng tiềm năng",
+        "Create Contact": "Tạo người liên hệ",
+        "Add to Contact": "Thêm vào người liên hệ",
+        "Add to Lead": "Thêm vào khách hàng tiềm năng",
+        "Create Task": "Tạo nhiệm vụ",
+        "Create Case": "Tạo yêu cầu hỗ trợ"
+    },
+    "fields": {
+        "tasks": "Nhiệm vụ"
     }
 }

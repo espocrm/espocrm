@@ -1,1 +1,6 @@
-{}
+{
+    "labels": {
+        "Create ApiUser": "Tạo người dùng API",
+        "OpenAPI spec": "Đặc tả OpenAPI"
+    }
+}

@@ -1,0 +1,13 @@
+{
+    "labels": {
+        "Create PipelineStage": "Tạo giai đoạn"
+    },
+    "fields": {
+        "order": "Thứ tự",
+        "pipeline": "Quy trình bán hàng",
+        "mappedStatus": "Trạng thái được ánh xạ"
+    },
+    "links": {
+        "pipeline": "Quy trình bán hàng"
+    }
+}

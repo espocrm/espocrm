@@ -1,0 +1,1 @@
+Jums piešķirts: [{{entityType}}] {{name}}

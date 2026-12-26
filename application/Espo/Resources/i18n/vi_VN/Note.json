@@ -1,26 +1,67 @@
 {
     "fields": {
-        "post": "Gửi",
-        "attachments": "Đính kèm",
+        "post": "Bài viết",
+        "attachments": "Tệp đính kèm",
         "targetType": "Đối tượng",
         "teams": "Nhóm",
         "users": "Người dùng",
         "portals": "Cổng thông tin",
         "type": "Loại",
+        "isGlobal": "Áp dụng toàn hệ thống",
+        "isInternal": "Nội bộ (dành cho người dùng nội bộ)",
+        "isPinned": "Đã ghim",
+        "related": "Liên quan",
+        "createdByGender": "Giới tính người tạo",
         "data": "Dữ liệu",
         "number": "Số"
     },
     "filters": {
         "all": "Tất cả",
         "posts": "Bài viết",
-        "updates": "Cập nhật"
+        "updates": "Cập nhật",
+        "activity": "Hoạt động"
     },
     "options": {
         "targetType": {
-            "self": "tới tôi"
+            "self": "tới tôi",
+            "users": "Người dùng",
+            "teams": "Nhóm",
+            "all": "Tất cả người dùng nội bộ",
+            "portals": "Người dùng cổng thông tin"
+        },
+        "type": {
+            "Post": "Bài viết",
+            "Create": "Tạo",
+            "CreateRelated": "Tạo bản ghi liên quan",
+            "Update": "Cập nhật",
+            "Status": "Trạng thái",
+            "Assign": "Phân công",
+            "Relate": "Liên kết",
+            "Unrelate": "Hủy liên kết",
+            "EmailReceived": "Đã nhận email",
+            "EmailSent": "Đã gửi email"
         }
     },
+    "labels": {
+        "View Posts": "Xem bài viết",
+        "View Attachments": "Xem tệp đính kèm",
+        "View Activity": "Xem hoạt động",
+        "Pin": "Ghim",
+        "Unpin": "Bỏ ghim",
+        "Pinned": "Đã ghim",
+        "Quote Reply": "Trả lời kèm trích dẫn"
+    },
     "messages": {
-        "writeMessage": "Để lại lời nhắn của bạn tại đây"
+        "writeMessage": "Để lại lời nhắn của bạn tại đây",
+        "pinnedMaxCountExceeded": "Không thể ghim thêm ghi chú. Số lượng tối đa là {count}."
+    },
+    "links": {
+        "portals": "Cổng thông tin",
+        "attachments": "Tệp đính kèm",
+        "superParent": "Bản ghi cha cấp cao nhất",
+        "related": "Liên quan"
+    },
+    "otherFields": {
+        "to": "Đến"
     }
 }

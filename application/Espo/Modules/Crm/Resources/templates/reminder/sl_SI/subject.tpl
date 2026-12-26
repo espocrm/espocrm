@@ -1,0 +1,1 @@
+Opomnik: {{{entityTypeLowerFirst}}} '{{{name}}}'

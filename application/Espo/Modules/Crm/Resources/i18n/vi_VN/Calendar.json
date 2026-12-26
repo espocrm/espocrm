@@ -8,12 +8,16 @@
         "timeline": "Dòng thời gian"
     },
     "labels": {
+        "Today": "Hôm nay",
         "Create": "Tạo",
         "Shared": "Đã chia sẻ",
         "Add User": "Thêm người dùng",
         "current": "hiện tại",
         "time": "thời gian",
         "User List": "Danh sách người dùng",
-        "View Calendar": "Xem lịch"
+        "View Calendar": "Xem lịch",
+        "Create Shared View": "Tạo chế độ xem chung",
+        "Edit Shared View": "Chỉnh sửa chế độ xem chung",
+        "Shared Mode Options": "Tùy chọn chế độ dùng chung"
     }
 }

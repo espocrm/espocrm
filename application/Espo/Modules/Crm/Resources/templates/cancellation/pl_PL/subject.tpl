@@ -1,0 +1,1 @@
+Odwołanie: {{entityTypeLowerFirst}} '{{name}}'

@@ -1,0 +1,1 @@
+リマインダー：{{{entityTypeLowerFirst}}} 「{{{name}}}」

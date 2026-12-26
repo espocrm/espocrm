@@ -1,12 +1,39 @@
 {
     "fields": {
+        "parent": "Bản ghi cha",
         "dateStart": "Ngày bắt đầu",
         "dateEnd": "Ngày kết thúc",
-        "status": "Tình trạng",
-        "reminders": "Nhắc nhở"
+        "duration": "Thời lượng",
+        "status": "Trạng thái",
+        "reminders": "Lời nhắc",
+        "dateStartDate": "Ngày bắt đầu (cả ngày)",
+        "dateEndDate": "Ngày kết thúc (cả ngày)",
+        "isAllDay": "Cả ngày"
+    },
+    "links": {
+        "parent": "Bản ghi cha"
+    },
+    "options": {
+        "status": {
+            "Planned": "Đã lên kế hoạch",
+            "Held": "Đã diễn ra",
+            "Not Held": "Không diễn ra"
+        }
+    },
+    "labels": {
+        "Create {entityType}": "Tạo {entityTypeTranslated}",
+        "Schedule {entityType}": "Lên lịch {entityTypeTranslated}",
+        "Log {entityType}": "Ghi nhận {entityTypeTranslated}",
+        "Set Held": "Đánh dấu đã diễn ra",
+        "Set Not Held": "Đánh dấu không diễn ra"
+    },
+    "massActions": {
+        "setHeld": "Đánh dấu đã diễn ra",
+        "setNotHeld": "Đánh dấu không diễn ra"
     },
     "presetFilters": {
         "planned": "Đã lên kế hoạch",
+        "held": "Đã diễn ra",
         "todays": "Hôm nay"
     }
 }

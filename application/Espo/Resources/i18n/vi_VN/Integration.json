@@ -1,6 +1,26 @@
 {
     "fields": {
         "enabled": "Đã bật",
-        "clientId": "ID khách"
+        "clientId": "ID ứng dụng khách",
+        "clientSecret": "Khóa bí mật của ứng dụng khách",
+        "redirectUri": "URI chuyển hướng",
+        "apiKey": "Khóa API",
+        "siteKey": "Khóa trang web",
+        "secretKey": "Khóa bí mật",
+        "scoreThreshold": "Ngưỡng điểm",
+        "mapId": "ID bản đồ"
+    },
+    "titles": {
+        "GoogleMaps": "Google Maps",
+        "GoogleReCaptcha": "Google reCAPTCHA"
+    },
+    "messages": {
+        "selectIntegration": "Chọn một tích hợp từ menu.",
+        "noIntegrations": "Không có tích hợp nào."
+    },
+    "help": {
+        "GoogleReCaptcha": "Lấy khóa trang web và khóa bí mật từ [Google](https://www.google.com/recaptcha/).",
+        "Google": "**Lấy thông tin xác thực OAuth 2.0 từ Google Developers Console.**\n\nTruy cập [Google Developers Console](https://console.developers.google.com/project) để lấy thông tin xác thực OAuth 2.0 như ID và khóa bí mật của ứng dụng khách mà cả Google và ứng dụng EspoCRM đều biết.",
+        "GoogleMaps": "Lấy khóa API [tại đây](https://developers.google.com/maps/documentation/javascript/get-api-key)."
     }
 }

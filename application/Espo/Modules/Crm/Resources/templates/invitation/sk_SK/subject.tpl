@@ -1,0 +1,1 @@
+Pozvánka: {{entityTypeLowerFirst}} '{{name}}'

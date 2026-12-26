@@ -1,52 +1,71 @@
 {
     "fields": {
         "name": "Tên",
-        "userName": "Tên người dùng",
-        "title": "Tiêu đề",
+        "userName": "Tên đăng nhập",
+        "title": "Chức danh",
         "type": "Loại",
-        "isAdmin": "Tài khoản Admin",
+        "isAdmin": "Là quản trị viên",
         "defaultTeam": "Nhóm mặc định",
+        "emailAddress": "Email",
         "phoneNumber": "Điện thoại",
         "roles": "Vai trò",
-        "portalRoles": "Quyền Portal",
-        "teamRole": "Vị trí",
+        "portals": "Cổng thông tin",
+        "portalRoles": "Vai trò trên cổng thông tin",
+        "teamRole": "Chức vụ",
         "password": "Mật khẩu",
         "currentPassword": "Mật khẩu hiện tại",
-        "passwordConfirm": "Xác thực mật khẩu",
+        "passwordConfirm": "Nhập lại mật khẩu",
         "newPassword": "Mật khẩu mới",
         "newPasswordConfirm": "Nhập lại mật khẩu mới",
         "yourPassword": "Mật khẩu hiện tại của bạn",
         "avatar": "Ảnh đại diện",
-        "isActive": "Được kích hoạt",
-        "contact": "Danh bạ",
+        "avatarColor": "Màu ảnh đại diện",
+        "isActive": "Đang hoạt động",
+        "isPortalUser": "Là người dùng cổng thông tin",
+        "contact": "Người liên hệ",
         "accounts": "Tài khoản",
         "account": "Tài khoản (chính)",
+        "sendAccessInfo": "Gửi email chứa thông tin truy cập cho người dùng",
+        "portal": "Cổng thông tin",
         "gender": "Giới tính",
+        "position": "Chức vụ trong nhóm",
         "ipAddress": "Địa chỉ IP",
         "passwordPreview": "Xem trước mật khẩu",
+        "isSuperAdmin": "Là quản trị viên cấp cao nhất",
         "lastAccess": "Lần truy cập gần nhất",
         "apiKey": "Khóa API",
-        "auth2FAEnable": "Bật xác minh 2 bước",
-        "auth2FAMethod": "Phương thức xác thực 2FA"
+        "secretKey": "Khóa bí mật",
+        "dashboardTemplate": "Mẫu trang tổng quan",
+        "workingTimeCalendar": "Lịch làm việc",
+        "auth2FA": "2FA",
+        "authMethod": "Phương thức xác thực",
+        "auth2FAEnable": "Bật xác thực hai yếu tố",
+        "auth2FAMethod": "Phương thức 2FA",
+        "auth2FATotpSecret": "Khóa bí mật TOTP cho 2FA",
+        "layoutSet": "Bộ bố cục"
     },
     "links": {
         "defaultTeam": "Nhóm mặc định",
         "teams": "Nhóm",
         "roles": "Vai trò",
         "notes": "Ghi chú",
-        "portalRoles": "Quyền Portal",
-        "contact": "Danh bạ",
+        "portals": "Cổng thông tin",
+        "portalRoles": "Vai trò trên cổng thông tin",
+        "contact": "Người liên hệ",
         "accounts": "Tài khoản",
-        "account": "Tài khoản (Chính)",
+        "account": "Tài khoản (chính)",
         "tasks": "Nhiệm vụ",
         "userData": "Dữ liệu người dùng",
-        "dashboardTemplate": "Quản lý giao diện mẫu"
+        "dashboardTemplate": "Mẫu trang tổng quan",
+        "workingTimeCalendar": "Lịch làm việc",
+        "workingTimeRanges": "Ngoại lệ về thời gian làm việc",
+        "layoutSet": "Bộ bố cục"
     },
     "labels": {
         "Create User": "Tạo người dùng",
         "Generate": "Tạo",
         "Access": "Truy cập",
-        "Preferences": "Tùy chỉnh",
+        "Preferences": "Tùy chọn cá nhân",
         "Change Password": "Đổi mật khẩu",
         "Teams and Access Control": "Nhóm và kiểm soát truy cập",
         "Forgot Password?": "Quên mật khẩu?",
@@ -55,25 +74,71 @@
         "External Accounts": "Tài khoản bên ngoài",
         "Email Accounts": "Tài khoản email",
         "Portal": "Cổng thông tin",
-        "Generate New Password": "Tự động tạo mật khẩu",
+        "Create Portal User": "Tạo người dùng cổng thông tin",
+        "Proceed w/o Contact": "Tiếp tục mà không có người liên hệ",
+        "Generate New API Key": "Tạo khóa API mới",
+        "Generate New Password": "Tạo mật khẩu mới",
+        "Send Password Change Link": "Gửi liên kết đổi mật khẩu",
         "Back to login form": "Quay lại trang đăng nhập",
+        "Requirements": "Yêu cầu",
         "Security": "Bảo mật",
-        "Reset 2FA": "Đặt lại 2FA"
+        "Reset 2FA": "Đặt lại 2FA",
+        "Code": "Mã",
+        "Secret": "Khóa bí mật",
+        "Send Code": "Gửi mã",
+        "Login Link": "Liên kết đăng nhập",
+        "Connected Apps": "Ứng dụng đã kết nối"
     },
     "tooltips": {
-        "userName": "Ký tự a-z, số 0-9, dấu chấm, gạch nối, @-tên và gạch dưới được cho phép.",
-        "isAdmin": "Tài khoản Admin được truy cập vào mọi thứ."
+        "defaultTeam": "Theo mặc định, mọi bản ghi do người dùng này tạo sẽ được liên kết với nhóm này.",
+        "userName": "Ký tự được phép dùng gồm `a-z`, `0-9`, `-_@.`.",
+        "isAdmin": "Quản trị viên có quyền truy cập mọi thứ.",
+        "isActive": "Nếu bỏ chọn, người dùng sẽ không thể đăng nhập.",
+        "teams": "Các nhóm mà người dùng này tham gia. Quyền truy cập được kế thừa từ các vai trò của nhóm.",
+        "roles": "Vai trò truy cập bổ sung. Dùng khi người dùng không thuộc nhóm nào hoặc khi bạn cần mở rộng quyền truy cập riêng cho người dùng này.",
+        "portalRoles": "Vai trò bổ sung trên cổng thông tin. Dùng để mở rộng quyền truy cập riêng cho người dùng này.",
+        "portals": "Các cổng thông tin mà người dùng này có quyền truy cập.",
+        "layoutSet": "Bố cục trong bộ đã chỉ định sẽ được áp dụng cho người dùng và thay thế bố cục mặc định."
     },
     "messages": {
-        "passwordWillBeSent": "Mật khẩu sẽ được gửi tới email tài khoản",
-        "passwordChanged": "Mật khẩu đã được đổi",
-        "userCantBeEmpty": "Tên đăng nhập không thể bỏ trống",
+        "2faMethodNotConfigured": "Phương thức 2FA chưa được cấu hình đầy đủ trong hệ thống.",
+        "loginAs": "Mở liên kết đăng nhập trong cửa sổ ẩn danh để giữ phiên hiện tại. Dùng thông tin đăng nhập của quản trị viên để đăng nhập.",
+        "sendPasswordChangeLinkConfirmation": "Người dùng sẽ nhận được email chứa liên kết duy nhất để đổi mật khẩu. Liên kết sẽ hết hạn sau một khoảng thời gian nhất định.",
+        "passwordRecoverySentIfMatched": "Với điều kiện dữ liệu đã nhập khớp với một tài khoản người dùng.",
+        "passwordStrengthLength": "Phải dài ít nhất {length} ký tự.",
+        "passwordStrengthLetterCount": "Phải chứa ít nhất {count} chữ cái.",
+        "passwordStrengthNumberCount": "Phải chứa ít nhất {count} chữ số.",
+        "passwordStrengthSpecialCharacterCount": "Phải chứa ít nhất {count} ký tự đặc biệt.",
+        "passwordStrengthBothCases": "Phải chứa cả chữ hoa và chữ thường.",
+        "passwordWillBeSent": "Mật khẩu sẽ được gửi đến địa chỉ email của người dùng.",
+        "passwordChanged": "Đã đổi mật khẩu",
+        "userCantBeEmpty": "Không được để trống tên đăng nhập",
         "wrongUsernamePassword": "Sai tên đăng nhập hoặc mật khẩu",
-        "userNameEmailAddressNotFound": "Tên đăng nhập hoặc email không tồn tại",
+        "failedToLogIn": "Đăng nhập thất bại",
+        "emailAddressCantBeEmpty": "Không được để trống địa chỉ email",
+        "userNameEmailAddressNotFound": "Không tìm thấy tên đăng nhập hoặc địa chỉ email",
         "forbidden": "Từ chối truy cập, xin thử lại sau",
-        "passwordChangedByRequest": "Mật khẩu đã được thay đổi",
+        "uniqueLinkHasBeenSent": "Đã gửi liên kết riêng đến địa chỉ email đã chỉ định.",
+        "passwordChangedByRequest": "Đã đổi mật khẩu.",
+        "setupSmtpBefore": "Bạn cần thiết lập [cài đặt SMTP]({url}) để hệ thống có thể gửi mật khẩu qua email.",
+        "userNameExists": "Tên đăng nhập đã tồn tại",
+        "loginError": "Đã xảy ra lỗi",
         "wrongCode": "Sai mã",
-        "codeIsRequired": "Bắt buộc sử dụng mã"
+        "codeIsRequired": "Bạn phải nhập mã",
+        "yourAuthenticationCode": "Mã xác thực của bạn: {code}.",
+        "choose2FaSmsPhoneNumber": "Chọn số điện thoại dùng cho 2FA.",
+        "choose2FaEmailAddress": "Chọn địa chỉ email dùng cho 2FA. Bạn nên dùng địa chỉ email phụ.",
+        "enterCodeSentInEmail": "Nhập mã đã gửi đến địa chỉ email của bạn.",
+        "enterCodeSentBySms": "Nhập mã đã gửi qua SMS đến số điện thoại của bạn.",
+        "enterTotpCode": "Nhập mã từ ứng dụng xác thực.",
+        "verifyTotpCode": "Quét mã QR bằng ứng dụng xác thực trên điện thoại. Nếu gặp khó khăn khi quét, bạn có thể nhập khóa bí mật thủ công. Sau đó, ứng dụng sẽ hiển thị mã gồm 6 chữ số. Nhập mã này vào trường bên dưới.",
+        "generateAndSendNewPassword": "Mật khẩu mới sẽ được tạo và gửi đến địa chỉ email của người dùng.",
+        "security2FaResetConfirmation": "Bạn có chắc chắn muốn đặt lại cài đặt 2FA hiện tại không?",
+        "auth2FARequiredHeader": "Yêu cầu xác thực hai yếu tố",
+        "auth2FARequired": "Bạn cần thiết lập xác thực hai yếu tố. Hãy dùng ứng dụng xác thực trên điện thoại di động (ví dụ như Google Authenticator).",
+        "ldapUserInEspoNotFound": "Không tìm thấy người dùng trong EspoCRM. Hãy liên hệ với quản trị viên để tạo người dùng.",
+        "passwordChangeRequestNotFound": "Không tìm thấy yêu cầu đổi mật khẩu. Có thể yêu cầu đã hết hạn. Hãy thử khôi phục mật khẩu lại từ [trang đăng nhập]({url}).",
+        "defaultTeamIsNotUsers": "Nhóm mặc định phải là một trong các nhóm của người dùng"
     },
     "options": {
         "gender": {
@@ -83,17 +148,31 @@
             "Neutral": "Chưa xác định"
         },
         "type": {
+            "regular": "Thông thường",
+            "admin": "Quản trị viên",
+            "portal": "Cổng thông tin",
             "system": "Hệ thống",
-            "super-admin": "Quản trị viên cao nhất"
+            "super-admin": "Quản trị viên cao nhất",
+            "api": "API"
         },
         "authMethod": {
-            "ApiKey": "Mã khóa API"
+            "ApiKey": "Khóa API",
+            "Hmac": "HMAC"
         }
     },
     "boolFilters": {
-        "onlyMyTeam": "Chỉ nhóm của tôi"
+        "onlyMyTeam": "Chỉ nhóm của tôi",
+        "onlyMe": "Chỉ mình tôi"
     },
     "presetFilters": {
-        "active": "Kích hoạt"
+        "active": "Đang hoạt động",
+        "activePortal": "Người dùng cổng thông tin đang hoạt động",
+        "activeApi": "Người dùng API đang hoạt động"
+    },
+    "actions": {
+        "changePosition": "Thay đổi chức vụ"
+    },
+    "strings": {
+        "revokeAllAuthenticationTokens": "Thu hồi tất cả mã xác thực"
     }
 }

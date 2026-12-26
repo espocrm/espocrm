@@ -1,0 +1,1 @@
+Pozivnica: {{entityTypeLowerFirst}} '{{name}}'

@@ -1,0 +1,1 @@
+Publicación: [{{entityType}}] {{name}}
