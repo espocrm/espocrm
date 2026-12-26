@@ -2677,11 +2677,9 @@ class DetailRecordView<S extends DetailRecordViewSchema = DetailRecordViewSchema
         const versionNumber = data.versionNumber as number;
         const values = data.values || {};
 
-        const attributeList = Object.keys(values);
-
         const diffAttributeList: string[] = [];
 
-        attributeList.forEach(attribute => {
+        Object.keys(values).forEach(attribute => {
             if (this.attributes[attribute] !== values[attribute]) {
                 diffAttributeList.push(attribute);
             }
