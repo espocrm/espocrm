@@ -113,7 +113,7 @@
         "failedToLogIn": "Accesso non riuscito",
         "emailAddressCantBeEmpty": "L'indirizzo Email non può essere vuoto",
         "userNameEmailAddressNotFound": "Username/Indirizzo Email non trovato",
-        "forbidden": "Vietato, riprova piu tardi",
+        "forbidden": "Vietato, riprova più tardi",
         "uniqueLinkHasBeenSent": "L'URL univoco è stato inviato all'indirizzo di posta elettronica specificato.",
         "passwordChangedByRequest": "La password è stata modificata.",
         "setupSmtpBefore": "È necessario configurare [Impostazioni SMTP]({url}) per consentire al sistema di inviare la password via e-mail.",

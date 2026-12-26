@@ -52,7 +52,7 @@
         "replyToAddress": "Rispondi A (Indirizzo)",
         "isSystem": "È sistema",
         "icsContents": "Contenuti ICS",
-        "icsEventData": "Data Evento ICS",
+        "icsEventData": "Dati Evento ICS",
         "icsEventUid": "UID Evento ICS",
         "createdEvent": "Evento Creato",
         "event": "Evento",
@@ -139,7 +139,7 @@
     "messages": {
         "confirmSend": "Inviare l'email?",
         "sendConfirm": "Inviare l'email?",
-        "couldNotSentScheduledEmail": "Impossibile inviare l'email programmata [email]({link})",
+        "couldNotSentScheduledEmail": "Impossibile inviare l'[email]({link}) programmata",
         "notEditAccess": "Nessun permesso di modifica alle email.",
         "groupFolderNoAccess": "Nessun accesso alla cartella di gruppo.",
         "groupMoveOutNoEditAccess": "Impossibile spostare fuori dalla cartella di gruppo. Nessun permesso di modifica alle email.",

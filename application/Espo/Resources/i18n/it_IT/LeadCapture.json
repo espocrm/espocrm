@@ -7,10 +7,10 @@
         "subscribeContactToTargetList": "Iscrivi Contatto se Esiste",
         "targetList": "Lista di Destinazione",
         "fieldList": "Campi Payload",
-        "optInConfirmation": "Doppia Registrazione",
-        "optInConfirmationEmailTemplate": "Modello email di conferma registrazione",
-        "optInConfirmationLifetime": "Durata conferma registrazione (ore)",
-        "optInConfirmationSuccessMessage": "Testo da mostrare dopo la conferma di registrazione",
+        "optInConfirmation": "Doppia conferma dell'iscrizione",
+        "optInConfirmationEmailTemplate": "Modello email di conferma iscrizione",
+        "optInConfirmationLifetime": "Durata conferma iscrizione (ore)",
+        "optInConfirmationSuccessMessage": "Testo da mostrare dopo la conferma di iscrizione",
         "leadSource": "Provenienza Lead",
         "apiKey": "Chiave API",
         "targetTeam": "Team di Destinazione",
@@ -38,7 +38,7 @@
     "links": {
         "targetList": "Lista di Destinazione",
         "campaign": "Campagna",
-        "optInConfirmationEmailTemplate": "Modello email conferma registrazione",
+        "optInConfirmationEmailTemplate": "Modello email conferma iscrizione",
         "targetTeam": "Team di Destinazione",
         "inboundEmail": "Account e-mail di gruppo"
     },
