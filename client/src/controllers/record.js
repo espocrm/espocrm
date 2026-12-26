@@ -398,6 +398,7 @@ class RecordController extends Controller {
      *     attributes?: Record,
      *     highlightFieldList?: string[],
      *     returnDispatchParams?: Record,
+     *     noFetch?: boolean,
      * }} options
      */
     async actionEdit(options) {
@@ -416,30 +417,32 @@ class RecordController extends Controller {
 
         this.prepareModelEdit(model, options);
 
-        let isAborted = false;
+        if (!options.noFetch) {
+            let isAborted = false;
 
-        const onAction = () => {
-            isAborted = true;
-            model.abortLastFetch();
-        };
+            const onAction = () => {
+                isAborted = true;
+                model.abortLastFetch();
+            };
 
-        this.showLoadingNotification();
+            this.showLoadingNotification();
 
-        this.listenToOnce(this.baseController, 'action', onAction);
+            this.listenToOnce(this.baseController, 'action', onAction);
 
-        try {
-            await model.fetch({main: true});
-        } catch (e) {
-            if (isAborted) {
-                return;
+            try {
+                await model.fetch({main: true});
+            } catch (e) {
+                if (isAborted) {
+                    return;
+                }
+
+                throw e;
+            } finally {
+                this.stopListening(this.baseController, 'action', onAction);
             }
 
-            throw e;
-        } finally {
-            this.stopListening(this.baseController, 'action', onAction);
+            this.hideLoadingNotification();
         }
-
-        this.hideLoadingNotification();
 
         const o = {
             scope: this.name,

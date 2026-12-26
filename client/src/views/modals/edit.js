@@ -475,14 +475,13 @@ class EditModalView extends ModalView {
         const router = this.getRouter();
 
         let attributes;
-        let model;
         let options;
 
         if (!this.id) {
             url = this.options.fullFormUrl || `#${this.scope}/create`;
 
             attributes = this.getRecordView().fetch();
-            model = this.getRecordView().model;
+            const model = this.getRecordView().model;
 
             attributes = {...attributes, ...model.getClonedAttributes()};
 
@@ -505,16 +504,22 @@ class EditModalView extends ModalView {
             url = this.options.fullFormUrl || `#${this.scope}/edit/${this.id}`;
 
             attributes = this.getRecordView().fetch();
-            model = this.getRecordView().model;
+            const recordModel = this.getRecordView().model;
 
-            attributes = {...attributes, ...model.getClonedAttributes()};
+            attributes = {...attributes, ...recordModel.getClonedAttributes()};
+
+            const model = this.sourceModel ??
+                recordModel.clone().clear({silent: true});
+
+            model.setMultiple(this.getRecordView().getPreSaveAttributes(), {sync: true});
 
             options = {
                 attributes: attributes,
                 returnUrl: this.options.returnUrl || Backbone.history.fragment,
                 returnDispatchParams: this.options.returnDispatchParams || null,
-                model: this.sourceModel,
+                model: model,
                 id: this.id,
+                noFetch: true,
             };
 
             if (this.options.rootUrl) {
