@@ -2,9 +2,12 @@
     "labels": {
         "Create Lead": "Lead létrehozása",
         "Create Contact": "Kapcsolat létrehozása",
-        "Add to Contact": "Hozzáadás a kapcsolatokhoz",
-        "Add to Lead": "Add az ólomhoz",
+        "Add to Contact": "Hozzáadás kapcsolathoz",
+        "Add to Lead": "Hozzáadás leadhez",
         "Create Task": "Feladat létrehozása",
-        "Create Case": "Létrehozás"
+        "Create Case": "Ügy létrehozása"
+    },
+    "fields": {
+        "tasks": "Feladatok"
     }
 }

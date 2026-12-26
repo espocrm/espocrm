@@ -1,40 +1,44 @@
 {
     "fields": {
-        "action": "Akció",
+        "action": "Művelet",
         "actionDate": "Dátum",
-        "data": "Adat",
+        "data": "Adatok",
         "campaign": "Kampány",
         "parent": "Cél",
-        "object": "Tárgy",
+        "object": "Objektum",
         "application": "Alkalmazás",
-        "queueItem": "Sor tétel",
-        "stringData": "String adatok",
-        "stringAdditionalData": "String kiegészítő adatok",
-        "isTest": "A teszt"
+        "queueItem": "Várólista-elem",
+        "stringData": "Szöveges adat",
+        "stringAdditionalData": "További szöveges adat",
+        "isTest": "Teszt"
     },
     "links": {
-        "queueItem": "Sor tétel",
+        "queueItem": "Várólista-elem",
         "parent": "Szülő",
-        "object": "Tárgy",
+        "object": "Objektum",
         "campaign": "Kampány"
     },
     "options": {
         "action": {
-            "Sent": "Küldött",
-            "Opened": "Nyitott",
-            "Opted Out": "Elutasított",
-            "Bounced": "Visszafordulást",
-            "Clicked": "Kattintott"
+            "Sent": "Elküldött",
+            "Opened": "Megnyitott",
+            "Opted Out": "Leiratkozott",
+            "Bounced": "Visszapattant",
+            "Clicked": "Rákattintott",
+            "Lead Created": "Lead létrehozva",
+            "Opted In": "Feliratkozott"
         }
     },
     "labels": {
         "All": "Minden"
     },
     "presetFilters": {
-        "sent": "Küldött",
-        "opened": "Nyitott",
-        "optedOut": "Elutasított",
-        "bounced": "Visszafordulást",
-        "clicked": "Kattintott"
+        "sent": "Elküldött",
+        "opened": "Megnyitott",
+        "optedOut": "Leiratkozott",
+        "optedIn": "Feliratkozott",
+        "bounced": "Visszapattant",
+        "clicked": "Rákattintott",
+        "leadCreated": "Lead létrehozva"
     }
 }

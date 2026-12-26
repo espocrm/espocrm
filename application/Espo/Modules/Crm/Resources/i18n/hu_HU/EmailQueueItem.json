@@ -3,11 +3,11 @@
         "name": "Név",
         "status": "Állapot",
         "target": "Cél",
-        "sentAt": "Dátum elküldve",
+        "sentAt": "Küldés dátuma",
         "attemptCount": "Kísérletek",
-        "emailAddress": "Email cím",
+        "emailAddress": "E-mail cím",
         "massEmail": "Tömeges e-mail",
-        "isTest": "A teszt"
+        "isTest": "Teszt"
     },
     "links": {
         "target": "Cél",
@@ -15,15 +15,15 @@
     },
     "options": {
         "status": {
-            "Pending": "Függőben levő",
-            "Sent": "Küldött",
-            "Failed": "nem sikerült",
-            "Sending": "elküldés"
+            "Pending": "Függőben",
+            "Sent": "Elküldött",
+            "Failed": "Sikertelen",
+            "Sending": "Küldés alatt"
         }
     },
     "presetFilters": {
-        "pending": "Függőben levő",
-        "sent": "Küldött",
-        "failed": "nem sikerült"
+        "pending": "Függőben",
+        "sent": "Elküldött",
+        "failed": "Sikertelen"
     }
 }

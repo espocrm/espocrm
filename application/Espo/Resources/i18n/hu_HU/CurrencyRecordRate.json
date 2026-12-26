@@ -1,0 +1,15 @@
+{
+    "labels": {
+        "Create CurrencyRecordRate": "Árfolyam létrehozása"
+    },
+    "fields": {
+        "record": "Pénznem",
+        "baseCode": "Alap",
+        "date": "Dátum",
+        "rate": "Árfolyam",
+        "number": "Szám"
+    },
+    "links": {
+        "record": "Pénznem"
+    }
+}

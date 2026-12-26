@@ -1,56 +1,76 @@
 {
     "fields": {
         "name": "Név",
-        "roles": "szerepek",
-        "assignmentPermission": "Hozzárendelési engedély",
-        "userPermission": "Felhasználói engedély",
-        "portalPermission": "Portál engedély",
-        "groupEmailAccountPermission": "Csoportos e-mail fiók engedély",
-        "exportPermission": "Exportengedély",
-        "dataPrivacyPermission": "Adatvédelmi engedély"
+        "roles": "Szerepkörök",
+        "assignmentPermission": "Hozzárendelési jogosultság",
+        "userPermission": "Felhasználói jogosultság",
+        "messagePermission": "Üzenetküldési jogosultság",
+        "portalPermission": "Portáljogosultság",
+        "groupEmailAccountPermission": "Csoportos e-mail fiók jogosultság",
+        "exportPermission": "Exportálási jogosultság",
+        "massUpdatePermission": "Tömeges frissítési jogosultság",
+        "followerManagementPermission": "Követők kezelésének jogosultsága",
+        "dataPrivacyPermission": "Adatvédelmi jogosultság",
+        "auditPermission": "Auditjogosultság",
+        "mentionPermission": "Említési jogosultság",
+        "userCalendarPermission": "Felhasználói naptár jogosultság",
+        "lockPermission": "Zárolási jogosultság",
+        "data": "Adatok",
+        "fieldData": "Mezőadatok"
     },
     "links": {
-        "users": "felhasználók",
-        "teams": "csapatok"
+        "users": "Felhasználók",
+        "teams": "Csapatok"
     },
     "tooltips": {
-        "assignmentPermission": "Lehetővé teszi a rekordok hozzárendelésének és üzenetek üzeneteinek más felhasználók általi korlátozását.\n\nminden - nincs korlátozás\n\ncsapat - csak csapattársakhoz rendelhet és küldhet\n\nnem - csak az énhez rendelhet és küldhet",
-        "userPermission": "Lehetővé teszi a felhasználók azon képességének korlátozását, hogy megtekinthessék a többi felhasználó tevékenységét, naptárát és streamjét.\n\nmindenki - mindent megnéz\n\ncsapat - csak a csapattársak tevékenységét tekintheti meg\n\nnem - nem lehet megtekinteni",
-        "portalPermission": "Meghatározza a portálinformációkhoz való hozzáférést, és képes üzenetet küldeni a portál felhasználóknak.",
-        "groupEmailAccountPermission": "Meghatározza a csoportos e-mail fiókokhoz való hozzáférést, és képes e-maileket küldeni az SMTP csoportból.",
-        "dataPrivacyPermission": "Lehetővé teszi a személyes adatok megtekintését és törlését."
+        "lockPermission": "Lehetővé teszi a rekordok zárolását és a zárolás feloldását.",
+        "messagePermission": "Lehetővé teszi üzenetek küldését más felhasználóknak.\n\n* minden – mindenkinek küldhet\n* csapat – csak csapattársaknak küldhet\n* nem – nem küldhet",
+        "assignmentPermission": "Lehetővé teszi a rekordok más felhasználókhoz való hozzárendelését.\n\n* minden – nincs korlátozás\n* csapat – csak csapattársakhoz rendelhet\n* nem – csak saját magához rendelhet",
+        "userPermission": "Lehetővé teszi más felhasználók hírfolyamának megtekintését. Lehetővé teszi annak megtekintését, hogy más felhasználók milyen hozzáférési szinttel rendelkeznek az egyes rekordokhoz.",
+        "userCalendarPermission": "Lehetővé teszi más felhasználók naptárainak megtekintését.",
+        "portalPermission": "Hozzáférés a portál információihoz, valamint üzenetküldés a portálfelhasználóknak.",
+        "groupEmailAccountPermission": "Hozzáférés a csoportos e-mail fiókokhoz, valamint e-mailek küldése a csoportos SMTP-n keresztül.",
+        "exportPermission": "Lehetővé teszi a rekordok exportálását.",
+        "massUpdatePermission": "Rekordok tömeges frissítésének lehetősége.",
+        "followerManagementPermission": "Lehetővé teszi az egyes rekordok követőinek kezelését.",
+        "dataPrivacyPermission": "Lehetővé teszi a személyes adatok megtekintését és törlését.",
+        "auditPermission": "Lehetővé teszi az auditnapló megtekintését.",
+        "mentionPermission": "Lehetővé teszi más felhasználók megemlítését a hírfolyamban.\n\n* minden – mindenkit megemlíthet\n* csapat – csak csapattársakat említhet meg\n* nem – nem említhet meg senkit"
     },
     "labels": {
         "Access": "Hozzáférés",
-        "Create Role": "Szerezzen szerepet",
-        "Scope Level": "Teljesítményszint",
-        "Field Level": "Térségi szint"
+        "Create Role": "Szerepkör létrehozása",
+        "Scope Level": "Hatókörszint",
+        "Field Level": "Mezőszint",
+        "Baseline": "Alap szerepkör"
     },
     "options": {
         "accessList": {
             "not-set": "nincs beállítva",
             "enabled": "engedélyezve",
-            "disabled": "Tiltva"
+            "disabled": "letiltva"
         },
         "levelList": {
             "all": "minden",
             "team": "csapat",
-            "account": "számla",
-            "contact": "kapcsolatba lépni",
+            "account": "fiók",
+            "contact": "kapcsolat",
             "own": "saját",
             "no": "nem",
-            "yes": "Igen",
+            "yes": "igen",
             "not-set": "nincs beállítva"
         }
     },
     "actions": {
-        "read": "Olvas",
-        "edit": "szerkesztése",
-        "delete": "Töröl",
-        "stream": "Folyam",
-        "create": "Létrehoz"
+        "read": "Olvasás",
+        "edit": "Szerkesztés",
+        "delete": "Törlés",
+        "stream": "Hírfolyam",
+        "create": "Létrehozás"
     },
     "messages": {
-        "changesAfterClearCache": "A hozzáférés-vezérlés minden módosítását a gyorsítótár letiltása után alkalmazzák."
+        "changesAfterClearCache": "A hozzáférés-vezérlés módosításai a gyorsítótár törlése után lépnek érvénybe.",
+        "cannotRemoveWithUsers": "A szerepkör nem távolítható el, mert vannak felhasználói.",
+        "cannotRemoveWithTeams": "A szerepkör nem távolítható el, mert vannak csapatai."
     }
 }

@@ -1,37 +1,42 @@
 {
     "fields": {
         "name": "Név",
-        "account": "számla",
+        "emailAddress": "E-mail",
+        "title": "Beosztás a fióknál",
+        "account": "Fiók",
         "accounts": "Fiókok",
         "phoneNumber": "Telefon",
-        "accountType": "Fiók Típus",
-        "doNotCall": "Ne hívj",
+        "accountType": "Fiók típusa",
+        "doNotCall": "Ne hívja",
         "address": "Cím",
-        "opportunityRole": "Lehetőség szerep",
-        "accountRole": "Cím",
+        "opportunityRole": "Szerep a lehetőségben",
+        "accountRole": "Beosztás",
         "description": "Leírás",
         "campaign": "Kampány",
-        "targetLists": "Céllista",
-        "targetList": "Tűztábla",
-        "portalUser": "Portál felhasználó",
-        "originalLead": "Eredeti vezető",
-        "acceptanceStatus": "Átvételi állapot",
-        "accountIsInactive": "inaktív fiók",
-        "acceptanceStatusMeetings": "Átvételi állapot (ülések)",
-        "acceptanceStatusCalls": "Átvételi állapot (hívások)"
+        "targetLists": "Céllisták",
+        "targetList": "Céllista",
+        "portalUser": "Portálfelhasználó",
+        "hasPortalUser": "Van portálfelhasználója",
+        "originalLead": "Eredeti lead",
+        "acceptanceStatus": "Elfogadási állapot",
+        "accountIsInactive": "Inaktív fiók",
+        "acceptanceStatusMeetings": "Elfogadási állapot (találkozók)",
+        "acceptanceStatusCalls": "Elfogadási állapot (hívások)",
+        "originalEmail": "Eredeti e-mail"
     },
     "links": {
-        "opportunities": "lehetőségek",
-        "cases": "Olyan esetek,",
-        "targetLists": "Céllista",
+        "opportunities": "Lehetőségek",
+        "cases": "Ügyek",
+        "targetLists": "Céllisták",
         "campaignLogRecords": "Kampánynapló",
         "campaign": "Kampány",
         "account": "Fiók (elsődleges)",
         "accounts": "Fiókok",
         "casesPrimary": "Ügyek (elsődleges)",
-        "tasksPrimary": "Feladatok (bővítve)",
-        "portalUser": "Portál felhasználó",
-        "originalLead": "Eredeti vezető",
+        "tasksPrimary": "Feladatok (bővített)",
+        "opportunitiesPrimary": "Lehetőségek (elsődleges)",
+        "portalUser": "Portálfelhasználó",
+        "originalLead": "Eredeti lead",
         "documents": "Dokumentumok"
     },
     "labels": {
@@ -40,13 +45,13 @@
     "options": {
         "opportunityRole": {
             "Decision Maker": "Döntéshozó",
-            "Evaluator": "Kiértékelő",
+            "Evaluator": "Értékelő",
             "Influencer": "Befolyásoló"
         }
     },
     "presetFilters": {
-        "portalUsers": "Portál felhasználók",
-        "notPortalUsers": "Nem Portal felhasználók",
-        "accountActive": "Aktív"
+        "portalUsers": "Portálfelhasználók",
+        "notPortalUsers": "Nem portálfelhasználók",
+        "accountActive": "Aktív kapcsolat"
     }
 }

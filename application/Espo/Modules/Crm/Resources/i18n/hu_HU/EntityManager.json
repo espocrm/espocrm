@@ -1,0 +1,14 @@
+{
+    "fields": {
+        "activityStatusList": "Tevékenységi állapotok",
+        "historyStatusList": "Előzményállapotok",
+        "completedStatusList": "Befejezett állapotok",
+        "canceledStatusList": "Törölt állapotok"
+    },
+    "tooltips": {
+        "activityStatusList": "Állapotértékek, amelyek alapján a tevékenységrekord megjelenik a Tevékenységek panelen, és aktuálisnak számít.",
+        "historyStatusList": "Állapotértékek, amelyek alapján a tevékenységrekord megjelenik az Előzmények panelen.",
+        "completedStatusList": "Állapotértékek, amelyek alapján a tevékenység befejezettnek számít.",
+        "canceledStatusList": "Állapotértékek, amelyek alapján a tevékenység töröltnek számít, és nem lesz figyelembe véve a szabad/foglalt időszakoknál."
+    }
+}

@@ -1,0 +1,17 @@
+{
+    "fields": {
+        "status": "Állapot",
+        "processedCount": "Feldolgozott darabszám"
+    },
+    "options": {
+        "status": {
+            "Pending": "Függőben",
+            "Running": "Fut",
+            "Success": "Sikeres",
+            "Failed": "Sikertelen"
+        }
+    },
+    "messages": {
+        "infoText": "A tömeges műveletet a cron dolgozza fel a háttérben. Eltarthat egy ideig, amíg befejeződik. Az ablak bezárása nem befolyásolja a végrehajtást."
+    }
+}

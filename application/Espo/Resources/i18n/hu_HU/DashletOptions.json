@@ -1,20 +1,26 @@
 {
     "fields": {
         "title": "Cím",
-        "dateFrom": "Dátum óta",
-        "dateTo": "Dátum",
+        "dateFrom": "Kezdő dátum",
+        "dateTo": "Záró dátum",
         "autorefreshInterval": "Automatikus frissítési időköz",
-        "displayRecords": "Megjeleníti a rekordokat",
-        "isDoubleHeight": "Magasság 2x",
+        "displayRecords": "Megjelenített rekordok",
+        "isDoubleHeight": "Dupla magasság",
         "mode": "Mód",
         "enabledScopeList": "Mit jelenjen meg",
         "users": "Felhasználók",
+        "entityType": "Entitástípus",
         "primaryFilter": "Elsődleges szűrő",
         "boolFilterList": "További szűrők",
-        "sortBy": "Rendelés (mező)",
-        "sortDirection": "Rendelés (irány)",
+        "sortBy": "Rendezés alapja",
+        "sortDirection": "Rendezés iránya",
         "expandedLayout": "Elrendezés",
-        "dateFilter": "Dátum szűrő"
+        "skipOwn": "Saját rekordok elrejtése",
+        "url": "URL",
+        "dateFilter": "Dátumszűrő",
+        "text": "Szöveg",
+        "folder": "Mappa",
+        "includeShared": "Megosztottak is"
     },
     "options": {
         "mode": {
@@ -24,9 +30,20 @@
             "basicDay": "Nap",
             "agendaDay": "Nap (napirend)",
             "timeline": "Idővonal"
+        },
+        "sortDirection": {
+            "asc": "Növekvő",
+            "desc": "Csökkenő"
         }
     },
     "messages": {
-        "selectEntityType": "Válassza ki az Entity Type elemet a vázlatos beállításokban."
+        "selectEntityType": "Válassza ki az entitástípust a dashlet beállításaiban."
+    },
+    "tooltips": {
+        "skipOwn": "A saját felhasználói fiókjával végzett műveletek nem jelennek meg."
+    },
+    "otherFields": {
+        "soft": "Lágy szín",
+        "small": "Kis betűméret"
     }
 }

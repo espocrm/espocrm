@@ -1,48 +1,84 @@
 {
     "fields": {
-        "dateFormat": "Dátum formátum",
-        "timeFormat": "Idő formátum",
+        "dateFormat": "Dátumformátum",
+        "timeFormat": "Időformátum",
         "timeZone": "Időzóna",
         "weekStart": "A hét első napja",
-        "thousandSeparator": "Ezer elválasztó",
+        "thousandSeparator": "Ezreselválasztó",
         "decimalMark": "Tizedesjel",
         "defaultCurrency": "Alapértelmezett pénznem",
-        "currencyList": "Pénznem listája",
+        "currencyList": "Pénznemek listája",
         "language": "Nyelv",
-        "exportDelimiter": "Export-határoló",
+        "exportDelimiter": "Exportálási elválasztó",
         "receiveAssignmentEmailNotifications": "E-mail értesítések hozzárendeléskor",
-        "receiveMentionEmailNotifications": "E-mail értesítések a bejegyzésben szereplő megjegyzésekről",
+        "receiveMentionEmailNotifications": "E-mail értesítések a bejegyzésekben szereplő említésekről",
         "receiveStreamEmailNotifications": "E-mail értesítések a bejegyzésekről és az állapotfrissítésekről",
+        "assignmentNotificationsIgnoreEntityTypeList": "Alkalmazáson belüli értesítések hozzárendelésről",
+        "assignmentEmailNotificationsIgnoreEntityTypeList": "E-mail értesítések hozzárendelésről",
+        "reactionNotifications": "Alkalmazáson belüli értesítések reakciókról",
+        "reactionNotificationsNotFollowed": "Értesítések nem követett rekordok reakcióiról",
+        "notificationGrouping": "Értesítések csoportosítása",
+        "notificationSound": "Értesítési hang",
         "autoFollowEntityTypeList": "Globális automatikus követés",
-        "signature": "Email aláírás",
-        "dashboardTabList": "Tab listát",
-        "tabList": "Tab listát",
+        "signature": "E-mail aláírás",
+        "dashboardTabList": "Lapok listája",
+        "tabList": "Lapok listája",
         "defaultReminders": "Alapértelmezett emlékeztetők",
+        "defaultRemindersTask": "Alapértelmezett emlékeztetők feladatokhoz",
         "theme": "Téma",
-        "useCustomTabList": "Egyéni füllista",
-        "emailReplyToAllByDefault": "Alapértelmezés szerint az E-mail Válasz mindenkinek",
+        "pageContentWidth": "Tartalom szélessége",
+        "recordContentWidth": "Rekordtartalom szélessége",
+        "useCustomTabList": "Egyéni laplista",
+        "addCustomTabs": "Egyéni lapok hozzáadása",
+        "emailReplyToAllByDefault": "E-mail válasz alapértelmezés szerint mindenkinek",
         "dashboardLayout": "Irányítópult elrendezés",
-        "emailReplyForceHtml": "Email Válasz HTML-ben",
-        "doNotFillAssignedUserIfNotRequired": "Ne töltse fel előzetesen a kijelölt felhasználót a rekord létrehozásakor",
-        "followEntityOnStreamPost": "Az adatrögzítés után automatikusan követheti a felvételt",
+        "dashboardLocked": "Irányítópult zárolása",
+        "emailReplyForceHtml": "E-mail válasz HTML-ben",
+        "doNotFillAssignedUserIfNotRequired": "Ne töltse ki előre a hozzárendelt felhasználót rekord létrehozásakor",
+        "followEntityOnStreamPost": "Rekord automatikus követése a hírfolyamban való közzététel után",
         "followCreatedEntities": "A létrehozott rekordok automatikus követése",
-        "followCreatedEntityTypeList": "Automatikusan követheti az egyes entitástípusok létrehozott rekordjait",
-        "emailUseExternalClient": "Külső e-mail klienst használjon"
+        "followCreatedEntityTypeList": "Meghatározott entitástípusok létrehozott rekordjainak automatikus követése",
+        "followAsCollaborator": "Automatikus követés közreműködőként való hozzáadáskor",
+        "emailUseExternalClient": "Külső levelezőprogram használata",
+        "textSearchStoringDisabled": "Szövegszűrő tárolásának letiltása",
+        "calendarSlotDuration": "Naptár időközének hossza",
+        "calendarScrollHour": "A naptár görgetése erre az órára"
     },
     "options": {
         "weekStart": {
-            "0": "vasárnap",
-            "1": "hétfő"
+            "0": "Vasárnap",
+            "1": "Hétfő"
+        },
+        "pageContentWidth": {
+            "": "Normál",
+            "Wide": "Széles",
+            "Full": "Teljes"
+        },
+        "recordContentWidth": {
+            "": "Normál",
+            "Wide": "Széles",
+            "Full": "Teljes"
         }
     },
     "labels": {
-        "Notifications": "értesítések",
+        "Notifications": "Értesítések",
         "User Interface": "Felhasználói felület",
         "Misc": "Egyéb",
-        "Locale": "helyszín"
+        "Locale": "Területi beállítások",
+        "Reset Dashboard to Default": "Irányítópult visszaállítása az alapértelmezettre"
     },
     "tooltips": {
-        "autoFollowEntityTypeList": "Automatikusan kövesse az összes új rekordot (amelyet bármely felhasználó hoz létre) a kiválasztott entitás típusokból. Annak érdekében, hogy információkat láthasson az adatfolyamban, és értesítéseket kaphasson a rendszer minden rekordjáról.",
-        "doNotFillAssignedUserIfNotRequired": "A létrehozott hozzárendelt felhasználó létrehozásakor nem töltődik be saját felhasználó, hacsak a mező nem kötelező."
+        "pageContentWidth": "A tartalmi terület maximális szélessége. A Normál jobb áttekinthetőséget biztosít, míg a Széles több oszlop megjelenítését teszi lehetővé a listákban.",
+        "recordContentWidth": "A rekord részletes nézetének maximális szélessége. A Teljes kitölti az oldal egész tartalmi területét.",
+        "addCustomTabs": "Ha be van jelölve, az egyéni lapok az alapértelmezett lapokhoz lesznek hozzáfűzve. Egyébként az egyéni lapok az alapértelmezettek helyett jelennek meg.",
+        "autoFollowEntityTypeList": "A kiválasztott entitástípusok ÖSSZES új rekordjának automatikus követése (bármely felhasználó hozza is létre). Így láthatja az információkat a hírfolyamban, és értesítéseket kaphat a rendszer összes rekordjáról.",
+        "doNotFillAssignedUserIfNotRequired": "Új rekord létrehozásakor a hozzárendelt felhasználó mezője nem lesz előre kitöltve a saját felhasználóval. Ha a hozzárendelt felhasználó mező kötelező, ez a paraméter hatástalan.",
+        "followCreatedEntities": "A létrehozott rekordok automatikusan követve lesznek, függetlenül attól, hogy kihez vannak rendelve.",
+        "followCreatedEntityTypeList": "A kiválasztott entitástípusok rekordjai automatikusan követve lesznek, függetlenül attól, hogy kihez vannak rendelve. Ezzel a paraméterrel csak meghatározott entitástípusokat követhet."
+    },
+    "tabFields": {
+        "label": "Címke",
+        "iconClass": "Ikon",
+        "color": "Szín"
     }
 }

@@ -1,29 +1,30 @@
 {
     "fields": {
-        "user": "használó",
-        "action": "Akció",
+        "user": "Felhasználó",
+        "action": "Művelet",
         "createdAt": "Dátum",
+        "userType": "Felhasználótípus",
         "target": "Cél",
-        "targetType": "Cél típus",
-        "authToken": "Hitel Token",
+        "targetType": "Cél típusa",
+        "authToken": "Hitelesítési token",
         "ipAddress": "IP-cím",
-        "authLogRecord": "Hitelesítési napló"
+        "authLogRecord": "Hitelesítési naplóbejegyzés"
     },
     "links": {
-        "authToken": "Hitel Token",
-        "authLogRecord": "Hitelesítési napló",
-        "user": "használó",
+        "authToken": "Hitelesítési token",
+        "authLogRecord": "Hitelesítési naplóbejegyzés",
+        "user": "Felhasználó",
         "target": "Cél"
     },
     "presetFilters": {
-        "onlyMy": "Csak az enyém"
+        "onlyMy": "Csak a sajátjaim"
     },
     "options": {
         "action": {
-            "read": "Olvas",
-            "update": "frissítés",
-            "delete": "Töröl",
-            "create": "Létrehoz"
+            "read": "Olvasás",
+            "update": "Frissítés",
+            "delete": "Törlés",
+            "create": "Létrehozás"
         }
     }
 }

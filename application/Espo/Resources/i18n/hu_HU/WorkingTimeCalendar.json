@@ -1,0 +1,31 @@
+{
+    "labels": {
+        "Create WorkingTimeCalendar": "Naptár létrehozása"
+    },
+    "fields": {
+        "timeZone": "Időzóna",
+        "timeRanges": "Munkanapok beosztása",
+        "weekday0": "V",
+        "weekday1": "H",
+        "weekday2": "K",
+        "weekday3": "Sze",
+        "weekday4": "Cs",
+        "weekday5": "P",
+        "weekday6": "Szo",
+        "weekday0TimeRanges": "Vasárnapi beosztás",
+        "weekday1TimeRanges": "Hétfői beosztás",
+        "weekday2TimeRanges": "Keddi beosztás",
+        "weekday3TimeRanges": "Szerdai beosztás",
+        "weekday4TimeRanges": "Csütörtöki beosztás",
+        "weekday5TimeRanges": "Pénteki beosztás",
+        "weekday6TimeRanges": "Szombati beosztás",
+        "isDefault": "Alapértelmezett"
+    },
+    "links": {
+        "users": "Felhasználók",
+        "ranges": "Kivételek"
+    },
+    "tooltips": {
+        "isDefault": "Jelzi, hogy ez a naptár-e a rendszer alapértelmezett naptára. Az alapértelmezett munkaidőnaptár itt állítható be: Adminisztráció > Beállítások > Munkaidőnaptár."
+    }
+}

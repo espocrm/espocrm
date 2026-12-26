@@ -1,0 +1,8 @@
+{
+    "fields": {
+        "method": "Módszer"
+    },
+    "labels": {
+        "Create AuthenticationProvider": "Szolgáltató létrehozása"
+    }
+}

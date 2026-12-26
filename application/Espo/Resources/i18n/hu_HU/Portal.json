@@ -1,36 +1,45 @@
 {
     "fields": {
         "name": "Név",
-        "logo": "logo",
-        "companyLogo": "logo",
-        "portalRoles": "szerepek",
+        "logo": "Logó",
+        "companyLogo": "Logó",
+        "url": "URL",
+        "portalRoles": "Szerepkörök",
         "isActive": "Aktív",
         "isDefault": "Alapértelmezett",
-        "tabList": "Tab listát",
-        "quickCreateList": "Gyors létrehozási lista",
+        "tabList": "Lapok listája",
+        "applicationName": "Alkalmazás neve",
+        "quickCreateList": "Gyors létrehozás listája",
         "theme": "Téma",
         "language": "Nyelv",
         "dashboardLayout": "Irányítópult elrendezés",
-        "dateFormat": "Dátum formátum",
-        "timeFormat": "Idő formátum",
+        "dateFormat": "Dátumformátum",
+        "timeFormat": "Időformátum",
         "timeZone": "Időzóna",
         "weekStart": "A hét első napja",
         "defaultCurrency": "Alapértelmezett pénznem",
+        "layoutSet": "Elrendezéskészlet",
+        "authenticationProvider": "Hitelesítésszolgáltató",
         "customUrl": "Egyéni URL",
-        "customId": "Egyéni azonosító"
+        "customId": "Egyéni azonosító",
+        "authTokenLifetime": "Hitelesítési token élettartama (óra)",
+        "authTokenMaxIdleTime": "Hitelesítési token maximális tétlenségi ideje (óra)"
     },
     "links": {
-        "users": "felhasználók",
-        "portalRoles": "szerepek",
+        "users": "Felhasználók",
+        "portalRoles": "Szerepkörök",
+        "layoutSet": "Elrendezéskészlet",
+        "authenticationProvider": "Hitelesítésszolgáltató",
         "notes": "Megjegyzések"
     },
     "tooltips": {
-        "portalRoles": "Meghatározott portál szerepköröket fognak alkalmazni a portál összes felhasználójára."
+        "layoutSet": "Lehetővé teszi a szabványostól eltérő elrendezések használatát.",
+        "portalRoles": "A megadott portálszerepkörök a portál összes felhasználójára érvényesek lesznek."
     },
     "labels": {
         "Create Portal": "Portál létrehozása",
         "User Interface": "Felhasználói felület",
-        "General": "Tábornok",
+        "General": "Általános",
         "Settings": "Beállítások"
     }
 }

@@ -1,0 +1,24 @@
+{
+    "labels": {
+        "Check Syntax": "Szintaxis ellenőrzése",
+        "Run": "Futtatás"
+    },
+    "fields": {
+        "target": "Cél",
+        "targetType": "Cél típusa",
+        "script": "Szkript",
+        "output": "Kimenet",
+        "error": "Hiba"
+    },
+    "messages": {
+        "runSuccess": "Sikeresen végrehajtva.",
+        "runError": "Hiba.",
+        "checkSyntaxSuccess": "A szintaxis helyes.",
+        "checkSyntaxError": "Szintaktikai hiba.",
+        "emptyScript": "A szkript üres.",
+        "checkSyntaxErrorPosition": "Sor: `{line}`\nOszlop: `{column}`"
+    },
+    "tooltips": {
+        "output": "Értékek kiíratása az `output\\printLine` függvénnyel."
+    }
+}

@@ -1,0 +1,22 @@
+{
+    "fields": {
+        "event": "Esemény",
+        "webhook": "Webhook",
+        "target": "Cél",
+        "data": "Adatok",
+        "status": "Állapot",
+        "processedAt": "Feldolgozás ideje",
+        "attempts": "Kísérletek",
+        "processAt": "Tervezett feldolgozás"
+    },
+    "links": {
+        "webhook": "Webhook"
+    },
+    "options": {
+        "status": {
+            "Pending": "Függőben",
+            "Success": "Sikeres",
+            "Failed": "Sikertelen"
+        }
+    }
+}

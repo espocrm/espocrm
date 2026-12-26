@@ -3,32 +3,37 @@
         "username": "Felhasználónév",
         "ipAddress": "IP-cím",
         "requestTime": "Kérés ideje",
-        "createdAt": "Kért At",
-        "isDenied": "Megtagadva",
+        "createdAt": "Kérés dátuma",
+        "isDenied": "Elutasítva",
+        "denialReason": "Elutasítás oka",
         "portal": "Portál",
-        "user": "használó",
-        "authToken": "Hitel Token létrehozva",
-        "requestUrl": "URL kérése",
-        "requestMethod": "Kérés módja",
-        "authTokenIsActive": "Az Auth Token aktív"
+        "user": "Felhasználó",
+        "authToken": "Létrehozott hitelesítési token",
+        "requestUrl": "Kérés URL-je",
+        "requestMethod": "Kérés metódusa",
+        "authTokenIsActive": "A hitelesítési token aktív",
+        "authenticationMethod": "Hitelesítési módszer"
     },
     "links": {
-        "authToken": "Hitel Token létrehozva",
-        "user": "használó",
+        "authToken": "Létrehozott hitelesítési token",
+        "user": "Felhasználó",
         "portal": "Portál",
-        "actionHistoryRecords": "Akció története"
+        "actionHistoryRecords": "Műveleti előzmények"
     },
     "presetFilters": {
-        "denied": "tiltott",
-        "accepted": "Elfogadott"
+        "denied": "Elutasítva",
+        "accepted": "Elfogadva"
     },
     "options": {
         "denialReason": {
             "CREDENTIALS": "Érvénytelen hitelesítő adatok",
+            "WRONG_CODE": "Hibás kód",
             "INACTIVE_USER": "Inaktív felhasználó",
-            "IS_PORTAL_USER": "Portál felhasználó",
-            "IS_NOT_PORTAL_USER": "Nem portál felhasználó",
-            "USER_IS_NOT_IN_PORTAL": "A felhasználó nem kapcsolódik a portálhoz"
+            "IS_PORTAL_USER": "Portálfelhasználó",
+            "IS_NOT_PORTAL_USER": "Nem portálfelhasználó",
+            "USER_IS_NOT_IN_PORTAL": "A felhasználó nem kapcsolódik a portálhoz",
+            "IS_SYSTEM_USER": "Rendszerfelhasználó",
+            "FORBIDDEN": "Tiltott"
         }
     }
 }

@@ -3,8 +3,8 @@
         "skipNotifications": "Értesítések kihagyása"
     },
     "labels": {
-        "Create EmailFolder": "Mappa létrehozás",
+        "Create EmailFolder": "Mappa létrehozása",
         "Manage Folders": "Mappák kezelése",
-        "Emails": "e-mailek"
+        "Emails": "E-mailek"
     }
 }

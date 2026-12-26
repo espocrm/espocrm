@@ -1,78 +1,106 @@
 {
     "fields": {
         "name": "Név",
-        "emailAddress": "Email cím",
-        "team": "Célcsoport",
+        "emailAddress": "E-mail cím",
+        "team": "Célcsapat",
         "status": "Állapot",
         "assignToUser": "Hozzárendelés a felhasználóhoz",
-        "host": "Házigazda",
+        "host": "Kiszolgáló",
         "username": "Felhasználónév",
         "password": "Jelszó",
-        "port": "Kikötő",
+        "port": "Port",
         "monitoredFolders": "Figyelt mappák",
-        "trashFolder": "Kuka mappa",
-        "createCase": "Létrehozás",
-        "reply": "Autómatikus válasz",
-        "caseDistribution": "Esetek eloszlása",
-        "replyEmailTemplate": "Válasz e-mail sablon",
-        "replyFromAddress": "Válasz a címről",
-        "replyToAddress": "Válasz a címre",
-        "replyFromName": "Válasz a névből",
-        "targetUserPosition": "Célozza meg a felhasználó pozícióját",
-        "fetchSince": "Betöltés óta",
-        "addAllTeamUsers": "Minden csapatfelhasználó számára",
-        "teams": "csapatok",
-        "sentFolder": "Elküldött mappa",
+        "trashFolder": "Kuka mappája",
+        "security": "Biztonság",
+        "createCase": "Ügy létrehozása",
+        "reply": "Automatikus válasz",
+        "caseDistribution": "Ügyek elosztása",
+        "replyEmailTemplate": "Válasz e-mail sablonja",
+        "replyFromAddress": "Válasz feladójának címe",
+        "replyToAddress": "Válaszcím",
+        "replyFromName": "Válasz feladójának neve",
+        "targetUserPosition": "Célfelhasználó pozíciója",
+        "fetchSince": "Letöltés ettől",
+        "addAllTeamUsers": "A csapat összes felhasználójának",
+        "teams": "Csapatok",
+        "sentFolder": "Elküldött elemek mappája",
         "storeSentEmails": "Elküldött e-mailek tárolása",
-        "useImap": "E-mailek lekérése",
+        "keepFetchedEmailsUnread": "A letöltött e-mailek maradjanak olvasatlanok",
+        "connectedAt": "Csatlakozás ideje",
+        "excludeFromReply": "Kizárás a válaszból",
+        "useImap": "E-mailek letöltése",
         "useSmtp": "SMTP használata",
-        "smtpHost": "SMTP fogadó",
-        "smtpPort": "SMTP port",
-        "smtpAuth": "SMTP hitelesítés",
-        "smtpSecurity": "SMTP biztonság",
-        "smtpUsername": "SMTP felhasználónév",
-        "smtpPassword": "SMTP jelszó",
-        "fromName": "Névből",
+        "smtpHost": "SMTP-kiszolgáló",
+        "smtpPort": "SMTP-port",
+        "smtpAuth": "SMTP-hitelesítés",
+        "smtpSecurity": "SMTP-biztonság",
+        "smtpAuthMechanism": "SMTP-hitelesítési mechanizmus",
+        "smtpUsername": "SMTP-felhasználónév",
+        "smtpPassword": "SMTP-jelszó",
+        "fromName": "Feladó neve",
         "smtpIsShared": "Az SMTP megosztott",
-        "smtpIsForMassEmail": "Az SMTP a tömeges e-mailhez tartozik"
+        "smtpIsForMassEmail": "Az SMTP tömeges e-mailhez használható",
+        "groupEmailFolder": "Csoportos e-mail mappa",
+        "isSystem": "Rendszer"
     },
     "tooltips": {
-        "reply": "Értesítse az e-maileket arról, hogy e-mailjeiket megkapta.\n\n Néhány idő alatt csak egy e-mailt küldünk egy adott címzettnek a hurkolás megakadályozása érdekében.",
-        "createCase": "Automatikusan hozzon létre ügyet a bejövő e-mailekről.",
-        "replyToAddress": "Adja meg e postafiók e-mail címét, hogy a válaszok itt érkezzenek.",
-        "caseDistribution": "Az ügyek rendezésének módja. Közvetlenül a felhasználóhoz vagy a csapathoz rendelhető.",
-        "assignToUser": "A felhasználói ügyek hozzárendelésre kerülnek.",
-        "team": "Csapatügyek fognak hozzárendelni.",
-        "teams": "A csoportok e-mailjeihez hozzárendelnek.",
-        "targetUserPosition": "Meghatározott pozícióval rendelkező felhasználókat az esetekkel osztják el.",
-        "addAllTeamUsers": "Az e-mailek megjelennek a megadott csoportok összes felhasználójának Postafiókjában.",
-        "monitoredFolders": "A több mappát vesszővel kell elválasztani.",
-        "smtpIsShared": "Ha be van jelölve, akkor a felhasználók e-maileket küldhetnek az SMTP használatával. Az elérhetőséget a Szerepkörök a csoportos e-mail fiók engedélyével szabályozzák.",
-        "smtpIsForMassEmail": "Ha be van jelölve, az SMTP elérhető lesz a Mass Email-hez.",
-        "storeSentEmails": "Az elküldött e-maileket az IMAP szerveren tárolja."
+        "isSystem": "Ez a rendszer e-mail fiókja.",
+        "useSmtp": "E-mailek küldésének lehetősége.",
+        "reply": "Az e-mailek feladóinak értesítése arról, hogy üzenetük megérkezett.\n\n Egy adott címzettnek egy bizonyos időszakon belül csak egy e-mail kerül elküldésre a végtelen ciklus megelőzése érdekében.",
+        "createCase": "Ügyek automatikus létrehozása a bejövő e-mailekből.",
+        "replyToAddress": "Adja meg ennek a fióknak az e-mail címét, hogy a válaszok ide érkezzenek.",
+        "caseDistribution": "Az ügyek hozzárendelésének módja: közvetlenül a felhasználóhoz vagy a csapaton belül elosztva.",
+        "assignToUser": "A felhasználó, akihez az ügyek hozzá lesznek rendelve.",
+        "team": "A csapat, amelyhez az ügyek hozzá lesznek rendelve.",
+        "teams": "A csapatok, amelyekhez az e-mailek hozzá lesznek rendelve.",
+        "targetUserPosition": "Az ügyek a megadott pozícióval rendelkező felhasználók között lesznek elosztva.",
+        "addAllTeamUsers": "Az e-mailek a megadott csapatok összes felhasználójának beérkezett üzenetei között megjelennek.",
+        "monitoredFolders": "A mappákat vesszővel kell elválasztani.",
+        "smtpIsShared": "Ha be van jelölve, a felhasználók ezzel az SMTP-vel küldhetnek e-maileket. Az elérhetőséget a szerepkörök a Csoportos e-mail fiók jogosultságon keresztül szabályozzák.",
+        "smtpIsForMassEmail": "Ha be van jelölve, az SMTP elérhető lesz a tömeges e-mailekhez.",
+        "storeSentEmails": "Az elküldött e-mailek az IMAP-kiszolgálón lesznek tárolva.",
+        "groupEmailFolder": "A bejövő e-mailek csoportmappába helyezése.",
+        "excludeFromReply": "Az ennek a fióknak az e-mail címére küldött e-mailek megválaszolásakor a fiók e-mail címe nem kerül be a másolatot kapók közé.\n\nVegye figyelembe, hogy a paraméter engedélyezésével a fiók e-mail címe láthatóvá válik azoknak a felhasználóknak, akik e-maileket küldhetnek."
     },
     "links": {
         "filters": "Szűrők",
-        "emails": "e-mailek",
-        "assignToUser": "Hozzárendelés a felhasználóhoz"
+        "emails": "E-mailek",
+        "assignToUser": "Hozzárendelés a felhasználóhoz",
+        "groupEmailFolder": "Csoportos e-mail mappa"
     },
     "options": {
         "status": {
             "Active": "Aktív",
-            "Inactive": "tétlen"
+            "Inactive": "Inaktív"
         },
         "caseDistribution": {
-            "": "Egyik sem",
+            "": "Nincs",
             "Direct-Assignment": "Közvetlen hozzárendelés",
-            "Least-Busy": "A legkevésbé foglalt"
+            "Round-Robin": "Körbeforgó",
+            "Least-Busy": "Legkevésbé leterhelt"
+        },
+        "smtpAuthMechanism": {
+            "plain": "PLAIN",
+            "login": "LOGIN",
+            "crammd5": "CRAM-MD5"
+        },
+        "smtpSecurity": {
+            "SSL": "SSL/TLS",
+            "TLS": "STARTTLS"
+        },
+        "security": {
+            "SSL": "SSL/TLS",
+            "TLS": "STARTTLS"
         }
     },
     "labels": {
         "Create InboundEmail": "E-mail fiók létrehozása",
-        "Actions": "Hozzászólások",
+        "IMAP": "IMAP",
+        "Actions": "Műveletek",
         "Main": "Fő"
     },
     "messages": {
-        "couldNotConnectToImap": "Nem sikerült csatlakozni az IMAP kiszolgálóhoz"
+        "couldNotConnectToImap": "Nem sikerült csatlakozni az IMAP-kiszolgálóhoz",
+        "imapNotConnected": "Nem sikerült csatlakozni a csoportos [IMAP-fiókhoz](#InboundEmail/view/{id})."
     }
 }

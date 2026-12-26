@@ -1,7 +1,12 @@
 {
     "layouts": {
-        "detailConvert": "Átalakító",
-        "listForAccount": "Lista (a fiókhoz)",
-        "listForContact": "Lista (az elérhetőséghez)"
+        "detailConvert": "Lead átalakítása",
+        "listForAccount": "Lista (fiókhoz)",
+        "listForContact": "Lista (kapcsolathoz)"
+    },
+    "templates": {
+        "invitation": "Meghívó",
+        "cancellation": "Lemondás",
+        "reminder": "Emlékeztető"
     }
 }

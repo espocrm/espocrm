@@ -1,41 +1,67 @@
 {
     "fields": {
-        "post": "posta",
+        "post": "Bejegyzés",
         "attachments": "Mellékletek",
         "targetType": "Cél",
-        "teams": "csapatok",
-        "users": "felhasználók",
-        "portals": "portálok",
-        "type": "típus",
+        "teams": "Csapatok",
+        "users": "Felhasználók",
+        "portals": "Portálok",
+        "type": "Típus",
         "isGlobal": "Globális",
         "isInternal": "Belső (belső felhasználók számára)",
-        "related": "Összefüggő",
-        "createdByGender": "Létrehozta Nem",
-        "data": "Adat",
+        "isPinned": "Kitűzött",
+        "related": "Kapcsolódó",
+        "createdByGender": "Létrehozó neme",
+        "data": "Adatok",
         "number": "Szám"
     },
     "filters": {
         "all": "Minden",
-        "posts": "Hozzászólások",
-        "updates": "Frissítés"
+        "posts": "Bejegyzések",
+        "updates": "Frissítések",
+        "activity": "Tevékenység"
     },
     "options": {
         "targetType": {
-            "self": "magamnak",
-            "users": "az adott felhasználó (k) számára",
-            "teams": "bizonyos csapat (ok)",
-            "all": "minden belső felhasználó számára",
-            "portals": "a portál felhasználók számára"
+            "self": "Saját magam",
+            "users": "Felhasználók",
+            "teams": "Csapatok",
+            "all": "Minden belső felhasználó",
+            "portals": "Portálfelhasználók"
         },
         "type": {
-            "Post": "posta"
+            "Post": "Bejegyzés",
+            "Create": "Létrehozás",
+            "CreateRelated": "Kapcsolódó létrehozása",
+            "Update": "Frissítés",
+            "Status": "Állapot",
+            "Assign": "Hozzárendelés",
+            "Relate": "Összekapcsolás",
+            "Unrelate": "Leválasztás",
+            "EmailReceived": "E-mail érkezett",
+            "EmailSent": "E-mail elküldve"
         }
     },
+    "labels": {
+        "View Posts": "Bejegyzések megtekintése",
+        "View Attachments": "Mellékletek megtekintése",
+        "View Activity": "Tevékenység megtekintése",
+        "Pin": "Kitűzés",
+        "Unpin": "Kitűzés megszüntetése",
+        "Pinned": "Kitűzve",
+        "Quote Reply": "Válasz idézettel"
+    },
     "messages": {
-        "writeMessage": "Írja ide az üzenetet"
+        "writeMessage": "Írja ide az üzenetet",
+        "pinnedMaxCountExceeded": "Nem tűzhető ki több bejegyzés. A megengedett maximum {count}."
     },
     "links": {
-        "superParent": "Szuper szülő",
-        "related": "Összefüggő"
+        "portals": "Portálok",
+        "attachments": "Mellékletek",
+        "superParent": "Felső szintű szülő",
+        "related": "Kapcsolódó"
+    },
+    "otherFields": {
+        "to": "Címzett"
     }
 }

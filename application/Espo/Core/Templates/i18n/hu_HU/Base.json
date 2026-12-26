@@ -1,5 +1,5 @@
 {
     "labels": {
-        "Create {entityType}": "{EntityTypeTranslated} létrehozása"
+        "Create {entityType}": "{entityTypeTranslated} létrehozása"
     }
 }

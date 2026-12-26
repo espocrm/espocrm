@@ -1,50 +1,53 @@
 {
     "fields": {
         "name": "Név",
-        "account": "számla",
-        "stage": "Színpad",
+        "account": "Fiók",
+        "stage": "Szakasz",
         "amount": "Összeg",
-        "probability": "Valószínűség,%",
-        "leadSource": "Ólomforrás",
-        "doNotCall": "Ne hívj",
-        "closeDate": "Bezárás dátuma",
+        "probability": "Valószínűség, %",
+        "leadSource": "Lead forrása",
+        "doNotCall": "Ne hívja",
+        "closeDate": "Lezárás dátuma",
         "contacts": "Kapcsolatok",
+        "contact": "Kapcsolat (elsődleges)",
         "description": "Leírás",
-        "amountConverted": "Összeg (konvertált)",
+        "amountConverted": "Összeg (átváltva)",
         "amountWeightedConverted": "Súlyozott összeg",
         "campaign": "Kampány",
-        "originalLead": "Eredeti vezető",
-        "amountCurrency": "Valamennyi pénznem",
-        "contactRole": "Kapcsolatfelvétel"
+        "originalLead": "Eredeti lead",
+        "amountCurrency": "Összeg pénzneme",
+        "contactRole": "Kapcsolat szerepe",
+        "lastStage": "Utolsó szakasz"
     },
     "links": {
         "contacts": "Kapcsolatok",
+        "contact": "Kapcsolat (elsődleges)",
         "documents": "Dokumentumok",
         "campaign": "Kampány",
-        "originalLead": "Eredeti vezető"
+        "originalLead": "Eredeti lead"
     },
     "options": {
         "stage": {
-            "Prospecting": "Geológiai",
-            "Qualification": "Képesítés",
-            "Proposal": "Javaslat",
+            "Prospecting": "Ügyfélkeresés",
+            "Qualification": "Minősítés",
+            "Proposal": "Ajánlat",
             "Negotiation": "Tárgyalás",
-            "Needs Analysis": "Szükséges elemzés",
+            "Needs Analysis": "Igényfelmérés",
             "Value Proposition": "Értékajánlat",
-            "Id. Decision Makers": "Id. Döntés hozó",
-            "Perception Analysis": "Percepcióelemzés",
-            "Proposal/Price Quote": "Javaslat / Ár ajánlat",
-            "Negotiation/Review": "Tárgyalás / felülvizsgálata",
-            "Closed Won": "Zárva nyert",
-            "Closed Lost": "Zárva elveszett"
+            "Id. Decision Makers": "Döntéshozók azonosítása",
+            "Perception Analysis": "Észlelésvizsgálat",
+            "Proposal/Price Quote": "Ajánlat/árajánlat",
+            "Negotiation/Review": "Tárgyalás/felülvizsgálat",
+            "Closed Won": "Lezárva – megnyert",
+            "Closed Lost": "Lezárva – elvesztett"
         }
     },
     "labels": {
         "Create Opportunity": "Lehetőség létrehozása"
     },
     "presetFilters": {
-        "open": "Nyisd ki",
-        "won": "Nyerte",
-        "lost": "Elveszett"
+        "open": "Nyitott",
+        "won": "Megnyert",
+        "lost": "Elvesztett"
     }
 }

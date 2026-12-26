@@ -1,0 +1,1 @@
+Önhöz rendelve: [{{entityType}}] {{name}}

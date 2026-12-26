@@ -1,23 +1,23 @@
 {
     "fields": {
-        "user": "használó",
+        "user": "Felhasználó",
         "ipAddress": "IP-cím",
-        "lastAccess": "Utolsó hozzáférési dátum",
-        "createdAt": "Bejelentkezési dátum",
+        "lastAccess": "Utolsó hozzáférés dátuma",
+        "createdAt": "Bejelentkezés dátuma",
         "isActive": "Aktív",
         "portal": "Portál"
     },
     "links": {
-        "actionHistoryRecords": "Akció története"
+        "actionHistoryRecords": "Műveleti előzmények"
     },
     "presetFilters": {
         "active": "Aktív",
-        "inactive": "tétlen"
+        "inactive": "Inaktív"
     },
     "labels": {
-        "Set Inactive": "Inaktív beállítás"
+        "Set Inactive": "Inaktiválás"
     },
     "massActions": {
-        "setInactive": "Inaktív beállítás"
+        "setInactive": "Inaktiválás"
     }
 }

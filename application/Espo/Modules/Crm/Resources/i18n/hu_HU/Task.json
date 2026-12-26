@@ -3,31 +3,33 @@
         "name": "Név",
         "parent": "Szülő",
         "status": "Állapot",
-        "dateStart": "Dátum kezdete",
+        "dateStart": "Kezdés dátuma",
         "dateEnd": "Határidő",
-        "dateStartDate": "Dátum kezdete (egész nap)",
-        "dateEndDate": "Dátum vége (egész nap)",
-        "priority": "Kiemelten fontos",
+        "dateStartDate": "Kezdés dátuma (egész napos)",
+        "dateEndDate": "Befejezés dátuma (egész napos)",
+        "priority": "Prioritás",
         "description": "Leírás",
-        "isOverdue": "Elkésett",
-        "account": "számla",
-        "dateCompleted": "Teljesítés dátuma",
+        "isOverdue": "Késedelmes",
+        "account": "Fiók",
+        "dateCompleted": "Befejezés dátuma",
         "attachments": "Mellékletek",
         "reminders": "Emlékeztetők",
-        "contact": "Kapcsolatba lépni"
+        "contact": "Kapcsolat",
+        "originalEmail": "Eredeti e-mail"
     },
     "links": {
         "attachments": "Mellékletek",
-        "account": "számla",
-        "contact": "Kapcsolatba lépni"
+        "account": "Fiók",
+        "contact": "Kapcsolat",
+        "email": "E-mail"
     },
     "options": {
         "status": {
-            "Not Started": "Nem kezdődött",
-            "Started": "lépések",
-            "Completed": "befejezték",
+            "Not Started": "Nem kezdődött el",
+            "Started": "Elkezdve",
+            "Completed": "Befejezve",
             "Canceled": "Törölve",
-            "Deferred": "halasztott"
+            "Deferred": "Elhalasztva"
         },
         "priority": {
             "Low": "Alacsony",
@@ -38,13 +40,17 @@
     },
     "labels": {
         "Create Task": "Feladat létrehozása",
-        "Complete": "teljes"
+        "Complete": "Befejezés",
+        "overdue": "késedelmes"
     },
     "presetFilters": {
-        "actual": "Tényleges",
-        "completed": "befejezték",
-        "deferred": "halasztott",
-        "todays": "A mai",
-        "overdue": "Lejárt"
+        "actual": "Nyitott",
+        "completed": "Befejezett",
+        "deferred": "Elhalasztott",
+        "todays": "Mai",
+        "overdue": "Késedelmes"
+    },
+    "nameOptions": {
+        "replyToEmail": "Válasz az e-mailre"
     }
 }

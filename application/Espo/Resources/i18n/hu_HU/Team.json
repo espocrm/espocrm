@@ -1,20 +1,31 @@
 {
     "fields": {
         "name": "Név",
-        "roles": "szerepek",
-        "positionList": "Pozíciójegyzék"
+        "roles": "Szerepkörök",
+        "layoutSet": "Elrendezéskészlet",
+        "workingTimeCalendar": "Munkaidőnaptár",
+        "positionList": "Pozíciók listája",
+        "userRole": "Felhasználó szerepe"
     },
     "links": {
-        "users": "felhasználók",
+        "users": "Felhasználók",
         "notes": "Megjegyzések",
-        "roles": "szerepek",
-        "inboundEmails": "Csoportos e-mail fiókok"
+        "roles": "Szerepkörök",
+        "layoutSet": "Elrendezéskészlet",
+        "workingTimeCalendar": "Munkaidőnaptár",
+        "inboundEmails": "Csoportos e-mail fiókok",
+        "groupEmailFolders": "Csoportos e-mail mappák"
     },
     "tooltips": {
-        "roles": "Hozzáférési szerepek. A csapat felhasználói hozzáférést biztosítanak a kiválasztott szerepekhez.",
-        "positionList": "Elérhető pozíciók ebben a csapatban. Például. Értékes, menedzser."
+        "workingTimeCalendar": "A naptár azokra a felhasználókra lesz érvényes, akiknek ez a csapat az alapértelmezett csapata.",
+        "layoutSet": "Lehetővé teszi a szabványostól eltérő elrendezések használatát. Az elrendezéskészlet azokra a felhasználókra lesz érvényes, akiknek ez a csapat az alapértelmezett csapata.",
+        "roles": "Hozzáférési szerepkörök. A csapat felhasználói a megadott szerepkörökből kapják a hozzáférési szintjüket.",
+        "positionList": "A csapatban elérhető pozíciók. Például: Értékesítő, Menedzser."
     },
     "labels": {
         "Create Team": "Csapat létrehozása"
+    },
+    "messages": {
+        "cannotRemoveWithUsers": "A csapat nem távolítható el, mert vannak felhasználói."
     }
 }

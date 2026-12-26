@@ -1,0 +1,16 @@
+{
+    "labels": {
+        "Create OAuthAccount": "OAuth-fiók létrehozása",
+        "Connection": "Kapcsolat"
+    },
+    "fields": {
+        "provider": "Szolgáltató",
+        "hasAccessToken": "Van hozzáférési tokenje",
+        "user": "Felhasználó",
+        "providerIsActive": "A szolgáltató aktív",
+        "data": "Adatok"
+    },
+    "links": {
+        "provider": "Szolgáltató"
+    }
+}

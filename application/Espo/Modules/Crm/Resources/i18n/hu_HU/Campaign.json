@@ -3,71 +3,88 @@
         "name": "Név",
         "description": "Leírás",
         "status": "Állapot",
-        "type": "típus",
-        "startDate": "Kezdő dátum",
+        "type": "Típus",
+        "startDate": "Kezdés dátuma",
         "endDate": "Befejezés dátuma",
-        "targetLists": "Céllista",
-        "excludingTargetLists": "Céllista kivételével",
-        "sentCount": "Küldött",
-        "openedCount": "Nyitott",
-        "clickedCount": "Kattintott",
-        "optedOutCount": "Elutasított",
-        "bouncedCount": "Visszafordulást",
-        "softBouncedCount": "Lágy visszahúzódott",
-        "leadCreatedCount": "Leads létrehozva",
-        "revenue": "jövedelem",
+        "targetLists": "Céllisták",
+        "excludingTargetLists": "Kizárt céllisták",
+        "sentCount": "Elküldött",
+        "openedCount": "Megnyitott",
+        "clickedCount": "Rákattintott",
+        "optedOutCount": "Leiratkozott",
+        "bouncedCount": "Visszapattant",
+        "optedInCount": "Feliratkozott",
+        "hardBouncedCount": "Véglegesen visszapattant",
+        "softBouncedCount": "Átmenetileg visszapattant",
+        "leadCreatedCount": "Létrehozott leadek",
+        "revenue": "Bevétel",
         "revenueConverted": "Bevétel (átváltva)",
         "budget": "Költségvetés",
-        "budgetConverted": "Költségkeret (átváltva)"
+        "budgetConverted": "Költségvetés (átváltva)",
+        "budgetCurrency": "Költségvetés pénzneme",
+        "contactsTemplate": "Kapcsolatok sablonja",
+        "leadsTemplate": "Leadek sablonja",
+        "accountsTemplate": "Fiókok sablonja",
+        "usersTemplate": "Felhasználók sablonja",
+        "mailMergeOnlyWithAddress": "Kitöltetlen című rekordok kihagyása"
     },
     "links": {
-        "targetLists": "Céllista",
-        "excludingTargetLists": "Céllista kivételével",
+        "targetLists": "Céllisták",
+        "excludingTargetLists": "Kizárt céllisták",
         "accounts": "Fiókok",
         "contacts": "Kapcsolatok",
         "leads": "Leadek",
-        "opportunities": "lehetőségek",
-        "campaignLogRecords": "Bejelentkezés",
+        "opportunities": "Lehetőségek",
+        "campaignLogRecords": "Napló",
         "massEmails": "Tömeges e-mailek",
-        "trackingUrls": "Nyomon követési URL-ek"
+        "trackingUrls": "Követési URL-ek",
+        "contactsTemplate": "Kapcsolatok sablonja",
+        "leadsTemplate": "Leadek sablonja",
+        "accountsTemplate": "Fiókok sablonja",
+        "usersTemplate": "Felhasználók sablonja"
     },
     "options": {
         "type": {
-            "Web": "háló",
+            "Email": "E-mail",
+            "Informational Email": "Tájékoztató e-mail",
+            "Web": "Web",
             "Television": "Televízió",
             "Radio": "Rádió",
             "Newsletter": "Hírlevél",
-            "Mail": "Levél"
+            "Mail": "Postai levél"
         },
         "status": {
             "Planning": "Tervezés",
             "Active": "Aktív",
-            "Inactive": "tétlen",
-            "Complete": "teljes"
+            "Inactive": "Inaktív",
+            "Complete": "Befejezett"
         }
     },
     "labels": {
         "Create Campaign": "Kampány létrehozása",
-        "Target Lists": "Céllista",
+        "Target Lists": "Céllisták",
         "Statistics": "Statisztika",
-        "hard": "kemény",
-        "soft": "puha",
+        "hard": "végleges",
+        "soft": "átmeneti",
         "Unsubscribe": "Leiratkozás",
         "Mass Emails": "Tömeges e-mailek",
         "Email Templates": "E-mail sablonok",
-        "Unsubscribe again": "Újrairatkozás újra",
+        "Unsubscribe again": "Leiratkozás újra",
         "Subscribe again": "Feliratkozás újra",
-        "Create Target List": "Céllista létrehozása"
+        "Create Target List": "Céllista létrehozása",
+        "Mail Merge": "Körlevél",
+        "Generate Mail Merge PDF": "Körlevél PDF generálása"
     },
     "presetFilters": {
         "active": "Aktív"
     },
     "messages": {
-        "unsubscribed": "Leiratkozott a levelezési listáról.",
-        "subscribedAgain": "Újra feliratkozol."
+        "cannotChangeType": "A típus nem módosítható.",
+        "unsubscribed": "Leiratkozott a levelezési listánkról.",
+        "subscribedAgain": "Ismét feliratkozott."
     },
     "tooltips": {
-        "targetLists": "Olyan célok, amelyeknek üzeneteket kell kapniuk.",
-        "excludingTargetLists": "Olyan célzások, amelyeknek nem kell üzeneteket kapnia."
+        "targetLists": "Célok, amelyeknek üzenetet kell kapniuk.",
+        "excludingTargetLists": "Célok, amelyeknek nem kell üzenetet kapniuk."
     }
 }

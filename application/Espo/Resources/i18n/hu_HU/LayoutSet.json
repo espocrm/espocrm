@@ -1,1 +1,9 @@
-{}
+{
+    "fields": {
+        "layoutList": "Elrendezések"
+    },
+    "labels": {
+        "Create LayoutSet": "Elrendezéskészlet létrehozása",
+        "Edit Layouts": "Elrendezések szerkesztése"
+    }
+}

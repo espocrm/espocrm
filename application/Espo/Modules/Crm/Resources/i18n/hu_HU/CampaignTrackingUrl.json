@@ -1,6 +1,9 @@
 {
     "fields": {
-        "urlToUse": "Kód helyett URL helyett",
+        "url": "URL",
+        "action": "Művelet",
+        "urlToUse": "Az URL helyett beszúrandó kód",
+        "message": "Üzenet",
         "campaign": "Kampány"
     },
     "links": {
@@ -8,5 +11,15 @@
     },
     "labels": {
         "Create CampaignTrackingUrl": "Követési URL létrehozása"
+    },
+    "options": {
+        "action": {
+            "Redirect": "Átirányítás",
+            "Show Message": "Üzenet megjelenítése"
+        }
+    },
+    "tooltips": {
+        "url": "A címzett a link megnyitása után erre a helyre lesz átirányítva.",
+        "message": "Az üzenet a link megnyitása után jelenik meg a címzettnek. A Markdown támogatott."
     }
 }

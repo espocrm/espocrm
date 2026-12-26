@@ -1,66 +1,73 @@
 {
     "labels": {
-        "Converted To": "Átalakítva",
+        "Converted To": "Átalakítva erre",
         "Create Lead": "Lead létrehozása",
-        "Convert": "Alakítani",
-        "convert": "alakítani"
+        "Convert": "Átalakítás",
+        "convert": "átalakítás"
     },
     "fields": {
         "name": "Név",
-        "title": "Cím",
+        "emailAddress": "E-mail",
+        "title": "Beosztás",
         "website": "Weboldal",
         "phoneNumber": "Telefon",
-        "accountName": "Felhasználónév",
-        "doNotCall": "Ne hívj",
+        "accountName": "Fiók neve",
+        "doNotCall": "Ne hívja",
         "address": "Cím",
         "status": "Állapot",
         "source": "Forrás",
         "opportunityAmount": "Lehetőség összege",
-        "opportunityAmountConverted": "Lehetőség Összeg (konvertált)",
+        "opportunityAmountConverted": "Lehetőség összege (átváltva)",
         "description": "Leírás",
-        "createdAccount": "számla",
-        "createdContact": "Kapcsolatba lépni",
+        "createdAccount": "Fiók",
+        "createdContact": "Kapcsolat",
         "createdOpportunity": "Lehetőség",
+        "convertedAt": "Átalakítás ideje",
         "campaign": "Kampány",
-        "targetLists": "Céllista",
-        "targetList": "Tűztábla",
-        "industry": "Ipar",
-        "acceptanceStatus": "Átvételi állapot",
-        "opportunityAmountCurrency": "Lehetőség Összeg Valuta",
-        "acceptanceStatusMeetings": "Átvételi állapot (ülések)",
-        "acceptanceStatusCalls": "Átvételi állapot (hívások)"
+        "targetLists": "Céllisták",
+        "targetList": "Céllista",
+        "industry": "Iparág",
+        "acceptanceStatus": "Elfogadási állapot",
+        "opportunityAmountCurrency": "Lehetőség összegének pénzneme",
+        "acceptanceStatusMeetings": "Elfogadási állapot (találkozók)",
+        "acceptanceStatusCalls": "Elfogadási állapot (hívások)",
+        "originalEmail": "Eredeti e-mail",
+        "pipeline": "Pipeline"
     },
     "links": {
-        "targetLists": "Céllista",
+        "targetLists": "Céllisták",
         "campaignLogRecords": "Kampánynapló",
         "campaign": "Kampány",
-        "createdAccount": "számla",
-        "createdContact": "Kapcsolatba lépni",
+        "createdAccount": "Fiók",
+        "createdContact": "Kapcsolat",
         "createdOpportunity": "Lehetőség",
-        "cases": "Olyan esetek,",
-        "documents": "Dokumentumok"
+        "cases": "Ügyek",
+        "documents": "Dokumentumok",
+        "pipeline": "Pipeline"
     },
     "options": {
         "status": {
             "New": "Új",
-            "Assigned": "Kijelölt",
+            "Assigned": "Hozzárendelve",
             "In Process": "Folyamatban",
-            "Converted": "konvertált",
-            "Recycled": "újrahasznosított",
-            "Dead": "Halott"
+            "Converted": "Átalakítva",
+            "Recycled": "Újrahasznosítva",
+            "Dead": "Elveszett"
         },
         "source": {
             "Call": "Hívás",
-            "Existing Customer": "A meglévő ügyfelek",
-            "Public Relations": "Közkapcsolatok",
+            "Email": "E-mail",
+            "Existing Customer": "Meglévő ügyfél",
+            "Partner": "Partner",
+            "Public Relations": "Közönségkapcsolatok",
             "Web Site": "Weboldal",
             "Campaign": "Kampány",
-            "Other": "Más"
+            "Other": "Egyéb"
         }
     },
     "presetFilters": {
         "active": "Aktív",
-        "actual": "Tényleges",
-        "converted": "konvertált"
+        "actual": "Nyitott",
+        "converted": "Átalakított"
     }
 }

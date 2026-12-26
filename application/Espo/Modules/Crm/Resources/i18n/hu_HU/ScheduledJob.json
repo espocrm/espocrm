@@ -1,8 +1,8 @@
 {
     "options": {
         "job": {
-            "ProcessMassEmail": "Küldjön e-maileket",
-            "ControlKnowledgeBaseArticleStatus": "A Tudásbázis-cikk állapota"
+            "ProcessMassEmail": "Tömeges e-mailek küldése",
+            "ControlKnowledgeBaseArticleStatus": "Tudásbáziscikkek állapotának kezelése"
         }
     }
 }

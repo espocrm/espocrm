@@ -1,16 +1,26 @@
 {
     "fields": {
-        "enabled": "Bekapcsolt",
-        "clientId": "Ügyfélazonosító",
-        "clientSecret": "Ügyfél titka",
+        "enabled": "Engedélyezve",
+        "clientId": "Kliensazonosító",
+        "clientSecret": "Klienstitok",
         "redirectUri": "Átirányítási URI",
-        "apiKey": "API kulcs"
+        "apiKey": "API-kulcs",
+        "siteKey": "Webhelykulcs",
+        "secretKey": "Titkos kulcs",
+        "scoreThreshold": "Pontszám küszöbértéke",
+        "mapId": "Térképazonosító"
     },
     "titles": {
-        "GoogleMaps": "Google térkép"
+        "GoogleMaps": "Google Térkép",
+        "GoogleReCaptcha": "Google reCAPTCHA"
     },
     "messages": {
         "selectIntegration": "Válasszon ki egy integrációt a menüből.",
-        "noIntegrations": "Nincs integráció."
+        "noIntegrations": "Nincs elérhető integráció."
+    },
+    "help": {
+        "GoogleReCaptcha": "A webhelykulcsot és a titkos kulcsot a [Google-tól](https://www.google.com/recaptcha/) szerezheti be.",
+        "Google": "**OAuth 2.0 hitelesítő adatok beszerzése a Google Developers Console-ból.**\n\nLátogasson el a [Google Developers Console](https://console.developers.google.com/project) oldalra az OAuth 2.0 hitelesítő adatok beszerzéséhez, például a kliensazonosítóhoz és a klienstitokhoz, amelyeket a Google és az EspoCRM alkalmazás is ismer.",
+        "GoogleMaps": "API-kulcsot [itt](https://developers.google.com/maps/documentation/javascript/get-api-key) szerezhet be."
     }
 }

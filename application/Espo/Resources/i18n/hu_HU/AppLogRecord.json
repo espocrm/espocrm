@@ -1,0 +1,15 @@
+{
+    "fields": {
+        "message": "Üzenet",
+        "code": "Kód",
+        "level": "Szint",
+        "exceptionClass": "Kivétel osztálya",
+        "file": "Fájl",
+        "line": "Sor",
+        "requestMethod": "Kérés metódusa",
+        "requestResourcePath": "Kért erőforrás útvonala"
+    },
+    "presetFilters": {
+        "errors": "Hibák"
+    }
+}

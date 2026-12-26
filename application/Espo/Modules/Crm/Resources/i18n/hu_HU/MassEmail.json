@@ -3,35 +3,35 @@
         "name": "Név",
         "status": "Állapot",
         "storeSentEmails": "Elküldött e-mailek tárolása",
-        "startAt": "Dátum kezdete",
-        "fromAddress": "Címtől",
-        "fromName": "Névből",
+        "startAt": "Kezdés dátuma",
+        "fromAddress": "Feladó címe",
+        "fromName": "Feladó neve",
         "replyToAddress": "Válaszcím",
-        "replyToName": "Válasznév",
+        "replyToName": "Válaszcím neve",
         "campaign": "Kampány",
         "emailTemplate": "E-mail sablon",
-        "inboundEmail": "Email fiók",
-        "targetLists": "Céllista",
-        "excludingTargetLists": "Céllista kivételével",
-        "optOutEntirely": "Teljesen kizárni",
+        "inboundEmail": "E-mail fiók",
+        "targetLists": "Céllisták",
+        "excludingTargetLists": "Kizárt céllisták",
+        "optOutEntirely": "Teljes leiratkozás",
         "smtpAccount": "SMTP-fiók"
     },
     "links": {
-        "targetLists": "Céllista",
-        "excludingTargetLists": "Céllista kivételével",
-        "queueItems": "Soros tételek",
+        "targetLists": "Céllisták",
+        "excludingTargetLists": "Kizárt céllisták",
+        "queueItems": "Várólista-elemek",
         "campaign": "Kampány",
         "emailTemplate": "E-mail sablon",
-        "inboundEmail": "Email fiók"
+        "inboundEmail": "E-mail fiók"
     },
     "options": {
         "status": {
-            "Draft": "vázlat",
-            "Pending": "Függőben levő",
+            "Draft": "Piszkozat",
+            "Pending": "Függőben",
             "In Process": "Folyamatban",
-            "Complete": "teljes",
+            "Complete": "Befejezett",
             "Canceled": "Törölve",
-            "Failed": "nem sikerült"
+            "Failed": "Sikertelen"
         }
     },
     "labels": {
@@ -42,17 +42,17 @@
         "group": "csoport"
     },
     "messages": {
-        "selectAtLeastOneTarget": "Válasszon legalább egy célt.",
-        "testSent": "Tesztelendő e-mail (ek) elküldése"
+        "selectAtLeastOneTarget": "Válasszon ki legalább egy célt.",
+        "testSent": "A teszt e-mail(ek) elküldve"
     },
     "tooltips": {
-        "optOutEntirely": "A leiratkozott címzettek e-mail címei ki lesz jelölve, és többé nem kapnak tömeges e-maileket.",
-        "targetLists": "Olyan célok, amelyeknek üzeneteket kell kapniuk.",
-        "excludingTargetLists": "Olyan célzások, amelyeknek nem kell üzeneteket kapnia.",
-        "storeSentEmails": "Az e-maileket a CRM tárolja."
+        "optOutEntirely": "A leiratkozott címzettek e-mail címei leiratkozottként lesznek megjelölve, és többé nem kapnak tömeges e-maileket.",
+        "targetLists": "Célok, amelyeknek üzenetet kell kapniuk.",
+        "excludingTargetLists": "Célok, amelyeknek nem kell üzenetet kapniuk.",
+        "storeSentEmails": "Az e-mailek a CRM-ben lesznek tárolva."
     },
     "presetFilters": {
-        "actual": "Tényleges",
-        "complete": "teljes"
+        "actual": "Aktív",
+        "complete": "Befejezett"
     }
 }

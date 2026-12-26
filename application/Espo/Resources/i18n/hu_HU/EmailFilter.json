@@ -1,27 +1,40 @@
 {
     "fields": {
-        "from": "Tól től",
-        "to": "Nak nek",
-        "subject": "Tantárgy",
-        "bodyContains": "A test tartalmaz",
-        "action": "Akció",
-        "isGlobal": "Globális"
+        "from": "Feladó",
+        "to": "Címzett",
+        "subject": "Tárgy",
+        "bodyContains": "A törzs tartalmazza",
+        "bodyContainsAll": "A törzs mindet tartalmazza",
+        "action": "Művelet",
+        "isGlobal": "Globális",
+        "emailFolder": "Mappa",
+        "groupEmailFolder": "Csoportos e-mail mappa",
+        "markAsRead": "Megjelölés olvasottként",
+        "skipNotification": "Értesítés kihagyása"
+    },
+    "links": {
+        "emailFolder": "Mappa",
+        "groupEmailFolder": "Csoportos e-mail mappa"
     },
     "labels": {
         "Create EmailFilter": "E-mail szűrő létrehozása",
-        "Emails": "e-mailek"
+        "Emails": "E-mailek"
     },
     "options": {
         "action": {
-            "Skip": "Figyelmen kívül hagyni",
-            "Move to Folder": "Tegye be a mappába"
+            "None": "Nincs",
+            "Skip": "Figyelmen kívül hagyás",
+            "Move to Folder": "Áthelyezés mappába",
+            "Move to Group Folder": "Áthelyezés csoportmappába"
         }
     },
     "tooltips": {
-        "name": "Adja meg a szűrőnek egy leíró nevet.",
-        "bodyContains": "Az e-mail teste tartalmazza a megadott szavakat vagy kifejezéseket.",
-        "from": "E-mailek küldése a megadott címről. Hagyja üresen, ha nem szükséges. Használhat helyettesítőt *.",
-        "to": "E-mailek küldése a megadott címre. Hagyja üresen, ha nem szükséges. Használhat helyettesítőt *.",
-        "isGlobal": "Ez a szűrő a rendszerbe érkező összes e-mailre vonatkozik."
+        "name": "Adjon a szűrőnek beszédes nevet.",
+        "subject": "Használjon helyettesítő karaktert (`*`): \n\n * `text*` – ezzel kezdődik: text\n * `*text*` – tartalmazza: text\n * `*text` – erre végződik: text",
+        "bodyContains": "Az e-mail törzse tartalmazza a megadott szavak vagy kifejezések bármelyikét.",
+        "bodyContainsAll": "Az e-mail törzse tartalmazza az összes megadott szót vagy kifejezést.",
+        "from": "A megadott címről küldött e-mailek lesznek szűrve. Hagyja üresen, ha nem szükséges. Használhat helyettesítő karaktert (`*`).",
+        "to": "A megadott címre küldött e-mailek lesznek szűrve. Hagyja üresen, ha nem szükséges. Használhat helyettesítő karaktert (`*`).",
+        "isGlobal": "A szűrő alkalmazása a rendszerbe érkező összes e-mailre."
     }
 }

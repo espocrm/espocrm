@@ -1,0 +1,43 @@
+{
+    "labels": {
+        "Create OAuthClient": "OAuth-kliens regisztrálása"
+    },
+    "fields": {
+        "status": "Állapot",
+        "clientType": "Kliens típusa",
+        "identifier": "Kliensazonosító",
+        "redirectUris": "Átirányítási URI-k",
+        "scopes": "Hatókörök"
+    },
+    "links": {
+        "secrets": "Klienstitkok"
+    },
+    "options": {
+        "clientType": {
+            "Confidential": "Bizalmas",
+            "Public": "Nyilvános"
+        },
+        "status": {
+            "Active": "Aktív",
+            "Inactive": "Inaktív"
+        }
+    },
+    "strings": {
+        "allow": "Hozzáférés engedélyezése",
+        "authorizationCodes": "Hitelesítési kódok",
+        "accessTokens": "Hozzáférési tokenek",
+        "refreshTokens": "Frissítő tokenek",
+        "revoke": "Visszavonás"
+    },
+    "scopeDescriptions": {
+        "Global": "Hozzáférés mindenhez.",
+        "GlobalAdmin": "Hozzáférés mindenhez (az adminisztrátori lehetőségek kivételével).",
+        "Admin": "Hozzáférés az adminisztrátori lehetőségekhez."
+    },
+    "tooltips": {
+        "scopes": "Speciális hatókörök:\n\n- `Global` – Minden lehetséges hatókört megad, az Admin kivételével.\n- `Admin` – Adminisztrátori lehetőségek. Csak adminisztrátorokra vonatkozik. Ha egy adminisztrátor nem rendelkezik ezzel a hatókörrel, az adminisztrátori lehetőségei megszűnnek."
+    },
+    "messages": {
+        "allowAccessInfo": "A(z) **{clientName}** hozzá szeretne férni ehhez: **{applicationName}**, mint *{username}*. A hozzáférés megadásával engedélyezi, hogy a(z) {clientName} hozzáférjen az alább felsorolt hatókörökhöz."
+    }
+}

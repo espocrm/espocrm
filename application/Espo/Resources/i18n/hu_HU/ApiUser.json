@@ -1,1 +1,6 @@
-{}
+{
+    "labels": {
+        "Create ApiUser": "API-felhasználó létrehozása",
+        "OpenAPI spec": "OpenAPI-specifikáció"
+    }
+}
