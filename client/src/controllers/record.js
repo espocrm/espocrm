@@ -340,7 +340,7 @@ class RecordController extends Controller {
         await new DefaultsPopulator().populate(model);
 
         if (options.attributes) {
-            model.set(options.attributes);
+            model.setMultiple(options.attributes);
         }
 
         this.prepareModelCreate(model, options);
