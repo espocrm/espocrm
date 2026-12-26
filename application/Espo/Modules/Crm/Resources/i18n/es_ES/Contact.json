@@ -2,7 +2,7 @@
     "fields": {
         "name": "Nombre",
         "emailAddress": "Correo",
-        "title": "Título de cuenta",
+        "title": "Cargo en la cuenta",
         "account": "Cuenta",
         "accounts": "Cuentas",
         "phoneNumber": "Teléfono",
@@ -10,7 +10,7 @@
         "doNotCall": "No llamar",
         "address": "Dirección",
         "opportunityRole": "Rol de Oportunidad",
-        "accountRole": "Título",
+        "accountRole": "Cargo",
         "description": "Descripción",
         "campaign": "Campaña",
         "targetLists": "Lista de objetivos",

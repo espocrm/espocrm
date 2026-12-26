@@ -26,7 +26,7 @@
         "sentFolder": "Carpeta de enviados",
         "storeSentEmails": "Almacenar correos enviados",
         "keepFetchedEmailsUnread": "Mantenga los correos recuperados como no leídos",
-        "connectedAt": "Conectado en",
+        "connectedAt": "Conectado el",
         "excludeFromReply": "Excluir de la respuesta",
         "useImap": "Obtener correos",
         "useSmtp": "Usar SMTP",

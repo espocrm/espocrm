@@ -10,7 +10,7 @@
         "sicCode": "Código SIC",
         "industry": "Industria",
         "type": "Tipo",
-        "contactRole": "Título",
+        "contactRole": "Cargo",
         "contactIsInactive": "Inactivo",
         "campaign": "Campaña",
         "targetLists": "Lista de objetivos",

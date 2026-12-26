@@ -15,7 +15,7 @@
         },
         "status": {
             "Pending": "Pendiente",
-            "Running": "Corriendo",
+            "Running": "En ejecución",
             "Success": "Éxito",
             "Failed": "Fallido"
         }

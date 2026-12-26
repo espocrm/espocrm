@@ -69,6 +69,8 @@
         "create": "Crear"
     },
     "messages": {
-        "changesAfterClearCache": "Todos los cambios en el control de acceso serán aplicados después de limpiar la caché"
+        "changesAfterClearCache": "Todos los cambios en el control de acceso serán aplicados después de limpiar la caché",
+        "cannotRemoveWithUsers": "No se puede eliminar el rol porque tiene usuarios.",
+        "cannotRemoveWithTeams": "No se puede eliminar el rol porque tiene equipos."
     }
 }

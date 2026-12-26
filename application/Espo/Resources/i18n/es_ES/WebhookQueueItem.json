@@ -5,7 +5,7 @@
         "target": "Objetivo",
         "data": "Datos",
         "status": "Estado",
-        "processedAt": "Procesado en",
+        "processedAt": "Procesado el",
         "attempts": "Intentos",
         "processAt": "Procesar el"
     },

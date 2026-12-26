@@ -18,8 +18,8 @@
     },
     "options": {
         "status": {
-            "Planned": "Planeadas",
-            "Held": "Celebradas",
+            "Planned": "Planeada",
+            "Held": "Celebrada",
             "Not Held": "Sin celebrar"
         },
         "direction": {

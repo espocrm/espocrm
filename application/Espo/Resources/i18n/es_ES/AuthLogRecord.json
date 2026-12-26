@@ -2,8 +2,8 @@
     "fields": {
         "username": "Nombre de usuario",
         "ipAddress": "Dirección IP",
-        "requestTime": "Tiempo de la solicitud",
-        "createdAt": "Solicitado en",
+        "requestTime": "Hora de la solicitud",
+        "createdAt": "Solicitado el",
         "isDenied": "Es denegado",
         "denialReason": "Motivo de denegación",
         "portal": "Portal",

@@ -14,7 +14,7 @@
         "storeSentEmails": "Almacenar correos enviados",
         "keepFetchedEmailsUnread": "Mantener los correos que se han obtenido sin leer",
         "emailFolder": "Poner en la carpeta",
-        "connectedAt": "Conectado en",
+        "connectedAt": "Conectado el",
         "useImap": "Obtener correos",
         "useSmtp": "Usar SMTP",
         "smtpHost": "Servidor SMTP",

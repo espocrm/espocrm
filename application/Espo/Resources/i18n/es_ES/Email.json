@@ -157,8 +157,8 @@
         "emailSent": "El correo ha sido enviado",
         "savedAsDraft": "Guardado como borrador",
         "removeSelectedRecordsConfirmation": "¿Está seguro de que desea eliminar los correos seleccionados?\n\nTambién se eliminarán para otros usuarios.",
-        "removeRecordConfirmation": "¿Estás seguro de que deseas eliminar el correo?\n\nTambién se eliminará para otros usuarios.",
-        "confirmInsertTemplate": "El cuerpo del correo se perderá. ¿Seguro que quieres insertar la plantilla?"
+        "removeRecordConfirmation": "¿Está seguro de que desea eliminar el correo?\n\nTambién se eliminará para otros usuarios.",
+        "confirmInsertTemplate": "El cuerpo del correo se perderá. ¿Está seguro de que desea insertar la plantilla?"
     },
     "presetFilters": {
         "sent": "Enviados",
