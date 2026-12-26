@@ -1,7 +1,7 @@
 {
     "labels": {
         "headerTitle": "EspoCRM Kurulumu",
-        "Main page title": "EspoCRM e Hoşgeldiniz",
+        "Main page title": "EspoCRM'ye Hoş Geldiniz",
         "Start page title": "Lisans Sözleşmesi",
         "Step1 page title": "Lisans Sözleşmesi",
         "License Agreement": "Lisans Sözleşmesi",
@@ -14,39 +14,50 @@
         "Finish page title": "Yükleme tamamlandı",
         "Congratulation! Welcome to EspoCRM": "Tebrikler! EspoCRM'i başarıyla yüklediniz.",
         "More Information": "Daha fazla bilgi için {BLOG} sayfamızı ziyaret edin, bizi {TWITTER} sayfasından takip edin. <br> <br> Herhangi bir öneri veya sorunuz varsa lütfen {FORUM} adresinden sorun.",
-        "share": "EspoCRM'i beğendiyseniz, arkadaşlarınıza önerin. Onlarında bu ürünü öğrenmelerini ve kullanmalarını sağlayın.",
+        "share": "EspoCRM'yi beğendiyseniz arkadaşlarınızla paylaşın. Bu üründen haberdar olmalarını sağlayın.",
         "blog": "Blog",
+        "twitter": "twitter",
+        "forum": "forum",
         "Installation Guide": "Kurulum Talimatları",
         "admin": "Yönetici",
+        "localhost": "localhost",
+        "port": "3306",
         "Locale": "Yerel Ayar",
         "Outbound Email Configuration": "Giden Eposta Yapılandırması",
+        "SMTP": "SMTP",
         "Start": "Başla",
         "Back": "Geri",
         "Next": "Sonraki",
-        "Go to EspoCRM": "EspoCRM sayfama git",
+        "Go to EspoCRM": "EspoCRM'ye git",
         "Re-check": "Tekrar Kontrol Et",
         "Version": "Sürüm",
         "Test settings": "Bağlantıyı Kontrol Et",
-        "Database Settings Description": "MySQL veritabanı bağlantı bilgilerinizi (hostname, kullanıcı adı ve şifre) girin. Localhost: 3306 gibi hostname için sunucu portunu belirtebilirsiniz.",
+        "Database Settings Description": "Veritabanı bağlantı bilgilerinizi girin. Sunucu adı için sunucu portunu belirtebilirsiniz, örneğin `localhost:3306`.",
         "Install": "Yükle",
         "SetupConfirmation page title": "Sistem gereksinimleri",
         "PHP Configuration": "PHP ayarları",
         "MySQL Configuration": "Veri tabanı ayarları",
-        "Permission Requirements": "Izin",
+        "Permission Requirements": "İzinler",
         "Configuration Instructions": "Yapılandırma Talimatları",
         "phpVersion": "PHP sürümü",
+        "requiredMysqlVersion": "MySQL sürümü",
+        "requiredMariadbVersion": "MariaDB sürümü",
+        "requiredPostgresqlVersion": "PostgreSQL sürümü",
         "dbHostName": "Sunucu Adı",
         "dbName": "Veritabanı adı",
         "dbUserName": "Veritabanı Kullanıcı Adı",
         "OK": "Tamam",
         "Success": "Başarılı",
         "Fail": "Başarısız",
-        "is recommended": "taviye edilirmi",
-        "extension is missing": "eksik Eklenti"
+        "is recommended": "tavsiye edilir",
+        "extension is missing": "uzantısı eksik",
+        "Crontab setup instructions": "Zamanlanmış işler çalıştırılmadan gelen epostalar, bildirimler ve hatırlatıcılar çalışmaz. {SETUP_INSTRUCTIONS} buradan okunabilir.",
+        "Setup instructions": "Kurulum talimatları"
     },
     "fields": {
         "Choose your language": "Dil seçin",
         "Database Name": "Veritabanı adı",
+        "Platform": "Platform",
         "Host Name": "Sunucu Adı",
         "Port": "Bağlantı Noktası",
         "smtpPort": "Bağlantı Noktası",
@@ -58,7 +69,7 @@
         "smtpPassword": "Şifre",
         "Confirm Password": "Şifrenizi Doğrulayın",
         "From Address": "Gönderen Adresi",
-        "From Name": "Kimden",
+        "From Name": "Gönderen Adı",
         "Is Shared": "Paylaşıldı",
         "Date Format": "Tarih Biçimi",
         "Time Format": "Saat Biçimi",
@@ -76,14 +87,15 @@
         "emailAddress": "Eposta"
     },
     "messages": {
-        "1045": "Erişim kullanıcı tarafından reddedildi",
+        "1045": "Kullanıcı için erişim reddedildi",
         "1049": "Bilinmeyen veritabanı",
         "2005": "Bilinmeyen MySQL sunucusu",
+        "Bad init Permission": "\"{*}\" dizini için izin reddedildi. Lütfen \"{*}\" için 775 iznini ayarlayın veya terminalde şu komutu çalıştırın: <pre>{C}</pre> İşleme izin verilmiyor mu? Şunu deneyin: <pre>{CSU}</pre>",
         "Some errors occurred!": "Bazı hatalar oluştu!",
         "phpVersion": "PHP sürümünüz EspoCRM tarafından desteklenmiyor, en az PHP {minVersion} sürümü olmalı",
         "requiredMysqlVersion": "MySQL sürümünüz EspoCRM tarafından desteklenmiyor, en az MySQL {minVersion} sürümü olmalı",
         "requiredMariadbVersion": "MariaDB sürümünüz EspoCRM tarafından desteklenmiyor, lütfen en az MariaDB {minVersion} sürümüne güncelleyin",
-        "The PHP extension was not found...": "<b>{extName}</b> PHP eklentisi bulunamadı...",
+        "The PHP extension was not found...": "PHP Hatası: <b>{extName}</b> eklentisi bulunamadı.",
         "All Settings correct": "Tüm ayarlar doğru",
         "Failed to connect to database": "Veritabanına bağlanma başarısız oldu",
         "PHP version": "PHP sürümü",
@@ -97,14 +109,37 @@
         "checkAjaxPermission error": "checkAjaxPermission hatası",
         "Ajax failed": "Beklenmeyen bir hata oluştu",
         "Cannot create user": "Kullanıcı oluşturulamıyor",
-        "Permission denied": "Erişim izni reddedildi",
-        "Permission denied to": "Erişim izni reddedildi",
+        "Permission denied": "İzin reddedildi",
+        "Permission denied to": "İzin reddedildi",
+        "permissionInstruction": "<br>Terminalde şu komutu çalıştırın:<pre><b>\"{C}\"</b></pre>",
+        "operationNotPermitted": "İşleme izin verilmiyor mu? Şunu deneyin: <br><br>{CSU}",
         "Can not save settings": "Ayarlar kayıt edilemiyor",
-        "Cannot save preferences": "Özellikler kayıt edilemiyor",
+        "Cannot save preferences": "Tercihler kaydedilemiyor",
         "Thousand Separator and Decimal Mark equal": "Bindelik ayraç ve ondalık ayraç aynı olamaz",
-        "extension": "{0} uzantı eksik",
+        "extension": "{0} uzantısı eksik",
         "option": "Önerilen değer {0}",
-        "mysqlSettingError": "EspoCRM, \"{NAME} \" ayarının {VALUE} olarak ayarlanmasını gerektiriyor"
+        "mysqlSettingError": "EspoCRM, \"{NAME}\" MySQL ayarının {VALUE} olarak ayarlanmasını gerektiriyor"
+    },
+    "options": {
+        "db driver": {
+            "mysqli": "MySQLi",
+            "pdo_mysql": "PDO MySQL"
+        },
+        "modRewriteTitle": {
+            "apache": "<h3>API Hatası: EspoCRM API kullanılamıyor.</h3><br>Yalnızca gerekli adımları uygulayın. Her adımdan sonra sorunun çözülüp çözülmediğini kontrol edin.",
+            "nginx": "<h3>API Hatası: EspoCRM API kullanılamıyor.</h3>",
+            "microsoft-iis": "<h3>API Hatası: EspoCRM API kullanılamıyor.</h3><br> Olası sorun: \"URL Rewrite\" devre dışı. Lütfen IIS sunucusunda \"URL Rewrite\" modülünü kontrol edip etkinleştirin",
+            "default": "<h3>API Hatası: EspoCRM API kullanılamıyor.</h3><br> Olası sorunlar: Rewrite modülü devre dışı. Lütfen sunucunuzda Rewrite modülünü (ör. Apache'de mod_rewrite) ve .htaccess desteğini kontrol edip etkinleştirin."
+        },
+        "modRewriteInstruction": {
+            "apache": {
+                "linux": "<br><br><h4>1. \"mod_rewrite\" modülünü etkinleştirin.</h4><i>mod_rewrite</i> modülünü etkinleştirmek için terminalde şu komutları çalıştırın:<br><br><pre>{APACHE1}</pre><hr><h4>2. Önceki adım işe yaramadıysa .htaccess desteğini etkinleştirmeyi deneyin.</h4> Sunucu yapılandırma ayarlarını ekleyin/düzenleyin: <code>{APACHE2_PATH1}</code> veya <code>{APACHE2_PATH2}</code> (veya <code>{APACHE2_PATH3}</code>):<br><br><pre>{APACHE2}</pre>\n Ardından terminalde şu komutu çalıştırın:<br><br><pre>{APACHE3}</pre><hr><h4>3. Önceki adım işe yaramadıysa RewriteBase yolunu eklemeyi deneyin.</h4><code>{API_PATH}.htaccess</code> dosyasını açın ve şu satırı:<br><br><pre>{APACHE4}</pre>Şununla değiştirin:<br><br><pre>{APACHE5}</pre><hr>Daha fazla bilgi için lütfen <a href=\"{APACHE_LINK}\" target=\"_blank\">EspoCRM için Apache sunucu yapılandırması</a> kılavuzunu ziyaret edin.<br><br>",
+                "windows": "<br><br> <h4>1. httpd.conf dosyasını bulun.</h4>Genellikle \"conf\", \"config\" veya benzer adlı bir klasörde bulunur.<br><br><h4>2. httpd.conf dosyasını düzenleyin.</h4> httpd.conf dosyasında <code>{WINDOWS_APACHE1}</code> satırını açıklama olmaktan çıkarın (satırın başındaki '#' işaretini kaldırın).<br><br><h4>3. Diğer parametreleri kontrol edin.</h4>Ayrıca <code>ClearModuleList</code> satırının açıklama olmaktan çıkarıldığını kontrol edin ve <code>AddModule mod_rewrite.c</code> satırının açıklama haline getirilmediğinden emin olun.\n"
+            },
+            "nginx": {
+                "linux": "<br> Bu kodu Nginx sunucu yapılandırma dosyanıza <code>{NGINX_PATH}</code> \"server\" bölümünün içine ekleyin:<br><br><pre>{NGINX}</pre> <br> Daha fazla bilgi için lütfen <a href=\"{NGINX_LINK}\" target=\"_blank\">EspoCRM için Nginx sunucu yapılandırması</a> kılavuzunu ziyaret edin.<br><br>"
+            }
+        }
     },
     "systemRequirements": {
         "requiredPhpVersion": "PHP sürümü",

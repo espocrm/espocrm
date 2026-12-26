@@ -11,12 +11,14 @@
         "description": "Açıklama",
         "inboundEmail": "Grup Eposta Hesabı",
         "lead": "Potansiyel",
-        "attachments": "Ekler"
+        "attachments": "Ekler",
+        "originalEmail": "Orijinal Eposta",
+        "isInternal": "Portalde Gizli"
     },
     "links": {
         "inboundEmail": "Grup Eposta Hesabı",
         "account": "Hesap",
-        "contact": "İletişim (Birincil)",
+        "contact": "Kişi (Birincil)",
         "Contacts": "Kişiler",
         "meetings": "Toplantılar",
         "calls": "Aramalar",
@@ -33,22 +35,24 @@
             "Pending": "Beklemede",
             "Closed": "Kapandı",
             "Rejected": "Reddedildi",
-            "Duplicate": "Kopyala"
+            "Duplicate": "Yinelenen"
         },
         "priority": {
             "Low": "Düşük",
+            "Normal": "Normal",
             "High": "Yüksek",
             "Urgent": "Acil"
         },
         "type": {
             "Question": "Soru",
-            "Incident": "Olay"
+            "Incident": "Olay",
+            "Problem": "Problem"
         }
     },
     "labels": {
-        "Create Case": "Dosya Oluştur",
-        "Close": "Kapalı",
-        "Reject": "Reddedildi",
+        "Create Case": "Olay Oluştur",
+        "Close": "Kapat",
+        "Reject": "Reddet",
         "Closed": "Kapalı",
         "Rejected": "Reddedildi"
     },

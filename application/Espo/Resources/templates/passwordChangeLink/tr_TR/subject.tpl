@@ -1,1 +1,1 @@
-Parola Talebini Değiştir
+Şifre Değiştirme İsteği

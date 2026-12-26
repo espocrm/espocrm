@@ -1,13 +1,13 @@
 {
     "fields": {
         "name": "Ad",
-        "account": "Firma",
+        "account": "Hesap",
         "stage": "Aşama",
         "amount": "Tutar",
         "probability": "Olasılık, %",
         "leadSource": "Potansiyel Kaynağı",
         "doNotCall": "Arama Yapma",
-        "closeDate": "Kapanış Tarii",
+        "closeDate": "Kapanış Tarihi",
         "contacts": "Kişiler",
         "contact": "Kişi (Birincil)",
         "description": "Açıklama",
@@ -15,8 +15,8 @@
         "amountWeightedConverted": "Ağırlıklı Tutar",
         "campaign": "Kampanya",
         "originalLead": "Orijinal Potansiyel",
-        "amountCurrency": "Döviz Tutarı",
-        "contactRole": "İlgili Rolü",
+        "amountCurrency": "Tutar Para Birimi",
+        "contactRole": "Kişi Rolü",
         "lastStage": "Son aşama"
     },
     "links": {
@@ -32,21 +32,22 @@
             "Qualification": "Yeterlilik",
             "Proposal": "Teklif",
             "Negotiation": "Görüşme",
-            "Needs Analysis": "Analiz Yapılmalı",
+            "Needs Analysis": "İhtiyaç Analizi",
             "Value Proposition": "Değer Önerisi",
-            "Id. Decision Makers": "Id. Karar Vericiler",
+            "Id. Decision Makers": "Karar Vericilerin Belirlenmesi",
             "Perception Analysis": "Algı Analizi",
+            "Proposal/Price Quote": "Teklif/Fiyat Teklifi",
             "Negotiation/Review": "Görüşme/İnceleme",
-            "Closed Won": "Kapalı Kazanç",
-            "Closed Lost": "Kapalı Kayıp"
+            "Closed Won": "Kapandı - Kazanıldı",
+            "Closed Lost": "Kapandı - Kaybedildi"
         }
     },
     "labels": {
         "Create Opportunity": "Fırsat Oluştur"
     },
     "presetFilters": {
-        "open": "Aç ",
+        "open": "Açık",
         "won": "Kazanıldı",
-        "lost": "Kayıp Edildi"
+        "lost": "Kaybedildi"
     }
 }

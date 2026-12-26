@@ -1,1 +1,1 @@
-<p>Bu <a href="{{link}}">{{link}}</a>'i takip ederek şifrenizi değiştirebilirsiniz. Bu benzersiz URL yakın zamanda geçersiz olacaktır.</p>
+<p>Şifrenizi şu bağlantıyı izleyerek değiştirebilirsiniz: <a href="{{link}}">{{link}}</a>. Bu benzersiz URL'in süresi yakında dolacaktır.</p>

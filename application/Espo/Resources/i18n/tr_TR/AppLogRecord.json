@@ -1,0 +1,15 @@
+{
+    "fields": {
+        "message": "Mesaj",
+        "code": "Kod",
+        "level": "Düzey",
+        "exceptionClass": "İstisna Sınıfı",
+        "file": "Dosya",
+        "line": "Satır",
+        "requestMethod": "İstek Yöntemi",
+        "requestResourcePath": "İstek Kaynak Yolu"
+    },
+    "presetFilters": {
+        "errors": "Hatalar"
+    }
+}

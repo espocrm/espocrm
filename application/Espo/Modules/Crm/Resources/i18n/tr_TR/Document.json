@@ -19,7 +19,7 @@
         "opportunities": "Fırsatlar",
         "folder": "Klasör",
         "leads": "Potansiyeller",
-        "contacts": "Rehber"
+        "contacts": "Kişiler"
     },
     "options": {
         "status": {
@@ -30,6 +30,8 @@
         },
         "type": {
             "Contract": "Kontrat",
+            "NDA": "Gizlilik Sözleşmesi (NDA)",
+            "EULA": "Son Kullanıcı Lisans Sözleşmesi (EULA)",
             "License Agreement": "Lisans Anlaşması"
         }
     },

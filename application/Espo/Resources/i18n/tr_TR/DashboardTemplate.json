@@ -1,6 +1,7 @@
 {
     "fields": {
-        "layout": "Düzen"
+        "layout": "Düzen",
+        "append": "Sona ekle (kullanıcının sekmelerini kaldırma)"
     },
     "labels": {
         "Create DashboardTemplate": "Şablon Oluştur",

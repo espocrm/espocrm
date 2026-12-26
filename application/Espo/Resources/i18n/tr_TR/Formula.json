@@ -1,1 +1,24 @@
-{}
+{
+    "labels": {
+        "Check Syntax": "Söz Dizimini Kontrol Et",
+        "Run": "Çalıştır"
+    },
+    "fields": {
+        "target": "Hedef",
+        "targetType": "Hedef Tipi",
+        "script": "Betik",
+        "output": "Çıktı",
+        "error": "Hata"
+    },
+    "messages": {
+        "runSuccess": "Başarıyla yürütüldü.",
+        "runError": "Hata.",
+        "checkSyntaxSuccess": "Söz dizimi doğru.",
+        "checkSyntaxError": "Söz dizimi hatası.",
+        "emptyScript": "Betik boş.",
+        "checkSyntaxErrorPosition": "Satır: `{line}`\nSütun: `{column}`"
+    },
+    "tooltips": {
+        "output": "Değerleri `output\\printLine` işleviyle yazdırın."
+    }
+}

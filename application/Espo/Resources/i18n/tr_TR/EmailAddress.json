@@ -1,7 +1,15 @@
 {
     "labels": {
         "Primary": "Birincil",
-        "Opted Out": "Pasif Bırakıldı",
+        "Opted Out": "Abonelikten Çıktı",
         "Invalid": "Geçersiz"
+    },
+    "fields": {
+        "optOut": "Abonelikten Çıktı",
+        "invalid": "Geçersiz",
+        "lower": "Küçük Harfli Ad"
+    },
+    "presetFilters": {
+        "orphan": "Sahipsiz"
     }
 }

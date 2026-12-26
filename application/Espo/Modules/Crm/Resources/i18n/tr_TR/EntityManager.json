@@ -6,6 +6,9 @@
         "canceledStatusList": "İptal Edilen Durumlar"
     },
     "tooltips": {
-        "completedStatusList": "Bir etkinliğin tamamlandığını belirleyen durum değerleri."
+        "activityStatusList": "Bir faaliyet kaydının Faaliyetler panelinde görüntülenmesi ve güncel kabul edilmesi gerektiğini belirleyen durum değerleri.",
+        "historyStatusList": "Bir faaliyet kaydının Geçmiş panelinde görüntülenmesi gerektiğini belirleyen durum değerleri.",
+        "completedStatusList": "Bir etkinliğin tamamlandığını belirleyen durum değerleri.",
+        "canceledStatusList": "Bir faaliyetin iptal edildiğini ve müsait/meşgul aralıklarında dikkate alınmayacağını belirleyen durum değerleri."
     }
 }

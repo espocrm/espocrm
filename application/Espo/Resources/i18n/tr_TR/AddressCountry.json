@@ -1,0 +1,20 @@
+{
+    "labels": {
+        "Create AddressCountry": "Adres Ülkesi Oluştur",
+        "Populate": "Doldur"
+    },
+    "fields": {
+        "code": "Kod",
+        "isPreferred": "Tercih Edilen"
+    },
+    "tooltips": {
+        "code": "ISO 3166-1 alpha-2 kodu.",
+        "isPreferred": "Tercih edilen ülkeler seçim listesinde ilk sırada görünür."
+    },
+    "messages": {
+        "confirmPopulateDefaults": "Mevcut tüm ülkeler silinecek ve varsayılan ülke listesi oluşturulacak. Bu işlem geri alınamaz.\n\nEmin misiniz?"
+    },
+    "strings": {
+        "populateDefaults": "Varsayılan ülke listesiyle doldur"
+    }
+}

@@ -1,0 +1,1 @@
+Eposta alındı: [{{entityType}}] {{name}}

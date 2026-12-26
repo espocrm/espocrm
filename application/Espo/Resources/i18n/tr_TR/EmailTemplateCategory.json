@@ -1,11 +1,11 @@
 {
     "labels": {
-        "Create EmailTemplateCategory": "Sınıf Oluştur",
-        "Manage Categories": "Sınıf Yönetimi",
+        "Create EmailTemplateCategory": "Kategori Oluştur",
+        "Manage Categories": "Kategorileri Yönet",
         "EmailTemplates": "Eposta Şablonları"
     },
     "fields": {
-        "order": "Sipariş",
+        "order": "Sıra",
         "childList": "Alt Liste"
     },
     "links": {

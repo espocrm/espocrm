@@ -1,11 +1,11 @@
 {
     "fields": {
         "name": "Ad",
-        "parent": "Üst Seçenek",
+        "parent": "Üst Kayıt",
         "status": "Durum",
         "dateStart": "Başlangıç Tarihi",
         "dateEnd": "Bitiş Tarihi",
-        "direction": "Yönlendirme",
+        "direction": "Yön",
         "duration": "Süre",
         "description": "Açıklama",
         "users": "Kullanıcılar",
@@ -13,13 +13,14 @@
         "leads": "Potansiyeller",
         "reminders": "Hatırlatıcılar",
         "account": "Hesap",
-        "acceptanceStatus": "Kabul Durumu"
+        "acceptanceStatus": "Kabul Durumu",
+        "uid": "UID"
     },
     "options": {
         "status": {
             "Planned": "Planlanmış",
-            "Held": "Elde Tutulanlar",
-            "Not Held": "Elde Tutulmayanlar"
+            "Held": "Gerçekleşti",
+            "Not Held": "Gerçekleşmedi"
         },
         "direction": {
             "Outbound": "Giden",
@@ -28,23 +29,23 @@
         "acceptanceStatus": {
             "None": "Yok",
             "Accepted": "Kabul edilmiş",
-            "Declined": "Red edilmiş",
-            "Tentative": "Geçici"
+            "Declined": "Reddedilmiş",
+            "Tentative": "Belki"
         }
     },
     "massActions": {
-        "setHeld": "Düzenlendi",
-        "setNotHeld": "Düzenlenmedi olarak ayarla"
+        "setHeld": "Gerçekleşti Olarak İşaretle",
+        "setNotHeld": "Gerçekleşmedi Olarak İşaretle"
     },
     "labels": {
         "Create Call": "Arama Oluştur",
-        "Set Held": "SET HELDXXX",
-        "Set Not Held": "SET NOT HELD XXXX",
+        "Set Held": "Gerçekleşti Olarak İşaretle",
+        "Set Not Held": "Gerçekleşmedi Olarak İşaretle",
         "Send Invitations": "Davetiye Gönder"
     },
     "presetFilters": {
         "planned": "Planlandı",
-        "held": "Düzenlendi",
+        "held": "Gerçekleşti",
         "todays": "Bugünün"
     }
 }

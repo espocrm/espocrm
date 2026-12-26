@@ -5,13 +5,13 @@
     "options": {
         "operators": {
             "equals": "Eşittir",
-            "notEquals": "eşit değil",
-            "greaterThan": "büyük",
-            "lessThan": "küçük",
+            "notEquals": "Eşit Değildir",
+            "greaterThan": "Büyüktür",
+            "lessThan": "Küçüktür",
             "greaterThanOrEquals": "Büyüktür Veya Eşittir",
             "lessThanOrEquals": "Küçüktür Veya Eşittir",
-            "in": " İçinde",
-            "notIn": "dışında",
+            "in": "İçinde",
+            "notIn": "İçinde Değil",
             "inPast": "Geçmişte",
             "inFuture": "Gelecekte",
             "isToday": "Bugün",
@@ -22,7 +22,15 @@
             "contains": "İçeren",
             "has": "İçeren",
             "notContains": "İçermez",
-            "notHas": "İçermez"
+            "notHas": "İçermez",
+            "startsWith": "İle Başlar",
+            "endsWith": "İle Biter",
+            "matches": "Eşleşir (düzenli ifade)"
         }
+    },
+    "fields": {
+        "localField": "Yerel Alan",
+        "foreignField": "Harici Alan",
+        "matchRequired": "Eşleşme Zorunlu"
     }
 }

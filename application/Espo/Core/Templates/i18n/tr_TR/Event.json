@@ -1,11 +1,14 @@
 {
     "fields": {
         "parent": "Üst",
-        "dateStart": "Başlangıç ​​Tarihi",
-        "dateEnd": "Son Tarih",
-        "duration": "Süre ",
-        "status": "Durum ",
-        "reminders": "Hatırlatıcılar"
+        "dateStart": "Başlangıç Tarihi",
+        "dateEnd": "Bitiş Tarihi",
+        "duration": "Süre",
+        "status": "Durum",
+        "reminders": "Hatırlatıcılar",
+        "dateStartDate": "Başlangıç Tarihi (bütün gün)",
+        "dateEndDate": "Bitiş Tarihi (bütün gün)",
+        "isAllDay": "Tüm Gün mü?"
     },
     "links": {
         "parent": "Üst"
@@ -13,24 +16,24 @@
     "options": {
         "status": {
             "Planned": "Planlandı",
-            "Held": "Düzenlenen",
-            "Not Held": "Düzenlenmedi"
+            "Held": "Gerçekleşti",
+            "Not Held": "Gerçekleşmedi"
         }
     },
     "labels": {
         "Create {entityType}": "{entityTypeTranslated} oluştur",
-        "Schedule {entityType}": "Zamanlama {entityTypeTranslated}",
-        "Log {entityType}": "{entityTypeTranslated} günlüğünü kaydet",
-        "Set Held": "Düzenlendi",
-        "Set Not Held": "Düzenlenmedi olarak ayarla"
+        "Schedule {entityType}": "{entityTypeTranslated} Planla",
+        "Log {entityType}": "{entityTypeTranslated} Kaydet",
+        "Set Held": "Gerçekleşti Olarak İşaretle",
+        "Set Not Held": "Gerçekleşmedi Olarak İşaretle"
     },
     "massActions": {
-        "setHeld": "Düzenlendi",
-        "setNotHeld": "Düzenlenmedi olarak ayarla"
+        "setHeld": "Gerçekleşti Olarak İşaretle",
+        "setNotHeld": "Gerçekleşmedi Olarak İşaretle"
     },
     "presetFilters": {
         "planned": "Planlandı",
-        "held": "Düzenlenen",
+        "held": "Gerçekleşti",
         "todays": "Bugünün"
     }
 }

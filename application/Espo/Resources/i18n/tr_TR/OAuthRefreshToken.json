@@ -1,0 +1,25 @@
+{
+    "fields": {
+        "hash": "Hash",
+        "status": "Durum",
+        "client": "İstemci",
+        "user": "Kullanıcı",
+        "accessToken": "Erişim Belirteci",
+        "expiresAt": "Sona Erme Tarihi"
+    },
+    "links": {
+        "accessToken": "Erişim Belirteci",
+        "client": "İstemci",
+        "user": "Kullanıcı"
+    },
+    "options": {
+        "status": {
+            "Active": "Etkin",
+            "Revoked": "Geçersiz Kılındı",
+            "Expired": "Süresi Doldu"
+        }
+    },
+    "massActions": {
+        "revoke": "Geçersiz Kıl"
+    }
+}

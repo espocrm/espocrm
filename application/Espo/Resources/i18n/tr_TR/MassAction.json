@@ -1,1 +1,17 @@
-{}
+{
+    "fields": {
+        "status": "Durum",
+        "processedCount": "İşlenen Sayısı"
+    },
+    "options": {
+        "status": {
+            "Pending": "Bekliyor",
+            "Running": "Çalışıyor",
+            "Success": "Başarılı",
+            "Failed": "Başarısız"
+        }
+    },
+    "messages": {
+        "infoText": "Toplu işlem, cron tarafından arka planda işleniyor. Tamamlanması biraz zaman alabilir. Bu pencereyi kapatmak yürütme sürecini etkilemez."
+    }
+}

@@ -3,7 +3,8 @@
         "Dynamic Logic": "Dinamik Mantık",
         "Name": "Ad",
         "Label": "Etiket",
-        "Type": "Tip"
+        "Type": "Tip",
+        "View Details": "Detayları Görüntüle"
     },
     "options": {
         "dateTimeDefault": {
@@ -24,7 +25,7 @@
             "javascript: return this.dateTime.getDateTimeShiftedFromNow(10, 'hours', 15);": "+10 Saat",
             "javascript: return this.dateTime.getDateTimeShiftedFromNow(11, 'hours', 15);": "+11 Saat",
             "javascript: return this.dateTime.getDateTimeShiftedFromNow(12, 'hours', 15);": "+12 Saat",
-            "javascript: return this.dateTime.getDateTimeShiftedFromNow(1, 'days', 15);": "+1 Gün ",
+            "javascript: return this.dateTime.getDateTimeShiftedFromNow(1, 'days', 15);": "+1 Gün",
             "javascript: return this.dateTime.getDateTimeShiftedFromNow(2, 'days', 15);": "+2 Gün",
             "javascript: return this.dateTime.getDateTimeShiftedFromNow(3, 'days', 15);": "+3 Gün",
             "javascript: return this.dateTime.getDateTimeShiftedFromNow(4, 'days', 15);": "+4 Gün",
@@ -33,7 +34,7 @@
             "javascript: return this.dateTime.getDateTimeShiftedFromNow(1, 'week', 15);": "+1 Hafta"
         },
         "dateDefault": {
-            "": "Yok ",
+            "": "Yok",
             "javascript: return this.dateTime.getToday();": "Bugün",
             "javascript: return this.dateTime.getDateShiftedFromToday(1, 'days');": "+1 Gün",
             "javascript: return this.dateTime.getDateShiftedFromToday(2, 'days');": "+2 Gün",
@@ -45,6 +46,7 @@
             "javascript: return this.dateTime.getDateShiftedFromToday(8, 'days');": "+8 Gün",
             "javascript: return this.dateTime.getDateShiftedFromToday(9, 'days');": "+9 Gün",
             "javascript: return this.dateTime.getDateShiftedFromToday(10, 'days');": "+10 Gün",
+            "javascript: return this.dateTime.getDateShiftedFromToday(30, 'days');": "+30 Gün",
             "javascript: return this.dateTime.getDateShiftedFromToday(1, 'weeks');": "+1 Hafta",
             "javascript: return this.dateTime.getDateShiftedFromToday(2, 'weeks');": "+2 Hafta",
             "javascript: return this.dateTime.getDateShiftedFromToday(3, 'weeks');": "+3 Hafta",
@@ -60,21 +62,58 @@
             "javascript: return this.dateTime.getDateShiftedFromToday(10, 'months');": "+10 Ay",
             "javascript: return this.dateTime.getDateShiftedFromToday(11, 'months');": "+11 Ay",
             "javascript: return this.dateTime.getDateShiftedFromToday(1, 'year');": "+1 Yıl"
+        },
+        "barcodeType": {
+            "EAN13": "EAN-13",
+            "EAN8": "EAN-8",
+            "EAN5": "EAN-5",
+            "EAN2": "EAN-2",
+            "UPC": "UPC (A)",
+            "UPCE": "UPC (E)",
+            "pharmacode": "Pharmacode",
+            "QRcode": "QR kodu"
+        },
+        "globalRestrictions": {
+            "forbidden": "Yasak",
+            "internal": "Dahili",
+            "onlyAdmin": "Yalnızca yönetici",
+            "readOnly": "Salt okunur",
+            "nonAdminReadOnly": "Yönetici olmayanlar için salt okunur"
         }
     },
     "tooltips": {
-        "audited": "Güncellemeler akış olarak kaydedilecek.",
+        "notLockable": "Etkinleştirilirse, kayıt kilitliyken bu alan düzenlenebilir kalır.",
+        "imageCapture": "Görüntü verilerini yakalamak için hangi kameranın kullanılacağını belirtir.",
+        "optionsReference": "Başka bir alanın seçeneklerini yeniden kullanın.",
+        "currencyDecimal": "Decimal veritabanı türünü kullanın. Uygulamada değerler dize olarak temsil edilir. Hassasiyet gerekiyorsa bu parametreyi işaretleyin.",
+        "cutHeight": "Belirtilen değerden daha yüksek metin kesilir ve 'daha fazla göster' düğmesi görüntülenir.",
+        "urlStrip": "Protokolü ve sondaki eğik çizgiyi kaldırır.",
+        "audited": "Güncellemeler akışa kaydedilecek.",
         "required": "Alan zorunlu olacak. Boş bırakılamaz.",
         "default": "Değer, oluşturulduğunda varsayılan olarak ayarlanır.",
         "min": "Min kabul edilebilir değer.",
         "max": "Maksimum kabul edilebilir değer.",
-        "seeMoreDisabled": "Kontrol edilmediyse, uzun metinler kısaltılacaktır.",
-        "lengthOfCut": "Metin ne kadar önce kesilebilir?",
+        "seeMoreDisabled": "İşaretlenmezse uzun metinler kısaltılır.",
+        "lengthOfCut": "Metnin kesilmeden önce ne kadar uzun olabileceği.",
         "maxLength": "Maksimum kabul edilebilir metin uzunluğu.",
         "before": "Tarih değeri belirtilen alanın tarih değerinden önce olmalıdır.",
         "after": "Tarih değeri, belirtilen alanın tarih değerinden sonra olmalıdır.",
         "readOnly": "Alan değeri kullanıcı tarafından belirlenemez. Ancak formülle hesaplanabilir.",
-        "maxFileSize": "Boş veya 0 ise limit yoktur."
+        "readOnlyAfterCreate": "Alan değeri yeni bir kayıt oluşturulurken belirtilebilir. Sonrasında alan salt okunur olur. Yine de formülle hesaplanabilir.",
+        "preview": "Önizleme düğmesini gösterir. Markdown etkinse geçerlidir.",
+        "fileAccept": "Hangi dosya türlerinin kabul edileceği. Özel öğeler eklemek mümkündür.",
+        "barcodeLastChar": "EAN-13 türü için.",
+        "maxFileSize": "Boş veya 0 ise limit yoktur.",
+        "conversionDisabled": "Para birimi dönüştürme işlemi bu alana uygulanmaz.",
+        "pattern": "Alan değerini kontrol etmek için kullanılacak düzenli ifade. Bir ifade tanımlayın veya önceden tanımlanmış birini seçin.",
+        "options": "Olası değerlerin ve etiketlerinin listesi.",
+        "itemsEditable": "Öğeler düzenlenebilir. Yalnızca seçenek belirtilmemişse geçerlidir.",
+        "optionsArray": "Olası değerlerin ve etiketlerinin listesi. Boşsa, alan özel değerler girilmesine izin verir.",
+        "maxCount": "Seçilmesine izin verilen maksimum öğe sayısı.",
+        "displayAsList": "Her öğe yeni bir satırda.",
+        "optionsVarchar": "Otomatik tamamlama değerlerinin listesi.",
+        "linkReadOnly": "Alan değeri kullanıcı tarafından belirlenemez. Ancak formülle hesaplanabilir.\n\nBu ayrıca ilişki panellerinden ilgili kayıt oluşturabilmeyi de devre dışı bırakır.",
+        "relateOnImport": "Bu alanla içe aktarırken, kayıt eşleşen harici kayıtla otomatik olarak ilişkilendirilir. Bu işlevi yalnızca harici alan benzersiz kabul ediliyorsa kullanın."
     },
     "fieldParts": {
         "address": {
@@ -86,9 +125,10 @@
             "map": "Harita"
         },
         "personName": {
-            "salutation": "Selamlama",
-            "first": "İlk",
-            "last": "Son"
+            "salutation": "Hitap",
+            "first": "Ad",
+            "middle": "İkinci Ad",
+            "last": "Soyad"
         },
         "currency": {
             "converted": "(Çevrilmiş)",
@@ -99,13 +139,45 @@
         }
     },
     "fieldInfo": {
+        "varchar": "Tek satırlık metin.",
+        "decimal": "Sabit noktalı hassasiyete sahip ondalık sayı.",
+        "enum": "Seçim kutusu, yalnızca bir değer seçilebilir.",
+        "text": "Markdown destekli çok satırlı metin.",
+        "date": "Saat içermeyen tarih.",
+        "datetime": "Tarih ve saat",
+        "currency": "Para birimi değeri. Para birimi kodu içeren ondalıklı sayı.",
+        "int": "Tam sayı.",
+        "float": "Ondalık kısmı olan sayı.",
+        "bool": "Onay kutusu. İki olası değer: doğru ve yanlış.",
+        "multiEnum": "Değer listesi, birden fazla değer seçilebilir. Liste sıralıdır.",
+        "checklist": "Onay kutuları listesi.",
+        "array": "Değer listesi, Çoklu Enum alanına benzer.",
+        "address": "Sokak, şehir, bölge, posta kodu ve ülke içeren adres.",
+        "url": "Bağlantıları depolamak için.",
         "urlMultiple": "Çoklu bağlantı.",
-        "email": "Parametreleriyle birlikte bir dizi eposta adresi: Devre dışı bırakıldı, Geçersiz, Öncelikli.",
-        "phone": "Parametreleriyle birlikte bir dizi telefon numarası: Tür, Devre Dışı Bırakılmış, Geçersiz, Öncelikli."
+        "wysiwyg": "HTML destekli metin.",
+        "file": "Dosya yüklemek için.",
+        "image": "Resim yüklemek için.",
+        "attachmentMultiple": "Birden fazla dosya yüklemeye izin verir.",
+        "number": "Olası bir ön eke ve belirli bir uzunluğa sahip, dize türünde otomatik artan numara.",
+        "autoincrement": "Oluşturulan, salt okunur, otomatik artan tam sayı.",
+        "barcode": "Barkod. PDF'e yazdırılabilir.",
+        "email": "Parametreleriyle birlikte bir dizi eposta adresi: Abonelikten çıktı, Geçersiz, Birincil.",
+        "phone": "Parametreleriyle birlikte bir dizi telefon numarası: Tür, Abonelikten çıktı, Geçersiz, Birincil.",
+        "foreign": "İlgili kaydın bir alanı. Salt okunur.",
+        "link": "Belongs-To (çoka bir veya bire bir) ilişkisiyle bağlı kayıt.",
+        "linkParent": "Belongs-To-Parent ilişkisiyle bağlı kayıt. Farklı varlık türlerinden olabilir.",
+        "linkMultiple": "Has-Many (çoka çok veya bire çok) ilişkisiyle bağlı kayıtlar kümesi. Tüm ilişkilerin çoklu bağlantı alanı yoktur. Yalnızca Çoklu Bağlantı parametreleri etkinleştirilmiş olanlarda bulunur."
     },
     "messages": {
+        "fieldCreatedAddToLayouts": "Alan oluşturuldu. Artık [düzenlere]({link}) ekleyebilirsiniz",
+        "confirmRemove": "*{field}* alanını kaldırmak istediğinizden emin misiniz?\n\nAlanın kaldırılması verileri veritabanından silmez. Tam onarım (hard rebuild) çalıştırırsanız veriler veritabanından silinir.",
         "fieldNameIsNotAllowed": "'{field}' alan adına izin verilmiyor.",
         "fieldAlreadyExists": "'{field}' alanı '{entityType}' içinde zaten mevcut.",
-        "linkWithSameNameAlreadyExists": "'{field}' adlı bağlantı '{entityType}' içinde zaten mevcut."
+        "linkWithSameNameAlreadyExists": "'{field}' adlı bağlantı '{entityType}' içinde zaten mevcut.",
+        "namingFieldLinkConflict": "'{field}' adı bir bağlantıyla çakışıyor."
+    },
+    "otherFields": {
+        "attributes": "Öznitelikler"
     }
 }

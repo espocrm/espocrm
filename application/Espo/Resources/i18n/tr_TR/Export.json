@@ -2,8 +2,30 @@
     "fields": {
         "exportAllFields": "Tüm alanları dışa aktar",
         "fieldList": "Alan Listesi",
+        "format": "Biçim",
+        "status": "Durum",
         "xlsxLite": "Hafif",
-        "xlsxRecordLinks": "Bağlantıları Kaydet",
+        "xlsxRecordLinks": "Kayıt Bağlantıları",
         "xlsxTitle": "Başlık"
+    },
+    "options": {
+        "format": {
+            "csv": "CSV",
+            "xlsx": "XLSX · Elektronik Tablo"
+        },
+        "status": {
+            "Pending": "Bekliyor",
+            "Running": "Çalışıyor",
+            "Success": "Başarılı",
+            "Failed": "Başarısız"
+        }
+    },
+    "tooltips": {
+        "xlsxLite": "Çok daha az bellek tüketir. Çok sayıda kayıt dışa aktarılıyorsa önerilir.",
+        "xlsxTitle": "Başlığı ve geçerli tarihi üst kısımda yazdır."
+    },
+    "messages": {
+        "exportProcessed": "Dışa aktarma işlendi. [Dosyayı]({url}) indirin.",
+        "infoText": "Dışa aktarma, cron tarafından arka planda işleniyor. Tamamlanması biraz zaman alabilir. Bu pencereyi kapatmak yürütme sürecini etkilemez."
     }
 }

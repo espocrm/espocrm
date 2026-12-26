@@ -1,0 +1,20 @@
+{
+    "fields": {
+        "code": "Kod",
+        "status": "Durum",
+        "label": "Etiket",
+        "symbol": "Sembol",
+        "isBase": "Temel mi?",
+        "rate": "Kur",
+        "rateDate": "Kur Tarihi"
+    },
+    "links": {
+        "rates": "Kurlar"
+    },
+    "options": {
+        "status": {
+            "Active": "Etkin",
+            "Inactive": "Pasif"
+        }
+    }
+}

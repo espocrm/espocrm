@@ -1,16 +1,22 @@
 {
     "labels": {
-        "Create Webhook": "Web Oltası Oluştur"
+        "Create Webhook": "Webhook Oluştur"
     },
     "fields": {
         "event": "Etkinlik",
+        "url": "URL",
         "isActive": "Etkin mi?",
         "user": "API Kullanıcısı",
         "entityType": "Varlık Türü",
         "field": "Alan",
-        "secretKey": "Gizli Anahtar"
+        "secretKey": "Gizli Anahtar",
+        "skipOwn": "Kendi Olaylarını Atla"
     },
     "links": {
-        "user": "Kullanıcı"
+        "user": "Kullanıcı",
+        "queueItems": "Kuyruk Öğeleri"
+    },
+    "tooltips": {
+        "skipOwn": "Olay, webhook sahibi kullanıcı tarafından başlatıldıysa gönderme."
     }
 }

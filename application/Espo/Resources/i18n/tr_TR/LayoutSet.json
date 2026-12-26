@@ -1,1 +1,9 @@
-{}
+{
+    "fields": {
+        "layoutList": "Düzenler"
+    },
+    "labels": {
+        "Create LayoutSet": "Düzen Seti Oluştur",
+        "Edit Layouts": "Düzenleri Düzenle"
+    }
+}

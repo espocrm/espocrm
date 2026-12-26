@@ -1,0 +1,13 @@
+{
+    "labels": {
+        "Create PipelineStage": "Aşama Oluştur"
+    },
+    "fields": {
+        "order": "Sıra",
+        "pipeline": "Süreç Hattı",
+        "mappedStatus": "Eşlenen Durum"
+    },
+    "links": {
+        "pipeline": "Süreç Hattı"
+    }
+}

@@ -1,0 +1,27 @@
+{
+    "fields": {
+        "identifier": "Tanımlayıcı",
+        "status": "Durum",
+        "client": "İstemci",
+        "user": "Kullanıcı",
+        "expiresAt": "Sona Erme Tarihi",
+        "scopes": "Kapsamlar"
+    },
+    "links": {
+        "client": "İstemci",
+        "user": "Kullanıcı"
+    },
+    "options": {
+        "status": {
+            "Active": "Etkin",
+            "Revoked": "Geçersiz Kılındı",
+            "Expired": "Süresi Doldu"
+        }
+    },
+    "massActions": {
+        "revoke": "Geçersiz Kıl"
+    },
+    "messages": {
+        "massRevokeDone": "{count} geçersiz kılındı"
+    }
+}

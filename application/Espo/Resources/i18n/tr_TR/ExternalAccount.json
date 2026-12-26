@@ -1,6 +1,11 @@
 {
     "labels": {
         "Connect": "Bağlan",
+        "Disconnect": "Bağlantıyı Kes",
+        "Disconnected": "Bağlantı Kesildi",
         "Connected": "Bağlandı"
+    },
+    "messages": {
+        "externalAccountNoConnectDisabled": "'{integration}' entegrasyonunun harici hesabı, bağlantı kurulamadığı için devre dışı bırakıldı."
     }
 }

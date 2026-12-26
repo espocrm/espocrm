@@ -1,8 +1,8 @@
 {
     "fields": {
         "title": "Başlık",
-        "dateFrom": "Başlangıç Tarih",
-        "dateTo": "Bitiş Tarih",
+        "dateFrom": "Başlangıç Tarihi",
+        "dateTo": "Bitiş Tarihi",
         "autorefreshInterval": "Sürekli-Tazeleme Aralığı",
         "displayRecords": "Kayıtları Göster",
         "isDoubleHeight": "Yükseklik 2x",
@@ -15,10 +15,12 @@
         "sortBy": "Sırala (alan)",
         "sortDirection": "Sırala (yön)",
         "expandedLayout": "Yerleşim",
-        "url": "UTL",
+        "skipOwn": "Kendi kayıtlarımı gösterme",
+        "url": "URL",
         "dateFilter": "Tarih Filtresi",
         "text": "Metin",
-        "folder": "Klasör"
+        "folder": "Klasör",
+        "includeShared": "Paylaşılanları Dahil Et"
     },
     "options": {
         "mode": {
@@ -28,9 +30,20 @@
             "basicDay": "Gün",
             "agendaDay": "Gün (ajanda)",
             "timeline": "Zaman çizelgesi"
+        },
+        "sortDirection": {
+            "asc": "Artan",
+            "desc": "Azalan"
         }
     },
     "messages": {
-        "selectEntityType": "Gösterge paneli ayarlarından varlık tipini seçin"
+        "selectEntityType": "Gösterge seçeneklerinden varlık türünü seçin."
+    },
+    "tooltips": {
+        "skipOwn": "Kullanıcı hesabınız tarafından yapılan işlemler görüntülenmez."
+    },
+    "otherFields": {
+        "soft": "Yumuşak Renk",
+        "small": "Küçük Yazı Tipi"
     }
 }

@@ -1,5 +1,24 @@
 {
     "fields": {
+        "type": "Tip",
+        "validationFailures": "Doğrulama Hataları",
+        "import": "İçe Aktarma",
+        "rowIndex": "Satır Dizini",
+        "exportRowIndex": "Dışa Aktarma Satır Dizini",
+        "lineNumber": "Satır Numarası",
+        "exportLineNumber": "Dışa Aktarma Satır Numarası",
+        "row": "Satır",
         "entityType": "Varlık Türü"
+    },
+    "options": {
+        "type": {
+            "Validation": "Doğrulama",
+            "Access": "Erişim",
+            "Not-Found": "Bulunamadı"
+        }
+    },
+    "tooltips": {
+        "lineNumber": "Orijinal CSV'deki satır numarası.",
+        "exportLineNumber": "Dışa aktarılan CSV'deki satır numarası."
     }
 }

@@ -1,16 +1,23 @@
 {
     "fields": {
         "status": "Durum",
-        "executeTime": "Burda Çalıştır",
+        "executeTime": "Çalıştırılacağı Zaman",
+        "executedAt": "Çalıştırıldığı Zaman",
         "startedAt": "Başlangıç",
         "attempts": "Kalan Hak",
         "failedAttempts": "Başarısız denemeler",
-        "scheduledJob": "İş planla",
-        "scheduledJobJob": "Zamanlanmış Görev Adı",
+        "scheduledJob": "Zamanlanmış İş",
+        "scheduledJobJob": "Zamanlanmış İş Adı",
         "data": "Veri",
+        "targetType": "Hedef Tipi",
+        "targetId": "Hedef Kimliği",
         "number": "Numara",
         "queue": "Kuyruk",
-        "job": "Görev"
+        "group": "Grup",
+        "className": "Sınıf Adı",
+        "targetGroup": "Hedef Grup",
+        "job": "İş",
+        "pid": "PID"
     },
     "options": {
         "status": {

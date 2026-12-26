@@ -2,27 +2,39 @@
     "fields": {
         "name": "Ad",
         "status": "Durum",
+        "isHtml": "HTML",
         "body": "Mesaj",
         "subject": "Konu",
-        "attachments": "Dosya Ekle",
+        "attachments": "Ekler",
         "oneOff": "Bir defalık",
-        "category": "Sınıf"
+        "category": "Kategori",
+        "insertField": "Yer Tutucular"
     },
     "labels": {
         "Create EmailTemplate": "Eposta Şablonu Oluştur",
         "Info": "Bilgi",
         "Available placeholders": "Kullanılabilir yer tutucular"
     },
+    "options": {
+        "status": {
+            "Active": "Etkin",
+            "Inactive": "Pasif"
+        }
+    },
+    "messages": {
+        "infoText": "Kullanılabilir yer tutucular:\n\n{optOutUrl} &#8211; abonelikten çıkma bağlantısının URL'i;\n\n{optOutLink} &#8211; abonelikten çıkma bağlantısı."
+    },
     "tooltips": {
-        "oneOff": "Taslağı sadece bir defa kullanacaksanız işaretleyiniz. Ör. toplu posta için"
+        "oneOff": "Bu şablonu yalnızca bir kez kullanacaksanız işaretleyin. Örn. Toplu Eposta için."
     },
     "presetFilters": {
-        "actual": "Güncel"
+        "actual": "Etkin"
     },
     "placeholderTexts": {
         "today": "Günün tarihi",
         "now": "Şu anki tarih & saat",
         "currentYear": "Geçerli Yıl",
+        "optOutUrl": "Abonelikten çıkma bağlantısının URL'i",
         "optOutLink": "abonelikten çıkma bağlantısı"
     }
 }

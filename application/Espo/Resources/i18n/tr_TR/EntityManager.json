@@ -2,9 +2,11 @@
     "labels": {
         "Fields": "Alanlar",
         "Relationships": "İlişkiler",
-        "Schedule": "Takvim",
+        "Layouts": "Düzenler",
+        "Schedule": "Zamanlama",
         "Log": "Kütük",
-        "Formula": "formül"
+        "Formula": "Formül",
+        "Parameters": "Parametreler"
     },
     "fields": {
         "name": "Ad",
@@ -14,32 +16,50 @@
         "stream": "Akış",
         "label": "Etiket",
         "linkType": "Bağlantı Tipi",
-        "entityForeign": "Harici Değerler",
+        "entity": "Varlık",
+        "entityForeign": "Harici Varlık",
         "linkForeign": "Harici Bağlantı",
         "link": "Bağlantı",
         "labelForeign": "Harici Etiket",
         "sortBy": "Ön Tanımlı Sıralama (alan)",
         "sortDirection": "Ön Tanımlı Sıralama (yön)",
-        "relationName": "Orta Tablo İsmi",
-        "linkMultipleField": "Birden Çok Alanı Bağla",
-        "linkMultipleFieldForeign": "Birden Çok Alana Harici Bağlantı",
+        "relationName": "Ara Tablo Adı",
+        "linkMultipleField": "Çoklu Bağlantı Alanı",
+        "linkMultipleFieldForeign": "Harici Çoklu Bağlantı Alanı",
         "disabled": "Devre dışı",
         "textFilterFields": "Metin Filtre Alanları",
         "audited": "Denetlenmiş",
-        "auditedForeign": "Dış Kaynak Denetimden Geçmiş",
+        "auditedForeign": "Harici Denetlenmiş",
         "statusField": "Durum Alanı",
-        "beforeSaveCustomScript": "Özel Komut Dosyasını Kaydetmeden Önce",
+        "beforeSaveCustomScript": "Kaydetmeden Önce Çalışan Özel Betik",
+        "beforeSaveApiScript": "API Kaydetmeden Önce Çalışan Betik",
         "color": "Renk",
         "kanbanViewMode": "Kanban Görünümü",
         "kanbanStatusIgnoreList": "Kanban görünümünde yok sayılan gruplar",
         "iconClass": "Simge",
+        "countDisabled": "Kayıt sayımını devre dışı bırak",
         "fullTextSearch": "Tam Metin Arama",
-        "updateDuplicateCheck": "Güncellemede yinelenen kontrolü",
-        "duplicateCheckFieldList": "Tekrarlanan onay alanları",
+        "parentEntityTypeList": "Üst Varlık Türleri",
+        "foreignLinkEntityTypeList": "Harici Bağlantılar",
+        "optimisticConcurrencyControl": "İyimser eşzamanlılık denetimi",
+        "preserveAuditLog": "Denetim Günlüğünü Koru",
+        "updateDuplicateCheck": "Güncellemede yinelenen kayıt kontrolü",
+        "duplicateCheckFieldList": "Yinelenen kayıt kontrolü alanları",
+        "stars": "Yıldızlar",
         "layout": "Düzen",
+        "selectFilter": "Seçim Filtresi",
         "author": "Yazar",
         "module": "Modül",
-        "version": "Sürüm"
+        "version": "Sürüm",
+        "primaryFilters": "Birincil Filtreler",
+        "assignedUsers": "Birden Çok Atanmış Kullanıcı",
+        "collaborators": "Ortak Çalışanlar",
+        "aclContactLink": "ACL Kişi Bağlantısı",
+        "aclAccountLink": "ACL Hesap Bağlantısı",
+        "categories": "Kategoriler",
+        "lockable": "Kilitlenebilir",
+        "transactionalSave": "İşlemsel Kaydetme",
+        "pipelines": "Süreç Hatları"
     },
     "options": {
         "type": {
@@ -48,39 +68,72 @@
             "Person": "Kişi",
             "CategoryTree": "Kategori Ağacı",
             "Event": "Etkinlik",
-            "BasePlus": "Taban Artı",
+            "BasePlus": "Temel Artı",
             "Company": "Şirket"
         },
         "linkType": {
-            "manyToMany": "Çoktan Çok'a",
-            "oneToMany": "Tekten Çok'a",
-            "manyToOne": "Çoktan Tek'e",
-            "parentToChildren": "Ebeveyn - çocuk",
-            "childrenToParent": "Çocuk - ebeveyn"
+            "manyToMany": "Çoka Çok",
+            "oneToMany": "Bire Çok",
+            "manyToOne": "Çoka Bir",
+            "oneToOneRight": "Bire Bir (Sağ)",
+            "oneToOneLeft": "Bire Bir (Sol)",
+            "parentToChildren": "Üstten Alta",
+            "childrenToParent": "Alttan Üste"
         },
         "sortDirection": {
             "asc": "Artan",
             "desc": "Azalan"
+        },
+        "module": {
+            "Custom": "Özel"
         }
     },
     "messages": {
+        "urlHashCopiedToClipboard": "*{name}* filtresinin URL parçası panoya kopyalandı. Bunu gezinme çubuğuna ekleyebilirsiniz.",
         "confirmRemoveLink": "*{link}* ilişkisini kaldırmak istediğinizden emin misiniz?",
         "nameIsAlreadyUsed": "'{name}' adı zaten kullanılıyor.",
         "nameIsNotAllowed": "'{name}' ismine izin verilmiyor.",
         "nameIsTooLong": "Ad çok uzun.",
+        "confirmRemove": "Varlık türünü sistemden kaldırmak istediğinizden emin misiniz?",
         "entityCreated": "Varlık oluşturuldu",
-        "linkAlreadyExists": "İsim çakışmalarını bağla.",
-        "linkConflict": "İsim çakışması: aynı isimde bağlantı veya alan zaten var"
+        "linkAlreadyExists": "Bağlantı adı çakışması.",
+        "linkConflict": "İsim çakışması: aynı isimde bağlantı veya alan zaten var",
+        "beforeSaveCustomScript": "Bir varlık kaydedilmeden önce her seferinde çağrılan betik. Hesaplanan alanları ayarlamak için kullanın.",
+        "beforeSaveApiScript": "API oluşturma ve güncelleme isteklerinde bir varlık kaydedilmeden önce çağrılan betik. Özel doğrulama ve yinelenen kayıt kontrolü için kullanın.",
+        "cannotEnablePipelinesWithNoStatusField": "Varlık türünün durum alanı olmadığından süreç hatları etkinleştirilemiyor. Gerekirse durum için bir Enum alanı oluşturun, ardından Durum Alanı parametresinde seçin.",
+        "cannotEnableCategoriesWithKanbanViewMode": "Kategoriler, Kanban görünümüyle uyumlu değildir. Birini devre dışı bırakın."
     },
     "tooltips": {
-        "updateDuplicateCheck": "Bir kaydı güncellerken kopyaları kontrol edin.",
-        "statusField": "Bu alanın güncellemeleri akış halinde kaydedildi.",
+        "pipelines": "Birden fazla süreç hattını etkinleştirir. Süreç hatları Yönetim > Süreç Hatları bölümünden yapılandırılabilir.",
+        "transactionalSave": "Kayıt kaydetme ve silme işlemleri veritabanı işlemleri (transaction) içinde yürütülür.",
+        "lockable": "Kayıtları kilitleyebilmeyi etkinleştirir.",
+        "categories": "Kategori ağacı özelliğini etkinleştirin. Kayıtlar kategorilere yerleştirilebilir.",
+        "aclContactLink": "Portal kullanıcıları için erişim kontrolü uygulanırken kullanılacak Kişi bağlantısı.",
+        "aclAccountLink": "Portal kullanıcıları için erişim kontrolü uygulanırken kullanılacak Hesap bağlantısı.",
+        "collaborators": "Kayıtları belirli kullanıcılarla paylaşabilme.",
+        "assignedUsers": "Bir kayda birden fazla kullanıcı atayabilme.\n\nParametre etkinleştirildikten sonra, mevcut atanmış kullanıcıların yeni *Atanmış Kullanıcılar* alanına aktarılmayacağını unutmayın.",
+        "duplicateCheckFieldList": "Yinelenen kayıt kontrolü yapılırken hangi alanların kontrol edileceği.",
+        "updateDuplicateCheck": "Bir kaydı güncellerken yinelenen kayıt kontrolü yap.",
+        "optimisticConcurrencyControl": "Yazma çakışmalarını önler.",
+        "preserveAuditLog": "Denetim günlüğünün temizlenmesini devre dışı bırakır. Bu parametre yalnızca Akış devre dışıysa geçerlidir. Akış etkinse denetim günlüğü kayıtları silinmez.",
+        "stars": "Kayıtlara yıldız ekleyebilme. Yıldızlar, kullanıcılar tarafından kayıtlara yer imi koymak için kullanılabilir.",
+        "statusField": "Bu alanın güncellemeleri akışa kaydedilir.",
         "textFilterFields": "Metin aramasında kullanılan alanlar.",
         "stream": "Varlığın bir Akışı olup olmadığı.",
-        "disabled": "Sisteminizde bu öğeye ihtiyacınız yok mu kontrol edin.",
-        "linkAudited": "Ilgili kayıt oluşturma ve varolan kayıt ile bağlantı Akış kaydedilecektir.",
-        "linkMultipleField": "Bağlantı Çoklu alan ilişkileri düzenlemenin kullanışlı bir yoludur. Çok sayıda ilgili kayıt olabiliyorsa kullanmayın.",
-        "entityType": "Taban Artı - Etkinlikler, Geçmiş ve Görevler panellerine sahiptir. \\ N \\ nEvent - Takvim ve Etkinlikler panelinde kullanılabilir.",
-        "fullTextSearch": "Yeniden oluşturmanın çalıştırılması gerekiyor."
+        "disabled": "Sisteminizde bu varlığa ihtiyacınız yoksa işaretleyin.",
+        "linkAudited": "İlgili kayıt oluşturma ve mevcut kayıtla bağlantı kurma işlemleri Akışa kaydedilir.",
+        "linkMultipleField": "Çoklu Bağlantı alanı, ilişkileri düzenlemenin kullanışlı bir yolunu sunar. Çok sayıda ilgili kayıt olabilecekse kullanmayın.",
+        "linkSelectFilter": "Kayıt seçerken varsayılan olarak uygulanacak birincil filtre.",
+        "entityType": "Temel Artı - Faaliyetler, Geçmiş ve Görevler panellerine sahiptir.\n\nEtkinlik - Takvim ve Faaliyetler panelinde kullanılabilir.",
+        "countDisabled": "Liste görünümünde toplam sayı görüntülenmez. Veritabanı tablosu büyükse yükleme süresini kısaltabilir.",
+        "fullTextSearch": "Yeniden oluşturmanın çalıştırılması gerekiyor.",
+        "linkParamReadOnly": "Salt okunur bir bağlantı, *link* ve *unlink* API istekleriyle düzenlenemez. İlişki paneli üzerinden kayıtları ilişkilendirmek ve ilişkiyi kaldırmak mümkün olmaz. Salt okunur bağlantılar, bağlantı ve çoklu bağlantı alanları üzerinden yine de düzenlenebilir.",
+        "linkParamCascadeRemoval": "Etkinleştirilirse, üst kayıt silindiğinde onunla ilişkili kayıtlar da silinir."
+    },
+    "entityNameParts": {
+        "Category": "Kategori"
+    },
+    "entityNamePartsPlural": {
+        "Category": "Kategoriler"
     }
 }

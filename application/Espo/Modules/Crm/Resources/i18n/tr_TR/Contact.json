@@ -2,6 +2,7 @@
     "fields": {
         "name": "Ad",
         "emailAddress": "Eposta",
+        "title": "Hesaptaki Unvan",
         "account": "Hesap",
         "accounts": "Hesaplar",
         "phoneNumber": "Telefon",
@@ -9,17 +10,19 @@
         "doNotCall": "Arama Yapma",
         "address": "Adres",
         "opportunityRole": "Fırsat Rolü",
-        "accountRole": "Başlık",
+        "accountRole": "Unvan",
         "description": "Açıklama",
         "campaign": "Kampanya",
         "targetLists": "Hedef Listeler",
         "targetList": "Hedef Liste",
         "portalUser": "Portal Kullanıcısı",
+        "hasPortalUser": "Portal Kullanıcısı Var",
         "originalLead": "Orijinal Potansiyel",
         "acceptanceStatus": "Kabul Durumu",
         "accountIsInactive": "Pasif Hesap",
         "acceptanceStatusMeetings": "Kabul Durumu (Toplantılar)",
-        "acceptanceStatusCalls": "Kabul Durumu (Aramalar)"
+        "acceptanceStatusCalls": "Kabul Durumu (Aramalar)",
+        "originalEmail": "Orijinal Eposta"
     },
     "links": {
         "opportunities": "Fırsatlar",
@@ -49,6 +52,6 @@
     "presetFilters": {
         "portalUsers": "Portal Kullanıcıları",
         "notPortalUsers": "Portal Kullanıcısı Değildir",
-        "accountActive": "Etkin"
+        "accountActive": "Etkin İlişki"
     }
 }

@@ -1,5 +1,6 @@
 {
     "labels": {
+        "New import with same params": "Aynı parametrelerle yeni içe aktarma",
         "Revert Import": "Aktarımı geri çek",
         "Return to Import": "Aktarıma Dön",
         "Run Import": "Aktarımı başlat",
@@ -12,13 +13,13 @@
         "Result": "Sonuç",
         "Show records": "Kayıtları Göster",
         "Remove Duplicates": "Çifte Kayıtları Sil",
-        "importedCount": "Aktarıldı (count)",
-        "duplicateCount": "Çifte Kayıtlar (count)",
-        "updatedCount": "Güncellendi (count)",
+        "importedCount": "Aktarıldı (adet)",
+        "duplicateCount": "Çifte Kayıtlar (adet)",
+        "updatedCount": "Güncellendi (adet)",
         "Create Only": "Sadece oluştur",
         "Create and Update": "Oluştur & Güncelle",
         "Update Only": "Sadece Güncelle",
-        "Update by": "Güncelleyen",
+        "Update by": "Şuna Göre Güncelle",
         "Set as Not Duplicate": "Çifte Kayıt Değil Olarak İşaretle",
         "File (CSV)": "Dosya (CSV)",
         "First Row Value": "İlk Satır Değeri",
@@ -28,13 +29,16 @@
         "What to Import?": "Aktarılacak Olan?",
         "Entity Type": "Varlık Tipi",
         "What to do?": "Ne yapılacak?",
+        "Parameters": "Parametreler",
         "Header Row": "Başlık Satırı",
         "Person Name Format": "Kişi İsim Biçimi",
-        "Smith John": "John Smith",
+        "John Smith": "John Smith",
+        "Smith John": "Smith John",
+        "Smith, John": "Smith, John",
         "Field Delimiter": "Alan Sınırlayıcı",
         "Date Format": "Tarih Formatı",
         "Decimal Mark": "Ondalık İşareti",
-        "Text Qualifier": "Metin Eleme",
+        "Text Qualifier": "Metin Niteleyici",
         "Time Format": "Zaman Formatı",
         "Currency": "Döviz",
         "Preview": "Ön İzleme",
@@ -50,7 +54,9 @@
         "Remove Import Log": "İçe Aktarma Günlüğünü Kaldır",
         "New Import": "Yeni İçe Aktarma",
         "Import Results": "İçeri Alma Sonuçları",
-        "Silent Mode": "Sessiz mod"
+        "Run Manually": "Manuel Çalıştır",
+        "Silent Mode": "Sessiz mod",
+        "Export": "Dışa Aktar"
     },
     "messages": {
         "importRunning": "İçe Aktarılıyor...",
@@ -60,8 +66,9 @@
         "inIdle": "Boşta çalıştır (büyük veriler için cron aracılığıyla)",
         "revert": "İçe aktarılan tüm kayıtları kalıcı olarak kaldıracaktır.",
         "removeDuplicates": "Kopya olarak tanınan tüm içe aktarılan kayıtları kalıcı olarak kaldıracaktır.",
-        "confirmRevert": "İçe aktarılan tüm kayıtları kalıcı olarak kaldıracaktır. Emin misin?",
-        "confirmRemoveDuplicates": "Kopya olarak tanınan tüm içe aktarılan kayıtları kalıcı olarak kaldıracaktır. Emin misin?",
+        "confirmRevert": "İçe aktarılan tüm kayıtları kalıcı olarak kaldıracaktır. Emin misiniz?",
+        "confirmRemoveDuplicates": "Kopya olarak tanınan tüm içe aktarılan kayıtları kalıcı olarak kaldıracaktır. Emin misiniz?",
+        "confirmRemoveImportLog": "Bu işlem içe aktarma günlüğünü kaldıracaktır. İçe aktarılan tüm kayıtlar korunacaktır. İçe aktarma sonuçlarını geri alamayacaksınız. Emin misiniz?",
         "removeImportLog": "İçe aktarma günlüğünü kaldıracaktır. İçe aktarılan tüm kayıtlar tutulacaktır. İçe aktarmanın başarılı olduğundan eminseniz kullanın."
     },
     "params": {
@@ -71,15 +78,35 @@
         "file": "Dosya",
         "entityType": "Varlık Tipi",
         "imported": "Aktarılan Kayıtlar",
-        "duplicates": "Çifte Kayıt Kayıtları",
+        "duplicates": "Çifte Kayıtlar",
         "updated": "Güncellenen Kayıtlar",
-        "status": "Durum "
+        "status": "Durum"
+    },
+    "links": {
+        "errors": "Hatalar"
     },
     "options": {
         "status": {
             "Failed": "Hata",
+            "Standby": "Hazır Bekliyor",
+            "Pending": "Bekliyor",
             "In Process": "Süreç İçinde",
             "Complete": "Tamamlandı"
+        },
+        "personNameFormat": {
+            "f l": "Ad Soyad",
+            "l f": "Soyad Ad",
+            "f m l": "Ad İkinci Ad Soyad",
+            "l f m": "Soyad Ad İkinci Ad",
+            "l, f": "Soyad, Ad"
         }
+    },
+    "strings": {
+        "commandToRun": "Çalıştırılacak komut (CLI üzerinden)",
+        "saveAsDefault": "Varsayılan olarak kaydet"
+    },
+    "tooltips": {
+        "manualMode": "İşaretlenirse, içe aktarmayı CLI üzerinden manuel olarak çalıştırmanız gerekir. Komut, içe aktarma ayarlandıktan sonra gösterilecektir.",
+        "silentMode": "Kaydetme sonrası betiklerin çoğu atlanacak, akış notları oluşturulmayacaktır. İçe aktarma daha hızlı çalışacaktır."
     }
 }

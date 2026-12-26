@@ -22,10 +22,11 @@
         "action": {
             "Sent": "Gönderildi",
             "Opened": "Açılmış",
-            "Opted Out": "Devre dışı bırakıldı",
+            "Opted Out": "Abonelikten Çıktı",
             "Bounced": "Geri Döndü",
-            "Clicked": "tıklandı",
-            "Lead Created": "Potansiyel Oluşturuldu"
+            "Clicked": "Tıklandı",
+            "Lead Created": "Potansiyel Oluşturuldu",
+            "Opted In": "Abone Oldu"
         }
     },
     "labels": {
@@ -34,9 +35,10 @@
     "presetFilters": {
         "sent": "Gönderildi",
         "opened": "Açılmış",
-        "optedOut": "Devre dışı bırakıldı",
+        "optedOut": "Abonelikten Çıktı",
+        "optedIn": "Abone Oldu",
         "bounced": "Geri Döndü",
-        "clicked": "tıklandı",
+        "clicked": "Tıklandı",
         "leadCreated": "Potansiyel Oluşturuldu"
     }
 }

@@ -1,7 +1,7 @@
 {
     "fields": {
         "name": "Ad",
-        "parent": "Üst Seçenek",
+        "parent": "Üst Kayıt",
         "status": "Durum",
         "dateStart": "Başlangıç Tarihi",
         "dateEnd": "Bitiş Tarihi",
@@ -11,47 +11,54 @@
         "contacts": "Kişiler",
         "leads": "Potansiyeller",
         "reminders": "Hatırlatıcılar",
-        "account": "Firma",
+        "account": "Hesap",
         "acceptanceStatus": "Kabul Durumu",
-        "sourceEmail": "Kaynak Eposta"
+        "dateStartDate": "Başlangıç Tarihi (bütün gün)",
+        "dateEndDate": "Bitiş Tarihi (bütün gün)",
+        "isAllDay": "Tüm Gün mü?",
+        "sourceEmail": "Kaynak Eposta",
+        "uid": "UID",
+        "joinUrl": "Katılım URL'i",
+        "externalService": "Çevrimiçi Konum"
     },
     "options": {
         "status": {
             "Planned": "Planlanmış",
-            "Held": "Elde Tutulanlar",
-            "Not Held": "Elde Tutulmayanlar"
+            "Held": "Gerçekleşti",
+            "Not Held": "Gerçekleşmedi"
         },
         "acceptanceStatus": {
             "None": "Yok",
             "Accepted": "Kabul edilmiş",
-            "Declined": "Red Edilmiş",
-            "Tentative": "Geçici"
+            "Declined": "Reddedilmiş",
+            "Tentative": "Belki"
         }
     },
     "massActions": {
-        "setHeld": "Düzenlendi",
-        "setNotHeld": "Düzenlenmedi olarak ayarla"
+        "setHeld": "Gerçekleşti Olarak İşaretle",
+        "setNotHeld": "Gerçekleşmedi Olarak İşaretle"
     },
     "labels": {
-        "Create Meeting": "Toplantı Oluştur ",
-        "Set Held": "SET HELDXXX",
-        "Set Not Held": "SET NOT HELD XXXX",
+        "Create Meeting": "Toplantı Oluştur",
+        "Set Held": "Gerçekleşti Olarak İşaretle",
+        "Set Not Held": "Gerçekleşmedi Olarak İşaretle",
         "Send Invitations": "Davetleri Gönder",
-        "Send Cancellation": "İptal Gönder",
+        "Send Cancellation": "İptal Bildirimi Gönder",
         "on time": "Zamanında",
         "before": "Önce",
         "All-Day": "Tüm Gün",
-        "Acceptance": "Onama"
+        "Acceptance": "Kabul"
     },
     "presetFilters": {
         "planned": "Planlandı",
-        "held": "Düzenlenen",
+        "held": "Gerçekleşti",
         "todays": "Bugünün"
     },
     "messages": {
-        "sendInvitationsToSelectedAttendees": "Seçilen katılımcılara davetiye epotaları gönderilecektir.",
+        "sendInvitationsToSelectedAttendees": "Seçilen katılımcılara davetiye epostaları gönderilecektir.",
         "sendCancellationsToSelectedAttendees": "Seçilen katılımcılara iptal postaları gönderilecektir.",
         "selectAcceptanceStatus": "Kabul durumunuzu ayarlayın.",
-        "nothingHasBeenSent": "Hiçbir şey gönderilmedi"
+        "nothingHasBeenSent": "Hiçbir şey gönderilmedi",
+        "invitationsSentTo": "Davetiye epostaları şu kişilere gönderildi: {recipients}.\n\nŞu kişilere gönderilemedi: {failedRecipients}."
     }
 }

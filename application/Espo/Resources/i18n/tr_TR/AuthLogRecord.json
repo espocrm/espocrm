@@ -3,19 +3,21 @@
         "username": "Kullanıcı Adı",
         "ipAddress": "IP Adresi",
         "requestTime": "İstek Zamanı",
-        "createdAt": "İstek Sahibi",
+        "createdAt": "İstek Tarihi",
+        "isDenied": "Reddedildi mi?",
         "denialReason": "Reddetme Nedeni",
-        "portal": "Pano",
+        "portal": "Portal",
         "user": "Kullanıcı",
+        "authToken": "Oluşturulan Kimlik Doğrulama Belirteci",
         "requestUrl": "İstenen URL",
         "requestMethod": "İstek Şekli",
-        "authTokenIsActive": "Kimlik Doğrulama Etkin",
+        "authTokenIsActive": "Kimlik Doğrulama Belirteci Etkin",
         "authenticationMethod": "Kimlik Doğrulama Yöntemi"
     },
     "links": {
-        "authToken": "Kimlik Doğrulama Oluşturuldu",
+        "authToken": "Oluşturulan Kimlik Doğrulama Belirteci",
         "user": "Kullanıcı",
-        "portal": "Pano",
+        "portal": "Portal",
         "actionHistoryRecords": "Olay Geçmişi"
     },
     "presetFilters": {
@@ -25,10 +27,13 @@
     "options": {
         "denialReason": {
             "CREDENTIALS": "Geçersiz kimlik bilgileri",
+            "WRONG_CODE": "Yanlış kod",
             "INACTIVE_USER": "Pasif kullanıcı",
             "IS_PORTAL_USER": "Portal kullanıcısı",
             "IS_NOT_PORTAL_USER": "Portal kullanıcısı değil",
-            "USER_IS_NOT_IN_PORTAL": "Bu kullanıcı portalle ilgili değil"
+            "USER_IS_NOT_IN_PORTAL": "Bu kullanıcı portalle ilgili değil",
+            "IS_SYSTEM_USER": "Sistem kullanıcısı",
+            "FORBIDDEN": "Yasak"
         }
     }
 }

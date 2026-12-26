@@ -1,0 +1,1 @@
+İptal edildi: {{entityTypeLowerFirst}} '{{name}}'

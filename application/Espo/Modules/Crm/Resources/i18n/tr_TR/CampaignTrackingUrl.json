@@ -1,6 +1,9 @@
 {
     "fields": {
+        "url": "URL",
+        "action": "Eylem",
         "urlToUse": "URL yerine eklenecek kod",
+        "message": "Mesaj",
         "campaign": "Kampanya"
     },
     "links": {
@@ -8,5 +11,15 @@
     },
     "labels": {
         "Create CampaignTrackingUrl": "İzleme URL'i Oluştur"
+    },
+    "options": {
+        "action": {
+            "Redirect": "Yönlendir",
+            "Show Message": "Mesaj Göster"
+        }
+    },
+    "tooltips": {
+        "url": "Alıcı, bağlantıya tıkladıktan sonra bu konuma yönlendirilir.",
+        "message": "Mesaj, alıcı bağlantıya tıkladıktan sonra gösterilir. Markdown desteklenir."
     }
 }

@@ -1,16 +1,26 @@
 {
     "fields": {
         "enabled": "Etkinleştirildi",
-        "clientId": "Alıcı ID",
-        "clientSecret": "Müşteri Özel Anahtarı",
+        "clientId": "İstemci Kimliği",
+        "clientSecret": "İstemci Gizli Anahtarı",
         "redirectUri": "Yönlendirme URI",
-        "apiKey": "API Anahtarı"
+        "apiKey": "API Anahtarı",
+        "siteKey": "Site Anahtarı",
+        "secretKey": "Gizli Anahtar",
+        "scoreThreshold": "Puan Eşiği",
+        "mapId": "Harita Kimliği"
     },
     "titles": {
-        "GoogleMaps": "Google Haritalar"
+        "GoogleMaps": "Google Haritalar",
+        "GoogleReCaptcha": "Google reCAPTCHA"
     },
     "messages": {
         "selectIntegration": "Menüden bir entegrasyon seçin.",
         "noIntegrations": "Geçerli entegrasyon yok"
+    },
+    "help": {
+        "GoogleReCaptcha": "Site Anahtarını ve Gizli Anahtarı [Google](https://www.google.com/recaptcha/) üzerinden edinin.",
+        "Google": "**Google Developers Console'dan OAuth 2.0 kimlik bilgilerini edinin.**\n\nHem Google'ın hem de EspoCRM uygulamasının bildiği İstemci Kimliği ve İstemci Gizli Anahtarı gibi OAuth 2.0 kimlik bilgilerini edinmek için [Google Developers Console](https://console.developers.google.com/project) sayfasını ziyaret edin.",
+        "GoogleMaps": "API anahtarını [buradan](https://developers.google.com/maps/documentation/javascript/get-api-key) edinin."
     }
 }

@@ -1,0 +1,16 @@
+{
+    "labels": {
+        "Create OAuthAccount": "OAuth Hesabı Oluştur",
+        "Connection": "Bağlantı"
+    },
+    "fields": {
+        "provider": "Sağlayıcı",
+        "hasAccessToken": "Erişim Belirteci Var",
+        "user": "Kullanıcı",
+        "providerIsActive": "Sağlayıcı Etkin",
+        "data": "Veri"
+    },
+    "links": {
+        "provider": "Sağlayıcı"
+    }
+}

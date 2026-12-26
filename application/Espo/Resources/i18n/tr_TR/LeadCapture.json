@@ -4,25 +4,43 @@
         "campaign": "Kampanya",
         "isActive": "Etkin mi?",
         "subscribeToTargetList": "Hedef Listeye Abone Ol",
-        "subscribeContactToTargetList": "Abone Mevcut ise İletişime Geçin",
+        "subscribeContactToTargetList": "Varsa Kişiyi Abone Et",
         "targetList": "Hedef Liste",
-        "fieldList": "Ödeme Alanı",
+        "fieldList": "Veri Yükü Alanları",
+        "optInConfirmation": "Çift Onaylı Abonelik (Double Opt-In)",
+        "optInConfirmationEmailTemplate": "Abonelik onayı eposta şablonu",
+        "optInConfirmationLifetime": "Abonelik onayı geçerlilik süresi (saat)",
         "optInConfirmationSuccessMessage": "Kaydolma onayından sonra gösterilecek metin",
-        "leadSource": "Fırsat Kaynağı",
-        "apiKey": "Api Anahtarı",
+        "leadSource": "Potansiyel Kaynağı",
+        "apiKey": "API Anahtarı",
         "targetTeam": "Hedef Takım",
         "exampleRequestMethod": "Yöntem",
-        "exampleRequestPayload": "Yük",
-        "createLeadBeforeOptInConfirmation": "Onaydan önce Potansiyel Müşteri Oluşturun",
-        "skipOptInConfirmationIfSubscribed": "Potansiyel müşteri zaten hedef listesindeyse onayı atla",
+        "exampleRequestUrl": "URL",
+        "exampleRequestPayload": "Veri Yükü",
+        "exampleRequestHeaders": "Üstbilgiler",
+        "createLeadBeforeOptInConfirmation": "Onaydan önce Potansiyel oluştur",
+        "skipOptInConfirmationIfSubscribed": "Potansiyel zaten hedef listesindeyse onayı atla",
         "smtpAccount": "SMTP Hesabı",
-        "inboundEmail": "Grup Eposta Adresi",
+        "inboundEmail": "Grup Eposta Hesabı",
         "duplicateCheck": "Yineleme Kontrolü",
-        "phoneNumberCountry": "Telefon ülke kodu"
+        "phoneNumberCountry": "Telefon ülke kodu",
+        "fieldParams": "Alan Parametreleri",
+        "formId": "Form Kimliği",
+        "formEnabled": "Web Formu",
+        "formUrl": "Form URL'i",
+        "formTitle": "Form Başlığı",
+        "formTheme": "Form Teması",
+        "formSuccessText": "Form gönderildikten sonra gösterilecek metin",
+        "formText": "Formda gösterilecek metin",
+        "formSuccessRedirectUrl": "Form gönderildikten sonra yönlendirilecek URL",
+        "formLanguage": "Formda kullanılan dil",
+        "formFrameAncestors": "Formun gömülmesine izin verilen sunucular",
+        "formCaptcha": "Captcha Kullan"
     },
     "links": {
         "targetList": "Hedef Liste",
-        "campaign": "Kampanyalar",
+        "campaign": "Kampanya",
+        "optInConfirmationEmailTemplate": "Abonelik onayı eposta şablonu",
         "targetTeam": "Hedef Takım",
         "inboundEmail": "Grup Eposta Hesabı",
         "logRecords": "Kayıt"
@@ -30,12 +48,18 @@
     "labels": {
         "Create LeadCapture": "Giriş Noktası Oluştur",
         "Generate New API Key": "Yeni API Anahtarı Oluştur",
-        "Request": "İstek"
+        "Request": "İstek",
+        "Confirm Opt-In": "Aboneliği Onayla",
+        "Generate New Form ID": "Yeni Form Kimliği Oluştur",
+        "Web Form": "Web Formu"
     },
     "messages": {
-        "generateApiKey": "Yeni API Anahtarı Üret"
+        "generateApiKey": "Yeni API Anahtarı Üret",
+        "optInConfirmationExpired": "Abonelik onay bağlantısının süresi doldu.",
+        "optInIsConfirmed": "Abonelik onaylandı."
     },
     "tooltips": {
-        "optInConfirmationSuccessMessage": "İşaretleme desteklenir."
+        "formCaptcha": "Captcha kullanabilmek için **Yönetim** > **Entegrasyonlar** bölümünden yapılandırmanız gerekir.",
+        "optInConfirmationSuccessMessage": "Markdown desteklenir."
     }
 }

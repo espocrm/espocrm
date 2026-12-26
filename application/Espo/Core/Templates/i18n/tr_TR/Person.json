@@ -1,10 +1,10 @@
 {
     "fields": {
-        "address": "Adres "
+        "address": "Adres"
     },
     "links": {
         "meetings": "Toplantılar",
-        "calls": "(Seslenme)",
+        "calls": "Aramalar",
         "tasks": "Görevler"
     },
     "labels": {

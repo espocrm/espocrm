@@ -3,38 +3,42 @@
         "name": "Ad",
         "description": "Açıklama",
         "entryCount": "Giriş sayısı",
-        "optedOutCount": "Devre Dışı Bırakma Sayısı",
+        "optedOutCount": "Abonelikten Çıkanların Sayısı",
         "campaigns": "Kampanyalar",
         "endDate": "Bitiş tarihi",
         "targetLists": "Hedef Listeler",
         "includingActionList": "Dahil",
-        "excludingActionList": "Dışlanıyor...",
+        "excludingActionList": "Hariç",
         "targetStatus": "Hedef Durumu",
-        "isOptedOut": "Devre Dışı Bırakıldı"
+        "isOptedOut": "Abonelikten Çıktı",
+        "sourceCampaign": "Kaynak Kampanya",
+        "category": "Kategori"
     },
     "links": {
         "accounts": "Hesaplar",
         "contacts": "Kişiler",
         "leads": "Potansiyeller",
         "campaigns": "Kampanyalar",
-        "massEmails": "Toplu Epostalar"
+        "massEmails": "Toplu Epostalar",
+        "category": "Kategori"
     },
     "options": {
         "type": {
             "Email": "Eposta",
-            "Television": "Televizyon!",
-            "Radio": "radyo",
-            "Newsletter": "Newsletter (Bülten)"
+            "Web": "Web",
+            "Television": "Televizyon",
+            "Radio": "Radyo",
+            "Newsletter": "Bülten"
         },
         "targetStatus": {
-            "Opted Out": "Devre Dışı Bırakıldı",
+            "Opted Out": "Abonelikten Çıktı",
             "Listed": "Listelenmiş"
         }
     },
     "labels": {
         "Create TargetList": "Hedef Liste Yarat",
-        "Opted Out": "Devre dışı bırakıldı",
-        "Cancel Opt-Out": "Devre dışı bırakmayı İptal Et",
-        "Opt-Out": "Devre Dışı"
+        "Opted Out": "Abonelikten Çıktı",
+        "Cancel Opt-Out": "Abonelikten Çıkmayı İptal Et",
+        "Opt-Out": "Abonelikten Çıkar"
     }
 }

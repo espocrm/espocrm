@@ -4,7 +4,7 @@
         "Any": "Herhangi",
         "Send in Email": "Eposta ile gönder",
         "Move Up": "Yukarı Taşı",
-        "Move Down": "Aşağı",
+        "Move Down": "Aşağı Taşı",
         "Move to Top": "En Üste Taşı",
         "Move to Bottom": "En Alta Taşı"
     },
@@ -12,14 +12,16 @@
         "name": "Ad",
         "status": "Durum",
         "type": "Tip",
-        "attachments": "Eklentiler",
+        "attachments": "Ekler",
         "publishDate": "Yayımlanma tarihi",
         "expirationDate": "Bitiş Tarihi",
         "description": "Açıklama",
         "body": "Gövde",
         "categories": "Kategoriler",
         "language": "Dil",
-        "portals": "Portaller"
+        "portals": "Portaller",
+        "bodyPlain": "Gövde (Düz)",
+        "isHtml": "HTML"
     },
     "links": {
         "cases": "Olaylar",
@@ -39,7 +41,7 @@
         }
     },
     "tooltips": {
-        "portals": "Bu makale sadece belli portallar için geçerli olacaktır."
+        "portals": "Makale yalnızca belirtilen portallerde kullanılabilir olacaktır."
     },
     "presetFilters": {
         "published": "Yayınlanan"

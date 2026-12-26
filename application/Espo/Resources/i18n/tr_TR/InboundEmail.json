@@ -4,17 +4,18 @@
         "emailAddress": "Eposta Adresi",
         "team": "Hedef Ekibi",
         "status": "Durum",
-        "assignToUser": "Kullanıcıyı Görevlendir",
+        "assignToUser": "Kullanıcıya Ata",
+        "host": "Sunucu",
         "username": "Kullanıcı Adı",
         "password": "Şifre",
         "port": "Bağlantı Noktası",
         "monitoredFolders": "İzlenen Klasörler",
         "trashFolder": "Çöp Kutusu",
         "security": "Güvenlik",
-        "createCase": "Dosya Oluştur",
+        "createCase": "Olay Oluştur",
         "reply": "Otomatik Cevap",
-        "caseDistribution": "Dosya Dağıtımı",
-        "replyEmailTemplate": "Cevapla Eposta Taslağı",
+        "caseDistribution": "Olay Dağıtımı",
+        "replyEmailTemplate": "Yanıt Eposta Şablonu",
         "replyFromAddress": "Cevaplayan Adres",
         "replyToAddress": "Cevaplanan Adres",
         "replyFromName": "Cevaplayan İsim",
@@ -24,32 +25,42 @@
         "teams": "Takımlar",
         "sentFolder": "Gönderilenler Klasörü",
         "storeSentEmails": "Gönderilen Epostaları Sakla",
+        "keepFetchedEmailsUnread": "Getirilen Epostaları Okunmadı Olarak Tut",
+        "connectedAt": "Bağlanma Zamanı",
+        "excludeFromReply": "Yanıttan Hariç Tut",
         "useImap": "Epostaları Al",
         "useSmtp": "SMTP Kullan",
         "smtpHost": "SMTP Sunucu",
+        "smtpPort": "SMTP Bağlantı Noktası",
+        "smtpAuth": "SMTP Kimlik Doğrulama",
         "smtpSecurity": "SMTP Güvenlik",
         "smtpAuthMechanism": "SMTP Kimlik Doğrulama Tipi",
         "smtpUsername": "SMTP Kullanıcı Adı",
         "smtpPassword": "SMTP Şifre",
-        "fromName": "Kimden",
+        "fromName": "Gönderen Adı",
         "smtpIsShared": "SMTP Paylaşıldı",
         "smtpIsForMassEmail": "SMTP Toplu eposta içindir",
-        "groupEmailFolder": "Grup Eposta Klasörü"
+        "groupEmailFolder": "Grup Eposta Klasörü",
+        "isSystem": "Sistem mi?"
     },
     "tooltips": {
-        "reply": "Epostaların gönderenlerine epostalarının alındığını bildirin. \\ N \\ n Döngüleri önlemek için belirli bir süre boyunca belirli bir alıcıya yalnızca bir eposta gönderilir.",
-        "createCase": "Gelen epostalardan otomatik dosya oluştur",
-        "replyToAddress": "Bu eposta kutusuna ait eposta adreslerini, cevapların buraya düşmesi için belirtiniz.",
-        "caseDistribution": "Herhangi bir durumda olay ataması nasıl yapılacak? Doğrudan kullanıcıya veya ekip arasında atanır.",
-        "assignToUser": "Kullanıcı olayı atanacak.",
-        "team": "Takım olayları atanacak.",
-        "teams": "Ekiplerin epostaları atanacak.",
-        "targetUserPosition": "Olay kayıtları belli pozisyonlarda ki kullanıcılar arasında dağıtılır.",
+        "isSystem": "Sistem eposta hesabıdır.",
+        "useSmtp": "Eposta gönderebilme.",
+        "reply": "Eposta gönderenlere epostalarının alındığını bildirin.\n\nDöngüleri önlemek için belirli bir süre boyunca belirli bir alıcıya yalnızca bir eposta gönderilir.",
+        "createCase": "Gelen epostalardan otomatik olarak olay oluştur.",
+        "replyToAddress": "Yanıtların bu eposta hesabına yönlendirilmesi için bu hesabın eposta adresini belirtin.",
+        "caseDistribution": "Olayların nasıl atanacağı. Doğrudan kullanıcıya veya takım içinde atanır.",
+        "assignToUser": "Olayların atanacağı kullanıcı.",
+        "team": "Olayların atanacağı takım.",
+        "teams": "Epostaların atanacağı takımlar.",
+        "targetUserPosition": "Olaylar, belirtilen pozisyondaki kullanıcılar arasında dağıtılır.",
         "addAllTeamUsers": "Epostalar, belirtilen ekiplerin tüm kullanıcılarının Gelen Kutusunda görünecek.",
         "monitoredFolders": "Birden çok klasör virgülle ayrılmalıdır.",
-        "smtpIsShared": "Bu kutucuk işaretlenirse, kullanıcılar bu SMTP'yi kullanarak eposta gönderebilir. Bu özellik grup eposta hesabı izniyle kontrol edilir.",
-        "smtpIsForMassEmail": "SMTP kutucuğu işaretlenirse toplu eposta için kullanılabilir olacaktır.",
-        "storeSentEmails": "Gönderilen e-postalar IMAP sunucusunda saklanacaktır."
+        "smtpIsShared": "İşaretlenirse, kullanıcılar bu SMTP'yi kullanarak eposta gönderebilir. Kullanılabilirlik, Roller üzerinden Grup Eposta Hesabı yetkisiyle kontrol edilir.",
+        "smtpIsForMassEmail": "İşaretlenirse, SMTP Toplu Eposta için kullanılabilir olacaktır.",
+        "storeSentEmails": "Gönderilen e-postalar IMAP sunucusunda saklanacaktır.",
+        "groupEmailFolder": "Gelen epostaları bir grup klasörüne koyun.",
+        "excludeFromReply": "Bu hesabın eposta adresine gönderilen epostalar yanıtlanırken, hesabın eposta adresi CC'ye eklenmez.\n\nBu parametreyi etkinleştirdiğinizde, bu hesabın eposta adresinin Eposta gönderme erişimi olan kullanıcılara görünür olacağını unutmayın."
     },
     "links": {
         "filters": "Filtreler",
@@ -63,21 +74,33 @@
             "Inactive": "Pasif"
         },
         "caseDistribution": {
-            "": "Hiç",
-            "Direct-Assignment": "Direk-Görevlendirme",
+            "": "Yok",
+            "Direct-Assignment": "Doğrudan Atama",
+            "Round-Robin": "Sırayla (Round-Robin)",
             "Least-Busy": "En az meşgul"
         },
         "smtpAuthMechanism": {
-            "plain": "DÜZ",
-            "login": "GİRİŞ"
+            "plain": "PLAIN",
+            "login": "LOGIN",
+            "crammd5": "CRAM-MD5"
+        },
+        "smtpSecurity": {
+            "SSL": "SSL/TLS",
+            "TLS": "STARTTLS"
+        },
+        "security": {
+            "SSL": "SSL/TLS",
+            "TLS": "STARTTLS"
         }
     },
     "labels": {
         "Create InboundEmail": "Eposta Hesabı Oluştur",
+        "IMAP": "IMAP",
         "Actions": "Eylemler",
-        "Main": "Ana Sayfa"
+        "Main": "Ana"
     },
     "messages": {
-        "couldNotConnectToImap": "IMAP sunucusuna bağlanılamıyor"
+        "couldNotConnectToImap": "IMAP sunucusuna bağlanılamıyor",
+        "imapNotConnected": "Grup [IMAP hesabına](#InboundEmail/view/{id}) bağlanılamadı."
     }
 }

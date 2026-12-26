@@ -6,10 +6,12 @@
         "userType": "Kullanıcı Tipi",
         "target": "Hedef",
         "targetType": "Hedef Tipi",
+        "authToken": "Kimlik Doğrulama Belirteci",
         "ipAddress": "IP Adresi",
         "authLogRecord": "Kimlik Doğrulama Kaydı"
     },
     "links": {
+        "authToken": "Kimlik Doğrulama Belirteci",
         "authLogRecord": "Kimlik Doğrulama Kaydı",
         "user": "Kullanıcı",
         "target": "Hedef"

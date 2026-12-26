@@ -1,0 +1,43 @@
+{
+    "labels": {
+        "Create OAuthClient": "OAuth İstemcisi Kaydet"
+    },
+    "fields": {
+        "status": "Durum",
+        "clientType": "İstemci Tipi",
+        "identifier": "İstemci Kimliği",
+        "redirectUris": "Yönlendirme URI'leri",
+        "scopes": "Kapsamlar"
+    },
+    "links": {
+        "secrets": "İstemci Gizli Anahtarları"
+    },
+    "options": {
+        "clientType": {
+            "Confidential": "Gizli",
+            "Public": "Genel"
+        },
+        "status": {
+            "Active": "Etkin",
+            "Inactive": "Pasif"
+        }
+    },
+    "strings": {
+        "allow": "Erişime İzin Ver",
+        "authorizationCodes": "Yetkilendirme Kodları",
+        "accessTokens": "Erişim Belirteçleri",
+        "refreshTokens": "Yenileme Belirteçleri",
+        "revoke": "Geçersiz Kıl"
+    },
+    "scopeDescriptions": {
+        "Global": "Her şeye erişim.",
+        "GlobalAdmin": "Her şeye erişim (yönetim yetkileri hariç).",
+        "Admin": "Yönetim yetkilerine erişim."
+    },
+    "tooltips": {
+        "scopes": "Özel kapsamlar:\n\n- `Global` – Admin dışındaki tüm olası kapsamları verir.\n- `Admin` – Yönetim yetkileri. Yalnızca yönetici kullanıcılar için geçerlidir. Yönetici kullanıcı bu kapsama sahip değilse yönetim yetkileri kaldırılır."
+    },
+    "messages": {
+        "allowAccessInfo": "**{clientName}**, **{applicationName}** uygulamasına *{username}* olarak erişmek istiyor. Erişim vererek {clientName} uygulamasının aşağıda listelenen kapsamlara erişmesine izin vermiş olursunuz."
+    }
+}

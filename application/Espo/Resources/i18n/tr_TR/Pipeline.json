@@ -1,0 +1,22 @@
+{
+    "labels": {
+        "Create Pipeline": "Süreç Hattı Oluştur"
+    },
+    "fields": {
+        "order": "Sıra",
+        "status": "Durum",
+        "entityType": "Varlık Tipi",
+        "field": "Alan",
+        "isAvailableForAll": "Herkes İçin Kullanılabilir",
+        "color": "Renk"
+    },
+    "links": {
+        "stages": "Aşamalar"
+    },
+    "options": {
+        "status": {
+            "Active": "Etkin",
+            "Inactive": "Pasif"
+        }
+    }
+}

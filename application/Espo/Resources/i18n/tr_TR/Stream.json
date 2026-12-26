@@ -1,10 +1,16 @@
 {
+    "messages": {
+        "infoMention": "Gönderide bir kullanıcıdan bahsetmek için **@username** yazın.",
+        "infoSyntax": "Kullanılabilir markdown söz dizimi",
+        "couldNotAddFollowerUserHasNoAccessToStream": "'{userName}' kullanıcısı takipçilere eklenemedi. Kullanıcının kayda 'akış' erişimi yok."
+    },
     "syntaxItems": {
         "code": "kod",
         "multilineCode": "çok satırlı kod",
+        "strongText": "kalın metin",
         "emphasizedText": "vurgulanan metin",
         "deletedText": "silinmiş metin",
         "blockquote": "Alıntı",
-        "link": "bağlantı"
+        "link": "bağlantı metni"
     }
 }
