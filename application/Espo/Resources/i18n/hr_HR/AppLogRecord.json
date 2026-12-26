@@ -1,0 +1,15 @@
+{
+    "fields": {
+        "message": "Poruka",
+        "code": "Kod",
+        "level": "Razina",
+        "exceptionClass": "Klasa iznimke",
+        "file": "Datoteka",
+        "line": "Redak",
+        "requestMethod": "Metoda zahtjeva",
+        "requestResourcePath": "Putanja resursa zahtjeva"
+    },
+    "presetFilters": {
+        "errors": "Greške"
+    }
+}

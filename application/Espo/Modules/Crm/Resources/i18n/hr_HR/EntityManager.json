@@ -1,0 +1,14 @@
+{
+    "fields": {
+        "activityStatusList": "Statusi aktivnosti",
+        "historyStatusList": "Statusi povijesti",
+        "completedStatusList": "Statusi završenosti",
+        "canceledStatusList": "Statusi otkazivanja"
+    },
+    "tooltips": {
+        "activityStatusList": "Vrijednosti statusa koje određuju da se zapis aktivnosti prikazuje u panelu Aktivnosti i smatra aktualnim.",
+        "historyStatusList": "Vrijednosti statusa koje određuju da se zapis aktivnosti prikazuje u panelu Povijest.",
+        "completedStatusList": "Vrijednosti statusa koje određuju da je aktivnost završena.",
+        "canceledStatusList": "Vrijednosti statusa koje određuju da je aktivnost otkazana i da se neće uzimati u obzir u rasponima slobodno/zauzeto."
+    }
+}

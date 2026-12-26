@@ -1,5 +1,7 @@
 {
     "fields": {
-        "futureDays": "Slijedećih X Dana"
+        "team": "Tim",
+        "futureDays": "Sljedećih X dana",
+        "useLastStage": "Grupiraj po posljednjoj dosegnutoj fazi"
     }
 }

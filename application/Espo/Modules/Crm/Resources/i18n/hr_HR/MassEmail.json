@@ -1,24 +1,25 @@
 {
     "fields": {
-        "name": "Ime",
-        "storeSentEmails": "Čuvaj poslane e-pošte",
+        "name": "Naziv",
+        "status": "Status",
+        "storeSentEmails": "Spremaj poslane poruke",
         "startAt": "Početni datum",
-        "fromAddress": "Dolazna adresa",
-        "fromName": "Od osobe",
+        "fromAddress": "Adresa pošiljatelja",
+        "fromName": "Ime pošiljatelja",
         "replyToAddress": "Adresa za odgovor",
-        "replyToName": "Odgovori osobi",
+        "replyToName": "Ime za odgovor",
         "campaign": "Kampanja",
         "emailTemplate": "Šablona e-pošte",
-        "inboundEmail": "Račun E-pošte",
+        "inboundEmail": "Račun e-pošte",
         "targetLists": "Liste meta",
-        "excludingTargetLists": "Isključujući liste meta",
-        "optOutEntirely": "Potpuno \"ne želi\"",
-        "smtpAccount": "SMTP Račun"
+        "excludingTargetLists": "Isključene liste meta",
+        "optOutEntirely": "Potpuna odjava",
+        "smtpAccount": "SMTP račun"
     },
     "links": {
         "targetLists": "Liste meta",
-        "excludingTargetLists": "Isključujući liste meta",
-        "queueItems": "Na redu čekanja",
+        "excludingTargetLists": "Isključene liste meta",
+        "queueItems": "Stavke u redu čekanja",
         "campaign": "Kampanja",
         "emailTemplate": "Šablona e-pošte",
         "inboundEmail": "Račun e-pošte"
@@ -35,23 +36,23 @@
     },
     "labels": {
         "Create MassEmail": "Napravi masovnu e-poštu",
-        "Send Test": "Pošalji Test",
-        "System SMTP": "Sistemski SMTP",
+        "Send Test": "Pošalji test",
+        "System SMTP": "SMTP sustava",
         "system": "sustav",
         "group": "grupa"
     },
     "messages": {
-        "selectAtLeastOneTarget": "Izabrati najmanje jedan cilj.",
-        "testSent": "Test-poruke koje će biti poslane"
+        "selectAtLeastOneTarget": "Izaberite najmanje jednu metu.",
+        "testSent": "Testne poruke trebale bi biti poslane"
     },
     "tooltips": {
-        "optOutEntirely": "E-mail adrese primatelja koji su se odjavili će biti označene kao odjavljeni i neće više primati masovne mejlove.",
-        "targetLists": "Mete koji trebaju primiti poruke.",
+        "optOutEntirely": "Adrese e-pošte primatelja koji su se odjavili bit će označene kao odjavljene i više neće primati masovnu e-poštu.",
+        "targetLists": "Mete koje trebaju primiti poruke.",
         "excludingTargetLists": "Mete koje ne trebaju primiti poruke.",
-        "storeSentEmails": "E-poruke će biti spremljene u CRM-u."
+        "storeSentEmails": "E-poruke će biti spremljene u CRM."
     },
     "presetFilters": {
-        "actual": "Aktualan",
+        "actual": "Aktivne",
         "complete": "Završeno"
     }
 }

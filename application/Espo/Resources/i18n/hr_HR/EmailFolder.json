@@ -3,8 +3,8 @@
         "skipNotifications": "Preskoči obavijesti"
     },
     "labels": {
-        "Create EmailFolder": "Napraviti Mapu",
-        "Manage Folders": "Upravljanje Mapama",
+        "Create EmailFolder": "Napravi mapu",
+        "Manage Folders": "Upravljanje mapama",
         "Emails": "E-poruke"
     }
 }

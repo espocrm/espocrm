@@ -1,46 +1,49 @@
 {
     "fields": {
-        "name": "Ime",
+        "name": "Naziv",
         "account": "Tvrtka",
         "stage": "Faza",
         "amount": "Iznos",
-        "probability": "Vjerojatnost,%",
-        "leadSource": "Izvor potiče od",
+        "probability": "Vjerojatnost, %",
+        "leadSource": "Izvor potencijalnog klijenta",
         "doNotCall": "Ne zovi",
         "closeDate": "Datum zatvaranja",
         "contacts": "Kontakti",
+        "contact": "Kontakt (primarni)",
         "description": "Opis",
         "amountConverted": "Iznos (konvertirano)",
         "amountWeightedConverted": "Iznos (ponderirano)",
         "campaign": "Kampanja",
-        "originalLead": "Originalni izvor",
-        "amountCurrency": "Iznos u valuti",
-        "contactRole": "Uloga kontakta"
+        "originalLead": "Originalni potencijalni klijent",
+        "amountCurrency": "Valuta iznosa",
+        "contactRole": "Uloga kontakta",
+        "lastStage": "Posljednja faza"
     },
     "links": {
         "contacts": "Kontakti",
+        "contact": "Kontakt (primarni)",
         "documents": "Dokumenti",
         "campaign": "Kampanja",
-        "originalLead": "Originalni izvor"
+        "originalLead": "Originalni potencijalni klijent"
     },
     "options": {
         "stage": {
-            "Prospecting": "Izviđanje",
+            "Prospecting": "Traženje kupaca",
             "Qualification": "Kvalifikacija",
             "Proposal": "Prijedlog",
             "Negotiation": "Pregovori",
-            "Needs Analysis": "Analiza potrebna",
-            "Value Proposition": "Dobitak",
-            "Id. Decision Makers": "Id. Donosioci odluka",
+            "Needs Analysis": "Analiza potreba",
+            "Value Proposition": "Ponuda vrijednosti",
+            "Id. Decision Makers": "Identif. donositelja odluka",
             "Perception Analysis": "Analiza percepcije",
-            "Proposal/Price Quote": "Prijedlog/Cijena ponuda",
+            "Proposal/Price Quote": "Prijedlog/ponuda cijene",
             "Negotiation/Review": "Pregovori/pregled",
-            "Closed Won": "Zatvoreno Dobiveno",
-            "Closed Lost": "Zatvoreno Izgubljeno"
+            "Closed Won": "Zatvoreno – dobiveno",
+            "Closed Lost": "Zatvoreno – izgubljeno"
         }
     },
     "labels": {
-        "Create Opportunity": "Napravi Priliku"
+        "Create Opportunity": "Napravi priliku"
     },
     "presetFilters": {
         "open": "Otvorene",

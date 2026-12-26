@@ -1,0 +1,11 @@
+{
+    "fields": {
+        "type": "Vrsta",
+        "optOut": "Odjavljen",
+        "invalid": "Neispravan",
+        "numeric": "Numerička vrijednost"
+    },
+    "presetFilters": {
+        "orphan": "Bez roditelja"
+    }
+}

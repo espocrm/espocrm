@@ -1,38 +1,42 @@
 {
     "fields": {
         "name": "Ime",
-        "emailAddress": "E-mail",
+        "emailAddress": "E-pošta",
+        "title": "Radno mjesto u tvrtki",
         "account": "Tvrtka",
         "accounts": "Tvrtke",
         "phoneNumber": "Telefon",
-        "accountType": "Vrsta Tvrtke",
+        "accountType": "Vrsta tvrtke",
         "doNotCall": "Ne zovi",
         "address": "Adresa",
-        "opportunityRole": "Uloga prilika",
-        "accountRole": "Naslov",
+        "opportunityRole": "Uloga u prilici",
+        "accountRole": "Radno mjesto",
         "description": "Opis",
         "campaign": "Kampanja",
         "targetLists": "Liste meta",
         "targetList": "Lista meta",
         "portalUser": "Korisnik portala",
-        "originalLead": "Originalni izvor",
+        "hasPortalUser": "Ima korisnika portala",
+        "originalLead": "Originalni potencijalni klijent",
         "acceptanceStatus": "Status prihvaćanja",
-        "accountIsInactive": "Tvrtka Neaktivna",
-        "acceptanceStatusMeetings": "Status prihvaćanja (Sastanak)",
-        "acceptanceStatusCalls": "Status prihvaćanja (pozivi)"
+        "accountIsInactive": "Tvrtka neaktivna",
+        "acceptanceStatusMeetings": "Status prihvaćanja (sastanci)",
+        "acceptanceStatusCalls": "Status prihvaćanja (pozivi)",
+        "originalEmail": "Izvorna e-pošta"
     },
     "links": {
         "opportunities": "Prilike",
-        "cases": "Predmeti",
+        "cases": "Prijave problema",
         "targetLists": "Liste meta",
         "campaignLogRecords": "Dnevnik kampanje",
         "campaign": "Kampanja",
-        "account": "Tvrtka (osnovno)",
+        "account": "Tvrtka (primarna)",
         "accounts": "Tvrtke",
-        "casesPrimary": "Prijave problema (osnovni)",
+        "casesPrimary": "Prijave problema (primarni)",
         "tasksPrimary": "Zadaci (prošireno)",
+        "opportunitiesPrimary": "Prilike (primarne)",
         "portalUser": "Korisnik portala",
-        "originalLead": "Originalni izvor",
+        "originalLead": "Originalni potencijalni klijent",
         "documents": "Dokumenti"
     },
     "labels": {
@@ -41,12 +45,13 @@
     "options": {
         "opportunityRole": {
             "Decision Maker": "Donositelj odluka",
+            "Evaluator": "Procjenitelj",
             "Influencer": "Utjecajna osoba"
         }
     },
     "presetFilters": {
         "portalUsers": "Korisnici portala",
         "notPortalUsers": "Nisu korisnici portala",
-        "accountActive": "Aktivan"
+        "accountActive": "Aktivan odnos"
     }
 }

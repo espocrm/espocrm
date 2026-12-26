@@ -2,9 +2,10 @@
     "fields": {
         "name": "Ime",
         "userName": "Korisničko ime",
-        "title": "Naslov",
-        "isAdmin": "Je admin",
-        "defaultTeam": "Početni tim",
+        "title": "Radno mjesto",
+        "type": "Vrsta",
+        "isAdmin": "Administrator",
+        "defaultTeam": "Zadani tim",
         "emailAddress": "E-pošta",
         "phoneNumber": "Telefon",
         "roles": "Uloge",
@@ -16,20 +17,35 @@
         "passwordConfirm": "Potvrdite lozinku",
         "newPassword": "Nova lozinka",
         "newPasswordConfirm": "Potvrdite novu lozinku",
-        "isActive": "Je aktivno",
-        "isPortalUser": "Je korisnik portala",
+        "yourPassword": "Vaša trenutna lozinka",
+        "avatar": "Avatar",
+        "avatarColor": "Boja avatara",
+        "isActive": "Aktivan",
+        "isPortalUser": "Korisnik portala",
         "contact": "Kontakt",
         "accounts": "Tvrtke",
-        "account": "Tvrtka (osnovno)",
-        "sendAccessInfo": "Pošaljite e-poštu sa pristupnim podacima za korisnike",
+        "account": "Tvrtka (primarna)",
+        "sendAccessInfo": "Pošalji korisniku e-poštu s pristupnim podacima",
+        "portal": "Portal",
         "gender": "Spol",
-        "position": "Pozicija u timu",
+        "position": "Položaj u timu",
         "ipAddress": "IP adresa",
         "passwordPreview": "Pregled lozinke",
-        "isSuperAdmin": "Je Super Admin",
-        "lastAccess": "Zadnji pristup"
+        "isSuperAdmin": "Super administrator",
+        "lastAccess": "Zadnji pristup",
+        "apiKey": "API ključ",
+        "secretKey": "Tajni ključ",
+        "dashboardTemplate": "Šablona radne površine",
+        "workingTimeCalendar": "Kalendar radnog vremena",
+        "auth2FA": "2FA",
+        "authMethod": "Metoda autentikacije",
+        "auth2FAEnable": "Uključi dvofaktorsku autentikaciju",
+        "auth2FAMethod": "2FA metoda",
+        "auth2FATotpSecret": "2FA TOTP tajna",
+        "layoutSet": "Skup izgleda"
     },
     "links": {
+        "defaultTeam": "Zadani tim",
         "teams": "Timovi",
         "roles": "Uloge",
         "notes": "Bilješke",
@@ -37,8 +53,13 @@
         "portalRoles": "Uloge za portal",
         "contact": "Kontakt",
         "accounts": "Tvrtke",
-        "account": "Tvrtka (osnovno)",
-        "tasks": "Zadaci"
+        "account": "Tvrtka (primarna)",
+        "tasks": "Zadaci",
+        "userData": "Podaci korisnika",
+        "dashboardTemplate": "Šablona radne površine",
+        "workingTimeCalendar": "Kalendar radnog vremena",
+        "workingTimeRanges": "Iznimke radnog vremena",
+        "layoutSet": "Skup izgleda"
     },
     "labels": {
         "Create User": "Napravi korisnika",
@@ -50,32 +71,74 @@
         "Forgot Password?": "Zaboravili ste lozinku?",
         "Password Change Request": "Zahtjev za promjenu lozinke",
         "Email Address": "Adresa e-pošte",
-        "External Accounts": "Eksterni računi",
-        "Email Accounts": "Nalozi e-pošte",
+        "External Accounts": "Vanjski računi",
+        "Email Accounts": "Računi e-pošte",
+        "Portal": "Portal",
         "Create Portal User": "Napravi korisnika portala",
-        "Proceed w/o Contact": "Nastavite bez kontakta"
+        "Proceed w/o Contact": "Nastavi bez kontakta",
+        "Generate New API Key": "Generiraj novi API ključ",
+        "Generate New Password": "Generiraj novu lozinku",
+        "Send Password Change Link": "Pošalji poveznicu za promjenu lozinke",
+        "Back to login form": "Natrag na obrazac za prijavu",
+        "Requirements": "Zahtjevi",
+        "Security": "Sigurnost",
+        "Reset 2FA": "Resetiraj 2FA",
+        "Code": "Kod",
+        "Secret": "Tajna",
+        "Send Code": "Pošalji kod",
+        "Login Link": "Poveznica za prijavu",
+        "Connected Apps": "Povezane aplikacije"
     },
     "tooltips": {
-        "defaultTeam": "Svi zapisi napravljeni od strane ovog korisnika će inicijalno biti u vezi sa ovim timom.",
-        "userName": "Slova AZ, broj 0-9, točke, crtice, @-znak i donje crte su dozvoljeni.",
-        "isAdmin": "Admin korisnik može pristupiti svemu.",
-        "isActive": "Ukoliko nije označeno, korisnik se neće moći prijaviti.",
-        "teams": "Timovi kojima ovaj korisnik pripada. Nivo kontrole pristupa je naslijeđen od uloga tima.",
-        "roles": "Dodatne pristupne uloge. Koristite ovo ako korisnik ne pripada nijednoj ekipi ili treba da prošire nivo kontrole pristupa isključivo za ovog korisnika.",
-        "portalRoles": "Dodatne portal uloge. Koristite za veći nivo kontrole pristupa isključivo ovog korisnika.",
-        "portals": "Portali kojima korisnik ima pristup."
+        "defaultTeam": "Svi zapisi koje kreira ovaj korisnik zadano će biti povezani s ovim timom.",
+        "userName": "Dozvoljeni znakovi: `a-z`, `0-9`, `-_@.`.",
+        "isAdmin": "Administrator može pristupiti svemu.",
+        "isActive": "Ako nije označeno, korisnik se neće moći prijaviti.",
+        "teams": "Timovi kojima ovaj korisnik pripada. Razina kontrole pristupa nasljeđuje se iz uloga tima.",
+        "roles": "Dodatne pristupne uloge. Koristite ih ako korisnik ne pripada nijednom timu ili ako trebate proširiti razinu kontrole pristupa isključivo za ovog korisnika.",
+        "portalRoles": "Dodatne uloge za portal. Koristite ih za proširenje razine kontrole pristupa isključivo za ovog korisnika.",
+        "portals": "Portali kojima ovaj korisnik ima pristup.",
+        "layoutSet": "Na korisnika će se primijeniti izgledi iz navedenog skupa izgleda. Zadani izgledi bit će nadjačani."
     },
     "messages": {
-        "passwordWillBeSent": "Lozinka će biti poslana na adresu korisnika.",
+        "2faMethodNotConfigured": "2FA metoda nije u potpunosti konfigurirana u sustavu.",
+        "loginAs": "Otvorite poveznicu za prijavu u anonimnom prozoru kako biste sačuvali trenutnu sesiju. Za prijavu koristite svoje administratorske podatke.",
+        "sendPasswordChangeLinkConfirmation": "Korisniku će biti poslana e-pošta s jedinstvenom poveznicom koja omogućuje promjenu lozinke. Poveznica će isteći nakon određenog vremena.",
+        "passwordRecoverySentIfMatched": "Pod pretpostavkom da uneseni podaci odgovaraju nekom korisničkom računu.",
+        "passwordStrengthLength": "Mora sadržavati najmanje {length} znakova.",
+        "passwordStrengthLetterCount": "Mora sadržavati najmanje {count} slova.",
+        "passwordStrengthNumberCount": "Mora sadržavati najmanje {count} znamenki.",
+        "passwordStrengthSpecialCharacterCount": "Mora sadržavati najmanje {count} posebnih znakova.",
+        "passwordStrengthBothCases": "Mora sadržavati velika i mala slova.",
+        "passwordWillBeSent": "Lozinka će biti poslana na adresu e-pošte korisnika.",
         "passwordChanged": "Lozinka je promijenjena",
         "userCantBeEmpty": "Korisničko ime ne može biti prazno",
         "wrongUsernamePassword": "Pogrešno korisničko ime/lozinka",
+        "failedToLogIn": "Prijava nije uspjela",
         "emailAddressCantBeEmpty": "Adresa e-pošte ne može biti prazna",
         "userNameEmailAddressNotFound": "Korisničko ime/Adresa e-pošte nije pronađena",
         "forbidden": "Zabranjeno, pokušajte kasnije",
-        "uniqueLinkHasBeenSent": "Jedinstvena URL adresa je poslana na određenu adresu.",
+        "uniqueLinkHasBeenSent": "Jedinstveni URL poslan je na navedenu adresu e-pošte.",
         "passwordChangedByRequest": "Lozinka je promijenjena.",
-        "userNameExists": "Korisničko ime već postoji"
+        "setupSmtpBefore": "Trebate postaviti [SMTP postavke]({url}) kako bi sustav mogao poslati lozinku e-poštom.",
+        "userNameExists": "Korisničko ime već postoji",
+        "loginError": "Došlo je do greške",
+        "wrongCode": "Pogrešan kod",
+        "codeIsRequired": "Kod je obavezan",
+        "yourAuthenticationCode": "Vaš autentikacijski kod: {code}.",
+        "choose2FaSmsPhoneNumber": "Izaberite telefonski broj koji će se koristiti za 2FA.",
+        "choose2FaEmailAddress": "Izaberite adresu e-pošte koja će se koristiti za 2FA. Preporučuje se koristiti adresu koja nije primarna.",
+        "enterCodeSentInEmail": "Unesite kod poslan na vašu adresu e-pošte.",
+        "enterCodeSentBySms": "Unesite kod poslan SMS-om na vaš telefonski broj.",
+        "enterTotpCode": "Unesite kod iz svoje aplikacije za autentikaciju.",
+        "verifyTotpCode": "Skenirajte QR kod mobilnom aplikacijom za autentikaciju. Ako imate poteškoća sa skeniranjem, tajnu možete unijeti ručno. Nakon toga u aplikaciji ćete vidjeti šesteroznamenkasti kod. Unesite taj kod u polje ispod.",
+        "generateAndSendNewPassword": "Nova lozinka bit će generirana i poslana na adresu e-pošte korisnika.",
+        "security2FaResetConfirmation": "Jeste li sigurni da želite resetirati trenutne 2FA postavke?",
+        "auth2FARequiredHeader": "Potrebna je dvofaktorska autentikacija",
+        "auth2FARequired": "Trebate postaviti dvofaktorsku autentikaciju. Koristite aplikaciju za autentikaciju na mobilnom telefonu (npr. Google Authenticator).",
+        "ldapUserInEspoNotFound": "Korisnik nije pronađen u EspoCRM-u. Obratite se administratoru za kreiranje korisnika.",
+        "passwordChangeRequestNotFound": "Zahtjev za promjenu lozinke nije pronađen. Možda je istekao. Pokušajte pokrenuti novi oporavak lozinke sa [stranice za prijavu]({url}).",
+        "defaultTeamIsNotUsers": "Zadani tim mora biti jedan od korisnikovih timova"
     },
     "options": {
         "gender": {
@@ -83,13 +146,33 @@
             "Male": "Muški",
             "Female": "Ženski",
             "Neutral": "Neutralan"
+        },
+        "type": {
+            "regular": "Običan",
+            "admin": "Administrator",
+            "portal": "Portal",
+            "system": "Sustav",
+            "super-admin": "Super administrator",
+            "api": "API"
+        },
+        "authMethod": {
+            "ApiKey": "API ključ",
+            "Hmac": "HMAC"
         }
     },
     "boolFilters": {
-        "onlyMyTeam": "Samo moj tim"
+        "onlyMyTeam": "Samo moj tim",
+        "onlyMe": "Samo ja"
     },
     "presetFilters": {
-        "active": "Aktivno",
-        "activePortal": "Portal aktivan"
+        "active": "Aktivni",
+        "activePortal": "Aktivni na portalu",
+        "activeApi": "Aktivni API"
+    },
+    "actions": {
+        "changePosition": "Promijeni položaj"
+    },
+    "strings": {
+        "revokeAllAuthenticationTokens": "Opozovi sve autentikacijske tokene"
     }
 }

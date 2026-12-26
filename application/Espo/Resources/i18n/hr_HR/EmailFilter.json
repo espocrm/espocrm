@@ -3,10 +3,18 @@
         "from": "Od",
         "to": "Za",
         "subject": "Predmet",
-        "bodyContains": "Tekst sadži",
+        "bodyContains": "Tekst sadrži",
+        "bodyContainsAll": "Tekst sadrži sve",
         "action": "Akcija",
-        "isGlobal": "Je globalna",
-        "emailFolder": "Mapa"
+        "isGlobal": "Globalni",
+        "emailFolder": "Mapa",
+        "groupEmailFolder": "Grupna mapa e-pošte",
+        "markAsRead": "Označi kao pročitano",
+        "skipNotification": "Preskoči obavijest"
+    },
+    "links": {
+        "emailFolder": "Mapa",
+        "groupEmailFolder": "Grupna mapa e-pošte"
     },
     "labels": {
         "Create EmailFilter": "Napravi filter e-pošte",
@@ -14,16 +22,19 @@
     },
     "options": {
         "action": {
-            "Skip": "Ignorirati",
-            "Move to Folder": "Staviti u mapu"
+            "None": "Nema",
+            "Skip": "Ignoriraj",
+            "Move to Folder": "Stavi u mapu",
+            "Move to Group Folder": "Stavi u grupnu mapu"
         }
     },
     "tooltips": {
         "name": "Dajte filteru opisno ime.",
-        "subject": "Koristite asterisk *:\n\ntext* - počinje sa text,\n*text* - sadrži text,\n*text - završava sa text.",
-        "bodyContains": "Sadržaj e-pošte ima bilo koju od navedenih riječi ili fraza.",
-        "from": "Poruke poslane sa navedene adrese. Ostaviti prazno ako nije potrebno. Možete koristiti asterisk *.",
-        "to": "Poruke za navedenu adresu. Ostaviti prazno ako nije potrebno. Možete koristiti asterisk *.",
-        "isGlobal": "Primjenjuje ovaj filter na svim email porukama koje dolaze u sustav."
+        "subject": "Koristite zamjenski znak (`*`): \n\n * `text*` – počinje s text\n * `*text*` – sadrži text\n * `*text` – završava s text",
+        "bodyContains": "Sadržaj e-pošte sadrži bilo koju od navedenih riječi ili fraza.",
+        "bodyContainsAll": "Sadržaj e-pošte sadrži sve navedene riječi ili fraze.",
+        "from": "Filtrirat će se poruke poslane s navedene adrese. Ostavite prazno ako nije potrebno. Možete koristiti zamjenski znak (`*`).",
+        "to": "Filtrirat će se poruke poslane na navedenu adresu. Ostavite prazno ako nije potrebno. Možete koristiti zamjenski znak (`*`).",
+        "isGlobal": "Primjenjuje ovaj filter na sve poruke e-pošte koje dolaze u sustav."
     }
 }

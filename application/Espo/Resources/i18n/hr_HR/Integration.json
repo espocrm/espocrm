@@ -2,15 +2,25 @@
     "fields": {
         "enabled": "Omogućeno",
         "clientId": "ID klijenta",
-        "clientSecret": "Tajna Klijenta",
-        "redirectUri": "Preusmjeravanje URI",
-        "apiKey": "API ključ"
+        "clientSecret": "Tajna klijenta",
+        "redirectUri": "URI za preusmjeravanje",
+        "apiKey": "API ključ",
+        "siteKey": "Ključ web-mjesta",
+        "secretKey": "Tajni ključ",
+        "scoreThreshold": "Prag ocjene",
+        "mapId": "ID karte"
     },
     "titles": {
-        "GoogleMaps": "Google mape"
+        "GoogleMaps": "Google karte",
+        "GoogleReCaptcha": "Google reCAPTCHA"
     },
     "messages": {
-        "selectIntegration": "Izaberite neku integraciju iz menija.",
-        "noIntegrations": "Nema integracija je na raspolaganju."
+        "selectIntegration": "Izaberite integraciju iz izbornika.",
+        "noIntegrations": "Nema dostupnih integracija."
+    },
+    "help": {
+        "GoogleReCaptcha": "Ključ web-mjesta i tajni ključ nabavite od [Googlea](https://www.google.com/recaptcha/).",
+        "Google": "**Nabavite OAuth 2.0 vjerodajnice iz Google Developers Console.**\n\nPosjetite [Google Developers Console](https://console.developers.google.com/project) kako biste nabavili OAuth 2.0 vjerodajnice kao što su ID klijenta i tajna klijenta, koje su poznate i Googleu i aplikaciji EspoCRM.",
+        "GoogleMaps": "API ključ nabavite [ovdje](https://developers.google.com/maps/documentation/javascript/get-api-key)."
     }
 }

@@ -1,1 +1,14 @@
-{}
+{
+    "fields": {
+        "number": "Broj",
+        "data": "Podaci",
+        "target": "Meta",
+        "leadCapture": "Prikupljanje potencijalnih klijenata",
+        "createdAt": "Uneseno u",
+        "isCreated": "Potencijalni klijent kreiran"
+    },
+    "links": {
+        "leadCapture": "Prikupljanje potencijalnih klijenata",
+        "target": "Meta"
+    }
+}

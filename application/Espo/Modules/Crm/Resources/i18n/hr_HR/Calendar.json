@@ -15,6 +15,9 @@
         "current": "trenutno",
         "time": "vrijeme",
         "User List": "Lista korisnika",
-        "View Calendar": "Prikaži kalendar"
+        "View Calendar": "Prikaži kalendar",
+        "Create Shared View": "Napravi dijeljeni prikaz",
+        "Edit Shared View": "Uredi dijeljeni prikaz",
+        "Shared Mode Options": "Opcije dijeljenog načina"
     }
 }

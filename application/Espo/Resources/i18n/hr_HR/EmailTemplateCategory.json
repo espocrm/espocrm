@@ -1,6 +1,14 @@
 {
     "labels": {
-        "Create EmailTemplateCategory": "Kreiranje Kategorije",
-        "Manage Categories": "Upravljanje Kategorijama"
+        "Create EmailTemplateCategory": "Napravi kategoriju",
+        "Manage Categories": "Upravljanje kategorijama",
+        "EmailTemplates": "Šablone e-pošte"
+    },
+    "fields": {
+        "order": "Redoslijed",
+        "childList": "Lista podređenih"
+    },
+    "links": {
+        "emailTemplates": "Šablone e-pošte"
     }
 }

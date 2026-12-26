@@ -1,13 +1,17 @@
 {
     "fields": {
-        "parent": "Nadređen",
+        "parent": "Nadređeni",
         "dateStart": "Početni datum",
         "dateEnd": "Završni datum",
         "duration": "Trajanje",
-        "reminders": "Podsjetnici"
+        "status": "Status",
+        "reminders": "Podsjetnici",
+        "dateStartDate": "Početni datum (cijeli dan)",
+        "dateEndDate": "Završni datum (cijeli dan)",
+        "isAllDay": "Cijeli dan"
     },
     "links": {
-        "parent": "Nadređen"
+        "parent": "Nadređeni"
     },
     "options": {
         "status": {
@@ -19,7 +23,7 @@
     "labels": {
         "Create {entityType}": "Kreiraj {entityTypeTranslated}",
         "Schedule {entityType}": "Zakaži {entityTypeTranslated}",
-        "Log {entityType}": "Zabilježi {entitiTipeTranslated}",
+        "Log {entityType}": "Zabilježi {entityTypeTranslated}",
         "Set Held": "Postavi kao održano",
         "Set Not Held": "Postavi kao nije održano"
     },

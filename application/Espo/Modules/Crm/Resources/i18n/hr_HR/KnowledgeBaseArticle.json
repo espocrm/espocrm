@@ -2,23 +2,26 @@
     "labels": {
         "Create KnowledgeBaseArticle": "Kreiraj članak",
         "Any": "Bilo koji",
-        "Send in Email": "Pošalji u e-pošti",
+        "Send in Email": "Pošalji e-poštom",
         "Move Up": "Pomakni gore",
-        "Move Down": "Pomakni dole",
+        "Move Down": "Pomakni dolje",
         "Move to Top": "Pomakni na vrh",
         "Move to Bottom": "Pomakni na dno"
     },
     "fields": {
-        "name": "Ime",
+        "name": "Naziv",
+        "status": "Status",
         "type": "Vrsta",
         "attachments": "Prilozi",
         "publishDate": "Datum objave",
-        "expirationDate": "Rok isteka",
+        "expirationDate": "Datum isteka",
         "description": "Opis",
         "body": "Sadržaj",
         "categories": "Kategorije",
         "language": "Jezik",
-        "portals": "Portali"
+        "portals": "Portali",
+        "bodyPlain": "Sadržaj (čisti tekst)",
+        "isHtml": "HTML"
     },
     "links": {
         "cases": "Prijave problema",

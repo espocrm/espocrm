@@ -1,7 +1,7 @@
 {
     "fields": {
         "acceptanceStatus": "Status prihvaćanja",
-        "acceptanceStatusMeetings": "Status prihvaćanja (Sastanci)",
+        "acceptanceStatusMeetings": "Status prihvaćanja (sastanci)",
         "acceptanceStatusCalls": "Status prihvaćanja (pozivi)"
     },
     "links": {

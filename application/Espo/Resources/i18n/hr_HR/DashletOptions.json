@@ -9,13 +9,18 @@
         "mode": "Način",
         "enabledScopeList": "Što prikazati",
         "users": "Korisnici",
-        "entityType": "Vsta entiteta",
+        "entityType": "Vrsta entiteta",
         "primaryFilter": "Primarni filter",
-        "boolFilterList": "Dodatni Filteri",
+        "boolFilterList": "Dodatni filteri",
         "sortBy": "Redoslijed (polja)",
         "sortDirection": "Redoslijed (smjer)",
         "expandedLayout": "Raspored",
-        "dateFilter": "Filter Datuma"
+        "skipOwn": "Ne prikazuj vlastite zapise",
+        "url": "URL",
+        "dateFilter": "Filter datuma",
+        "text": "Tekst",
+        "folder": "Mapa",
+        "includeShared": "Uključi dijeljeno"
     },
     "options": {
         "mode": {
@@ -25,9 +30,20 @@
             "basicDay": "Dan",
             "agendaDay": "Dan (raspored)",
             "timeline": "Vremenska linija"
+        },
+        "sortDirection": {
+            "asc": "Uzlazno",
+            "desc": "Silazno"
         }
     },
     "messages": {
-        "selectEntityType": "Izaberi tip entiteta u opcijama za  dashlet."
+        "selectEntityType": "Izaberite vrstu entiteta u opcijama za dashlet."
+    },
+    "tooltips": {
+        "skipOwn": "Akcije izvršene s vašeg korisničkog računa neće se prikazivati."
+    },
+    "otherFields": {
+        "soft": "Blaga boja",
+        "small": "Mali font"
     }
 }

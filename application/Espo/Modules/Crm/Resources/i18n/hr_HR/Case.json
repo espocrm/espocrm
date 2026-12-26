@@ -1,37 +1,40 @@
 {
     "fields": {
-        "name": "Ime",
+        "name": "Naziv",
         "number": "Broj",
+        "status": "Status",
         "account": "Tvrtka",
         "contact": "Kontakt",
         "contacts": "Kontakti",
         "priority": "Prioritet",
         "type": "Vrsta",
         "description": "Opis",
-        "inboundEmail": "Grupni Email račun",
-        "lead": "Izvor",
-        "attachments": "Prilozi"
+        "inboundEmail": "Grupni račun e-pošte",
+        "lead": "Potencijalni klijent",
+        "attachments": "Prilozi",
+        "originalEmail": "Izvorna e-pošta",
+        "isInternal": "Skriveno na portalu"
     },
     "links": {
-        "inboundEmail": "Grupni Email račun",
+        "inboundEmail": "Grupni račun e-pošte",
         "account": "Tvrtka",
-        "contact": "Kontakt (osnovni)",
+        "contact": "Kontakt (primarni)",
         "Contacts": "Kontakti",
         "meetings": "Sastanci",
         "calls": "Pozivi",
         "tasks": "Zadaci",
         "emails": "E-poruke",
-        "articles": "Baza znanja",
-        "lead": "Izvor",
+        "articles": "Članci baze znanja",
+        "lead": "Potencijalni klijent",
         "attachments": "Prilozi"
     },
     "options": {
         "status": {
-            "New": "Novi",
-            "Assigned": "Dodijeljen",
-            "Pending": "Neriješen",
-            "Closed": "Zatvoren",
-            "Rejected": "Odbijen",
+            "New": "Nova",
+            "Assigned": "Dodijeljena",
+            "Pending": "Na čekanju",
+            "Closed": "Zatvorena",
+            "Rejected": "Odbijena",
             "Duplicate": "Duplikat"
         },
         "priority": {
@@ -41,18 +44,20 @@
             "Urgent": "Hitan"
         },
         "type": {
-            "Question": "Pitanje"
+            "Question": "Pitanje",
+            "Incident": "Incident",
+            "Problem": "Problem"
         }
     },
     "labels": {
         "Create Case": "Napravi prijavu problema",
         "Close": "Zatvori",
-        "Reject": "Odbijen",
-        "Closed": "Zatvoren",
-        "Rejected": "Odbijen"
+        "Reject": "Odbij",
+        "Closed": "Zatvorena",
+        "Rejected": "Odbijena"
     },
     "presetFilters": {
-        "open": "Otvoren",
-        "closed": "Zatvoren"
+        "open": "Otvorene",
+        "closed": "Zatvorene"
     }
 }

@@ -1,0 +1,15 @@
+{
+    "labels": {
+        "Create CurrencyRecordRate": "Napravi tečaj"
+    },
+    "fields": {
+        "record": "Valuta",
+        "baseCode": "Osnovna",
+        "date": "Datum",
+        "rate": "Tečaj",
+        "number": "Broj"
+    },
+    "links": {
+        "record": "Valuta"
+    }
+}
