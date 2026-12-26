@@ -1,1 +1,9 @@
-{}
+{
+    "fields": {
+        "layoutList": "Rozloženia"
+    },
+    "labels": {
+        "Create LayoutSet": "Vytvoriť sadu rozložení",
+        "Edit Layouts": "Zmeniť rozloženia"
+    }
+}

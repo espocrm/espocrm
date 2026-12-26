@@ -9,6 +9,7 @@
         "type": "Typ",
         "isGlobal": "Je globálny",
         "isInternal": "Je interný (pre interných používateľov)",
+        "isPinned": "Je pripnutá",
         "related": "Súvisiaci",
         "createdByGender": "Pohlavie autora",
         "data": "Dáta",
@@ -17,25 +18,50 @@
     "filters": {
         "all": "Všetko",
         "posts": "Príspevky",
-        "updates": "Zmeny"
+        "updates": "Zmeny",
+        "activity": "Aktivita"
     },
     "options": {
         "targetType": {
             "self": "mne",
-            "users": "určitému používatelovi",
+            "users": "určitému používateľovi",
             "teams": "určitému tímu",
             "all": "všetkým interným používateľom",
             "portals": "portálovým používateľom"
         },
         "type": {
-            "Post": "Príspevok"
+            "Post": "Príspevok",
+            "Create": "Vytvorenie",
+            "CreateRelated": "Vytvorenie súvisiaceho",
+            "Update": "Zmena",
+            "Status": "Stav",
+            "Assign": "Priradenie",
+            "Relate": "Prepojenie",
+            "Unrelate": "Zrušenie prepojenia",
+            "EmailReceived": "Email prijatý",
+            "EmailSent": "Email odoslaný"
         }
     },
+    "labels": {
+        "View Posts": "Zobraziť príspevky",
+        "View Attachments": "Zobraziť prílohy",
+        "View Activity": "Zobraziť aktivitu",
+        "Pin": "Pripnúť",
+        "Unpin": "Odopnúť",
+        "Pinned": "Pripnuté",
+        "Quote Reply": "Odpovedať s citáciou"
+    },
     "messages": {
-        "writeMessage": "Sem napíšte svoju správu"
+        "writeMessage": "Sem napíšte svoju správu",
+        "pinnedMaxCountExceeded": "Nie je možné pripnúť viac poznámok. Maximálny povolený počet je {count}."
     },
     "links": {
+        "portals": "Portály",
+        "attachments": "Prílohy",
         "superParent": "Super rodič",
         "related": "Súvisiaci"
+    },
+    "otherFields": {
+        "to": "Komu"
     }
 }

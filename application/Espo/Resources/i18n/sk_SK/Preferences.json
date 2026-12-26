@@ -12,37 +12,73 @@
         "exportDelimiter": "Oddeľovač exportu",
         "receiveAssignmentEmailNotifications": "Emailové notifikácie v okamihu priradenia",
         "receiveMentionEmailNotifications": "Emailové notifikácie o zmienkach v príspevkoch",
-        "receiveStreamEmailNotifications": "Emailové notifikácie o zmenách v príspevkoch a stavoch",
+        "receiveStreamEmailNotifications": "Emailové notifikácie o príspevkoch a zmenách stavu",
+        "assignmentNotificationsIgnoreEntityTypeList": "Upozornenia na priradenie v aplikácii",
+        "assignmentEmailNotificationsIgnoreEntityTypeList": "Emailové upozornenia na priradenie",
+        "reactionNotifications": "Upozornenia na reakcie v aplikácii",
+        "reactionNotificationsNotFollowed": "Upozornenia na reakcie pri nesledovaných záznamoch",
+        "notificationGrouping": "Zoskupovať upozornenia",
+        "notificationSound": "Zvuk upozornenia",
         "autoFollowEntityTypeList": "Globálne auto-sledovanie",
         "signature": "Emailový podpis",
         "dashboardTabList": "Zoznam záložiek",
         "tabList": "Zoznam záložiek",
         "defaultReminders": "Predvolené pripomienky",
+        "defaultRemindersTask": "Predvolené pripomienky pre úlohy",
         "theme": "Téma",
-        "useCustomTabList": "Prispôsobný zoznam záložiek",
-        "emailReplyToAllByDefault": "Standardne odpovedať všetkým",
+        "pageContentWidth": "Šírka obsahu",
+        "recordContentWidth": "Šírka obsahu záznamu",
+        "useCustomTabList": "Vlastný zoznam záložiek",
+        "addCustomTabs": "Pridať vlastné záložky",
+        "emailReplyToAllByDefault": "Štandardne odpovedať všetkým",
         "dashboardLayout": "Rozmiestnenie plochy",
+        "dashboardLocked": "Uzamknúť plochu",
         "emailReplyForceHtml": "Na email odpovedať v HTML",
-        "doNotFillAssignedUserIfNotRequired": "Nevypĺňajte priradeného používateľa pri vytváraní záznamu",
+        "doNotFillAssignedUserIfNotRequired": "Nepredvypĺňať priradeného používateľa pri vytváraní záznamu",
         "followEntityOnStreamPost": "Automaticky sledovať záznam po zápise do streamu",
         "followCreatedEntities": "Automaticky sledovať vytvorené záznamy",
         "followCreatedEntityTypeList": "Automaticky sledovať vytvorené záznamy špecifických typov entít",
-        "emailUseExternalClient": "Použite externého emailového klienta"
+        "followAsCollaborator": "Automaticky sledovať pri pridaní za spolupracovníka",
+        "emailUseExternalClient": "Použiť externého emailového klienta",
+        "textSearchStoringDisabled": "Zakázať ukladanie textového filtra",
+        "calendarSlotDuration": "Dĺžka časového úseku v kalendári",
+        "calendarScrollHour": "Posunúť kalendár na hodinu"
     },
     "options": {
         "weekStart": {
             "0": "Nedeľa",
             "1": "Pondelok"
+        },
+        "pageContentWidth": {
+            "": "Normálna",
+            "Wide": "Široká",
+            "Full": "Plná"
+        },
+        "recordContentWidth": {
+            "": "Normálna",
+            "Wide": "Široká",
+            "Full": "Plná"
         }
     },
     "labels": {
         "Notifications": "Upozornenia",
         "User Interface": "Používateľské rozhranie",
         "Misc": "Rôzne",
-        "Locale": "Národné nastavenia"
+        "Locale": "Národné nastavenia",
+        "Reset Dashboard to Default": "Obnoviť predvolenú plochu"
     },
     "tooltips": {
+        "pageContentWidth": "Maximálna šírka oblasti obsahu. Normálna šírka je prehľadnejšia, široká umožňuje zobraziť v zoznamoch viac stĺpcov.",
+        "recordContentWidth": "Maximálna šírka oblasti detailu záznamu. Plná šírka vyplní celú oblasť obsahu stránky.",
+        "addCustomTabs": "Ak je označené, vlastné záložky sa pridajú k predvoleným. V opačnom prípade sa vlastné záložky použijú namiesto predvolených.",
         "autoFollowEntityTypeList": "Automaticky sledovať všetky nové záznamy (vytvorené ľubovoľným používateľom) vybraných typov entít. Aby bolo možné vidieť informáciu v streame a prijímať notifikácie o všetkých záznamoch v systéme.",
-        "doNotFillAssignedUserIfNotRequired": "Keď vytvoríte záznam, priradený používateľ nebude vyplnený s vlastným používateľom aj keď je pole povinné."
+        "doNotFillAssignedUserIfNotRequired": "Pri vytváraní nového záznamu nebude priradený používateľ predvyplnený vlastným používateľom. Ak je pole priradeného používateľa povinné, tento parameter nemá žiadny účinok.",
+        "followCreatedEntities": "Vytvorené záznamy sa budú automaticky sledovať bez ohľadu na to, komu sú priradené.",
+        "followCreatedEntityTypeList": "Záznamy vybraných typov entít sa budú automaticky sledovať bez ohľadu na to, komu sú priradené. Tento parameter použite, ak chcete sledovať len určité typy entít."
+    },
+    "tabFields": {
+        "label": "Popisok",
+        "iconClass": "Ikona",
+        "color": "Farba"
     }
 }

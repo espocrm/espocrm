@@ -1,0 +1,19 @@
+{
+    "fields": {
+        "code": "Kód",
+        "status": "Stav",
+        "label": "Popisok",
+        "isBase": "Je základná",
+        "rate": "Kurz",
+        "rateDate": "Dátum kurzu"
+    },
+    "links": {
+        "rates": "Kurzy"
+    },
+    "options": {
+        "status": {
+            "Active": "Aktívna",
+            "Inactive": "Neaktívna"
+        }
+    }
+}

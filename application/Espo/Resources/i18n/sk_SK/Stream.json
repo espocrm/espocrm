@@ -1,1 +1,16 @@
-{}
+{
+    "messages": {
+        "infoMention": "Napíšte **@username**, ak chcete v príspevku spomenúť používateľa.",
+        "infoSyntax": "Dostupná syntax markdown",
+        "couldNotAddFollowerUserHasNoAccessToStream": "Používateľa '{userName}' sa nepodarilo pridať medzi sledujúcich. Používateľ nemá k záznamu prístup 'stream'."
+    },
+    "syntaxItems": {
+        "code": "kód",
+        "multilineCode": "viacriadkový kód",
+        "strongText": "tučný text",
+        "emphasizedText": "zvýraznený text",
+        "deletedText": "prečiarknutý text",
+        "blockquote": "citácia",
+        "link": "text odkazu"
+    }
+}

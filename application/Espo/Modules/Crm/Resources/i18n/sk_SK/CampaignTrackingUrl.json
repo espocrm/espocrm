@@ -1,6 +1,8 @@
 {
     "fields": {
+        "action": "Akcia",
         "urlToUse": "Kód na vloženie namiesto URL",
+        "message": "Správa",
         "campaign": "Kampaň"
     },
     "links": {
@@ -8,5 +10,15 @@
     },
     "labels": {
         "Create CampaignTrackingUrl": "Vytvoriť sledovaciu URL"
+    },
+    "options": {
+        "action": {
+            "Redirect": "Presmerovať",
+            "Show Message": "Zobraziť správu"
+        }
+    },
+    "tooltips": {
+        "url": "Príjemca bude po kliknutí na odkaz presmerovaný na toto miesto.",
+        "message": "Správa sa zobrazí príjemcovi po kliknutí na odkaz. Markdown je podporovaný."
     }
 }

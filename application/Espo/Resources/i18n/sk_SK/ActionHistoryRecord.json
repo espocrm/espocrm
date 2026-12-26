@@ -3,6 +3,7 @@
         "user": "Používateľ",
         "action": "Akcia",
         "createdAt": "Dátum",
+        "userType": "Typ používateľa",
         "target": "Cieľ",
         "targetType": "Typ cieľa",
         "authToken": "Auth token",

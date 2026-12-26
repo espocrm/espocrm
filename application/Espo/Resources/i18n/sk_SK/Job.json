@@ -2,15 +2,25 @@
     "fields": {
         "status": "Stav",
         "executeTime": "Vykonať v",
+        "executedAt": "Vykonané o",
+        "startedAt": "Spustené o",
         "attempts": "Zostávajúce pokusy",
         "failedAttempts": "Zlyhané pokusy",
         "scheduledJob": "Naplánovaný beh",
         "scheduledJobJob": "Názov naplánovaného behu",
-        "data": "Dáta"
+        "data": "Dáta",
+        "targetType": "Typ cieľa",
+        "targetId": "ID cieľa",
+        "number": "Číslo",
+        "queue": "Fronta",
+        "group": "Skupina",
+        "className": "Názov triedy",
+        "targetGroup": "Cieľová skupina",
+        "job": "Beh"
     },
     "options": {
         "status": {
-            "Pending": "Nerozhodnutý",
+            "Pending": "Čakajúci",
             "Success": "Úspešný",
             "Running": "Prebiehajúci",
             "Failed": "Chybný"

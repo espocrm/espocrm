@@ -8,7 +8,7 @@
             "notEquals": "Nerovná sa",
             "greaterThan": "Väčší ako",
             "lessThan": "Menší ako",
-            "greaterThanOrEquals": "Väčší ako alebo rovný",
+            "greaterThanOrEquals": "Väčší alebo rovný",
             "lessThanOrEquals": "Menší alebo rovný",
             "in": "V",
             "notIn": "Nie v",
@@ -22,7 +22,15 @@
             "contains": "Obsahuje",
             "has": "Obsahuje",
             "notContains": "Neobsahuje",
-            "notHas": "Neobsahuje"
+            "notHas": "Neobsahuje",
+            "startsWith": "Začína s",
+            "endsWith": "Končí s",
+            "matches": "Zodpovedá (regulárny výraz)"
         }
+    },
+    "fields": {
+        "localField": "Lokálne pole",
+        "foreignField": "Cudzie pole",
+        "matchRequired": "Vyžadovať zhodu"
     }
 }

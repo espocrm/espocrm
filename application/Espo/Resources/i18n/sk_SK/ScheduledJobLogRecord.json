@@ -1,7 +1,7 @@
 {
     "fields": {
         "status": "Stav",
-        "executionTime": "Čas priebehu",
+        "executionTime": "Čas vykonania",
         "target": "Cieľ"
     }
 }

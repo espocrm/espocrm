@@ -1,6 +1,6 @@
 {
     "fields": {
-        "name": "Meno",
+        "name": "Názov",
         "parent": "Rodič",
         "status": "Stav",
         "dateStart": "Počiatočný dátum",
@@ -18,8 +18,8 @@
     "options": {
         "status": {
             "Planned": "Plánovaný",
-            "Held": "Zadržaný",
-            "Not Held": "Nezadržaný"
+            "Held": "Uskutočnený",
+            "Not Held": "Neuskutočnený"
         },
         "direction": {
             "Outbound": "Odchádzajúci",
@@ -33,18 +33,18 @@
         }
     },
     "massActions": {
-        "setHeld": "Nastaviť pozdržaný",
-        "setNotHeld": "Nastaviť nepozdržaný"
+        "setHeld": "Označiť ako uskutočnený",
+        "setNotHeld": "Označiť ako neuskutočnený"
     },
     "labels": {
         "Create Call": "Vytvoriť hovor",
-        "Set Held": "Nastaviť pozdržaný",
-        "Set Not Held": "Nastaviť nepozdržaný",
+        "Set Held": "Označiť ako uskutočnený",
+        "Set Not Held": "Označiť ako neuskutočnený",
         "Send Invitations": "Poslať pozvánky"
     },
     "presetFilters": {
         "planned": "Plánovaný",
-        "held": "Pozdržaný",
+        "held": "Uskutočnený",
         "todays": "Dnešné"
     }
 }

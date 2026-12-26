@@ -5,10 +5,12 @@
         "team": "Cieľový tím",
         "status": "Stav",
         "assignToUser": "Priradiť používateľovi",
+        "host": "Server",
         "username": "Používateľské meno",
         "password": "Heslo",
         "monitoredFolders": "Monitorované priečinky",
-        "trashFolder": "Priečinok na smeti",
+        "trashFolder": "Priečinok Kôš",
+        "security": "Bezpečnosť",
         "createCase": "Vytvoriť prípad",
         "reply": "Auto odpoveď",
         "caseDistribution": "Distribúcia prípadu",
@@ -16,42 +18,54 @@
         "replyFromAddress": "Odpovedať z adresy",
         "replyToAddress": "Odpovedať na adresu",
         "replyFromName": "Odpovedať pod menom",
-        "targetUserPosition": "Cieľová užívateľská pozícia",
+        "targetUserPosition": "Cieľová používateľská pozícia",
         "fetchSince": "Načítať od",
         "addAllTeamUsers": "Pre všetkých používateľov tímu",
         "teams": "Tímy",
-        "sentFolder": "Odoslaný priečinok",
+        "sentFolder": "Priečinok Odoslané",
         "storeSentEmails": "Uložiť odoslané emaily",
+        "keepFetchedEmailsUnread": "Ponechať stiahnuté emaily neprečítané",
+        "connectedAt": "Pripojené o",
+        "excludeFromReply": "Vylúčiť z odpovede",
         "useImap": "Načítať emaily",
         "useSmtp": "Použiť SMTP",
         "smtpHost": "SMTP server",
         "smtpPort": "SMTP port",
+        "smtpAuth": "SMTP overenie",
         "smtpSecurity": "SMTP bezpečnosť",
+        "smtpAuthMechanism": "Mechanizmus SMTP overenia",
         "smtpUsername": "SMTP používateľské meno",
         "smtpPassword": "SMTP heslo",
         "fromName": "Meno odosielateľa",
         "smtpIsShared": "SMTP je zdieľané",
-        "smtpIsForMassEmail": "SMTP je pre hromadné emaily"
+        "smtpIsForMassEmail": "SMTP je pre hromadné emaily",
+        "groupEmailFolder": "Skupinový emailový priečinok",
+        "isSystem": "Je systémový"
     },
     "tooltips": {
+        "isSystem": "Je systémový emailový účet.",
+        "useSmtp": "Schopnosť posielať e-maily.",
         "reply": "Upozorniť odosielateľov, že ich emaily boli prijaté.\n\nLen jeden mail bude poslaný určitému adresátovi počas nejakého časového úseku, aby sa zabránilo zacykleniu.",
         "createCase": "Automaticky vytvoriť prípad z prichádzajúceho mailu",
         "replyToAddress": "Definujte emailovú adresu tejto emailovej schránky aby odpovede prišli sem.",
-        "caseDistribution": "Ako budú prípady priradené. Priradené priamo použivateľovi alebo tímu.",
+        "caseDistribution": "Ako budú prípady priradené. Priradené priamo používateľovi alebo tímu.",
         "assignToUser": "Používateľ, ktorému budú priradené prípady.",
         "team": "Tím, ktorému budú priradené prípady.",
         "teams": "Tímy, ktorým budú priradené emaily.",
-        "targetUserPosition": "Používatelia s danou pozíciou budú distribuované s prípadmi.",
-        "addAllTeamUsers": "Emaily sa objavia v doručenej pošte všetkých používateľov špecifikovaného tímu.",
+        "targetUserPosition": "Prípady budú rozdeľované medzi používateľov s danou pozíciou.",
+        "addAllTeamUsers": "Emaily sa objavia v doručenej pošte všetkých používateľov uvedených tímov.",
         "monitoredFolders": "Viaceré priečinky majú byť oddelené čiarkou.",
         "smtpIsShared": "Ak je označené, potom budú používatelia môcť posielať emaily pomocou tohoto SMTP. Dostupnosť je riadená rolami cez práva skupinového emailového účtu.",
         "smtpIsForMassEmail": "Ak je označené, potom SMTP bude k dispozícii pre hromadné emaily.",
-        "storeSentEmails": "Odoslané emaily budú uložené na serveri IMAP."
+        "storeSentEmails": "Odoslané emaily budú uložené na serveri IMAP.",
+        "groupEmailFolder": "Vkladať prichádzajúce emaily do skupinového priečinka.",
+        "excludeFromReply": "Pri odpovedaní na emaily odoslané na adresu tohto účtu sa jeho emailová adresa nepridá do kópie.\n\nUpozorňujeme, že povolením tohto parametra bude emailová adresa tohto účtu viditeľná pre používateľov, ktorí môžu odosielať emaily."
     },
     "links": {
         "filters": "Filtre",
         "emails": "Emaily",
-        "assignToUser": "Priradiť používateľovi"
+        "assignToUser": "Priradiť používateľovi",
+        "groupEmailFolder": "Skupinový emailový priečinok"
     },
     "options": {
         "status": {
@@ -61,15 +75,17 @@
         "caseDistribution": {
             "": "Žiadny",
             "Direct-Assignment": "Priame priradenie",
+            "Round-Robin": "Postupne (Round-Robin)",
             "Least-Busy": "Najmenej vyťažený"
         }
     },
     "labels": {
-        "Create InboundEmail": "Vutvoriť emailový účet",
+        "Create InboundEmail": "Vytvoriť emailový účet",
         "Actions": "Akcie",
         "Main": "Hlavný"
     },
     "messages": {
-        "couldNotConnectToImap": "Nedá sa pripojiť k IMAP serveru"
+        "couldNotConnectToImap": "Nedá sa pripojiť k IMAP serveru",
+        "imapNotConnected": "Nepodarilo sa pripojiť k skupinovému [IMAP účtu](#InboundEmail/view/{id})."
     }
 }

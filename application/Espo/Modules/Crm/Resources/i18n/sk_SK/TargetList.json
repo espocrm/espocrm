@@ -2,22 +2,25 @@
     "fields": {
         "name": "Názov",
         "description": "Popis",
-        "entryCount": "Počet vstupov",
+        "entryCount": "Počet záznamov",
         "optedOutCount": "Počet vylúčených z odberu",
         "campaigns": "Kampane",
         "endDate": "Dátum ukončenia",
         "targetLists": "Cieľové zoznamy",
         "includingActionList": "Vrátane",
         "excludingActionList": "Vylúčené",
-        "targetStatus": "Cieľový stav",
-        "isOptedOut": "Je vylúčený z odberu"
+        "targetStatus": "Stav cieľa",
+        "isOptedOut": "Je vylúčený z odberu",
+        "sourceCampaign": "Zdrojová kampaň",
+        "category": "Kategória"
     },
     "links": {
         "accounts": "Organizácie",
         "contacts": "Kontakty",
         "leads": "Prvé kontakty",
         "campaigns": "Kampane",
-        "massEmails": "Hromadné emaily"
+        "massEmails": "Hromadné emaily",
+        "category": "Kategória"
     },
     "options": {
         "type": {

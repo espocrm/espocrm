@@ -10,12 +10,14 @@
     "labels": {
         "Today": "Dnes",
         "Create": "Vytvoriť",
-        "Shared": "Zdieľať",
+        "Shared": "Zdieľaný",
         "Add User": "Pridať používateľa",
         "current": "súčasný",
         "time": "čas",
-        "User List": "Užívateľský zoznam",
+        "User List": "Zoznam používateľov",
         "View Calendar": "Zobraziť kalendár",
-        "Create Shared View": "Vytvoriť zdieľaný pohľad"
+        "Create Shared View": "Vytvoriť zdieľaný pohľad",
+        "Edit Shared View": "Zmeniť zdieľaný pohľad",
+        "Shared Mode Options": "Možnosti zdieľaného režimu"
     }
 }

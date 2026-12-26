@@ -2,13 +2,13 @@
     "labels": {
         "Create EmailTemplateCategory": "Vytvoriť kategóriu",
         "Manage Categories": "Spravovať kategórie",
-        "EmailTemplates": "Emailové šablony"
+        "EmailTemplates": "Emailové šablóny"
     },
     "fields": {
         "order": "Poradie",
         "childList": "Podradený zoznam"
     },
     "links": {
-        "emailTemplates": "Emailové šablony"
+        "emailTemplates": "Emailové šablóny"
     }
 }

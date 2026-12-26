@@ -1,0 +1,25 @@
+{
+    "labels": {
+        "Create OAuthProvider": "Vytvoriť OAuth poskytovateľa"
+    },
+    "fields": {
+        "isActive": "Je aktívny",
+        "clientId": "ID klienta",
+        "clientSecret": "Bezpečnostná fráza klienta",
+        "authorizationEndpoint": "Koncový bod autorizácie",
+        "tokenEndpoint": "Koncový bod tokenu",
+        "authorizationRedirectUri": "URI na presmerovanie autorizácie",
+        "scopes": "Rozsahy",
+        "scopeSeparator": "Oddeľovač rozsahov",
+        "hasAccessToken": "Má prístupový token",
+        "authorizationPrompt": "Výzva na autorizáciu",
+        "authorizationParams": "Parametre autorizácie",
+        "authorizationPkce": "Použiť PKCE"
+    },
+    "links": {
+        "accounts": "Účty"
+    },
+    "tooltips": {
+        "authorizationParams": "Dodatočné parametre dotazu odosielané na koncový bod autorizácie. Zadávajú sa vo formáte JSON."
+    }
+}

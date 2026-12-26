@@ -1,6 +1,9 @@
 {
     "fields": {
-        "exportPermission": "Exportovať oprávnenie"
+        "exportPermission": "Práva na export",
+        "massUpdatePermission": "Práva na hromadnú zmenu",
+        "data": "Dáta",
+        "fieldData": "Dáta polí"
     },
     "links": {
         "users": "Používatelia"
@@ -10,5 +13,8 @@
         "Create PortalRole": "Vytvoriť portálovú rolu",
         "Scope Level": "Úroveň rozsahu",
         "Field Level": "Úroveň poľa"
+    },
+    "messages": {
+        "cannotRemoveWithUsers": "Rolu nie je možné odstrániť, pretože má používateľov."
     }
 }

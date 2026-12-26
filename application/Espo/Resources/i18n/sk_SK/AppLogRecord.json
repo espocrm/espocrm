@@ -1,0 +1,15 @@
+{
+    "fields": {
+        "message": "Správa",
+        "code": "Kód",
+        "level": "Úroveň",
+        "exceptionClass": "Trieda výnimky",
+        "file": "Súbor",
+        "line": "Riadok",
+        "requestMethod": "Metóda požiadavky",
+        "requestResourcePath": "Cesta zdroja požiadavky"
+    },
+    "presetFilters": {
+        "errors": "Chyby"
+    }
+}

@@ -1,0 +1,18 @@
+{
+    "fields": {
+        "event": "Udalosť",
+        "target": "Cieľ",
+        "data": "Dáta",
+        "status": "Stav",
+        "processedAt": "Spracované o",
+        "attempts": "Pokusy",
+        "processAt": "Spracovať o"
+    },
+    "options": {
+        "status": {
+            "Pending": "Čakajúci",
+            "Success": "Úspešný",
+            "Failed": "Chybný"
+        }
+    }
+}

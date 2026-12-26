@@ -12,13 +12,19 @@
         "leads": "Prvé kontakty",
         "reminders": "Pripomienky",
         "account": "Organizácia",
-        "acceptanceStatus": "Akceptačný stav"
+        "acceptanceStatus": "Akceptačný stav",
+        "dateStartDate": "Začiatočný dátum (celý deň)",
+        "dateEndDate": "Konečný dátum (celý deň)",
+        "isAllDay": "Je celodenné",
+        "sourceEmail": "Zdrojový email",
+        "joinUrl": "URL na pripojenie",
+        "externalService": "Online miesto"
     },
     "options": {
         "status": {
             "Planned": "Plánovaný",
-            "Held": "Pozdržaný",
-            "Not Held": "Nepozdržaný"
+            "Held": "Uskutočnený",
+            "Not Held": "Neuskutočnený"
         },
         "acceptanceStatus": {
             "None": "Žiadny",
@@ -28,23 +34,30 @@
         }
     },
     "massActions": {
-        "setHeld": "Nastaviť pozdržaný",
-        "setNotHeld": "Nastaviť nepozdržaný"
+        "setHeld": "Označiť ako uskutočnený",
+        "setNotHeld": "Označiť ako neuskutočnený"
     },
     "labels": {
         "Create Meeting": "Vytvoriť stretnutie",
-        "Set Held": "Nastaviť pozdržaný",
-        "Set Not Held": "Nastaviť nepozdržaný",
+        "Set Held": "Označiť ako uskutočnený",
+        "Set Not Held": "Označiť ako neuskutočnený",
         "Send Invitations": "Poslať pozvánky",
-        "on time": "na čas",
-        "before": "pred"
+        "Send Cancellation": "Poslať zrušenie",
+        "on time": "v čase začiatku",
+        "before": "pred",
+        "All-Day": "Celodenné",
+        "Acceptance": "Prijatie účasti"
     },
     "presetFilters": {
         "planned": "Plánovaný",
-        "held": "Pozdržaný",
+        "held": "Uskutočnený",
         "todays": "Dnešné"
     },
     "messages": {
-        "nothingHasBeenSent": "Nič nebolo odoslané"
+        "sendInvitationsToSelectedAttendees": "Vybraným účastníkom budú odoslané emaily s pozvánkou.",
+        "sendCancellationsToSelectedAttendees": "Vybraným účastníkom budú odoslané emaily o zrušení.",
+        "selectAcceptanceStatus": "Nastavte svoj stav prijatia.",
+        "nothingHasBeenSent": "Nič nebolo odoslané",
+        "invitationsSentTo": "Emaily s pozvánkou boli odoslané na: {recipients}.\n\nNepodarilo sa odoslať na: {failedRecipients}."
     }
 }

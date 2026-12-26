@@ -5,7 +5,10 @@
         "dateEnd": "Dátum konca",
         "duration": "Trvanie",
         "status": "Stav",
-        "reminders": "Pripomienky"
+        "reminders": "Pripomienky",
+        "dateStartDate": "Začiatočný dátum (celý deň)",
+        "dateEndDate": "Konečný dátum (celý deň)",
+        "isAllDay": "Je celodenná"
     },
     "links": {
         "parent": "Rodič"
@@ -13,24 +16,24 @@
     "options": {
         "status": {
             "Planned": "Plánovaný",
-            "Held": "Pozdržaný",
-            "Not Held": "Nepozdržaný"
+            "Held": "Uskutočnený",
+            "Not Held": "Neuskutočnený"
         }
     },
     "labels": {
         "Create {entityType}": "Vytvoriť {entityTypeTranslated}",
         "Schedule {entityType}": "Naplánovať {entityTypeTranslated}",
-        "Log {entityType}": "Protokol {entityTypeTranslated}",
-        "Set Held": "Nastav pozdržaný",
-        "Set Not Held": "Nastav nepozdržaný"
+        "Log {entityType}": "Zaznamenať {entityTypeTranslated}",
+        "Set Held": "Označiť ako uskutočnený",
+        "Set Not Held": "Označiť ako neuskutočnený"
     },
     "massActions": {
-        "setHeld": "Nastav pozdržaný",
-        "setNotHeld": "Nastav nepozdržaný"
+        "setHeld": "Označiť ako uskutočnený",
+        "setNotHeld": "Označiť ako neuskutočnený"
     },
     "presetFilters": {
         "planned": "Plánovaný",
-        "held": "Pozdržaný",
+        "held": "Uskutočnený",
         "todays": "Dnešné"
     }
 }

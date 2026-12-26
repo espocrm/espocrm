@@ -6,8 +6,8 @@
         "convert": "konvertovať"
     },
     "fields": {
-        "name": "Názov",
-        "title": "Názov",
+        "name": "Meno",
+        "title": "Pracovná pozícia",
         "website": "Webová stránka",
         "phoneNumber": "Telefón",
         "accountName": "Názov organizácie",
@@ -21,15 +21,16 @@
         "createdAccount": "Organizácia",
         "createdContact": "Kontakt",
         "createdOpportunity": "Príležitosť",
-        "convertedAt": "Prevedené na",
+        "convertedAt": "Dátum konverzie",
         "campaign": "Kampaň",
         "targetLists": "Cieľové zoznamy",
         "targetList": "Cieľový zoznam",
-        "industry": "Priemysel",
+        "industry": "Odvetvie",
         "acceptanceStatus": "Akceptačný stav",
         "opportunityAmountCurrency": "Mena obnosu príležitosti",
         "acceptanceStatusMeetings": "Akceptačný stav (stretnutia)",
-        "acceptanceStatusCalls": "Akceptačný stav (hovory)"
+        "acceptanceStatusCalls": "Akceptačný stav (hovory)",
+        "originalEmail": "Pôvodný email"
     },
     "links": {
         "targetLists": "Cieľové zoznamy",

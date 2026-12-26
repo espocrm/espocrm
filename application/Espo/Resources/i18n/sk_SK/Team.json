@@ -2,19 +2,30 @@
     "fields": {
         "name": "Názov",
         "roles": "Role",
-        "positionList": "Zoznam pozícií"
+        "layoutSet": "Sada rozložení",
+        "workingTimeCalendar": "Kalendár pracovného času",
+        "positionList": "Zoznam pozícií",
+        "userRole": "Rola používateľa"
     },
     "links": {
         "users": "Používatelia",
         "notes": "Poznámky",
         "roles": "Role",
-        "inboundEmails": "Skupinové emailové účty"
+        "layoutSet": "Sada rozložení",
+        "workingTimeCalendar": "Kalendár pracovného času",
+        "inboundEmails": "Skupinové emailové účty",
+        "groupEmailFolders": "Skupinové emailové priečinky"
     },
     "tooltips": {
+        "workingTimeCalendar": "Kalendár sa použije pre používateľov, ktorí majú tento tím nastavený ako Predvolený tím.",
+        "layoutSet": "Umožňuje mať rozloženia, ktoré sa líšia od štandardných. Sada rozložení sa použije pre používateľov, ktorí majú tento tím nastavený ako Predvolený tím.",
         "roles": "Prístupové role. Používatelia z tohoto tímu získajú úroveň prístupu z vybraných rolí.",
         "positionList": "Dostupné pozície v tomto tíme, napr. Obchodník, Manager."
     },
     "labels": {
         "Create Team": "Vytvoriť tím"
+    },
+    "messages": {
+        "cannotRemoveWithUsers": "Tím nie je možné odstrániť, pretože má používateľov."
     }
 }

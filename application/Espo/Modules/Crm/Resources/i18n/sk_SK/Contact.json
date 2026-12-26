@@ -1,7 +1,7 @@
 {
     "fields": {
-        "name": "Názov",
-        "title": "Názov spoločnosti",
+        "name": "Meno",
+        "title": "Pozícia v organizácii",
         "account": "Organizácia",
         "accounts": "Organizácie",
         "phoneNumber": "Telefón",
@@ -9,17 +9,19 @@
         "doNotCall": "Nevolať",
         "address": "Adresa",
         "opportunityRole": "Rola príležitosti",
-        "accountRole": "Titul",
+        "accountRole": "Pracovná pozícia",
         "description": "Popis",
         "campaign": "Kampaň",
         "targetLists": "Zoznamy cieľov",
         "targetList": "Zoznam cieľov",
         "portalUser": "Portálový používateľ",
+        "hasPortalUser": "Má portálového používateľa",
         "originalLead": "Pôvodný prvý kontakt",
         "acceptanceStatus": "Akceptačný status",
-        "accountIsInactive": "Účet neaktívny",
+        "accountIsInactive": "Organizácia neaktívna",
         "acceptanceStatusMeetings": "Akceptačný stav (stretnutia)",
-        "acceptanceStatusCalls": "Akceptačný stav (Hovory)"
+        "acceptanceStatusCalls": "Akceptačný stav (Hovory)",
+        "originalEmail": "Pôvodný email"
     },
     "links": {
         "opportunities": "Príležitosti",
@@ -31,6 +33,7 @@
         "accounts": "Organizácie",
         "casesPrimary": "Prípady (Primárne)",
         "tasksPrimary": "Úlohy (rozbalené)",
+        "opportunitiesPrimary": "Príležitosti (Primárne)",
         "portalUser": "Portálový používateľ",
         "originalLead": "Pôvodný prvý kontakt",
         "documents": "Dokumenty"
@@ -48,6 +51,6 @@
     "presetFilters": {
         "portalUsers": "Portáloví používatelia",
         "notPortalUsers": "Nie portáloví používatelia",
-        "accountActive": "Aktívny"
+        "accountActive": "Aktívny vzťah"
     }
 }

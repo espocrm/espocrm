@@ -4,10 +4,19 @@
         "clientId": "ID klienta",
         "clientSecret": "Bezpečnostná fráza klienta",
         "redirectUri": "URI na presmerovanie",
-        "apiKey": "API kľúč"
+        "apiKey": "API kľúč",
+        "siteKey": "Kľúč webu",
+        "secretKey": "Tajný kľúč",
+        "scoreThreshold": "Prahová hodnota skóre",
+        "mapId": "ID mapy"
     },
     "messages": {
         "selectIntegration": "Vyberte integráciu z ponuky",
         "noIntegrations": "Žiadne integrácie nie sú dostupné."
+    },
+    "help": {
+        "GoogleReCaptcha": "Kľúč webu a tajný kľúč získate od [Google](https://www.google.com/recaptcha/).",
+        "Google": "**Získajte prihlasovacie údaje OAuth 2.0 z Google Developers Console.**\n\nV [Google Developers Console](https://console.developers.google.com/project) získate prihlasovacie údaje OAuth 2.0, ako sú ID klienta a Bezpečnostná fráza klienta, ktoré poznajú Google aj aplikácia EspoCRM.",
+        "GoogleMaps": "API kľúč získate [tu](https://developers.google.com/maps/documentation/javascript/get-api-key)."
     }
 }

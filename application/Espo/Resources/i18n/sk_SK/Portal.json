@@ -4,8 +4,9 @@
         "portalRoles": "Role",
         "isActive": "Je aktívny",
         "isDefault": "Je predvolený",
-        "tabList": "Záložkový zoznam",
-        "quickCreateList": "Rýchle vytvorenie zoznamu",
+        "tabList": "Zoznam záložiek",
+        "applicationName": "Názov aplikácie",
+        "quickCreateList": "Zoznam rýchleho vytvorenia",
         "theme": "Téma",
         "language": "Jazyk",
         "dashboardLayout": "Rozloženie plochy",
@@ -14,15 +15,22 @@
         "timeZone": "Časová zóna",
         "weekStart": "Prvý deň týždňa",
         "defaultCurrency": "Predvolená mena",
+        "layoutSet": "Sada rozložení",
+        "authenticationProvider": "Poskytovateľ overenia",
         "customUrl": "Vlastná URL",
-        "customId": "Vlastné ID"
+        "customId": "Vlastné ID",
+        "authTokenLifetime": "Doba života Auth Tokenu (hodiny)",
+        "authTokenMaxIdleTime": "Maximálny čas nečinnosti Auth Tokenu (hodiny)"
     },
     "links": {
         "users": "Používatelia",
         "portalRoles": "Role",
+        "layoutSet": "Sada rozložení",
+        "authenticationProvider": "Poskytovateľ overenia",
         "notes": "Poznámky"
     },
     "tooltips": {
+        "layoutSet": "Umožňuje mať rozloženia, ktoré sa líšia od štandardných.",
         "portalRoles": "Špecifikované portálové role budú aplikované na všetkých používateľov tohoto portálu."
     },
     "labels": {

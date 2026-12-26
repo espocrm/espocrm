@@ -5,19 +5,34 @@
         "body": "Telo",
         "subject": "Predmet",
         "attachments": "Prílohy",
-        "category": "Kategória"
+        "oneOff": "Jednorazová",
+        "category": "Kategória",
+        "insertField": "Náhrady"
     },
     "labels": {
         "Create EmailTemplate": "Vytvoriť šablónu emailu",
         "Available placeholders": "Dostupné náhrady"
     },
+    "options": {
+        "status": {
+            "Active": "Aktívna",
+            "Inactive": "Neaktívna"
+        }
+    },
+    "messages": {
+        "infoText": "Dostupné náhrady:\n\n{optOutUrl} &#8211; URL odkazu na odhlásenie odberu;\n\n{optOutLink} &#8211; odkaz na odhlásenie odberu."
+    },
     "tooltips": {
-        "oneOff": "Skontroluj ci použiješ túto šablónu iba raz. Napr. pre hromadný email."
+        "oneOff": "Označte, ak túto šablónu použijete iba raz. Napr. pre hromadný email."
     },
     "presetFilters": {
         "actual": "Aktuálne"
     },
     "placeholderTexts": {
+        "today": "Dnešný dátum",
+        "now": "Aktuálny dátum a čas",
+        "currentYear": "Aktuálny rok",
+        "optOutUrl": "URL odkazu na odhlásenie odberu",
         "optOutLink": "odkaz na odhlásenie odberu"
     }
 }

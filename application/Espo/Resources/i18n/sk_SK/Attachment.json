@@ -1,20 +1,29 @@
 {
     "fields": {
+        "role": "Rola",
+        "related": "Súvisiaci",
         "file": "Súbor",
         "type": "Typ",
         "field": "Pole",
-        "sourceId": "Zdroj ID",
-        "size": "Veľkosť (bajty)"
+        "sourceId": "ID zdroja",
+        "storage": "Úložisko",
+        "size": "Veľkosť (bajty)",
+        "isBeingUploaded": "Nahráva sa"
     },
     "options": {
         "role": {
             "Attachment": "Príloha",
-            "Import File": "Importovať súbor",
-            "Export File": "Exportovať súbor",
-            "Mail Merge": "Zlúčiť maily"
+            "Inline Attachment": "Vložená príloha",
+            "Import File": "Súbor importu",
+            "Export File": "Súbor exportu",
+            "Mail Merge": "Hromadná korešpondencia",
+            "Mass Pdf": "Hromadné PDF"
         }
     },
     "insertFromSourceLabels": {
         "Document": "Vložiť dokument"
+    },
+    "presetFilters": {
+        "orphan": "Osirelé"
     }
 }
