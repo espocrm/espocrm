@@ -1,0 +1,22 @@
+{
+    "fields": {
+        "event": "Peristiwa",
+        "webhook": "Webhook",
+        "target": "Target",
+        "data": "Data",
+        "status": "Status",
+        "processedAt": "Diproses Pada",
+        "attempts": "Upaya",
+        "processAt": "Proses Pada"
+    },
+    "links": {
+        "webhook": "Webhook"
+    },
+    "options": {
+        "status": {
+            "Pending": "Tertunda",
+            "Success": "Berhasil",
+            "Failed": "Gagal"
+        }
+    }
+}

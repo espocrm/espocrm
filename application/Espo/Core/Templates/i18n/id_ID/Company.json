@@ -1,4 +1,14 @@
 {
+    "fields": {
+        "billingAddress": "Alamat Tagihan",
+        "shippingAddress": "Alamat Pengiriman",
+        "website": "Situs web"
+    },
+    "links": {
+        "meetings": "Rapat",
+        "calls": "Panggilan",
+        "tasks": "Tugas"
+    },
     "labels": {
         "Create {entityType}": "Buat {entityTypeTranslated}"
     }

@@ -1,0 +1,24 @@
+{
+    "labels": {
+        "Check Syntax": "Periksa Sintaks",
+        "Run": "Jalankan"
+    },
+    "fields": {
+        "target": "Target",
+        "targetType": "Jenis Target",
+        "script": "Skrip",
+        "output": "Keluaran",
+        "error": "Kesalahan"
+    },
+    "messages": {
+        "runSuccess": "Berhasil dijalankan.",
+        "runError": "Terjadi kesalahan.",
+        "checkSyntaxSuccess": "Sintaks sudah benar.",
+        "checkSyntaxError": "Kesalahan sintaks.",
+        "emptyScript": "Skrip kosong.",
+        "checkSyntaxErrorPosition": "Baris `{line}`\nKolom `{column}`"
+    },
+    "tooltips": {
+        "output": "Cetak nilai dengan fungsi `output\\printLine`."
+    }
+}

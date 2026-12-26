@@ -2,64 +2,86 @@
     "fields": {
         "name": "Nama",
         "description": "Deskripsi",
-        "type": "Mengetik",
-        "startDate": "Mulai tanggal",
+        "status": "Status",
+        "type": "Jenis",
+        "startDate": "Tanggal Mulai",
         "endDate": "Tanggal akhir",
         "targetLists": "Daftar Target",
-        "excludingTargetLists": "Tidak termasuk Daftar Sasaran",
-        "sentCount": "mengirim",
-        "openedCount": "dibuka",
-        "clickedCount": "diklik",
-        "optedOutCount": "Memilih keluar",
-        "bouncedCount": "terpental",
-        "hardBouncedCount": "Terpental Keras",
-        "softBouncedCount": "lembut Terpental",
-        "leadCreatedCount": "memimpin Dibuat",
+        "excludingTargetLists": "Daftar Target yang Dikecualikan",
+        "sentCount": "Terkirim",
+        "openedCount": "Dibuka",
+        "clickedCount": "Diklik",
+        "optedOutCount": "Berhenti Berlangganan",
+        "bouncedCount": "Gagal Terkirim",
+        "optedInCount": "Berlangganan",
+        "hardBouncedCount": "Gagal Terkirim Permanen",
+        "softBouncedCount": "Gagal Terkirim Sementara",
+        "leadCreatedCount": "Prospek yang Dibuat",
         "revenue": "Pendapatan",
         "revenueConverted": "Pendapatan (dikonversi)",
-        "budget": "anggaran belanja",
-        "budgetConverted": "Anggaran (dikonversi)"
+        "budget": "Anggaran",
+        "budgetConverted": "Anggaran (dikonversi)",
+        "budgetCurrency": "Mata Uang Anggaran",
+        "contactsTemplate": "Templat Kontak",
+        "leadsTemplate": "Templat Prospek",
+        "accountsTemplate": "Templat Akun",
+        "usersTemplate": "Templat Pengguna",
+        "mailMergeOnlyWithAddress": "Lewati catatan dengan alamat kosong"
     },
     "links": {
         "targetLists": "Daftar Target",
-        "excludingTargetLists": "Tidak termasuk Daftar Sasaran",
+        "excludingTargetLists": "Daftar Target yang Dikecualikan",
         "accounts": "Akun",
-        "contacts": "kontak",
-        "leads": "memimpin",
-        "opportunities": "peluang",
-        "massEmails": "Email massal",
-        "trackingUrls": "pelacakan URL"
+        "contacts": "Kontak",
+        "leads": "Prospek",
+        "opportunities": "Peluang",
+        "campaignLogRecords": "Log",
+        "massEmails": "Email Massal",
+        "trackingUrls": "URL Pelacakan",
+        "contactsTemplate": "Templat Kontak",
+        "leadsTemplate": "Templat Prospek",
+        "accountsTemplate": "Templat Akun",
+        "usersTemplate": "Templat Pengguna"
     },
     "options": {
         "type": {
-            "Email": "E-mail",
-            "Web": "jaringan",
+            "Email": "Email",
+            "Informational Email": "Email Informasi",
+            "Web": "Web",
             "Television": "Televisi",
-            "Newsletter": "laporan berkala",
+            "Radio": "Radio",
+            "Newsletter": "Buletin",
             "Mail": "Surat"
         },
         "status": {
-            "Planning": "perencanaan",
+            "Planning": "Perencanaan",
             "Active": "Aktif",
-            "Inactive": "non-aktif",
-            "Complete": "Lengkap"
+            "Inactive": "Tidak Aktif",
+            "Complete": "Selesai"
         }
     },
     "labels": {
         "Create Campaign": "Buat Kampanye",
         "Target Lists": "Daftar Target",
-        "Statistics": "statistika",
-        "hard": "keras",
-        "soft": "lembut",
-        "Unsubscribe": "berhenti berlangganan",
-        "Mass Emails": "Email massal",
-        "Email Templates": "Template email"
+        "Statistics": "Statistik",
+        "hard": "permanen",
+        "soft": "sementara",
+        "Unsubscribe": "Berhenti berlangganan",
+        "Mass Emails": "Email Massal",
+        "Email Templates": "Templat Email",
+        "Unsubscribe again": "Berhenti berlangganan lagi",
+        "Subscribe again": "Berlangganan kembali",
+        "Create Target List": "Buat Daftar Target",
+        "Mail Merge": "Surat Massal",
+        "Generate Mail Merge PDF": "Buat PDF Surat Massal"
     },
     "presetFilters": {
         "active": "Aktif"
     },
     "messages": {
-        "unsubscribed": "Anda telah berhenti berlangganan dari milis kami."
+        "cannotChangeType": "Jenis tidak dapat diubah.",
+        "unsubscribed": "Anda telah berhenti berlangganan dari milis kami.",
+        "subscribedAgain": "Anda telah berlangganan kembali."
     },
     "tooltips": {
         "targetLists": "Target yang harus menerima pesan.",

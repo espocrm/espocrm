@@ -1,0 +1,16 @@
+{
+    "labels": {
+        "Create OAuthAccount": "Buat Akun OAuth",
+        "Connection": "Koneksi"
+    },
+    "fields": {
+        "provider": "Penyedia",
+        "hasAccessToken": "Memiliki Token Akses",
+        "user": "Pengguna",
+        "providerIsActive": "Penyedia Aktif",
+        "data": "Data"
+    },
+    "links": {
+        "provider": "Penyedia"
+    }
+}

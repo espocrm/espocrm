@@ -1,0 +1,31 @@
+{
+    "labels": {
+        "Create WorkingTimeRange": "Buat Pengecualian",
+        "Calendars": "Kalender"
+    },
+    "fields": {
+        "timeRanges": "Jadwal",
+        "dateStart": "Tanggal Mulai",
+        "dateEnd": "Tanggal Akhir",
+        "type": "Jenis",
+        "calendars": "Kalender",
+        "users": "Pengguna"
+    },
+    "links": {
+        "calendars": "Kalender",
+        "users": "Pengguna"
+    },
+    "options": {
+        "type": {
+            "Non-working": "Tidak Bekerja",
+            "Working": "Bekerja"
+        }
+    },
+    "presetFilters": {
+        "actual": "Aktual"
+    },
+    "tooltips": {
+        "calendars": "Kalender yang dikenai pengecualian. Pengecualian berlaku bagi semua pengguna kalender yang dipilih.\n\nKosongkan kolom ini jika pengecualian hanya berlaku bagi pengguna tertentu.",
+        "users": "Pengguna tertentu yang dikenai pengecualian."
+    }
+}

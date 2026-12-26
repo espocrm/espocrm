@@ -1,1 +1,22 @@
-{}
+{
+    "labels": {
+        "Create Webhook": "Buat Webhook"
+    },
+    "fields": {
+        "event": "Peristiwa",
+        "url": "URL",
+        "isActive": "Aktif",
+        "user": "Pengguna API",
+        "entityType": "Jenis Entitas",
+        "field": "Kolom",
+        "secretKey": "Kunci Rahasia",
+        "skipOwn": "Lewati Peristiwa Sendiri"
+    },
+    "links": {
+        "user": "Pengguna",
+        "queueItems": "Item Antrean"
+    },
+    "tooltips": {
+        "skipOwn": "Jangan kirim jika peristiwa dipicu oleh pengguna pemilik webhook."
+    }
+}

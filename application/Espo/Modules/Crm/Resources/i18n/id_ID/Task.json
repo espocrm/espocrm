@@ -2,43 +2,55 @@
     "fields": {
         "name": "Nama",
         "parent": "Induk",
-        "dateStart": "Tanggal mulai",
-        "dateEnd": "Tanggal jatuh tempo",
-        "dateStartDate": "Tanggal mulai (sepanjang hari)",
-        "dateEndDate": "Tanggal akhir (sepanjang hari)",
+        "status": "Status",
+        "dateStart": "Tanggal Mulai",
+        "dateEnd": "Tanggal Jatuh Tempo",
+        "dateStartDate": "Tanggal Mulai (sepanjang hari)",
+        "dateEndDate": "Tanggal Akhir (sepanjang hari)",
         "priority": "Prioritas",
         "description": "Deskripsi",
-        "isOverdue": "Apakah tempo",
-        "account": "Rekening",
+        "isOverdue": "Lewat Jatuh Tempo",
+        "account": "Akun",
         "dateCompleted": "Tanggal Selesai",
-        "attachments": "lampiran"
+        "attachments": "Lampiran",
+        "reminders": "Pengingat",
+        "contact": "Kontak",
+        "originalEmail": "Email Asli"
     },
     "links": {
-        "attachments": "lampiran"
+        "attachments": "Lampiran",
+        "account": "Akun",
+        "contact": "Kontak",
+        "email": "Email"
     },
     "options": {
         "status": {
-            "Not Started": "Belum mulai",
-            "Started": "mulai",
-            "Completed": "Lengkap",
+            "Not Started": "Belum Dimulai",
+            "Started": "Sudah Dimulai",
+            "Completed": "Selesai",
             "Canceled": "Dibatalkan",
-            "Deferred": "Tangguhan"
+            "Deferred": "Ditunda"
         },
         "priority": {
             "Low": "Rendah",
+            "Normal": "Normal",
             "High": "Tinggi",
-            "Urgent": "Penting"
+            "Urgent": "Mendesak"
         }
     },
     "labels": {
-        "Create Task": "Buat tugas",
-        "Complete": "Lengkap"
+        "Create Task": "Buat Tugas",
+        "Complete": "Selesai",
+        "overdue": "lewat jatuh tempo"
     },
     "presetFilters": {
-        "actual": "Sebenarnya",
-        "completed": "Lengkap",
-        "deferred": "Tangguhan",
-        "todays": "hari ini",
-        "overdue": "Terlambat"
+        "actual": "Terbuka",
+        "completed": "Selesai",
+        "deferred": "Ditunda",
+        "todays": "Hari ini",
+        "overdue": "Lewat Jatuh Tempo"
+    },
+    "nameOptions": {
+        "replyToEmail": "Balas email"
     }
 }

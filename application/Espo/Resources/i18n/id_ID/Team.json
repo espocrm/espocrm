@@ -1,19 +1,31 @@
 {
     "fields": {
         "name": "Nama",
-        "roles": "peran",
-        "positionList": "Daftar posisi"
+        "roles": "Peran",
+        "layoutSet": "Kumpulan Tata Letak",
+        "workingTimeCalendar": "Kalender Kerja",
+        "positionList": "Daftar Posisi",
+        "userRole": "Peran Pengguna"
     },
     "links": {
-        "users": "pengguna",
+        "users": "Pengguna",
         "notes": "Catatan",
-        "roles": "peran"
+        "roles": "Peran",
+        "layoutSet": "Kumpulan Tata Letak",
+        "workingTimeCalendar": "Kalender Kerja",
+        "inboundEmails": "Akun Email Grup",
+        "groupEmailFolders": "Folder Email Grup"
     },
     "tooltips": {
+        "workingTimeCalendar": "Kalender akan diterapkan kepada pengguna yang menetapkan tim ini sebagai Tim Bawaan.",
+        "layoutSet": "Memungkinkan penggunaan tata letak yang berbeda dari tata letak standar. Kumpulan Tata Letak akan diterapkan kepada pengguna yang menetapkan tim ini sebagai Tim Bawaan.",
         "roles": "Peran akses. Pengguna tim ini memperoleh tingkat kontrol akses dari peran yang dipilih.",
-        "positionList": "posisi yang tersedia di tim ini. Misalnya. Sales Person, Manager."
+        "positionList": "Posisi yang tersedia dalam tim ini, misalnya Staf Penjualan dan Manajer."
     },
     "labels": {
         "Create Team": "Buat Tim"
+    },
+    "messages": {
+        "cannotRemoveWithUsers": "Tim tidak dapat dihapus karena masih memiliki anggota."
     }
 }

@@ -1,0 +1,20 @@
+{
+    "fields": {
+        "code": "Kode",
+        "status": "Status",
+        "label": "Label",
+        "symbol": "Simbol",
+        "isBase": "Mata Uang Dasar",
+        "rate": "Kurs",
+        "rateDate": "Tanggal Kurs"
+    },
+    "links": {
+        "rates": "Kurs"
+    },
+    "options": {
+        "status": {
+            "Active": "Aktif",
+            "Inactive": "Tidak Aktif"
+        }
+    }
+}

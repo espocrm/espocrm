@@ -1,49 +1,106 @@
 {
     "fields": {
         "name": "Nama",
-        "emailAddress": "Alamat email",
-        "team": "Tim",
-        "assignToUser": "Tugaskan ke Pengguna",
-        "username": "Nama pengguna",
-        "password": "Kata sandi",
+        "emailAddress": "Alamat Email",
+        "team": "Tim Target",
+        "status": "Status",
+        "assignToUser": "Tugaskan kepada Pengguna",
+        "host": "Host",
+        "username": "Nama Pengguna",
+        "password": "Kata Sandi",
+        "port": "Port",
         "monitoredFolders": "Folder yang dipantau",
-        "replyEmailTemplate": "Template Balas Email",
-        "replyFromAddress": "Balas Dari Alamat",
-        "replyToAddress": "Balas Untuk Alamat",
-        "replyFromName": "Balas Dari Nama",
-        "targetUserPosition": "Target Posisi Pengguna",
+        "trashFolder": "Folder Sampah",
+        "security": "Keamanan",
+        "createCase": "Buat Kasus",
+        "reply": "Balasan Otomatis",
+        "caseDistribution": "Pembagian Kasus",
+        "replyEmailTemplate": "Templat Email Balasan",
+        "replyFromAddress": "Alamat Pengirim Balasan",
+        "replyToAddress": "Alamat Tujuan Balasan",
+        "replyFromName": "Nama Pengirim Balasan",
+        "targetUserPosition": "Posisi Pengguna Target",
         "fetchSince": "Ambil Sejak",
-        "addAllTeamUsers": "Untuk semua pengguna tim"
+        "addAllTeamUsers": "Untuk semua pengguna tim",
+        "teams": "Tim",
+        "sentFolder": "Folder Terkirim",
+        "storeSentEmails": "Simpan Email Terkirim",
+        "keepFetchedEmailsUnread": "Biarkan Email yang Diambil Berstatus Belum Dibaca",
+        "connectedAt": "Terhubung Pada",
+        "excludeFromReply": "Kecualikan dari Balasan",
+        "useImap": "Ambil Email",
+        "useSmtp": "Gunakan SMTP",
+        "smtpHost": "Host SMTP",
+        "smtpPort": "Port SMTP",
+        "smtpAuth": "Autentikasi SMTP",
+        "smtpSecurity": "Keamanan SMTP",
+        "smtpAuthMechanism": "Mekanisme Autentikasi SMTP",
+        "smtpUsername": "Nama Pengguna SMTP",
+        "smtpPassword": "Kata Sandi SMTP",
+        "fromName": "Nama Pengirim",
+        "smtpIsShared": "SMTP Dibagikan",
+        "smtpIsForMassEmail": "SMTP untuk Email Massal",
+        "groupEmailFolder": "Folder Email Grup",
+        "isSystem": "Milik Sistem"
     },
     "tooltips": {
-        "reply": "Beritahu pengirim email bahwa email mereka telah diterima.\n\n Hanya satu email akan dikirim ke penerima tertentu selama beberapa waktu untuk mencegah perulangan.",
+        "isSystem": "Akun email sistem.",
+        "useSmtp": "Kemampuan untuk mengirim email.",
+        "reply": "Beri tahu pengirim bahwa email mereka telah diterima.\n\nUntuk mencegah pengiriman berulang, hanya satu email yang akan dikirim kepada setiap penerima dalam jangka waktu tertentu.",
         "createCase": "Secara otomatis membuat kasus dari email yang masuk.",
-        "replyToAddress": "Tentukan alamat email dari kotak surat ini untuk membuat tanggapan datang ke sini.",
-        "caseDistribution": "Bagaimana kasus akan ditugaskan untuk. Ditugaskan langsung ke pengguna atau antar tim.",
-        "assignToUser": "email pengguna / kasus akan ditugaskan untuk.",
-        "team": "email tim / kasus akan terkait dengan.",
-        "targetUserPosition": "Menentukan posisi pengguna yang akan didistribusikan dengan kasus.",
-        "addAllTeamUsers": "Email akan muncul di Inbox dari semua pengguna dari tim tertentu."
+        "replyToAddress": "Agar balasan masuk ke akun email ini, tentukan alamat email akun ini.",
+        "caseDistribution": "Cara penugasan kasus, langsung kepada pengguna atau dibagikan di antara anggota tim.",
+        "assignToUser": "Pengguna yang akan menerima tugas penanganan kasus.",
+        "team": "Tim yang akan menerima tugas penanganan kasus.",
+        "teams": "Tim yang akan menerima penugasan email.",
+        "targetUserPosition": "Kasus akan dibagikan kepada pengguna dengan posisi yang ditentukan.",
+        "addAllTeamUsers": "Email akan muncul di kotak masuk semua pengguna dalam tim yang ditentukan.",
+        "monitoredFolders": "Pisahkan beberapa folder dengan koma.",
+        "smtpIsShared": "Jika dicentang, pengguna dapat mengirim email melalui SMTP ini. Ketersediaannya diatur oleh Peran melalui izin Akun Email Grup.",
+        "smtpIsForMassEmail": "Jika dicentang, SMTP akan tersedia untuk Email Massal.",
+        "storeSentEmails": "Email terkirim akan disimpan di server IMAP.",
+        "groupEmailFolder": "Masukkan email masuk ke folder grup.",
+        "excludeFromReply": "Saat membalas email yang dikirim ke alamat akun ini, alamatnya tidak akan ditambahkan ke CC.\n\nJika parameter ini diaktifkan, alamat email akun ini akan terlihat oleh pengguna yang memiliki izin untuk mengirim email."
     },
     "links": {
-        "filters": "filter"
+        "filters": "Filter",
+        "emails": "Email",
+        "assignToUser": "Tugaskan kepada Pengguna",
+        "groupEmailFolder": "Folder Email Grup"
     },
     "options": {
         "status": {
             "Active": "Aktif",
-            "Inactive": "non-aktif"
+            "Inactive": "Tidak Aktif"
         },
         "caseDistribution": {
-            "": "tak satupun",
-            "Direct-Assignment": "Tugas Langsung",
-            "Least-Busy": "Setidaknya-Sibuk"
+            "": "Tidak Ada",
+            "Direct-Assignment": "Penugasan Langsung",
+            "Round-Robin": "Bergiliran",
+            "Least-Busy": "Paling Tidak Sibuk"
+        },
+        "smtpAuthMechanism": {
+            "plain": "PLAIN",
+            "login": "LOGIN",
+            "crammd5": "CRAM-MD5"
+        },
+        "smtpSecurity": {
+            "SSL": "SSL/TLS",
+            "TLS": "STARTTLS"
+        },
+        "security": {
+            "SSL": "SSL/TLS",
+            "TLS": "STARTTLS"
         }
     },
     "labels": {
         "Create InboundEmail": "Buat Akun Email",
+        "IMAP": "IMAP",
+        "Actions": "Tindakan",
         "Main": "Utama"
     },
     "messages": {
-        "couldNotConnectToImap": "tidak bisa terhubung ke server IMAP"
+        "couldNotConnectToImap": "Tidak dapat terhubung ke server IMAP",
+        "imapNotConnected": "Tidak dapat terhubung ke [akun IMAP](#InboundEmail/view/{id}) grup."
     }
 }

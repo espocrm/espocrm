@@ -1,0 +1,20 @@
+{
+    "labels": {
+        "Create AddressCountry": "Tambah Negara untuk Alamat",
+        "Populate": "Isi"
+    },
+    "fields": {
+        "code": "Kode",
+        "isPreferred": "Diutamakan"
+    },
+    "tooltips": {
+        "code": "Kode ISO 3166-1 alfa-2.",
+        "isPreferred": "Negara yang diutamakan muncul di bagian atas daftar pilihan."
+    },
+    "messages": {
+        "confirmPopulateDefaults": "Semua negara yang ada akan dihapus dan daftar negara bawaan akan dibuat. Tindakan ini tidak dapat dibatalkan.\n\nAnda yakin?"
+    },
+    "strings": {
+        "populateDefaults": "Isi dengan daftar negara bawaan"
+    }
+}

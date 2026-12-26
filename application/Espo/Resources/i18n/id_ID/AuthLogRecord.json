@@ -1,1 +1,39 @@
-{}
+{
+    "fields": {
+        "username": "Nama Pengguna",
+        "ipAddress": "Alamat IP",
+        "requestTime": "Waktu Permintaan",
+        "createdAt": "Diminta Pada",
+        "isDenied": "Ditolak",
+        "denialReason": "Alasan Penolakan",
+        "portal": "Portal",
+        "user": "Pengguna",
+        "authToken": "Token Autentikasi Dibuat",
+        "requestUrl": "URL Permintaan",
+        "requestMethod": "Metode Permintaan",
+        "authTokenIsActive": "Token Autentikasi Aktif",
+        "authenticationMethod": "Metode Autentikasi"
+    },
+    "links": {
+        "authToken": "Token Autentikasi Dibuat",
+        "user": "Pengguna",
+        "portal": "Portal",
+        "actionHistoryRecords": "Riwayat Tindakan"
+    },
+    "presetFilters": {
+        "denied": "Ditolak",
+        "accepted": "Diterima"
+    },
+    "options": {
+        "denialReason": {
+            "CREDENTIALS": "Kredensial tidak valid",
+            "WRONG_CODE": "Kode salah",
+            "INACTIVE_USER": "Pengguna tidak aktif",
+            "IS_PORTAL_USER": "Pengguna portal",
+            "IS_NOT_PORTAL_USER": "Bukan pengguna portal",
+            "USER_IS_NOT_IN_PORTAL": "Pengguna tidak terhubung dengan portal",
+            "IS_SYSTEM_USER": "Pengguna sistem",
+            "FORBIDDEN": "Dilarang"
+        }
+    }
+}

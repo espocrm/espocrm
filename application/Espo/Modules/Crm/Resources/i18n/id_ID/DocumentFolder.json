@@ -1,9 +1,10 @@
 {
     "labels": {
-        "Create DocumentFolder": "Buat Dokumen Folder",
-        "Manage Categories": "mengelola Folder"
+        "Create DocumentFolder": "Buat Folder Dokumen",
+        "Manage Categories": "Kelola Folder",
+        "Documents": "Dokumen"
     },
     "links": {
-        "documents": "dokumen"
+        "documents": "Dokumen"
     }
 }

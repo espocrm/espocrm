@@ -1,1 +1,11 @@
-{}
+{
+    "fields": {
+        "layout": "Tata Letak",
+        "append": "Tambahkan (pertahankan tab pengguna)"
+    },
+    "labels": {
+        "Create DashboardTemplate": "Buat Templat",
+        "Deploy to Users": "Terapkan kepada Pengguna",
+        "Deploy to Team": "Terapkan kepada Tim"
+    }
+}

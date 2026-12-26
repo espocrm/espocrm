@@ -1,8 +1,23 @@
 {
     "fields": {
-        "user": "pengguna",
+        "user": "Pengguna",
         "ipAddress": "Alamat IP",
-        "lastAccess": "Akses terakhir Tanggal",
-        "createdAt": "Tanggal Login"
+        "lastAccess": "Tanggal Akses Terakhir",
+        "createdAt": "Tanggal Masuk",
+        "isActive": "Aktif",
+        "portal": "Portal"
+    },
+    "links": {
+        "actionHistoryRecords": "Riwayat Tindakan"
+    },
+    "presetFilters": {
+        "active": "Aktif",
+        "inactive": "Tidak Aktif"
+    },
+    "labels": {
+        "Set Inactive": "Nonaktifkan"
+    },
+    "massActions": {
+        "setInactive": "Nonaktifkan"
     }
 }

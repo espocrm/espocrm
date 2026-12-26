@@ -1,7 +1,13 @@
 {
     "labels": {
-        "Create Contact": "Buat kontak",
-        "Create Task": "Buat tugas",
-        "Create Case": "Buat Case"
+        "Create Lead": "Buat Prospek",
+        "Create Contact": "Buat Kontak",
+        "Add to Contact": "Tambahkan ke Kontak",
+        "Add to Lead": "Tambahkan ke Prospek",
+        "Create Task": "Buat Tugas",
+        "Create Case": "Buat Kasus"
+    },
+    "fields": {
+        "tasks": "Tugas"
     }
 }

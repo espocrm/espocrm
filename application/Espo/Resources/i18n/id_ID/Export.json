@@ -1,1 +1,31 @@
-{}
+{
+    "fields": {
+        "exportAllFields": "Ekspor semua kolom",
+        "fieldList": "Daftar Kolom",
+        "format": "Format",
+        "status": "Status",
+        "xlsxLite": "Ringan",
+        "xlsxRecordLinks": "Tautan Catatan",
+        "xlsxTitle": "Judul"
+    },
+    "options": {
+        "format": {
+            "csv": "CSV",
+            "xlsx": "XLSX · Lembar Kerja"
+        },
+        "status": {
+            "Pending": "Tertunda",
+            "Running": "Berjalan",
+            "Success": "Berhasil",
+            "Failed": "Gagal"
+        }
+    },
+    "tooltips": {
+        "xlsxLite": "Menggunakan jauh lebih sedikit memori. Disarankan untuk mengekspor banyak catatan.",
+        "xlsxTitle": "Cetak judul dan tanggal hari ini di kepala halaman."
+    },
+    "messages": {
+        "exportProcessed": "Ekspor selesai diproses. Unduh [berkas]({url}).",
+        "infoText": "Cron sedang memproses ekspor di latar belakang. Proses ini mungkin memerlukan waktu. Menutup dialog ini tidak akan memengaruhi proses."
+    }
+}

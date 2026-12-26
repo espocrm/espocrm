@@ -1,11 +1,27 @@
 {
     "fields": {
-        "executeTime": "mengeksekusi Pada",
-        "scheduledJob": "Pekerjaan Terjadwal"
+        "status": "Status",
+        "executeTime": "Jalankan Pada",
+        "executedAt": "Dijalankan Pada",
+        "startedAt": "Dimulai Pada",
+        "attempts": "Sisa Percobaan",
+        "failedAttempts": "Percobaan Gagal",
+        "scheduledJob": "Pekerjaan Terjadwal",
+        "scheduledJobJob": "Nama Pekerjaan Terjadwal",
+        "data": "Data",
+        "targetType": "Jenis Target",
+        "targetId": "ID Target",
+        "number": "Nomor",
+        "queue": "Antrean",
+        "group": "Grup",
+        "className": "Nama Kelas",
+        "targetGroup": "Grup Target",
+        "job": "Pekerjaan",
+        "pid": "PID"
     },
     "options": {
         "status": {
-            "Pending": "Tunda",
+            "Pending": "Tertunda",
             "Success": "Berhasil",
             "Running": "Berjalan",
             "Failed": "Gagal"

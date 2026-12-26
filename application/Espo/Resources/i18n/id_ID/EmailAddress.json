@@ -1,6 +1,15 @@
 {
     "labels": {
         "Primary": "Utama",
-        "Opted Out": "Memilih keluar"
+        "Opted Out": "Berhenti Berlangganan",
+        "Invalid": "Tidak Valid"
+    },
+    "fields": {
+        "optOut": "Berhenti Berlangganan",
+        "invalid": "Tidak Valid",
+        "lower": "Nama dalam Huruf Kecil"
+    },
+    "presetFilters": {
+        "orphan": "Tanpa Induk"
     }
 }

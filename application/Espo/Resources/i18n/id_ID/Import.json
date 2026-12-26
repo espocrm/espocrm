@@ -1,46 +1,112 @@
 {
     "labels": {
-        "Revert Import": "Kembalikan Impor",
+        "New import with same params": "Impor baru dengan parameter yang sama",
+        "Revert Import": "Batalkan Impor",
         "Return to Import": "Kembali ke Impor",
-        "Run Import": "Run Impor",
+        "Run Import": "Jalankan Impor",
         "Back": "Kembali",
-        "Add Field": "Tambahkan kolom",
-        "Created": "dibuat",
+        "Field Mapping": "Pemetaan Kolom",
+        "Default Values": "Nilai Bawaan",
+        "Add Field": "Tambah Kolom",
+        "Created": "Dibuat",
         "Updated": "Diperbarui",
         "Result": "Hasil",
         "Show records": "Tampilkan catatan",
         "Remove Duplicates": "Hapus Duplikat",
-        "importedCount": "Impor (count)",
-        "duplicateCount": "Duplikat (count)",
-        "Update by": "Perbarui oleh",
-        "Set as Not Duplicate": "Ditetapkan sebagai Tidak Duplikat",
+        "importedCount": "Jumlah yang Diimpor",
+        "duplicateCount": "Jumlah Duplikat",
+        "updatedCount": "Jumlah yang Diperbarui",
+        "Create Only": "Hanya Buat",
+        "Create and Update": "Buat dan Perbarui",
+        "Update Only": "Hanya Perbarui",
+        "Update by": "Perbarui Berdasarkan",
+        "Set as Not Duplicate": "Tandai sebagai Bukan Duplikat",
         "File (CSV)": "Berkas (CSV)",
-        "First Row Value": "Nilai Row pertama",
+        "First Row Value": "Nilai Baris Pertama",
         "Skip": "Lewati",
+        "Header Row Value": "Nilai Baris Judul",
         "Field": "Kolom",
-        "What to Import?": "Impor Apa?",
-        "Entity Type": "Tipe entitas",
+        "What to Import?": "Apa yang ingin diimpor?",
+        "Entity Type": "Jenis Entitas",
         "What to do?": "Apa yang harus dilakukan?",
+        "Parameters": "Parameter",
+        "Header Row": "Baris Judul",
         "Person Name Format": "Format Nama Orang",
+        "John Smith": "John Smith",
+        "Smith John": "Smith John",
+        "Smith, John": "Smith, John",
         "Field Delimiter": "Pembatas Kolom",
-        "Date Format": "Format tanggal",
+        "Date Format": "Format Tanggal",
         "Decimal Mark": "Tanda Desimal",
-        "Time Format": "Format waktu",
-        "Currency": "Mata uang",
+        "Text Qualifier": "Pengapit Teks",
+        "Time Format": "Format Waktu",
+        "Currency": "Mata Uang",
+        "Preview": "Pratinjau",
         "Next": "Berikutnya",
         "Step 1": "Langkah 1",
         "Step 2": "Langkah 2",
-        "Imported": "Impor",
-        "Duplicates": "duplikat"
+        "Double Quote": "Tanda Petik Ganda",
+        "Single Quote": "Tanda Petik Tunggal",
+        "Imported": "Diimpor",
+        "Duplicates": "Duplikat",
+        "Skip searching for duplicates": "Lewati pencarian duplikat",
+        "Timezone": "Zona Waktu",
+        "Remove Import Log": "Hapus Log Impor",
+        "New Import": "Impor Baru",
+        "Import Results": "Hasil Impor",
+        "Run Manually": "Jalankan Secara Manual",
+        "Silent Mode": "Mode Senyap",
+        "Export": "Ekspor"
     },
     "messages": {
-        "utf8": "Harus UTF-8 encoded",
-        "duplicatesRemoved": "duplikat dihapus"
+        "importRunning": "Impor sedang berjalan...",
+        "noErrors": "Tidak ada kesalahan",
+        "utf8": "Harus menggunakan pengodean UTF-8",
+        "duplicatesRemoved": "Duplikat dihapus",
+        "inIdle": "Jalankan di latar belakang (untuk data besar melalui cron)",
+        "revert": "Semua catatan yang diimpor akan dihapus secara permanen.",
+        "removeDuplicates": "Semua catatan hasil impor yang teridentifikasi sebagai duplikat akan dihapus secara permanen.",
+        "confirmRevert": "Semua catatan yang diimpor akan dihapus secara permanen. Anda yakin?",
+        "confirmRemoveDuplicates": "Semua catatan hasil impor yang teridentifikasi sebagai duplikat akan dihapus secara permanen. Anda yakin?",
+        "confirmRemoveImportLog": "Log impor akan dihapus. Semua catatan yang diimpor akan dipertahankan. Anda tidak akan dapat membatalkan hasil impor. Anda yakin?",
+        "removeImportLog": "Log impor akan dihapus. Semua catatan yang diimpor akan dipertahankan. Gunakan jika Anda yakin hasil impor sudah benar."
+    },
+    "params": {
+        "phoneNumberCountry": "Kode telepon negara"
     },
     "fields": {
-        "entityType": "Jenis entitas",
-        "imported": "Rekaman dimpor",
-        "duplicates": "duplikat Rekaman",
-        "updated": "Rekaman Diperbarui"
+        "file": "Berkas",
+        "entityType": "Jenis Entitas",
+        "imported": "Catatan yang Diimpor",
+        "duplicates": "Catatan Duplikat",
+        "updated": "Catatan yang Diperbarui",
+        "status": "Status"
+    },
+    "links": {
+        "errors": "Kesalahan"
+    },
+    "options": {
+        "status": {
+            "Failed": "Gagal",
+            "Standby": "Siaga",
+            "Pending": "Tertunda",
+            "In Process": "Dalam Proses",
+            "Complete": "Selesai"
+        },
+        "personNameFormat": {
+            "f l": "Depan Belakang",
+            "l f": "Belakang Depan",
+            "f m l": "Depan Tengah Belakang",
+            "l f m": "Belakang Depan Tengah",
+            "l, f": "Belakang, Depan"
+        }
+    },
+    "strings": {
+        "commandToRun": "Perintah untuk dijalankan (melalui CLI)",
+        "saveAsDefault": "Simpan sebagai bawaan"
+    },
+    "tooltips": {
+        "manualMode": "Jika dicentang, Anda perlu menjalankan impor secara manual melalui CLI. Perintah akan ditampilkan setelah impor dikonfigurasi.",
+        "silentMode": "Sebagian besar skrip setelah penyimpanan akan dilewati dan catatan aliran tidak akan dibuat. Impor akan berjalan lebih cepat."
     }
 }

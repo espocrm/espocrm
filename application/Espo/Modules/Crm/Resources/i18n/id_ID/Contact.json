@@ -1,44 +1,57 @@
 {
     "fields": {
         "name": "Nama",
-        "emailAddress": "E-mail",
+        "emailAddress": "Email",
+        "title": "Jabatan di Akun",
         "account": "Akun",
         "accounts": "Akun",
         "phoneNumber": "Telepon",
-        "accountType": "Jenis akun",
-        "doNotCall": "Jangan panggil",
+        "accountType": "Jenis Akun",
+        "doNotCall": "Jangan Telepon",
         "address": "Alamat",
-        "opportunityRole": "peluang Peran",
-        "accountRole": "Judul",
+        "opportunityRole": "Peran dalam Peluang",
+        "accountRole": "Jabatan",
         "description": "Deskripsi",
         "campaign": "Kampanye",
         "targetLists": "Daftar Target",
         "targetList": "Daftar Target",
-        "portalUser": "Portal Pengguna"
+        "portalUser": "Pengguna Portal",
+        "hasPortalUser": "Memiliki Pengguna Portal",
+        "originalLead": "Prospek Asal",
+        "acceptanceStatus": "Status Penerimaan",
+        "accountIsInactive": "Akun Tidak Aktif",
+        "acceptanceStatusMeetings": "Status Penerimaan (Rapat)",
+        "acceptanceStatusCalls": "Status Penerimaan (Panggilan)",
+        "originalEmail": "Email Asli"
     },
     "links": {
-        "opportunities": "peluang",
-        "cases": "kasus",
+        "opportunities": "Peluang",
+        "cases": "Kasus",
         "targetLists": "Daftar Target",
-        "campaignLogRecords": "kampanye Log",
+        "campaignLogRecords": "Log Kampanye",
         "campaign": "Kampanye",
-        "account": "Akun (Primer)",
+        "account": "Akun (Utama)",
         "accounts": "Akun",
-        "casesPrimary": "Kasus (Primer)",
-        "portalUser": "Portal Pengguna"
+        "casesPrimary": "Kasus (Utama)",
+        "tasksPrimary": "Tugas (diperluas)",
+        "opportunitiesPrimary": "Peluang (Utama)",
+        "portalUser": "Pengguna Portal",
+        "originalLead": "Prospek Asal",
+        "documents": "Dokumen"
     },
     "labels": {
-        "Create Contact": "Buat kontak"
+        "Create Contact": "Buat Kontak"
     },
     "options": {
         "opportunityRole": {
             "Decision Maker": "Pengambil keputusan",
             "Evaluator": "Penilai",
-            "Influencer": "influencer"
+            "Influencer": "Pemberi Pengaruh"
         }
     },
     "presetFilters": {
         "portalUsers": "Pengguna Portal",
-        "notPortalUsers": "Bukan Pengguna Portal"
+        "notPortalUsers": "Bukan Pengguna Portal",
+        "accountActive": "Relasi Aktif"
     }
 }

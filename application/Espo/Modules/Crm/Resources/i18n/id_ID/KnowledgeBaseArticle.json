@@ -1,37 +1,47 @@
 {
     "labels": {
-        "Create KnowledgeBaseArticle": "Buat Pasal",
+        "Create KnowledgeBaseArticle": "Buat Artikel",
         "Any": "Apa saja",
-        "Send in Email": "Kirim Email"
+        "Send in Email": "Kirim melalui Email",
+        "Move Up": "Pindahkan ke Atas",
+        "Move Down": "Pindahkan ke Bawah",
+        "Move to Top": "Pindahkan ke Paling Atas",
+        "Move to Bottom": "Pindahkan ke Paling Bawah"
     },
     "fields": {
         "name": "Nama",
-        "type": "Mengetik",
-        "attachments": "lampiran",
-        "publishDate": "mempublikasikan Tanggal",
-        "expirationDate": "Tanggal kadaluarsa",
+        "status": "Status",
+        "type": "Jenis",
+        "attachments": "Lampiran",
+        "publishDate": "Tanggal Publikasi",
+        "expirationDate": "Tanggal Kedaluwarsa",
         "description": "Deskripsi",
-        "body": "Tubuh",
-        "categories": "kategori",
+        "body": "Isi",
+        "categories": "Kategori",
         "language": "Bahasa",
-        "portals": "portal"
+        "portals": "Portal",
+        "bodyPlain": "Isi Teks Biasa",
+        "isHtml": "HTML"
     },
     "links": {
-        "cases": "kasus",
-        "opportunities": "peluang",
-        "categories": "kategori",
-        "portals": "portal"
+        "cases": "Kasus",
+        "opportunities": "Peluang",
+        "categories": "Kategori",
+        "portals": "Portal"
     },
     "options": {
         "status": {
-            "In Review": "dalam Ulasan",
-            "Draft": "Konsep",
-            "Archived": "diarsipkan",
+            "In Review": "Sedang Ditinjau",
+            "Draft": "Draf",
+            "Archived": "Diarsipkan",
             "Published": "Diterbitkan"
         },
         "type": {
             "Article": "Artikel"
         }
+    },
+    "tooltips": {
+        "portals": "Artikel hanya akan tersedia di portal yang ditentukan."
     },
     "presetFilters": {
         "published": "Diterbitkan"

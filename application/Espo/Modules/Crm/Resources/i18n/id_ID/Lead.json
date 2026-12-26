@@ -1,52 +1,64 @@
 {
     "labels": {
         "Converted To": "Dikonversi ke",
-        "Convert": "Ubah",
-        "convert": "ubah"
+        "Create Lead": "Buat Prospek",
+        "Convert": "Konversi",
+        "convert": "konversi"
     },
     "fields": {
         "name": "Nama",
-        "emailAddress": "E-mail",
-        "title": "Judul",
+        "emailAddress": "Email",
+        "title": "Jabatan",
         "website": "Situs web",
         "phoneNumber": "Telepon",
-        "accountName": "Nama akun",
-        "doNotCall": "Jangan panggil",
+        "accountName": "Nama Akun",
+        "doNotCall": "Jangan Telepon",
         "address": "Alamat",
+        "status": "Status",
         "source": "Sumber",
-        "opportunityAmount": "peluang Jumlah",
-        "opportunityAmountConverted": "Peluang Jumlah (dikonversi)",
+        "opportunityAmount": "Nilai Peluang",
+        "opportunityAmountConverted": "Nilai Peluang (dikonversi)",
         "description": "Deskripsi",
-        "createdAccount": "Rekening",
+        "createdAccount": "Akun",
         "createdContact": "Kontak",
-        "createdOpportunity": "Kesempatan",
+        "createdOpportunity": "Peluang",
+        "convertedAt": "Dikonversi Pada",
         "campaign": "Kampanye",
         "targetLists": "Daftar Target",
-        "targetList": "Target Daftar"
+        "targetList": "Daftar Target",
+        "industry": "Industri",
+        "acceptanceStatus": "Status Penerimaan",
+        "opportunityAmountCurrency": "Mata Uang Nilai Peluang",
+        "acceptanceStatusMeetings": "Status Penerimaan (Rapat)",
+        "acceptanceStatusCalls": "Status Penerimaan (Panggilan)",
+        "originalEmail": "Email Asli",
+        "pipeline": "Alur Penjualan"
     },
     "links": {
         "targetLists": "Daftar Target",
-        "campaignLogRecords": "kampanye Log",
+        "campaignLogRecords": "Log Kampanye",
         "campaign": "Kampanye",
-        "createdAccount": "Rekening",
+        "createdAccount": "Akun",
         "createdContact": "Kontak",
-        "createdOpportunity": "Kesempatan",
-        "cases": "kasus"
+        "createdOpportunity": "Peluang",
+        "cases": "Kasus",
+        "documents": "Dokumen",
+        "pipeline": "Alur Penjualan"
     },
     "options": {
         "status": {
             "New": "Baru",
-            "Assigned": "ditugaskan",
-            "In Process": "dalam Proses",
-            "Converted": "dikonversi",
-            "Recycled": "daur ulang",
-            "Dead": "Mati"
+            "Assigned": "Ditugaskan",
+            "In Process": "Dalam Proses",
+            "Converted": "Dikonversi",
+            "Recycled": "Didaur Ulang",
+            "Dead": "Tidak Potensial"
         },
         "source": {
             "Call": "Panggilan",
-            "Email": "E-mail",
+            "Email": "Email",
             "Existing Customer": "Pelanggan yang ada",
-            "Partner": "Pasangan",
+            "Partner": "Mitra",
             "Public Relations": "Hubungan Masyarakat",
             "Web Site": "Situs web",
             "Campaign": "Kampanye",
@@ -55,7 +67,7 @@
     },
     "presetFilters": {
         "active": "Aktif",
-        "actual": "Sebenarnya",
-        "converted": "dikonversi"
+        "actual": "Terbuka",
+        "converted": "Dikonversi"
     }
 }

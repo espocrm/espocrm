@@ -1,1 +1,14 @@
-{}
+{
+    "labels": {
+        "Create EmailTemplateCategory": "Buat Kategori",
+        "Manage Categories": "Kelola Kategori",
+        "EmailTemplates": "Templat Email"
+    },
+    "fields": {
+        "order": "Urutan",
+        "childList": "Daftar Turunan"
+    },
+    "links": {
+        "emailTemplates": "Templat Email"
+    }
+}

@@ -1,44 +1,53 @@
 {
     "fields": {
         "name": "Nama",
-        "account": "Rekening",
+        "account": "Akun",
         "stage": "Tahap",
-        "amount": "Jumlah",
-        "probability": "Probabilitas,%",
-        "leadSource": "memimpin Sumber",
-        "doNotCall": "Jangan panggil",
-        "closeDate": "Tutup Tanggal",
-        "contacts": "kontak",
+        "amount": "Nilai Peluang",
+        "probability": "Probabilitas (%)",
+        "leadSource": "Sumber Prospek",
+        "doNotCall": "Jangan Telepon",
+        "closeDate": "Tanggal Penutupan",
+        "contacts": "Kontak",
+        "contact": "Kontak (Utama)",
         "description": "Deskripsi",
-        "amountConverted": "Jumlah (dikonversi)",
-        "amountWeightedConverted": "jumlah Tertimbang",
-        "campaign": "Kampanye"
+        "amountConverted": "Nilai Peluang (dikonversi)",
+        "amountWeightedConverted": "Nilai Peluang Tertimbang",
+        "campaign": "Kampanye",
+        "originalLead": "Prospek Asal",
+        "amountCurrency": "Mata Uang Nilai Peluang",
+        "contactRole": "Peran Kontak",
+        "lastStage": "Tahap Terakhir"
     },
     "links": {
-        "contacts": "kontak",
-        "documents": "dokumen",
-        "campaign": "Kampanye"
+        "contacts": "Kontak",
+        "contact": "Kontak (Utama)",
+        "documents": "Dokumen",
+        "campaign": "Kampanye",
+        "originalLead": "Prospek Asal"
     },
     "options": {
         "stage": {
-            "Prospecting": "Pencarian",
+            "Prospecting": "Pencarian Prospek",
             "Qualification": "Kualifikasi",
+            "Proposal": "Proposal",
             "Negotiation": "Negosiasi",
-            "Needs Analysis": "Butuh analisa",
+            "Needs Analysis": "Analisis Kebutuhan",
             "Value Proposition": "Proposisi nilai",
-            "Id. Decision Makers": "Id. Pembuat keputusan",
+            "Id. Decision Makers": "Identifikasi Pengambil Keputusan",
             "Perception Analysis": "Analisis persepsi",
-            "Proposal/Price Quote": "Proposal / Harga Penawaran",
-            "Negotiation/Review": "Negosiasi / Ulasan",
-            "Closed Won": "tertutup Won",
-            "Closed Lost": "tertutup Hilang"
+            "Proposal/Price Quote": "Proposal/Penawaran Harga",
+            "Negotiation/Review": "Negosiasi/Peninjauan",
+            "Closed Won": "Ditutup (Menang)",
+            "Closed Lost": "Ditutup (Kalah)"
         }
     },
     "labels": {
         "Create Opportunity": "Buat Peluang"
     },
     "presetFilters": {
-        "open": "Buka",
+        "open": "Terbuka",
+        "won": "Menang",
         "lost": "Kalah"
     }
 }

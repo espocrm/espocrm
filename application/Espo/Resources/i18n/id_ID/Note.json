@@ -1,25 +1,67 @@
 {
     "fields": {
-        "post": "Posting",
-        "attachments": "lampiran",
-        "teams": "tim",
-        "users": "pengguna",
-        "portals": "portal"
+        "post": "Postingan",
+        "attachments": "Lampiran",
+        "targetType": "Target",
+        "teams": "Tim",
+        "users": "Pengguna",
+        "portals": "Portal",
+        "type": "Jenis",
+        "isGlobal": "Berlaku Global",
+        "isInternal": "Internal (untuk pengguna internal)",
+        "isPinned": "Disematkan",
+        "related": "Terkait",
+        "createdByGender": "Jenis Kelamin Pembuat",
+        "data": "Data",
+        "number": "Nomor"
     },
     "filters": {
         "all": "Semua",
-        "updates": "update"
+        "posts": "Postingan",
+        "updates": "Pembaruan",
+        "activity": "Kegiatan"
     },
     "options": {
         "targetType": {
-            "self": "untuk sendiri",
-            "users": "Untuk pengguna tertentu",
-            "teams": "Untuk tim tertentu",
+            "self": "Diri Sendiri",
+            "users": "Pengguna tertentu",
+            "teams": "Tim tertentu",
             "all": "Untuk semua pengguna internal",
-            "portals": "Untuk semua pengguna Portal"
+            "portals": "Semua pengguna portal"
+        },
+        "type": {
+            "Post": "Postingan",
+            "Create": "Buat",
+            "CreateRelated": "Buat Catatan Terkait",
+            "Update": "Pembaruan",
+            "Status": "Status",
+            "Assign": "Penugasan",
+            "Relate": "Hubungkan",
+            "Unrelate": "Putuskan Hubungan",
+            "EmailReceived": "Email Diterima",
+            "EmailSent": "Email Terkirim"
         }
     },
+    "labels": {
+        "View Posts": "Lihat Postingan",
+        "View Attachments": "Lihat Lampiran",
+        "View Activity": "Lihat Kegiatan",
+        "Pin": "Sematkan",
+        "Unpin": "Lepas Sematan",
+        "Pinned": "Disematkan",
+        "Quote Reply": "Balas dengan Kutipan"
+    },
     "messages": {
-        "writeMessage": "Tulis pesan Anda disini"
+        "writeMessage": "Tulis pesan Anda di sini",
+        "pinnedMaxCountExceeded": "Tidak dapat menyematkan catatan lagi. Batas maksimum adalah {count}."
+    },
+    "links": {
+        "portals": "Portal",
+        "attachments": "Lampiran",
+        "superParent": "Induk Teratas",
+        "related": "Terkait"
+    },
+    "otherFields": {
+        "to": "Kepada"
     }
 }

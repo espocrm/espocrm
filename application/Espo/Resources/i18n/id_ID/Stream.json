@@ -1,1 +1,16 @@
-{}
+{
+    "messages": {
+        "infoMention": "Ketik **@username** untuk menyebut pengguna dalam postingan.",
+        "infoSyntax": "Sintaks Markdown yang tersedia",
+        "couldNotAddFollowerUserHasNoAccessToStream": "Tidak dapat menambahkan pengguna '{userName}' sebagai pengikut. Pengguna tidak memiliki akses 'stream' ke catatan ini."
+    },
+    "syntaxItems": {
+        "code": "kode",
+        "multilineCode": "kode multibaris",
+        "strongText": "teks tebal",
+        "emphasizedText": "teks dengan penekanan",
+        "deletedText": "teks dicoret",
+        "blockquote": "blok kutipan",
+        "link": "teks tautan"
+    }
+}

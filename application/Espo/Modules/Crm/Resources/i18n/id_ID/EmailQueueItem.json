@@ -1,24 +1,29 @@
 {
     "fields": {
         "name": "Nama",
-        "sentAt": "Tanggal Dikirim",
-        "attemptCount": "upaya",
-        "emailAddress": "Alamat email",
-        "isTest": "adalah Uji"
+        "status": "Status",
+        "target": "Target",
+        "sentAt": "Tanggal Pengiriman",
+        "attemptCount": "Upaya",
+        "emailAddress": "Alamat Email",
+        "massEmail": "Email Massal",
+        "isTest": "Uji Coba"
     },
     "links": {
-        "massEmail": "Email massal"
+        "target": "Target",
+        "massEmail": "Email Massal"
     },
     "options": {
         "status": {
-            "Pending": "tertunda",
-            "Sent": "mengirim",
-            "Failed": "Gagal"
+            "Pending": "Tertunda",
+            "Sent": "Terkirim",
+            "Failed": "Gagal",
+            "Sending": "Mengirim"
         }
     },
     "presetFilters": {
-        "pending": "tertunda",
-        "sent": "mengirim",
+        "pending": "Tertunda",
+        "sent": "Terkirim",
         "failed": "Gagal"
     }
 }

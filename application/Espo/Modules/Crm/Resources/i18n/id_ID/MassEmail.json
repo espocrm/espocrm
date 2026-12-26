@@ -1,48 +1,58 @@
 {
     "fields": {
         "name": "Nama",
-        "storeSentEmails": "Simpan EmailTerkirim",
-        "startAt": "Tanggal mulai",
-        "fromAddress": "Alamat pengirim",
-        "fromName": "nama pengirim",
-        "replyToAddress": "Balas ke Alamat",
-        "replyToName": "Balas-ke Nama",
+        "status": "Status",
+        "storeSentEmails": "Simpan Email Terkirim",
+        "startAt": "Tanggal Mulai",
+        "fromAddress": "Alamat Pengirim",
+        "fromName": "Nama Pengirim",
+        "replyToAddress": "Alamat Tujuan Balasan",
+        "replyToName": "Nama Penerima Balasan",
         "campaign": "Kampanye",
-        "emailTemplate": "Template email",
-        "inboundEmail": "Akun email",
+        "emailTemplate": "Templat Email",
+        "inboundEmail": "Akun Email",
         "targetLists": "Daftar Target",
-        "excludingTargetLists": "Tidak termasuk Daftar Sasaran",
-        "optOutEntirely": "Opt-Out Sepenuhnya"
+        "excludingTargetLists": "Daftar Target yang Dikecualikan",
+        "optOutEntirely": "Berhenti Berlangganan Sepenuhnya",
+        "smtpAccount": "Akun SMTP"
     },
     "links": {
         "targetLists": "Daftar Target",
-        "excludingTargetLists": "Tidak termasuk Daftar Sasaran",
-        "queueItems": "antrian Item",
+        "excludingTargetLists": "Daftar Target yang Dikecualikan",
+        "queueItems": "Item Antrean",
         "campaign": "Kampanye",
-        "emailTemplate": "Template email",
-        "inboundEmail": "Akun email"
+        "emailTemplate": "Templat Email",
+        "inboundEmail": "Akun Email"
     },
     "options": {
         "status": {
-            "Draft": "Konsep",
-            "Pending": "tertunda",
-            "In Process": "dalam Proses",
-            "Complete": "Lengkap",
+            "Draft": "Draf",
+            "Pending": "Tertunda",
+            "In Process": "Dalam Proses",
+            "Complete": "Selesai",
             "Canceled": "Dibatalkan",
             "Failed": "Gagal"
         }
     },
     "labels": {
-        "Create MassEmail": "Buat Mass Email",
-        "Send Test": "Kirim Uji"
+        "Create MassEmail": "Buat Email Massal",
+        "Send Test": "Kirim Uji Coba",
+        "System SMTP": "SMTP Sistem",
+        "system": "sistem",
+        "group": "grup"
     },
     "messages": {
-        "selectAtLeastOneTarget": "Pilih setidaknya satu sasaran.",
-        "testSent": "Uji email (s) seharusnya dikirim"
+        "selectAtLeastOneTarget": "Pilih setidaknya satu target.",
+        "testSent": "Email uji semestinya sudah dikirim"
     },
     "tooltips": {
-        "optOutEntirely": "alamat email penerima yang berhenti berlangganan akan ditandai sebagai memilih keluar dan mereka tidak akan menerima email massal lagi.",
+        "optOutEntirely": "Alamat email penerima yang berhenti berlangganan akan ditandai sebagai tidak berlangganan dan tidak akan lagi menerima email massal.",
         "targetLists": "Target yang harus menerima pesan.",
-        "excludingTargetLists": "Target yang seharusnya tidak menerima pesan."
+        "excludingTargetLists": "Target yang seharusnya tidak menerima pesan.",
+        "storeSentEmails": "Email akan disimpan di CRM."
+    },
+    "presetFilters": {
+        "actual": "Aktif",
+        "complete": "Selesai"
     }
 }
