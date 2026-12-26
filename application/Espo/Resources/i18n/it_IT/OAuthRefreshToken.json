@@ -1,0 +1,22 @@
+{
+    "fields": {
+        "status": "Stato",
+        "user": "Utente",
+        "accessToken": "Token di Accesso",
+        "expiresAt": "Scade il"
+    },
+    "links": {
+        "accessToken": "Token di Accesso",
+        "user": "Utente"
+    },
+    "options": {
+        "status": {
+            "Active": "Attivo",
+            "Revoked": "Revocato",
+            "Expired": "Scaduto"
+        }
+    },
+    "massActions": {
+        "revoke": "Revoca"
+    }
+}

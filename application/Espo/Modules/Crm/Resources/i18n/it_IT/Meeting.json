@@ -9,13 +9,15 @@
         "description": "Descrizione",
         "users": "Utenti",
         "contacts": "Contatti",
+        "leads": "Lead",
         "reminders": "Promemoria",
         "acceptanceStatus": "Stato Accettazione",
         "dateStartDate": "Data Inizio (tutto il giorno)",
         "dateEndDate": "Data Fine (tutto il giorno)",
         "isAllDay": "È tutto il giorno",
-        "sourceEmail": "Sorgente Email",
-        "joinUrl": "URL Ingresso"
+        "sourceEmail": "Email di Origine",
+        "joinUrl": "URL Ingresso",
+        "externalService": "Luogo Online"
     },
     "options": {
         "status": {
@@ -31,18 +33,18 @@
         }
     },
     "massActions": {
-        "setHeld": "Effettuata",
-        "setNotHeld": "Non Effettuata"
+        "setHeld": "Segna come Effettuata",
+        "setNotHeld": "Segna come Non Effettuata"
     },
     "labels": {
         "Create Meeting": "Crea Riunione",
-        "Set Held": "Effettuata",
-        "Set Not Held": "Non Effettuata",
+        "Set Held": "Segna come Effettuata",
+        "Set Not Held": "Segna come Non Effettuata",
         "Send Invitations": "Invia Inviti",
         "Send Cancellation": "Invia Annullamento",
-        "on time": "Puntuale",
+        "on time": "all'orario previsto",
         "before": "prima",
-        "All-Day": "Tutto il giorno\n",
+        "All-Day": "Tutto il giorno",
         "Acceptance": "Accettazione"
     },
     "presetFilters": {
@@ -54,6 +56,7 @@
         "sendInvitationsToSelectedAttendees": "Ai partecipanti selezionati verranno inviate e-mail di invito.",
         "sendCancellationsToSelectedAttendees": "Le e-mail di annullamento saranno inviate ai partecipanti selezionati.",
         "selectAcceptanceStatus": "Imposta il tuo stato di accettazione.",
-        "nothingHasBeenSent": "Nulla è stato inviato"
+        "nothingHasBeenSent": "Nulla è stato inviato",
+        "invitationsSentTo": "Le email di invito sono state inviate a: {recipients}.\n\nImpossibile inviarle a: {failedRecipients}."
     }
 }

@@ -10,6 +10,7 @@
         "description": "Descrizione",
         "users": "Utenti",
         "contacts": "Contatti",
+        "leads": "Lead",
         "reminders": "Promemoria",
         "acceptanceStatus": "Stato Accettazione"
     },
@@ -31,13 +32,13 @@
         }
     },
     "massActions": {
-        "setHeld": "Effettuata",
-        "setNotHeld": "Non Effettuata"
+        "setHeld": "Segna come Effettuata",
+        "setNotHeld": "Segna come Non Effettuata"
     },
     "labels": {
         "Create Call": "Crea Chiamata",
-        "Set Held": "Effettuata",
-        "Set Not Held": "Non Effettuata",
+        "Set Held": "Segna come Effettuata",
+        "Set Not Held": "Segna come Non Effettuata",
         "Send Invitations": "Invia inviti"
     },
     "presetFilters": {

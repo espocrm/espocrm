@@ -34,9 +34,9 @@
             "Duplicate": "Duplicato"
         },
         "priority": {
-            "Low": "Basso",
+            "Low": "Bassa",
             "Normal": "Normale",
-            "High": "Alto",
+            "High": "Alta",
             "Urgent": "Urgente"
         },
         "type": {
@@ -47,8 +47,8 @@
     },
     "labels": {
         "Create Case": "Crea Caso",
-        "Close": "Chiuso",
-        "Reject": "Rigettato",
+        "Close": "Chiudi",
+        "Reject": "Rigetta",
         "Closed": "Chiuso",
         "Rejected": "Rigettato"
     },

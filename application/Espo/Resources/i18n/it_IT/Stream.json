@@ -1,13 +1,13 @@
 {
     "messages": {
-        "infoMention": "Digita **@nome utente** per menzionare l'utente nel post.",
+        "infoMention": "Digita **@nomeutente** per menzionare l'utente nel post.",
         "infoSyntax": "Sintassi di markdown disponibile",
         "couldNotAddFollowerUserHasNoAccessToStream": "Impossibile aggiungere l'utente '{userName}' ai follower. L'utente non ha accesso al 'flusso attività' del record."
     },
     "syntaxItems": {
         "code": "Codice",
         "multilineCode": "Codice multilinea",
-        "strongText": "Testo forte",
+        "strongText": "testo in grassetto",
         "emphasizedText": "Testo enfatizzato",
         "deletedText": "Testo cancellato",
         "blockquote": "Blockquote",

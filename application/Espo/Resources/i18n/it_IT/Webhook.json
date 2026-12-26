@@ -9,7 +9,7 @@
         "entityType": "Tipo di Entità",
         "field": "Campo",
         "secretKey": "Chiave segreta",
-        "skipOwn": "Salta proprio"
+        "skipOwn": "Ignora Propri"
     },
     "links": {
         "user": "Utente",

@@ -4,8 +4,8 @@
         "Run": "Avvia"
     },
     "fields": {
-        "target": "Destinatario",
-        "targetType": "Destinazione",
+        "target": "Destinazione",
+        "targetType": "Tipo di Destinazione",
         "error": "Errore"
     },
     "messages": {
@@ -13,7 +13,8 @@
         "runError": "Errore",
         "checkSyntaxSuccess": "La Sintassi è corretta",
         "checkSyntaxError": "Errore di Sintassi",
-        "emptyScript": "Lo script è vuoto."
+        "emptyScript": "Lo script è vuoto.",
+        "checkSyntaxErrorPosition": "Riga: `{line}`\nColonna: `{column}`"
     },
     "tooltips": {
         "output": "Mostra i risultati con la funzione `output\\printLine`."

@@ -1,0 +1,25 @@
+{
+    "fields": {
+        "identifier": "Identificatore",
+        "status": "Stato",
+        "user": "Utente",
+        "expiresAt": "Scade il",
+        "scopes": "Ambiti"
+    },
+    "links": {
+        "user": "Utente"
+    },
+    "options": {
+        "status": {
+            "Active": "Attivo",
+            "Revoked": "Revocato",
+            "Expired": "Scaduto"
+        }
+    },
+    "massActions": {
+        "revoke": "Revoca"
+    },
+    "messages": {
+        "massRevokeDone": "{count} revocati"
+    }
+}

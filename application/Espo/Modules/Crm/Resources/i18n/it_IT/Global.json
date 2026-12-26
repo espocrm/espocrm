@@ -3,6 +3,7 @@
         "parent": "Genitore",
         "contacts": "Contatti",
         "opportunities": "Opportunità",
+        "leads": "Lead",
         "meetings": "Riunioni",
         "calls": "Chiamate",
         "tasks": "Compiti",
@@ -11,7 +12,9 @@
         "cases": "Casi",
         "documents": "Documenti",
         "opportunity": "Opportunità",
-        "contact": "Contatto"
+        "contact": "Contatto",
+        "meetingsChildren": "Riunioni Figlie",
+        "callsChildren": "Chiamate Figlie"
     },
     "scopeNames": {
         "Contact": "Contatto",
@@ -21,11 +24,11 @@
         "Call": "Chiamata",
         "Task": "Compito",
         "Case": "Caso",
-        "Document": "Documenti",
+        "Document": "Documento",
         "DocumentFolder": "Cartella documenti",
         "Campaign": "Campagna",
         "TargetList": "Lista di Destinazione",
-        "MassEmail": "Email massima",
+        "MassEmail": "Email Massiva",
         "EmailQueueItem": "Elemento di coda e-mail",
         "CampaignTrackingUrl": "URL di Tracciamento",
         "Activities": "Attività",
@@ -37,6 +40,8 @@
     "scopeNamesPlural": {
         "Account": "Account",
         "Contact": "Contatti",
+        "Lead": "Lead",
+        "Target": "Target",
         "Opportunity": "Opportunità",
         "Meeting": "Riunioni",
         "Calendar": "Calendario",
@@ -44,7 +49,7 @@
         "Task": "Compiti",
         "Case": "Casi",
         "Document": "Documenti",
-        "DocumentFolder": "Cartella Documenti",
+        "DocumentFolder": "Cartelle Documenti",
         "Campaign": "Campagne",
         "TargetList": "Liste di Destinazione",
         "MassEmail": "Email Massive",
@@ -64,10 +69,10 @@
         "Calendar": "Calendario",
         "Calls": "Le mie Chiamate",
         "Meetings": "Le mie Riunioni",
-        "OpportunitiesByStage": "Opportunità per Stadio",
+        "OpportunitiesByStage": "Opportunità per Fase",
         "OpportunitiesByLeadSource": "Opportunità per Provenienza Lead",
         "SalesByMonth": "Vendite per Mese",
-        "SalesPipeline": "Canale di vendita",
+        "SalesPipeline": "Pipeline di Vendita",
         "Activities": "Le mie Attività"
     },
     "labels": {
@@ -103,7 +108,7 @@
         "shippingAddressCity": "Città (Spedizione)",
         "shippingAddressStreet": "Via (Spedizione)",
         "shippingAddressCountry": "Nazione (Spedizione)",
-        "shippingAddressState": "Stato (Spedizione)",
+        "shippingAddressState": "Provincia (Spedizione)",
         "shippingAddressPostalCode": "Codice Postale (Spedizione)",
         "shippingAddressMap": "Mappa (Spedizione)"
     },

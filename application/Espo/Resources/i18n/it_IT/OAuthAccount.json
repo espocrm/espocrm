@@ -4,6 +4,7 @@
         "Connection": "Connessione"
     },
     "fields": {
+        "provider": "Fornitore",
         "hasAccessToken": "Ha token di accesso",
         "user": "Utente",
         "providerIsActive": "Provider attivo",

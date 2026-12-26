@@ -1,11 +1,11 @@
 {
     "labels": {
         "Create EmailTemplateCategory": "Crea categoria",
-        "Manage Categories": "Gestisci categoria",
+        "Manage Categories": "Gestisci categorie",
         "EmailTemplates": "Modelli email"
     },
     "fields": {
-        "order": "Ordina",
+        "order": "Ordine",
         "childList": "Lista Figli"
     },
     "links": {

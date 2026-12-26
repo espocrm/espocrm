@@ -4,14 +4,16 @@
     },
     "fields": {
         "isActive": "Attivo",
+        "clientId": "ID Client",
         "authorizationEndpoint": "Endpoint autorizzazione",
         "tokenEndpoint": "Endpoint Token",
         "authorizationRedirectUri": "URI reindirizzamento autorizzazione",
-        "scopes": "Scopi",
-        "scopeSeparator": "Separatore scopi",
+        "scopes": "Ambiti",
+        "scopeSeparator": "Separatore Ambiti",
         "hasAccessToken": "Ha token di accesso",
         "authorizationPrompt": "Prompt di autorizzazione",
-        "authorizationParams": "Parametri autorizzazione"
+        "authorizationParams": "Parametri autorizzazione",
+        "authorizationPkce": "Usa PKCE"
     },
     "links": {
         "accounts": "Account"

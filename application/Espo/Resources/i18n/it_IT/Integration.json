@@ -1,18 +1,21 @@
 {
     "fields": {
         "enabled": "Abilitato",
-        "clientId": "Identificativo cliente",
+        "clientId": "ID Client",
         "redirectUri": "URI di Reindirizzamento",
+        "apiKey": "Chiave API",
+        "siteKey": "Chiave del Sito",
+        "secretKey": "Chiave Segreta",
         "scoreThreshold": "Soglia punteggio",
         "mapId": "ID Mappa"
     },
     "messages": {
         "selectIntegration": "Seleziona un'integrazione dal menù.",
-        "noIntegrations": "Nessuna integrazioni è disponibile."
+        "noIntegrations": "Nessuna integrazione disponibile."
     },
     "help": {
-        "GoogleReCaptcha": "Ottieni la Site Key e la Secret Key da [Google](https://www.google.com/recaptcha/).",
-        "Google": "** Ottieni le credenziali di OAuth 2.0 dalla Google Developers Console. **\n\nVisita [Google Developers Console](https://console.developers.google.com/project) per ottenere credenziali OAuth 2.0 come un ID cliente e un Client Secret  noti sia a Google che a EspoCRM.",
+        "GoogleReCaptcha": "Ottieni la Chiave del Sito e la Chiave Segreta da [Google](https://www.google.com/recaptcha/).",
+        "Google": "**Ottieni le credenziali di OAuth 2.0 dalla Google Developers Console.**\n\nVisita [Google Developers Console](https://console.developers.google.com/project) per ottenere credenziali OAuth 2.0 come un ID client e un Client Secret noti sia a Google che a EspoCRM.",
         "GoogleMaps": "Ottieni una chiave API [qui](https://developers.google.com/maps/documentation/javascript/get-api-key)."
     }
 }

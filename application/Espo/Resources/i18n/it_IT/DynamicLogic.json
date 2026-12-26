@@ -24,7 +24,12 @@
             "notHas": "Non contiene",
             "startsWith": "Inizia Con",
             "endsWith": "Finisce Con",
-            "matches": "Corrispondenze (regex)"
+            "matches": "Corrisponde a (regex)"
         }
+    },
+    "fields": {
+        "localField": "Campo Locale",
+        "foreignField": "Campo Esterno",
+        "matchRequired": "Corrispondenza Obbligatoria"
     }
 }

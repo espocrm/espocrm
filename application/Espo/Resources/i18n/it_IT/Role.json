@@ -14,6 +14,7 @@
         "auditPermission": "Permessi Revisioni",
         "mentionPermission": "Permessi Menzione",
         "userCalendarPermission": "Permessi calendario utente",
+        "lockPermission": "Permessi Blocco",
         "data": "Dati",
         "fieldData": "Dati Campo"
     },
@@ -22,6 +23,7 @@
         "teams": "Team"
     },
     "tooltips": {
+        "lockPermission": "Permette di bloccare e sbloccare i record.",
         "messagePermission": "Permette di inviare messaggi ad altri utenti.\n\n* tutti - può inviare a tutti\n* team - può inviare solo ai membri del team\n* no - non può inviare",
         "assignmentPermission": "Permette di assegnare i record ad altri utenti.\n\n* tutti - nessuna restrizione\n* team - può assegnare solo ai membri del team\n* no - può assegnare solo a se stesso",
         "userPermission": "Permette di visualizzare il flusso di altri utenti. Consente agli utenti di visualizzare i livelli di accesso di altri utenti per record specifici.",
@@ -66,6 +68,8 @@
         "create": "Creazione"
     },
     "messages": {
-        "changesAfterClearCache": "Verranno applicate tutte le modifiche del controllo di accesso dopo la cancellazione della cache."
+        "changesAfterClearCache": "Verranno applicate tutte le modifiche del controllo di accesso dopo la cancellazione della cache.",
+        "cannotRemoveWithUsers": "Impossibile rimuovere il ruolo perché ha degli utenti.",
+        "cannotRemoveWithTeams": "Impossibile rimuovere il ruolo perché ha dei team."
     }
 }

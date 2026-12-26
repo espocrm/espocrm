@@ -1,12 +1,12 @@
 {
     "labels": {
         "Primary": "Primario",
-        "Opted Out": "Cancellato",
+        "Opted Out": "Disiscritto",
         "Invalid": "Non valido"
     },
     "fields": {
-        "optOut": "Cancellato",
-        "invalid": "Invalido",
+        "optOut": "Disiscritto",
+        "invalid": "Non valido",
         "lower": "Nome in minuscolo"
     },
     "presetFilters": {

@@ -46,6 +46,7 @@
             "javascript: return this.dateTime.getDateShiftedFromToday(8, 'days');": "+8 giorni",
             "javascript: return this.dateTime.getDateShiftedFromToday(9, 'days');": "+9 giorni",
             "javascript: return this.dateTime.getDateShiftedFromToday(10, 'days');": "+10 giorni",
+            "javascript: return this.dateTime.getDateShiftedFromToday(30, 'days');": "+30 giorni",
             "javascript: return this.dateTime.getDateShiftedFromToday(1, 'weeks');": "+1 settimana",
             "javascript: return this.dateTime.getDateShiftedFromToday(2, 'weeks');": "+2 settimane",
             "javascript: return this.dateTime.getDateShiftedFromToday(3, 'weeks');": "+3 settimane",
@@ -62,6 +63,9 @@
             "javascript: return this.dateTime.getDateShiftedFromToday(11, 'months');": "+11 mesi",
             "javascript: return this.dateTime.getDateShiftedFromToday(1, 'year');": "+1 anno"
         },
+        "barcodeType": {
+            "QRcode": "Codice QR"
+        },
         "globalRestrictions": {
             "forbidden": "Vietato",
             "internal": "Interno",
@@ -71,11 +75,13 @@
         }
     },
     "tooltips": {
+        "notLockable": "Se abilitato, questo campo rimane modificabile quando il record è bloccato.",
+        "imageCapture": "Specifica quale fotocamera utilizzare per l'acquisizione delle immagini.",
         "optionsReference": "Riutilizza le opzioni di un altro campo.",
         "currencyDecimal": "Usa il DB di tipo Decimale. Nell'applicazione, i valori saranno rappresentati come stringhe. Selezionare questo parametro se è richiesta maggiore precisione.",
         "cutHeight": "Un testo maggiore di un valore specificato verrà troncato e verrà visualizzato il pulsante 'Mostra altro'.",
         "urlStrip": "Rimuove il protocollo e lo slash finale.",
-        "audited": "Gli aggiornamenti verranno registrati nel flusso attivita.",
+        "audited": "Gli aggiornamenti verranno registrati nel flusso attività.",
         "required": "Il campo sarà obbligatorio. Non potrà essere vuoto.",
         "default": "Sarà impostato al valore predefinito durante la creazione.",
         "min": "Valore minimo accettabile.",
@@ -100,7 +106,7 @@
         "displayAsList": "Ogni elemento è inserito in una nuova riga.",
         "optionsVarchar": "Un elenco di valori per il completamento automatico.",
         "linkReadOnly": "Il valore del campo non può essere specificato dall'utente. Ma può essere calcolato con una formula.\n\nInoltre, disabilita la possibilità di creare un record correlato dai pannelli delle relazioni.",
-        "relateOnImport": "Quando si importa con questo campo, si mette automaticamente in relazione un record con un record straniero corrispondente. Utilizzare questa funzionalità solo se il campo straniero è considerato unico."
+        "relateOnImport": "Quando si importa con questo campo, il record verrà automaticamente messo in relazione con il record esterno corrispondente. Utilizzare questa funzionalità solo se il campo esterno è considerato univoco."
     },
     "fieldParts": {
         "address": {
@@ -112,10 +118,10 @@
             "map": "Mappa"
         },
         "personName": {
-            "salutation": "Saluto",
-            "first": "Primo",
+            "salutation": "Appellativo",
+            "first": "Nome",
             "middle": "Secondo Nome",
-            "last": "Ultimo"
+            "last": "Cognome"
         },
         "currency": {
             "converted": "(Convertito)",
@@ -139,7 +145,7 @@
         "multiEnum": "Un elenco di valori; è possibile selezionare più valori. L'elenco è ordinato.",
         "checklist": "Un elenco di checkbox.",
         "array": "Un elenco di valori, simile al campo Multi-Enum.",
-        "address": "Un indirizzo con via, città, regione, codice postale e nazione.",
+        "address": "Un indirizzo con via, città, provincia, codice postale e nazione.",
         "url": "Per la memorizzazione dei link.",
         "urlMultiple": "Link multipli.",
         "wysiwyg": "Un testo con supporto HTML.",
@@ -149,8 +155,8 @@
         "number": "Un numero autoincrementante di tipo stringa con un possibile prefisso e una lunghezza specifica.",
         "autoincrement": "Un numero intero di sola lettura e autoincrementante.",
         "barcode": "Un codice a barre. Può essere stampato in un PDF.",
-        "email": "Un insieme di indirizzi email con i relativi parametri: Cancellato, Invalido, Primario.",
-        "phone": "Un insieme di numeri di telefono con i relativi parametri: Tipo, Cancellato, Invalido, Primario.",
+        "email": "Un insieme di indirizzi email con i relativi parametri: Disiscritto, Non valido, Primario.",
+        "phone": "Un insieme di numeri di telefono con i relativi parametri: Tipo, Disiscritto, Non valido, Primario.",
         "foreign": "Campo di un record correlato. Di Sola Lettura.",
         "link": "Un record correlato attraverso la relazione Belongs-To (many-to-one o one-to-one).",
         "linkParent": "Un record collegato tramite una relazione Belongs-To-Parent. Può essere di tipi di entità differenti.",

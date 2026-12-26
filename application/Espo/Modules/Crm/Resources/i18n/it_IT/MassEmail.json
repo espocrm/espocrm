@@ -5,22 +5,24 @@
         "storeSentEmails": "Archivia Email Inviate",
         "startAt": "Data Inizio",
         "fromAddress": "Indirizzo mittente",
-        "fromName": "Dal Nome",
+        "fromName": "Nome Mittente",
         "replyToAddress": "Rispondi A (indirizzo)",
         "replyToName": "Rispondi A (Nome)",
         "campaign": "Campagna",
         "emailTemplate": "Modello Email",
+        "inboundEmail": "Account Email",
         "targetLists": "Liste di Destinazione",
         "excludingTargetLists": "Liste di Destinazione Escluse",
-        "optOutEntirely": "Esclusione Totale",
+        "optOutEntirely": "Disiscrizione Totale",
         "smtpAccount": "Account SMTP"
     },
     "links": {
         "targetLists": "Liste di Destinazione",
         "excludingTargetLists": "Liste di Destinazione Escluse",
-        "queueItems": "Articoli in coda",
+        "queueItems": "Elementi in coda",
         "campaign": "Campagna",
-        "emailTemplate": "Modello Email"
+        "emailTemplate": "Modello Email",
+        "inboundEmail": "Account Email"
     },
     "options": {
         "status": {
@@ -33,9 +35,9 @@
         }
     },
     "labels": {
-        "Create MassEmail": "Crea Email Massive",
+        "Create MassEmail": "Crea Email Massiva",
         "Send Test": "Invia test",
-        "System SMTP": "Sistema SMTP",
+        "System SMTP": "SMTP di Sistema",
         "system": "Sistema",
         "group": "Gruppo"
     },
@@ -44,7 +46,7 @@
         "testSent": "L'Email di prova dovrebbe essere stata inviata"
     },
     "tooltips": {
-        "optOutEntirely": "Gli indirizzi email dei destinatari che hanno cancellato l'iscrizione verranno contrassegnati come disabilitati e non riceveranno più alcuna email.",
+        "optOutEntirely": "Gli indirizzi email dei destinatari che hanno annullato l'iscrizione verranno contrassegnati come disiscritti e non riceveranno più alcuna email massiva.",
         "targetLists": "Destinatari che devono ricevere i messaggi.",
         "excludingTargetLists": "Destinatari che non devono ricevere i messaggi.",
         "storeSentEmails": "Le email verranno salvate nel CRM"

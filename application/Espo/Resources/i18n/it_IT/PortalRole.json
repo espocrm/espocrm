@@ -13,5 +13,8 @@
         "Create PortalRole": "Crea Ruolo Portale",
         "Scope Level": "Livello ambito",
         "Field Level": "Livello del campo"
+    },
+    "messages": {
+        "cannotRemoveWithUsers": "Impossibile rimuovere il ruolo perché ha degli utenti."
     }
 }

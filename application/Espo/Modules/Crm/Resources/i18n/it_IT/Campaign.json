@@ -11,18 +11,18 @@
         "sentCount": "Inviato",
         "openedCount": "Aperto",
         "clickedCount": "Cliccato",
-        "optedOutCount": "Cancellato",
+        "optedOutCount": "Disiscritto",
         "bouncedCount": "Respinto",
         "optedInCount": "Iscritto",
-        "hardBouncedCount": "Respinto Pesante",
-        "softBouncedCount": "Respinto Leggero",
+        "hardBouncedCount": "Respinto Permanente",
+        "softBouncedCount": "Respinto Temporaneo",
         "leadCreatedCount": "Lead Creati",
         "revenue": "Entrate",
         "revenueConverted": "Entrate (convertito)",
         "budgetConverted": "Budget (convertito)",
         "budgetCurrency": "Valuta Budget",
         "contactsTemplate": "Modello Contatti",
-        "leadsTemplate": "Modello Leads",
+        "leadsTemplate": "Modello Lead",
         "accountsTemplate": "Modello Account",
         "usersTemplate": "Modello Utenti",
         "mailMergeOnlyWithAddress": "Salta record senza indirizzo"
@@ -32,6 +32,7 @@
         "excludingTargetLists": "Liste di Destinazione Escluse",
         "accounts": "Account",
         "contacts": "Contatti",
+        "leads": "Lead",
         "opportunities": "Opportunità",
         "massEmails": "Email Massive",
         "trackingUrls": "URL di Tracciamento",
@@ -43,7 +44,8 @@
     "options": {
         "type": {
             "Informational Email": "Email informativa",
-            "Television": "Televisione"
+            "Television": "Televisione",
+            "Mail": "Posta"
         },
         "status": {
             "Planning": "Pianificazione",
@@ -56,16 +58,16 @@
         "Create Campaign": "Crea Campagna",
         "Target Lists": "Liste di Destinazione",
         "Statistics": "Statistiche",
-        "hard": "Pesante",
-        "soft": "Leggero",
+        "hard": "permanente",
+        "soft": "temporaneo",
         "Unsubscribe": "Annulla l'iscrizione",
         "Mass Emails": "Email Massive",
         "Email Templates": "Modelli Email",
         "Unsubscribe again": "Disiscrivi di nuovo",
         "Subscribe again": "Iscriviti di nuovo",
         "Create Target List": "Crea Lista di Destinazione",
-        "Mail Merge": "Unione Mail",
-        "Generate Mail Merge PDF": "Genera Stampa unione pdf"
+        "Mail Merge": "Stampa unione",
+        "Generate Mail Merge PDF": "Genera PDF Stampa unione"
     },
     "presetFilters": {
         "active": "Attiva"
@@ -76,7 +78,7 @@
         "subscribedAgain": "Sei di nuovo iscritto."
     },
     "tooltips": {
-        "targetLists": "Obiettivi che devono ricevere messaggi.",
-        "excludingTargetLists": "Obiettivi che non devono ricevere messaggi."
+        "targetLists": "Destinatari che devono ricevere i messaggi.",
+        "excludingTargetLists": "Destinatari che non devono ricevere i messaggi."
     }
 }

@@ -6,18 +6,18 @@
         "header": "Intestazione",
         "footer": "Piè di pagina",
         "leftMargin": "Margine sinistro",
-        "topMargin": "Marigne superiore",
+        "topMargin": "Margine superiore",
         "rightMargin": "Margine destro",
         "bottomMargin": "Margine inferiore",
         "printFooter": "Stampa piè di Pagina",
         "printHeader": "Stampa Intestazione",
-        "footerPosition": "Posizione piè  di pagina",
+        "footerPosition": "Posizione piè di pagina",
         "headerPosition": "Posizione Intestazione",
         "variables": "Segnaposto disponibili",
         "pageOrientation": "Orientamento pagina",
         "pageFormat": "Formato carta",
-        "pageWidth": "Larghezza pagina",
-        "pageHeight": "Altezza della pagina",
+        "pageWidth": "Larghezza pagina (mm)",
+        "pageHeight": "Altezza pagina (mm)",
         "title": "Titolo",
         "style": "Stile",
         "status": "Stato",
@@ -32,8 +32,8 @@
             "Inactive": "Inattivo"
         },
         "pageOrientation": {
-            "Portrait": "Ritratto",
-            "Landscape": "Paesaggio"
+            "Portrait": "Verticale",
+            "Landscape": "Orizzontale"
         },
         "pageFormat": {
             "Custom": "Personalizzato"
@@ -45,6 +45,7 @@
         }
     },
     "tooltips": {
+        "body": "Consulta la [documentazione](https://docs.espocrm.com/user-guide/printing-to-pdf/#templates).\n\nUsa la Vista codice per una modifica precisa del markup.\n\nAttributi aggiuntivi dei tag:\n- `x-if`\n- `iterate`",
         "filename": "Un nome file opzionale. Gli attributi dell'entità possono essere utilizzati come segnaposto.\n\nSegnaposto aggiuntivo:\n- `{{today}}`\n\nEsempio:\n`Documento_{{today}}_{{name}}`",
         "footer": "Utilizzare {pageNumber} per stampare il numero di pagina.",
         "variables": "Copia e incolla il placeholder necessario in Intestazione, Corpo o Piè di pagina."

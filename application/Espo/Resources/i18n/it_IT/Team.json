@@ -2,7 +2,7 @@
     "fields": {
         "name": "Nome",
         "roles": "Ruoli",
-        "layoutSet": "Layout",
+        "layoutSet": "Gruppo di Layout",
         "workingTimeCalendar": "Calendario Lavorativo",
         "positionList": "Elenco Posizioni",
         "userRole": "Ruolo Utente"
@@ -11,7 +11,7 @@
         "users": "Utenti",
         "notes": "Note",
         "roles": "Ruoli",
-        "layoutSet": "Layout",
+        "layoutSet": "Gruppo di Layout",
         "workingTimeCalendar": "Calendario Lavorativo",
         "inboundEmails": "Account Email di Gruppo",
         "groupEmailFolders": "Cartelle Email di Gruppo"
@@ -19,10 +19,13 @@
     "tooltips": {
         "workingTimeCalendar": "Un calendario verrà applicato agli utenti che hanno impostato questo team come team predefinito.",
         "layoutSet": "Fornisce la possibilità di avere layout diversi da quelli standard. Il set di layout verrà applicato agli utenti che hanno impostato questo team come Team Predefinito.",
-        "roles": "Ruoli di accesso. Gli utenti di questo team hanno ottenuto il livello di controllo per i ruoli selezionati.",
-        "positionList": "Posizioni disponibili in questo team. E.s. Venditore, Manager."
+        "roles": "Ruoli di accesso. Gli utenti di questo team ottengono il livello di controllo degli accessi dai ruoli specificati.",
+        "positionList": "Posizioni disponibili in questo team. Ad esempio, Venditore, Manager."
     },
     "labels": {
         "Create Team": "Crea Team"
+    },
+    "messages": {
+        "cannotRemoveWithUsers": "Impossibile rimuovere il team perché ha degli utenti."
     }
 }

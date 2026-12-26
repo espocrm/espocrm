@@ -1,8 +1,8 @@
 {
     "fields": {
         "type": "Tipo",
-        "optOut": "Cancellato",
-        "invalid": "Invalido",
+        "optOut": "Disiscritto",
+        "invalid": "Non valido",
         "numeric": "Valore Numerico"
     },
     "presetFilters": {
