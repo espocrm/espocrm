@@ -7,14 +7,14 @@
         "password": "パスワード",
         "port": "ポート",
         "monitoredFolders": "監視対象フォルダ",
-        "security": "安全",
+        "security": "セキュリティ",
         "fetchSince": "取得開始日",
         "emailAddress": "電子メールアドレス",
         "sentFolder": "送信済みフォルダ",
         "storeSentEmails": "送信済みメールを保存する",
         "keepFetchedEmailsUnread": "取得したメールを未読のままにする",
         "emailFolder": "フォルダに入れる",
-        "connectedAt": "接続先",
+        "connectedAt": "接続日時",
         "useImap": "メールを取得する",
         "useSmtp": "SMTPを使用する",
         "smtpHost": "SMTPホスト",
@@ -23,7 +23,8 @@
         "smtpSecurity": "SMTPセキュリティ",
         "smtpAuthMechanism": "SMTP認証メカニズム",
         "smtpUsername": "SMTPユーザー名",
-        "smtpPassword": "SMTPパスワード"
+        "smtpPassword": "SMTPパスワード",
+        "folderMap": "フォルダの対応付け"
     },
     "links": {
         "filters": "フィルター",
@@ -35,26 +36,28 @@
             "Inactive": "非アクティブ"
         },
         "smtpAuthMechanism": {
-            "plain": "無地",
-            "login": "ログイン"
+            "plain": "PLAIN",
+            "login": "LOGIN"
         },
         "smtpSecurity": {
-            "TLS": "スタートルズ"
+            "TLS": "STARTTLS"
         },
         "security": {
-            "TLS": "スタートルズ"
+            "TLS": "STARTTLS"
         }
     },
     "labels": {
         "Create EmailAccount": "メールアカウントを作成",
         "Main": "メイン",
-        "Test Connection": "テスト接続",
+        "Test Connection": "接続テスト",
         "Send Test Email": "テストメールを送信"
     },
     "presetFilters": {
         "active": "アクティブ"
     },
     "messages": {
+        "resetFetchData": "指定した日付以降のメールが再取得されます。既存のメールは重複しません。",
+        "noFolder": "対応付けられたフォルダが存在しません",
         "couldNotConnectToImap": "IMAPサーバーに接続できませんでした",
         "connectionIsOk": "接続は正常です",
         "imapNotConnected": "[IMAP アカウント](#EmailAccount/view/{id})に接続できませんでした"
@@ -62,7 +65,7 @@
     "tooltips": {
         "useSmtp": "電子メールを送信する機能",
         "emailAddress": "この電子メール アカウントを送信に使用できるようにするには、ユーザー レコード (割り当てられたユーザー) に同じ電子メール アドレスが必要です",
-        "monitoredFolders": "複数のフォルダを指定する場合は、カンマで区切ってください外部メールクライアントから送信されたメールを同期するには、「送信済み」フォルダを追加できます",
-        "storeSentEmails": "送信されたメールはIMAPサーバーに保存されますメールアドレス欄は、メールの送信元アドレスと一致する必要があります"
+        "monitoredFolders": "インポートするIMAPフォルダを選択します。必要に応じて、Espoのフォルダに対応付けることができます。\n\n外部メールクライアントから送信されたメールを同期するには、「送信済み」フォルダを追加できます。",
+        "storeSentEmails": "送信されたメールはIMAPサーバーに保存されます。メールアドレス欄は、メールの送信元アドレスと一致する必要があります。"
     }
 }

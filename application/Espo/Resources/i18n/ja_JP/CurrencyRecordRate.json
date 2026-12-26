@@ -1,0 +1,15 @@
+{
+    "labels": {
+        "Create CurrencyRecordRate": "為替レートを作成"
+    },
+    "fields": {
+        "record": "通貨",
+        "baseCode": "基準通貨",
+        "date": "日付",
+        "rate": "レート",
+        "number": "番号"
+    },
+    "links": {
+        "record": "通貨"
+    }
+}

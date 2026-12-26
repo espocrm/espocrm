@@ -5,8 +5,8 @@
         "EmailTemplates": "メールテンプレート"
     },
     "fields": {
-        "order": "注文",
-        "childList": "子供リスト"
+        "order": "並び順",
+        "childList": "子リスト"
     },
     "links": {
         "emailTemplates": "メールテンプレート"

@@ -5,8 +5,8 @@
         "data": "データ",
         "campaign": "キャンペーン",
         "parent": "ターゲット",
-        "object": "物体",
-        "application": "応用",
+        "object": "オブジェクト",
+        "application": "アプリケーション",
         "queueItem": "キューアイテム",
         "stringData": "文字列データ",
         "stringAdditionalData": "文字列追加データ",
@@ -15,16 +15,16 @@
     "links": {
         "queueItem": "キューアイテム",
         "parent": "親",
-        "object": "物体",
+        "object": "オブジェクト",
         "campaign": "キャンペーン"
     },
     "options": {
         "action": {
             "Sent": "送信済み",
-            "Opened": "オープン",
+            "Opened": "開封済み",
             "Opted Out": "オプトアウト",
-            "Bounced": "跳ね返った",
-            "Clicked": "クリックしました",
+            "Bounced": "バウンス",
+            "Clicked": "クリック済み",
             "Lead Created": "リード作成",
             "Opted In": "オプトイン"
         }
@@ -34,11 +34,11 @@
     },
     "presetFilters": {
         "sent": "送信済み",
-        "opened": "オープン",
+        "opened": "開封済み",
         "optedOut": "オプトアウト",
         "optedIn": "オプトイン",
-        "bounced": "跳ね返った",
-        "clicked": "クリックしました",
+        "bounced": "バウンス",
+        "clicked": "クリック済み",
         "leadCreated": "リード作成"
     }
 }

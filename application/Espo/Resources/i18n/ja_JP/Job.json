@@ -1,29 +1,29 @@
 {
     "fields": {
         "status": "状態",
-        "executeTime": "実行場所",
-        "executedAt": "実行場所",
+        "executeTime": "実行予定日時",
+        "executedAt": "実行日時",
         "startedAt": "開始日時",
         "attempts": "残りの試行回数",
-        "failedAttempts": "失敗した試み",
+        "failedAttempts": "失敗した試行回数",
         "scheduledJob": "スケジュールされたジョブ",
         "scheduledJobJob": "スケジュールされたジョブ名",
         "data": "データ",
         "targetType": "ターゲットタイプ",
         "targetId": "ターゲットID",
         "number": "番号",
-        "queue": "列",
+        "queue": "キュー",
         "group": "グループ",
         "className": "クラス名",
         "targetGroup": "対象グループ",
-        "job": "仕事"
+        "job": "ジョブ"
     },
     "options": {
         "status": {
             "Pending": "保留中",
             "Success": "成功",
-            "Running": "ランニング",
-            "Failed": "失敗した"
+            "Running": "実行中",
+            "Failed": "失敗"
         }
     }
 }

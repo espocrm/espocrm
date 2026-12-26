@@ -2,8 +2,8 @@
     "labels": {
         "Connect": "接続する",
         "Disconnect": "切断",
-        "Disconnected": "切断",
-        "Connected": "接続"
+        "Disconnected": "未接続",
+        "Connected": "接続済み"
     },
     "messages": {
         "externalAccountNoConnectDisabled": "統合 '{integration}' の外部アカウントは接続できないため無効になっています"

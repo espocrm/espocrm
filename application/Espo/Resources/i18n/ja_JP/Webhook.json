@@ -4,13 +4,18 @@
     },
     "fields": {
         "event": "イベント",
-        "isActive": "アクティブです",
+        "isActive": "アクティブ",
         "user": "APIユーザー",
         "entityType": "エンティティタイプ",
-        "field": "分野",
-        "secretKey": "秘密鍵"
+        "field": "フィールド",
+        "secretKey": "秘密鍵",
+        "skipOwn": "自分のイベントをスキップ"
     },
     "links": {
-        "user": "ユーザー"
+        "user": "ユーザー",
+        "queueItems": "キューアイテム"
+    },
+    "tooltips": {
+        "skipOwn": "Webhookを所有するユーザーがイベントを発生させた場合は送信しません"
     }
 }

@@ -8,11 +8,11 @@
     "fields": {
         "name": "名前",
         "emailAddress": "メール",
-        "title": "タイトル",
-        "website": " Webサイト",
+        "title": "役職",
+        "website": "Webサイト",
         "phoneNumber": "電話",
         "accountName": "アカウント名",
-        "doNotCall": "電話しないでください",
+        "doNotCall": "電話不可",
         "address": "住所",
         "status": "状態",
         "source": "ソース",
@@ -20,37 +20,39 @@
         "opportunityAmountConverted": "商談金額（変換後）",
         "description": "説明",
         "createdAccount": "アカウント",
-        "createdContact": "接触",
+        "createdContact": "連絡先",
         "createdOpportunity": "商談",
         "convertedAt": "変換日時",
         "campaign": "キャンペーン",
         "targetLists": "ターゲットリスト",
         "targetList": "ターゲットリスト",
         "industry": "業界",
-        "acceptanceStatus": "承認状況",
+        "acceptanceStatus": "出欠状況",
         "opportunityAmountCurrency": "商談金額通貨",
-        "acceptanceStatusMeetings": "承認状況（会議）",
-        "acceptanceStatusCalls": "受付状況（通話）",
-        "originalEmail": "元のメール"
+        "acceptanceStatusMeetings": "出欠状況（会議）",
+        "acceptanceStatusCalls": "出欠状況（通話）",
+        "originalEmail": "元のメール",
+        "pipeline": "パイプライン"
     },
     "links": {
         "targetLists": "ターゲットリスト",
         "campaignLogRecords": "キャンペーンログ",
         "campaign": "キャンペーン",
         "createdAccount": "アカウント",
-        "createdContact": "接触",
+        "createdContact": "連絡先",
         "createdOpportunity": "商談",
-        "cases": "事例",
-        "documents": "文書"
+        "cases": "ケース",
+        "documents": "ドキュメント",
+        "pipeline": "パイプライン"
     },
     "options": {
         "status": {
-            "New": "新しい",
+            "New": "新規",
             "Assigned": "割り当て済み",
             "In Process": "処理中",
-            "Converted": "変換された",
+            "Converted": "変換済み",
             "Recycled": "リサイクル",
-            "Dead": "死んだ"
+            "Dead": "見込みなし"
         },
         "source": {
             "Call": "電話",
@@ -60,12 +62,12 @@
             "Public Relations": "広報",
             "Web Site": "Webサイト",
             "Campaign": "キャンペーン",
-            "Other": "他の"
+            "Other": "その他"
         }
     },
     "presetFilters": {
         "active": "アクティブ",
-        "actual": "開ける",
-        "converted": "変換された"
+        "actual": "オープン",
+        "converted": "変換済み"
     }
 }

@@ -3,8 +3,8 @@
         "name": "名前",
         "logo": "ロゴ",
         "companyLogo": "ロゴ",
-        "portalRoles": "役割",
-        "isActive": "アクティブです",
+        "portalRoles": "ロール",
+        "isActive": "アクティブ",
         "isDefault": "デフォルト",
         "tabList": "タブリスト",
         "applicationName": "アプリケーション名",
@@ -26,10 +26,10 @@
     },
     "links": {
         "users": "ユーザー",
-        "portalRoles": "役割",
+        "portalRoles": "ロール",
         "layoutSet": "レイアウトセット",
         "authenticationProvider": "認証プロバイダー",
-        "notes": "注記"
+        "notes": "ノート"
     },
     "tooltips": {
         "layoutSet": "標準レイアウトとは異なるレイアウトを作成する機能を提供します",
@@ -38,7 +38,7 @@
     "labels": {
         "Create Portal": "ポータルを作成",
         "User Interface": "ユーザーインターフェース",
-        "General": "一般的な",
+        "General": "一般",
         "Settings": "設定"
     }
 }

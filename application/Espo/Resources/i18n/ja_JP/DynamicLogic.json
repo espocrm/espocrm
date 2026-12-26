@@ -1,6 +1,6 @@
 {
     "labels": {
-        "Field": "分野"
+        "Field": "フィールド"
     },
     "options": {
         "operators": {
@@ -8,24 +8,29 @@
             "notEquals": "等しくない",
             "greaterThan": "より大きい",
             "lessThan": "未満",
-            "greaterThanOrEquals": "より大きいか等しい",
+            "greaterThanOrEquals": "以上",
             "lessThanOrEquals": "以下",
-            "in": "で",
-            "notIn": "入っていません",
-            "inPast": "過去に",
-            "inFuture": "未来は",
-            "isToday": "今日は",
-            "isTrue": "本当です",
-            "isFalse": "偽です",
+            "in": "いずれかに一致",
+            "notIn": "いずれにも一致しない",
+            "inPast": "過去である",
+            "inFuture": "未来である",
+            "isToday": "今日である",
+            "isTrue": "真である",
+            "isFalse": "偽である",
             "isEmpty": "空です",
             "isNotEmpty": "空ではありません",
-            "contains": "含まれるもの",
-            "has": "含まれるもの",
+            "contains": "含む",
+            "has": "含む",
             "notContains": "含まない",
             "notHas": "含まない",
-            "startsWith": "始まり",
-            "endsWith": "終わり",
+            "startsWith": "で始まる",
+            "endsWith": "で終わる",
             "matches": "一致（正規表現）"
         }
+    },
+    "fields": {
+        "localField": "ローカルフィールド",
+        "foreignField": "外部フィールド",
+        "matchRequired": "一致必須"
     }
 }

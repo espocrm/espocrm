@@ -1,8 +1,8 @@
 {
     "fields": {
-        "acceptanceStatus": "承認状況",
-        "acceptanceStatusMeetings": "承認状況（会議）",
-        "acceptanceStatusCalls": "受付状況（通話）"
+        "acceptanceStatus": "出欠状況",
+        "acceptanceStatusMeetings": "出欠状況（会議）",
+        "acceptanceStatusCalls": "出欠状況（通話）"
     },
     "links": {
         "targetLists": "ターゲットリスト"

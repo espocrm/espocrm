@@ -1,7 +1,7 @@
 {
     "fields": {
         "name": "名前",
-        "body": "体",
+        "body": "本文",
         "entityType": "エンティティタイプ",
         "header": "ヘッダ",
         "footer": "フッター",
@@ -9,26 +9,32 @@
         "topMargin": "上余白",
         "rightMargin": "右余白",
         "bottomMargin": "下余白",
-        "printFooter": "印刷フッター",
-        "printHeader": "印刷ヘッダー",
+        "printFooter": "フッターを印刷",
+        "printHeader": "ヘッダーを印刷",
         "footerPosition": "フッターの位置",
         "headerPosition": "ヘッダーの位置",
         "variables": "利用可能なプレースホルダー",
         "pageOrientation": "ページの向き",
-        "pageFormat": "論文形式",
+        "pageFormat": "用紙サイズ",
         "pageWidth": "ページ幅（mm）",
         "pageHeight": "ページの高さ（mm）",
         "fontFace": "フォント",
         "title": "タイトル",
-        "style": "スタイル"
+        "style": "スタイル",
+        "status": "状態",
+        "filename": "ファイル名"
     },
     "labels": {
         "Create Template": "テンプレートを作成"
     },
     "options": {
+        "status": {
+            "Active": "アクティブ",
+            "Inactive": "非アクティブ"
+        },
         "pageOrientation": {
-            "Portrait": "ポートレート",
-            "Landscape": "風景"
+            "Portrait": "縦",
+            "Landscape": "横"
         },
         "pageFormat": {
             "Custom": "カスタム"
@@ -40,6 +46,8 @@
         }
     },
     "tooltips": {
+        "body": "[ドキュメント](https://docs.espocrm.com/user-guide/printing-to-pdf/#templates)をご覧ください。\n\nマークアップを正確に編集するには、コードビューを使用してください。\n\n追加のタグ属性:\n- `x-if`\n- `iterate`",
+        "filename": "任意のファイル名。エンティティの属性をプレースホルダーとして使用できます。\n\n追加のプレースホルダー:\n- `{{today}}`\n\n例:\n`Document_{{today}}_{{name}}`",
         "footer": "ページ番号を印刷するには {pageNumber} を使用します",
         "variables": "必要なプレースホルダーをヘッダー、本文、またはフッターにコピーして貼り付けます"
     }

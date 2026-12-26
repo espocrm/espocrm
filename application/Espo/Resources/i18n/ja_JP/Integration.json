@@ -4,21 +4,22 @@
         "clientId": "クライアントID",
         "clientSecret": "クライアントシークレット",
         "redirectUri": "リダイレクトURI",
-        "apiKey": " APIキー",
+        "apiKey": "APIキー",
         "siteKey": "サイトキー",
         "secretKey": "秘密鍵",
-        "scoreThreshold": "スコアしきい値"
+        "scoreThreshold": "スコアしきい値",
+        "mapId": "マップID"
     },
     "titles": {
         "GoogleMaps": "Googleマップ"
     },
     "messages": {
         "selectIntegration": "メニューから統合を選択します",
-        "noIntegrations": "統合は利用できません"
+        "noIntegrations": "利用可能な統合はありません"
     },
     "help": {
-        "GoogleReCaptcha": " [Google](https://www.google.com/recaptcha/)からサイトキーとシークレットキーを取得します",
-        "Google": " **Google Developers Console から OAuth 2.0 認証情報を取得します** [Google Developers Console](https://console.developers.google.com/project) にアクセスして、Google と EspoCRM アプリケーションの両方に知られているクライアント ID やクライアント シークレットなどの OAuth 2.0 認証情報を取得します",
-        "GoogleMaps": " API キーは [こちら](https://developers.google.com/maps/documentation/javascript/get-api-key) から取得します"
+        "GoogleReCaptcha": "[Google](https://www.google.com/recaptcha/)からサイトキーとシークレットキーを取得します",
+        "Google": "**Google Developers Console から OAuth 2.0 認証情報を取得します。**\n\n[Google Developers Console](https://console.developers.google.com/project) にアクセスして、Google と EspoCRM アプリケーションの両方が使用するクライアント ID やクライアントシークレットなどの OAuth 2.0 認証情報を取得します。",
+        "GoogleMaps": "API キーは [こちら](https://developers.google.com/maps/documentation/javascript/get-api-key) から取得します"
     }
 }

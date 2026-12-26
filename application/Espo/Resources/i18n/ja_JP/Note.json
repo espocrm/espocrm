@@ -1,6 +1,6 @@
 {
     "fields": {
-        "post": "役職",
+        "post": "投稿",
         "attachments": "添付ファイル",
         "targetType": "ターゲット",
         "teams": "チーム",
@@ -9,35 +9,35 @@
         "type": "タイプ",
         "isGlobal": "グローバル",
         "isInternal": "社内用（社内ユーザー向け）",
-        "isPinned": "ピン留めされています",
-        "related": "関連している",
-        "createdByGender": "性別によって作成",
+        "isPinned": "ピン留め",
+        "related": "関連先",
+        "createdByGender": "作成者の性別",
         "data": "データ",
         "number": "番号"
     },
     "filters": {
         "all": "全て",
         "posts": "投稿",
-        "updates": "アップデート",
+        "updates": "更新",
         "activity": "活動"
     },
     "options": {
         "targetType": {
-            "self": "自己",
+            "self": "自分",
             "users": "ユーザー",
             "teams": "チーム",
             "all": "すべての社内ユーザー",
             "portals": "ポータルユーザー"
         },
         "type": {
-            "Post": "役職",
-            "Create": "作成する",
+            "Post": "投稿",
+            "Create": "作成",
             "CreateRelated": "関連項目を作成",
-            "Update": "アップデート",
+            "Update": "更新",
             "Status": "状態",
-            "Assign": "割り当てる",
-            "Relate": "関係する",
-            "Unrelate": "関係を断つ",
+            "Assign": "割り当て",
+            "Relate": "関連付け",
+            "Unrelate": "関連付け解除",
             "EmailReceived": "メール受信",
             "EmailSent": "メール送信"
         }
@@ -53,15 +53,15 @@
     },
     "messages": {
         "writeMessage": "ここにメッセージを書いてください",
-        "pinnedMaxCountExceeded": "これ以上メモをピン留めできません最大許容数は {count} です"
+        "pinnedMaxCountExceeded": "これ以上ノートをピン留めできません。最大許容数は {count} です。"
     },
     "links": {
         "portals": "ポータル",
         "attachments": "添付ファイル",
         "superParent": "スーパーペアレント",
-        "related": "関連している"
+        "related": "関連先"
     },
     "otherFields": {
-        "to": "に"
+        "to": "宛先"
     }
 }

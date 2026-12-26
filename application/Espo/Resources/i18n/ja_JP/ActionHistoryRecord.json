@@ -21,9 +21,9 @@
     },
     "options": {
         "action": {
-            "read": "読む",
+            "read": "閲覧",
             "update": "アップデート",
-            "delete": "消去",
+            "delete": "削除",
             "create": "作成する"
         }
     }

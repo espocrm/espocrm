@@ -4,7 +4,7 @@
         "ipAddress": "IPアドレス",
         "lastAccess": "最終アクセス日",
         "createdAt": "ログイン日",
-        "isActive": "アクティブです",
+        "isActive": "アクティブ",
         "portal": "ポータル"
     },
     "links": {

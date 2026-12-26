@@ -5,58 +5,60 @@
         "status": "状態",
         "dateStart": "開始日",
         "dateEnd": "終了日",
-        "duration": "間隔",
+        "duration": "所要時間",
         "description": "説明",
         "users": "ユーザー",
         "contacts": "連絡先",
         "leads": "リード",
         "reminders": "リマインダー",
         "account": "アカウント",
-        "acceptanceStatus": "承認状況",
+        "acceptanceStatus": "出欠状況",
         "dateStartDate": "開始日（終日）",
-        "dateEndDate": "日付終了（終日）",
+        "dateEndDate": "終了日（終日）",
         "isAllDay": "終日",
         "sourceEmail": "ソースメール",
-        "uid": "ユーザID",
-        "joinUrl": "参加URL"
+        "uid": "UID",
+        "joinUrl": "参加URL",
+        "externalService": "オンラインの場所"
     },
     "options": {
         "status": {
-            "Planned": "計画済み",
-            "Held": "開催",
-            "Not Held": "開催されなかった"
+            "Planned": "予定",
+            "Held": "実施済み",
+            "Not Held": "未実施"
         },
         "acceptanceStatus": {
             "None": "なし",
-            "Accepted": "承認済み",
-            "Declined": "拒否",
-            "Tentative": "仮の"
+            "Accepted": "承諾",
+            "Declined": "辞退",
+            "Tentative": "仮承諾"
         }
     },
     "massActions": {
-        "setHeld": "セットホールド",
-        "setNotHeld": "セットは保持されません"
+        "setHeld": "実施済みに設定",
+        "setNotHeld": "未実施に設定"
     },
     "labels": {
         "Create Meeting": "会議を作成",
-        "Set Held": "セットホールド",
-        "Set Not Held": "セットは保持されません",
+        "Set Held": "実施済みに設定",
+        "Set Not Held": "未実施に設定",
         "Send Invitations": "招待状を送る",
         "Send Cancellation": "キャンセルを送信",
-        "on time": "時間通りに",
-        "before": "前に",
+        "on time": "開始時刻",
+        "before": "前",
         "All-Day": "終日",
-        "Acceptance": "受け入れ"
+        "Acceptance": "出欠"
     },
     "presetFilters": {
-        "planned": "計画済み",
-        "held": "開催",
+        "planned": "予定",
+        "held": "実施済み",
         "todays": "今日の"
     },
     "messages": {
         "sendInvitationsToSelectedAttendees": "選択された参加者に招待メールが送信されます",
         "sendCancellationsToSelectedAttendees": "選択された参加者にキャンセルメールが送信されます",
-        "selectAcceptanceStatus": "承認ステータスを設定します",
-        "nothingHasBeenSent": "何も送信されませんでした"
+        "selectAcceptanceStatus": "出欠状況を設定してください",
+        "nothingHasBeenSent": "何も送信されませんでした",
+        "invitationsSentTo": "招待メールを送信しました: {recipients}。\n\n送信できませんでした: {failedRecipients}。"
     }
 }

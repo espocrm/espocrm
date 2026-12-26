@@ -1,1 +1,13 @@
-{}
+{
+    "fields": {
+        "event": "イベント",
+        "target": "ターゲット",
+        "data": "データ",
+        "isProcessed": "処理済み",
+        "user": "ユーザー"
+    },
+    "links": {
+        "target": "ターゲット",
+        "user": "ユーザー"
+    }
+}

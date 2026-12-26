@@ -3,20 +3,20 @@
         "width": "幅",
         "link": "リンク",
         "notSortable": "並べ替え不可",
-        "align": "整列",
+        "align": "配置",
         "panelName": "パネル名",
         "style": "スタイル",
-        "sticked": "トップにこだわる",
+        "sticked": "上のパネルに結合",
         "isMuted": "落ち着いた色",
         "isLarge": "大きなフォントサイズ",
-        "hidden": "隠れた",
+        "hidden": "非表示",
         "noLabel": "ラベルなし",
-        "dynamicLogicVisible": "パネルが見える条件",
-        "dynamicLogicStyled": "条件作成スタイルを適用",
+        "dynamicLogicVisible": "パネルを表示する条件",
+        "dynamicLogicStyled": "スタイルを適用する条件",
         "tabLabel": "タブラベル",
-        "tabBreak": "タブブレーク",
+        "tabBreak": "タブ区切り",
         "noteText": "メモテキスト",
-        "noteStyle": "ノートスタイル"
+        "noteStyle": "メモスタイル"
     },
     "options": {
         "align": {
@@ -29,7 +29,7 @@
             "danger": "危険",
             "info": "情報",
             "warning": "警告",
-            "primary": "主要な"
+            "primary": "プライマリ"
         }
     },
     "labels": {
@@ -37,22 +37,22 @@
         "Layout": "レイアウト"
     },
     "messages": {
-        "alreadyExists": "レイアウト「{name}」は既に存在します",
+        "alreadyExists": "レイアウト `{name}` は既に存在します",
         "createInfo": "リレーションシップ パネルではカスタム リスト レイアウトを使用できます",
         "cantBeEmpty": "レイアウトは空にできません",
         "fieldsIncompatible": "フィールドをレイアウト上に一緒に配置することはできません: {fields}"
     },
     "tooltips": {
-        "noteText": "パネルに表示されるテキストMarkdown がサポートされています",
+        "noteText": "パネルに表示されるテキスト。Markdown がサポートされています。",
         "tabBreak": "次のタブ区切りまで、パネルと後続のすべてのパネルに個別のタブが設定されます",
         "noLabel": "ヘッダーに列ラベルを表示しません",
         "notSortable": "列による並べ替え機能を無効にします",
-        "width": "列の幅幅を指定しない列を1つ用意することをお勧めします通常は「名前」フィールドです",
-        "sticked": "パネルは上のパネルに貼り付けられますパネル間に隙間はありません",
+        "width": "列の幅。幅を指定しない列を1つ用意することをお勧めします。通常は *名前* フィールドです。",
+        "sticked": "パネルは上のパネルに結合されます。パネル間に隙間はありません。",
         "hiddenPanel": "パネルを表示するには、「詳細を表示」をクリックする必要があります",
         "panelStyle": "パネルの色",
         "dynamicLogicVisible": "設定すると、条件が満たされない限りパネルは非表示になります",
-        "dynamicLogicStyled": "特定の条件が満たされた場合、色が適用されます色は*スタイル*パラメータで定義されます",
-        "link": "チェックを入れると、フィールド値がレコードの詳細ビューへのリンクとして表示されます通常は*名前*フィールドに使用されます"
+        "dynamicLogicStyled": "特定の条件が満たされた場合、色が適用されます。色は*スタイル*パラメータで定義されます。",
+        "link": "チェックを入れると、フィールド値がレコードの詳細ビューへのリンクとして表示されます。通常は*名前*フィールドに使用されます。"
     }
 }

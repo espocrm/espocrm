@@ -1,7 +1,7 @@
 {
     "options": {
         "job": {
-            "ProcessMassEmail": "大量のメールを送信する",
+            "ProcessMassEmail": "大量メールを送信する",
             "ControlKnowledgeBaseArticleStatus": "ナレッジベース記事のステータスを制御する"
         }
     }

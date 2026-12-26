@@ -6,21 +6,21 @@
         "dateStart": "開始日",
         "dateEnd": "終了日",
         "direction": "方向",
-        "duration": "間隔",
+        "duration": "所要時間",
         "description": "説明",
         "users": "ユーザー",
-        "contacts": "取引先担当者",
+        "contacts": "連絡先",
         "leads": "リード",
         "reminders": "リマインダー",
         "account": "アカウント",
-        "acceptanceStatus": "承認状況",
-        "uid": "ユーザID"
+        "acceptanceStatus": "出欠状況",
+        "uid": "UID"
     },
     "options": {
         "status": {
-            "Planned": "計画済み",
-            "Held": "開催",
-            "Not Held": "開催されなかった"
+            "Planned": "予定",
+            "Held": "実施済み",
+            "Not Held": "未実施"
         },
         "direction": {
             "Outbound": "アウトバウンド",
@@ -28,24 +28,24 @@
         },
         "acceptanceStatus": {
             "None": "なし",
-            "Accepted": "承認済み",
-            "Declined": "拒否",
-            "Tentative": "仮の"
+            "Accepted": "承諾",
+            "Declined": "辞退",
+            "Tentative": "仮承諾"
         }
     },
     "massActions": {
-        "setHeld": "セットホールド",
-        "setNotHeld": "セットは保持されません"
+        "setHeld": "実施済みに設定",
+        "setNotHeld": "未実施に設定"
     },
     "labels": {
         "Create Call": "通話を作成",
-        "Set Held": "セットホールド",
-        "Set Not Held": "セットは保持されません",
+        "Set Held": "実施済みに設定",
+        "Set Not Held": "未実施に設定",
         "Send Invitations": "招待状を送る"
     },
     "presetFilters": {
-        "planned": "計画済み",
-        "held": "開催",
+        "planned": "予定",
+        "held": "実施済み",
         "todays": "今日の"
     }
 }

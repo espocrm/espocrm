@@ -1,40 +1,40 @@
 {
     "fields": {
         "name": "名前",
-        "account": "取引先",
+        "account": "アカウント",
         "stage": "ステージ",
-        "amount": "額",
+        "amount": "金額",
         "probability": "確率、%",
         "leadSource": "リードソース",
         "doNotCall": "電話不可",
-        "closeDate": "締め切り日",
-        "contacts": "取引先担当者",
+        "closeDate": "完了予定日",
+        "contacts": "連絡先",
         "contact": "連絡先（メイン）",
         "description": "説明",
         "amountConverted": "金額（換算後）",
         "amountWeightedConverted": "加重金額",
         "campaign": "キャンペーン",
         "originalLead": "元のリード",
-        "amountCurrency": "金額 通貨",
+        "amountCurrency": "金額の通貨",
         "contactRole": "連絡先の役割",
         "lastStage": "最終ステージ"
     },
     "links": {
-        "contacts": "取引先担当者",
+        "contacts": "連絡先",
         "contact": "連絡先（メイン）",
-        "documents": "文書",
+        "documents": "ドキュメント",
         "campaign": "キャンペーン",
         "originalLead": "元のリード"
     },
     "options": {
         "stage": {
             "Prospecting": "見込み",
-            "Qualification": "資格",
+            "Qualification": "案件評価",
             "Proposal": "提案",
             "Negotiation": "交渉",
             "Needs Analysis": "ニーズ分析",
             "Value Proposition": "価値提案",
-            "Id. Decision Makers": "同上意思決定者",
+            "Id. Decision Makers": "意思決定者の特定",
             "Perception Analysis": "認識分析",
             "Proposal/Price Quote": "提案/見積",
             "Negotiation/Review": "交渉/レビュー",
@@ -43,7 +43,7 @@
         }
     },
     "labels": {
-        "Create Opportunity": "商談の創出"
+        "Create Opportunity": "商談を作成"
     },
     "presetFilters": {
         "open": "オープン",
