@@ -46,7 +46,8 @@
             "javascript: return this.dateTime.getDateShiftedFromToday(8, 'days');": "+8 dnů",
             "javascript: return this.dateTime.getDateShiftedFromToday(9, 'days');": "+9 dnů",
             "javascript: return this.dateTime.getDateShiftedFromToday(10, 'days');": "+10 dní",
-            "javascript: return this.dateTime.getDateShiftedFromToday(1, 'weeks');": "+1týden",
+            "javascript: return this.dateTime.getDateShiftedFromToday(30, 'days');": "+30 dní",
+            "javascript: return this.dateTime.getDateShiftedFromToday(1, 'weeks');": "+1 týden",
             "javascript: return this.dateTime.getDateShiftedFromToday(2, 'weeks');": "+2 týdny",
             "javascript: return this.dateTime.getDateShiftedFromToday(3, 'weeks');": "+3 týdny",
             "javascript: return this.dateTime.getDateShiftedFromToday(1, 'months');": "+1 měsíc",
@@ -74,6 +75,8 @@
         }
     },
     "tooltips": {
+        "notLockable": "Pokud je povoleno, zůstane toto pole upravitelné i při uzamčení záznamu.",
+        "imageCapture": "Určuje, který fotoaparát se použije k pořízení snímku.",
         "optionsReference": "Znovu použít možnosti z jiného pole.",
         "currencyDecimal": "Použít Decimal typ v databázi. V aplikaci budou hodnoty reprezentovány jako řetězce. Zaškrtněte tento parametr, pokud je vyžadována přesnost.",
         "cutHeight": "Text vyšší než zadaná hodnota bude oříznut s tlačítkem 'zobrazit více'.",
@@ -149,14 +152,14 @@
         "file": "Pro nahrávání souborů.",
         "image": "Pro nahrávání obrázků.",
         "attachmentMultiple": "Umožňuje nahrát více souborů.",
-        "number": "Automatické zvyšování počtu typů řetězců s možnou předponou a konkrétní délkou.",
+        "number": "Automaticky zvyšované číslo typu řetězec s možnou předponou a konkrétní délkou.",
         "autoincrement": "Generované celé číslo jen pro čtení s automatickým zvyšováním.",
         "barcode": "Čárový kód. Lze tisknout do PDF.",
         "email": "Sada e-mailových adres s jejich parametry: Odhlášeno, Neplatné, Primární.",
         "phone": "Sada telefonních čísel s jejich parametry: Typ, Odhlášeno, Neplatné, Primární.",
         "foreign": "Pole souvisejícího záznamu. Pouze ke čtení.",
         "link": "Záznam vztahu Belongs-To (více na jednoho nebo jeden na jednoho).",
-        "linkParent": "Záznam vztahu mezi rodiči. Může být různých typů entit.",
+        "linkParent": "Záznam propojený vztahem Belongs-To-Parent. Může být různých typů entit.",
         "linkMultiple": "Sada záznamů vztahu Has-Many (many-to-many or one-to-many). Ne všechny vztahy mají svá pole s více odkazy. Pouze ty, kde je povolen parametr Link-Multiple."
     },
     "messages": {

@@ -1,1 +1,22 @@
-{}
+{
+    "labels": {
+        "Create Pipeline": "Vytvořit pipeline"
+    },
+    "fields": {
+        "order": "Pořadí",
+        "status": "Stav",
+        "entityType": "Typ entity",
+        "field": "Pole",
+        "isAvailableForAll": "Dostupné pro všechny",
+        "color": "Barva"
+    },
+    "links": {
+        "stages": "Fáze"
+    },
+    "options": {
+        "status": {
+            "Active": "Aktivní",
+            "Inactive": "Neaktivní"
+        }
+    }
+}

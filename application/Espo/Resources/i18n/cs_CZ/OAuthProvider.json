@@ -13,7 +13,8 @@
         "scopeSeparator": "Oddělovač rozsahu",
         "hasAccessToken": "Má přístupový token",
         "authorizationPrompt": "Výzva k autorizaci",
-        "authorizationParams": "Parametry autorizace"
+        "authorizationParams": "Parametry autorizace",
+        "authorizationPkce": "Použít PKCE"
     },
     "links": {
         "accounts": "Účty"

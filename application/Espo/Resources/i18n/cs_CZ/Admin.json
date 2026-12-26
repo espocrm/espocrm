@@ -84,6 +84,7 @@
         "Fail": "Selhání",
         "Configuration Instructions": "Instrukce k nastavení",
         "Formula Sandbox": "Pískoviště pro formula skripty",
+        "Pipelines": "Pipeline",
         "is recommended": "je doporučeno",
         "extension is missing": "rozšíření chybí"
     },
@@ -98,7 +99,7 @@
         "relationshipsPortal": "Panely vztahů (Portál)",
         "filters": "Vyhledávací filtry",
         "massUpdate": "Hromadný update",
-        "relationships": "Vztah",
+        "relationships": "Panely vztahů",
         "defaultSidePanel": "Pole bočního panelu",
         "bottomPanelsDetail": "Spodní panely",
         "bottomPanelsEdit": "Spodní panely (Upravit)",
@@ -146,7 +147,7 @@
         "rangeCurrency": "Rozsah (měna)",
         "wysiwyg": "WYSIWYG editor",
         "map": "Mapa",
-        "number": "Číslo faktury",
+        "number": "Číselná řada (automaticky zvyšovaná)",
         "colorpicker": "Výběr barvy",
         "checklist": "Ano/Ne (seznam)",
         "barcode": "Čárový kód",
@@ -197,14 +198,16 @@
         "dynamicLogicOptions": "Podmíněné možnosti",
         "dynamicLogicInvalid": "Podmínky, které pole dělají neplatným",
         "dynamicLogicReadOnlySaved": "Podmínky, za kterých je pole jenom pro čtení (po uložení)",
+        "dynamicLogicCascading": "Kaskádový výběr",
         "probabilityMap": "Pravděpodobnosti fáze (%)",
-        "notActualOptions": "Neopravdové možnosti",
+        "notActualOptions": "Neaktuální možnosti",
         "activeOptions": "Aktivní možnosti",
         "readOnly": "Pouze ke čtení",
         "readOnlyAfterCreate": "Pouze ke čtení po vytvoření",
         "preview": "Náhled",
         "attachmentField": "Pole pro přílohu",
         "maxFileSize": "Maximální velikost souboru (Mb)",
+        "capture": "Snímání",
         "isPersonalData": "Jsou osobní údaje",
         "useIframe": "Použít iframe",
         "useNumericFormat": "Použít číselný formát",
@@ -234,14 +237,19 @@
         "aclScope": "Entita pro acl",
         "onlyAdmin": "Pouze pro administrátory",
         "notStorable": "Neuložitelné",
-        "itemsEditable": "Upravitelné položky"
+        "itemsEditable": "Upravitelné položky",
+        "openInNewTab": "Otevřít v nové záložce",
+        "notLockable": "Neuzamykatelné",
+        "protocolRequired": "Vyžadovat protokol",
+        "cascadeRemoval": "Kaskádové odstranění"
     },
     "strings": {
         "rebuildRequired": "Rebuild je vyžadován."
     },
     "messages": {
+        "noPipelinesEnabled": "Žádný typ entity nemá povolené pipeline.",
         "cacheIsDisabled": "Cache je zakázána",
-        "formulaFunctions": "Funkce formula skriptů",
+        "formulaFunctions": "Další funkce najdete v [dokumentaci]({documentationUrl}).",
         "rebuildRequired": "Musíte spustit znovu rebuild z CLI.",
         "upgradeVersion": "EspoCRM bude upgradováno na verzi <strong>{version}</strong>. Toto může chvíli trvat.",
         "upgradeDone": "EspoCRM bylo upgradováno na verzi <strong>{version}</strong>.",
@@ -282,7 +290,7 @@
         "emailTemplates": "Šablony pro odchozí emaily.",
         "import": "Importovat data z CSV souboru.",
         "layoutManager": "Přizpůsobit layouty (seznam, detail, upravit, hledat, hromadný update).",
-        "entityManager": "Vytvořit vlastní entity, úpravit existující. Správa polí a vztahů.",
+        "entityManager": "Vytvořit vlastní entity, upravit existující. Správa polí a vztahů.",
         "userInterface": "Nastavit uživatelské rozhraní.",
         "authTokens": "Aktivní autentizační sessions. IP adresa a datum posledního přístupu.",
         "authentication": "Nastavení autentizace.",
@@ -302,7 +310,7 @@
         "leadCapture": "Koncové body pro zachycení potenciálů a webové formuláře.",
         "attachments": "Všechny přílohy souborů uložené v systému.",
         "systemRequirements": "Systémové požadavky na EspoCRM.",
-        "apiUsers": "Oddělte uživatele pro účely integrace.",
+        "apiUsers": "Samostatní uživatelé pro účely integrace.",
         "webhooks": "Správa webhooků.",
         "authenticationProviders": "Další poskytovatelé autentizace pro portály.",
         "emailAddresses": "Všechny e-mailové adresy uložené v systému.",
@@ -315,7 +323,9 @@
         "pdfTemplates": "Šablony pro tisk do PDF.",
         "formulaSandbox": "Pískoviště pro testování formula skriptů bez ukládání změn.",
         "addressCountries": "Dostupné země pro políčka typu 'adresa'.",
-        "oAuthProviders": "OAuth poskytovatelé pro integrace."
+        "oAuthProviders": "OAuth poskytovatelé pro integrace.",
+        "pipelines": "Nastavení více pipeline.",
+        "oAuthClients": "Registrace aplikací pro přístup k API přes OAuth."
     },
     "keywords": {
         "settings": "nastavení",
@@ -330,7 +340,8 @@
         "jobs": "úlohy",
         "labelManager": "správce popisků",
         "appSecrets": "tajemství aplikace",
-        "leadCapture": "zachycení potenciálů"
+        "leadCapture": "zachycení potenciálů",
+        "oAuthClients": "oauth,api,autentizace"
     },
     "options": {
         "previewSize": {
@@ -343,6 +354,10 @@
         "labelType": {
             "state": "Stav",
             "regular": "Výchozí"
+        },
+        "capture": {
+            "user": "Uživatel",
+            "environment": "Okolí"
         }
     },
     "logicalOperators": {
@@ -365,7 +380,7 @@
         "twoFactorCode": "Dvoufaktorový kód",
         "accessInfo": "Přístupové údaje",
         "accessInfoPortal": "Přístupové údaje na portály",
-        "assignment": "Úkol",
+        "assignment": "Přiřazení",
         "mention": "Zmínka",
         "noteEmailReceived": "Poznámka o přijatém e-mailu",
         "notePost": "Poznámka k příspěvku",

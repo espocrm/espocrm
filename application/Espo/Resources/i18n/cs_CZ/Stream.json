@@ -1,6 +1,6 @@
 {
     "messages": {
-        "infoMention": "Zadejte ** @ uživatelské jméno ** a uveďte uživatele v příspěvku.",
+        "infoMention": "Zadejte **@uživatelské_jméno**, chcete-li v příspěvku zmínit uživatele.",
         "infoSyntax": "K dispozici syntaxe markdown",
         "couldNotAddFollowerUserHasNoAccessToStream": "Nelze přidat uživatele '{userName}' k sledujícím. Uživatel nemá přístup 'stream' k záznamu."
     },

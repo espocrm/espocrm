@@ -12,5 +12,8 @@
         "Create PortalRole": "Vytvořit portálovou roli",
         "Scope Level": "Úroveň rozsahu",
         "Field Level": "Úroveň pole"
+    },
+    "messages": {
+        "cannotRemoveWithUsers": "Roli nelze odstranit, protože má uživatele."
     }
 }

@@ -8,7 +8,7 @@
         "accountType": "Typ organizace",
         "doNotCall": "Nevolat",
         "address": "Adresa",
-        "opportunityRole": "Pozice vzhledem k případu",
+        "opportunityRole": "Pozice vzhledem k obchodní příležitosti",
         "accountRole": "Pozice",
         "description": "Popis",
         "campaign": "Kampaň",
@@ -24,19 +24,19 @@
         "originalEmail": "Původní email"
     },
     "links": {
-        "opportunities": "Případy",
-        "cases": "Události",
+        "opportunities": "Obchodní příležitosti",
+        "cases": "Servisní požadavky",
         "targetLists": "Cílové seznamy",
         "campaignLogRecords": "Log kampaně",
         "campaign": "Kampaň",
         "account": "Organizace (hlavní)",
         "accounts": "Organizace",
-        "casesPrimary": "Případy (primární)",
+        "casesPrimary": "Servisní požadavky (primární)",
         "tasksPrimary": "Úkoly (rozšířené)",
-        "opportunitiesPrimary": "Příležitosti (hlavní)",
+        "opportunitiesPrimary": "Obchodní příležitosti (hlavní)",
         "portalUser": "Uživatel portálu",
         "originalLead": "Původní Potenciál",
-        "documents": "Documenty"
+        "documents": "Dokumenty"
     },
     "labels": {
         "Create Contact": "Vytvořit Kontakt"
@@ -50,6 +50,7 @@
     },
     "presetFilters": {
         "portalUsers": "Uživatelé portálu",
-        "notPortalUsers": "Není uživatel portálu"
+        "notPortalUsers": "Není uživatel portálu",
+        "accountActive": "Aktivní vztah"
     }
 }

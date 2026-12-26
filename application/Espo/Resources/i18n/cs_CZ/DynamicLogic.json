@@ -8,7 +8,7 @@
             "notEquals": "Nerovná se",
             "greaterThan": "Větší než",
             "lessThan": "Méně než",
-            "greaterThanOrEquals": "Vetší nebo rovno",
+            "greaterThanOrEquals": "Větší nebo rovno",
             "lessThanOrEquals": "Méně nebo rovno",
             "in": "V",
             "notIn": "Není z",
@@ -27,5 +27,10 @@
             "endsWith": "Končí na",
             "matches": "Odpovídá regulárnímu výrazu"
         }
+    },
+    "fields": {
+        "localField": "Lokální pole",
+        "foreignField": "Cizí pole",
+        "matchRequired": "Vyžadovat shodu"
     }
 }

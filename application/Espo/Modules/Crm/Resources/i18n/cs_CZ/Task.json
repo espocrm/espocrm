@@ -4,7 +4,7 @@
         "parent": "Rodič",
         "status": "Stav",
         "dateStart": "Datum zahájení",
-        "dateEnd": "Datum dokončení",
+        "dateEnd": "Termín splnění",
         "dateStartDate": "Datum zahájení (celý den)",
         "dateEndDate": "Datum ukončení (celý den)",
         "priority": "Priorita",

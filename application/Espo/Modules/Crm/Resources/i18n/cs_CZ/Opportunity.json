@@ -5,7 +5,7 @@
         "stage": "Stav",
         "amount": "Částka",
         "probability": "Pravděpodobnost",
-        "leadSource": "Zdrojová stopa",
+        "leadSource": "Zdroj potenciálu",
         "doNotCall": "Nevolat",
         "closeDate": "Deadline",
         "contacts": "Kontakty",
@@ -35,7 +35,7 @@
             "Needs Analysis": "Analýza potřeb",
             "Value Proposition": "Hodnotová nabídka",
             "Id. Decision Makers": "Identifikace rozhodovatelů",
-            "Perception Analysis": "Analýza vnimaání",
+            "Perception Analysis": "Analýza vnímání",
             "Proposal/Price Quote": "Nabídka/Cenová oferta",
             "Negotiation/Review": "Vyjednávání/Revize",
             "Closed Won": "Vyhráno",
@@ -43,7 +43,7 @@
         }
     },
     "labels": {
-        "Create Opportunity": "Vytvořit příležitost"
+        "Create Opportunity": "Vytvořit obchodní příležitost"
     },
     "presetFilters": {
         "open": "Otevřené",

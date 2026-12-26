@@ -1,10 +1,10 @@
 {
     "names": {
         "AED": "Dirham (Spojené arabské emiráty)",
-        "AFN": "Afgháský Afghani",
+        "AFN": "Afghánský Afghani",
         "ALL": "Albánský Lek",
         "AMD": "Arménský Dram",
-        "ANG": "Nizozemsko atilský Gulden",
+        "ANG": "Nizozemskoantilský Gulden",
         "AOA": "Angolská Kwanza",
         "ARS": "Argentinské Peso",
         "AUD": "Australský Dolar",
@@ -65,7 +65,7 @@
         "HUF": "Maďarský Forint",
         "IDR": "Indonéská Rupie",
         "ILS": "Nový izraelský Šekel",
-        "INR": "Indická Eupie",
+        "INR": "Indická Rupie",
         "IQD": "Irácký Dinár",
         "IRR": "Íránský Rial",
         "ISK": "Islandská Króna",
@@ -162,5 +162,8 @@
         "ZAR": "Jihoafrický Rand",
         "ZMW": "Zambijská Kwacha",
         "ZWL": "Zimbabwe Dolar"
+    },
+    "messages": {
+        "rateOnDateAlreadyExists": "Kurz k tomuto datu již existuje."
     }
 }

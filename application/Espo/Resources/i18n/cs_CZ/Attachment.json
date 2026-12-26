@@ -1,6 +1,6 @@
 {
     "fields": {
-        "related": "Příbuzný",
+        "related": "Související",
         "file": "Soubor",
         "type": "Typ",
         "field": "Pole",
@@ -15,7 +15,7 @@
             "Inline Attachment": "Vložená příloha",
             "Import File": "Importovat soubor",
             "Export File": "Exportovat soubor",
-            "Mail Merge": "Spojit Emaily",
+            "Mail Merge": "Hromadná korespondence",
             "Mass Pdf": "Hromadná tvorba PDF"
         }
     },

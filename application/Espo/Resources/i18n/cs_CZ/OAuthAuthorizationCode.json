@@ -1,0 +1,24 @@
+{
+    "fields": {
+        "status": "Stav",
+        "client": "Klient",
+        "user": "Uživatel",
+        "expiresAt": "Platnost do",
+        "redirectUri": "URI přesměrování",
+        "scopes": "Rozsahy"
+    },
+    "links": {
+        "client": "Klient",
+        "user": "Uživatel"
+    },
+    "options": {
+        "status": {
+            "Active": "Aktivní",
+            "Revoked": "Odvolaný",
+            "Expired": "Expirovaný"
+        }
+    },
+    "massActions": {
+        "revoke": "Odvolat"
+    }
+}

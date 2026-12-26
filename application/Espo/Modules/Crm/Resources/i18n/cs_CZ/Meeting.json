@@ -17,7 +17,8 @@
         "dateEndDate": "Datum ukončení (celý den)",
         "isAllDay": "Celý den",
         "sourceEmail": "Zdrojový e-mail",
-        "joinUrl": "URL pro připojení"
+        "joinUrl": "URL pro připojení",
+        "externalService": "Online místo"
     },
     "options": {
         "status": {
@@ -56,6 +57,7 @@
         "sendInvitationsToSelectedAttendees": "Odeslat pozvánky vybraným účastníkům",
         "sendCancellationsToSelectedAttendees": "Odeslat zrušení vybraným účastníkům",
         "selectAcceptanceStatus": "Nastavit svůj stav přijetí.",
-        "nothingHasBeenSent": "Nic nebylo odesláno"
+        "nothingHasBeenSent": "Nic nebylo odesláno",
+        "invitationsSentTo": "Pozvánky byly odeslány: {recipients}.\n\nNepodařilo se odeslat: {failedRecipients}."
     }
 }
