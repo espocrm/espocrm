@@ -11,12 +11,13 @@
         "isOverdue": "Er Overskredet",
         "account": "Konto",
         "dateCompleted": "Afsluttet Dato",
-        "attachments": "Vedhæftede",
-        "reminders": "Underretninger",
-        "contact": "Kontakt"
+        "attachments": "Vedhæftede filer",
+        "reminders": "Påmindelser",
+        "contact": "Kontakt",
+        "originalEmail": "Oprindelig email"
     },
     "links": {
-        "attachments": "Vedhæftede",
+        "attachments": "Vedhæftede filer",
         "account": "Konto",
         "contact": "Kontakt"
     },
@@ -25,24 +26,28 @@
             "Not Started": "Ikke Startet",
             "Started": "Startet",
             "Completed": "Afsluttet",
-            "Canceled": "Afbrudt",
+            "Canceled": "Annulleret",
             "Deferred": "Udsat"
         },
         "priority": {
             "Low": "Lav",
             "High": "Høj",
-            "Urgent": "Vigtig"
+            "Urgent": "Haster"
         }
     },
     "labels": {
         "Create Task": "Opret Opgave",
-        "Complete": "Afslut"
+        "Complete": "Afslut",
+        "overdue": "overskredet"
     },
     "presetFilters": {
-        "actual": "Aktuel",
+        "actual": "Åben",
         "completed": "Afsluttet",
         "deferred": "Udsat",
         "todays": "Dagens",
         "overdue": "Overskredet"
+    },
+    "nameOptions": {
+        "replyToEmail": "Svar på email"
     }
 }

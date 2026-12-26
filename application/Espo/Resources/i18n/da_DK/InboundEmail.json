@@ -1,7 +1,7 @@
 {
     "fields": {
         "name": "Navn",
-        "emailAddress": "Imailadresse",
+        "emailAddress": "Emailadresse",
         "team": "Målteam",
         "assignToUser": "Tildel til Bruger",
         "host": "Vært",
@@ -9,46 +9,60 @@
         "password": "Kodeord",
         "monitoredFolders": "Overvågede Mapper",
         "trashFolder": "Papirkurv",
+        "security": "Sikkerhed",
         "createCase": "Opret Sag",
         "reply": "Autosvar",
-        "caseDistribution": "Sag Fordeling",
-        "replyEmailTemplate": "Skabelon Besvar-email",
-        "replyFromAddress": "Besvar Fra Adresse",
-        "replyToAddress": "Svar Til Adresse",
-        "replyFromName": "Svar Fra Navn",
-        "targetUserPosition": "Position Målgruppe",
+        "caseDistribution": "Sagsfordeling",
+        "replyEmailTemplate": "Emailskabelon til svar",
+        "replyFromAddress": "Svar fra-adresse",
+        "replyToAddress": "Svar til-adresse",
+        "replyFromName": "Svar fra-navn",
+        "targetUserPosition": "Målbrugerens stilling",
         "fetchSince": "Hent Siden",
         "addAllTeamUsers": "For alle teambrugere",
         "sentFolder": "Sendt mappe",
         "storeSentEmails": "Gem sendte Emails",
         "keepFetchedEmailsUnread": "Gør hentede Emails ulæste",
+        "connectedAt": "Forbundet den",
+        "excludeFromReply": "Udelad fra svar",
         "useImap": "Hent Emails",
         "useSmtp": "Brug SMTP",
-        "smtpHost": "SMTP Vært",
-        "smtpSecurity": "SMTP Sikkerhed",
-        "smtpUsername": "SMTP Brugernavne",
-        "smtpPassword": "SMTP password",
+        "smtpHost": "SMTP-vært",
+        "smtpPort": "SMTP-port",
+        "smtpAuth": "SMTP-autentifikation",
+        "smtpSecurity": "SMTP-sikkerhed",
+        "smtpAuthMechanism": "SMTP-autentifikationsmekanisme",
+        "smtpUsername": "SMTP-brugernavn",
+        "smtpPassword": "SMTP-kodeord",
         "fromName": "Fra navn",
         "smtpIsShared": "SMTP er delt",
-        "smtpIsForMassEmail": "SMTP er for masse-Emails"
+        "smtpIsForMassEmail": "SMTP er for masse-Emails",
+        "groupEmailFolder": "Gruppe-emailmappe",
+        "isSystem": "Er system"
     },
     "tooltips": {
+        "isSystem": "Er systemets emailkonto.",
+        "useSmtp": "Mulighed for at sende emails.",
         "reply": "Giv afsender besked om, at deres email er modtaget\n\nKun en email i en bestemt tidsperiode til en modtager for at undgå looping",
         "createCase": "Opret automatisk en sag fra indkommende emails",
-        "replyToAddress": "Angiv denne malbox emailadresse for at modtage svar her.",
+        "replyToAddress": "Angiv denne kontos emailadresse for at få svar sendt til denne emailkonto.",
         "caseDistribution": "Hvordan sager tildeles. Tildelt direkte til brugeren eller til teamet.",
-        "assignToUser": "Bruger sager bliver tildelt.",
-        "team": "Team sager bliver tildelt",
-        "teams": "Teams emails bliver tildelt",
+        "assignToUser": "Bruger, som sager vil blive tildelt til.",
+        "team": "Team, som sager vil blive tildelt til.",
+        "teams": "Teams, som emails vil blive tildelt til.",
+        "targetUserPosition": "Sager vil blive fordelt mellem brugere med den angivne stilling.",
         "addAllTeamUsers": "Emails vil kunne ses i alle brugeres indbakke i angivne teams.",
-        "monitoredFolders": "Flere mapper skal seperares ved komma",
+        "monitoredFolders": "Flere mapper skal adskilles med komma.",
         "smtpIsShared": "Hvis markeret, vil brugerne kunne sende e-mails ved hjælp af denne SMTP. Tilgængelighed styres af Roller gennem tilladelsen til gruppens Email-konto.",
-        "smtpIsForMassEmail": "Hvis tjekket, så vil SMTP være tilgænge for masse-Emails",
-        "storeSentEmails": "Sendte emails vil blive gemt på IMAP server"
+        "smtpIsForMassEmail": "Hvis markeret, vil SMTP være tilgængelig for masse-email.",
+        "storeSentEmails": "Sendte emails vil blive gemt på IMAP-serveren.",
+        "groupEmailFolder": "Læg indgående emails i en gruppemappe.",
+        "excludeFromReply": "Når der svares på emails sendt til denne kontos emailadresse, vil emailadressen ikke blive tilføjet til CC.\n\nBemærk, at når denne parameter aktiveres, vil denne kontos emailadresse være synlig for brugere, der har adgang til at sende emails."
     },
     "links": {
         "filters": "Filtre",
-        "assignToUser": "Tildel til brugeren"
+        "assignToUser": "Tildel til brugeren",
+        "groupEmailFolder": "Gruppe-emailmappe"
     },
     "options": {
         "status": {
@@ -58,14 +72,17 @@
         "caseDistribution": {
             "": "Ingen",
             "Direct-Assignment": "Direkte tildeling",
+            "Round-Robin": "På skift",
             "Least-Busy": "Mindst-Optaget"
         }
     },
     "labels": {
         "Create InboundEmail": "Opret Emailkonto",
-        "Actions": "Handlinger"
+        "Actions": "Handlinger",
+        "Main": "Konto"
     },
     "messages": {
-        "couldNotConnectToImap": "Kunne ikke forbinde til IMAPserver"
+        "couldNotConnectToImap": "Kunne ikke forbinde til IMAP-server",
+        "imapNotConnected": "Kunne ikke forbinde til gruppens [IMAP-konto](#InboundEmail/view/{id})."
     }
 }

@@ -2,7 +2,7 @@
     "options": {
         "job": {
             "ProcessMassEmail": "Send Masse-Emails",
-            "ControlKnowledgeBaseArticleStatus": "Kontroller Videnbase Artikels Status"
+            "ControlKnowledgeBaseArticleStatus": "Kontroller status for vidensbaseartikler"
         }
     }
 }

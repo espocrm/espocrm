@@ -4,21 +4,25 @@
         "related": "Relateret",
         "file": "Fil",
         "field": "Felt",
-        "sourceId": "Søge ID",
+        "sourceId": "Kilde-ID",
         "storage": "Opbevaring",
-        "size": "Størrelse (Bytes)"
+        "size": "Størrelse (Bytes)",
+        "isBeingUploaded": "Bliver uploadet"
     },
     "options": {
         "role": {
             "Attachment": "Vedhæftet fil",
             "Inline Attachment": "Inline vedhæftning",
-            "Import File": "Importer fil",
-            "Export File": "Eksporter fil",
-            "Mail Merge": "Mail fletning",
+            "Import File": "Importfil",
+            "Export File": "Eksportfil",
+            "Mail Merge": "Mailfletning",
             "Mass Pdf": "Masse-PDF"
         }
     },
     "insertFromSourceLabels": {
-        "Document": "Indsæt dokument."
+        "Document": "Indsæt dokument"
+    },
+    "presetFilters": {
+        "orphan": "Forældreløse"
     }
 }

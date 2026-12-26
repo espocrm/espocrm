@@ -1,24 +1,27 @@
 {
     "fields": {
         "name": "Navn",
-        "title": "Primær brugertitel",
+        "title": "Titel hos konto",
         "account": "Konto",
         "accounts": "Konti",
         "phoneNumber": "Telefon",
         "accountType": "Kontotype",
         "doNotCall": "Ring Ikke",
         "address": "Adresse",
-        "opportunityRole": "Mulighed Rolle",
+        "opportunityRole": "Rolle i mulighed",
         "accountRole": "Titel",
         "description": "Beskrivelse",
         "campaign": "Kampagne",
         "targetLists": "Kontaktlister",
         "targetList": "Kontaktliste",
         "portalUser": "Portalbruger",
+        "hasPortalUser": "Har portalbruger",
         "originalLead": "Oprindelig Lead",
+        "acceptanceStatus": "Acceptstatus",
         "accountIsInactive": "Konto inaktiv",
-        "acceptanceStatusMeetings": "Accept status (Møder)",
-        "acceptanceStatusCalls": "Accpet status (Opkald)"
+        "acceptanceStatusMeetings": "Acceptstatus (møder)",
+        "acceptanceStatusCalls": "Acceptstatus (opkald)",
+        "originalEmail": "Oprindelig email"
     },
     "links": {
         "opportunities": "Muligheder",
@@ -30,6 +33,7 @@
         "accounts": "Konti",
         "casesPrimary": "Sager (Primære)",
         "tasksPrimary": "Opgaver (udvidede)",
+        "opportunitiesPrimary": "Muligheder (primære)",
         "portalUser": "Portalbruger",
         "originalLead": "Oprindelig Lead",
         "documents": "Dokumenter"
@@ -40,12 +44,13 @@
     "options": {
         "opportunityRole": {
             "Decision Maker": "Beslutningstager",
+            "Evaluator": "Evaluerer",
             "Influencer": "Har Indflydelse"
         }
     },
     "presetFilters": {
         "portalUsers": "Portalbrugere",
         "notPortalUsers": "Ikke Portalbrugere",
-        "accountActive": "Aktiv"
+        "accountActive": "Aktiv relation"
     }
 }

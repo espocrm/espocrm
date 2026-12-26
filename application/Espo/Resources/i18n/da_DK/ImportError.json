@@ -1,0 +1,22 @@
+{
+    "fields": {
+        "validationFailures": "Valideringsfejl",
+        "rowIndex": "Rækkeindeks",
+        "exportRowIndex": "Rækkeindeks i eksport",
+        "lineNumber": "Linjenummer",
+        "exportLineNumber": "Linjenummer i eksport",
+        "row": "Række",
+        "entityType": "Entitetstype"
+    },
+    "options": {
+        "type": {
+            "Validation": "Validering",
+            "Access": "Adgang",
+            "Not-Found": "Ikke fundet"
+        }
+    },
+    "tooltips": {
+        "lineNumber": "Et linjenummer i den oprindelige CSV-fil.",
+        "exportLineNumber": "Et linjenummer i den eksporterede CSV-fil."
+    }
+}

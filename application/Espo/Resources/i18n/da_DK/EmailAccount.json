@@ -5,17 +5,24 @@
         "username": "Brugernavn",
         "password": "Kodeord",
         "monitoredFolders": "Overvågede Mapper",
+        "security": "Sikkerhed",
         "fetchSince": "Hent Siden",
         "emailAddress": "Emailadresse",
         "sentFolder": "Sendt Mappe",
         "storeSentEmails": "Gem Sendte Emails",
         "keepFetchedEmailsUnread": "Behold Hentede Emails som Ulæste",
         "emailFolder": "Læg i Mappe",
+        "connectedAt": "Forbundet den",
         "useImap": "Hent Emails",
         "useSmtp": "Brug SMTP",
-        "smtpSecurity": "SMTP Sikkerhed",
-        "smtpUsername": "SMTP Brugernavn",
-        "smtpPassword": "SMTP Kodeord"
+        "smtpHost": "SMTP-vært",
+        "smtpPort": "SMTP-port",
+        "smtpAuth": "SMTP-autentifikation",
+        "smtpSecurity": "SMTP-sikkerhed",
+        "smtpAuthMechanism": "SMTP-autentifikationsmekanisme",
+        "smtpUsername": "SMTP-brugernavn",
+        "smtpPassword": "SMTP-kodeord",
+        "folderMap": "Mappetilknytning"
     },
     "links": {
         "filters": "Filtre"
@@ -32,12 +39,20 @@
         "Test Connection": "Test Forbindelse",
         "Send Test Email": "Send Testemail"
     },
+    "presetFilters": {
+        "active": "Aktive"
+    },
     "messages": {
-        "couldNotConnectToImap": "Kunne ikke forbinde til IMAP server",
-        "connectionIsOk": "Forbindelse OK"
+        "resetFetchData": "Emails vil blive hentet igen fra den angivne dato. Eksisterende emails vil ikke blive dubleret.",
+        "noFolder": "Den tilknyttede mappe findes ikke.",
+        "couldNotConnectToImap": "Kunne ikke forbinde til IMAP-server",
+        "connectionIsOk": "Forbindelse OK",
+        "imapNotConnected": "Kunne ikke forbinde til [IMAP-konto](#EmailAccount/view/{id})."
     },
     "tooltips": {
-        "monitoredFolders": "Du kan tilføje en 'Sendt' mappe for at synkronisere emails sendt fra en ekstern emailklient.",
-        "storeSentEmails": "Sendte emails bliver lagret på IMAP serveren. Emailadressefeltet skal matche adressen emails vil blive sendt fra."
+        "useSmtp": "Mulighed for at sende emails.",
+        "emailAddress": "Brugerposten (tildelt bruger) skal have samme emailadresse for at kunne bruge denne emailkonto til afsendelse.",
+        "monitoredFolders": "Vælg de IMAP-mapper, der skal importeres. Du kan eventuelt knytte dem til Espo-mapper.\n\nDu kan tilføje mappen 'Sendt' for at synkronisere emails sendt fra en ekstern emailklient.",
+        "storeSentEmails": "Sendte emails bliver lagret på IMAP-serveren. Emailadressefeltet skal matche adressen, som emails vil blive sendt fra."
     }
 }

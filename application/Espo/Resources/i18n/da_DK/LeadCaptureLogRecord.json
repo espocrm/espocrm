@@ -3,7 +3,7 @@
         "number": "Nummer",
         "target": "Mål",
         "createdAt": "Indtastet",
-        "isCreated": "Er Lead Capture"
+        "isCreated": "Er lead oprettet"
     },
     "links": {
         "target": "Mål"

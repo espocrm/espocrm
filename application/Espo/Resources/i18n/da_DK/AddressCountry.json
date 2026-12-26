@@ -1,0 +1,20 @@
+{
+    "labels": {
+        "Create AddressCountry": "Opret adresseland",
+        "Populate": "Udfyld"
+    },
+    "fields": {
+        "code": "Kode",
+        "isPreferred": "Er foretrukket"
+    },
+    "tooltips": {
+        "code": "ISO 3166-1 alpha-2-kode.",
+        "isPreferred": "Foretrukne lande vises først i valglisten."
+    },
+    "messages": {
+        "confirmPopulateDefaults": "Alle eksisterende lande vil blive slettet, og standardlisten over lande vil blive oprettet. Det vil ikke være muligt at fortryde handlingen.\n\nEr du sikker?"
+    },
+    "strings": {
+        "populateDefaults": "Udfyld med standardlisten over lande"
+    }
+}

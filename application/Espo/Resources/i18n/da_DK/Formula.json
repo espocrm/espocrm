@@ -1,0 +1,22 @@
+{
+    "labels": {
+        "Check Syntax": "Kontroller syntaks",
+        "Run": "Kør"
+    },
+    "fields": {
+        "target": "Mål",
+        "targetType": "Måltype",
+        "error": "Fejl"
+    },
+    "messages": {
+        "runSuccess": "Udført uden fejl.",
+        "runError": "Fejl.",
+        "checkSyntaxSuccess": "Syntaksen er korrekt.",
+        "checkSyntaxError": "Syntaksfejl.",
+        "emptyScript": "Scriptet er tomt.",
+        "checkSyntaxErrorPosition": "Linje: `{line}`\nKolonne: `{column}`"
+    },
+    "tooltips": {
+        "output": "Udskriv værdier med funktionen `output\\printLine`."
+    }
+}

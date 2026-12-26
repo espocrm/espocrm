@@ -1,0 +1,18 @@
+{
+    "fields": {
+        "code": "Kode",
+        "label": "Betegnelse",
+        "isBase": "Er basis",
+        "rate": "Kurs",
+        "rateDate": "Kursdato"
+    },
+    "links": {
+        "rates": "Kurser"
+    },
+    "options": {
+        "status": {
+            "Active": "Aktiv",
+            "Inactive": "Inaktiv"
+        }
+    }
+}

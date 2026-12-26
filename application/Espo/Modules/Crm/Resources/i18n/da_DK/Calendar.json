@@ -8,14 +8,16 @@
         "timeline": "Tidslinje"
     },
     "labels": {
-        "Today": "Idag",
+        "Today": "I dag",
         "Create": "Opret",
         "Shared": "Delt",
         "Add User": "Tilføj Bruger",
-        "current": "Aktuel",
-        "time": "Tid",
+        "current": "aktuel",
+        "time": "tid",
         "User List": "Brugerliste",
         "View Calendar": "Se kalender",
-        "Create Shared View": "Opret delt visning"
+        "Create Shared View": "Opret delt visning",
+        "Edit Shared View": "Rediger delt visning",
+        "Shared Mode Options": "Muligheder for delt tilstand"
     }
 }

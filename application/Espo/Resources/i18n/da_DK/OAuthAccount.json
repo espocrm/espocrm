@@ -1,0 +1,15 @@
+{
+    "labels": {
+        "Create OAuthAccount": "Opret OAuth-konto",
+        "Connection": "Forbindelse"
+    },
+    "fields": {
+        "provider": "Udbyder",
+        "hasAccessToken": "Har adgangstoken",
+        "user": "Bruger",
+        "providerIsActive": "Udbyder er aktiv"
+    },
+    "links": {
+        "provider": "Udbyder"
+    }
+}

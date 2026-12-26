@@ -7,7 +7,7 @@
         "name": "Navn",
         "file": "Fil",
         "publishDate": "Offentliggørelsesdato",
-        "expirationDate": "Afslutningsdato",
+        "expirationDate": "Udløbsdato",
         "description": "Beskrivelse",
         "accounts": "Konti",
         "folder": "Mappe"
@@ -23,10 +23,12 @@
             "Active": "Aktiv",
             "Draft": "Kladde",
             "Expired": "Udløbet",
-            "Canceled": "Aflyst"
+            "Canceled": "Annulleret"
         },
         "type": {
             "Contract": "Kontrakt",
+            "NDA": "Fortrolighedsaftale",
+            "EULA": "Slutbrugerlicensaftale",
             "License Agreement": "Licensaftale"
         }
     },

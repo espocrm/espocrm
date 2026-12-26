@@ -1,1 +1,10 @@
-{}
+{
+    "fields": {
+        "append": "Tilføj til eksisterende (fjern ikke brugerens faner)"
+    },
+    "labels": {
+        "Create DashboardTemplate": "Opret skabelon",
+        "Deploy to Users": "Udrul til brugere",
+        "Deploy to Team": "Udrul til team"
+    }
+}

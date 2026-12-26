@@ -9,42 +9,74 @@
         "defaultCurrency": "Standardvaluta",
         "currencyList": "Valutaliste",
         "language": "Sprog",
-        "exportDelimiter": "Eksportbegrænser",
-        "receiveAssignmentEmailNotifications": "Email notifikationer efter tildeling",
-        "receiveMentionEmailNotifications": "Email notifikationer når du nævnes i poster.",
-        "receiveStreamEmailNotifications": "Email notifikationer om post- og statusopdateringer",
-        "autoFollowEntityTypeList": "Auto-følg",
+        "exportDelimiter": "Eksportafgrænser",
+        "receiveAssignmentEmailNotifications": "Emailnotifikationer ved tildeling",
+        "receiveMentionEmailNotifications": "Emailnotifikationer, når du nævnes i opslag",
+        "receiveStreamEmailNotifications": "Emailnotifikationer om opslag og statusopdateringer",
+        "assignmentNotificationsIgnoreEntityTypeList": "In-app-notifikationer om tildeling",
+        "assignmentEmailNotificationsIgnoreEntityTypeList": "Emailnotifikationer om tildeling",
+        "reactionNotifications": "In-app-notifikationer om reaktioner",
+        "reactionNotificationsNotFollowed": "Notifikationer om reaktioner for poster, der ikke følges",
+        "notificationGrouping": "Gruppér notifikationer",
+        "notificationSound": "Notifikationslyd",
+        "autoFollowEntityTypeList": "Global auto-følg",
         "signature": "Emailsignatur",
         "dashboardTabList": "Menuliste",
         "tabList": "Menuliste",
-        "defaultReminders": "Standard for Underretninger",
+        "defaultReminders": "Standardpåmindelser",
+        "defaultRemindersTask": "Standardpåmindelser for opgaver",
         "theme": "Tema",
+        "pageContentWidth": "Indholdsbredde",
+        "recordContentWidth": "Indholdsbredde for poster",
         "useCustomTabList": "Brugerdefineret Menuliste",
+        "addCustomTabs": "Tilføj brugerdefinerede faner",
         "emailReplyToAllByDefault": "Emailsvar til Alle som Standard",
-        "emailReplyForceHtml": "Email Svar i HTML",
-        "doNotFillAssignedUserIfNotRequired": "Udfyld ikke Tildelt Bruger, hvis det ikke er påkrævet.",
-        "followEntityOnStreamPost": "Auto-følg entitet efter at have postet i liste.",
-        "followCreatedEntities": "Auto følg oprettede poster",
-        "followCreatedEntityTypeList": "Autofølg oprettede poster for en specifik entitetstype",
-        "emailUseExternalClient": "Brug en ekstern email klient"
+        "dashboardLayout": "Dashboardlayout",
+        "dashboardLocked": "Lås dashboard",
+        "emailReplyForceHtml": "Emailsvar i HTML",
+        "doNotFillAssignedUserIfNotRequired": "Udfyld ikke tildelt bruger på forhånd ved oprettelse af poster",
+        "followEntityOnStreamPost": "Auto-følg post efter opslag i aktivitetsstrømmen",
+        "followCreatedEntities": "Auto-følg oprettede poster",
+        "followCreatedEntityTypeList": "Auto-følg oprettede poster af specifikke entitetstyper",
+        "followAsCollaborator": "Auto-følg, når jeg tilføjes som bidragyder",
+        "emailUseExternalClient": "Brug en ekstern emailklient",
+        "textSearchStoringDisabled": "Deaktiver lagring af tekstfilter",
+        "calendarSlotDuration": "Varighed af kalenderinterval",
+        "calendarScrollHour": "Rul kalender til klokkeslæt"
     },
     "options": {
         "weekStart": {
             "0": "Søndag",
             "1": "Mandag"
+        },
+        "pageContentWidth": {
+            "Wide": "Bred",
+            "Full": "Fuld"
+        },
+        "recordContentWidth": {
+            "Wide": "Bred",
+            "Full": "Fuld"
         }
     },
     "labels": {
         "Notifications": "Notifikationer",
         "User Interface": "Brugergrænseflade",
-        "Misc": "Forskelligt",
+        "Misc": "Diverse",
         "Locale": "Landestandard",
         "Reset Dashboard to Default": "Nulstil Dashboard til standard"
     },
     "tooltips": {
-        "autoFollowEntityTypeList": "Bruger vil automatisk følge alle nye poster i de valgte entitetstyper, vil se nyheder i aktiviteter og modtage notifikationer.",
-        "doNotFillAssignedUserIfNotRequired": "Når oprettede poster i tildelt bruger er ikke nødvindigt at blive udfyldt med egen bruger, medmindre feltet er påkrævet",
+        "pageContentWidth": "Indholdsområdets maksimale bredde. Normal giver bedre læsbarhed, mens Bred gør det muligt at vise flere kolonner i lister.",
+        "recordContentWidth": "Den maksimale bredde af området til postens detaljevisning. Fuld udfylder hele sidens indholdsområde.",
+        "addCustomTabs": "Hvis markeret, vil brugerdefinerede faner blive føjet til standardfanerne. Ellers vil brugerdefinerede faner blive brugt i stedet for standardfanerne.",
+        "autoFollowEntityTypeList": "Følg automatisk ALLE nye poster (oprettet af enhver bruger) af de valgte entitetstyper. Gør det muligt at se information i aktivitetsstrømmen og modtage notifikationer om alle poster i systemet.",
+        "doNotFillAssignedUserIfNotRequired": "Når en ny post oprettes, vil tildelt bruger ikke blive udfyldt på forhånd med egen bruger. Hvis feltet for tildelt bruger er påkrævet, har denne parameter ingen effekt.",
         "followCreatedEntities": "Når du opretter nye poster, vil du automatisk følge dem, selvom de tilhører en anden bruger",
-        "followCreatedEntityTypeList": "Når du opretter nye poster af en valgt entitetstype, vil du automatisk følge dem, selvom de tilhører en anden bruger"
+        "followCreatedEntityTypeList": "Poster af de valgte entitetstyper vil automatisk blive fulgt, uanset hvem de er tildelt. Brug denne parameter til kun at følge bestemte entitetstyper."
+    },
+    "tabFields": {
+        "label": "Betegnelse",
+        "iconClass": "Ikon",
+        "color": "Farve"
     }
 }

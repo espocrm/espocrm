@@ -4,7 +4,7 @@
         "userName": "Brugernavn",
         "title": "Titel",
         "isAdmin": "Er Admin",
-        "defaultTeam": "Standard Team",
+        "defaultTeam": "Standardteam",
         "phoneNumber": "Telefon",
         "roles": "Roller",
         "portals": "Portaler",
@@ -15,22 +15,32 @@
         "passwordConfirm": "Bekræft Kodeord",
         "newPassword": "Nyt Kodeord",
         "newPasswordConfirm": "Bekræft Nyt Kodeord",
+        "yourPassword": "Dit nuværende kodeord",
+        "avatarColor": "Avatarfarve",
         "isActive": "Er Aktiv",
         "isPortalUser": "Er Portalbruger",
         "contact": "Kontakt",
         "accounts": "Konti",
         "account": "Konto (Primær)",
-        "sendAccessInfo": "Send Email med info om  Adgang til Bruger",
+        "sendAccessInfo": "Send email med info om adgang til bruger",
         "gender": "Køn",
         "position": "Position i Teamet",
+        "ipAddress": "IP-adresse",
+        "passwordPreview": "Forhåndsvisning af kodeord",
         "isSuperAdmin": "Er Super-admin",
-        "lastAccess": "Sidst adgang",
-        "apiKey": "API Nøgle",
-        "secretKey": "Sikkerhedsnøgle",
-        "authMethod": "godkendelsesmetode"
+        "lastAccess": "Seneste adgang",
+        "apiKey": "API-nøgle",
+        "secretKey": "Hemmelig nøgle",
+        "dashboardTemplate": "Dashboardskabelon",
+        "workingTimeCalendar": "Arbejdstidskalender",
+        "authMethod": "Godkendelsesmetode",
+        "auth2FAEnable": "Aktiver 2-faktor-autentifikation",
+        "auth2FAMethod": "2FA-metode",
+        "auth2FATotpSecret": "TOTP-hemmelighed til 2FA",
+        "layoutSet": "Layoutsæt"
     },
     "links": {
-        "defaultTeam": "Standard Team",
+        "defaultTeam": "Standardteam",
         "roles": "Roller",
         "notes": "Notater",
         "portals": "Portaler",
@@ -38,7 +48,12 @@
         "contact": "Kontakt",
         "accounts": "Konti",
         "account": "Konto (Primær)",
-        "tasks": "Opgaver"
+        "tasks": "Opgaver",
+        "userData": "Brugerdata",
+        "dashboardTemplate": "Dashboardskabelon",
+        "workingTimeCalendar": "Arbejdstidskalender",
+        "workingTimeRanges": "Arbejdstidsundtagelser",
+        "layoutSet": "Layoutsæt"
     },
     "labels": {
         "Create User": "Opret Bruger",
@@ -53,8 +68,19 @@
         "External Accounts": "Eksterne Konti",
         "Email Accounts": "Emailkonti",
         "Create Portal User": "Opret Portalbruger",
-        "Proceed w/o Contact": "Forsæt uden Kontakt",
-        "Generate New API Key": "Generer ny API nøgle"
+        "Proceed w/o Contact": "Fortsæt uden kontakt",
+        "Generate New API Key": "Generer ny API-nøgle",
+        "Generate New Password": "Generer nyt kodeord",
+        "Send Password Change Link": "Send link til ændring af kodeord",
+        "Back to login form": "Tilbage til loginformularen",
+        "Requirements": "Krav",
+        "Security": "Sikkerhed",
+        "Reset 2FA": "Nulstil 2FA",
+        "Code": "Kode",
+        "Secret": "Hemmelighed",
+        "Send Code": "Send kode",
+        "Login Link": "Loginlink",
+        "Connected Apps": "Forbundne apps"
     },
     "tooltips": {
         "defaultTeam": "Alle poster oprettet af denne bruger bliver som standard relateret til dette team.",
@@ -64,39 +90,76 @@
         "teams": "Teams som denne bruger tilhører. Adgangsniveau er arvet fra teamroller.",
         "roles": "Yderligere adgangsroller. Brug det hvis bruger ikke tilhører et team, eller hvis der er brug for at udvide adgangsniveauet specielt for denne bruger.",
         "portalRoles": "Yderligere portalroller. Brug det til at udvide adgangsniveauet specielt for denne bruger",
-        "portals": "Portaler som denne bruger har adgang til."
+        "portals": "Portaler som denne bruger har adgang til.",
+        "layoutSet": "Layouts fra det angivne layoutsæt vil blive anvendt for brugeren. Standardlayouts vil blive tilsidesat."
     },
     "messages": {
+        "2faMethodNotConfigured": "2FA-metoden er ikke fuldt konfigureret i systemet.",
+        "loginAs": "Åbn loginlinket i et inkognitovindue for at bevare din nuværende session. Brug dine admin-loginoplysninger til at logge ind.",
+        "sendPasswordChangeLinkConfirmation": "En email med et unikt link vil blive sendt til brugeren, så brugeren kan ændre sit kodeord. Linket udløber efter et bestemt stykke tid.",
+        "passwordRecoverySentIfMatched": "Under forudsætning af, at de indtastede data matchede en brugerkonto.",
+        "passwordStrengthLength": "Skal være på mindst {length} tegn.",
+        "passwordStrengthLetterCount": "Skal indeholde mindst {count} bogstav(er).",
+        "passwordStrengthNumberCount": "Skal indeholde mindst {count} ciffer/cifre.",
+        "passwordStrengthSpecialCharacterCount": "Skal indeholde mindst {count} specialtegn.",
+        "passwordStrengthBothCases": "Skal indeholde både store og små bogstaver.",
         "passwordWillBeSent": "Kodeord sendes til brugers emailadresse.",
         "passwordChanged": "Kodeordet er ændret",
         "userCantBeEmpty": "Brugernavn kan ikke være tomt.",
         "wrongUsernamePassword": "Forkert brugernavn/kodeord",
+        "failedToLogIn": "Login mislykkedes",
         "emailAddressCantBeEmpty": "Emailadresse kan ikke være tom",
         "userNameEmailAddressNotFound": "Brugernavn/Emailadresse ikke fundet.",
         "forbidden": "Forbudt. Prøv venligst senere.",
         "uniqueLinkHasBeenSent": "Den unikke URL er sendt til den angivne emailadresse.",
         "passwordChangedByRequest": "Kodeordet er ændret.",
-        "userNameExists": "Brugernavn eksisterer allerede"
+        "setupSmtpBefore": "Du skal konfigurere [SMTP-indstillinger]({url}), for at systemet kan sende kodeord via email.",
+        "userNameExists": "Brugernavn eksisterer allerede",
+        "loginError": "Der opstod en fejl",
+        "wrongCode": "Forkert kode",
+        "codeIsRequired": "Kode er påkrævet",
+        "yourAuthenticationCode": "Din autentifikationskode: {code}.",
+        "choose2FaSmsPhoneNumber": "Vælg et telefonnummer, der skal bruges til 2FA.",
+        "choose2FaEmailAddress": "Vælg en emailadresse, der skal bruges til 2FA. Det anbefales kraftigt at bruge en emailadresse, der ikke er den primære.",
+        "enterCodeSentInEmail": "Indtast koden, der er sendt til din emailadresse.",
+        "enterCodeSentBySms": "Indtast koden, der er sendt via SMS til dit telefonnummer.",
+        "enterTotpCode": "Indtast koden fra din autentifikationsapp.",
+        "verifyTotpCode": "Scan QR-koden med din autentifikationsapp på mobilen. Hvis du har problemer med at scanne, kan du indtaste hemmeligheden manuelt. Derefter vil du se en 6-cifret kode i din app. Indtast denne kode i feltet nedenfor.",
+        "generateAndSendNewPassword": "Et nyt kodeord vil blive genereret og sendt til brugerens emailadresse.",
+        "security2FaResetConfirmation": "Er du sikker på, at du vil nulstille de nuværende 2FA-indstillinger?",
+        "auth2FARequiredHeader": "2-faktor-autentifikation er påkrævet",
+        "auth2FARequired": "Du skal opsætte 2-faktor-autentifikation. Brug en autentifikationsapp på din mobiltelefon (f.eks. Google Authenticator).",
+        "ldapUserInEspoNotFound": "Brugeren blev ikke fundet i EspoCRM. Kontakt din administrator for at få oprettet brugeren.",
+        "passwordChangeRequestNotFound": "Anmodningen om ændring af kodeord blev ikke fundet. Den kan være udløbet. Prøv at starte en ny gendannelse af kodeord fra [loginsiden]({url}).",
+        "defaultTeamIsNotUsers": "Standardteam skal være et af brugerens teams"
     },
     "options": {
         "gender": {
-            "": "Ikke Sat",
+            "": "Ikke angivet",
             "Male": "Mand",
             "Female": "Kvinde"
         },
         "type": {
-            "regular": "Regulær",
+            "regular": "Almindelig",
             "super-admin": "Super-admin"
         },
         "authMethod": {
-            "ApiKey": "API Nøgle"
+            "ApiKey": "API-nøgle"
         }
     },
     "boolFilters": {
-        "onlyMyTeam": "Kun Mit Team"
+        "onlyMyTeam": "Kun Mit Team",
+        "onlyMe": "Kun mig"
     },
     "presetFilters": {
         "active": "Aktiv",
-        "activePortal": "Portal Aktiv"
+        "activePortal": "Portal Aktiv",
+        "activeApi": "API aktive"
+    },
+    "actions": {
+        "changePosition": "Skift stilling"
+    },
+    "strings": {
+        "revokeAllAuthenticationTokens": "Tilbagekald alle auth-tokens"
     }
 }

@@ -1,7 +1,8 @@
 {
     "fields": {
         "billingAddress": "Betalingsadresse",
-        "shippingAddress": "Leveringsadresse"
+        "shippingAddress": "Leveringsadresse",
+        "website": "Websted"
     },
     "links": {
         "meetings": "Møder",
@@ -9,6 +10,6 @@
         "tasks": "Opgaver"
     },
     "labels": {
-        "Create {entityType}": "Opret {entityTypeTranslated} "
+        "Create {entityType}": "Opret {entityTypeTranslated}"
     }
 }

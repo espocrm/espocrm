@@ -7,18 +7,20 @@
         "contacts": "Kontakter",
         "priority": "Prioritet",
         "description": "Beskrivelse",
-        "inboundEmail": "Gruppe email konto",
-        "attachments": "Vedhæftede filer"
+        "inboundEmail": "Gruppe-emailkonto",
+        "attachments": "Vedhæftede filer",
+        "originalEmail": "Oprindelig email",
+        "isInternal": "Skjult fra portal"
     },
     "links": {
-        "inboundEmail": "Gruppe email konto",
+        "inboundEmail": "Gruppe-emailkonto",
         "account": "Konto",
         "contact": "Kontakt (Primær)",
         "Contacts": "Kontakter",
         "meetings": "Møder",
         "calls": "Opkald",
         "tasks": "Opgaver",
-        "articles": "Vidensbase Artikler",
+        "articles": "Vidensbaseartikler",
         "attachments": "Vedhæftede filer"
     },
     "options": {
@@ -33,7 +35,7 @@
         "priority": {
             "Low": "Lav",
             "High": "Høj",
-            "Urgent": "Vigtig"
+            "Urgent": "Haster"
         },
         "type": {
             "Question": "Spørgsmål",

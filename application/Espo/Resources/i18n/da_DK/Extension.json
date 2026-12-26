@@ -3,13 +3,14 @@
         "name": "Navn",
         "description": "Beskrivelse",
         "isInstalled": "Installeret",
-        "checkVersionUrl": "et URL som tjekker for nye versioner"
+        "checkVersionUrl": "En URL til kontrol af nye versioner"
     },
     "labels": {
         "Uninstall": "Afinstaller",
         "Install": "Installer"
     },
     "messages": {
-        "uninstalled": "Udvidelse {name} er blevet afinstalleret"
+        "uninstalled": "Udvidelse {name} er blevet afinstalleret",
+        "fileExceedsMaxUploadSize": "Filstørrelsen overstiger den maksimale uploadstørrelse {maxSize}. Overvej at øge `post_max_size`, eller installer udvidelsen via CLI."
     }
 }

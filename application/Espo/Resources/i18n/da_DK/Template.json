@@ -3,33 +3,51 @@
         "name": "Navn",
         "body": "Indhold",
         "entityType": "Entitetstype",
-        "leftMargin": "Venstre Margin",
-        "rightMargin": "Højre Margin",
-        "bottomMargin": "Bund Margin",
-        "printFooter": "Udskriv Footer",
-        "pageOrientation": "Side orientering",
-        "pageFormat": "Papir format",
+        "header": "Sidehoved",
+        "footer": "Sidefod",
+        "leftMargin": "Venstremargen",
+        "topMargin": "Topmargen",
+        "rightMargin": "Højremargen",
+        "bottomMargin": "Bundmargen",
+        "printFooter": "Udskriv sidefod",
+        "printHeader": "Udskriv sidehoved",
+        "footerPosition": "Sidefodens placering",
+        "headerPosition": "Sidehovedets placering",
+        "variables": "Tilgængelige pladsholdere",
+        "pageOrientation": "Sideorientering",
+        "pageFormat": "Papirformat",
         "pageWidth": "Sidebredde (mm)",
         "pageHeight": "Sidehøjde (mm)",
-        "fontFace": "Skrifttype"
+        "fontFace": "Skrifttype",
+        "title": "Titel",
+        "style": "Stil",
+        "filename": "Filnavn"
     },
     "labels": {
         "Create Template": "Opret Skabelon"
     },
     "options": {
+        "status": {
+            "Active": "Aktiv",
+            "Inactive": "Inaktiv"
+        },
         "pageOrientation": {
-            "Portrait": "Portræt",
-            "Landscape": "Landskab"
+            "Portrait": "Stående",
+            "Landscape": "Liggende"
         },
         "pageFormat": {
-            "Custom": "Brugerdefinerede"
+            "Custom": "Brugerdefineret"
         },
         "placeholders": {
+            "pagebreak": "Sideskift",
             "today": "Dags dato",
             "now": "Nu (tidspunkt)"
         }
     },
     "tooltips": {
-        "footer": "Brug {pageNumber} til at printe sidetal."
+        "body": "Se [dokumentationen](https://docs.espocrm.com/user-guide/printing-to-pdf/#templates).\n\nBrug kodevisning for præcis redigering af opmærkningen.\n\nYderligere tag-attributter:\n- `x-if`\n- `iterate`",
+        "filename": "Et valgfrit filnavn. Entitetsattributter kan bruges som pladsholdere.\n\nYderligere pladsholder:\n- `{{today}}`\n\nEksempel:\n`Document_{{today}}_{{name}}`",
+        "footer": "Brug {pageNumber} til at printe sidetal.",
+        "variables": "Kopier den ønskede pladsholder, og indsæt den i sidehoved, indhold eller sidefod."
     }
 }

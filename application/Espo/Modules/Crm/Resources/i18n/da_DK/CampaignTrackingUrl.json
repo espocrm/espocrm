@@ -1,12 +1,24 @@
 {
     "fields": {
+        "action": "Handling",
         "urlToUse": "Kode til indsættelse i stedet for URL",
+        "message": "Meddelelse",
         "campaign": "Kampagne"
     },
     "links": {
         "campaign": "Kampagne"
     },
     "labels": {
-        "Create CampaignTrackingUrl": "Opret Tracking URL"
+        "Create CampaignTrackingUrl": "Opret sporings-URL"
+    },
+    "options": {
+        "action": {
+            "Redirect": "Omdiriger",
+            "Show Message": "Vis meddelelse"
+        }
+    },
+    "tooltips": {
+        "url": "Modtageren vil blive omdirigeret til denne placering, når vedkommende følger linket.",
+        "message": "Meddelelsen vil blive vist til modtageren, når vedkommende følger linket. Markdown understøttes."
     }
 }

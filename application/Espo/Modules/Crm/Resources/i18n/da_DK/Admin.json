@@ -2,9 +2,10 @@
     "layouts": {
         "detailConvert": "Konverter Lead",
         "listForAccount": "Liste (for Konto)",
-        "listForContact": "Liste (for kontakter)"
+        "listForContact": "Liste (for Kontakt)"
     },
     "templates": {
+        "cancellation": "Aflysning",
         "reminder": "Påmindelse"
     }
 }

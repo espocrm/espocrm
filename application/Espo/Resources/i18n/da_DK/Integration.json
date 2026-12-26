@@ -1,13 +1,22 @@
 {
     "fields": {
         "enabled": "Aktiv",
-        "clientId": "Klient ID",
-        "clientSecret": "Hemmelig Klient",
-        "redirectUri": "Omdiriger URL",
-        "apiKey": "API Nøgle"
+        "clientId": "Klient-ID",
+        "clientSecret": "Klienthemmelighed",
+        "redirectUri": "Omdirigerings-URI",
+        "apiKey": "API-nøgle",
+        "siteKey": "Webstedsnøgle",
+        "secretKey": "Hemmelig nøgle",
+        "scoreThreshold": "Scoretærskel",
+        "mapId": "Kort-ID"
     },
     "messages": {
         "selectIntegration": "Vælg en integration fra menu",
         "noIntegrations": "Ingen integration til rådighed"
+    },
+    "help": {
+        "GoogleReCaptcha": "Hent webstedsnøglen og den hemmelige nøgle fra [Google](https://www.google.com/recaptcha/).",
+        "Google": "**Hent OAuth 2.0-legitimationsoplysninger fra Google Developers Console.**\n\nBesøg [Google Developers Console](https://console.developers.google.com/project) for at hente OAuth 2.0-legitimationsoplysninger såsom et klient-ID og en klienthemmelighed, der er kendt af både Google og EspoCRM-applikationen.",
+        "GoogleMaps": "Hent en API-nøgle [her](https://developers.google.com/maps/documentation/javascript/get-api-key)."
     }
 }

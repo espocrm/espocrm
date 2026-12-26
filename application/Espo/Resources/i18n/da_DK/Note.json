@@ -1,19 +1,22 @@
 {
     "fields": {
+        "post": "Opslag",
         "attachments": "Vedhæftninger",
         "targetType": "Mål",
         "users": "Brugere",
         "portals": "Portaler",
         "isGlobal": "Er global",
-        "isInternal": "Er interne (For interne brugere)",
-        "related": "relateret",
-        "createdByGender": "Oprettet efter køn",
+        "isInternal": "Er intern (for interne brugere)",
+        "isPinned": "Er fastgjort",
+        "related": "Relateret",
+        "createdByGender": "Opretterens køn",
         "number": "Nummer"
     },
     "filters": {
         "all": "Alle",
-        "posts": "Poster",
-        "updates": "Opdateringer"
+        "posts": "Opslag",
+        "updates": "Opdateringer",
+        "activity": "Aktivitet"
     },
     "options": {
         "targetType": {
@@ -22,13 +25,39 @@
             "teams": "til bestemt(e) team(s)",
             "all": "til alle interne brugere",
             "portals": "til portalbrugere"
+        },
+        "type": {
+            "Post": "Opslag",
+            "Create": "Oprettelse",
+            "CreateRelated": "Oprettelse af relateret",
+            "Update": "Opdatering",
+            "Assign": "Tildeling",
+            "Relate": "Tilknytning",
+            "Unrelate": "Fjernelse af tilknytning",
+            "EmailReceived": "Email modtaget",
+            "EmailSent": "Email sendt"
         }
     },
+    "labels": {
+        "View Posts": "Se opslag",
+        "View Attachments": "Se vedhæftede filer",
+        "View Activity": "Se aktivitet",
+        "Pin": "Fastgør",
+        "Unpin": "Frigør",
+        "Pinned": "Fastgjort",
+        "Quote Reply": "Citer i svar"
+    },
     "messages": {
-        "writeMessage": "Skriv din meddelelse her"
+        "writeMessage": "Skriv din meddelelse her",
+        "pinnedMaxCountExceeded": "Kan ikke fastgøre flere notater. Det maksimalt tilladte antal er {count}."
     },
     "links": {
-        "superParent": "Super henvisning",
+        "portals": "Portaler",
+        "attachments": "Vedhæftede filer",
+        "superParent": "Øverste overordnet",
         "related": "Relateret"
+    },
+    "otherFields": {
+        "to": "Til"
     }
 }

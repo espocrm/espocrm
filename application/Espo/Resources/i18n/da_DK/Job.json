@@ -6,11 +6,14 @@
         "attempts": "Forsøg tilbage",
         "failedAttempts": "Fejlede forsøg",
         "scheduledJob": "Planlagt job",
-        "scheduledJobJob": "Planlagt job navn",
-        "targetType": "Mål type",
-        "targetId": "Mål ID",
+        "scheduledJobJob": "Navn på planlagt job",
+        "targetType": "Måltype",
+        "targetId": "Mål-ID",
         "number": "Nummer",
-        "queue": "Kø"
+        "queue": "Kø",
+        "group": "Gruppe",
+        "className": "Klassenavn",
+        "targetGroup": "Målgruppe"
     },
     "options": {
         "status": {

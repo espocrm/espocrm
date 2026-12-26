@@ -1,8 +1,30 @@
 {
     "fields": {
-        "authLogRecord": "Auth log gemt"
+        "user": "Bruger",
+        "action": "Handling",
+        "createdAt": "Dato",
+        "userType": "Brugertype",
+        "target": "Mål",
+        "targetType": "Måltype",
+        "authToken": "Auth-token",
+        "ipAddress": "IP-adresse",
+        "authLogRecord": "Auth-logpost"
     },
     "links": {
-        "authLogRecord": "Auth log gemt"
+        "authToken": "Auth-token",
+        "authLogRecord": "Auth-logpost",
+        "user": "Bruger",
+        "target": "Mål"
+    },
+    "presetFilters": {
+        "onlyMy": "Kun min"
+    },
+    "options": {
+        "action": {
+            "read": "Læs",
+            "update": "Opdater",
+            "delete": "Slet",
+            "create": "Opret"
+        }
     }
 }

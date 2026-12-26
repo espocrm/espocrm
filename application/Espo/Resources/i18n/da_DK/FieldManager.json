@@ -2,7 +2,8 @@
     "labels": {
         "Dynamic Logic": "Dynamisk Logik",
         "Name": "Navn",
-        "Label": "Vist felt navn"
+        "Label": "Betegnelse",
+        "View Details": "Se detaljer"
     },
     "options": {
         "dateTimeDefault": {
@@ -33,7 +34,7 @@
         },
         "dateDefault": {
             "": "Ingen",
-            "javascript: return this.dateTime.getToday();": "Idag",
+            "javascript: return this.dateTime.getToday();": "I dag",
             "javascript: return this.dateTime.getDateShiftedFromToday(1, 'days');": "+1 dag",
             "javascript: return this.dateTime.getDateShiftedFromToday(2, 'days');": "+2 dage",
             "javascript: return this.dateTime.getDateShiftedFromToday(3, 'days');": "+3 dage",
@@ -44,6 +45,7 @@
             "javascript: return this.dateTime.getDateShiftedFromToday(8, 'days');": "+8 dage",
             "javascript: return this.dateTime.getDateShiftedFromToday(9, 'days');": "+9 dage",
             "javascript: return this.dateTime.getDateShiftedFromToday(10, 'days');": "+10 dage",
+            "javascript: return this.dateTime.getDateShiftedFromToday(30, 'days');": "+30 dage",
             "javascript: return this.dateTime.getDateShiftedFromToday(1, 'weeks');": "+1 uge",
             "javascript: return this.dateTime.getDateShiftedFromToday(2, 'weeks');": "+2 uger",
             "javascript: return this.dateTime.getDateShiftedFromToday(3, 'weeks');": "+3 uger",
@@ -59,10 +61,26 @@
             "javascript: return this.dateTime.getDateShiftedFromToday(10, 'months');": "+10 måneder",
             "javascript: return this.dateTime.getDateShiftedFromToday(11, 'months');": "+11 måneder",
             "javascript: return this.dateTime.getDateShiftedFromToday(1, 'year');": "+1 år"
+        },
+        "barcodeType": {
+            "QRcode": "QR-kode"
+        },
+        "globalRestrictions": {
+            "forbidden": "Forbudt",
+            "internal": "Intern",
+            "onlyAdmin": "Kun admin",
+            "readOnly": "Skrivebeskyttet",
+            "nonAdminReadOnly": "Skrivebeskyttet for ikke-admin"
         }
     },
     "tooltips": {
-        "audited": "Opdateringer bliver logget i listen",
+        "notLockable": "Hvis aktiveret, kan dette felt stadig redigeres, når posten er låst.",
+        "imageCapture": "Angiver, hvilket kamera der skal bruges til at optage billeddata.",
+        "optionsReference": "Genbrug muligheder fra et andet felt.",
+        "currencyDecimal": "Brug databasetypen Decimal. I applikationen vil værdier blive repræsenteret som strenge. Marker denne parameter, hvis der kræves præcision.",
+        "cutHeight": "En tekst, der er højere end den angivne værdi, vil blive afkortet, og knappen 'vis mere' vil blive vist.",
+        "urlStrip": "Fjern protokol og afsluttende skråstreg.",
+        "audited": "Opdateringer bliver logget i aktivitetsstrømmen.",
         "required": "Feltet vil være påkrævet. Kan ikke efterlades tomt.",
         "default": "Værdien vil blive sat som standard ved ny oprettelse",
         "min": "Mindste accepterede værdi",
@@ -70,24 +88,39 @@
         "seeMoreDisabled": "Skal markeres hvis lange tekster ikke skal afkortes.",
         "lengthOfCut": "Hvor lang en tekst kan være, før den afkortes.",
         "maxLength": "Højest accepterede tekstlængde",
-        "before": "Datoværdien må ikke være tidligere end datoeværdien i det angivne felt.",
+        "before": "Datoværdien skal være tidligere end datoværdien i det angivne felt.",
         "after": "Datoværdien skal være senere end datoværdien i det angivne felt.",
         "readOnly": "Feltværdien kan ikke angives af brugeren, men beregnes gennem formel.",
-        "maxFileSize": "Hvis tom eller 0, så er der ingen begrænsning"
+        "readOnlyAfterCreate": "Feltværdien kan angives, når en ny post oprettes. Derefter bliver feltet skrivebeskyttet. Det kan stadig beregnes med en formel.",
+        "preview": "Vis knappen til forhåndsvisning. Gælder, hvis Markdown er aktiveret.",
+        "fileAccept": "Hvilke filtyper der accepteres. Det er muligt at tilføje brugerdefinerede elementer.",
+        "barcodeLastChar": "For typen EAN-13.",
+        "maxFileSize": "Hvis tom eller 0, så er der ingen begrænsning",
+        "conversionDisabled": "Handlingen til valutakonvertering vil ikke blive anvendt på dette felt.",
+        "pattern": "Et regulært udtryk, som feltværdien kontrolleres mod. Definer et udtryk, eller vælg et foruddefineret.",
+        "options": "En liste over mulige værdier og deres betegnelser.",
+        "itemsEditable": "Elementer kan redigeres. Gælder kun, hvis der ikke er angivet muligheder.",
+        "optionsArray": "En liste over mulige værdier og deres betegnelser. Hvis den er tom, kan der indtastes brugerdefinerede værdier i feltet.",
+        "maxCount": "Maksimalt antal elementer, der kan vælges.",
+        "displayAsList": "Hvert element på en ny linje.",
+        "optionsVarchar": "En liste over værdier til autofuldførelse.",
+        "linkReadOnly": "Feltværdien kan ikke angives af brugeren, men kan beregnes med en formel.\n\nDet vil også deaktivere muligheden for at oprette en relateret post fra relationspaneler.",
+        "relateOnImport": "Ved import med dette felt vil en post automatisk blive relateret til en matchende fremmed post. Brug kun denne funktion, hvis det fremmede felt betragtes som unikt."
     },
     "fieldParts": {
         "address": {
             "street": "Vej",
             "city": "By",
-            "state": "stat",
+            "state": "Stat",
             "country": "Land",
             "postalCode": "Postnummer",
             "map": "Kort"
         },
         "personName": {
-            "salutation": "Hilsen",
-            "first": "Først",
-            "last": "Sidst"
+            "salutation": "Tiltaleform",
+            "first": "Fornavn",
+            "middle": "Mellemnavn",
+            "last": "Efternavn"
         },
         "currency": {
             "converted": "(Konverteret)",
@@ -96,5 +129,47 @@
         "datetimeOptional": {
             "date": "Dato"
         }
+    },
+    "fieldInfo": {
+        "varchar": "En tekst på én linje.",
+        "decimal": "Et decimaltal med fast præcision.",
+        "enum": "Valgboks, kun én værdi kan vælges.",
+        "text": "En tekst på flere linjer med understøttelse af markdown.",
+        "date": "Dato uden tidspunkt.",
+        "datetime": "Dato og tidspunkt",
+        "currency": "En valutaværdi. Et decimaltal med en valutakode.",
+        "int": "Et heltal.",
+        "float": "Et tal med decimaler.",
+        "bool": "Et afkrydsningsfelt. To mulige værdier: sand og falsk.",
+        "multiEnum": "En liste over værdier, hvor flere værdier kan vælges. Listen er ordnet.",
+        "checklist": "En liste af afkrydsningsfelter.",
+        "array": "En liste over værdier, svarende til feltet Multi-udvælgelse.",
+        "address": "En adresse med vej, by, stat, postnummer og land.",
+        "url": "Til lagring af links.",
+        "urlMultiple": "Flere links.",
+        "wysiwyg": "En tekst med HTML-understøttelse.",
+        "file": "Til upload af filer.",
+        "image": "Til upload af billeder.",
+        "attachmentMultiple": "Gør det muligt at uploade flere filer.",
+        "number": "Et automatisk stigende nummer af typen streng med et muligt præfiks og en bestemt længde.",
+        "autoincrement": "Et genereret, skrivebeskyttet og automatisk stigende heltal.",
+        "barcode": "En stregkode. Kan udskrives til PDF.",
+        "email": "Et sæt emailadresser med deres parametre: Fravalgt, Ugyldig, Primær.",
+        "phone": "Et sæt telefonnumre med deres parametre: Type, Fravalgt, Ugyldig, Primær.",
+        "foreign": "Et felt fra en relateret post. Skrivebeskyttet.",
+        "link": "En post relateret gennem en Belongs-To-relation (mange-til-en eller en-til-en).",
+        "linkParent": "En post relateret gennem en Belongs-To-Parent-relation. Kan være af forskellige entitetstyper.",
+        "linkMultiple": "Et sæt poster relateret gennem en Has-Many-relation (mange-til-mange eller en-til-mange). Ikke alle relationer har et 'Flere links'-felt. Kun dem, hvor parameteren 'Flere links'-felt er aktiveret."
+    },
+    "messages": {
+        "fieldCreatedAddToLayouts": "Feltet er oprettet. Nu kan du tilføje det til [layouts]({link})",
+        "confirmRemove": "Er du sikker på, at du vil fjerne feltet *{field}*?\n\nFjernelse af feltet fjerner ikke data fra databasen. Data vil blive fjernet fra databasen, hvis du kører en hård genopbygning.",
+        "fieldNameIsNotAllowed": "Feltnavnet '{field}' er ikke tilladt.",
+        "fieldAlreadyExists": "Feltet '{field}' findes allerede i '{entityType}'.",
+        "linkWithSameNameAlreadyExists": "Et link med navnet '{field}' findes allerede i '{entityType}'.",
+        "namingFieldLinkConflict": "Navnet '{field}' er i konflikt med et link."
+    },
+    "otherFields": {
+        "attributes": "Attributter"
     }
 }

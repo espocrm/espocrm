@@ -1,0 +1,25 @@
+{
+    "fields": {
+        "identifier": "Identifikator",
+        "client": "Klient",
+        "user": "Bruger",
+        "expiresAt": "Udløber den"
+    },
+    "links": {
+        "client": "Klient",
+        "user": "Bruger"
+    },
+    "options": {
+        "status": {
+            "Active": "Aktiv",
+            "Revoked": "Tilbagekaldt",
+            "Expired": "Udløbet"
+        }
+    },
+    "massActions": {
+        "revoke": "Tilbagekald"
+    },
+    "messages": {
+        "massRevokeDone": "{count} tilbagekaldt"
+    }
+}

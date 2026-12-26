@@ -1,0 +1,16 @@
+{
+    "fields": {
+        "processedCount": "Antal behandlede"
+    },
+    "options": {
+        "status": {
+            "Pending": "Afventer",
+            "Running": "Kører",
+            "Success": "Succes",
+            "Failed": "Fejlet"
+        }
+    },
+    "messages": {
+        "infoText": "Massehandlingen behandles i baggrunden af cron. Det kan tage noget tid at blive færdig. Det påvirker ikke behandlingen, hvis du lukker denne dialogboks."
+    }
+}

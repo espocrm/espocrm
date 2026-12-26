@@ -2,11 +2,13 @@
     "labels": {
         "Converted To": "Konverteret Til",
         "Create Lead": "Opret Lead",
-        "Convert": "Konverter"
+        "Convert": "Konverter",
+        "convert": "konverter"
     },
     "fields": {
-        "name": " Navn",
+        "name": "Navn",
         "title": "Titel",
+        "website": "Websted",
         "phoneNumber": "Telefon",
         "accountName": "Kontonavn",
         "doNotCall": "Ring Ikke!",
@@ -18,12 +20,16 @@
         "createdAccount": "Konto",
         "createdContact": "Kontakt",
         "createdOpportunity": "Mulighed",
+        "convertedAt": "Konverteret den",
         "campaign": "Kampagne",
         "targetLists": "Kontaktlister",
         "targetList": "Kontaktliste",
-        "industry": "Industri",
-        "acceptanceStatusMeetings": "Accept status (Møder)",
-        "acceptanceStatusCalls": "Accept status (Opkald)"
+        "industry": "Branche",
+        "acceptanceStatus": "Acceptstatus",
+        "opportunityAmountCurrency": "Valuta for mulighedens beløb",
+        "acceptanceStatusMeetings": "Acceptstatus (møder)",
+        "acceptanceStatusCalls": "Acceptstatus (opkald)",
+        "originalEmail": "Oprindelig email"
     },
     "links": {
         "targetLists": "Kontaktlister",
@@ -45,7 +51,7 @@
             "Dead": "Død"
         },
         "source": {
-            "Call": "Samtale",
+            "Call": "Opkald",
             "Existing Customer": "Eksisterende Kunde",
             "Public Relations": "PR",
             "Web Site": "Webside",
@@ -55,7 +61,7 @@
     },
     "presetFilters": {
         "active": "Aktiv",
-        "actual": "Aktuel",
+        "actual": "Åben",
         "converted": "Konverteret"
     }
 }

@@ -1,0 +1,31 @@
+{
+    "labels": {
+        "Create WorkingTimeCalendar": "Opret kalender"
+    },
+    "fields": {
+        "timeZone": "Tidszone",
+        "timeRanges": "Arbejdsdagens tidsplan",
+        "weekday0": "Søn",
+        "weekday1": "Man",
+        "weekday2": "Tir",
+        "weekday3": "Ons",
+        "weekday4": "Tor",
+        "weekday5": "Fre",
+        "weekday6": "Lør",
+        "weekday0TimeRanges": "Tidsplan søn",
+        "weekday1TimeRanges": "Tidsplan man",
+        "weekday2TimeRanges": "Tidsplan tir",
+        "weekday3TimeRanges": "Tidsplan ons",
+        "weekday4TimeRanges": "Tidsplan tor",
+        "weekday5TimeRanges": "Tidsplan fre",
+        "weekday6TimeRanges": "Tidsplan lør",
+        "isDefault": "Er standard"
+    },
+    "links": {
+        "users": "Brugere",
+        "ranges": "Undtagelser"
+    },
+    "tooltips": {
+        "isDefault": "Angiver, om denne kalender er systemets standard. Standardarbejdstidskalenderen kan konfigureres under: Administration > Indstillinger > Arbejdstidskalender."
+    }
+}

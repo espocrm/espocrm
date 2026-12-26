@@ -5,6 +5,6 @@
         "tasks": "Opgaver"
     },
     "labels": {
-        "Create {entityType}": "Opret {entityTypeTranslated} "
+        "Create {entityType}": "Opret {entityTypeTranslated}"
     }
 }

@@ -4,9 +4,9 @@
         "dateStart": "Startdato",
         "dateEnd": "Slutdato",
         "duration": "Varighed",
-        "reminders": "Underretninger",
-        "dateStartDate": "Start dato (hele dagen)",
-        "dateEndDate": "Slut dato (hele dagen)",
+        "reminders": "Påmindelser",
+        "dateStartDate": "Startdato (hele dagen)",
+        "dateEndDate": "Slutdato (hele dagen)",
         "isAllDay": "Hele dagen"
     },
     "links": {

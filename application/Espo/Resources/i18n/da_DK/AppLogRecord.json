@@ -1,0 +1,15 @@
+{
+    "fields": {
+        "message": "Meddelelse",
+        "code": "Kode",
+        "level": "Niveau",
+        "exceptionClass": "Exception-klasse",
+        "file": "Fil",
+        "line": "Linje",
+        "requestMethod": "Forespørgselsmetode",
+        "requestResourcePath": "Forespørgslens ressourcesti"
+    },
+    "presetFilters": {
+        "errors": "Fejl"
+    }
+}

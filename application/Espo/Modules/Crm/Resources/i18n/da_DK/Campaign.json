@@ -4,12 +4,12 @@
         "description": "Beskrivelse",
         "startDate": "Startdato",
         "endDate": "Slutdato",
-        "targetLists": "Kontaktliste",
-        "excludingTargetLists": "Udelukker Kontaktlister",
+        "targetLists": "Kontaktlister",
+        "excludingTargetLists": "Ekskluderede kontaktlister",
         "sentCount": "Sendt",
         "openedCount": "Åbnet",
         "clickedCount": "Klikket",
-        "optedOutCount": "Sat som Opt-Out",
+        "optedOutCount": "Afmeldt",
         "bouncedCount": "Kan ikke leveres",
         "optedInCount": "Tilmeldt",
         "hardBouncedCount": "Afvist",
@@ -18,29 +18,32 @@
         "revenue": "Indtægt",
         "revenueConverted": "Indtægt (konverteret)",
         "budgetConverted": "Budget (konverteret)",
-        "budgetCurrency": "Budget Valuta",
-        "contactsTemplate": "Kontakt skabelon",
-        "leadsTemplate": "Leads skabeloner",
-        "accountsTemplate": "Konto skabelon",
-        "usersTemplate": "Brugere skabelon",
-        "mailMergeOnlyWithAddress": "Spring over poster uden fyldt adresse"
+        "budgetCurrency": "Budgetvaluta",
+        "contactsTemplate": "Kontaktskabelon",
+        "leadsTemplate": "Leadskabelon",
+        "accountsTemplate": "Kontoskabelon",
+        "usersTemplate": "Brugerskabelon",
+        "mailMergeOnlyWithAddress": "Spring poster uden udfyldt adresse over"
     },
     "links": {
-        "targetLists": "Kontaktliste",
-        "excludingTargetLists": "Udelukker Kontaktlister",
+        "targetLists": "Kontaktlister",
+        "excludingTargetLists": "Ekskluderede kontaktlister",
         "accounts": "Konti",
         "contacts": "Kontakter",
         "opportunities": "Muligheder",
-        "massEmails": "Masse-Email",
-        "contactsTemplate": "Kontakt skabelon",
-        "leadsTemplate": "Leads skabeloner",
-        "accountsTemplate": "Konto skabelon",
-        "usersTemplate": "Brugere skabelon"
+        "massEmails": "Masse-Emails",
+        "trackingUrls": "Sporings-URL'er",
+        "contactsTemplate": "Kontaktskabelon",
+        "leadsTemplate": "Leadskabelon",
+        "accountsTemplate": "Kontoskabelon",
+        "usersTemplate": "Brugerskabelon"
     },
     "options": {
         "type": {
+            "Informational Email": "Informationsemail",
             "Television": "TV",
-            "Newsletter": "Nyhedsbrev"
+            "Newsletter": "Nyhedsbrev",
+            "Mail": "Post"
         },
         "status": {
             "Planning": "Planlægning",
@@ -53,8 +56,8 @@
         "Create Campaign": "Opret Kampagne",
         "Target Lists": "Kontaktlister",
         "Statistics": "Statistikker",
-        "hard": "Hård",
-        "soft": "Blød",
+        "hard": "hård",
+        "soft": "blød",
         "Unsubscribe": "Afmeld",
         "Mass Emails": "Masse-Emails",
         "Email Templates": "Emailskabeloner",
@@ -68,6 +71,7 @@
         "active": "Aktiv"
     },
     "messages": {
+        "cannotChangeType": "Kan ikke ændre type.",
         "unsubscribed": "Din mailadresse er fjernet fra vores mailliste.",
         "subscribedAgain": "Du er tilmeldt igen."
     },

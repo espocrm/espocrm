@@ -3,5 +3,13 @@
         "Primary": "Primær",
         "Opted Out": "Fravalgt",
         "Invalid": "Ugyldig"
+    },
+    "fields": {
+        "optOut": "Fravalgt",
+        "invalid": "Ugyldig",
+        "lower": "Navn med små bogstaver"
+    },
+    "presetFilters": {
+        "orphan": "Forældreløse"
     }
 }

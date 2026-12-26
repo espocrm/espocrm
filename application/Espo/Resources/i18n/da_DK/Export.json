@@ -1,5 +1,28 @@
 {
     "fields": {
-        "fieldList": "Feltliste"
+        "exportAllFields": "Eksporter alle felter",
+        "fieldList": "Feltliste",
+        "xlsxLite": "Let",
+        "xlsxRecordLinks": "Links til poster",
+        "xlsxTitle": "Titel"
+    },
+    "options": {
+        "format": {
+            "xlsx": "XLSX · Regneark"
+        },
+        "status": {
+            "Pending": "Afventer",
+            "Running": "Kører",
+            "Success": "Succes",
+            "Failed": "Fejlet"
+        }
+    },
+    "tooltips": {
+        "xlsxLite": "Bruger meget mindre hukommelse. Anbefales, hvis et stort antal poster eksporteres.",
+        "xlsxTitle": "Udskriv en titel og dags dato i sidehovedet."
+    },
+    "messages": {
+        "exportProcessed": "Eksporten er behandlet. Download [filen]({url}).",
+        "infoText": "Eksporten behandles i baggrunden af cron. Det kan tage noget tid at blive færdig. Det påvirker ikke behandlingen, hvis du lukker denne dialogboks."
     }
 }

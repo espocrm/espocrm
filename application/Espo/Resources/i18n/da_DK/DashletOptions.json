@@ -1,14 +1,24 @@
 {
     "fields": {
         "title": "Titel",
-        "dateFrom": "Dato fra.",
-        "dateTo": "Dato til.",
+        "dateFrom": "Dato fra",
+        "dateTo": "Dato til",
         "autorefreshInterval": "Genindlæsningsinterval",
-        "displayRecords": "Antal viste linier.",
-        "isDoubleHeight": "Dobbelt højde.",
-        "enabledScopeList": "Hvad skal vises.",
+        "displayRecords": "Antal viste poster",
+        "isDoubleHeight": "Dobbelt højde",
+        "mode": "Tilstand",
+        "enabledScopeList": "Hvad skal vises",
         "users": "Brugere",
-        "dateFilter": "Dato filter"
+        "entityType": "Entitetstype",
+        "primaryFilter": "Primært filter",
+        "boolFilterList": "Yderligere filtre",
+        "sortBy": "Sorter efter",
+        "sortDirection": "Sorteringsretning",
+        "skipOwn": "Vis ikke egne poster",
+        "dateFilter": "Datofilter",
+        "text": "Tekst",
+        "folder": "Mappe",
+        "includeShared": "Inkluder delte"
     },
     "options": {
         "mode": {
@@ -17,7 +27,21 @@
             "month": "Måned",
             "basicDay": "Dag",
             "agendaDay": "Dag (agenda)",
-            "timeline": "Tidslinie"
+            "timeline": "Tidslinje"
+        },
+        "sortDirection": {
+            "asc": "Stigende",
+            "desc": "Faldende"
         }
+    },
+    "messages": {
+        "selectEntityType": "Vælg entitetstype i dashletmulighederne."
+    },
+    "tooltips": {
+        "skipOwn": "Handlinger udført af din brugerkonto vil ikke blive vist."
+    },
+    "otherFields": {
+        "soft": "Blød farve",
+        "small": "Lille skrift"
     }
 }

@@ -11,7 +11,9 @@
         "documents": "Dokumenter",
         "account": "Konto",
         "opportunity": "Mulighed",
-        "contact": "Kontakt"
+        "contact": "Kontakt",
+        "meetingsChildren": "Underordnede møder",
+        "callsChildren": "Underordnede opkald"
     },
     "scopeNames": {
         "Account": "Konto",
@@ -29,10 +31,12 @@
         "TargetList": "Kontaktliste",
         "MassEmail": "Masse-Email",
         "EmailQueueItem": "Emne i Email-Kø",
+        "CampaignTrackingUrl": "Sporings-URL",
         "Activities": "Aktiviteter",
-        "KnowledgeBaseArticle": "Vidensbase Artikel",
-        "KnowledgeBaseCategory": "Vidensbase Kategori",
-        "CampaignLogRecord": "Kampagnelog Post"
+        "KnowledgeBaseArticle": "Vidensbaseartikel",
+        "KnowledgeBaseCategory": "Vidensbasekategori",
+        "CampaignLogRecord": "Kampagnelogpost",
+        "TargetListCategory": "Kontaktlistekategori"
     },
     "scopeNamesPlural": {
         "Account": "Konti",
@@ -50,27 +54,30 @@
         "TargetList": "Kontaktlister",
         "MassEmail": "Masse-Emails",
         "EmailQueueItem": "Emner i Email-Kø",
-        "CampaignTrackingUrl": "Tracking URL'er",
+        "CampaignTrackingUrl": "Sporings-URL'er",
         "Activities": "Aktiviteter",
         "KnowledgeBaseArticle": "Vidensbase",
-        "KnowledgeBaseCategory": "Vidensbase Kategorier",
-        "CampaignLogRecord": "Kampagnelog Post"
+        "KnowledgeBaseCategory": "Vidensbasekategorier",
+        "CampaignLogRecord": "Kampagnelogposter",
+        "TargetListCategory": "Kontaktlistekategorier"
     },
     "dashlets": {
         "Leads": "Mine Leads",
         "Opportunities": "Mine Muligheder",
         "Tasks": "Mine Opgaver",
-        "Cases": "Mine Opgaver",
+        "Cases": "Mine Sager",
         "Calendar": "Kalender",
         "Calls": "Mine Opkald",
         "Meetings": "Mine Møder",
         "OpportunitiesByStage": "Muligheder efter Stadie",
-        "OpportunitiesByLeadSource": "Muligheder efter Lead Kilde",
+        "OpportunitiesByLeadSource": "Muligheder efter leadkilde",
         "SalesByMonth": "Salg pr. Måned",
         "SalesPipeline": "Salgspipeline",
         "Activities": "Mine Aktiviteter"
     },
     "labels": {
+        "Schedule": "Planlæg",
+        "Scheduler": "Planlægger",
         "Create InboundEmail": "Opret Indkommende Email",
         "Activities": "Aktiviteter",
         "History": "Historik",
@@ -79,7 +86,7 @@
         "Schedule Call": "Planlæg Opkald",
         "Compose Email": "Skriv Email",
         "Log Meeting": "Log møde",
-        "Log Call": "Logge Opkald",
+        "Log Call": "Log opkald",
         "Archive Email": "Arkiver Email",
         "Create Task": "Opret Opgave",
         "Tasks": "Opgaver"
@@ -103,5 +110,21 @@
         "shippingAddressState": "Stat (Levering)",
         "shippingAddressPostalCode": "Postnummer (Levering)",
         "shippingAddressMap": "Kort (Levering)"
+    },
+    "options": {
+        "reminderTypes": {
+            "Popup": "Pop op"
+        }
+    },
+    "notificationMessages": {
+        "eventAttendee": "{user} føjede dig til {entityType} {entity}"
+    },
+    "streamMessages": {
+        "eventConfirmationAccepted": "{invitee} accepterede deltagelse i {entityType} {entity}",
+        "eventConfirmationDeclined": "{invitee} afslog deltagelse i {entityType} {entity}",
+        "eventConfirmationTentative": "{invitee} har taget forbehold for deltagelse i {entityType} {entity}",
+        "eventConfirmationAcceptedThis": "{invitee} accepterede deltagelse",
+        "eventConfirmationDeclinedThis": "{invitee} afslog deltagelse",
+        "eventConfirmationTentativeThis": "{invitee} har taget forbehold for deltagelse"
     }
 }

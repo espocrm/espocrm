@@ -14,7 +14,7 @@
             "notIn": "Ikke I",
             "inPast": "I Fortiden",
             "inFuture": "I Fremtiden",
-            "isToday": "Er Idag",
+            "isToday": "Er i dag",
             "isTrue": "Er Sand",
             "isFalse": "Er Falsk",
             "isEmpty": "Er Tom",
@@ -22,7 +22,15 @@
             "contains": "Indeholder",
             "has": "Indeholder",
             "notContains": "Indeholder Ikke",
-            "notHas": "Indeholder Ikke"
+            "notHas": "Indeholder Ikke",
+            "startsWith": "Begynder med",
+            "endsWith": "Slutter med",
+            "matches": "Matcher (regulært udtryk)"
         }
+    },
+    "fields": {
+        "localField": "Lokalt felt",
+        "foreignField": "Fremmed felt",
+        "matchRequired": "Match påkrævet"
     }
 }
