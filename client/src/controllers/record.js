@@ -400,54 +400,68 @@ class RecordController extends Controller {
      *     returnDispatchParams?: Record,
      * }} options
      */
-    actionEdit(options) {
+    async actionEdit(options) {
         const id = options.id;
 
         const optionsOptions = options.options || {};
 
-        this.getModel().then(model => {
-            model.id = id;
+        let model;
 
-            if (options.model) {
-                model = options.model;
+        if (options.model) {
+            model = options.model;
+        } else {
+            model = await this.getModel();
+            model.id = id;
+        }
+
+        this.prepareModelEdit(model, options);
+
+        let isAborted = false;
+
+        const onAction = () => {
+            isAborted = true;
+            model.abortLastFetch();
+        };
+
+        this.showLoadingNotification();
+
+        this.listenToOnce(this.baseController, 'action', onAction);
+
+        try {
+            await model.fetch({main: true});
+        } catch (e) {
+            if (isAborted) {
+                return;
             }
 
-            this.prepareModelEdit(model, options);
+            throw e;
+        } finally {
+            this.stopListening(this.baseController, 'action', onAction);
+        }
 
-            this.showLoadingNotification();
+        this.hideLoadingNotification();
 
-            model
-                .fetch({main: true})
-                .then(() => {
-                    this.hideLoadingNotification();
+        const o = {
+            scope: this.name,
+            model: model,
+            returnUrl: options.returnUrl,
+            returnDispatchParams: options.returnDispatchParams,
+            params: options,
+        };
 
-                    const o = {
-                        scope: this.name,
-                        model: model,
-                        returnUrl: options.returnUrl,
-                        returnDispatchParams: options.returnDispatchParams,
-                        params: options,
-                    };
+        for (const k in optionsOptions) {
+            o[k] = optionsOptions[k];
+        }
 
-                    for (const k in optionsOptions) {
-                        o[k] = optionsOptions[k];
-                    }
+        if (options.attributes) {
+            o.attributes = options.attributes;
+        }
 
-                    if (options.attributes) {
-                        o.attributes = options.attributes;
-                    }
+        if (options.highlightFieldList) {
+            o.highlightFieldList = options.highlightFieldList;
+        }
 
-                    if (options.highlightFieldList) {
-                        o.highlightFieldList = options.highlightFieldList;
-                    }
-
-                    this.main(this.getViewName('edit'), o);
-                });
-
-            this.listenToOnce(this.baseController, 'action', () => {
-                model.abortLastFetch();
-            });
-        });
+        this.main(this.getViewName('edit'), o);
     }
 
     // noinspection JSUnusedGlobalSymbols
