@@ -1,17 +1,26 @@
 {
     "fields": {
         "enabled": "เปิดใช้งาน",
-        "clientId": "รหัสลูกค้า",
-        "clientSecret": "ความลับของลูกค้า",
-        "redirectUri": "เปลี่ยนเส้นทาง URI",
-        "apiKey": "คีย์ API"
+        "clientId": "รหัสไคลเอนต์",
+        "clientSecret": "ข้อมูลลับไคลเอนต์",
+        "redirectUri": "URI เปลี่ยนเส้นทาง",
+        "apiKey": "คีย์ API",
+        "siteKey": "คีย์ไซต์",
+        "secretKey": "คีย์ลับ",
+        "scoreThreshold": "เกณฑ์คะแนน",
+        "mapId": "ID แผนที่"
+    },
+    "titles": {
+        "GoogleMaps": "Google Maps",
+        "GoogleReCaptcha": "Google reCAPTCHA"
     },
     "messages": {
-        "selectIntegration": "เลือกการรวมจากเมนู",
+        "selectIntegration": "เลือกการผสานรวมจากเมนู",
         "noIntegrations": "ไม่มีการผสานรวม"
     },
     "help": {
-        "Google": "** รับข้อมูลรับรอง OAuth 2.0 จาก Google Developers Console ** \\ n \\ n ไปที่ [Google Developers",
-        "GoogleMaps": "รับคีย์ API [ที่นี่] (https://developers.google.com/maps/documentation/javascript/get-api-key)"
+        "GoogleReCaptcha": "รับคีย์ไซต์และคีย์ลับจาก [Google](https://www.google.com/recaptcha/)",
+        "Google": "**รับข้อมูลรับรอง OAuth 2.0 จาก Google Developers Console**\n\nไปที่ [Google Developers Console](https://console.developers.google.com/project) เพื่อรับข้อมูลรับรอง OAuth 2.0 เช่น รหัสไคลเอนต์และข้อมูลลับไคลเอนต์ที่ทั้ง Google และแอปพลิเคชัน EspoCRM รู้จัก",
+        "GoogleMaps": "รับคีย์ API [ที่นี่](https://developers.google.com/maps/documentation/javascript/get-api-key)"
     }
 }

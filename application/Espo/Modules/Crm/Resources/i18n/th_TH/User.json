@@ -1,7 +1,7 @@
 {
     "fields": {
-        "acceptanceStatus": "สถานะการยอมรับ",
-        "acceptanceStatusMeetings": "สถานะการยอมรับ (การประชุม)",
+        "acceptanceStatus": "สถานะการตอบรับ",
+        "acceptanceStatusMeetings": "สถานะการตอบรับ (การประชุม)",
         "acceptanceStatusCalls": "สถานะการตอบรับ (การโทร)"
     },
     "links": {

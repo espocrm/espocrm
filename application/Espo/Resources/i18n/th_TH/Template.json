@@ -1,32 +1,40 @@
 {
     "fields": {
         "name": "ชื่อ",
-        "body": "ร่างกาย",
+        "body": "เนื้อหา",
         "entityType": "ประเภทเอนทิตี",
-        "header": "หัวข้อ",
+        "header": "ส่วนหัว",
         "footer": "ส่วนท้าย",
         "leftMargin": "ขอบซ้าย",
-        "topMargin": "อัตรากำไรสูงสุด",
+        "topMargin": "ขอบบน",
         "rightMargin": "ขอบขวา",
         "bottomMargin": "ขอบล่าง",
         "printFooter": "พิมพ์ส่วนท้าย",
-        "printHeader": "หัวพิมพ์ในแต่ละหน้า",
+        "printHeader": "พิมพ์ส่วนหัว",
         "footerPosition": "ตำแหน่งส่วนท้าย",
         "headerPosition": "ตำแหน่งส่วนหัว",
         "variables": "ตัวยึดตำแหน่งที่ใช้ได้",
         "pageOrientation": "การวางแนวหน้า",
         "pageFormat": "รูปแบบกระดาษ",
-        "pageWidth": "หน้ากว้าง (มม.)",
+        "pageWidth": "ความกว้างของหน้า (มม.)",
         "pageHeight": "ความสูงของหน้า (มม.)",
-        "fontFace": "แบบอักษร"
+        "fontFace": "แบบอักษร",
+        "title": "หัวข้อ",
+        "style": "สไตล์",
+        "status": "สถานะ",
+        "filename": "ชื่อไฟล์"
     },
     "labels": {
         "Create Template": "สร้างเทมเพลต"
     },
     "options": {
+        "status": {
+            "Active": "ใช้งานอยู่",
+            "Inactive": "ไม่ใช้งาน"
+        },
         "pageOrientation": {
             "Portrait": "แนวตั้ง",
-            "Landscape": "ภูมิทัศน์"
+            "Landscape": "แนวนอน"
         },
         "pageFormat": {
             "Custom": "กำหนดเอง"
@@ -34,11 +42,13 @@
         "placeholders": {
             "pagebreak": "ตัวแบ่งหน้า",
             "today": "วันนี้ (วันที่)",
-            "now": "ตอนนี้ (วันที่ - เวลา)"
+            "now": "ตอนนี้ (วันที่-เวลา)"
         }
     },
     "tooltips": {
+        "body": "ดู[เอกสารประกอบ](https://docs.espocrm.com/user-guide/printing-to-pdf/#templates)\n\nใช้มุมมองโค้ดเพื่อแก้ไขมาร์กอัปอย่างละเอียด\n\nแอตทริบิวต์แท็กเพิ่มเติม:\n- `x-if`\n- `iterate`",
+        "filename": "ชื่อไฟล์ที่ไม่บังคับ สามารถใช้แอตทริบิวต์ของเอนทิตีเป็นตัวยึดตำแหน่งได้\n\nตัวยึดตำแหน่งเพิ่มเติม:\n- `{{today}}`\n\nตัวอย่าง:\n`Document_{{today}}_{{name}}`",
         "footer": "ใช้ {pageNumber} เพื่อพิมพ์หมายเลขหน้า",
-        "variables": "คัดลอกตัวยึดตำแหน่งที่จำเป็นสำหรับส่วนหัวเนื้อหาหรือส่วนท้าย"
+        "variables": "คัดลอกและวางตัวยึดตำแหน่งที่ต้องการลงในส่วนหัว เนื้อหา หรือส่วนท้าย"
     }
 }

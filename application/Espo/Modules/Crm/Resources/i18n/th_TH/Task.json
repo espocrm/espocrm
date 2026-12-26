@@ -1,7 +1,7 @@
 {
     "fields": {
         "name": "ชื่อ",
-        "parent": "ผู้ปกครอง",
+        "parent": "รายการหลัก",
         "status": "สถานะ",
         "dateStart": "วันที่เริ่มต้น",
         "dateEnd": "วันที่ครบกำหนด",
@@ -13,13 +13,15 @@
         "account": "ลูกค้า",
         "dateCompleted": "วันที่เสร็จสิ้น",
         "attachments": "ไฟล์แนบ",
-        "reminders": "การแจ้งเตือน",
-        "contact": "ผู้ติดต่อ"
+        "reminders": "การช่วยเตือน",
+        "contact": "ผู้ติดต่อ",
+        "originalEmail": "อีเมลต้นฉบับ"
     },
     "links": {
         "attachments": "ไฟล์แนบ",
         "account": "ลูกค้า",
-        "contact": "ผู้ติดต่อ"
+        "contact": "ผู้ติดต่อ",
+        "email": "อีเมล"
     },
     "options": {
         "status": {
@@ -27,7 +29,7 @@
             "Started": "เริ่มแล้ว",
             "Completed": "เสร็จเรียบร้อย",
             "Canceled": "ยกเลิก",
-            "Deferred": "รอตัดบัญชี"
+            "Deferred": "เลื่อนออกไป"
         },
         "priority": {
             "Low": "ต่ำ",
@@ -39,13 +41,16 @@
     "labels": {
         "Create Task": "สร้างงาน",
         "Complete": "เสร็จสมบูรณ์",
-        "overdue": "หนี้ที่ค้างชำระ"
+        "overdue": "เกินกำหนด"
     },
     "presetFilters": {
-        "actual": "ตามจริง",
+        "actual": "เปิดอยู่",
         "completed": "เสร็จเรียบร้อย",
-        "deferred": "รอตัดบัญชี",
+        "deferred": "เลื่อนออกไป",
         "todays": "วันนี้",
-        "overdue": "หนี้ที่ค้างชำระ"
+        "overdue": "เกินกำหนด"
+    },
+    "nameOptions": {
+        "replyToEmail": "ตอบกลับอีเมล"
     }
 }

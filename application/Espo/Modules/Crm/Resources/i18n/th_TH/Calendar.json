@@ -16,6 +16,8 @@
         "time": "เวลา",
         "User List": "รายชื่อผู้ใช้",
         "View Calendar": "ดูปฏิทิน",
-        "Create Shared View": "สร้างมุมมองที่ใช้ร่วมกัน"
+        "Create Shared View": "สร้างมุมมองที่ใช้ร่วมกัน",
+        "Edit Shared View": "แก้ไขมุมมองที่ใช้ร่วมกัน",
+        "Shared Mode Options": "ตัวเลือกโหมดที่ใช้ร่วมกัน"
     }
 }

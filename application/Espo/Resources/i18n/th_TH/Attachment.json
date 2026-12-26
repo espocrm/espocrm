@@ -7,22 +7,23 @@
         "field": "ฟิลด์",
         "sourceId": "รหัสแหล่งที่มา",
         "storage": "การจัดเก็บ",
-        "size": "ขนาด (ไบต์)"
+        "size": "ขนาด (ไบต์)",
+        "isBeingUploaded": "กำลังอัปโหลด"
     },
     "options": {
         "role": {
             "Attachment": "ไฟล์แนบ",
             "Inline Attachment": "ไฟล์แนบแบบอินไลน์",
-            "Import File": "นำเข้าไฟล์",
-            "Export File": "ส่งออกไฟล์",
+            "Import File": "ไฟล์นำเข้า",
+            "Export File": "ไฟล์ส่งออก",
             "Mail Merge": "จดหมายเวียน",
-            "Mass Pdf": "มวล Pdf"
+            "Mass Pdf": "PDF จำนวนมาก"
         }
     },
     "insertFromSourceLabels": {
         "Document": "แทรกเอกสาร"
     },
     "presetFilters": {
-        "orphan": "เด็กกำพร้า"
+        "orphan": "ไม่ถูกเชื่อมโยง"
     }
 }

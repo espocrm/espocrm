@@ -1,39 +1,39 @@
 {
     "fields": {
-        "parent": "ผู้ปกครอง",
+        "parent": "รายการหลัก",
         "dateStart": "วันที่เริ่มต้น",
         "dateEnd": "วันที่สิ้นสุด",
         "duration": "ระยะเวลา",
         "status": "สถานะ",
-        "reminders": "การแจ้งเตือน",
+        "reminders": "การช่วยเตือน",
         "dateStartDate": "วันที่เริ่มต้น (ทั้งวัน)",
         "dateEndDate": "วันที่สิ้นสุด (ทั้งวัน)",
-        "isAllDay": "เป็นตลอดทั้งวัน"
+        "isAllDay": "ตลอดทั้งวัน"
     },
     "links": {
-        "parent": "ผู้ปกครอง"
+        "parent": "รายการหลัก"
     },
     "options": {
         "status": {
             "Planned": "วางแผน",
-            "Held": "จัดขึ้น",
-            "Not Held": "ไม่ได้จัดขึ้น"
+            "Held": "จัดแล้ว",
+            "Not Held": "ไม่ได้จัด"
         }
     },
     "labels": {
         "Create {entityType}": "สร้าง {entityTypeTranslated}",
         "Schedule {entityType}": "กำหนดเวลา {entityTypeTranslated}",
         "Log {entityType}": "บันทึก {entityTypeTranslated}",
-        "Set Held": "ตั้งค่าไว้",
-        "Set Not Held": "ตั้งค่าไม่ถูกระงับ"
+        "Set Held": "ตั้งเป็นจัดแล้ว",
+        "Set Not Held": "ตั้งเป็นไม่ได้จัด"
     },
     "massActions": {
-        "setHeld": "ตั้งไว้",
-        "setNotHeld": "ตั้งค่าไม่ถูกระงับ"
+        "setHeld": "ตั้งเป็นจัดแล้ว",
+        "setNotHeld": "ตั้งเป็นไม่ได้จัด"
     },
     "presetFilters": {
         "planned": "วางแผน",
-        "held": "จัดขึ้น",
+        "held": "จัดแล้ว",
         "todays": "วันนี้"
     }
 }

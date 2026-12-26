@@ -1,20 +1,20 @@
 {
     "fields": {
-        "action": "หนังบู๊",
+        "action": "การดำเนินการ",
         "actionDate": "วันที่",
         "data": "ข้อมูล",
         "campaign": "แคมเปญ",
         "parent": "เป้าหมาย",
         "object": "วัตถุ",
-        "application": "ใบสมัคร",
+        "application": "แอปพลิเคชัน",
         "queueItem": "รายการคิว",
         "stringData": "ข้อมูลสตริง",
-        "stringAdditionalData": "สตริงข้อมูลเพิ่มเติม",
+        "stringAdditionalData": "ข้อมูลสตริงเพิ่มเติม",
         "isTest": "เป็นการทดสอบ"
     },
     "links": {
         "queueItem": "รายการคิว",
-        "parent": "ผู้ปกครอง",
+        "parent": "รายการหลัก",
         "object": "วัตถุ",
         "campaign": "แคมเปญ"
     },
@@ -23,7 +23,7 @@
             "Sent": "ส่งแล้ว",
             "Opened": "เปิดแล้ว",
             "Opted Out": "เลือกไม่ใช้",
-            "Bounced": "เด้ง",
+            "Bounced": "ตีกลับ",
             "Clicked": "คลิกแล้ว",
             "Lead Created": "สร้างว่าที่ลูกค้าแล้ว",
             "Opted In": "เลือกใช้"
@@ -37,7 +37,7 @@
         "opened": "เปิดแล้ว",
         "optedOut": "เลือกไม่ใช้",
         "optedIn": "เลือกใช้",
-        "bounced": "เด้ง",
+        "bounced": "ตีกลับ",
         "clicked": "คลิกแล้ว",
         "leadCreated": "สร้างว่าที่ลูกค้าแล้ว"
     }

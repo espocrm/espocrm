@@ -2,11 +2,11 @@
     "fields": {
         "name": "ชื่อ",
         "userName": "ชื่อผู้ใช้",
-        "title": "หัวข้อ",
+        "title": "ตำแหน่งงาน",
         "type": "ประเภท",
-        "isAdmin": "เป็น Admin",
+        "isAdmin": "เป็นผู้ดูแลระบบ",
         "defaultTeam": "ทีมเริ่มต้น",
-        "emailAddress": "อีเมล์",
+        "emailAddress": "อีเมล",
         "phoneNumber": "โทรศัพท์",
         "roles": "บทบาท",
         "portals": "พอร์ทัล",
@@ -18,27 +18,31 @@
         "newPassword": "รหัสผ่านใหม่",
         "newPasswordConfirm": "ยืนยันรหัสผ่านใหม่",
         "yourPassword": "รหัสผ่านปัจจุบันของคุณ",
-        "avatar": "สัญลักษณ์",
+        "avatar": "รูปประจำตัว",
+        "avatarColor": "สีรูปประจำตัว",
         "isActive": "ใช้งานอยู่",
         "isPortalUser": "เป็นผู้ใช้พอร์ทัล",
         "contact": "ผู้ติดต่อ",
-        "accounts": "บัญชี",
-        "account": "บัญชี (หลัก)",
+        "accounts": "ลูกค้า",
+        "account": "ลูกค้า (หลัก)",
         "sendAccessInfo": "ส่งอีเมลพร้อมข้อมูลการเข้าถึงไปยังผู้ใช้",
         "portal": "พอร์ทัล",
         "gender": "เพศ",
         "position": "ตำแหน่งในทีม",
         "ipAddress": "ที่อยู่ IP",
         "passwordPreview": "ดูตัวอย่างรหัสผ่าน",
-        "isSuperAdmin": "เป็น Super Admin",
+        "isSuperAdmin": "เป็นผู้ดูแลระบบขั้นสูง",
         "lastAccess": "เข้าถึงล่าสุด",
         "apiKey": "คีย์ API",
         "secretKey": "คีย์ลับ",
         "dashboardTemplate": "เทมเพลตแดชบอร์ด",
+        "workingTimeCalendar": "ปฏิทินเวลาทำงาน",
+        "auth2FA": "2FA",
         "authMethod": "วิธีการรับรองความถูกต้อง",
-        "auth2FAEnable": "เปิดใช้งาน 2-Factor Authentication",
+        "auth2FAEnable": "เปิดใช้งานการรับรองความถูกต้องแบบ 2 ปัจจัย",
         "auth2FAMethod": "วิธี 2FA",
-        "auth2FATotpSecret": "2FA TOTP ลับ"
+        "auth2FATotpSecret": "ข้อมูลลับ TOTP ของ 2FA",
+        "layoutSet": "ชุดเค้าโครง"
     },
     "links": {
         "defaultTeam": "ทีมเริ่มต้น",
@@ -48,16 +52,19 @@
         "portals": "พอร์ทัล",
         "portalRoles": "บทบาทพอร์ทัล",
         "contact": "ผู้ติดต่อ",
-        "accounts": "บัญชี",
-        "account": "บัญชี (หลัก)",
+        "accounts": "ลูกค้า",
+        "account": "ลูกค้า (หลัก)",
         "tasks": "งาน",
         "userData": "ข้อมูลผู้ใช้",
-        "dashboardTemplate": "เทมเพลตแดชบอร์ด"
+        "dashboardTemplate": "เทมเพลตแดชบอร์ด",
+        "workingTimeCalendar": "ปฏิทินเวลาทำงาน",
+        "workingTimeRanges": "ข้อยกเว้นเวลาทำงาน",
+        "layoutSet": "ชุดเค้าโครง"
     },
     "labels": {
         "Create User": "สร้างผู้ใช้",
         "Generate": "สร้าง",
-        "Access": "เข้าไป",
+        "Access": "การเข้าถึง",
         "Preferences": "ค่ากำหนด",
         "Change Password": "เปลี่ยนรหัสผ่าน",
         "Teams and Access Control": "ทีมและการควบคุมการเข้าถึง",
@@ -68,52 +75,70 @@
         "Email Accounts": "บัญชีอีเมล",
         "Portal": "พอร์ทัล",
         "Create Portal User": "สร้างผู้ใช้พอร์ทัล",
-        "Proceed w/o Contact": "ดำเนินการโดยไม่มีการติดต่อ",
+        "Proceed w/o Contact": "ดำเนินการต่อโดยไม่มีผู้ติดต่อ",
         "Generate New API Key": "สร้างคีย์ API ใหม่",
         "Generate New Password": "สร้างรหัสผ่านใหม่",
+        "Send Password Change Link": "ส่งลิงก์เปลี่ยนรหัสผ่าน",
         "Back to login form": "กลับไปที่แบบฟอร์มเข้าสู่ระบบ",
         "Requirements": "ข้อกำหนด",
         "Security": "ความปลอดภัย",
         "Reset 2FA": "รีเซ็ต 2FA",
         "Code": "รหัส",
-        "Secret": "ความลับ"
+        "Secret": "ข้อมูลลับ",
+        "Send Code": "ส่งรหัส",
+        "Login Link": "ลิงก์เข้าสู่ระบบ",
+        "Connected Apps": "แอปที่เชื่อมต่อ"
     },
     "tooltips": {
         "defaultTeam": "บันทึกทั้งหมดที่สร้างโดยผู้ใช้นี้จะเกี่ยวข้องกับทีมนี้โดยค่าเริ่มต้น",
-        "userName": "อนุญาตให้ใช้ตัวอักษร a-z, ตัวเลข 0-9, จุด, ขีดกลาง, @ - เครื่องหมายและขีดล่างได้",
+        "userName": "อักขระที่อนุญาต: `a-z`, `0-9`, `-_@.`",
         "isAdmin": "ผู้ดูแลระบบสามารถเข้าถึงได้ทุกอย่าง",
-        "isActive": "หากไม่เลือกผู้ใช้จะไม่สามารถเข้าสู่ระบบได้",
+        "isActive": "หากไม่เลือก ผู้ใช้จะไม่สามารถเข้าสู่ระบบได้",
         "teams": "ทีมที่ผู้ใช้นี้เป็นสมาชิก ระดับการควบคุมการเข้าถึงสืบทอดมาจากบทบาทของทีม",
-        "roles": "บทบาทการเข้าถึงเพิ่มเติม ใช้หากผู้ใช้ไม่ได้อยู่ในทีมใด ๆ หรือคุณต้องการขยายระดับการควบคุมการเข้าถึงโดยเฉพาะสำหรับสิ่งนี้",
+        "roles": "บทบาทการเข้าถึงเพิ่มเติม ใช้หากผู้ใช้ไม่ได้อยู่ในทีมใด หรือคุณต้องการขยายระดับการควบคุมการเข้าถึงสำหรับผู้ใช้รายนี้โดยเฉพาะ",
         "portalRoles": "บทบาทพอร์ทัลเพิ่มเติม ใช้เพื่อขยายระดับการควบคุมการเข้าถึงสำหรับผู้ใช้รายนี้โดยเฉพาะ",
-        "portals": "พอร์ทัลที่ผู้ใช้รายนี้สามารถเข้าถึงได้"
+        "portals": "พอร์ทัลที่ผู้ใช้รายนี้สามารถเข้าถึงได้",
+        "layoutSet": "เค้าโครงจากชุดเค้าโครงที่ระบุจะถูกใช้กับผู้ใช้ เค้าโครงเริ่มต้นจะถูกแทนที่"
     },
     "messages": {
-        "passwordRecoverySentIfMatched": "สมมติว่าข้อมูลที่ป้อนตรงกับบัญชีผู้ใช้ใด ๆ",
+        "2faMethodNotConfigured": "วิธีการ 2FA ยังไม่ได้รับการกำหนดค่าอย่างสมบูรณ์ในระบบ",
+        "loginAs": "เปิดลิงก์เข้าสู่ระบบในหน้าต่างที่ไม่ระบุตัวตนเพื่อรักษาเซสชันปัจจุบันของคุณ ใช้ข้อมูลรับรองผู้ดูแลระบบของคุณเพื่อเข้าสู่ระบบ",
+        "sendPasswordChangeLinkConfirmation": "อีเมลพร้อมลิงก์เฉพาะจะถูกส่งไปยังผู้ใช้เพื่อให้เปลี่ยนรหัสผ่านได้ ลิงก์จะหมดอายุหลังจากระยะเวลาที่กำหนด",
+        "passwordRecoverySentIfMatched": "หากข้อมูลที่ป้อนตรงกับบัญชีผู้ใช้ใด ๆ",
         "passwordStrengthLength": "ต้องมีความยาวอย่างน้อย {length} อักขระ",
         "passwordStrengthLetterCount": "ต้องมีอย่างน้อย {count} ตัวอักษร",
-        "passwordStrengthNumberCount": "ต้องมีอย่างน้อย {count} หลัก",
+        "passwordStrengthNumberCount": "ต้องมีตัวเลขอย่างน้อย {count} ตัว",
+        "passwordStrengthSpecialCharacterCount": "ต้องมีอักขระพิเศษอย่างน้อย {count} ตัว",
         "passwordStrengthBothCases": "ต้องมีตัวอักษรทั้งตัวพิมพ์ใหญ่และตัวพิมพ์เล็ก",
         "passwordWillBeSent": "รหัสผ่านจะถูกส่งไปยังที่อยู่อีเมลของผู้ใช้",
         "passwordChanged": "เปลี่ยนรหัสผ่านแล้ว",
         "userCantBeEmpty": "ชื่อผู้ใช้ต้องไม่ว่างเปล่า",
-        "wrongUsernamePassword": "ชื่อผู้ใช้ / รหัสผ่านไม่ถูกต้อง",
+        "wrongUsernamePassword": "ชื่อผู้ใช้/รหัสผ่านไม่ถูกต้อง",
+        "failedToLogIn": "เข้าสู่ระบบไม่สำเร็จ",
         "emailAddressCantBeEmpty": "ที่อยู่อีเมลต้องไม่ว่างเปล่า",
-        "userNameEmailAddressNotFound": "ไม่พบชื่อผู้ใช้ / ที่อยู่อีเมล",
-        "forbidden": "ห้ามโปรดลองในภายหลัง",
+        "userNameEmailAddressNotFound": "ไม่พบชื่อผู้ใช้/ที่อยู่อีเมล",
+        "forbidden": "ไม่อนุญาต โปรดลองอีกครั้งในภายหลัง",
         "uniqueLinkHasBeenSent": "URL เฉพาะถูกส่งไปยังที่อยู่อีเมลที่ระบุ",
         "passwordChangedByRequest": "เปลี่ยนรหัสผ่านแล้ว",
-        "setupSmtpBefore": "คุณต้องตั้งค่า [การตั้งค่า SMTP] ({url}) เพื่อให้ระบบสามารถส่งรหัสผ่านในอีเมลได้",
-        "userNameExists": "ชื่อผู้ใช้อยู่แล้ว",
-        "wrongCode": "รหัสผิด",
+        "setupSmtpBefore": "คุณต้องตั้งค่า[การตั้งค่า SMTP]({url})เพื่อให้ระบบสามารถส่งรหัสผ่านทางอีเมลได้",
+        "userNameExists": "มีชื่อผู้ใช้นี้อยู่แล้ว",
+        "loginError": "เกิดข้อผิดพลาด",
+        "wrongCode": "รหัสไม่ถูกต้อง",
         "codeIsRequired": "ต้องระบุรหัส",
+        "yourAuthenticationCode": "รหัสรับรองความถูกต้องของคุณ: {code}",
+        "choose2FaSmsPhoneNumber": "เลือกหมายเลขโทรศัพท์ที่จะใช้สำหรับ 2FA",
+        "choose2FaEmailAddress": "เลือกที่อยู่อีเมลที่จะใช้สำหรับ 2FA ขอแนะนำอย่างยิ่งให้ใช้ที่อยู่อีเมลที่ไม่ใช่ที่อยู่หลัก",
+        "enterCodeSentInEmail": "ป้อนรหัสที่ส่งไปยังที่อยู่อีเมลของคุณ",
+        "enterCodeSentBySms": "ป้อนรหัสที่ส่งทาง SMS ไปยังหมายเลขโทรศัพท์ของคุณ",
         "enterTotpCode": "ป้อนรหัสจากแอปตรวจสอบสิทธิ์ของคุณ",
-        "verifyTotpCode": "สแกน QR-code ด้วยแอพตรวจสอบสิทธิ์มือถือของคุณ หากคุณมีปัญหาในการสแกนคุณสามารถป้อนข้อมูลลับด้วยตนเอง หลังจาก",
+        "verifyTotpCode": "สแกนคิวอาร์โค้ดด้วยแอปตรวจสอบสิทธิ์บนมือถือของคุณ หากมีปัญหาในการสแกน คุณสามารถป้อนข้อมูลลับด้วยตนเองได้ หลังจากนั้นคุณจะเห็นรหัส 6 หลักในแอปพลิเคชันของคุณ ป้อนรหัสนี้ในฟิลด์ด้านล่าง",
         "generateAndSendNewPassword": "รหัสผ่านใหม่จะถูกสร้างและส่งไปยังที่อยู่อีเมลของผู้ใช้",
         "security2FaResetConfirmation": "แน่ใจไหมว่าต้องการรีเซ็ตการตั้งค่า 2FA ปัจจุบัน",
-        "auth2FARequiredHeader": "ต้องมีการรับรองความถูกต้อง 2 ปัจจัย",
+        "auth2FARequiredHeader": "ต้องมีการรับรองความถูกต้องแบบ 2 ปัจจัย",
         "auth2FARequired": "คุณต้องตั้งค่าการรับรองความถูกต้อง 2 ปัจจัย ใช้แอปพลิเคชันตรวจสอบสิทธิ์บนโทรศัพท์มือถือของคุณ (เช่น Google Authenticator)",
-        "ldapUserInEspoNotFound": "ไม่พบผู้ใช้ใน EspoCRM ติดต่อผู้ดูแลระบบของคุณเพื่อสร้างผู้ใช้"
+        "ldapUserInEspoNotFound": "ไม่พบผู้ใช้ใน EspoCRM ติดต่อผู้ดูแลระบบของคุณเพื่อสร้างผู้ใช้",
+        "passwordChangeRequestNotFound": "ไม่พบคำขอเปลี่ยนรหัสผ่าน คำขออาจหมดอายุแล้ว ลองเริ่มการกู้คืนรหัสผ่านใหม่จาก[หน้าเข้าสู่ระบบ]({url})",
+        "defaultTeamIsNotUsers": "ทีมเริ่มต้นควรเป็นหนึ่งในทีมของผู้ใช้"
     },
     "options": {
         "gender": {
@@ -124,21 +149,30 @@
         },
         "type": {
             "regular": "ปกติ",
-            "admin": "ธุรการ",
+            "admin": "ผู้ดูแลระบบ",
             "portal": "พอร์ทัล",
             "system": "ระบบ",
-            "super-admin": "ผู้ดูแลระบบขั้นสูง"
+            "super-admin": "ผู้ดูแลระบบขั้นสูง",
+            "api": "API"
         },
         "authMethod": {
-            "ApiKey": "คีย์ API"
+            "ApiKey": "คีย์ API",
+            "Hmac": "HMAC"
         }
     },
     "boolFilters": {
-        "onlyMyTeam": "เฉพาะทีมของฉัน"
+        "onlyMyTeam": "เฉพาะทีมของฉัน",
+        "onlyMe": "เฉพาะฉัน"
     },
     "presetFilters": {
-        "active": "คล่องแคล่ว",
+        "active": "ใช้งานอยู่",
         "activePortal": "พอร์ทัลใช้งานอยู่",
         "activeApi": "API ใช้งานอยู่"
+    },
+    "actions": {
+        "changePosition": "เปลี่ยนตำแหน่ง"
+    },
+    "strings": {
+        "revokeAllAuthenticationTokens": "เพิกถอนโทเค็นการตรวจสอบสิทธิ์ทั้งหมด"
     }
 }

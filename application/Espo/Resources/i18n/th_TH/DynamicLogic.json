@@ -11,18 +11,26 @@
             "greaterThanOrEquals": "มากกว่าหรือเท่ากับ",
             "lessThanOrEquals": "น้อยกว่าหรือเท่ากับ",
             "in": "ใน",
-            "notIn": "ไม่เข้า",
-            "inPast": "ในอดีต",
-            "inFuture": "คืออนาคต",
-            "isToday": "คือวันนี้",
-            "isTrue": "เป็นความจริง",
+            "notIn": "ไม่อยู่ใน",
+            "inPast": "เป็นอดีต",
+            "inFuture": "เป็นอนาคต",
+            "isToday": "เป็นวันนี้",
+            "isTrue": "เป็นจริง",
             "isFalse": "เป็นเท็จ",
-            "isEmpty": "มันว่างเปล่า",
+            "isEmpty": "ว่างเปล่า",
             "isNotEmpty": "ไม่ว่างเปล่า",
             "contains": "ประกอบด้วย",
             "has": "ประกอบด้วย",
-            "notContains": "ไม่มี",
-            "notHas": "ไม่มี"
+            "notContains": "ไม่ประกอบด้วย",
+            "notHas": "ไม่ประกอบด้วย",
+            "startsWith": "เริ่มต้นด้วย",
+            "endsWith": "ลงท้ายด้วย",
+            "matches": "ตรงกับ (reg exp)"
         }
+    },
+    "fields": {
+        "localField": "ฟิลด์ภายใน",
+        "foreignField": "ฟิลด์ปลายทาง",
+        "matchRequired": "ต้องตรงกัน"
     }
 }

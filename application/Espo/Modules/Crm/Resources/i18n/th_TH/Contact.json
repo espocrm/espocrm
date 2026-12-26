@@ -1,16 +1,16 @@
 {
     "fields": {
         "name": "ชื่อ",
-        "emailAddress": "อีเมล์",
-        "title": "ชื่อบัญชี",
+        "emailAddress": "อีเมล",
+        "title": "ตำแหน่งในบริษัทลูกค้า",
         "account": "ลูกค้า",
-        "accounts": "บัญชี",
+        "accounts": "ลูกค้า",
         "phoneNumber": "โทรศัพท์",
-        "accountType": "ประเภทบัญชี",
+        "accountType": "ประเภทลูกค้า",
         "doNotCall": "อย่าโทร",
         "address": "ที่อยู่",
-        "opportunityRole": "บทบาทของโอกาส",
-        "accountRole": "หัวข้อ",
+        "opportunityRole": "บทบาทในโอกาส",
+        "accountRole": "ตำแหน่งงาน",
         "description": "คำอธิบาย",
         "campaign": "แคมเปญ",
         "targetLists": "รายการเป้าหมาย",
@@ -18,10 +18,11 @@
         "portalUser": "ผู้ใช้พอร์ทัล",
         "hasPortalUser": "มีผู้ใช้พอร์ทัล",
         "originalLead": "ว่าที่ลูกค้าเดิม",
-        "acceptanceStatus": "สถานะการยอมรับ",
-        "accountIsInactive": "บัญชีไม่ได้ใช้งาน",
-        "acceptanceStatusMeetings": "สถานะการยอมรับ (การประชุม)",
-        "acceptanceStatusCalls": "สถานะการตอบรับ (การโทร)"
+        "acceptanceStatus": "สถานะการตอบรับ",
+        "accountIsInactive": "ลูกค้าไม่ใช้งาน",
+        "acceptanceStatusMeetings": "สถานะการตอบรับ (การประชุม)",
+        "acceptanceStatusCalls": "สถานะการตอบรับ (การโทร)",
+        "originalEmail": "อีเมลต้นฉบับ"
     },
     "links": {
         "opportunities": "โอกาส",
@@ -29,8 +30,8 @@
         "targetLists": "รายการเป้าหมาย",
         "campaignLogRecords": "บันทึกแคมเปญ",
         "campaign": "แคมเปญ",
-        "account": "บัญชี (หลัก)",
-        "accounts": "บัญชี",
+        "account": "ลูกค้า (หลัก)",
+        "accounts": "ลูกค้า",
         "casesPrimary": "เรื่อง (หลัก)",
         "tasksPrimary": "งาน (ขยาย)",
         "opportunitiesPrimary": "โอกาส (หลัก)",
@@ -44,12 +45,13 @@
     "options": {
         "opportunityRole": {
             "Decision Maker": "ผู้ตัดสินใจ",
-            "Evaluator": "ผู้ประเมิน"
+            "Evaluator": "ผู้ประเมิน",
+            "Influencer": "ผู้มีอิทธิพล"
         }
     },
     "presetFilters": {
         "portalUsers": "ผู้ใช้พอร์ทัล",
         "notPortalUsers": "ไม่ใช่ผู้ใช้พอร์ทัล",
-        "accountActive": "คล่องแคล่ว"
+        "accountActive": "ความสัมพันธ์ที่ใช้งานอยู่"
     }
 }

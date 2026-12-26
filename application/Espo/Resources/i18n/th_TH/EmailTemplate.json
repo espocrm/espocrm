@@ -2,12 +2,12 @@
     "fields": {
         "name": "ชื่อ",
         "status": "สถานะ",
-        "isHtml": "เป็น Html",
-        "body": "ร่างกาย",
+        "isHtml": "HTML",
+        "body": "เนื้อหา",
         "subject": "เรื่อง",
         "attachments": "ไฟล์แนบ",
-        "oneOff": "ครั้งเดียว",
-        "category": "ประเภท",
+        "oneOff": "ใช้ครั้งเดียว",
+        "category": "หมวดหมู่",
         "insertField": "ตัวยึดตำแหน่ง"
     },
     "labels": {
@@ -15,20 +15,26 @@
         "Info": "ข้อมูล",
         "Available placeholders": "ตัวยึดที่ใช้ได้"
     },
+    "options": {
+        "status": {
+            "Active": "ใช้งานอยู่",
+            "Inactive": "ไม่ใช้งาน"
+        }
+    },
     "messages": {
-        "infoText": "ตัวยึดที่ใช้ได้: \\ n \\ n {optOutUrl} & # 8211; URL สำหรับลิงก์ยกเลิกการสมัคร \\ n \\ n {optOutLink} & # 8211; ลิงค์ยกเลิกการสมัคร"
+        "infoText": "ตัวยึดตำแหน่งที่ใช้ได้:\n\n{optOutUrl} &#8211; URL สำหรับลิงก์ยกเลิกการสมัคร\n\n{optOutLink} &#8211; ลิงก์ยกเลิกการสมัคร"
     },
     "tooltips": {
-        "oneOff": "ตรวจสอบว่าคุณจะใช้เทมเพลตนี้เพียงครั้งเดียวหรือไม่ เช่น. สำหรับ Mass Email"
+        "oneOff": "เลือกหากคุณจะใช้เทมเพลตนี้เพียงครั้งเดียว เช่น สำหรับอีเมลจำนวนมาก"
     },
     "presetFilters": {
-        "actual": "ตามจริง"
+        "actual": "ใช้งานอยู่"
     },
     "placeholderTexts": {
-        "today": "วันนี้วันที่",
+        "today": "วันที่ของวันนี้",
         "now": "วันที่และเวลาปัจจุบัน",
         "currentYear": "ปีนี้",
         "optOutUrl": "URL สำหรับลิงก์ยกเลิกการสมัคร",
-        "optOutLink": "ลิงค์ยกเลิกการสมัคร"
+        "optOutLink": "ลิงก์ยกเลิกการสมัคร"
     }
 }

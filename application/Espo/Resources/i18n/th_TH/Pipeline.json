@@ -1,0 +1,22 @@
+{
+    "labels": {
+        "Create Pipeline": "สร้างไปป์ไลน์"
+    },
+    "fields": {
+        "order": "ลำดับ",
+        "status": "สถานะ",
+        "entityType": "ประเภทเอนทิตี",
+        "field": "ฟิลด์",
+        "isAvailableForAll": "ใช้ได้สำหรับทุกคน",
+        "color": "สี"
+    },
+    "links": {
+        "stages": "ขั้นตอน"
+    },
+    "options": {
+        "status": {
+            "Active": "ใช้งานอยู่",
+            "Inactive": "ไม่ใช้งาน"
+        }
+    }
+}

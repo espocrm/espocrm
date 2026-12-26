@@ -7,30 +7,32 @@
     },
     "fields": {
         "name": "ชื่อ",
-        "emailAddress": "อีเมล์",
-        "title": "หัวข้อ",
+        "emailAddress": "อีเมล",
+        "title": "ตำแหน่งงาน",
         "website": "เว็บไซต์",
         "phoneNumber": "โทรศัพท์",
-        "accountName": "ชื่อบัญชี",
+        "accountName": "ชื่อลูกค้า",
         "doNotCall": "อย่าโทร",
         "address": "ที่อยู่",
         "status": "สถานะ",
         "source": "ที่มา",
-        "opportunityAmount": "จำนวน",
-        "opportunityAmountConverted": "จำนวน (ขายแล้ว)",
+        "opportunityAmount": "มูลค่าโอกาส",
+        "opportunityAmountConverted": "มูลค่าโอกาส (แปลงแล้ว)",
         "description": "คำอธิบาย",
         "createdAccount": "ลูกค้า",
         "createdContact": "ผู้ติดต่อ",
         "createdOpportunity": "โอกาส",
-        "convertedAt": "ขายที่",
+        "convertedAt": "แปลงเมื่อ",
         "campaign": "แคมเปญ",
         "targetLists": "รายการเป้าหมาย",
         "targetList": "รายการเป้าหมาย",
         "industry": "อุตสาหกรรม",
-        "acceptanceStatus": "สถานะการยอมรับ",
-        "opportunityAmountCurrency": "โอกาสจำนวนสกุลเงิน",
-        "acceptanceStatusMeetings": "สถานะการยอมรับ (การประชุม)",
-        "acceptanceStatusCalls": "สถานะการตอบรับ (การโทร)"
+        "acceptanceStatus": "สถานะการตอบรับ",
+        "opportunityAmountCurrency": "สกุลเงินของมูลค่าโอกาส",
+        "acceptanceStatusMeetings": "สถานะการตอบรับ (การประชุม)",
+        "acceptanceStatusCalls": "สถานะการตอบรับ (การโทร)",
+        "originalEmail": "อีเมลต้นฉบับ",
+        "pipeline": "ไปป์ไลน์"
     },
     "links": {
         "targetLists": "รายการเป้าหมาย",
@@ -40,20 +42,21 @@
         "createdContact": "ผู้ติดต่อ",
         "createdOpportunity": "โอกาส",
         "cases": "เรื่อง",
-        "documents": "เอกสาร"
+        "documents": "เอกสาร",
+        "pipeline": "ไปป์ไลน์"
     },
     "options": {
         "status": {
             "New": "ใหม่",
-            "Assigned": "ที่ได้รับมอบหมาย",
-            "In Process": "ในกระบวนการ",
-            "Converted": "ขายแล้ว",
+            "Assigned": "มอบหมายแล้ว",
+            "In Process": "กำลังดำเนินการ",
+            "Converted": "แปลงแล้ว",
             "Recycled": "รีไซเคิล",
             "Dead": "ไม่เคลื่อนไหว"
         },
         "source": {
-            "Call": "โทร",
-            "Email": "อีเมล์",
+            "Call": "การโทร",
+            "Email": "อีเมล",
             "Existing Customer": "ลูกค้าปัจจุบัน",
             "Partner": "พันธมิตร",
             "Public Relations": "ประชาสัมพันธ์",
@@ -63,8 +66,8 @@
         }
     },
     "presetFilters": {
-        "active": "คล่องแคล่ว",
-        "actual": "ตามจริง",
-        "converted": "ขายแล้ว"
+        "active": "ใช้งานอยู่",
+        "actual": "เปิดอยู่",
+        "converted": "แปลงแล้ว"
     }
 }

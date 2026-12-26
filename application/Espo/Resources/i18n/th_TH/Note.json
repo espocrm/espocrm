@@ -9,33 +9,59 @@
         "type": "ประเภท",
         "isGlobal": "เป็น Global",
         "isInternal": "เป็นแบบภายใน (สำหรับผู้ใช้ภายใน)",
+        "isPinned": "ปักหมุดแล้ว",
         "related": "ที่เกี่ยวข้อง",
-        "createdByGender": "สร้างตามเพศ",
+        "createdByGender": "เพศของผู้สร้าง",
         "data": "ข้อมูล",
-        "number": "จำนวน"
+        "number": "หมายเลข"
     },
     "filters": {
         "all": "ทั้งหมด",
-        "posts": "กระทู้",
-        "updates": "อัปเดต"
+        "posts": "โพสต์",
+        "updates": "อัปเดต",
+        "activity": "กิจกรรม"
     },
     "options": {
         "targetType": {
-            "self": "กับตัวเอง",
-            "users": "สำหรับผู้ใช้เฉพาะ",
-            "teams": "สำหรับทีมใดทีมหนึ่ง",
-            "all": "ให้กับผู้ใช้ภายในทั้งหมด",
-            "portals": "สำหรับผู้ใช้พอร์ทัล"
+            "self": "ตนเอง",
+            "users": "ผู้ใช้",
+            "teams": "ทีม",
+            "all": "ผู้ใช้ภายในทั้งหมด",
+            "portals": "ผู้ใช้พอร์ทัล"
         },
         "type": {
-            "Post": "โพสต์"
+            "Post": "โพสต์",
+            "Create": "สร้าง",
+            "CreateRelated": "สร้างรายการที่เกี่ยวข้อง",
+            "Update": "อัปเดต",
+            "Status": "สถานะ",
+            "Assign": "มอบหมาย",
+            "Relate": "เชื่อมโยง",
+            "Unrelate": "ยกเลิกการเชื่อมโยง",
+            "EmailReceived": "ได้รับอีเมล",
+            "EmailSent": "ส่งอีเมลแล้ว"
         }
     },
+    "labels": {
+        "View Posts": "ดูโพสต์",
+        "View Attachments": "ดูไฟล์แนบ",
+        "View Activity": "ดูกิจกรรม",
+        "Pin": "ปักหมุด",
+        "Unpin": "เลิกปักหมุด",
+        "Pinned": "ปักหมุดแล้ว",
+        "Quote Reply": "ตอบกลับโดยอ้างอิงข้อความ"
+    },
     "messages": {
-        "writeMessage": "เขียนข้อความของคุณที่นี่"
+        "writeMessage": "เขียนข้อความของคุณที่นี่",
+        "pinnedMaxCountExceeded": "ไม่สามารถปักหมุดหมายเหตุเพิ่มได้ จำนวนสูงสุดที่อนุญาตคือ {count}"
     },
     "links": {
-        "superParent": "ผู้ปกครองระดับสูง",
+        "portals": "พอร์ทัล",
+        "attachments": "ไฟล์แนบ",
+        "superParent": "รายการหลักระดับบน",
         "related": "ที่เกี่ยวข้อง"
+    },
+    "otherFields": {
+        "to": "ถึง"
     }
 }

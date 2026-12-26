@@ -1,0 +1,25 @@
+{
+    "labels": {
+        "Create OAuthProvider": "สร้างผู้ให้บริการ OAuth"
+    },
+    "fields": {
+        "isActive": "ใช้งานอยู่",
+        "clientId": "รหัสไคลเอนต์",
+        "clientSecret": "ข้อมูลลับไคลเอนต์",
+        "authorizationEndpoint": "ปลายทางการอนุญาต",
+        "tokenEndpoint": "ปลายทางโทเค็น",
+        "authorizationRedirectUri": "URI เปลี่ยนเส้นทางการอนุญาต",
+        "scopes": "ขอบเขต",
+        "scopeSeparator": "ตัวคั่นขอบเขต",
+        "hasAccessToken": "มีโทเค็นการเข้าถึง",
+        "authorizationPrompt": "พรอมต์การอนุญาต",
+        "authorizationParams": "พารามิเตอร์การอนุญาต",
+        "authorizationPkce": "ใช้ PKCE"
+    },
+    "links": {
+        "accounts": "บัญชี"
+    },
+    "tooltips": {
+        "authorizationParams": "พารามิเตอร์คำค้นเพิ่มเติมที่จะส่งไปยังปลายทางการอนุญาต ระบุในรูปแบบ JSON"
+    }
+}

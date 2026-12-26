@@ -1,9 +1,9 @@
 {
     "labels": {
         "Create KnowledgeBaseArticle": "สร้างบทความ",
-        "Any": "ๆ",
+        "Any": "ใดก็ได้",
         "Send in Email": "ส่งในอีเมล",
-        "Move Up": "ขยับขึ้น",
+        "Move Up": "ย้ายขึ้น",
         "Move Down": "ย้ายลง",
         "Move to Top": "ย้ายไปด้านบน",
         "Move to Bottom": "ย้ายไปด้านล่าง"
@@ -16,10 +16,12 @@
         "publishDate": "วันที่เผยแพร่",
         "expirationDate": "วันหมดอายุ",
         "description": "คำอธิบาย",
-        "body": "ร่างกาย",
+        "body": "เนื้อหา",
         "categories": "หมวดหมู่",
         "language": "ภาษา",
-        "portals": "พอร์ทัล"
+        "portals": "พอร์ทัล",
+        "bodyPlain": "เนื้อหา (ข้อความธรรมดา)",
+        "isHtml": "HTML"
     },
     "links": {
         "cases": "เรื่อง",

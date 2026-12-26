@@ -6,20 +6,36 @@
         "subscribeToTargetList": "สมัครสมาชิกรายการเป้าหมาย",
         "subscribeContactToTargetList": "สมัครผู้ติดต่อหากมีอยู่",
         "targetList": "รายการเป้าหมาย",
-        "fieldList": "ช่อง Payload",
+        "fieldList": "ฟิลด์ Payload",
+        "optInConfirmation": "การเลือกใช้แบบยืนยันสองขั้น",
         "optInConfirmationEmailTemplate": "เทมเพลตอีเมลยืนยันการเลือกใช้",
         "optInConfirmationLifetime": "อายุการยืนยันการเลือกใช้ (ชั่วโมง)",
         "optInConfirmationSuccessMessage": "ข้อความที่จะแสดงหลังจากการยืนยันการเลือกใช้",
-        "leadSource": "แหล่งที่มาของลูกค้าเป้าหมาย",
+        "leadSource": "แหล่งที่มาของว่าที่ลูกค้า",
         "apiKey": "คีย์ API",
         "targetTeam": "ทีมเป้าหมาย",
-        "exampleRequestMethod": "วิธี",
-        "exampleRequestPayload": "น้ำหนักบรรทุก",
+        "exampleRequestMethod": "วิธีการ",
+        "exampleRequestUrl": "URL",
+        "exampleRequestPayload": "Payload",
+        "exampleRequestHeaders": "ส่วนหัว",
         "createLeadBeforeOptInConfirmation": "สร้างว่าที่ลูกค้าก่อนยืนยัน",
-        "skipOptInConfirmationIfSubscribed": "ข้ามการยืนยันหากลูกค้าเป้าหมายอยู่ในรายการเป้าหมายแล้ว",
+        "skipOptInConfirmationIfSubscribed": "ข้ามการยืนยันหากว่าที่ลูกค้าอยู่ในรายการเป้าหมายแล้ว",
         "smtpAccount": "บัญชี SMTP",
         "inboundEmail": "บัญชีอีเมลกลุ่ม",
-        "duplicateCheck": "ตรวจสอบซ้ำ"
+        "duplicateCheck": "ตรวจสอบซ้ำ",
+        "phoneNumberCountry": "รหัสโทรศัพท์ประเทศ",
+        "fieldParams": "พารามิเตอร์ฟิลด์",
+        "formId": "ID แบบฟอร์ม",
+        "formEnabled": "เว็บฟอร์ม",
+        "formUrl": "URL แบบฟอร์ม",
+        "formTitle": "หัวข้อแบบฟอร์ม",
+        "formTheme": "ธีมแบบฟอร์ม",
+        "formSuccessText": "ข้อความที่จะแสดงหลังจากส่งแบบฟอร์ม",
+        "formText": "ข้อความที่จะแสดงบนแบบฟอร์ม",
+        "formSuccessRedirectUrl": "URL ที่จะเปลี่ยนเส้นทางไปหลังจากส่งแบบฟอร์ม",
+        "formLanguage": "ภาษาที่ใช้บนแบบฟอร์ม",
+        "formFrameAncestors": "โฮสต์ที่อนุญาตให้ฝังแบบฟอร์ม",
+        "formCaptcha": "ใช้ Captcha"
     },
     "links": {
         "targetList": "รายการเป้าหมาย",
@@ -30,10 +46,12 @@
         "logRecords": "บันทึก"
     },
     "labels": {
-        "Create LeadCapture": "สร้างจุดเริ่มต้น",
+        "Create LeadCapture": "สร้างจุดรับข้อมูล",
         "Generate New API Key": "สร้างคีย์ API ใหม่",
-        "Request": "ขอ",
-        "Confirm Opt-In": "ยืนยันการเลือกใช้"
+        "Request": "คำขอ",
+        "Confirm Opt-In": "ยืนยันการเลือกใช้",
+        "Generate New Form ID": "สร้าง ID แบบฟอร์มใหม่",
+        "Web Form": "เว็บฟอร์ม"
     },
     "messages": {
         "generateApiKey": "สร้างคีย์ API ใหม่",
@@ -41,6 +59,7 @@
         "optInIsConfirmed": "ยืนยันการเลือกใช้แล้ว"
     },
     "tooltips": {
+        "formCaptcha": "หากต้องการใช้ Captcha คุณต้องกำหนดค่าที่ **การดูแลระบบ** > **การผสานรวม**",
         "optInConfirmationSuccessMessage": "รองรับ Markdown"
     }
 }

@@ -3,11 +3,13 @@
         "name": "ชื่อ",
         "logo": "โลโก้",
         "companyLogo": "โลโก้",
+        "url": "URL",
         "portalRoles": "บทบาท",
         "isActive": "ใช้งานอยู่",
         "isDefault": "เป็นค่าเริ่มต้น",
         "tabList": "รายการแท็บ",
-        "quickCreateList": "สร้างรายการด่วน",
+        "applicationName": "ชื่อแอปพลิเคชัน",
+        "quickCreateList": "รายการสร้างด่วน",
         "theme": "ธีม",
         "language": "ภาษา",
         "dashboardLayout": "เค้าโครงแดชบอร์ด",
@@ -17,17 +19,21 @@
         "weekStart": "วันแรกของสัปดาห์",
         "defaultCurrency": "สกุลเงินเริ่มต้น",
         "layoutSet": "ชุดเค้าโครง",
+        "authenticationProvider": "ผู้ให้บริการการรับรองความถูกต้อง",
         "customUrl": "URL ที่กำหนดเอง",
-        "customId": "รหัสที่กำหนดเอง"
+        "customId": "ID ที่กำหนดเอง",
+        "authTokenLifetime": "อายุการใช้งานโทเค็นการตรวจสอบสิทธิ์ (ชั่วโมง)",
+        "authTokenMaxIdleTime": "เวลาไม่ใช้งานสูงสุดของโทเค็นการตรวจสอบสิทธิ์ (ชั่วโมง)"
     },
     "links": {
         "users": "ผู้ใช้",
         "portalRoles": "บทบาท",
         "layoutSet": "ชุดเค้าโครง",
+        "authenticationProvider": "ผู้ให้บริการการรับรองความถูกต้อง",
         "notes": "หมายเหตุ"
     },
     "tooltips": {
-        "layoutSet": "ให้ความสามารถในการมีเลย์เอาต์ที่แตกต่างจากแบบมาตรฐาน",
+        "layoutSet": "ให้ความสามารถในการมีเค้าโครงที่แตกต่างจากแบบมาตรฐาน",
         "portalRoles": "บทบาทพอร์ทัลที่ระบุจะถูกนำไปใช้กับผู้ใช้ทั้งหมดของพอร์ทัลนี้"
     },
     "labels": {

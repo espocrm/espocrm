@@ -3,41 +3,41 @@
         "name": "ชื่อ",
         "account": "ลูกค้า",
         "stage": "ขั้นตอน",
-        "amount": "จำนวน",
-        "probability": "ความน่าจะเป็น%",
-        "leadSource": "แหล่งที่มาของลูกค้าเป้าหมาย",
+        "amount": "มูลค่า",
+        "probability": "ความน่าจะเป็น, %",
+        "leadSource": "แหล่งที่มาของว่าที่ลูกค้า",
         "doNotCall": "อย่าโทร",
         "closeDate": "วันที่ปิด",
         "contacts": "ผู้ติดต่อ",
-        "contact": "ติดต่อ (หลัก)",
+        "contact": "ผู้ติดต่อ (หลัก)",
         "description": "คำอธิบาย",
-        "amountConverted": "จำนวนเงิน (ขายแล้ว)",
-        "amountWeightedConverted": "จำนวนเงินที่ถ่วงน้ำหนัก",
+        "amountConverted": "มูลค่า (แปลงแล้ว)",
+        "amountWeightedConverted": "มูลค่าถ่วงน้ำหนัก",
         "campaign": "แคมเปญ",
         "originalLead": "ว่าที่ลูกค้าเดิม",
-        "amountCurrency": "จำนวนสกุลเงิน",
-        "contactRole": "บทบาทการติดต่อ",
-        "lastStage": "ด่านสุดท้าย"
+        "amountCurrency": "สกุลเงินของมูลค่า",
+        "contactRole": "บทบาทผู้ติดต่อ",
+        "lastStage": "ขั้นตอนล่าสุด"
     },
     "links": {
         "contacts": "ผู้ติดต่อ",
-        "contact": "ติดต่อ (หลัก)",
+        "contact": "ผู้ติดต่อ (หลัก)",
         "documents": "เอกสาร",
         "campaign": "แคมเปญ",
         "originalLead": "ว่าที่ลูกค้าเดิม"
     },
     "options": {
         "stage": {
-            "Prospecting": "การสำรวจ",
-            "Qualification": "ตรวจความเหมาะสม",
+            "Prospecting": "การค้นหาลูกค้า",
+            "Qualification": "การคัดกรองคุณสมบัติ",
             "Proposal": "ข้อเสนอ",
             "Negotiation": "การเจรจาต่อรอง",
             "Needs Analysis": "การวิเคราะห์ความต้องการ",
-            "Value Proposition": "ข้อเสนอที่มีค่า",
-            "Id. Decision Makers": "Id. ผู้มีอำนาจตัดสินใจ",
+            "Value Proposition": "การนำเสนอคุณค่า",
+            "Id. Decision Makers": "ระบุผู้มีอำนาจตัดสินใจ",
             "Perception Analysis": "การวิเคราะห์การรับรู้",
-            "Proposal/Price Quote": "ข้อเสนอ / ใบเสนอราคา",
-            "Negotiation/Review": "การเจรจาต่อรอง / ทบทวน",
+            "Proposal/Price Quote": "ข้อเสนอ/ใบเสนอราคา",
+            "Negotiation/Review": "การเจรจาต่อรอง/ทบทวน",
             "Closed Won": "ปิดการขายสำเร็จ",
             "Closed Lost": "ไม่สำเร็จ"
         }
@@ -48,6 +48,6 @@
     "presetFilters": {
         "open": "เปิด",
         "won": "ชนะ",
-        "lost": "สูญหาย"
+        "lost": "แพ้"
     }
 }

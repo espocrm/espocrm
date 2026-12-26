@@ -5,8 +5,8 @@
         "EmailTemplates": "เทมเพลตอีเมล"
     },
     "fields": {
-        "order": "ใบสั่ง",
-        "childList": "รายชื่อเด็ก"
+        "order": "ลำดับ",
+        "childList": "รายการย่อย"
     },
     "links": {
         "emailTemplates": "เทมเพลตอีเมล"

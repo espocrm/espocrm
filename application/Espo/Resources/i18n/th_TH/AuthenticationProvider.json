@@ -1,0 +1,8 @@
+{
+    "fields": {
+        "method": "วิธีการ"
+    },
+    "labels": {
+        "Create AuthenticationProvider": "สร้างผู้ให้บริการ"
+    }
+}

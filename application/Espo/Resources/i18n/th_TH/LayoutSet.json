@@ -1,9 +1,9 @@
 {
     "fields": {
-        "layoutList": "เลย์เอาต์"
+        "layoutList": "เค้าโครง"
     },
     "labels": {
         "Create LayoutSet": "สร้างชุดเค้าโครง",
-        "Edit Layouts": "แก้ไขเลย์เอาต์"
+        "Edit Layouts": "แก้ไขเค้าโครง"
     }
 }

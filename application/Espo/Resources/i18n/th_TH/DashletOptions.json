@@ -1,8 +1,8 @@
 {
     "fields": {
         "title": "หัวข้อ",
-        "dateFrom": "วันที่จาก",
-        "dateTo": "วันที่ถึง",
+        "dateFrom": "ตั้งแต่วันที่",
+        "dateTo": "ถึงวันที่",
         "autorefreshInterval": "ช่วงเวลารีเฟรชอัตโนมัติ",
         "displayRecords": "แสดงบันทึก",
         "isDoubleHeight": "ความสูง 2x",
@@ -12,20 +12,28 @@
         "entityType": "ประเภทเอนทิตี",
         "primaryFilter": "ตัวกรองหลัก",
         "boolFilterList": "ตัวกรองเพิ่มเติม",
-        "sortBy": "คำสั่งซื้อ (ฟิลด์)",
-        "sortDirection": "คำสั่ง (ทิศทาง)",
+        "sortBy": "เรียงตาม",
+        "sortDirection": "ทิศทางการเรียง",
         "expandedLayout": "เค้าโครง",
-        "skipOwn": "อย่าแสดงบันทึกของตัวเอง",
-        "dateFilter": "ตัวกรองวันที่"
+        "skipOwn": "ไม่แสดงบันทึกของตนเอง",
+        "url": "URL",
+        "dateFilter": "ตัวกรองวันที่",
+        "text": "ข้อความ",
+        "folder": "โฟลเดอร์",
+        "includeShared": "รวมรายการที่แชร์"
     },
     "options": {
         "mode": {
-            "agendaWeek": "สัปดาห์ (วาระการประชุม)",
+            "agendaWeek": "สัปดาห์ (กำหนดการ)",
             "basicWeek": "สัปดาห์",
             "month": "เดือน",
             "basicDay": "วัน",
-            "agendaDay": "วัน (วาระการประชุม)",
+            "agendaDay": "วัน (กำหนดการ)",
             "timeline": "เส้นเวลา"
+        },
+        "sortDirection": {
+            "asc": "จากน้อยไปมาก",
+            "desc": "จากมากไปน้อย"
         }
     },
     "messages": {
@@ -33,5 +41,9 @@
     },
     "tooltips": {
         "skipOwn": "การดำเนินการที่ทำโดยบัญชีผู้ใช้ของคุณจะไม่ปรากฏขึ้น"
+    },
+    "otherFields": {
+        "soft": "สีอ่อน",
+        "small": "ตัวอักษรขนาดเล็ก"
     }
 }
