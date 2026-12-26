@@ -143,6 +143,8 @@ export default class extends View {
 
         const model = this.model = new Model();
         model.entityType = model.name = 'User';
+        // Prevents a redundant re-render, causing focus loss, once a password is entered.
+        model.set('passwordPreview', null);
 
         this.createView('password', 'views/user/fields/password', {
             model: model,
