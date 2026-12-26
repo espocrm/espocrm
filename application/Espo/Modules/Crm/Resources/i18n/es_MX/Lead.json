@@ -8,7 +8,7 @@
     "fields": {
         "name": "Nombre",
         "emailAddress": "Correo electrónico",
-        "title": "Título",
+        "title": "Cargo",
         "website": "Sitio Web",
         "phoneNumber": "Teléfono",
         "accountName": "Nombre de Cuenta",
@@ -27,9 +27,9 @@
         "targetLists": "Listas de Intereses",
         "targetList": "Lista de Intereses",
         "industry": "Industria",
-        "acceptanceStatus": "Estatus de Aprobación",
+        "acceptanceStatus": "Estatus de Aceptación",
         "opportunityAmountCurrency": "Moneda del Importe de la Oportunidad",
-        "acceptanceStatusMeetings": "Estatus de Aceptación (Presentaciones)",
+        "acceptanceStatusMeetings": "Estatus de Aceptación (Reuniones)",
         "acceptanceStatusCalls": "Estatus de Aceptación (Llamadas)",
         "originalEmail": "Correo original",
         "pipeline": "Pipeline"
@@ -50,7 +50,7 @@
             "New": "Nuevo",
             "Assigned": "Asignado",
             "In Process": "En Proceso",
-            "Converted": "Convertidos",
+            "Converted": "Convertido",
             "Recycled": "Reciclado",
             "Dead": "Muerto"
         },
@@ -67,7 +67,7 @@
     },
     "presetFilters": {
         "active": "Activo",
-        "actual": "Actuales",
+        "actual": "Abiertos",
         "converted": "Convertidos"
     }
 }

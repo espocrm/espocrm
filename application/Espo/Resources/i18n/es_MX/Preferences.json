@@ -37,7 +37,7 @@
         "doNotFillAssignedUserIfNotRequired": "No pre-llenar el usuario asignado al crear un registro",
         "followEntityOnStreamPost": "Seguimiento-automático del registro al publicarlo en el Flujo",
         "followCreatedEntities": "Seguimiento-automático de los registros creados",
-        "followCreatedEntityTypeList": "Seguimiento-automático de los registros de tipos de entidad específicos",
+        "followCreatedEntityTypeList": "Seguimiento-automático de los registros creados de tipos de entidad específicos",
         "followAsCollaborator": "Seguir automáticamente al ser agregado como colaborador",
         "emailUseExternalClient": "Use un cliente externo de correo",
         "textSearchStoringDisabled": "Deshabilitar el almacenamiento del filtro de texto",

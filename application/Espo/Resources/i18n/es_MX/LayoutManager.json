@@ -1,6 +1,6 @@
 {
     "fields": {
-        "width": "Ancho (%)",
+        "width": "Ancho",
         "link": "Enlace",
         "notSortable": "No ordenable",
         "align": "Alinear",

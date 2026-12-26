@@ -41,7 +41,7 @@
         }
     },
     "tooltips": {
-        "portals": "El Artículo estará disponible sólo en algunos portales."
+        "portals": "El Artículo estará disponible sólo en los portales especificados."
     },
     "presetFilters": {
         "published": "Publicado"

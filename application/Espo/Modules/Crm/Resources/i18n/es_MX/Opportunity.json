@@ -3,7 +3,7 @@
         "name": "Nombre",
         "account": "Cuenta",
         "stage": "Etapa",
-        "amount": "Cantidad",
+        "amount": "Importe",
         "probability": "Probabilidad, %",
         "leadSource": "Fuente de la Referencia",
         "doNotCall": "No Llamar",
@@ -11,11 +11,11 @@
         "contacts": "Contactos",
         "contact": "Contacto (Primario)",
         "description": "Descripción",
-        "amountConverted": "Cantidad (convertido)",
-        "amountWeightedConverted": "Cantidad Ponderada",
+        "amountConverted": "Importe (convertido)",
+        "amountWeightedConverted": "Importe Ponderado",
         "campaign": "Campaña",
         "originalLead": "Referencia original",
-        "amountCurrency": "Moneda de la Cantidad",
+        "amountCurrency": "Moneda del Importe",
         "contactRole": "Rol del Contacto",
         "lastStage": "Última Etapa"
     },
@@ -48,6 +48,6 @@
     "presetFilters": {
         "open": "Abiertos",
         "won": "Ganados",
-        "lost": "Perdido"
+        "lost": "Perdidos"
     }
 }

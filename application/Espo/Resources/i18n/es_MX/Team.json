@@ -19,7 +19,7 @@
     "tooltips": {
         "workingTimeCalendar": "Se aplicará un calendario a los usuarios que tengan este equipo configurado como Equipo predeterminado.",
         "layoutSet": "Proporciona la capacidad de tener diseños que difieran de los estándar. El Conjunto de diseño se aplicará a los usuarios que tengan este equipo configurado como Equipo predeterminado.",
-        "roles": "Todos los usuarios de este equipo tendrán acceso a la configuración desde los roles seleccionados",
+        "roles": "Roles de acceso. Los usuarios de este equipo obtienen el nivel de control de acceso de los roles especificados.",
         "positionList": "Posiciones disponibles en este equipo. Por ejemplo Vendedor, Gerente."
     },
     "labels": {

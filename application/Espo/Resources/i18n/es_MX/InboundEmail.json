@@ -17,7 +17,7 @@
         "caseDistribution": "Distribución de Casos",
         "replyEmailTemplate": "Plantilla de Respuesta de Correo",
         "replyFromAddress": "Responder de (Dirección)",
-        "replyToAddress": "Responder a la Dirección",
+        "replyToAddress": "Responder a (Dirección)",
         "replyFromName": "Responder de (Nombre)",
         "targetUserPosition": "Posición del Usuario objetivo",
         "fetchSince": "Obtener Desde",

@@ -12,7 +12,7 @@
         "leads": "Referencias",
         "reminders": "Recordatorios",
         "account": "Cuenta",
-        "acceptanceStatus": "Estatus de aprobación",
+        "acceptanceStatus": "Estatus de Aceptación",
         "dateStartDate": "Fecha de Inicio (todo el día)",
         "dateEndDate": "Fecha de fin (todo el día)",
         "isAllDay": "Es todo el día",
@@ -23,13 +23,13 @@
     },
     "options": {
         "status": {
-            "Planned": "Planeadas",
+            "Planned": "Planeada",
             "Held": "Realizada",
             "Not Held": "No Realizada"
         },
         "acceptanceStatus": {
             "None": "Ninguno",
-            "Accepted": "Aprobado",
+            "Accepted": "Aceptado",
             "Declined": "Rechazado",
             "Tentative": "Tentativa"
         }
@@ -39,7 +39,7 @@
         "setNotHeld": "Marcar como No Realizada"
     },
     "labels": {
-        "Create Meeting": "Crear Presentación",
+        "Create Meeting": "Crear Reunión",
         "Set Held": "Marcar como Realizada",
         "Set Not Held": "Marcar como No Realizada",
         "Send Invitations": "Enviar Invitaciones",

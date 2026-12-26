@@ -20,7 +20,7 @@
         "account": "Cuenta",
         "contact": "Contacto (Primario)",
         "Contacts": "Contactos",
-        "meetings": "Presentaciones",
+        "meetings": "Reuniones",
         "calls": "Llamadas",
         "tasks": "Tareas",
         "emails": "Correos",
@@ -33,7 +33,7 @@
             "New": "Nuevo",
             "Assigned": "Asignado",
             "Pending": "Pendiente",
-            "Closed": "Cerrados",
+            "Closed": "Cerrado",
             "Rejected": "Rechazado",
             "Duplicate": "Duplicado"
         },

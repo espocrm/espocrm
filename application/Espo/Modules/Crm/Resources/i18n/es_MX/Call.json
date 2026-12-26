@@ -13,12 +13,12 @@
         "leads": "Referencias",
         "reminders": "Recordatorios",
         "account": "Cuenta",
-        "acceptanceStatus": "Estatus de Aprobación",
+        "acceptanceStatus": "Estatus de Aceptación",
         "uid": "UID"
     },
     "options": {
         "status": {
-            "Planned": "Planeadas",
+            "Planned": "Planeada",
             "Held": "Realizada",
             "Not Held": "No Realizada"
         },
@@ -28,7 +28,7 @@
         },
         "acceptanceStatus": {
             "None": "Ninguno",
-            "Accepted": "Aprobado",
+            "Accepted": "Aceptado",
             "Declined": "Rechazado",
             "Tentative": "Tentativa"
         }
