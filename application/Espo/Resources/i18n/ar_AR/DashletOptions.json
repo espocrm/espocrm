@@ -13,8 +13,9 @@
         "primaryFilter": "عامل التصفية الأساسي",
         "boolFilterList": "مرشحات إضافية",
         "expandedLayout": "تَخطِيط",
+        "dateFilter": "مرشح التاريخ",
         "skipOwn": "لا تظهر السجلات الخاصة",
-        "dateFilter": "مرشح التاريخ"
+        "url": "URL"
     },
     "options": {
         "mode": {

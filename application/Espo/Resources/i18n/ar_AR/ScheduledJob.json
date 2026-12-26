@@ -9,8 +9,8 @@
         "log": "السجل"
     },
     "labels": {
-        "As often as possible": "كلما كان ذلك ممكنا",
-        "Create ScheduledJob": "إنشاء مهمة مجدولة"
+        "Create ScheduledJob": "إنشاء مهمة مجدولة",
+        "As often as possible": "كلما كان ذلك ممكنا"
     },
     "options": {
         "job": {

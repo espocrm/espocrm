@@ -30,6 +30,8 @@
         },
         "type": {
             "Contract": "عقد",
+            "NDA": "NDA",
+            "EULA": "EULA",
             "License Agreement": "اتفاقية الترخيص"
         }
     },

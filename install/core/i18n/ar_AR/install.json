@@ -1,6 +1,5 @@
 {
     "labels": {
-        "headerTitle": "تركيب EspoCRM",
         "Main page title": "مرحبا بكم في EspoCRM",
         "Start page title": "اتفاقية الترخيص",
         "Step1 page title": "اتفاقية الترخيص",
@@ -20,8 +19,11 @@
         "forum": "المنتدى",
         "Installation Guide": "دليل التثبيت",
         "admin": "مسؤول",
+        "localhost": "localhost",
+        "port": "3306",
         "Locale": "محلي",
         "Outbound Email Configuration": "إعدادات البريد الإلكتروني الصادر",
+        "SMTP": "SMTP",
         "Start": "إبدأ",
         "Back": "الرجوع",
         "Next": "التالي",
@@ -29,22 +31,22 @@
         "Re-check": "إعادة الفحص",
         "Version": "الإصدار",
         "Test settings": "فحص الإتصال",
-        "Database Settings Description": "أدخل معلومات اتصال قاعدة بيانات ميسكل (اسم المضيف واسم المستخدم وكلمة المرور). يمكنك تحديد منفذ وحدة الخدمة لاسم المضيف مثل  localhost:3306.",
         "Install": "تثبيت",
-        "SetupConfirmation page title": "متطلبات النظام",
-        "PHP Configuration": "إعدادات PHP",
-        "MySQL Configuration": "إعدادات قاعدة البيانات",
-        "Permission Requirements": "أذونات",
         "Configuration Instructions": "تعليمات التكوين",
         "phpVersion": "إصدار الـPHP",
         "dbHostName": "اسم المضيف",
         "dbName": "اسم قاعدة البيانات",
         "dbUserName": "اسم مستخدم قاعدة البيانات",
         "OK": "حسنا",
+        "SetupConfirmation page title": "متطلبات النظام",
+        "PHP Configuration": "إعدادات PHP",
+        "MySQL Configuration": "إعدادات قاعدة البيانات",
+        "Permission Requirements": "أذونات",
         "Success": "النجاح",
         "Fail": "يفشل",
         "is recommended": "موصى به",
         "extension is missing": "التمديد مفقود",
+        "headerTitle": "تركيب EspoCRM",
         "Crontab setup instructions": "بدون تشغيل رسائل البريد الإلكتروني الواردة المجدولة ، لن تعمل الإشعارات والتذكيرات. هنا يمكنك قراءة {SETUP_INSTRUCTIONS}.",
         "Setup instructions": "تعليمات الإعداد"
     },
@@ -83,11 +85,9 @@
         "1045": "الوصول مرفوض للمستخدم",
         "1049": "قاعدة بيانات غير معروفة",
         "2005": "خادم مضيف MySQL غير معروف",
-        "Bad init Permission": "تم رفض الإذن للدليل \"{*}\". يرجى تعيين 775 لـ \"{*}\" أو فقط تنفيذ هذا الأمر في المحطة <pre> <b> {C} </b> </pre> هل العملية غير مسموح بها؟ جرب هذا: {CSU}",
         "Some errors occurred!": "وقعت بعض الأخطاء!",
         "phpVersion": "أصدار الـ PHP الخاص بك لا يدعم بواسطة EngazMedia EspoCRM, يرجي التحديث إلي {minVersion} علي الأقل",
         "requiredMysqlVersion": "إصدار MySQL الخاص بك غير مدعوم من قِبل EngazMedia EspoCRM ، يرجى التحديث إلى {minVersion} على الأقل",
-        "requiredMariadbVersion": "إصدار MariaDB الخاص بك غير مدعوم من قبل EspoCRM ، يرجى التحديث إلى MariaDB {minVersion} على الأقل",
         "The PHP extension was not found...": "خطأ PHP: لم يتم العثور على الامتداد <b> {extName} </ b>.",
         "All Settings correct": "جميع الإعدادات صحيحة",
         "Failed to connect to database": "فشل الاتصال بقاعدة البيانات",
@@ -99,22 +99,25 @@
         "applySett error": "تطبيق خطأ",
         "buildDatabase error": "خطأ في بناء قاعدة البيانات",
         "createUser error": "خطأ في إنشاء مستخدم",
-        "Ajax failed": "حدث خطأ غير متوقع",
+        "checkAjaxPermission error": "checkAjaxPermission error",
         "Cannot create user": "لا تستطيع انشاء مستخدم",
         "Permission denied": "الإذن مرفوض",
         "Permission denied to": "الإذن مرفوض",
-        "permissionInstruction": "<br> شغّل هذا الأمر في Terminal: <pre> <b> \"{C}\" </b> </pre>",
-        "operationNotPermitted": "العملية غير مسموح بها؟ جرب هذا: <br> <br> {CSU}",
         "Can not save settings": "لا يمكن حفظ الإعدادات",
         "Cannot save preferences": "لا يمكن حفظ التفضيلات",
         "Thousand Separator and Decimal Mark equal": "لا يمكن أن يكون الفاصل والعلامة العشرية متساويين",
         "extension": "امتداد {0} مفقود",
         "option": "القيمة الموصى بها هي {0}",
-        "mysqlSettingError": "EspoCRM يحتاج إلى إعدادات قاعدة البيانات \"{NAME}\" لتُصبح {VALUE}"
+        "mysqlSettingError": "EspoCRM يحتاج إلى إعدادات قاعدة البيانات \"{NAME}\" لتُصبح {VALUE}",
+        "requiredMariadbVersion": "إصدار MariaDB الخاص بك غير مدعوم من قبل EspoCRM ، يرجى التحديث إلى MariaDB {minVersion} على الأقل",
+        "Ajax failed": "حدث خطأ غير متوقع",
+        "permissionInstruction": "<br> شغّل هذا الأمر في Terminal: <pre> <b> \"{C}\" </b> </pre>",
+        "operationNotPermitted": "العملية غير مسموح بها؟ جرب هذا: <br> <br> {CSU}"
     },
     "options": {
         "db driver": {
-            "mysqli": "MySQLi\n"
+            "mysqli": "MySQLi\n",
+            "pdo_mysql": "PDO MySQL"
         },
         "modRewriteTitle": {
             "apache": "<h3> خطأ API: EspoCRM API غير متوفر. </ h3> <br> قم بالخطوات الضرورية فقط. بعد كل خطوة تحقق من حل المشكلة.",
@@ -135,11 +138,11 @@
     "systemRequirements": {
         "requiredPhpVersion": "إصدار PHP",
         "requiredMysqlVersion": "نسخة MySQL ",
-        "requiredMariadbVersion": "إصدار MariaDB",
         "host": "اسم الامستضيف",
         "dbname": "اسم قاعدة البيانات",
         "user": "اسم المستخدم",
         "writable": "للكتابة",
-        "readable": "للقرأة"
+        "readable": "للقرأة",
+        "requiredMariadbVersion": "إصدار MariaDB"
     }
 }

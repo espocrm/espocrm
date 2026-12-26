@@ -22,7 +22,6 @@
         "createdAccount": "الحساب",
         "createdContact": "اتصل",
         "createdOpportunity": "الصفقات",
-        "convertedAt": "تم التحويل عند",
         "campaign": "الحملة",
         "targetLists": "القوائم الهدف",
         "targetList": "القائمة الهدف",
@@ -30,7 +29,8 @@
         "acceptanceStatus": "حالة القبول",
         "opportunityAmountCurrency": "قيمة عملة الصفقة",
         "acceptanceStatusMeetings": "حالة القبول (اجتماعات)",
-        "acceptanceStatusCalls": "حالة القبول (المكالمات)"
+        "acceptanceStatusCalls": "حالة القبول (المكالمات)",
+        "convertedAt": "تم التحويل عند"
     },
     "links": {
         "targetLists": "القوائم الهدف",

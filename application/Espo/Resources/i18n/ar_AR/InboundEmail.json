@@ -2,7 +2,6 @@
     "fields": {
         "name": "الاسم",
         "emailAddress": "عنوان البريد الإلكتروني",
-        "team": "الفريق المستهدف",
         "status": "حالة",
         "assignToUser": "مخصصة لمستخدم",
         "host": "المستضيف",
@@ -11,7 +10,6 @@
         "port": "منفذ",
         "monitoredFolders": "المجلدات المراقبة",
         "trashFolder": "ملف المهملات",
-        "security": "حماية",
         "createCase": "إنشاء تذكرة",
         "reply": "رد آلي",
         "caseDistribution": "توزيع التذاكر",
@@ -22,34 +20,36 @@
         "targetUserPosition": "استهدف وظيفة المستخدم",
         "fetchSince": "الجلب منذ ذلك الحين",
         "addAllTeamUsers": "لكل أعضاء الفريق",
+        "team": "الفريق المستهدف",
         "teams": "الفرق",
         "sentFolder": "المجلد المرسل",
         "storeSentEmails": "تخزين رسائل البريد الإلكتروني المرسلة",
-        "keepFetchedEmailsUnread": "إبقاء رسائل البريد الإلكتروني التي تم جلبها غير مقروءة",
-        "useImap": "إحضار رسائل البريد الإلكتروني",
         "useSmtp": "استخدم SMTP",
         "smtpHost": "مضيف SMTP",
         "smtpPort": "منفذ SMTP",
         "smtpAuth": "مصادقة SMTP",
         "smtpSecurity": "أمان SMTP",
-        "smtpAuthMechanism": "آلية مصادقة SMTP",
         "smtpUsername": "اسم مستخدم SMTP",
         "smtpPassword": "كلمة مرور SMTP",
         "fromName": "من الاسم",
         "smtpIsShared": "SMTP مشترك",
-        "smtpIsForMassEmail": "SMTP هو للبريد الإلكتروني الشامل"
+        "smtpIsForMassEmail": "SMTP هو للبريد الإلكتروني الشامل",
+        "useImap": "إحضار رسائل البريد الإلكتروني",
+        "keepFetchedEmailsUnread": "إبقاء رسائل البريد الإلكتروني التي تم جلبها غير مقروءة",
+        "smtpAuthMechanism": "آلية مصادقة SMTP",
+        "security": "حماية"
     },
     "tooltips": {
-        "useSmtp": "القدرة على إرسال رسائل البريد الإلكتروني.",
         "reply": "أبلغ مرسلي البريد الإلكتروني أنه تم استلام رسائل البريد الإلكتروني الخاصة بهم.\n\nسيتم إرسال بريد إلكتروني واحد فقط إلى مستلم معين خلال فترة زمنية معينة لمنع التكرار.",
         "caseDistribution": "كيف سيتم تعيين التذاكر. يتم تعيينها مباشرة للمستخدم أو بين الفريق.",
         "assignToUser": "سيتم تعيين تذاكر المستخدم إلى.",
         "team": "سيتم تعيين تذاكر الفريق إلى.",
         "teams": "سيتم تعيين رسائل البريد الإلكتروني للفرق.",
-        "targetUserPosition": "سيتم توزيع المستخدمين ذوي المناصب المحدده مع التذاكر.",
         "addAllTeamUsers": "ستظهر الرسائل الإلكترونية في Inbox لجميع مستخدمي فرق محددة.",
+        "targetUserPosition": "سيتم توزيع المستخدمين ذوي المناصب المحدده مع التذاكر.",
         "monitoredFolders": "يجب فصل المجلدات المتعددة بفاصلة.",
-        "storeSentEmails": "سيتم تخزين رسائل البريد الإلكتروني المرسلة على خادم IMAP."
+        "storeSentEmails": "سيتم تخزين رسائل البريد الإلكتروني المرسلة على خادم IMAP.",
+        "useSmtp": "القدرة على إرسال رسائل البريد الإلكتروني."
     },
     "links": {
         "filters": "الفلاتر",
@@ -63,7 +63,9 @@
         },
         "caseDistribution": {
             "": "لاشئ",
-            "Direct-Assignment": "تعيين-مباشر"
+            "Direct-Assignment": "تعيين-مباشر",
+            "Round-Robin": "Round-Robin",
+            "Least-Busy": "Least-Busy"
         },
         "smtpAuthMechanism": {
             "plain": "عادي",
@@ -73,6 +75,7 @@
     },
     "labels": {
         "Create InboundEmail": "إنشاء بريد إلكتروني",
+        "IMAP": "IMAP",
         "Actions": "تصرفات",
         "Main": "الرئيسي"
     },

@@ -13,7 +13,6 @@
         "clickedCount": "تم النقر",
         "optedOutCount": "تم سحبها",
         "bouncedCount": "ارتدت",
-        "optedInCount": "اختارت في",
         "hardBouncedCount": "ارتدت بعنف",
         "softBouncedCount": "ارتد لينة",
         "leadCreatedCount": "تم انشاء فرص",
@@ -21,12 +20,13 @@
         "revenueConverted": "الإيرادات (المحولة)",
         "budget": "ميزانية",
         "budgetConverted": "الميزانية (المحولة)",
-        "budgetCurrency": "عملة الميزانية",
         "contactsTemplate": "نموذج جهات الاتصال",
         "leadsTemplate": "نموذج العملاء المحتملين",
         "accountsTemplate": "نموذج الحسابات",
         "usersTemplate": "قالب المستخدمين",
-        "mailMergeOnlyWithAddress": "تخطي السجلات بدون عنوان معبأ"
+        "mailMergeOnlyWithAddress": "تخطي السجلات بدون عنوان معبأ",
+        "optedInCount": "اختارت في",
+        "budgetCurrency": "عملة الميزانية"
     },
     "links": {
         "targetLists": "القوائم المستهدفة",

@@ -2,10 +2,10 @@
     "labels": {
         "Fields": "حقول",
         "Relationships": "الروابط",
-        "Layouts": "التخطيطات",
         "Schedule": "برنامج",
         "Log": "سجل",
-        "Formula": "معادلة"
+        "Formula": "معادلة",
+        "Layouts": "التخطيطات"
     },
     "fields": {
         "name": "الاسم",
@@ -15,7 +15,6 @@
         "stream": "الاستريم",
         "label": "اللافتة",
         "linkType": "نوع الرابط",
-        "entity": "كيان",
         "entityForeign": "حقل مرتبط",
         "linkForeign": "رابط خارجي",
         "link": "الرابط",
@@ -33,10 +32,11 @@
         "kanbanViewMode": "عرض كانبان",
         "kanbanStatusIgnoreList": "المجموعات التي تم تجاهلها في طريقة عرض كانبان",
         "iconClass": "أيقونة",
-        "countDisabled": "تعطيل عدد السجلات",
         "fullTextSearch": "البحث عن نص كامل",
+        "countDisabled": "تعطيل عدد السجلات",
         "parentEntityTypeList": "أنواع الكيانات الأم",
         "foreignLinkEntityTypeList": "روابط خارجية",
+        "entity": "كيان",
         "optimisticConcurrencyControl": "تحكم التزامن متفائل"
     },
     "options": {
@@ -53,10 +53,10 @@
             "manyToMany": "الكثير للكثيرين",
             "oneToMany": "واحد لكثير",
             "manyToOne": "الكثير لواحد",
-            "oneToOneRight": "حق واحد لواحد",
-            "oneToOneLeft": "واحد لواحد اليسار",
             "parentToChildren": "من الاصل للفروع",
-            "childrenToParent": "من الفروع للاصل"
+            "childrenToParent": "من الفروع للاصل",
+            "oneToOneRight": "حق واحد لواحد",
+            "oneToOneLeft": "واحد لواحد اليسار"
         },
         "sortDirection": {
             "asc": "تصاعدي",
@@ -64,20 +64,20 @@
         }
     },
     "messages": {
-        "confirmRemove": "هل أنت متأكد أنك تريد إزالة نوع الكيان من النظام؟",
         "entityCreated": "تم انشاء المنشأة",
         "linkAlreadyExists": "تعارض اسم الرابط.",
-        "linkConflict": "اسم النزاع: رابط أو حقل بنفس الاسم موجود بالفعل."
+        "linkConflict": "اسم النزاع: رابط أو حقل بنفس الاسم موجود بالفعل.",
+        "confirmRemove": "هل أنت متأكد أنك تريد إزالة نوع الكيان من النظام؟"
     },
     "tooltips": {
-        "optimisticConcurrencyControl": "يمنع تعارضات الكتابة.",
         "statusField": "يتم تسجيل تحديثات هذه الخانة في الاحداث",
         "textFilterFields": "الخانات المستخدمة للبحث عن النص.",
         "disabled": "تحقق مما إذا كنت لا تحتاج إلى هذا الكيان في نظامك.",
         "linkAudited": " سيتم تسجيل إنشاء سجل ذي صلة والربط بالسجل الحالي في ساحة المشاركات.",
         "linkMultipleField": "رابط متعدد الخانات يوفر طريقة يدوية لتعديل العلاقات. لا تستخدمها إذا كان يمكنك الحصول على عدد كبير من السجلات ذات الصلة.",
         "entityType": "Base Plus - به لوحات الأنشطة والتاريخ والمهام.\n\nالحدث - متوفر في التقويم ولوحة الأنشطة.",
+        "fullTextSearch": "تشغيل إعادة البناء مطلوب.",
         "countDisabled": "لن يتم عرض العدد الإجمالي في عرض القائمة. يمكن أن تقلل من وقت التحميل عندما يكون جدول قاعدة البيانات كبير.",
-        "fullTextSearch": "تشغيل إعادة البناء مطلوب."
+        "optimisticConcurrencyControl": "يمنع تعارضات الكتابة."
     }
 }

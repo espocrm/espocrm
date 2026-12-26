@@ -9,12 +9,11 @@
         "priority": "الأولوية",
         "type": "نوع",
         "description": "الوصف",
-        "inboundEmail": "حساب البريد الإلكتروني للمجموعة",
         "lead": "فرصة",
-        "attachments": "مرفقات"
+        "attachments": "مرفقات",
+        "inboundEmail": "حساب البريد الإلكتروني للمجموعة"
     },
     "links": {
-        "inboundEmail": "حساب البريد الإلكتروني للمجموعة",
         "account": "حساب",
         "contact": "جهة الاتصال (المبدئية)",
         "Contacts": "جهات الإتصال",
@@ -24,7 +23,8 @@
         "emails": "رسائل البريد الإلكتروني",
         "articles": "مقالات قاعدة المعلومات",
         "lead": "فرصة",
-        "attachments": "مرفقات"
+        "attachments": "مرفقات",
+        "inboundEmail": "حساب البريد الإلكتروني للمجموعة"
     },
     "options": {
         "status": {

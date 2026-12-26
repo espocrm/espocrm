@@ -2,21 +2,21 @@
     "fields": {
         "status": "الحالة",
         "executeTime": "تنفيذ في",
-        "executedAt": "أعدم في",
-        "startedAt": "بدأت في",
         "attempts": "عدد المحاولات المتبقية",
         "failedAttempts": "المحاولات الفاشلة",
         "scheduledJob": "الوظيفة المقررة",
-        "scheduledJobJob": "اسم الوظيفة المجدولة",
         "data": "بيانات",
+        "scheduledJobJob": "اسم الوظيفة المجدولة",
+        "executedAt": "أعدم في",
+        "startedAt": "بدأت في",
         "targetType": "نوع الهدف",
         "targetId": "معرف الهدف",
         "number": "رقم",
         "queue": "طابور",
+        "job": "مهنة",
         "group": "مجموعه",
         "className": "اسم الفصل",
-        "targetGroup": "المجموعة المستهدفة",
-        "job": "مهنة"
+        "targetGroup": "المجموعة المستهدفة"
     },
     "options": {
         "status": {

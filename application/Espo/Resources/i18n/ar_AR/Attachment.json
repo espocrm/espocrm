@@ -1,4 +1,7 @@
 {
+    "insertFromSourceLabels": {
+        "Document": "إدراج مستند"
+    },
     "fields": {
         "role": "دور",
         "related": "متعلق ب",
@@ -19,9 +22,6 @@
             "Mail Merge": "دمج المراسلات",
             "Mass Pdf": "قداس Pdf"
         }
-    },
-    "insertFromSourceLabels": {
-        "Document": "إدراج مستند"
     },
     "presetFilters": {
         "orphan": "يتيم"

@@ -1,11 +1,14 @@
 {
     "fields": {
-        "exportAllFields": "تصدير جميع الخانات",
         "fieldList": "قائمة الخانات",
+        "exportAllFields": "تصدير جميع الخانات",
         "format": "شكل",
         "status": "حاله"
     },
     "options": {
+        "format": {
+            "csv": "CSV"
+        },
         "status": {
             "Pending": "قيد الانتظار",
             "Running": "يعمل",

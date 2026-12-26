@@ -9,7 +9,6 @@
         "doNotCall": "لا تتصل",
         "closeDate": "تاريخ الإقفال",
         "contacts": "جهات الإتصال",
-        "contact": "جهة اتصال (أساسية)",
         "description": "الوصف",
         "amountConverted": "القيمة (المحولة)",
         "amountWeightedConverted": "المبلغ المرجح",
@@ -17,21 +16,20 @@
         "originalLead": "الفرصة الأصلية",
         "amountCurrency": "العملة كمية",
         "contactRole": "دور الاتصال",
-        "lastStage": "اخر مرحلة"
+        "lastStage": "اخر مرحلة",
+        "contact": "جهة اتصال (أساسية)"
     },
     "links": {
         "contacts": "جهات الإتصال",
-        "contact": "جهة اتصال (أساسية)",
         "documents": "المستندات",
         "campaign": "الحملة",
-        "originalLead": "الفرصة الأصلية"
+        "originalLead": "الفرصة الأصلية",
+        "contact": "جهة اتصال (أساسية)"
     },
     "options": {
         "stage": {
             "Prospecting": "التنقيب",
             "Qualification": "المُؤهّل",
-            "Proposal": "عرض",
-            "Negotiation": "تفاوض",
             "Needs Analysis": "يحتاج إلى تحليل",
             "Value Proposition": "موقع ذو قيمة",
             "Id. Decision Makers": "في انتظار صناع القرار",
@@ -39,7 +37,9 @@
             "Proposal/Price Quote": "عرض سعر",
             "Negotiation/Review": "التفاوض/مراجعة",
             "Closed Won": "ناجحة",
-            "Closed Lost": "مغلق فقدت"
+            "Closed Lost": "مغلق فقدت",
+            "Proposal": "عرض",
+            "Negotiation": "تفاوض"
         }
     },
     "labels": {

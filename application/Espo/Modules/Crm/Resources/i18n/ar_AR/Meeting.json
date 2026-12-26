@@ -50,7 +50,7 @@
         "todays": "في هذا اليوم"
     },
     "messages": {
-        "selectAcceptanceStatus": "قم بتعيين حالة القبول الخاصة بك.",
-        "nothingHasBeenSent": "لم يتم إرسال أي شيء"
+        "nothingHasBeenSent": "لم يتم إرسال أي شيء",
+        "selectAcceptanceStatus": "قم بتعيين حالة القبول الخاصة بك."
     }
 }

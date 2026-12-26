@@ -15,20 +15,21 @@
         "apiKey": "مفتاح API",
         "targetTeam": "الفريق المستهدف",
         "exampleRequestMethod": "طريقة",
+        "exampleRequestUrl": "URL",
         "exampleRequestPayload": "الحمولة",
         "createLeadBeforeOptInConfirmation": "تكوين الرصاص قبل التأكيد",
+        "duplicateCheck": "تحقق مكرر",
         "skipOptInConfirmationIfSubscribed": "تخطي التأكيد إذا كان العميل المتوقع موجودًا بالفعل في قائمة الهدف",
         "smtpAccount": "حساب SMTP",
-        "inboundEmail": "حساب البريد الإلكتروني الجماعي",
-        "duplicateCheck": "تحقق مكرر"
+        "inboundEmail": "حساب البريد الإلكتروني الجماعي"
     },
     "links": {
         "targetList": "قائمة الهدف",
         "campaign": "الحملة الانتخابية",
         "optInConfirmationEmailTemplate": "نموذج البريد الإلكتروني لتأكيد الاشتراك",
         "targetTeam": "الفريق المستهدف",
-        "inboundEmail": "حساب البريد الإلكتروني الجماعي",
-        "logRecords": "سجل"
+        "logRecords": "سجل",
+        "inboundEmail": "حساب البريد الإلكتروني الجماعي"
     },
     "labels": {
         "Create LeadCapture": "أنشئ نقطة دخول",

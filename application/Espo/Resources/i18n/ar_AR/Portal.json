@@ -17,15 +17,15 @@
         "timeZone": "المنطقة الزمنية",
         "weekStart": "أول ايام الإسبوع",
         "defaultCurrency": "العملة الإفتراضية",
-        "layoutSet": "مجموعة التخطيط",
         "customUrl": "رابط العميل",
-        "customId": "معرف مخصص"
+        "customId": "معرف مخصص",
+        "layoutSet": "مجموعة التخطيط"
     },
     "links": {
         "users": "المستخدمين",
         "portalRoles": "الأدوار",
-        "layoutSet": "مجموعة التخطيط",
-        "notes": "الملاحظات"
+        "notes": "الملاحظات",
+        "layoutSet": "مجموعة التخطيط"
     },
     "tooltips": {
         "portalRoles": "سيتم تطبيق أدوار البوابة المحددة على جميع مستخدمي هذه البوابة."

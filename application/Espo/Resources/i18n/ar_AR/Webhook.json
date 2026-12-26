@@ -4,6 +4,7 @@
     },
     "fields": {
         "event": "حدث",
+        "url": "URL",
         "isActive": "نشط",
         "user": "مستخدم API",
         "entityType": "نوع الكيان",

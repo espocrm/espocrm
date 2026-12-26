@@ -76,7 +76,6 @@
         "Activities": "نشاطاتي"
     },
     "labels": {
-        "Scheduler": "جدولة",
         "Create InboundEmail": "إنشاء بريد الكتروني وارد",
         "Activities": "الانشطة",
         "History": "سجل",
@@ -88,7 +87,8 @@
         "Log Call": "سجل المكالمة",
         "Archive Email": "ارشيف البريد الالكتروني",
         "Create Task": "أنشاء مهمة",
-        "Tasks": "المهام"
+        "Tasks": "المهام",
+        "Scheduler": "جدولة"
     },
     "fields": {
         "billingAddressCity": "المدينة",

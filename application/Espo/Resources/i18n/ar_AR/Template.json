@@ -10,36 +10,36 @@
         "rightMargin": "الهامش الأيمن",
         "bottomMargin": "الهامش السفلي",
         "printFooter": "اطبع ذيل الصفحة",
-        "printHeader": "رأس الطباعة",
         "footerPosition": "موضع ذيل الصفحة",
-        "headerPosition": "موقف الرأس",
         "variables": "العناصر النائبة المتاحة",
         "pageOrientation": "اتجاه الصفحة",
         "pageFormat": "تنسيق الورق",
+        "fontFace": "الخط",
         "pageWidth": "عرض الصفحة (مم)",
         "pageHeight": "ارتفاع الصفحة (مم)",
-        "fontFace": "الخط",
+        "headerPosition": "موقف الرأس",
+        "printHeader": "رأس الطباعة",
         "title": "عنوان"
     },
     "labels": {
         "Create Template": "إنشاء قالب"
+    },
+    "tooltips": {
+        "footer": "استخدم {page Number} لطباعة رقم الصفحة.",
+        "variables": "نسخ ولصق العنصر النائب المطلوب إلى الرأس أو النص الأساسي أو التذييل."
     },
     "options": {
         "pageOrientation": {
             "Portrait": "لَوحَة",
             "Landscape": "المناظر الطبيعيه"
         },
+        "placeholders": {
+            "today": "تاريخ اليوم)",
+            "now": "الآن (التاريخ والوقت)",
+            "pagebreak": "فاصل صفحة"
+        },
         "pageFormat": {
             "Custom": "العادة"
-        },
-        "placeholders": {
-            "pagebreak": "فاصل صفحة",
-            "today": "تاريخ اليوم)",
-            "now": "الآن (التاريخ والوقت)"
         }
-    },
-    "tooltips": {
-        "footer": "استخدم {page Number} لطباعة رقم الصفحة.",
-        "variables": "نسخ ولصق العنصر النائب المطلوب إلى الرأس أو النص الأساسي أو التذييل."
     }
 }

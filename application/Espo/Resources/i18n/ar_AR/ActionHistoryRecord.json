@@ -3,18 +3,18 @@
         "user": "المستعمل",
         "action": "عمل",
         "createdAt": "تاريخ",
-        "userType": "نوع المستخدم",
         "target": "استهداف",
         "targetType": "نوع الهدف",
         "authToken": "رمز المصادقة",
         "ipAddress": "الأي بي",
-        "authLogRecord": "سجل سجل المصادقة"
+        "authLogRecord": "سجل سجل المصادقة",
+        "userType": "نوع المستخدم"
     },
     "links": {
         "authToken": "رمز المصادقة",
-        "authLogRecord": "سجل سجل المصادقة",
         "user": "المستعمل",
-        "target": "استهداف"
+        "target": "استهداف",
+        "authLogRecord": "سجل سجل المصادقة"
     },
     "presetFilters": {
         "onlyMy": "أنا لوحدي"

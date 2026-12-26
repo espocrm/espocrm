@@ -1,10 +1,10 @@
 {
     "fields": {
         "url": "رابط",
-        "action": "عمل",
         "urlToUse": "رمز لإدراجه بدلاً من عنوان الرابط",
-        "message": "رسالة",
-        "campaign": "حملة اعلانية"
+        "campaign": "حملة اعلانية",
+        "action": "عمل",
+        "message": "رسالة"
     },
     "links": {
         "campaign": "الحملة"

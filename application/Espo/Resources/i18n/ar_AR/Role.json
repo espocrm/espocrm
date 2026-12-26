@@ -7,17 +7,13 @@
         "portalPermission": "إذن البوابة",
         "groupEmailAccountPermission": "إذن حساب البريد الإلكتروني الجماعي",
         "exportPermission": "إذن التصدير",
+        "dataPrivacyPermission": "إذن خصوصية البيانات",
         "massUpdatePermission": "إذن التحديث الشامل",
-        "followerManagementPermission": "إذن إدارة التابع",
-        "dataPrivacyPermission": "إذن خصوصية البيانات"
+        "followerManagementPermission": "إذن إدارة التابع"
     },
     "links": {
         "users": "المستخدمين",
         "teams": "الفرق"
-    },
-    "tooltips": {
-        "followerManagementPermission": "يسمح بإدارة متابعي سجلات محددة.",
-        "dataPrivacyPermission": "يسمح لعرض ومحو البيانات الشخصية."
     },
     "labels": {
         "Access": "طريقة الدخول",
@@ -51,5 +47,9 @@
     },
     "messages": {
         "changesAfterClearCache": "سيتم تطبيق جميع التغييرات في التحكم في الدخول بعد مسح ذاكرة التخزين المؤقت."
+    },
+    "tooltips": {
+        "dataPrivacyPermission": "يسمح لعرض ومحو البيانات الشخصية.",
+        "followerManagementPermission": "يسمح بإدارة متابعي سجلات محددة."
     }
 }

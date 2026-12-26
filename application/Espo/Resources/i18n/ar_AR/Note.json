@@ -19,13 +19,13 @@
         "posts": "المشاركات",
         "updates": "تحديثات"
     },
+    "messages": {
+        "writeMessage": "قم بكتابة رسالتك هنا"
+    },
     "options": {
         "type": {
             "Post": "بريد"
         }
-    },
-    "messages": {
-        "writeMessage": "قم بكتابة رسالتك هنا"
     },
     "links": {
         "superParent": "سوبر الوالد",

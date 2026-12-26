@@ -36,9 +36,9 @@
         "sent": "تم الارسال",
         "opened": "تم الفتح",
         "optedOut": "انسحبت",
-        "optedIn": "اختارت في",
         "bounced": "ارتدت",
         "clicked": "تم النقر",
-        "leadCreated": "تم انشاء فرصة"
+        "leadCreated": "تم انشاء فرصة",
+        "optedIn": "اختارت في"
     }
 }

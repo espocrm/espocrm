@@ -44,9 +44,9 @@
     },
     "presetFilters": {
         "completed": "تم إنهاءها",
-        "deferred": "مؤجل",
         "todays": "اليوم",
-        "overdue": "مُتأخّر"
+        "overdue": "مُتأخّر",
+        "deferred": "مؤجل"
     },
     "nameOptions": {
         "replyToEmail": "الرد ع البريد"

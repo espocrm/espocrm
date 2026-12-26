@@ -3,12 +3,12 @@
         "name": "الاسم",
         "description": "الوصف",
         "entryCount": "عدد الدخول",
-        "optedOutCount": "عدد المعوقين",
         "campaigns": "الحملات",
         "endDate": "تاريخ النهاية",
         "targetLists": "القوائم الهدف",
         "includingActionList": "مشتمل",
         "excludingActionList": "ازالة",
+        "optedOutCount": "عدد المعوقين",
         "targetStatus": "الوضع الهدف",
         "isOptedOut": "تم الانسحاب"
     },

@@ -9,6 +9,7 @@
         "multilineCode": "كود متعدد الأسطر",
         "strongText": "نص قوي",
         "emphasizedText": "كتابة بارزة",
-        "deletedText": "نص محذوف"
+        "deletedText": "نص محذوف",
+        "blockquote": "blockquote"
     }
 }

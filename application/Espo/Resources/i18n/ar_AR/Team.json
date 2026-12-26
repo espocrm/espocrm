@@ -2,15 +2,15 @@
     "fields": {
         "name": "الاسم",
         "roles": "الأدوار",
-        "layoutSet": "مجموعة التخطيط",
-        "positionList": "قائمة الوظائف"
+        "positionList": "قائمة الوظائف",
+        "layoutSet": "مجموعة التخطيط"
     },
     "links": {
         "users": "المستخدمين",
         "notes": "الملاحظات",
         "roles": "الأدوار",
-        "layoutSet": "مجموعة التخطيط",
-        "inboundEmails": "مجموعة حسابات البريد الإلكتروني"
+        "inboundEmails": "مجموعة حسابات البريد الإلكتروني",
+        "layoutSet": "مجموعة التخطيط"
     },
     "labels": {
         "Create Team": "إنشاء فريق"
