@@ -2,7 +2,7 @@
     "messages": {
         "infoMention": "Escreva **@username** para mencionar um utilizador no post.",
         "infoSyntax": "Sintaxe markdown disponível.",
-        "couldNotAddFollowerUserHasNoAccessToStream": "Não foi possível adicionar o utilizador '{userName}' aos seguidores. O utilizador não tem acesso ao 'Fluxo' do registro."
+        "couldNotAddFollowerUserHasNoAccessToStream": "Não foi possível adicionar o utilizador '{userName}' aos seguidores. O utilizador não tem acesso ao 'Fluxo' do registo."
     },
     "syntaxItems": {
         "code": "código",

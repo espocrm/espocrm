@@ -57,7 +57,7 @@
         "Rejected": "Rejeitado"
     },
     "presetFilters": {
-        "open": "Abrir",
+        "open": "Abertos",
         "closed": "Fechado"
     }
 }

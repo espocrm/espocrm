@@ -1,7 +1,7 @@
 {
     "fields": {
         "name": "Nome",
-        "roles": "Cargos",
+        "roles": "Funções",
         "layoutSet": "Conjunto de layouts",
         "workingTimeCalendar": "Calendário de horário de trabalho",
         "positionList": "Lista de posições",
@@ -10,7 +10,7 @@
     "links": {
         "users": "Utilizadores",
         "notes": "Notas",
-        "roles": "Cargos",
+        "roles": "Funções",
         "layoutSet": "Conjunto de layouts",
         "workingTimeCalendar": "Calendário de horário de trabalho",
         "inboundEmails": "Contas de email do grupo",
@@ -18,8 +18,8 @@
     },
     "tooltips": {
         "workingTimeCalendar": "Um calendário será aplicado aos utilizadores que têm esta equipa como equipa padrão.",
-        "layoutSet": "Oferece a possiblidade de ter layouts que diferem dos layouts padrões. Um conjunto de layouts será aplicado para utilizadores que têm esta equipa como equipa padrão.",
-        "roles": "Funções de acesso. Os utilizadores dessa equipe obtêm o nível de controlo de acesso das funções selecionadas.",
+        "layoutSet": "Oferece a possibilidade de ter layouts que diferem dos layouts padrões. Um conjunto de layouts será aplicado para utilizadores que têm esta equipa como equipa padrão.",
+        "roles": "Funções de acesso. Os utilizadores dessa equipa obtêm o nível de controlo de acesso das funções selecionadas.",
         "positionList": "Posições disponíveis nesta equipa. Por exemplo. Vendedor, Gerente"
     },
     "labels": {

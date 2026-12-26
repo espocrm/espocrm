@@ -2,7 +2,7 @@
     "fields": {
         "exportAllFields": "Exportar todos os campos",
         "fieldList": "Lista de campos",
-        "format": "Formatação",
+        "format": "Formato",
         "status": "Estado",
         "xlsxLite": "Leve",
         "xlsxRecordLinks": "Links dos registos",
@@ -15,7 +15,7 @@
         },
         "status": {
             "Pending": "Pendente",
-            "Running": "Correndo",
+            "Running": "Em execução",
             "Success": "Sucesso",
             "Failed": "Falhou"
         }

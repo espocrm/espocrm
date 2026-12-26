@@ -277,7 +277,6 @@
         "Change": "Modificar",
         "Primary": "Primário",
         "Save Filter": "Salvar Filtro",
-        "Remove Filter": "Remover filtro",
         "Ready": "Pronto",
         "Administration": "Administração",
         "Run Import": "Executar Importação",
@@ -545,7 +544,7 @@
         "phoneNumberOffice": "Telefone (Escritório)",
         "phoneNumberOther": "Telefone (Outro)",
         "phoneNumberData": "Dados do Número de Telefone",
-        "phoneNumberIsOptedOut": "O número de telefone está desativado",
+        "phoneNumberIsOptedOut": "O número de telefone foi cancelado",
         "phoneNumberIsInvalid": "Número de Telefone Inválido",
         "order": "Ordem",
         "parent": "Pai",
@@ -663,10 +662,10 @@
         "emailSentThis": "{by} enviou um e-mail"
     },
     "streamMessagesMale": {
-        "postTargetSelfAndOthers": "{user} postou em {target} e em si mesmo"
+        "postTargetSelfAndOthers": "{user} postou para {target} e para si mesmo"
     },
     "streamMessagesFemale": {
-        "postTargetSelfAndOthers": "{user} postou em {target} e em si mesma"
+        "postTargetSelfAndOthers": "{user} postou para {target} e para si mesma"
     },
     "lists": {
         "monthNames": [

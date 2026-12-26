@@ -18,7 +18,7 @@
     },
     "options": {
         "status": {
-            "Planned": "Planeamento",
+            "Planned": "Planeada",
             "Held": "Realizado",
             "Not Held": "Não realizado"
         },

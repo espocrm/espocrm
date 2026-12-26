@@ -9,7 +9,7 @@
         "groupEmailAccountPermission": "Permissão de conta de email em grupo",
         "exportPermission": "Permissão de Exportação",
         "massUpdatePermission": "Permissão de atualização em massa",
-        "followerManagementPermission": "Permissões de gerenciador de seguidores",
+        "followerManagementPermission": "Permissão de gestão de seguidores",
         "dataPrivacyPermission": "Permissão de privacidade de dados",
         "auditPermission": "Permissão de auditoria",
         "mentionPermission": "Permissão de menção",
@@ -32,7 +32,7 @@
         "groupEmailAccountPermission": "Acesso a contas de email de grupo, possibilidade de enviar emails a partir do SMTP de grupo.",
         "exportPermission": "Permite exportar registos.",
         "massUpdatePermission": "A possibilidade de efetuar a atualização em massa de registos.",
-        "followerManagementPermission": "Permite gerenciar seguidores de registos específicos",
+        "followerManagementPermission": "Permite gerir seguidores de registos específicos",
         "dataPrivacyPermission": "Permite visualizar e apagar dados pessoais.",
         "auditPermission": "Permite ver o registo de auditoria.",
         "mentionPermission": "Permite mencionar outros utilizadores no Fluxo.\n\n* todos – pode mencionar todos\n* equipa – pode mencionar apenas colegas de equipa\n* não – não pode mencionar"
@@ -69,8 +69,6 @@
         "create": "Criar"
     },
     "messages": {
-        "changesAfterClearCache": "Todas as alterações de um controlo de acesso serão aplicadas após o cache ser limpo.",
-        "cannotRemoveWithUsers": "Não é possível remover a função, pois tem utilizadores.",
-        "cannotRemoveWithTeams": "Não é possível remover a função, pois tem equipas."
+        "changesAfterClearCache": "Todas as alterações de um controlo de acesso serão aplicadas após o cache ser limpo."
     }
 }

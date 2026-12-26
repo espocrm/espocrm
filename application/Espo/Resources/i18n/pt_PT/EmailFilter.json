@@ -30,11 +30,11 @@
     },
     "tooltips": {
         "name": "Dê ao filtro um nome descritivo.",
-        "subject": "Utilize wildcard *:\n\ntext* - começa com o texto,\n*text* - contém o texto. \n *termina com o texto",
+        "subject": "Utilize um wildcard (`*`): \n\n * `texto*` – começa com o texto\n * `*texto*` – contém o texto\n * `*texto` – termina com o texto",
         "bodyContains": "O corpo do email contém qualquer uma das palavras ou frases especificadas.",
         "bodyContainsAll": "O corpo do email contém todas as palavras ou frases especificadas.",
-        "from": "A enviar emails a partir do endereços especificados. Deixe vazio se não for necessário. Você pode usar wildcard *.",
-        "to": "A enviar emails para o endereço especificado. Deixe vazio se não for necessário. Você pode usar wildcard.",
+        "from": "Os emails enviados a partir do endereço especificado serão filtrados. Deixe vazio se não for necessário. Pode usar um wildcard (`*`).",
+        "to": "Os emails enviados para o endereço especificado serão filtrados. Deixe vazio se não for necessário. Pode usar um wildcard (`*`).",
         "isGlobal": "Aplica esse filtro a todos os emails recebidos no sistema."
     }
 }

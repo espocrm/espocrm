@@ -22,8 +22,8 @@
     },
     "labels": {
         "Create {entityType}": "Criar {entityTypeTranslated}",
-        "Schedule {entityType}": "Planeamento {entityTypeTranslated}",
-        "Log {entityType}": "Registo {entityTypeTranslated}",
+        "Schedule {entityType}": "Agendar {entityTypeTranslated}",
+        "Log {entityType}": "Registar {entityTypeTranslated}",
         "Set Held": "Configurar como Realizada",
         "Set Not Held": "Configurar como Não Realizada"
     },

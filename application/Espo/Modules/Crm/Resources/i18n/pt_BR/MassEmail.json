@@ -46,7 +46,7 @@
         "testSent": "Os e-mails de teste devem ter sido enviados"
     },
     "tooltips": {
-        "optOutEntirely": "Os endereços de e-mail de destinatários que cancelaram a assinatura serão marcados como desativados e não receberão mais e-mails em massa.",
+        "optOutEntirely": "Os endereços de e-mail de destinatários que cancelaram a assinatura serão marcados como cancelados e não receberão mais e-mails em massa.",
         "targetLists": "Alvos que devem receber mensagens.",
         "excludingTargetLists": "Alvos que não devem receber mensagens.",
         "storeSentEmails": "Os e-mails serão armazenados no CRM."

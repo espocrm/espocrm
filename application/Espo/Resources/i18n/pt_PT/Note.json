@@ -11,7 +11,7 @@
         "isInternal": "Interno (para utilizadores internos)",
         "isPinned": "Está afixado",
         "related": "Relacionado",
-        "createdByGender": "Criado por género",
+        "createdByGender": "Género do criador",
         "data": "Dados",
         "number": "Número"
     },
@@ -52,7 +52,7 @@
         "Quote Reply": "Responder com citação"
     },
     "messages": {
-        "writeMessage": "Escreve a sua mensagem aqui",
+        "writeMessage": "Escreva a sua mensagem aqui",
         "pinnedMaxCountExceeded": "Não é possível afixar mais notas. O número máximo permitido é {count}."
     },
     "links": {

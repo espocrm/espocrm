@@ -69,8 +69,6 @@
         "create": "Criar"
     },
     "messages": {
-        "changesAfterClearCache": "Todas as modificações no controle de acesso serão aplicadas após a limpeza do cache.",
-        "cannotRemoveWithUsers": "Não é possível remover a função, pois ela tem usuários.",
-        "cannotRemoveWithTeams": "Não é possível remover a função, pois ela tem times."
+        "changesAfterClearCache": "Todas as modificações no controle de acesso serão aplicadas após a limpeza do cache."
     }
 }

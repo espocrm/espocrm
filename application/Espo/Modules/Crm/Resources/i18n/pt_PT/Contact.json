@@ -16,8 +16,8 @@
         "targetLists": "Públicos Alvo",
         "targetList": "Público Alvo",
         "portalUser": "Utilizador do Portal",
-        "hasPortalUser": "Utilizador do portal",
-        "originalLead": "Origem Lead",
+        "hasPortalUser": "Tem utilizador do portal",
+        "originalLead": "Lead original",
         "acceptanceStatus": "Estado de aceitação",
         "accountIsInactive": "Conta Inativa",
         "acceptanceStatusMeetings": "Estado de Aceitação (reuniões)",
@@ -44,7 +44,7 @@
     },
     "options": {
         "opportunityRole": {
-            "Decision Maker": "Tomada de decisão",
+            "Decision Maker": "Decisor",
             "Evaluator": "Avaliador",
             "Influencer": "Influenciador"
         }

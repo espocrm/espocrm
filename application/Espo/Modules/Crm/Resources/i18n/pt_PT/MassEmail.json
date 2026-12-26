@@ -4,10 +4,10 @@
         "status": "Estado",
         "storeSentEmails": "Armazenar emails enviados",
         "startAt": "Data de início",
-        "fromAddress": "A partir do endereço",
+        "fromAddress": "Endereço do remetente",
         "fromName": "A partir do nome",
-        "replyToAddress": "Responder para o endereço",
-        "replyToName": "Responder para o nome",
+        "replyToAddress": "Endereço para resposta",
+        "replyToName": "Nome para resposta",
         "campaign": "Campanha",
         "emailTemplate": "Modelo de email",
         "inboundEmail": "Conta de email",
@@ -19,7 +19,7 @@
     "links": {
         "targetLists": "Público Alvo",
         "excludingTargetLists": "Excluir do Público Alvo",
-        "queueItems": "Items da fila",
+        "queueItems": "Itens da fila",
         "campaign": "Campanha",
         "emailTemplate": "Modelo de email",
         "inboundEmail": "Conta de email"
@@ -37,7 +37,7 @@
     "labels": {
         "Create MassEmail": "Criar email em massa",
         "Send Test": "Enviar teste",
-        "System SMTP": "Sistema SMTP",
+        "System SMTP": "SMTP do sistema",
         "system": "sistema",
         "group": "grupo"
     },
@@ -46,7 +46,7 @@
         "testSent": "Email(s) de teste devem ser enviados"
     },
     "tooltips": {
-        "optOutEntirely": "Os endereços de email dos destinatários que não foram inscritos serão marcados como excluídos e não receberão mais nenhum email em massa.",
+        "optOutEntirely": "Os endereços de email dos destinatários que cancelaram a subscrição serão marcados como excluídos e não receberão mais nenhum email em massa.",
         "targetLists": "Alvos que devem receber mensagens.",
         "excludingTargetLists": "Alvos que não devem receber mensagens.",
         "storeSentEmails": "Os emails serão armazenados no CRM."

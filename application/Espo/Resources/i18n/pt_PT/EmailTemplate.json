@@ -25,10 +25,10 @@
         "infoText": "Espaços reservados disponíveis:\n\n{optOutUrl} &#8211;URL para um link de cancelamento de inscrição;\n\n{optOutLink} &#8211; um link de cancelamento de inscrição."
     },
     "tooltips": {
-        "oneOff": "Verifique se vai usar este modelo apenas uma vez. Por exemplo: para email em massa."
+        "oneOff": "Marque se for usar este modelo apenas uma vez. Por exemplo: para email em massa."
     },
     "presetFilters": {
-        "actual": "Atual"
+        "actual": "Ativo"
     },
     "placeholderTexts": {
         "today": "Hoje",

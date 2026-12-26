@@ -6,7 +6,7 @@
     },
     "fields": {
         "order": "Ordem",
-        "childList": "Lista pequena"
+        "childList": "Lista de filhos"
     },
     "links": {
         "emailTemplates": "Template email"
