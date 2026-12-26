@@ -1,18 +1,40 @@
 {
     "fields": {
-        "name": "Ime",
+        "name": "Naziv",
+        "status": "Status",
+        "isHtml": "HTML",
         "body": "Telo",
         "subject": "Predmet",
         "attachments": "Prilozi",
-        "oneOff": "Jednokratno"
+        "oneOff": "Jednokratni",
+        "category": "Kategorija",
+        "insertField": "Čuvari mesta"
     },
     "labels": {
-        "Create EmailTemplate": "Kreiraj šablon e-pošte"
+        "Create EmailTemplate": "Napravi šablon e-pošte",
+        "Info": "Info",
+        "Available placeholders": "Dostupni čuvari mesta"
+    },
+    "options": {
+        "status": {
+            "Active": "Aktivan",
+            "Inactive": "Neaktivan"
+        }
+    },
+    "messages": {
+        "infoText": "Dostupni čuvari mesta:\n\n{optOutUrl} &#8211; URL adresa linka za odjavu;\n\n{optOutLink} &#8211; link za odjavu."
     },
     "tooltips": {
-        "oneOff": "Označite ako nameravate da koristite ovaj obrazac samo jednom. Npr. masovna poruka."
+        "oneOff": "Označite ako nameravate da koristite ovaj šablon samo jednom. Npr. za masovnu e-poštu."
     },
     "presetFilters": {
-        "actual": "Trenutni"
+        "actual": "Aktivni"
+    },
+    "placeholderTexts": {
+        "today": "Današnji datum",
+        "now": "Trenutni datum i vreme",
+        "currentYear": "Tekuća godina",
+        "optOutUrl": "URL adresa linka za odjavu",
+        "optOutLink": "link za odjavu"
     }
 }

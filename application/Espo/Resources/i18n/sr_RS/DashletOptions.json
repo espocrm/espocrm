@@ -3,18 +3,24 @@
         "title": "Naslov",
         "dateFrom": "Datum od",
         "dateTo": "Datum do",
-        "autorefreshInterval": "Auto-osveženje interval",
-        "displayRecords": "Prikaz unosa",
+        "autorefreshInterval": "Interval automatskog osvežavanja",
+        "displayRecords": "Broj prikazanih zapisa",
         "isDoubleHeight": "Visina 2x",
-        "mode": "Način",
-        "enabledScopeList": "Šta za prikazati",
+        "mode": "Režim",
+        "enabledScopeList": "Šta prikazati",
         "users": "Korisnici",
         "entityType": "Tip entiteta",
         "primaryFilter": "Primarni filter",
-        "boolFilterList": "Dodatni Filteri",
-        "sortBy": "Redosled (polja)",
-        "sortDirection": "Redosled (pravac)",
-        "expandedLayout": "Raspored"
+        "boolFilterList": "Dodatni filteri",
+        "sortBy": "Sortiraj po",
+        "sortDirection": "Smer sortiranja",
+        "expandedLayout": "Izgled",
+        "skipOwn": "Ne prikazuj sopstvene zapise",
+        "url": "URL adresa",
+        "dateFilter": "Filter datuma",
+        "text": "Tekst",
+        "folder": "Fascikla",
+        "includeShared": "Uključi deljeno"
     },
     "options": {
         "mode": {
@@ -24,9 +30,20 @@
             "basicDay": "Dan",
             "agendaDay": "Dan (raspored)",
             "timeline": "Vremenska linija"
+        },
+        "sortDirection": {
+            "asc": "Uzlazno",
+            "desc": "Silazno"
         }
     },
     "messages": {
-        "selectEntityType": "Izaberi tip entiteta u opcijama za  dashlet."
+        "selectEntityType": "Izaberite tip entiteta u opcijama dashleta."
+    },
+    "tooltips": {
+        "skipOwn": "Akcije izvršene sa vašeg korisničkog naloga neće biti prikazane."
+    },
+    "otherFields": {
+        "soft": "Blaga boja",
+        "small": "Mali font"
     }
 }

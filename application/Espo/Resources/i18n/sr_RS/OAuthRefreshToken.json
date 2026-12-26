@@ -1,0 +1,25 @@
+{
+    "fields": {
+        "hash": "Hash",
+        "status": "Status",
+        "client": "Klijent",
+        "user": "Korisnik",
+        "accessToken": "Pristupni token",
+        "expiresAt": "Ističe u"
+    },
+    "links": {
+        "accessToken": "Pristupni token",
+        "client": "Klijent",
+        "user": "Korisnik"
+    },
+    "options": {
+        "status": {
+            "Active": "Aktivan",
+            "Revoked": "Opozvan",
+            "Expired": "Istekao"
+        }
+    },
+    "massActions": {
+        "revoke": "Opozovi"
+    }
+}

@@ -1,1 +1,31 @@
-{}
+{
+    "labels": {
+        "Create WorkingTimeCalendar": "Napravi kalendar"
+    },
+    "fields": {
+        "timeZone": "Vremenska zona",
+        "timeRanges": "Raspored radnog dana",
+        "weekday0": "Ned",
+        "weekday1": "Pon",
+        "weekday2": "Uto",
+        "weekday3": "Sre",
+        "weekday4": "Čet",
+        "weekday5": "Pet",
+        "weekday6": "Sub",
+        "weekday0TimeRanges": "Raspored za nedelju",
+        "weekday1TimeRanges": "Raspored za ponedeljak",
+        "weekday2TimeRanges": "Raspored za utorak",
+        "weekday3TimeRanges": "Raspored za sredu",
+        "weekday4TimeRanges": "Raspored za četvrtak",
+        "weekday5TimeRanges": "Raspored za petak",
+        "weekday6TimeRanges": "Raspored za subotu",
+        "isDefault": "Podrazumevan"
+    },
+    "links": {
+        "users": "Korisnici",
+        "ranges": "Izuzeci"
+    },
+    "tooltips": {
+        "isDefault": "Označava da li je ovaj kalendar podrazumevani kalendar sistema. Podrazumevani kalendar radnog vremena može se podesiti u: Administracija > Podešavanja > Kalendar radnog vremena."
+    }
+}

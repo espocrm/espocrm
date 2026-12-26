@@ -3,10 +3,18 @@
         "from": "Od",
         "to": "Za",
         "subject": "Predmet",
-        "bodyContains": "Telo teksta",
+        "bodyContains": "Telo sadrži",
+        "bodyContainsAll": "Telo sadrži sve",
         "action": "Akcija",
-        "isGlobal": "je globalna",
-        "emailFolder": "Fascikla"
+        "isGlobal": "Globalni",
+        "emailFolder": "Fascikla",
+        "groupEmailFolder": "Grupna fascikla e-pošte",
+        "markAsRead": "Označi kao pročitano",
+        "skipNotification": "Preskoči obaveštenje"
+    },
+    "links": {
+        "emailFolder": "Fascikla",
+        "groupEmailFolder": "Grupna fascikla e-pošte"
     },
     "labels": {
         "Create EmailFilter": "Napravi filter e-pošte",
@@ -14,15 +22,19 @@
     },
     "options": {
         "action": {
-            "Skip": "Ignorisati",
-            "Move to Folder": "Staviti u fasciklu"
+            "None": "Nema",
+            "Skip": "Ignoriši",
+            "Move to Folder": "Stavi u fasciklu",
+            "Move to Group Folder": "Stavi u grupnu fasciklu"
         }
     },
     "tooltips": {
         "name": "Dajte filteru opisno ime.",
+        "subject": "Koristite džoker znak (`*`): \n\n * `text*` – počinje sa text\n * `*text*` – sadrži text\n * `*text` – završava sa text",
         "bodyContains": "Telo e-poruke sadrži bilo koju od navedenih reči ili fraza.",
-        "from": "Poruke se šalju sa navedene adrese. Ostaviti prazno ako nije potrebno. Možete koristiti džoker *.",
-        "to": "Poruke se šalju na navedenu adresu. Ostaviti prazno ako nije potrebno. Možete koristiti džoker *.",
-        "isGlobal": "Primenjuje ovaj filter na svim email porukama koje dolaze u sistem."
+        "bodyContainsAll": "Telo e-poruke sadrži sve navedene reči ili fraze.",
+        "from": "Filtriraće se e-poruke poslate sa navedene adrese. Ostavite prazno ako nije potrebno. Možete koristiti džoker znak (`*`).",
+        "to": "Filtriraće se e-poruke poslate na navedenu adresu. Ostavite prazno ako nije potrebno. Možete koristiti džoker znak (`*`).",
+        "isGlobal": "Primenjuje ovaj filter na sve e-poruke koje dolaze u sistem."
     }
 }

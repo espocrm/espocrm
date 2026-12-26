@@ -1,13 +1,17 @@
 {
     "fields": {
-        "parent": "Roditelj",
+        "parent": "Nadređeni",
         "dateStart": "Početni datum",
         "dateEnd": "Krajnji datum",
         "duration": "Trajanje",
-        "reminders": "Podsetnici"
+        "status": "Status",
+        "reminders": "Podsetnici",
+        "dateStartDate": "Datum početka (ceo dan)",
+        "dateEndDate": "Datum završetka (ceo dan)",
+        "isAllDay": "Ceo dan"
     },
     "links": {
-        "parent": "Roditelj"
+        "parent": "Nadređeni"
     },
     "options": {
         "status": {
@@ -19,7 +23,7 @@
     "labels": {
         "Create {entityType}": "Napravi {entityTypeTranslated}",
         "Schedule {entityType}": "Zakaži {entityTypeTranslated}",
-        "Log {entityType}": "Zabeleži {entitiTipeTranslated}",
+        "Log {entityType}": "Zabeleži {entityTypeTranslated}",
         "Set Held": "Postavi kao održano",
         "Set Not Held": "Postavi kao nije održano"
     },
@@ -28,8 +32,8 @@
         "setNotHeld": "Postavi kao nije održano"
     },
     "presetFilters": {
-        "planned": "Planiran",
-        "held": "Održan",
+        "planned": "Planirani",
+        "held": "Održani",
         "todays": "Današnji"
     }
 }

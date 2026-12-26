@@ -1,22 +1,30 @@
 {
     "fields": {
-        "name": "Ime",
+        "name": "Naziv",
+        "status": "Status",
+        "host": "Host",
         "username": "Korisničko ime",
         "password": "Lozinka",
-        "monitoredFolders": "Nadgledani folderi",
-        "fetchSince": "Preuzimaj od",
+        "port": "Port",
+        "monitoredFolders": "Nadgledane fascikle",
+        "security": "Bezbednost",
+        "fetchSince": "Preuzmi od",
         "emailAddress": "Adresa e-pošte",
         "sentFolder": "Fascikla poslatih",
-        "storeSentEmails": "Čuvaj poslate poruke",
+        "storeSentEmails": "Čuvaj poslate e-poruke",
         "keepFetchedEmailsUnread": "Drži preuzete poruke kao nepročitane",
         "emailFolder": "Stavi u fasciklu",
+        "connectedAt": "Povezano u",
+        "useImap": "Preuzimaj e-poštu",
         "useSmtp": "Koristi SMTP",
         "smtpHost": "SMTP host",
         "smtpPort": "SMTP port",
-        "smtpAuth": "SMTP auth",
+        "smtpAuth": "SMTP autentikacija",
         "smtpSecurity": "SMTP bezbednost",
+        "smtpAuthMechanism": "Mehanizam SMTP autentikacije",
         "smtpUsername": "SMTP korisničko ime",
-        "smtpPassword": "SMTP lozinka"
+        "smtpPassword": "SMTP lozinka",
+        "folderMap": "Mapiranje fascikli"
     },
     "links": {
         "filters": "Filteri",
@@ -26,20 +34,43 @@
         "status": {
             "Active": "Aktivan",
             "Inactive": "Neaktivan"
+        },
+        "smtpAuthMechanism": {
+            "plain": "PLAIN",
+            "login": "LOGIN",
+            "crammd5": "CRAM-MD5"
+        },
+        "smtpSecurity": {
+            "SSL": "SSL/TLS",
+            "TLS": "STARTTLS"
+        },
+        "security": {
+            "SSL": "SSL/TLS",
+            "TLS": "STARTTLS"
         }
     },
     "labels": {
-        "Create EmailAccount": "Napravite nalog e-pošte",
+        "Create EmailAccount": "Napravi nalog e-pošte",
+        "IMAP": "IMAP",
         "Main": "Glavni",
         "Test Connection": "Testiraj vezu",
-        "Send Test Email": "Poštalji probnu e-poruku"
+        "Send Test Email": "Pošalji probnu e-poruku",
+        "SMTP": "SMTP"
+    },
+    "presetFilters": {
+        "active": "Aktivni"
     },
     "messages": {
-        "couldNotConnectToImap": "Ne može da se poveže na IMAP server",
-        "connectionIsOk": "Veza u redu"
+        "resetFetchData": "E-poruke će biti ponovo preuzete počevši od navedenog datuma. Postojeće e-poruke neće biti duplirane.",
+        "noFolder": "Mapirana fascikla ne postoji.",
+        "couldNotConnectToImap": "Nije moguće povezati se sa IMAP serverom",
+        "connectionIsOk": "Veza je u redu",
+        "imapNotConnected": "Nije moguće povezati se sa [IMAP nalogom](#EmailAccount/view/{id})."
     },
     "tooltips": {
-        "monitoredFolders": "Više fascilli mora biti odeljeno zapetama.\n\nMožete dodati fasciklu \"poslate\" da biste sinhronizovali e-poruke poslate sa spoljnog klijenta.",
-        "storeSentEmails": "Poslate poruke će biti sačuvane na IMAP serveru. Polje \"Adresa e-pošte\" mora se podudarati sa adresom sa koje će slanje biti izvršeno."
+        "useSmtp": "Mogućnost slanja e-poruka.",
+        "emailAddress": "Zapis korisnika (dodeljenog korisnika) treba da ima istu adresu e-pošte da bi se ovaj nalog e-pošte mogao koristiti za slanje.",
+        "monitoredFolders": "Izaberite IMAP fascikle za uvoz. Po želji ih mapirajte na Espo fascikle.\n\nMožete dodati fasciklu „Sent“ da biste sinhronizovali e-poruke poslate sa spoljnog klijenta e-pošte.",
+        "storeSentEmails": "Poslate e-poruke će biti sačuvane na IMAP serveru. Polje „Adresa e-pošte“ mora se podudarati sa adresom sa koje se e-poruke šalju."
     }
 }

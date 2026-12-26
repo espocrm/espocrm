@@ -1,15 +1,17 @@
 {
     "fields": {
-        "name": "Ime",
+        "name": "Naziv",
         "version": "Verzija",
         "description": "Opis",
-        "isInstalled": "Instalirano"
+        "isInstalled": "Instalirano",
+        "checkVersionUrl": "URL adresa za proveru novih verzija"
     },
     "labels": {
         "Uninstall": "Deinstaliraj",
         "Install": "Instaliraj"
     },
     "messages": {
-        "uninstalled": "Ekstenzija {name} je deinstalirana"
+        "uninstalled": "Ekstenzija {name} je deinstalirana",
+        "fileExceedsMaxUploadSize": "Veličina datoteke prelazi maksimalnu veličinu otpremanja {maxSize}. Razmotrite povećanje `post_max_size` ili instalirajte ekstenziju putem komandne linije (CLI)."
     }
 }

@@ -1,23 +1,24 @@
 {
     "labels": {
         "Create Document": "Napravi dokument",
-        "Details": "Detaljnije"
+        "Details": "Detalji"
     },
     "fields": {
-        "name": "Ime",
+        "name": "Naziv",
+        "status": "Status",
         "file": "Datoteka",
         "type": "Tip",
         "publishDate": "Datum objave",
-        "expirationDate": "Rok upotrebe",
+        "expirationDate": "Datum isteka",
         "description": "Opis",
-        "accounts": "Pravna lica",
+        "accounts": "Kompanije",
         "folder": "Fascikla"
     },
     "links": {
-        "accounts": "Pravna lica",
+        "accounts": "Kompanije",
         "opportunities": "Prilike",
         "folder": "Fascikla",
-        "leads": "Izvori",
+        "leads": "Potencijalni klijenti",
         "contacts": "Kontakti"
     },
     "options": {
@@ -29,11 +30,13 @@
         },
         "type": {
             "Contract": "Ugovor",
+            "NDA": "Ugovor o poverljivosti (NDA)",
+            "EULA": "Ugovor o licenciranju sa krajnjim korisnikom (EULA)",
             "License Agreement": "Ugovor o licenci"
         }
     },
     "presetFilters": {
-        "active": "Aktivan",
-        "draft": "Nacrt"
+        "active": "Aktivni",
+        "draft": "Nacrti"
     }
 }

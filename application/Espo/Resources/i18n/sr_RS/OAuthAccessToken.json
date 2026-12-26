@@ -1,0 +1,27 @@
+{
+    "fields": {
+        "identifier": "Identifikator",
+        "status": "Status",
+        "client": "Klijent",
+        "user": "Korisnik",
+        "expiresAt": "Ističe u",
+        "scopes": "Opsezi"
+    },
+    "links": {
+        "client": "Klijent",
+        "user": "Korisnik"
+    },
+    "options": {
+        "status": {
+            "Active": "Aktivan",
+            "Revoked": "Opozvan",
+            "Expired": "Istekao"
+        }
+    },
+    "massActions": {
+        "revoke": "Opozovi"
+    },
+    "messages": {
+        "massRevokeDone": "Opozvano: {count}"
+    }
+}

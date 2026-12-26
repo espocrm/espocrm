@@ -1,7 +1,7 @@
 {
     "options": {
         "job": {
-            "ProcessMassEmail": "Pošalji masovne e-pooruke",
+            "ProcessMassEmail": "Slanje masovne e-pošte",
             "ControlKnowledgeBaseArticleStatus": "Kontrola statusa članaka baze znanja"
         }
     }

@@ -1,24 +1,27 @@
 {
     "fields": {
-        "name": "Ime",
-        "parent": "roditelj",
+        "name": "Naziv",
+        "parent": "Nadređeni",
+        "status": "Status",
         "dateStart": "Početni datum",
         "dateEnd": "Rok",
         "dateStartDate": "Datum početka (ceo dan)",
         "dateEndDate": "Datum završetka (ceo dan)",
         "priority": "Prioritet",
         "description": "Opis",
-        "isOverdue": "kasni",
-        "account": "Pravno lice",
+        "isOverdue": "Kasni",
+        "account": "Kompanija",
         "dateCompleted": "Datum završetka",
         "attachments": "Prilozi",
         "reminders": "Podsetnici",
-        "contact": "Kontakt"
+        "contact": "Kontakt",
+        "originalEmail": "Originalna e-poruka"
     },
     "links": {
         "attachments": "Prilozi",
-        "account": "Nalog",
-        "contact": "Kontakt"
+        "account": "Kompanija",
+        "contact": "Kontakt",
+        "email": "E-pošta"
     },
     "options": {
         "status": {
@@ -36,14 +39,18 @@
         }
     },
     "labels": {
-        "Create Task": "Kreiraj Zadatak",
-        "Complete": "Završeno"
+        "Create Task": "Napravi zadatak",
+        "Complete": "Završi",
+        "overdue": "kasni"
     },
     "presetFilters": {
-        "actual": "Aktuelno",
-        "completed": "Završeno",
+        "actual": "Otvoreni",
+        "completed": "Završeni",
         "deferred": "Odloženi",
         "todays": "Današnji",
-        "overdue": "Kašnjenje"
+        "overdue": "Zakasneli"
+    },
+    "nameOptions": {
+        "replyToEmail": "Odgovori na e-poruku"
     }
 }

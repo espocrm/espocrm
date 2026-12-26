@@ -9,12 +9,15 @@
     },
     "labels": {
         "Today": "Danas",
-        "Create": "Kreiraj",
+        "Create": "Napravi",
         "Shared": "Deljeno",
         "Add User": "Dodaj korisnika",
         "current": "trenutno",
         "time": "vreme",
         "User List": "Spisak korisnika",
-        "View Calendar": "Prikaži kalendar"
+        "View Calendar": "Prikaži kalendar",
+        "Create Shared View": "Napravi deljeni prikaz",
+        "Edit Shared View": "Izmeni deljeni prikaz",
+        "Shared Mode Options": "Opcije deljenog režima"
     }
 }

@@ -1,1 +1,17 @@
-{}
+{
+    "fields": {
+        "status": "Status",
+        "processedCount": "Broj obrađenih"
+    },
+    "options": {
+        "status": {
+            "Pending": "Na čekanju",
+            "Running": "Izvršava se",
+            "Success": "Uspešno",
+            "Failed": "Neuspešno"
+        }
+    },
+    "messages": {
+        "infoText": "Masovna akcija se obrađuje u pozadini putem cron-a. Može potrajati neko vreme. Zatvaranje ovog prozora neće uticati na izvršavanje."
+    }
+}

@@ -1,40 +1,55 @@
 {
     "fields": {
-        "name": "Ime",
+        "name": "Naziv",
         "description": "Opis",
+        "status": "Status",
         "type": "Tip",
         "startDate": "Datum početka",
         "endDate": "Krajnji datum",
         "targetLists": "Liste meta",
-        "excludingTargetLists": "Isključujući liste meta",
+        "excludingTargetLists": "Isključene liste meta",
         "sentCount": "Poslato",
-        "openedCount": "Otvoren",
+        "openedCount": "Otvoreno",
         "clickedCount": "Kliknuto",
-        "optedOutCount": "Ne želi",
-        "bouncedCount": "bounced",
-        "hardBouncedCount": "hard Bounced",
-        "softBouncedCount": "soft Bounced",
-        "leadCreatedCount": "Kreiran izvor",
+        "optedOutCount": "Odjavljeno",
+        "bouncedCount": "Odbijeno",
+        "optedInCount": "Prijavljeno",
+        "hardBouncedCount": "Trajno odbijeno",
+        "softBouncedCount": "Privremeno odbijeno",
+        "leadCreatedCount": "Kreirani potencijalni klijenti",
         "revenue": "Prihod",
         "revenueConverted": "Prihod (konvertovan)",
         "budget": "Budžet",
-        "budgetConverted": "Budžet (konvertovan)"
+        "budgetConverted": "Budžet (konvertovan)",
+        "budgetCurrency": "Valuta budžeta",
+        "contactsTemplate": "Šablon za kontakte",
+        "leadsTemplate": "Šablon za potencijalne klijente",
+        "accountsTemplate": "Šablon za kompanije",
+        "usersTemplate": "Šablon za korisnike",
+        "mailMergeOnlyWithAddress": "Preskoči zapise bez popunjene adrese"
     },
     "links": {
         "targetLists": "Liste meta",
-        "excludingTargetLists": "Isključujući liste meta",
-        "accounts": "Pravna lica",
+        "excludingTargetLists": "Isključene liste meta",
+        "accounts": "Kompanije",
         "contacts": "Kontakti",
-        "leads": "Izvori",
+        "leads": "Potencijalni klijenti",
         "opportunities": "Prilike",
         "campaignLogRecords": "Dnevnik",
         "massEmails": "Masovna e-pošta",
-        "trackingUrls": "Praćenje URL-ova"
+        "trackingUrls": "URL adrese za praćenje",
+        "contactsTemplate": "Šablon za kontakte",
+        "leadsTemplate": "Šablon za potencijalne klijente",
+        "accountsTemplate": "Šablon za kompanije",
+        "usersTemplate": "Šablon za korisnike"
     },
     "options": {
         "type": {
             "Email": "E-pošta",
+            "Informational Email": "Informativna e-pošta",
+            "Web": "Veb",
             "Television": "Televizija",
+            "Radio": "Radio",
             "Newsletter": "Bilten",
             "Mail": "Pošta"
         },
@@ -46,27 +61,30 @@
         }
     },
     "labels": {
-        "Create Campaign": "Napravite kampanju",
+        "Create Campaign": "Napravi kampanju",
         "Target Lists": "Liste meta",
         "Statistics": "Statistika",
-        "hard": "tvrd",
-        "soft": "mek",
+        "hard": "trajno",
+        "soft": "privremeno",
         "Unsubscribe": "Odjavi se",
         "Mass Emails": "Masovna e-pošta",
         "Email Templates": "Šabloni e-pošte",
-        "Unsubscribe again": "Ponovo se odjavite",
-        "Subscribe again": "Ponovo se prijavite",
-        "Create Target List": "Napravite listu meta"
+        "Unsubscribe again": "Ponovo se odjavi",
+        "Subscribe again": "Ponovo se prijavi",
+        "Create Target List": "Napravi listu meta",
+        "Mail Merge": "Cirkularna pisma",
+        "Generate Mail Merge PDF": "Generiši PDF za cirkularna pisma"
     },
     "presetFilters": {
         "active": "Aktivne"
     },
     "messages": {
-        "unsubscribed": "Vi ste se odjavili sa naše liste.",
-        "subscribedAgain": "Vi se ponovo pretplaćeni."
+        "cannotChangeType": "Nije moguće promeniti tip.",
+        "unsubscribed": "Odjavljeni ste sa naše mejling liste.",
+        "subscribedAgain": "Ponovo ste prijavljeni."
     },
     "tooltips": {
-        "targetLists": "Mete koji treba da primaju poruke.",
-        "excludingTargetLists": "Mete koje ne bi trebalo da primaju poruke."
+        "targetLists": "Mete koje treba da primaju poruke.",
+        "excludingTargetLists": "Mete koje ne treba da primaju poruke."
     }
 }

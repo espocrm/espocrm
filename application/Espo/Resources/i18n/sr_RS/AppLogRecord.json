@@ -1,0 +1,15 @@
+{
+    "fields": {
+        "message": "Poruka",
+        "code": "Kod",
+        "level": "Nivo",
+        "exceptionClass": "Klasa izuzetka",
+        "file": "Datoteka",
+        "line": "Linija",
+        "requestMethod": "Metod zahteva",
+        "requestResourcePath": "Putanja resursa zahteva"
+    },
+    "presetFilters": {
+        "errors": "Greške"
+    }
+}

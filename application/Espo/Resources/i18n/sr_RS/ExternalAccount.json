@@ -1,6 +1,11 @@
 {
     "labels": {
         "Connect": "Poveži",
+        "Disconnect": "Prekini vezu",
+        "Disconnected": "Veza prekinuta",
         "Connected": "Povezano"
+    },
+    "messages": {
+        "externalAccountNoConnectDisabled": "Spoljni nalog za integraciju '{integration}' je onemogućen jer povezivanje nije moguće."
     }
 }

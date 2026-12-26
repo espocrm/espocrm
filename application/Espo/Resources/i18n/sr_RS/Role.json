@@ -1,21 +1,48 @@
 {
     "fields": {
-        "name": "Ime",
+        "name": "Naziv",
         "roles": "Uloge",
-        "assignmentPermission": "Dozvola zaduživanja",
-        "userPermission": "Dozvola korisnika",
+        "assignmentPermission": "Dozvola za dodeljivanje",
+        "userPermission": "Dozvola za korisnike",
+        "messagePermission": "Dozvola za poruke",
         "portalPermission": "Dozvola za portal",
-        "exportPermission": "Eksportuj Permisije"
+        "groupEmailAccountPermission": "Dozvola za grupne naloge e-pošte",
+        "exportPermission": "Dozvola za izvoz",
+        "massUpdatePermission": "Dozvola za masovnu izmenu",
+        "followerManagementPermission": "Dozvola za upravljanje pratiocima",
+        "dataPrivacyPermission": "Dozvola za privatnost podataka",
+        "auditPermission": "Dozvola za reviziju",
+        "mentionPermission": "Dozvola za pominjanje",
+        "userCalendarPermission": "Dozvola za kalendar korisnika",
+        "lockPermission": "Dozvola za zaključavanje",
+        "data": "Podaci",
+        "fieldData": "Podaci polja"
     },
     "links": {
         "users": "Korisnici",
         "teams": "Timovi"
     },
+    "tooltips": {
+        "lockPermission": "Omogućava zaključavanje i otključavanje zapisa.",
+        "messagePermission": "Omogućava slanje poruka drugim korisnicima.\n\n* sve – može slati svima\n* tim – može slati samo članovima tima\n* ne – ne može slati",
+        "assignmentPermission": "Omogućava dodelu zapisa drugim korisnicima.\n\n* sve – bez ograničenja\n* tim – može dodeliti samo članovima tima\n* ne – može dodeliti samo sebi",
+        "userPermission": "Omogućava pregled toka vesti drugih korisnika. Omogućava korisnicima da vide nivoe pristupa koje drugi korisnici imaju za određene zapise.",
+        "userCalendarPermission": "Omogućava pregled kalendara drugih korisnika.",
+        "portalPermission": "Pristup informacijama portala, mogućnost objavljivanja poruka korisnicima portala.",
+        "groupEmailAccountPermission": "Pristup grupnim nalozima e-pošte, mogućnost slanja e-poruka sa grupnog SMTP-a.",
+        "exportPermission": "Omogućava izvoz zapisa.",
+        "massUpdatePermission": "Mogućnost masovne izmene zapisa.",
+        "followerManagementPermission": "Omogućava upravljanje pratiocima određenih zapisa.",
+        "dataPrivacyPermission": "Omogućava pregled i brisanje ličnih podataka.",
+        "auditPermission": "Omogućava pregled dnevnika revizije.",
+        "mentionPermission": "Omogućava pominjanje drugih korisnika u toku vesti.\n\n* sve – može pominjati sve\n* tim – može pominjati samo članove tima\n* ne – ne može pominjati"
+    },
     "labels": {
         "Access": "Pristup",
-        "Create Role": "Pravljenje uloge",
+        "Create Role": "Napravi ulogu",
         "Scope Level": "Nivo obuhvata",
-        "Field Level": "Nivo polja"
+        "Field Level": "Nivo polja",
+        "Baseline": "Osnovna"
     },
     "options": {
         "accessList": {
@@ -26,7 +53,7 @@
         "levelList": {
             "all": "sve",
             "team": "tim",
-            "account": "pravno lice",
+            "account": "kompanija",
             "contact": "kontakt",
             "own": "vlastiti",
             "no": "ne",
@@ -42,6 +69,8 @@
         "create": "Pravljenje"
     },
     "messages": {
-        "changesAfterClearCache": "Sve promene u vidu kontrole pristupa će se primenjivati nakon što se keš očisti."
+        "changesAfterClearCache": "Sve promene u kontroli pristupa biće primenjene nakon što se keš očisti.",
+        "cannotRemoveWithUsers": "Nije moguće ukloniti ulogu jer ima korisnike.",
+        "cannotRemoveWithTeams": "Nije moguće ukloniti ulogu jer ima timove."
     }
 }

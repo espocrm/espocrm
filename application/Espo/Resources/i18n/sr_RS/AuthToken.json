@@ -4,19 +4,20 @@
         "ipAddress": "IP adresa",
         "lastAccess": "Poslednji pristup",
         "createdAt": "Prijava",
-        "isActive": "je aktivan"
+        "isActive": "Aktivan",
+        "portal": "Portal"
     },
     "links": {
         "actionHistoryRecords": "Istorija akcija"
     },
     "presetFilters": {
-        "active": "je aktivan",
-        "inactive": "je neaktivan"
+        "active": "Aktivni",
+        "inactive": "Neaktivni"
     },
     "labels": {
-        "Set Inactive": "Podesi kao neaktivan"
+        "Set Inactive": "Postavi kao neaktivan"
     },
     "massActions": {
-        "setInactive": "Podesi kao neaktivan"
+        "setInactive": "Postavi kao neaktivan"
     }
 }

@@ -3,35 +3,82 @@
         "dateFormat": "Format datuma",
         "timeFormat": "Format vremena",
         "timeZone": "Vremenska zona",
-        "weekStart": "Prvi dan nedelje",
+        "weekStart": "Prvi dan sedmice",
         "thousandSeparator": "Oznaka hiljada",
         "decimalMark": "Decimalna oznaka",
-        "defaultCurrency": "Uobičajena valuta",
+        "defaultCurrency": "Podrazumevana valuta",
         "currencyList": "Spisak valuta",
         "language": "Jezik",
         "exportDelimiter": "Graničnik izvoza",
-        "receiveAssignmentEmailNotifications": "E-mail obaveštenja prilikom dodeljivanja",
-        "receiveMentionEmailNotifications": "Email obaveštenja o pominjanju u postovima",
-        "receiveStreamEmailNotifications": "E-mail obaveštenja o poruka i ažuriranju statusa",
-        "signature": "E-poruke potpis",
+        "receiveAssignmentEmailNotifications": "Obaveštenja e-poštom prilikom dodeljivanja",
+        "receiveMentionEmailNotifications": "Obaveštenja e-poštom o pominjanju u objavama",
+        "receiveStreamEmailNotifications": "Obaveštenja e-poštom o objavama i promenama statusa",
+        "assignmentNotificationsIgnoreEntityTypeList": "Obaveštenja o dodeli u aplikaciji",
+        "assignmentEmailNotificationsIgnoreEntityTypeList": "Obaveštenja o dodeli e-poštom",
+        "reactionNotifications": "Obaveštenja o reakcijama u aplikaciji",
+        "reactionNotificationsNotFollowed": "Obaveštenja o reakcijama za zapise koje ne pratim",
+        "notificationGrouping": "Grupiši obaveštenja",
+        "notificationSound": "Zvuk obaveštenja",
+        "autoFollowEntityTypeList": "Globalno automatsko praćenje",
+        "signature": "Potpis e-pošte",
         "dashboardTabList": "Lista kartica",
         "tabList": "Lista kartica",
-        "defaultReminders": "Podsetnici podrazumevani",
+        "defaultReminders": "Podrazumevani podsetnici",
+        "defaultRemindersTask": "Podrazumevani podsetnici za zadatke",
         "theme": "Tema",
-        "useCustomTabList": "Prilagođena Lista kartica",
-        "dashboardLayout": "Raspored za Kontrolna tabla",
-        "emailReplyForceHtml": "E-mail odgovor u HTML"
+        "pageContentWidth": "Širina sadržaja",
+        "recordContentWidth": "Širina sadržaja zapisa",
+        "useCustomTabList": "Prilagođena lista kartica",
+        "addCustomTabs": "Dodaj prilagođene kartice",
+        "emailReplyToAllByDefault": "Podrazumevano odgovaraj svima",
+        "dashboardLayout": "Raspored radne površine",
+        "dashboardLocked": "Zaključaj radnu površinu",
+        "emailReplyForceHtml": "Odgovor na e-poštu u HTML-u",
+        "doNotFillAssignedUserIfNotRequired": "Ne popunjavaj unapred dodeljenog korisnika pri pravljenju zapisa",
+        "followEntityOnStreamPost": "Automatski prati zapis nakon objave u toku vesti",
+        "followCreatedEntities": "Automatski prati napravljene zapise",
+        "followCreatedEntityTypeList": "Automatski prati napravljene zapise određenih tipova entiteta",
+        "followAsCollaborator": "Automatski prati kada sam dodat kao saradnik",
+        "emailUseExternalClient": "Koristi spoljni klijent e-pošte",
+        "textSearchStoringDisabled": "Isključi čuvanje tekstualnog filtera",
+        "calendarSlotDuration": "Trajanje termina u kalendaru",
+        "calendarScrollHour": "Pomeri kalendar na sat"
     },
     "options": {
         "weekStart": {
-            "0": "nedelja",
-            "1": "ponedeljak"
+            "0": "Nedelja",
+            "1": "Ponedeljak"
+        },
+        "pageContentWidth": {
+            "": "Normalna",
+            "Wide": "Široka",
+            "Full": "Puna"
+        },
+        "recordContentWidth": {
+            "": "Normalna",
+            "Wide": "Široka",
+            "Full": "Puna"
         }
     },
     "labels": {
         "Notifications": "Obaveštenja",
         "User Interface": "Korisnički interfejs",
         "Misc": "Ostalo",
-        "Locale": "Lokalno"
+        "Locale": "Regionalna podešavanja",
+        "Reset Dashboard to Default": "Vrati radnu površinu na podrazumevano"
+    },
+    "tooltips": {
+        "pageContentWidth": "Maksimalna širina oblasti sadržaja. Normalna pruža bolju preglednost, dok Široka omogućava prikaz više kolona u listama.",
+        "recordContentWidth": "Maksimalna širina oblasti detaljnog prikaza zapisa. Puna zauzima celu oblast sadržaja stranice.",
+        "addCustomTabs": "Ako je označeno, prilagođene kartice će biti dodate podrazumevanim karticama. U suprotnom će se prilagođene kartice koristiti umesto podrazumevanih.",
+        "autoFollowEntityTypeList": "Automatski prati SVE nove zapise (koje je napravio bilo koji korisnik) izabranih tipova entiteta. Omogućava uvid u informacije u toku vesti i primanje obaveštenja o svim zapisima u sistemu.",
+        "doNotFillAssignedUserIfNotRequired": "Pri pravljenju novog zapisa polje dodeljenog korisnika neće biti unapred popunjeno sopstvenim korisnikom. Ako je polje dodeljenog korisnika obavezno, ovaj parametar nema efekta.",
+        "followCreatedEntities": "Napravljeni zapisi će se automatski pratiti, bez obzira na to kome su dodeljeni.",
+        "followCreatedEntityTypeList": "Zapisi izabranih tipova entiteta će se automatski pratiti, bez obzira na to kome su dodeljeni. Koristite ovaj parametar za praćenje samo određenih tipova entiteta."
+    },
+    "tabFields": {
+        "label": "Natpis",
+        "iconClass": "Ikona",
+        "color": "Boja"
     }
 }

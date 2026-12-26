@@ -1,5 +1,29 @@
 {
+    "fields": {
+        "role": "Uloga",
+        "related": "Povezano",
+        "file": "Datoteka",
+        "type": "Tip",
+        "field": "Polje",
+        "sourceId": "ID izvora",
+        "storage": "Skladište",
+        "size": "Veličina (bajtovi)",
+        "isBeingUploaded": "Otpremanje u toku"
+    },
+    "options": {
+        "role": {
+            "Attachment": "Prilog",
+            "Inline Attachment": "Umetnuti prilog",
+            "Import File": "Datoteka uvoza",
+            "Export File": "Datoteka izvoza",
+            "Mail Merge": "Cirkularna pisma",
+            "Mass Pdf": "Masovni PDF"
+        }
+    },
     "insertFromSourceLabels": {
         "Document": "Ubaci dokument"
+    },
+    "presetFilters": {
+        "orphan": "Bez nadređenog"
     }
 }

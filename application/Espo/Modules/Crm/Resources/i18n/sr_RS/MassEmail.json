@@ -1,32 +1,33 @@
 {
     "fields": {
-        "name": "Ime",
+        "name": "Naziv",
+        "status": "Status",
         "storeSentEmails": "Čuvaj poslate e-poruke",
         "startAt": "Početni datum",
-        "fromAddress": "Dolazna adresa",
-        "fromName": "Od osobe",
+        "fromAddress": "Adresa pošiljaoca",
+        "fromName": "Ime pošiljaoca",
         "replyToAddress": "Adresa za odgovor",
-        "replyToName": "Odgovori osobi",
+        "replyToName": "Ime za odgovor",
         "campaign": "Kampanja",
         "emailTemplate": "Šablon e-pošte",
-        "inboundEmail": "Nalog E-pošte",
+        "inboundEmail": "Nalog e-pošte",
         "targetLists": "Liste meta",
-        "excludingTargetLists": "Isključujući liste meta",
-        "optOutEntirely": "Potpuno \"ne želi\"",
-        "smtpAccount": "SMTP Nalog"
+        "excludingTargetLists": "Isključene liste meta",
+        "optOutEntirely": "Potpuna odjava",
+        "smtpAccount": "SMTP nalog"
     },
     "links": {
         "targetLists": "Liste meta",
-        "excludingTargetLists": "Isključujući liste meta",
-        "queueItems": "Na redu čekanja",
+        "excludingTargetLists": "Isključene liste meta",
+        "queueItems": "Stavke u redu čekanja",
         "campaign": "Kampanja",
         "emailTemplate": "Šablon e-pošte",
         "inboundEmail": "Nalog e-pošte"
     },
     "options": {
         "status": {
-            "Draft": "nacrt",
-            "Pending": "Čeka",
+            "Draft": "Nacrt",
+            "Pending": "Na čekanju",
             "In Process": "U procesu",
             "Complete": "Gotovo",
             "Canceled": "Otkazano",
@@ -35,22 +36,23 @@
     },
     "labels": {
         "Create MassEmail": "Napravi masovnu e-poruku",
-        "Send Test": "Pošalji Test",
-        "System SMTP": "Sistem SMTP",
+        "Send Test": "Pošalji test",
+        "System SMTP": "Sistemski SMTP",
         "system": "sistem",
         "group": "grupa"
     },
     "messages": {
-        "selectAtLeastOneTarget": "Izabrati najmanje jedan cilj.",
-        "testSent": "Test-poruke koje će biti poslate"
+        "selectAtLeastOneTarget": "Izaberite najmanje jednu metu.",
+        "testSent": "Probne e-poruke bi trebalo da budu poslate"
     },
     "tooltips": {
-        "optOutEntirely": "E-mail adrese primalaca koji su se odjavili će biti označen kao opredelio se da ne želi i neće više primati masovne mejlove.",
-        "targetLists": "Mete koji treba da primaju poruke.",
-        "excludingTargetLists": "Mete koje ne bi trebalo da primaju poruke."
+        "optOutEntirely": "Adrese e-pošte primalaca koji su se odjavili biće označene kao odjavljene i više neće primati masovnu e-poštu.",
+        "targetLists": "Mete koje treba da primaju poruke.",
+        "excludingTargetLists": "Mete koje ne treba da primaju poruke.",
+        "storeSentEmails": "E-poruke će biti sačuvane u CRM-u."
     },
     "presetFilters": {
-        "actual": "Aktuelan",
-        "complete": "Završeno"
+        "actual": "Aktivne",
+        "complete": "Završene"
     }
 }

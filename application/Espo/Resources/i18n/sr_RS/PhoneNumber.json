@@ -1,1 +1,11 @@
-{}
+{
+    "fields": {
+        "type": "Tip",
+        "optOut": "Odjavljen",
+        "invalid": "Neispravan",
+        "numeric": "Numerička vrednost"
+    },
+    "presetFilters": {
+        "orphan": "Bez nadređenog"
+    }
+}

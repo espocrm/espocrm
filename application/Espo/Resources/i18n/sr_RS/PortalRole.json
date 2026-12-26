@@ -1,14 +1,20 @@
 {
     "fields": {
-        "exportPermission": "Eksportuj Permisije"
+        "exportPermission": "Dozvola za izvoz",
+        "massUpdatePermission": "Dozvola za masovnu izmenu",
+        "data": "Podaci",
+        "fieldData": "Podaci polja"
     },
     "links": {
         "users": "Korisnici"
     },
     "labels": {
         "Access": "Pristup",
-        "Create PortalRole": "Stvoriti Portal ulogu",
+        "Create PortalRole": "Napravi ulogu za portal",
         "Scope Level": "Nivo obuhvata",
         "Field Level": "Nivo polja"
+    },
+    "messages": {
+        "cannotRemoveWithUsers": "Nije moguće ukloniti ulogu jer ima korisnike."
     }
 }

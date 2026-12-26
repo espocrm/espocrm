@@ -1,0 +1,15 @@
+{
+    "labels": {
+        "Create CurrencyRecordRate": "Napravi kurs"
+    },
+    "fields": {
+        "record": "Valuta",
+        "baseCode": "Osnovna",
+        "date": "Datum",
+        "rate": "Kurs",
+        "number": "Broj"
+    },
+    "links": {
+        "record": "Valuta"
+    }
+}

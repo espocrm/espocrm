@@ -1,6 +1,12 @@
 {
     "layouts": {
-        "detailConvert": "Pretvori izvor",
-        "listForAccount": "Lista (za pravna lica)"
+        "detailConvert": "Pretvori potencijalnog klijenta",
+        "listForAccount": "Lista (za kompaniju)",
+        "listForContact": "Lista (za kontakt)"
+    },
+    "templates": {
+        "invitation": "Pozivnica",
+        "cancellation": "Otkazivanje",
+        "reminder": "Podsetnik"
     }
 }
