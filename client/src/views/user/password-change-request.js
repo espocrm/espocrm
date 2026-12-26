@@ -144,6 +144,7 @@ export default class extends View {
 
         const model = this.model = new Model();
         model.entityType = model.name = 'User';
+        model.set('passwordPreview', null);
 
         this.createView('password', 'views/user/fields/password', {
             model: model,
