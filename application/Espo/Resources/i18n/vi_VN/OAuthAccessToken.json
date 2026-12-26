@@ -1,0 +1,27 @@
+{
+    "fields": {
+        "identifier": "Mã định danh",
+        "status": "Trạng thái",
+        "client": "Ứng dụng khách",
+        "user": "Người dùng",
+        "expiresAt": "Hết hạn lúc",
+        "scopes": "Phạm vi"
+    },
+    "links": {
+        "client": "Ứng dụng khách",
+        "user": "Người dùng"
+    },
+    "options": {
+        "status": {
+            "Active": "Đang hoạt động",
+            "Revoked": "Đã thu hồi",
+            "Expired": "Hết hạn"
+        }
+    },
+    "massActions": {
+        "revoke": "Thu hồi"
+    },
+    "messages": {
+        "massRevokeDone": "Đã thu hồi {count}"
+    }
+}

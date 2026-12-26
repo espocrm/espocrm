@@ -1,6 +1,31 @@
 {
     "fields": {
         "exportAllFields": "Xuất tất cả các trường",
-        "format": "Định dạng"
+        "fieldList": "Danh sách trường",
+        "format": "Định dạng",
+        "status": "Trạng thái",
+        "xlsxLite": "Rút gọn",
+        "xlsxRecordLinks": "Liên kết bản ghi",
+        "xlsxTitle": "Tiêu đề"
+    },
+    "options": {
+        "format": {
+            "csv": "CSV",
+            "xlsx": "XLSX · Bảng tính"
+        },
+        "status": {
+            "Pending": "Đang chờ",
+            "Running": "Đang chạy",
+            "Success": "Thành công",
+            "Failed": "Thất bại"
+        }
+    },
+    "tooltips": {
+        "xlsxLite": "Dùng ít bộ nhớ hơn nhiều. Nên dùng khi xuất số lượng lớn bản ghi.",
+        "xlsxTitle": "In tiêu đề và ngày hiện tại ở đầu trang."
+    },
+    "messages": {
+        "exportProcessed": "Đã xuất dữ liệu. Tải [tệp]({url}).",
+        "infoText": "Cron đang xử lý yêu cầu xuất dữ liệu ở chế độ nền. Quá trình này có thể mất một lúc. Việc đóng hộp thoại này sẽ không ảnh hưởng đến quá trình xử lý."
     }
 }

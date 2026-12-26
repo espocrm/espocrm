@@ -1,10 +1,22 @@
 {
     "fields": {
-        "width": "Chiều ngang (%)",
+        "width": "Chiều rộng",
         "link": "Liên kết",
+        "notSortable": "Không thể sắp xếp",
         "align": "Căn chỉnh",
-        "style": "Giao diện",
-        "isLarge": "Cỡ chữ lớn"
+        "panelName": "Tên bảng",
+        "style": "Kiểu",
+        "sticked": "Ghim lên đầu",
+        "isMuted": "Màu dịu",
+        "isLarge": "Cỡ chữ lớn",
+        "hidden": "Ẩn",
+        "noLabel": "Không có nhãn",
+        "dynamicLogicVisible": "Điều kiện hiển thị bảng",
+        "dynamicLogicStyled": "Điều kiện áp dụng kiểu",
+        "tabLabel": "Nhãn tab",
+        "tabBreak": "Ngắt tab",
+        "noteText": "Nội dung ghi chú",
+        "noteStyle": "Kiểu ghi chú"
     },
     "options": {
         "align": {
@@ -23,5 +35,24 @@
     "labels": {
         "New panel": "Khung mới",
         "Layout": "Bố cục"
+    },
+    "messages": {
+        "alreadyExists": "Bố cục `{name}` đã tồn tại.",
+        "createInfo": "Các bảng quan hệ có thể dùng bố cục danh sách tùy chỉnh.",
+        "cantBeEmpty": "Bố cục không được để trống.",
+        "fieldsIncompatible": "Các trường sau không thể xuất hiện cùng nhau trong bố cục: {fields}."
+    },
+    "tooltips": {
+        "noteText": "Văn bản hiển thị trong bảng. Hỗ trợ Markdown.",
+        "tabBreak": "Tạo tab riêng cho bảng này và các bảng tiếp theo cho đến điểm ngắt tab kế tiếp.",
+        "noLabel": "Ẩn nhãn cột trong hàng tiêu đề.",
+        "notSortable": "Không cho phép sắp xếp theo cột này.",
+        "width": "Chiều rộng cột. Nên để một cột không có chiều rộng cố định, thường là trường *Tên*.",
+        "sticked": "Bảng này sẽ nằm sát bảng phía trên, không có khoảng trống ở giữa.",
+        "hiddenPanel": "Cần nhấp vào 'Xem thêm' để thấy bảng này.",
+        "panelStyle": "Màu của bảng.",
+        "dynamicLogicVisible": "Nếu đặt điều kiện, bảng sẽ chỉ hiển thị khi thỏa mãn điều kiện đó.",
+        "dynamicLogicStyled": "Màu sẽ được áp dụng khi thỏa mãn điều kiện cụ thể. Tham số *Kiểu* xác định màu.",
+        "link": "Nếu chọn, giá trị trường sẽ hiển thị dưới dạng liên kết đến trang chi tiết của bản ghi. Thường dùng cho trường *Tên*."
     }
 }

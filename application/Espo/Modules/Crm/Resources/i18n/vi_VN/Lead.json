@@ -1,58 +1,73 @@
 {
     "labels": {
         "Converted To": "Đã chuyển đổi sang",
-        "Create Lead": "Tạo chỉ dẫn",
+        "Create Lead": "Tạo khách hàng tiềm năng",
         "Convert": "Chuyển đổi",
         "convert": "chuyển đổi"
     },
     "fields": {
         "name": "Tên",
-        "title": "Tiêu đề",
+        "emailAddress": "Email",
+        "title": "Chức danh",
+        "website": "Trang web",
         "phoneNumber": "Điện thoại",
         "accountName": "Tên tài khoản",
         "doNotCall": "Không gọi",
         "address": "Địa chỉ",
         "status": "Trạng thái",
         "source": "Nguồn",
-        "opportunityAmount": "Trị giá",
+        "opportunityAmount": "Giá trị cơ hội",
+        "opportunityAmountConverted": "Giá trị cơ hội (đã quy đổi)",
         "description": "Mô tả",
         "createdAccount": "Tài khoản",
-        "createdContact": "Liên hệ",
+        "createdContact": "Người liên hệ",
         "createdOpportunity": "Cơ hội",
+        "convertedAt": "Thời điểm chuyển đổi",
         "campaign": "Chiến dịch",
         "targetLists": "Danh sách mục tiêu",
         "targetList": "Danh sách mục tiêu",
-        "industry": "Chuyên ngành"
+        "industry": "Ngành nghề",
+        "acceptanceStatus": "Trạng thái phản hồi lời mời",
+        "opportunityAmountCurrency": "Tiền tệ của giá trị cơ hội",
+        "acceptanceStatusMeetings": "Trạng thái phản hồi lời mời (cuộc hẹn)",
+        "acceptanceStatusCalls": "Trạng thái phản hồi lời mời (cuộc gọi)",
+        "originalEmail": "Email gốc",
+        "pipeline": "Quy trình bán hàng"
     },
     "links": {
         "targetLists": "Danh sách mục tiêu",
         "campaignLogRecords": "Nhật ký chiến dịch",
         "campaign": "Chiến dịch",
         "createdAccount": "Tài khoản",
-        "createdContact": "Danh bạ",
-        "documents": "Tài liệu"
+        "createdContact": "Người liên hệ",
+        "createdOpportunity": "Cơ hội",
+        "cases": "Yêu cầu hỗ trợ",
+        "documents": "Tài liệu",
+        "pipeline": "Quy trình bán hàng"
     },
     "options": {
         "status": {
             "New": "Mới",
-            "Assigned": "Chỉ định",
-            "In Process": "Đang tiến hành",
+            "Assigned": "Đã giao",
+            "In Process": "Đang xử lý",
             "Converted": "Đã chuyển đổi",
-            "Recycled": "Thùng rác",
-            "Dead": "Chết"
+            "Recycled": "Đưa vào chăm sóc lại",
+            "Dead": "Không còn tiềm năng"
         },
         "source": {
-            "Call": "Gọi",
+            "Call": "Cuộc gọi",
+            "Email": "Email",
             "Existing Customer": "Khách hàng hiện có",
             "Partner": "Đối tác",
-            "Public Relations": "Khách hàng công khai",
+            "Public Relations": "Quan hệ công chúng",
+            "Web Site": "Trang web",
             "Campaign": "Chiến dịch",
             "Other": "Khác"
         }
     },
     "presetFilters": {
         "active": "Đang hoạt động",
-        "actual": "Hiện thời",
+        "actual": "Mở",
         "converted": "Đã chuyển đổi"
     }
 }

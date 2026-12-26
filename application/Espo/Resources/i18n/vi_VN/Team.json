@@ -1,14 +1,31 @@
 {
     "fields": {
         "name": "Tên",
-        "roles": "Vai trò"
+        "roles": "Vai trò",
+        "layoutSet": "Bộ bố cục",
+        "workingTimeCalendar": "Lịch làm việc",
+        "positionList": "Danh sách chức vụ",
+        "userRole": "Vai trò người dùng"
     },
     "links": {
         "users": "Người dùng",
         "notes": "Ghi chú",
-        "roles": "Vai trò"
+        "roles": "Vai trò",
+        "layoutSet": "Bộ bố cục",
+        "workingTimeCalendar": "Lịch làm việc",
+        "inboundEmails": "Tài khoản email nhóm",
+        "groupEmailFolders": "Thư mục email nhóm"
+    },
+    "tooltips": {
+        "workingTimeCalendar": "Lịch sẽ áp dụng cho những người dùng đặt nhóm này làm nhóm mặc định.",
+        "layoutSet": "Cho phép sử dụng bố cục khác với bố cục tiêu chuẩn. Bộ bố cục sẽ áp dụng cho những người dùng đặt nhóm này làm nhóm mặc định.",
+        "roles": "Vai trò truy cập. Người dùng trong nhóm này nhận quyền truy cập từ các vai trò đã chỉ định.",
+        "positionList": "Các chức vụ trong nhóm này, chẳng hạn như nhân viên bán hàng và quản lý."
     },
     "labels": {
         "Create Team": "Tạo nhóm"
+    },
+    "messages": {
+        "cannotRemoveWithUsers": "Không thể xóa nhóm vì nhóm vẫn còn người dùng."
     }
 }

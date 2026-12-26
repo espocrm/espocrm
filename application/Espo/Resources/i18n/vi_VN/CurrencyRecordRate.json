@@ -1,0 +1,15 @@
+{
+    "labels": {
+        "Create CurrencyRecordRate": "Tạo tỷ giá hối đoái"
+    },
+    "fields": {
+        "record": "Tiền tệ",
+        "baseCode": "Tiền tệ cơ sở",
+        "date": "Ngày",
+        "rate": "Tỷ giá",
+        "number": "Số"
+    },
+    "links": {
+        "record": "Tiền tệ"
+    }
+}

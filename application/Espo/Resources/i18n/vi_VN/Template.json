@@ -2,22 +2,36 @@
     "fields": {
         "name": "Tên",
         "body": "Nội dung",
-        "entityType": "Loại Entity",
-        "header": "Phần đầu",
-        "footer": "Phần chân",
-        "leftMargin": "Canh trái",
-        "topMargin": "Căn trên",
-        "rightMargin": "Căn phải",
-        "bottomMargin": "Căn dưới",
-        "printFooter": "In phần chân",
-        "footerPosition": "Vị trí phần chân",
+        "entityType": "Loại thực thể",
+        "header": "Đầu trang",
+        "footer": "Chân trang",
+        "leftMargin": "Lề trái",
+        "topMargin": "Lề trên",
+        "rightMargin": "Lề phải",
+        "bottomMargin": "Lề dưới",
+        "printFooter": "In chân trang",
+        "printHeader": "In đầu trang",
+        "footerPosition": "Vị trí chân trang",
+        "headerPosition": "Vị trí đầu trang",
+        "variables": "Các biến giữ chỗ có sẵn",
+        "pageOrientation": "Hướng trang",
         "pageFormat": "Định dạng trang",
-        "fontFace": "Phông chữ"
+        "pageWidth": "Chiều rộng trang (mm)",
+        "pageHeight": "Chiều cao trang (mm)",
+        "fontFace": "Phông chữ",
+        "title": "Tiêu đề",
+        "style": "Kiểu",
+        "status": "Trạng thái",
+        "filename": "Tên tệp"
     },
     "labels": {
         "Create Template": "Tạo mẫu"
     },
     "options": {
+        "status": {
+            "Active": "Đang hoạt động",
+            "Inactive": "Không hoạt động"
+        },
         "pageOrientation": {
             "Portrait": "Chiều đứng",
             "Landscape": "Chiều ngang"
@@ -26,8 +40,15 @@
             "Custom": "Tùy chỉnh"
         },
         "placeholders": {
+            "pagebreak": "Ngắt trang",
             "today": "Hôm nay (ngày)",
             "now": "Hiện tại (ngày giờ)"
         }
+    },
+    "tooltips": {
+        "body": "Xem [tài liệu](https://docs.espocrm.com/user-guide/printing-to-pdf/#templates).\n\nDùng chế độ xem mã để chỉnh sửa chính xác mã đánh dấu.\n\nThuộc tính thẻ bổ sung:\n- `x-if`\n- `iterate`",
+        "filename": "Tên tệp không bắt buộc. Có thể dùng thuộc tính thực thể làm biến giữ chỗ.\n\nBiến giữ chỗ bổ sung:\n- `{{today}}`\n\nVí dụ:\n`Document_{{today}}_{{name}}`",
+        "footer": "Dùng {pageNumber} để in số trang.",
+        "variables": "Sao chép và dán biến giữ chỗ cần dùng vào đầu trang, nội dung hoặc chân trang."
     }
 }

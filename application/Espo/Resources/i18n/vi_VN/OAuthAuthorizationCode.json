@@ -1,0 +1,25 @@
+{
+    "fields": {
+        "hash": "Giá trị băm",
+        "status": "Trạng thái",
+        "client": "Ứng dụng khách",
+        "user": "Người dùng",
+        "expiresAt": "Hết hạn lúc",
+        "redirectUri": "URI chuyển hướng",
+        "scopes": "Phạm vi"
+    },
+    "links": {
+        "client": "Ứng dụng khách",
+        "user": "Người dùng"
+    },
+    "options": {
+        "status": {
+            "Active": "Đang hoạt động",
+            "Revoked": "Đã thu hồi",
+            "Expired": "Hết hạn"
+        }
+    },
+    "massActions": {
+        "revoke": "Thu hồi"
+    }
+}

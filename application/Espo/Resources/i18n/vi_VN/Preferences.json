@@ -1,7 +1,7 @@
 {
     "fields": {
         "dateFormat": "Định dạng ngày",
-        "timeFormat": "Định dạng thời gian",
+        "timeFormat": "Định dạng giờ",
         "timeZone": "Múi giờ",
         "weekStart": "Ngày đầu tiên của tuần",
         "thousandSeparator": "Dấu phân cách hàng nghìn",
@@ -9,22 +9,76 @@
         "defaultCurrency": "Tiền tệ mặc định",
         "currencyList": "Danh sách tiền tệ",
         "language": "Ngôn ngữ",
-        "exportDelimiter": "Xuất dấu phân cách",
+        "exportDelimiter": "Dấu phân cách khi xuất dữ liệu",
+        "receiveAssignmentEmailNotifications": "Thông báo qua email khi được phân công",
+        "receiveMentionEmailNotifications": "Thông báo qua email khi được nhắc đến trong bài viết",
+        "receiveStreamEmailNotifications": "Thông báo qua email về bài viết và cập nhật trạng thái",
+        "assignmentNotificationsIgnoreEntityTypeList": "Thông báo phân công trong ứng dụng",
+        "assignmentEmailNotificationsIgnoreEntityTypeList": "Thông báo phân công qua email",
+        "reactionNotifications": "Thông báo trong ứng dụng về lượt bày tỏ cảm xúc",
+        "reactionNotificationsNotFollowed": "Thông báo về lượt bày tỏ cảm xúc trên bản ghi không theo dõi",
+        "notificationGrouping": "Gộp thông báo",
+        "notificationSound": "Âm thanh thông báo",
         "autoFollowEntityTypeList": "Tự động theo dõi toàn bộ",
         "signature": "Chữ ký email",
+        "dashboardTabList": "Danh sách Tab",
+        "tabList": "Danh sách Tab",
         "defaultReminders": "Lời nhắc mặc định",
+        "defaultRemindersTask": "Lời nhắc mặc định cho nhiệm vụ",
         "theme": "Chủ đề",
-        "followEntityOnStreamPost": "Tự động theo dõi danh mục sau khi đăng tại Thông tin cập nhật",
-        "followCreatedEntities": "Tự động theo dõi mục đã được tạo"
+        "pageContentWidth": "Chiều rộng nội dung",
+        "recordContentWidth": "Chiều rộng nội dung bản ghi",
+        "useCustomTabList": "Danh sách tab tùy chỉnh",
+        "addCustomTabs": "Thêm tab tùy chỉnh",
+        "emailReplyToAllByDefault": "Mặc định trả lời email cho tất cả",
+        "dashboardLayout": "Bố cục trang tổng quan",
+        "dashboardLocked": "Khóa trang tổng quan",
+        "emailReplyForceHtml": "Trả lời email ở định dạng HTML",
+        "doNotFillAssignedUserIfNotRequired": "Không điền sẵn người phụ trách khi tạo bản ghi",
+        "followEntityOnStreamPost": "Tự động theo dõi bản ghi sau khi đăng trong luồng cập nhật",
+        "followCreatedEntities": "Tự động theo dõi bản ghi đã tạo",
+        "followCreatedEntityTypeList": "Tự động theo dõi bản ghi đã tạo thuộc các loại thực thể cụ thể",
+        "followAsCollaborator": "Tự động theo dõi khi được thêm làm cộng tác viên",
+        "emailUseExternalClient": "Dùng ứng dụng email bên ngoài",
+        "textSearchStoringDisabled": "Tắt lưu bộ lọc văn bản",
+        "calendarSlotDuration": "Độ dài khung giờ trên lịch",
+        "calendarScrollHour": "Giờ tự động cuộn đến trên lịch"
     },
     "options": {
         "weekStart": {
             "0": "Chủ nhật",
-            "1": "Thứ 2"
+            "1": "Thứ Hai"
+        },
+        "pageContentWidth": {
+            "": "Bình thường",
+            "Wide": "Rộng",
+            "Full": "Toàn bộ"
+        },
+        "recordContentWidth": {
+            "": "Bình thường",
+            "Wide": "Rộng",
+            "Full": "Toàn bộ"
         }
     },
     "labels": {
         "Notifications": "Thông báo",
-        "User Interface": "Giao diện người dùng"
+        "User Interface": "Giao diện người dùng",
+        "Misc": "Khác",
+        "Locale": "Bản địa hóa",
+        "Reset Dashboard to Default": "Khôi phục trang tổng quan mặc định"
+    },
+    "tooltips": {
+        "pageContentWidth": "Chiều rộng tối đa của vùng nội dung. Chế độ bình thường giúp xem lướt dễ hơn, còn chế độ rộng cho phép hiển thị nhiều cột hơn trong danh sách.",
+        "recordContentWidth": "Chiều rộng tối đa của vùng xem chi tiết bản ghi. Chế độ toàn bộ sử dụng hết vùng nội dung của trang.",
+        "addCustomTabs": "Nếu chọn, các tab tùy chỉnh sẽ được thêm sau các tab mặc định. Nếu bỏ chọn, các tab tùy chỉnh sẽ thay thế các tab mặc định.",
+        "autoFollowEntityTypeList": "Tự động theo dõi TẤT CẢ bản ghi mới thuộc các loại thực thể đã chọn, bất kể ai tạo. Tính năng này giúp bạn xem thông tin trong luồng cập nhật và nhận thông báo về mọi bản ghi trong hệ thống.",
+        "doNotFillAssignedUserIfNotRequired": "Khi tạo bản ghi mới, hệ thống sẽ không điền sẵn bạn làm người phụ trách. Tham số này không có tác dụng nếu trường người phụ trách là bắt buộc.",
+        "followCreatedEntities": "Tự động theo dõi bản ghi đã tạo, bất kể được giao cho ai.",
+        "followCreatedEntityTypeList": "Tự động theo dõi bản ghi thuộc các loại thực thể đã chọn, bất kể được giao cho ai. Dùng tham số này để chỉ theo dõi các loại thực thể cụ thể."
+    },
+    "tabFields": {
+        "label": "Nhãn",
+        "iconClass": "Biểu tượng",
+        "color": "Màu"
     }
 }

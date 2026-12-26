@@ -1,17 +1,25 @@
 {
     "fields": {
-        "url": "Địa chỉ",
+        "url": "URL",
         "action": "Hành động",
-        "message": "Tin nhắn",
+        "urlToUse": "Mã cần chèn thay cho URL",
+        "message": "Thông báo",
         "campaign": "Chiến dịch"
     },
     "links": {
         "campaign": "Chiến dịch"
+    },
+    "labels": {
+        "Create CampaignTrackingUrl": "Tạo URL theo dõi"
     },
     "options": {
         "action": {
             "Redirect": "Chuyển hướng",
             "Show Message": "Hiển thị tin nhắn"
         }
+    },
+    "tooltips": {
+        "url": "Người nhận sẽ được chuyển đến địa chỉ này khi nhấp vào liên kết.",
+        "message": "Thông báo sẽ hiển thị cho người nhận sau khi họ nhấp vào liên kết. Hỗ trợ Markdown."
     }
 }

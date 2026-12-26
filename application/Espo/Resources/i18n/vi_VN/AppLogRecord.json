@@ -1,0 +1,15 @@
+{
+    "fields": {
+        "message": "Thông điệp nhật ký",
+        "code": "Mã",
+        "level": "Mức độ",
+        "exceptionClass": "Lớp ngoại lệ",
+        "file": "Tệp",
+        "line": "Dòng",
+        "requestMethod": "Phương thức yêu cầu",
+        "requestResourcePath": "Đường dẫn tài nguyên được yêu cầu"
+    },
+    "presetFilters": {
+        "errors": "Lỗi"
+    }
+}

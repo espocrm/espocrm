@@ -1,5 +1,7 @@
 {
     "fields": {
-        "team": "Đội nhóm"
+        "team": "Nhóm",
+        "futureDays": "X ngày tới",
+        "useLastStage": "Nhóm theo giai đoạn gần nhất đã đạt được"
     }
 }

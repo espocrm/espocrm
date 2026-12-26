@@ -1,0 +1,43 @@
+{
+    "labels": {
+        "Create OAuthClient": "Đăng ký ứng dụng khách OAuth"
+    },
+    "fields": {
+        "status": "Trạng thái",
+        "clientType": "Loại ứng dụng khách",
+        "identifier": "ID ứng dụng khách",
+        "redirectUris": "URI chuyển hướng",
+        "scopes": "Phạm vi"
+    },
+    "links": {
+        "secrets": "Khóa bí mật của ứng dụng khách"
+    },
+    "options": {
+        "clientType": {
+            "Confidential": "Bảo mật",
+            "Public": "Công khai"
+        },
+        "status": {
+            "Active": "Đang hoạt động",
+            "Inactive": "Không hoạt động"
+        }
+    },
+    "strings": {
+        "allow": "Cho phép truy cập",
+        "authorizationCodes": "Mã ủy quyền",
+        "accessTokens": "Mã truy cập",
+        "refreshTokens": "Mã làm mới",
+        "revoke": "Thu hồi"
+    },
+    "scopeDescriptions": {
+        "Global": "Truy cập mọi thứ.",
+        "GlobalAdmin": "Truy cập mọi thứ (trừ các chức năng quản trị).",
+        "Admin": "Truy cập các chức năng quản trị."
+    },
+    "tooltips": {
+        "scopes": "Phạm vi đặc biệt:\n\n- `Global` – Cấp tất cả phạm vi ngoại trừ Admin.\n- `Admin` – Các chức năng quản trị. Chỉ áp dụng cho quản trị viên. Nếu quản trị viên không có phạm vi này, họ sẽ mất quyền sử dụng các chức năng quản trị."
+    },
+    "messages": {
+        "allowAccessInfo": "**{clientName}** muốn truy cập **{applicationName}** với tư cách *{username}*. Khi cấp quyền, bạn sẽ cho phép {clientName} truy cập các phạm vi liệt kê bên dưới."
+    }
+}

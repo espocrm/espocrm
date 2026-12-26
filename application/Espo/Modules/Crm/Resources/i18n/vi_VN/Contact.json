@@ -1,6 +1,8 @@
 {
     "fields": {
         "name": "Tên",
+        "emailAddress": "Email",
+        "title": "Chức danh tại tài khoản",
         "account": "Tài khoản",
         "accounts": "Tài khoản",
         "phoneNumber": "Điện thoại",
@@ -8,32 +10,48 @@
         "doNotCall": "Không gọi",
         "address": "Địa chỉ",
         "opportunityRole": "Vai trò cơ hội",
-        "accountRole": "Vai trò",
+        "accountRole": "Chức danh",
         "description": "Mô tả",
         "campaign": "Chiến dịch",
         "targetLists": "Danh sách mục tiêu",
         "targetList": "Danh sách mục tiêu",
-        "originalLead": "Nguồn gốc khách tiềm năng"
+        "portalUser": "Người dùng cổng thông tin",
+        "hasPortalUser": "Có người dùng cổng thông tin",
+        "originalLead": "Khách hàng tiềm năng ban đầu",
+        "acceptanceStatus": "Trạng thái phản hồi lời mời",
+        "accountIsInactive": "Tài khoản không hoạt động",
+        "acceptanceStatusMeetings": "Trạng thái phản hồi lời mời (cuộc hẹn)",
+        "acceptanceStatusCalls": "Trạng thái phản hồi lời mời (cuộc gọi)",
+        "originalEmail": "Email gốc"
     },
     "links": {
         "opportunities": "Cơ hội",
-        "cases": "Trường hợp",
+        "cases": "Yêu cầu hỗ trợ",
         "targetLists": "Danh sách mục tiêu",
+        "campaignLogRecords": "Nhật ký chiến dịch",
+        "campaign": "Chiến dịch",
+        "account": "Tài khoản (chính)",
         "accounts": "Tài khoản",
-        "originalLead": "Nguồn gốc khách tiềm năng",
+        "casesPrimary": "Yêu cầu hỗ trợ (chính)",
+        "tasksPrimary": "Nhiệm vụ (mở rộng)",
+        "opportunitiesPrimary": "Cơ hội (chính)",
+        "portalUser": "Người dùng cổng thông tin",
+        "originalLead": "Khách hàng tiềm năng ban đầu",
         "documents": "Tài liệu"
     },
     "labels": {
-        "Create Contact": "Tạo liên hệ"
+        "Create Contact": "Tạo người liên hệ"
     },
     "options": {
         "opportunityRole": {
-            "Decision Maker": "Tạo quyết định",
-            "Evaluator": "Đánh giá",
-            "Influencer": "Phụ thuộc"
+            "Decision Maker": "Người ra quyết định",
+            "Evaluator": "Người đánh giá",
+            "Influencer": "Người có ảnh hưởng"
         }
     },
     "presetFilters": {
-        "accountActive": "Kích hoạt"
+        "portalUsers": "Người dùng cổng thông tin",
+        "notPortalUsers": "Không phải người dùng cổng thông tin",
+        "accountActive": "Quan hệ đang hoạt động"
     }
 }

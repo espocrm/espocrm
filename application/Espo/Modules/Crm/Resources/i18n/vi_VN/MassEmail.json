@@ -1,39 +1,58 @@
 {
     "fields": {
         "name": "Tên",
-        "status": "Tình trạng",
+        "status": "Trạng thái",
+        "storeSentEmails": "Lưu email đã gửi",
         "startAt": "Ngày bắt đầu",
-        "fromAddress": "Từ địa chỉ",
-        "fromName": "Từ tên",
-        "replyToAddress": "Trả lời đến địa chỉ",
-        "replyToName": "Trả lời đến tên",
+        "fromAddress": "Địa chỉ người gửi",
+        "fromName": "Tên người gửi",
+        "replyToAddress": "Địa chỉ nhận phản hồi",
+        "replyToName": "Tên người nhận phản hồi",
         "campaign": "Chiến dịch",
-        "emailTemplate": "Thư mẫu",
+        "emailTemplate": "Mẫu email",
+        "inboundEmail": "Tài khoản email",
         "targetLists": "Danh sách mục tiêu",
+        "excludingTargetLists": "Danh sách mục tiêu cần loại trừ",
+        "optOutEntirely": "Từ chối nhận toàn bộ",
         "smtpAccount": "Tài khoản SMTP"
     },
     "links": {
         "targetLists": "Danh sách mục tiêu",
+        "excludingTargetLists": "Danh sách mục tiêu cần loại trừ",
+        "queueItems": "Mục trong hàng đợi",
+        "campaign": "Chiến dịch",
+        "emailTemplate": "Mẫu email",
         "inboundEmail": "Tài khoản email"
     },
     "options": {
         "status": {
             "Draft": "Bản nháp",
             "Pending": "Đang chờ",
-            "In Process": "Đang thực hiện",
+            "In Process": "Đang xử lý",
             "Complete": "Hoàn thành",
             "Canceled": "Đã hủy",
-            "Failed": "Lỗi"
+            "Failed": "Thất bại"
         }
     },
     "labels": {
-        "Send Test": "Gửi mail thử nghiệm",
-        "System SMTP": "Hệ thống SMTP",
+        "Create MassEmail": "Tạo email hàng loạt",
+        "Send Test": "Gửi thử",
+        "System SMTP": "SMTP hệ thống",
         "system": "hệ thống",
         "group": "nhóm"
     },
+    "messages": {
+        "selectAtLeastOneTarget": "Chọn ít nhất một đối tượng.",
+        "testSent": "Các email thử nghiệm dự kiến sẽ được gửi"
+    },
+    "tooltips": {
+        "optOutEntirely": "Địa chỉ email của người nhận đã hủy đăng ký sẽ được đánh dấu là đã từ chối nhận thư và họ sẽ không nhận thêm bất kỳ email hàng loạt nào.",
+        "targetLists": "Các đối tượng sẽ nhận tin nhắn.",
+        "excludingTargetLists": "Các đối tượng không được nhận tin nhắn.",
+        "storeSentEmails": "Email sẽ được lưu trong CRM."
+    },
     "presetFilters": {
-        "actual": "Hiện thời",
+        "actual": "Đang hoạt động",
         "complete": "Hoàn thành"
     }
 }

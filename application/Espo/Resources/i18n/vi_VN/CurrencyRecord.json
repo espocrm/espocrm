@@ -1,0 +1,20 @@
+{
+    "fields": {
+        "code": "Mã",
+        "status": "Trạng thái",
+        "label": "Nhãn",
+        "symbol": "Ký hiệu",
+        "isBase": "Là tiền tệ cơ sở",
+        "rate": "Tỷ giá",
+        "rateDate": "Ngày áp dụng tỷ giá"
+    },
+    "links": {
+        "rates": "Tỷ giá"
+    },
+    "options": {
+        "status": {
+            "Active": "Đang hoạt động",
+            "Inactive": "Không hoạt động"
+        }
+    }
+}

@@ -1,4 +1,9 @@
 {
+    "fields": {
+        "acceptanceStatus": "Trạng thái phản hồi lời mời",
+        "acceptanceStatusMeetings": "Trạng thái phản hồi lời mời (cuộc hẹn)",
+        "acceptanceStatusCalls": "Trạng thái phản hồi lời mời (cuộc gọi)"
+    },
     "links": {
         "targetLists": "Danh sách mục tiêu"
     }

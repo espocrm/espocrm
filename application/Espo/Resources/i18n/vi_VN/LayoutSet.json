@@ -1,1 +1,9 @@
-{}
+{
+    "fields": {
+        "layoutList": "Bố cục"
+    },
+    "labels": {
+        "Create LayoutSet": "Tạo bộ bố cục",
+        "Edit Layouts": "Chỉnh sửa bố cục"
+    }
+}

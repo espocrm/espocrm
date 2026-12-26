@@ -2,14 +2,64 @@
     "fields": {
         "name": "Tên",
         "campaign": "Chiến dịch",
-        "isActive": "Được kích hoạt",
+        "isActive": "Đang hoạt động",
+        "subscribeToTargetList": "Đăng ký vào danh sách mục tiêu",
+        "subscribeContactToTargetList": "Đăng ký người liên hệ nếu đã có",
         "targetList": "Danh sách mục tiêu",
-        "leadSource": "Nguồn gốc khách tiềm năng",
-        "skipOptInConfirmationIfSubscribed": "Bỏ qua bước xác nhận nếu dữ liệu đã có trong danh sách mục tiêu"
+        "fieldList": "Trường dữ liệu gửi đi",
+        "optInConfirmation": "Đăng ký có xác nhận hai bước",
+        "optInConfirmationEmailTemplate": "Mẫu email xác nhận đăng ký",
+        "optInConfirmationLifetime": "Thời hạn xác nhận đăng ký (giờ)",
+        "optInConfirmationSuccessMessage": "Văn bản hiển thị sau khi xác nhận đăng ký",
+        "leadSource": "Nguồn khách hàng tiềm năng",
+        "apiKey": "Khóa API",
+        "targetTeam": "Nhóm đích",
+        "exampleRequestMethod": "Phương thức",
+        "exampleRequestUrl": "URL",
+        "exampleRequestPayload": "Dữ liệu gửi đi",
+        "exampleRequestHeaders": "Tiêu đề HTTP",
+        "createLeadBeforeOptInConfirmation": "Tạo khách hàng tiềm năng trước khi xác nhận",
+        "skipOptInConfirmationIfSubscribed": "Bỏ qua xác nhận nếu khách hàng tiềm năng đã có trong danh sách mục tiêu",
+        "smtpAccount": "Tài khoản SMTP",
+        "inboundEmail": "Tài khoản email nhóm",
+        "duplicateCheck": "Kiểm tra trùng lặp",
+        "phoneNumberCountry": "Mã điện thoại quốc gia",
+        "fieldParams": "Tham số trường",
+        "formId": "ID biểu mẫu",
+        "formEnabled": "Biểu mẫu web",
+        "formUrl": "URL biểu mẫu",
+        "formTitle": "Tiêu đề biểu mẫu",
+        "formTheme": "Chủ đề biểu mẫu",
+        "formSuccessText": "Văn bản hiển thị sau khi gửi biểu mẫu",
+        "formText": "Văn bản hiển thị trên biểu mẫu",
+        "formSuccessRedirectUrl": "URL chuyển hướng sau khi gửi biểu mẫu",
+        "formLanguage": "Ngôn ngữ trên biểu mẫu",
+        "formFrameAncestors": "Máy chủ được phép nhúng biểu mẫu",
+        "formCaptcha": "Dùng CAPTCHA"
     },
     "links": {
         "targetList": "Danh sách mục tiêu",
         "campaign": "Chiến dịch",
+        "optInConfirmationEmailTemplate": "Mẫu email xác nhận đăng ký",
+        "targetTeam": "Nhóm đích",
+        "inboundEmail": "Tài khoản email nhóm",
         "logRecords": "Nhật ký"
+    },
+    "labels": {
+        "Create LeadCapture": "Tạo điểm tiếp nhận",
+        "Generate New API Key": "Tạo khóa API mới",
+        "Request": "Yêu cầu",
+        "Confirm Opt-In": "Xác nhận đăng ký",
+        "Generate New Form ID": "Tạo ID biểu mẫu mới",
+        "Web Form": "Biểu mẫu web"
+    },
+    "messages": {
+        "generateApiKey": "Tạo khóa API mới",
+        "optInConfirmationExpired": "Liên kết xác nhận đăng ký đã hết hạn.",
+        "optInIsConfirmed": "Đã xác nhận đăng ký."
+    },
+    "tooltips": {
+        "formCaptcha": "Để dùng CAPTCHA, bạn cần cấu hình tại **Quản trị** > **Tích hợp**.",
+        "optInConfirmationSuccessMessage": "Hỗ trợ Markdown."
     }
 }

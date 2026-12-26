@@ -1,11 +1,12 @@
 {
     "labels": {
+        "Create Document": "Tạo tài liệu",
         "Details": "Chi tiết"
     },
     "fields": {
         "name": "Tên",
-        "status": "Tình trạng",
-        "file": "Tập tin",
+        "status": "Trạng thái",
+        "file": "Tệp",
         "type": "Loại",
         "publishDate": "Ngày xuất bản",
         "expirationDate": "Ngày hết hạn",
@@ -16,21 +17,26 @@
     "links": {
         "accounts": "Tài khoản",
         "opportunities": "Cơ hội",
-        "folder": "Thư mục"
+        "folder": "Thư mục",
+        "leads": "Khách hàng tiềm năng",
+        "contacts": "Người liên hệ"
     },
     "options": {
         "status": {
-            "Active": "Kích hoạt",
-            "Draft": "Nháp",
+            "Active": "Đang hoạt động",
+            "Draft": "Bản nháp",
             "Expired": "Hết hạn",
             "Canceled": "Đã hủy"
         },
         "type": {
-            "License Agreement": "Thông tin bản quyền"
+            "Contract": "Hợp đồng",
+            "NDA": "Thỏa thuận bảo mật (NDA)",
+            "EULA": "Thỏa thuận cấp phép người dùng cuối (EULA)",
+            "License Agreement": "Thỏa thuận cấp phép"
         }
     },
     "presetFilters": {
-        "active": "Kích hoạt",
-        "draft": "Nháp"
+        "active": "Đang hoạt động",
+        "draft": "Bản nháp"
     }
 }

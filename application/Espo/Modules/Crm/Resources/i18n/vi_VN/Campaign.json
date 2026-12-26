@@ -2,34 +2,61 @@
     "fields": {
         "name": "Tên",
         "description": "Mô tả",
-        "status": "Tình trạng",
-        "type": "Phân loại",
+        "status": "Trạng thái",
+        "type": "Loại",
         "startDate": "Ngày bắt đầu",
         "endDate": "Ngày kết thúc",
         "targetLists": "Danh sách mục tiêu",
-        "sentCount": "Gửi",
+        "excludingTargetLists": "Danh sách mục tiêu cần loại trừ",
+        "sentCount": "Đã gửi",
         "openedCount": "Đã mở",
         "clickedCount": "Đã nhấp",
-        "leadCreatedCount": "Tạo khách hàng tiềm năng"
+        "optedOutCount": "Đã từ chối nhận",
+        "bouncedCount": "Thư bị trả lại",
+        "optedInCount": "Đã đồng ý nhận",
+        "hardBouncedCount": "Thư bị trả lại vĩnh viễn",
+        "softBouncedCount": "Thư bị trả lại tạm thời",
+        "leadCreatedCount": "Khách hàng tiềm năng đã tạo",
+        "revenue": "Doanh thu",
+        "revenueConverted": "Doanh thu (đã quy đổi)",
+        "budget": "Ngân sách",
+        "budgetConverted": "Ngân sách (đã quy đổi)",
+        "budgetCurrency": "Tiền tệ của ngân sách",
+        "contactsTemplate": "Mẫu cho người liên hệ",
+        "leadsTemplate": "Mẫu cho khách hàng tiềm năng",
+        "accountsTemplate": "Mẫu cho tài khoản",
+        "usersTemplate": "Mẫu cho người dùng",
+        "mailMergeOnlyWithAddress": "Bỏ qua bản ghi chưa điền địa chỉ"
     },
     "links": {
         "targetLists": "Danh sách mục tiêu",
+        "excludingTargetLists": "Danh sách mục tiêu cần loại trừ",
         "accounts": "Tài khoản",
-        "contacts": "Danh bạ",
+        "contacts": "Người liên hệ",
         "leads": "Khách hàng tiềm năng",
         "opportunities": "Cơ hội",
         "campaignLogRecords": "Nhật ký",
-        "trackingUrls": "Địa chỉ theo dõi"
+        "massEmails": "Email hàng loạt",
+        "trackingUrls": "Địa chỉ theo dõi",
+        "contactsTemplate": "Mẫu cho người liên hệ",
+        "leadsTemplate": "Mẫu cho khách hàng tiềm năng",
+        "accountsTemplate": "Mẫu cho tài khoản",
+        "usersTemplate": "Mẫu cho người dùng"
     },
     "options": {
         "type": {
+            "Email": "Email",
+            "Informational Email": "Email cung cấp thông tin",
+            "Web": "Trang web",
             "Television": "Truyền hình",
-            "Newsletter": "Báo"
+            "Radio": "Phát thanh",
+            "Newsletter": "Bản tin",
+            "Mail": "Thư bưu điện"
         },
         "status": {
             "Planning": "Lập kế hoạch",
-            "Active": "Kích hoạt",
-            "Inactive": "Không kích hoạt",
+            "Active": "Đang hoạt động",
+            "Inactive": "Không hoạt động",
             "Complete": "Hoàn thành"
         }
     },
@@ -37,12 +64,27 @@
         "Create Campaign": "Tạo chiến dịch",
         "Target Lists": "Danh sách mục tiêu",
         "Statistics": "Thống kê",
-        "hard": "cứng",
-        "soft": "mềm",
-        "Unsubscribe": "`",
-        "Create Target List": "Tạo danh sách mục tiêu"
+        "hard": "vĩnh viễn",
+        "soft": "tạm thời",
+        "Unsubscribe": "Hủy đăng ký",
+        "Mass Emails": "Email hàng loạt",
+        "Email Templates": "Mẫu email",
+        "Unsubscribe again": "Hủy đăng ký lần nữa",
+        "Subscribe again": "Đăng ký lại",
+        "Create Target List": "Tạo danh sách mục tiêu",
+        "Mail Merge": "Trộn thư",
+        "Generate Mail Merge PDF": "Tạo PDF trộn thư"
     },
     "presetFilters": {
-        "active": "Kích hoạt"
+        "active": "Đang hoạt động"
+    },
+    "messages": {
+        "cannotChangeType": "Không thể thay đổi loại.",
+        "unsubscribed": "Bạn đã hủy đăng ký nhận thư của chúng tôi.",
+        "subscribedAgain": "Bạn đã đăng ký lại."
+    },
+    "tooltips": {
+        "targetLists": "Các đối tượng sẽ nhận tin nhắn.",
+        "excludingTargetLists": "Các đối tượng không được nhận tin nhắn."
     }
 }

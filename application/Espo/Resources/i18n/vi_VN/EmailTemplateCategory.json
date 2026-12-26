@@ -1,8 +1,14 @@
 {
     "labels": {
-        "Create EmailTemplateCategory": "Tạo chuyên mục"
+        "Create EmailTemplateCategory": "Tạo chuyên mục",
+        "Manage Categories": "Quản lý chuyên mục",
+        "EmailTemplates": "Mẫu email"
     },
     "fields": {
-        "order": "Thứ tự"
+        "order": "Thứ tự",
+        "childList": "Danh sách bản ghi con"
+    },
+    "links": {
+        "emailTemplates": "Mẫu email"
     }
 }

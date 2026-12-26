@@ -1,37 +1,64 @@
 {
     "fields": {
         "name": "Tên",
-        "parent": "Chủ",
+        "parent": "Bản ghi cha",
         "status": "Trạng thái",
         "dateStart": "Ngày bắt đầu",
         "dateEnd": "Ngày kết thúc",
-        "duration": "Thời gian",
+        "duration": "Thời lượng",
         "description": "Mô tả",
         "users": "Người dùng",
-        "contacts": "Sổ liên lạc",
-        "leads": "Trưởng nhóm",
-        "reminders": "Nhắc nhở"
+        "contacts": "Người liên hệ",
+        "leads": "Khách hàng tiềm năng",
+        "reminders": "Lời nhắc",
+        "account": "Tài khoản",
+        "acceptanceStatus": "Trạng thái phản hồi lời mời",
+        "dateStartDate": "Ngày bắt đầu (cả ngày)",
+        "dateEndDate": "Ngày kết thúc (cả ngày)",
+        "isAllDay": "Cả ngày",
+        "sourceEmail": "Email nguồn",
+        "uid": "UID",
+        "joinUrl": "URL tham gia",
+        "externalService": "Địa điểm trực tuyến"
     },
     "options": {
         "status": {
             "Planned": "Đã lên kế hoạch",
-            "Held": "Đã được tổ chức",
-            "Not Held": "Chưa được tổ chức"
+            "Held": "Đã diễn ra",
+            "Not Held": "Không diễn ra"
         },
         "acceptanceStatus": {
-            "None": "trống"
+            "None": "Không có",
+            "Accepted": "Đã đồng ý",
+            "Declined": "Đã từ chối",
+            "Tentative": "Chưa chắc chắn"
         }
     },
+    "massActions": {
+        "setHeld": "Đánh dấu đã diễn ra",
+        "setNotHeld": "Đánh dấu không diễn ra"
+    },
     "labels": {
-        "Create Meeting": "Tạo buổi hẹn",
-        "Set Held": "Tổ chức",
-        "Set Not Held": "Không tổ chức",
-        "Send Invitations": "Gửi giấy mời",
-        "before": "trước"
+        "Create Meeting": "Tạo cuộc hẹn",
+        "Set Held": "Đánh dấu đã diễn ra",
+        "Set Not Held": "Đánh dấu không diễn ra",
+        "Send Invitations": "Gửi lời mời",
+        "Send Cancellation": "Gửi thông báo hủy",
+        "on time": "đúng giờ",
+        "before": "trước",
+        "All-Day": "Cả ngày",
+        "Acceptance": "Phản hồi lời mời"
     },
     "presetFilters": {
         "planned": "Đã lên kế hoạch",
-        "held": "Đã được tổ chức",
+        "held": "Đã diễn ra",
         "todays": "Hôm nay"
+    },
+    "messages": {
+        "sendInvitationsToSelectedAttendees": "Email mời sẽ được gửi đến những người tham dự đã chọn.",
+        "sendCancellationsToSelectedAttendees": "Email thông báo hủy sẽ được gửi đến những người tham dự đã chọn.",
+        "selectAcceptanceStatus": "Chọn phản hồi của bạn cho lời mời.",
+        "nothingHasBeenSent": "Không có email nào được gửi",
+        "invitationsSentTo": "Đã gửi email mời đến: {recipients}.\n\nKhông thể gửi đến: {failedRecipients}."
     }
 }

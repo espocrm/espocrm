@@ -1,9 +1,14 @@
 {
     "fields": {
         "name": "Tên",
-        "portalRoles": "Quyền",
-        "isActive": "Được kích hoạt",
+        "logo": "Logo",
+        "companyLogo": "Logo",
+        "url": "URL",
+        "portalRoles": "Vai trò",
+        "isActive": "Đang hoạt động",
         "isDefault": "Mặc định",
+        "tabList": "Danh sách Tab",
+        "applicationName": "Tên ứng dụng",
         "quickCreateList": "Danh sách tạo nhanh",
         "theme": "Chủ đề",
         "language": "Ngôn ngữ",
@@ -13,17 +18,28 @@
         "timeZone": "Múi giờ",
         "weekStart": "Ngày đầu tiên của tuần",
         "defaultCurrency": "Tiền tệ mặc định",
-        "customUrl": "Tùy chỉnh URL"
+        "layoutSet": "Bộ bố cục",
+        "authenticationProvider": "Nhà cung cấp dịch vụ xác thực",
+        "customUrl": "Tùy chỉnh URL",
+        "customId": "ID tùy chỉnh",
+        "authTokenLifetime": "Thời hạn mã xác thực (giờ)",
+        "authTokenMaxIdleTime": "Thời gian không hoạt động tối đa của mã xác thực (giờ)"
     },
     "links": {
         "users": "Người dùng",
-        "portalRoles": "Quyền",
+        "portalRoles": "Vai trò",
+        "layoutSet": "Bộ bố cục",
+        "authenticationProvider": "Nhà cung cấp dịch vụ xác thực",
         "notes": "Ghi chú"
     },
+    "tooltips": {
+        "layoutSet": "Cho phép sử dụng các bố cục khác với bố cục tiêu chuẩn.",
+        "portalRoles": "Các vai trò trên cổng thông tin đã chỉ định sẽ áp dụng cho tất cả người dùng của cổng này."
+    },
     "labels": {
-        "Create Portal": "Tạo Portal",
+        "Create Portal": "Tạo cổng thông tin",
         "User Interface": "Giao diện người dùng",
-        "General": "Tổng quan",
+        "General": "Chung",
         "Settings": "Cài đặt"
     }
 }

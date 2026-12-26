@@ -1,9 +1,16 @@
 {
     "messages": {
-        "infoMention": "Gõ **@username** để nhắc đến thành viên trong bài đăng"
+        "infoMention": "Nhập **@username** để nhắc đến người dùng trong bài viết.",
+        "infoSyntax": "Cú pháp Markdown có sẵn",
+        "couldNotAddFollowerUserHasNoAccessToStream": "Không thể thêm người dùng '{userName}' vào danh sách người theo dõi vì người dùng này không có quyền truy cập 'luồng cập nhật' của bản ghi."
     },
     "syntaxItems": {
-        "deletedText": "đã xóa văn bản",
+        "code": "mã",
+        "multilineCode": "mã nhiều dòng",
+        "strongText": "văn bản in đậm",
+        "emphasizedText": "văn bản nhấn mạnh",
+        "deletedText": "văn bản gạch ngang",
+        "blockquote": "khối trích dẫn",
         "link": "liên kết"
     }
 }

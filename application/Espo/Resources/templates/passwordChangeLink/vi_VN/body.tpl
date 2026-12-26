@@ -1,0 +1,1 @@
+<p>Để đổi mật khẩu, hãy nhấp vào liên kết sau: <a href="{{link}}">{{link}}</a>. Liên kết dành riêng cho bạn và sẽ sớm hết hạn.</p>

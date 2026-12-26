@@ -1,9 +1,14 @@
 {
     "fields": {
+        "number": "Số",
         "data": "Dữ liệu",
-        "leadCapture": "Thu thập khách tiềm năng"
+        "target": "Đối tượng",
+        "leadCapture": "Thu thập khách hàng tiềm năng",
+        "createdAt": "Thời điểm tiếp nhận",
+        "isCreated": "Đã tạo khách hàng tiềm năng"
     },
     "links": {
-        "leadCapture": "Thu thập khách tiềm năng"
+        "leadCapture": "Thu thập khách hàng tiềm năng",
+        "target": "Đối tượng"
     }
 }

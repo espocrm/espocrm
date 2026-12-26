@@ -4,6 +4,7 @@
     },
     "labels": {
         "Create EmailFolder": "Tạo thư mục",
-        "Manage Folders": "Quản lý thư mục"
+        "Manage Folders": "Quản lý thư mục",
+        "Emails": "Email"
     }
 }

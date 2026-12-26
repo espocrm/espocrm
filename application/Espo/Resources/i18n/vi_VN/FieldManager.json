@@ -1,12 +1,14 @@
 {
     "labels": {
+        "Dynamic Logic": "Logic động",
         "Name": "Tên",
         "Label": "Nhãn",
-        "Type": "Loại"
+        "Type": "Loại",
+        "View Details": "Xem chi tiết"
     },
     "options": {
         "dateTimeDefault": {
-            "": "Trống",
+            "": "Không có",
             "javascript: return this.dateTime.getNow(1);": "Ngay bây giờ",
             "javascript: return this.dateTime.getNow(5);": "Ngay bây giờ (5 phút)",
             "javascript: return this.dateTime.getNow(15);": "Ngay bây giờ (15 phút)",
@@ -32,30 +34,150 @@
             "javascript: return this.dateTime.getDateTimeShiftedFromNow(1, 'week', 15);": "+1 tuần"
         },
         "dateDefault": {
-            "": "Trống",
-            "javascript: return this.dateTime.getToday();": "Hôm nay"
+            "": "Không có",
+            "javascript: return this.dateTime.getToday();": "Hôm nay",
+            "javascript: return this.dateTime.getDateShiftedFromToday(1, 'days');": "+1 ngày",
+            "javascript: return this.dateTime.getDateShiftedFromToday(2, 'days');": "+2 ngày",
+            "javascript: return this.dateTime.getDateShiftedFromToday(3, 'days');": "+3 ngày",
+            "javascript: return this.dateTime.getDateShiftedFromToday(4, 'days');": "+4 ngày",
+            "javascript: return this.dateTime.getDateShiftedFromToday(5, 'days');": "+5 ngày",
+            "javascript: return this.dateTime.getDateShiftedFromToday(6, 'days');": "+6 ngày",
+            "javascript: return this.dateTime.getDateShiftedFromToday(7, 'days');": "+7 ngày",
+            "javascript: return this.dateTime.getDateShiftedFromToday(8, 'days');": "+8 ngày",
+            "javascript: return this.dateTime.getDateShiftedFromToday(9, 'days');": "+9 ngày",
+            "javascript: return this.dateTime.getDateShiftedFromToday(10, 'days');": "+10 ngày",
+            "javascript: return this.dateTime.getDateShiftedFromToday(30, 'days');": "+30 ngày",
+            "javascript: return this.dateTime.getDateShiftedFromToday(1, 'weeks');": "+1 tuần",
+            "javascript: return this.dateTime.getDateShiftedFromToday(2, 'weeks');": "+2 tuần",
+            "javascript: return this.dateTime.getDateShiftedFromToday(3, 'weeks');": "+3 tuần",
+            "javascript: return this.dateTime.getDateShiftedFromToday(1, 'months');": "+1 tháng",
+            "javascript: return this.dateTime.getDateShiftedFromToday(2, 'months');": "+2 tháng",
+            "javascript: return this.dateTime.getDateShiftedFromToday(3, 'months');": "+3 tháng",
+            "javascript: return this.dateTime.getDateShiftedFromToday(4, 'months');": "+4 tháng",
+            "javascript: return this.dateTime.getDateShiftedFromToday(5, 'months');": "+5 tháng",
+            "javascript: return this.dateTime.getDateShiftedFromToday(6, 'months');": "+6 tháng",
+            "javascript: return this.dateTime.getDateShiftedFromToday(7, 'months');": "+7 tháng",
+            "javascript: return this.dateTime.getDateShiftedFromToday(8, 'months');": "+8 tháng",
+            "javascript: return this.dateTime.getDateShiftedFromToday(9, 'months');": "+9 tháng",
+            "javascript: return this.dateTime.getDateShiftedFromToday(10, 'months');": "+10 tháng",
+            "javascript: return this.dateTime.getDateShiftedFromToday(11, 'months');": "+11 tháng",
+            "javascript: return this.dateTime.getDateShiftedFromToday(1, 'year');": "+1 năm"
         },
         "barcodeType": {
+            "EAN13": "EAN-13",
+            "EAN8": "EAN-8",
+            "EAN5": "EAN-5",
+            "EAN2": "EAN-2",
+            "UPC": "UPC (A)",
+            "UPCE": "UPC (E)",
+            "pharmacode": "Pharmacode",
             "QRcode": "Mã QR"
+        },
+        "globalRestrictions": {
+            "forbidden": "Không được phép",
+            "internal": "Nội bộ",
+            "onlyAdmin": "Chỉ quản trị viên",
+            "readOnly": "Chỉ đọc",
+            "nonAdminReadOnly": "Chỉ đọc đối với người dùng không phải quản trị viên"
         }
+    },
+    "tooltips": {
+        "notLockable": "Nếu bật, trường này vẫn có thể chỉnh sửa khi bản ghi bị khóa.",
+        "imageCapture": "Chỉ định máy ảnh dùng để chụp hình.",
+        "optionsReference": "Dùng lại tùy chọn của trường khác.",
+        "currencyDecimal": "Dùng kiểu dữ liệu Decimal trong cơ sở dữ liệu. Ứng dụng sẽ biểu diễn giá trị dưới dạng chuỗi. Chọn tham số này nếu cần độ chính xác cao.",
+        "cutHeight": "Văn bản vượt quá chiều cao chỉ định sẽ bị cắt và hiển thị nút 'Xem thêm'.",
+        "urlStrip": "Bỏ giao thức và dấu gạch chéo ở cuối.",
+        "audited": "Các thay đổi sẽ được ghi vào luồng cập nhật.",
+        "required": "Trường bắt buộc nhập. Không được để trống.",
+        "default": "Giá trị mặc định sẽ được đặt khi tạo.",
+        "min": "Giá trị nhỏ nhất được phép.",
+        "max": "Giá trị lớn nhất được phép.",
+        "seeMoreDisabled": "Nếu bỏ chọn, văn bản dài sẽ được rút gọn.",
+        "lengthOfCut": "Độ dài tối đa của văn bản trước khi bị cắt.",
+        "maxLength": "Độ dài văn bản tối đa được phép.",
+        "before": "Ngày phải trước ngày của trường đã chỉ định.",
+        "after": "Ngày phải sau ngày của trường đã chỉ định.",
+        "readOnly": "Người dùng không thể đặt giá trị trường này. Có thể tính giá trị bằng công thức.",
+        "readOnlyAfterCreate": "Có thể đặt giá trị trường khi tạo bản ghi mới. Sau đó trường chuyển sang chế độ chỉ đọc. Vẫn có thể tính giá trị bằng công thức.",
+        "preview": "Hiển thị nút xem trước. Áp dụng khi bật Markdown.",
+        "fileAccept": "Các loại tệp được chấp nhận. Có thể thêm mục tùy chỉnh.",
+        "barcodeLastChar": "Dành cho loại EAN-13.",
+        "maxFileSize": "Để trống hoặc nhập 0 nếu không muốn giới hạn.",
+        "conversionDisabled": "Thao tác quy đổi tiền tệ sẽ không áp dụng cho trường này.",
+        "pattern": "Biểu thức chính quy dùng để kiểm tra giá trị trường. Hãy nhập biểu thức hoặc chọn một biểu thức có sẵn.",
+        "options": "Danh sách giá trị có thể chọn và nhãn tương ứng.",
+        "itemsEditable": "Cho phép chỉnh sửa các mục. Chỉ áp dụng khi chưa chỉ định tùy chọn.",
+        "optionsArray": "Danh sách giá trị có thể chọn và nhãn tương ứng. Nếu để trống, trường sẽ cho phép nhập giá trị tùy chỉnh.",
+        "maxCount": "Số mục tối đa được phép chọn.",
+        "displayAsList": "Mỗi mục trên một dòng riêng.",
+        "optionsVarchar": "Danh sách giá trị tự động hoàn thành.",
+        "linkReadOnly": "Người dùng không thể đặt giá trị trường này. Có thể tính giá trị bằng công thức.\n\nTùy chọn này cũng vô hiệu hóa tính năng tạo bản ghi liên quan từ bảng quan hệ.",
+        "relateOnImport": "Khi nhập dữ liệu với trường này, hệ thống sẽ tự động liên kết bản ghi với bản ghi tương ứng ở phía đối ứng. Chỉ dùng tính năng này nếu giá trị của trường phía đối ứng là duy nhất."
     },
     "fieldParts": {
         "address": {
-            "street": "Tên đường",
+            "street": "Đường",
             "city": "Thành phố",
+            "state": "Tỉnh/Bang",
             "country": "Quốc gia",
-            "postalCode": "Mã vùng",
+            "postalCode": "Mã bưu chính",
             "map": "Bản đồ"
         },
         "personName": {
-            "middle": "Giữa"
+            "salutation": "Danh xưng",
+            "first": "Tên",
+            "middle": "Tên đệm",
+            "last": "Họ"
         },
         "currency": {
-            "converted": "(Đã chuyển)",
+            "converted": "(Đã quy đổi)",
             "currency": "(Tiền tệ)"
         },
         "datetimeOptional": {
             "date": "Ngày"
         }
+    },
+    "fieldInfo": {
+        "varchar": "Văn bản một dòng.",
+        "decimal": "Số thập phân có độ chính xác cố định.",
+        "enum": "Danh sách chỉ cho phép chọn một giá trị.",
+        "text": "Văn bản nhiều dòng có hỗ trợ Markdown.",
+        "date": "Ngày không kèm giờ.",
+        "datetime": "Ngày và giờ",
+        "currency": "Giá trị tiền tệ gồm một số thực và mã tiền tệ.",
+        "int": "Một số nguyên.",
+        "float": "Một số có phần thập phân.",
+        "bool": "Hộp kiểm có hai giá trị là đúng và sai.",
+        "multiEnum": "Danh sách giá trị có thứ tự, cho phép chọn nhiều giá trị.",
+        "checklist": "Danh sách hộp kiểm.",
+        "array": "Danh sách giá trị tương tự trường danh sách chọn nhiều giá trị.",
+        "address": "Địa chỉ gồm đường, thành phố, tỉnh/bang, mã bưu chính và quốc gia.",
+        "url": "Dùng để lưu liên kết.",
+        "urlMultiple": "Nhiều liên kết.",
+        "wysiwyg": "Văn bản có hỗ trợ HTML.",
+        "file": "Dùng để tải tệp lên.",
+        "image": "Dùng để tải hình ảnh lên.",
+        "attachmentMultiple": "Cho phép tải nhiều tệp lên.",
+        "number": "Số tự tăng dạng chuỗi, có thể có tiền tố và độ dài cụ thể.",
+        "autoincrement": "Số nguyên tự tăng do hệ thống tạo, chỉ đọc.",
+        "barcode": "Mã vạch. Có thể in thành PDF.",
+        "email": "Tập hợp địa chỉ email với các thuộc tính Đã từ chối nhận, Không hợp lệ và Chính.",
+        "phone": "Tập hợp số điện thoại với các thuộc tính Loại, Đã từ chối nhận, Không hợp lệ và Chính.",
+        "foreign": "Trường của bản ghi liên quan. Chỉ đọc.",
+        "link": "Bản ghi liên kết qua quan hệ thuộc về (nhiều-một hoặc một-một).",
+        "linkParent": "Bản ghi liên kết qua quan hệ thuộc về bản ghi cha. Có thể thuộc nhiều loại thực thể khác nhau.",
+        "linkMultiple": "Tập hợp bản ghi liên kết qua quan hệ có nhiều bản ghi (nhiều-nhiều hoặc một-nhiều). Chỉ những quan hệ đã bật tham số liên kết nhiều bản ghi mới có trường liên kết nhiều bản ghi."
+    },
+    "messages": {
+        "fieldCreatedAddToLayouts": "Đã tạo trường. Bây giờ bạn có thể thêm trường này vào [bố cục]({link})",
+        "confirmRemove": "Bạn có chắc chắn muốn xóa trường *{field}* không?\n\nViệc xóa trường không xóa dữ liệu khỏi cơ sở dữ liệu. Dữ liệu sẽ bị xóa khỏi cơ sở dữ liệu nếu bạn chạy lệnh xây dựng lại toàn bộ (hard rebuild).",
+        "fieldNameIsNotAllowed": "Không được phép dùng tên trường '{field}'.",
+        "fieldAlreadyExists": "Trường '{field}' đã tồn tại trong '{entityType}'.",
+        "linkWithSameNameAlreadyExists": "Liên kết có tên '{field}' đã tồn tại trong '{entityType}'.",
+        "namingFieldLinkConflict": "Tên '{field}' trùng với tên liên kết."
+    },
+    "otherFields": {
+        "attributes": "Thuộc tính"
     }
 }

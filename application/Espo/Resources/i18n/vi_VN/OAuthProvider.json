@@ -1,0 +1,25 @@
+{
+    "labels": {
+        "Create OAuthProvider": "Tạo nhà cung cấp OAuth"
+    },
+    "fields": {
+        "isActive": "Đang hoạt động",
+        "clientId": "ID ứng dụng khách",
+        "clientSecret": "Khóa bí mật của ứng dụng khách",
+        "authorizationEndpoint": "Điểm cuối ủy quyền",
+        "tokenEndpoint": "Điểm cuối cấp mã",
+        "authorizationRedirectUri": "URI chuyển hướng ủy quyền",
+        "scopes": "Phạm vi",
+        "scopeSeparator": "Dấu phân cách phạm vi",
+        "hasAccessToken": "Có mã truy cập",
+        "authorizationPrompt": "Lời nhắc ủy quyền",
+        "authorizationParams": "Tham số ủy quyền",
+        "authorizationPkce": "Dùng PKCE"
+    },
+    "links": {
+        "accounts": "Tài khoản"
+    },
+    "tooltips": {
+        "authorizationParams": "Các tham số truy vấn bổ sung gửi đến điểm cuối ủy quyền. Nhập ở định dạng JSON."
+    }
+}

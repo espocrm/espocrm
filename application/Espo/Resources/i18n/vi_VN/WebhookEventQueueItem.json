@@ -1,0 +1,13 @@
+{
+    "fields": {
+        "event": "Sự kiện",
+        "target": "Đối tượng",
+        "data": "Dữ liệu",
+        "isProcessed": "Đã xử lý",
+        "user": "Người dùng"
+    },
+    "links": {
+        "target": "Đối tượng",
+        "user": "Người dùng"
+    }
+}

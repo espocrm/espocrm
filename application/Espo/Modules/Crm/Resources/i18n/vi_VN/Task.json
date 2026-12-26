@@ -1,28 +1,35 @@
 {
     "fields": {
         "name": "Tên",
-        "parent": "Chủ",
+        "parent": "Bản ghi cha",
         "status": "Trạng thái",
         "dateStart": "Ngày bắt đầu",
-        "dateEnd": "Hạn",
+        "dateEnd": "Ngày đến hạn",
+        "dateStartDate": "Ngày bắt đầu (cả ngày)",
+        "dateEndDate": "Ngày kết thúc (cả ngày)",
         "priority": "Ưu tiên",
         "description": "Mô tả",
         "isOverdue": "Đã quá hạn",
-        "attachments": "Đính kèm",
-        "reminders": "Nhắc nhở",
-        "contact": "Danh bạ"
+        "account": "Tài khoản",
+        "dateCompleted": "Ngày hoàn thành",
+        "attachments": "Tệp đính kèm",
+        "reminders": "Lời nhắc",
+        "contact": "Người liên hệ",
+        "originalEmail": "Email gốc"
     },
     "links": {
-        "attachments": "Đính kèm",
+        "attachments": "Tệp đính kèm",
         "account": "Tài khoản",
-        "contact": "Danh bạ"
+        "contact": "Người liên hệ",
+        "email": "Email"
     },
     "options": {
         "status": {
             "Not Started": "Chưa bắt đầu",
             "Started": "Đã bắt đầu",
             "Completed": "Hoàn thành",
-            "Canceled": "Hủy"
+            "Canceled": "Đã hủy",
+            "Deferred": "Đã hoãn"
         },
         "priority": {
             "Low": "Thấp",
@@ -37,9 +44,13 @@
         "overdue": "quá hạn"
     },
     "presetFilters": {
-        "actual": "Hiện thời",
+        "actual": "Mở",
         "completed": "Hoàn thành",
+        "deferred": "Đã hoãn",
         "todays": "Hôm nay",
         "overdue": "Quá hạn"
+    },
+    "nameOptions": {
+        "replyToEmail": "Trả lời email"
     }
 }

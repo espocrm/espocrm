@@ -1,0 +1,22 @@
+{
+    "fields": {
+        "event": "Sự kiện",
+        "webhook": "Webhook",
+        "target": "Đối tượng",
+        "data": "Dữ liệu",
+        "status": "Trạng thái",
+        "processedAt": "Đã xử lý lúc",
+        "attempts": "Số lần thử",
+        "processAt": "Thời điểm xử lý"
+    },
+    "links": {
+        "webhook": "Webhook"
+    },
+    "options": {
+        "status": {
+            "Pending": "Đang chờ",
+            "Success": "Thành công",
+            "Failed": "Thất bại"
+        }
+    }
+}

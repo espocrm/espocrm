@@ -1,51 +1,106 @@
 {
     "fields": {
         "name": "Tên",
-        "emailAddress": "Địa chỉ Email",
-        "team": "Nhóm",
+        "emailAddress": "Địa chỉ email",
+        "team": "Nhóm đích",
         "status": "Trạng thái",
-        "assignToUser": "Chỉ định",
+        "assignToUser": "Giao cho người dùng",
         "host": "Máy chủ",
         "username": "Tên đăng nhập",
         "password": "Mật khẩu",
         "port": "Cổng",
         "monitoredFolders": "Thư mục được theo dõi",
         "trashFolder": "Thùng rác",
-        "createCase": "Tạo trường hợp",
-        "reply": "Trả lời",
-        "caseDistribution": "Trường hợp phân phối",
+        "security": "Bảo mật",
+        "createCase": "Tạo yêu cầu hỗ trợ",
+        "reply": "Tự động trả lời",
+        "caseDistribution": "Phân bổ yêu cầu hỗ trợ",
         "replyEmailTemplate": "Mẫu email trả lời",
-        "replyFromAddress": "Địa chỉ email trả lời",
-        "replyToAddress": "Trả lời sang mail",
-        "replyFromName": "Tên người gửi",
+        "replyFromAddress": "Địa chỉ gửi thư trả lời",
+        "replyToAddress": "Địa chỉ nhận phản hồi",
+        "replyFromName": "Tên người gửi thư trả lời",
+        "targetUserPosition": "Chức vụ của người dùng đích",
+        "fetchSince": "Nhận thư từ ngày",
         "addAllTeamUsers": "Cho tất cả thành viên trong nhóm",
         "teams": "Nhóm",
+        "sentFolder": "Thư mục đã gửi",
+        "storeSentEmails": "Lưu email đã gửi",
+        "keepFetchedEmailsUnread": "Giữ trạng thái chưa đọc cho email đã tải về",
+        "connectedAt": "Kết nối lúc",
+        "excludeFromReply": "Loại khỏi danh sách trả lời",
+        "useImap": "Nhận email",
+        "useSmtp": "Sử dụng SMTP",
         "smtpHost": "Máy chủ SMTP",
         "smtpPort": "Cổng SMTP",
+        "smtpAuth": "Loại xác thực SMTP",
+        "smtpSecurity": "Bảo mật SMTP",
+        "smtpAuthMechanism": "Cơ chế xác thực SMTP",
         "smtpUsername": "Tên đăng nhập SMTP",
-        "smtpPassword": "Mật khẩu SMTP"
+        "smtpPassword": "Mật khẩu SMTP",
+        "fromName": "Tên người gửi",
+        "smtpIsShared": "SMTP được chia sẻ",
+        "smtpIsForMassEmail": "SMTP dùng cho email hàng loạt",
+        "groupEmailFolder": "Thư mục email nhóm",
+        "isSystem": "Thuộc hệ thống"
     },
     "tooltips": {
-        "createCase": "Tự động tạo trường hợp khi có email gửi đến."
+        "isSystem": "Là tài khoản email hệ thống.",
+        "useSmtp": "Cho phép gửi email.",
+        "reply": "Thông báo cho người gửi rằng email của họ đã được nhận.\n\nĐể tránh vòng lặp, trong một khoảng thời gian nhất định, mỗi người nhận chỉ nhận được một email.",
+        "createCase": "Tự động tạo yêu cầu hỗ trợ từ email đến.",
+        "replyToAddress": "Để chuyển phản hồi đến tài khoản email này, hãy nhập địa chỉ email của tài khoản.",
+        "caseDistribution": "Cách phân công yêu cầu hỗ trợ. Giao trực tiếp cho người dùng hoặc phân bổ cho các thành viên trong nhóm.",
+        "assignToUser": "Người dùng sẽ được giao yêu cầu hỗ trợ.",
+        "team": "Nhóm sẽ được giao yêu cầu hỗ trợ.",
+        "teams": "Các nhóm sẽ được giao email.",
+        "targetUserPosition": "Yêu cầu hỗ trợ sẽ được phân bổ cho người dùng có chức vụ đã chỉ định.",
+        "addAllTeamUsers": "Email sẽ xuất hiện trong hộp thư đến của mọi người dùng thuộc các nhóm đã chỉ định.",
+        "monitoredFolders": "Phân cách các thư mục bằng dấu phẩy.",
+        "smtpIsShared": "Nếu chọn, người dùng có thể gửi email qua SMTP này. Quyền sử dụng được kiểm soát theo vai trò thông qua quyền Tài khoản email nhóm.",
+        "smtpIsForMassEmail": "Nếu chọn, có thể dùng SMTP này để gửi email hàng loạt.",
+        "storeSentEmails": "Email đã gửi sẽ được lưu trên máy chủ IMAP.",
+        "groupEmailFolder": "Đưa email đến vào thư mục nhóm.",
+        "excludeFromReply": "Khi trả lời thư gửi đến địa chỉ email của tài khoản này, hệ thống sẽ không thêm địa chỉ đó vào CC.\n\nLưu ý rằng khi bật tham số này, người dùng có quyền gửi email sẽ thấy địa chỉ email của tài khoản."
     },
     "links": {
-        "filters": "Bộ lọc"
+        "filters": "Bộ lọc",
+        "emails": "Email",
+        "assignToUser": "Giao cho người dùng",
+        "groupEmailFolder": "Thư mục email nhóm"
     },
     "options": {
         "status": {
             "Active": "Đang hoạt động",
-            "Inactive": "Chưa hoạt động"
+            "Inactive": "Không hoạt động"
         },
         "caseDistribution": {
-            "": "Trống"
+            "": "Không có",
+            "Direct-Assignment": "Giao trực tiếp",
+            "Round-Robin": "Luân phiên",
+            "Least-Busy": "Người ít bận nhất"
+        },
+        "smtpAuthMechanism": {
+            "plain": "PLAIN",
+            "login": "LOGIN",
+            "crammd5": "CRAM-MD5"
+        },
+        "smtpSecurity": {
+            "SSL": "SSL/TLS",
+            "TLS": "STARTTLS"
+        },
+        "security": {
+            "SSL": "SSL/TLS",
+            "TLS": "STARTTLS"
         }
     },
     "labels": {
-        "Create InboundEmail": "Tạo email đến",
-        "Actions": "Hoạt động",
+        "Create InboundEmail": "Tạo tài khoản email",
+        "IMAP": "IMAP",
+        "Actions": "Thao tác",
         "Main": "Chính"
     },
     "messages": {
-        "couldNotConnectToImap": "Không thể kết nối với máy chủ IMAP"
+        "couldNotConnectToImap": "Không thể kết nối với máy chủ IMAP",
+        "imapNotConnected": "Không thể kết nối với [tài khoản IMAP](#InboundEmail/view/{id}) của nhóm."
     }
 }

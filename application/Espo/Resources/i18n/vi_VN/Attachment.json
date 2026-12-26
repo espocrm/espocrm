@@ -1,19 +1,29 @@
 {
     "fields": {
-        "file": "Tập tin",
+        "role": "Vai trò",
+        "related": "Liên quan",
+        "file": "Tệp",
         "type": "Loại",
         "field": "Trường",
-        "size": "Kích thước (bytes)"
+        "sourceId": "ID nguồn",
+        "storage": "Nơi lưu trữ",
+        "size": "Kích thước (bytes)",
+        "isBeingUploaded": "Đang tải lên"
     },
     "options": {
         "role": {
-            "Attachment": "Đính kèm",
-            "Import File": "Nhập tập tin vào",
-            "Export File": "Xuất tập tin ra",
-            "Mail Merge": "Gộp email"
+            "Attachment": "Tệp đính kèm",
+            "Inline Attachment": "Tệp đính kèm nội tuyến",
+            "Import File": "Tệp nhập",
+            "Export File": "Tệp xuất",
+            "Mail Merge": "Trộn thư",
+            "Mass Pdf": "PDF hàng loạt"
         }
     },
     "insertFromSourceLabels": {
         "Document": "Chèn tài liệu"
+    },
+    "presetFilters": {
+        "orphan": "Không có bản ghi cha"
     }
 }

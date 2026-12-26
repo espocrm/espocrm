@@ -1,0 +1,17 @@
+{
+    "fields": {
+        "status": "Trạng thái",
+        "processedCount": "Số mục đã xử lý"
+    },
+    "options": {
+        "status": {
+            "Pending": "Đang chờ",
+            "Running": "Đang chạy",
+            "Success": "Thành công",
+            "Failed": "Thất bại"
+        }
+    },
+    "messages": {
+        "infoText": "Cron đang xử lý thao tác hàng loạt ở chế độ nền. Quá trình này có thể mất một lúc. Việc đóng hộp thoại này sẽ không ảnh hưởng đến quá trình xử lý."
+    }
+}

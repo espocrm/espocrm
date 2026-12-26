@@ -1,24 +1,29 @@
 {
     "fields": {
         "name": "Tên",
-        "status": "Tình trạng",
+        "status": "Trạng thái",
+        "target": "Đối tượng",
         "sentAt": "Ngày gửi",
-        "emailAddress": "Địa chỉ email"
+        "attemptCount": "Số lần thử",
+        "emailAddress": "Địa chỉ email",
+        "massEmail": "Email hàng loạt",
+        "isTest": "Là bản thử nghiệm"
     },
     "links": {
-        "target": " "
+        "target": "Đối tượng",
+        "massEmail": "Email hàng loạt"
     },
     "options": {
         "status": {
             "Pending": "Đang chờ",
-            "Sent": "Gửi",
-            "Failed": "Đã bị lỗi",
+            "Sent": "Đã gửi",
+            "Failed": "Thất bại",
             "Sending": "Đang gửi"
         }
     },
     "presetFilters": {
         "pending": "Đang chờ",
-        "sent": "Gửi",
-        "failed": "Bị lỗi"
+        "sent": "Đã gửi",
+        "failed": "Thất bại"
     }
 }

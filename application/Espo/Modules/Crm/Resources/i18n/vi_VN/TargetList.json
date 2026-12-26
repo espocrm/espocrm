@@ -2,22 +2,43 @@
     "fields": {
         "name": "Tên",
         "description": "Mô tả",
+        "entryCount": "Số mục",
+        "optedOutCount": "Số lượt từ chối nhận",
+        "campaigns": "Chiến dịch",
         "endDate": "Ngày kết thúc",
-        "targetLists": "Danh sách mục tiêu"
+        "targetLists": "Danh sách mục tiêu",
+        "includingActionList": "Bao gồm",
+        "excludingActionList": "Loại trừ",
+        "targetStatus": "Trạng thái đối tượng",
+        "isOptedOut": "Đã từ chối nhận",
+        "sourceCampaign": "Chiến dịch nguồn",
+        "category": "Chuyên mục"
     },
     "links": {
         "accounts": "Tài khoản",
-        "leads": "Lead",
-        "campaigns": "Chiến dịch"
+        "contacts": "Người liên hệ",
+        "leads": "Khách hàng tiềm năng",
+        "campaigns": "Chiến dịch",
+        "massEmails": "Email hàng loạt",
+        "category": "Chuyên mục"
     },
     "options": {
         "type": {
+            "Email": "Email",
             "Web": "Trang web",
             "Television": "Truyền hình",
-            "Newsletter": "Thư"
+            "Radio": "Phát thanh",
+            "Newsletter": "Bản tin"
+        },
+        "targetStatus": {
+            "Opted Out": "Đã từ chối nhận",
+            "Listed": "Có trong danh sách"
         }
     },
     "labels": {
-        "Create TargetList": "Tạo danh sách mục tiêu"
+        "Create TargetList": "Tạo danh sách mục tiêu",
+        "Opted Out": "Đã từ chối nhận",
+        "Cancel Opt-Out": "Hủy từ chối nhận",
+        "Opt-Out": "Từ chối nhận"
     }
 }

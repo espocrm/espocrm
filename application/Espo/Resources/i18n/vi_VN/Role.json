@@ -2,31 +2,62 @@
     "fields": {
         "name": "Tên",
         "roles": "Vai trò",
-        "portalPermission": "Phân quyền cổng thông tin",
-        "exportPermission": "Quyền xuất dữ liệu"
+        "assignmentPermission": "Quyền phân công",
+        "userPermission": "Quyền đối với người dùng",
+        "messagePermission": "Quyền nhắn tin",
+        "portalPermission": "Quyền truy cập cổng thông tin",
+        "groupEmailAccountPermission": "Quyền sử dụng tài khoản email nhóm",
+        "exportPermission": "Quyền xuất dữ liệu",
+        "massUpdatePermission": "Quyền cập nhật hàng loạt",
+        "followerManagementPermission": "Quyền quản lý người theo dõi",
+        "dataPrivacyPermission": "Quyền riêng tư dữ liệu",
+        "auditPermission": "Quyền xem nhật ký thay đổi",
+        "mentionPermission": "Quyền nhắc đến người khác",
+        "userCalendarPermission": "Quyền truy cập lịch người dùng",
+        "lockPermission": "Quyền khóa",
+        "data": "Dữ liệu",
+        "fieldData": "Dữ liệu trường"
     },
     "links": {
         "users": "Người dùng",
         "teams": "Nhóm"
     },
+    "tooltips": {
+        "lockPermission": "Cho phép khóa và mở khóa bản ghi.",
+        "messagePermission": "Cho phép gửi tin nhắn cho người dùng khác.\n\n* tất cả – có thể gửi cho mọi người\n* nhóm – chỉ có thể gửi cho người cùng nhóm\n* không – không thể gửi",
+        "assignmentPermission": "Cho phép giao bản ghi cho người dùng khác.\n\n* tất cả – không hạn chế\n* nhóm – chỉ có thể giao cho người cùng nhóm\n* không – chỉ có thể giao cho chính mình",
+        "userPermission": "Cho phép xem luồng cập nhật của người dùng khác và mức quyền truy cập của họ đối với các bản ghi cụ thể.",
+        "userCalendarPermission": "Cho phép xem lịch của người dùng khác.",
+        "portalPermission": "Cho phép xem thông tin cổng thông tin và đăng tin nhắn cho người dùng cổng thông tin.",
+        "groupEmailAccountPermission": "Cho phép truy cập tài khoản email nhóm và gửi email qua SMTP của nhóm.",
+        "exportPermission": "Cho phép xuất bản ghi.",
+        "massUpdatePermission": "Cho phép cập nhật hàng loạt bản ghi.",
+        "followerManagementPermission": "Cho phép quản lý người theo dõi các bản ghi cụ thể.",
+        "dataPrivacyPermission": "Cho phép xem và xóa dữ liệu cá nhân.",
+        "auditPermission": "Cho phép xem nhật ký thay đổi.",
+        "mentionPermission": "Cho phép nhắc đến người dùng khác trong luồng cập nhật.\n\n* tất cả – có thể nhắc đến mọi người\n* nhóm – chỉ có thể nhắc đến người cùng nhóm\n* không – không thể nhắc đến ai"
+    },
     "labels": {
         "Access": "Truy cập",
-        "Create Role": "Tạo vai trò"
+        "Create Role": "Tạo vai trò",
+        "Scope Level": "Cấp phạm vi",
+        "Field Level": "Cấp trường",
+        "Baseline": "Mức cơ sở"
     },
     "options": {
         "accessList": {
             "not-set": "chưa đặt",
-            "enabled": "kích hoạt",
+            "enabled": "bật",
             "disabled": "tắt"
         },
         "levelList": {
             "all": "tất cả",
             "team": "nhóm",
             "account": "tài khoản",
-            "contact": "liên hệ",
+            "contact": "người liên hệ",
             "own": "sở hữu",
             "no": "không",
-            "yes": "đồng ý",
+            "yes": "có",
             "not-set": "chưa đặt"
         }
     },
@@ -34,7 +65,12 @@
         "read": "Đọc",
         "edit": "Sửa",
         "delete": "Xóa",
-        "stream": "Thông tin cập nhật",
+        "stream": "Luồng cập nhật",
         "create": "Tạo"
+    },
+    "messages": {
+        "changesAfterClearCache": "Mọi thay đổi về kiểm soát truy cập sẽ có hiệu lực sau khi xóa bộ nhớ đệm.",
+        "cannotRemoveWithUsers": "Không thể xóa vai trò vì vẫn có người dùng được gán vai trò này.",
+        "cannotRemoveWithTeams": "Không thể xóa vai trò vì vẫn có nhóm được gán vai trò này."
     }
 }

@@ -1,42 +1,76 @@
 {
     "fields": {
         "name": "Tên",
-        "status": "Tình trạng",
+        "status": "Trạng thái",
+        "host": "Máy chủ",
         "username": "Tên đăng nhập",
         "password": "Mật khẩu",
-        "port": "Cổng (port)",
+        "port": "Cổng",
         "monitoredFolders": "Thư mục được theo dõi",
+        "security": "Bảo mật",
+        "fetchSince": "Nhận thư từ ngày",
         "emailAddress": "Địa chỉ email",
-        "sentFolder": "Thư mục gửi thư",
+        "sentFolder": "Thư mục đã gửi",
         "storeSentEmails": "Lưu email đã gửi",
-        "keepFetchedEmailsUnread": "Giữ thư đã tải về dạng chưa đọc",
-        "emailFolder": "Đặt tại thư mục",
+        "keepFetchedEmailsUnread": "Giữ trạng thái chưa đọc cho email đã tải về",
+        "emailFolder": "Đưa vào thư mục",
+        "connectedAt": "Kết nối lúc",
+        "useImap": "Nhận email",
         "useSmtp": "Sử dụng SMTP",
         "smtpHost": "Máy chủ SMTP",
         "smtpPort": "Cổng SMTP",
         "smtpAuth": "Loại xác thực SMTP",
         "smtpSecurity": "Bảo mật SMTP",
+        "smtpAuthMechanism": "Cơ chế xác thực SMTP",
         "smtpUsername": "Tên đăng nhập SMTP",
-        "smtpPassword": "Mật khẩu SMTP"
+        "smtpPassword": "Mật khẩu SMTP",
+        "folderMap": "Ánh xạ thư mục"
     },
     "links": {
-        "filters": "Lọc",
+        "filters": "Bộ lọc",
         "emails": "Email"
     },
     "options": {
         "status": {
-            "Active": "Kích hoạt",
-            "Inactive": "Ngừng kích hoạt"
+            "Active": "Đang hoạt động",
+            "Inactive": "Không hoạt động"
+        },
+        "smtpAuthMechanism": {
+            "plain": "PLAIN",
+            "login": "LOGIN",
+            "crammd5": "CRAM-MD5"
+        },
+        "smtpSecurity": {
+            "SSL": "SSL/TLS",
+            "TLS": "STARTTLS"
+        },
+        "security": {
+            "SSL": "SSL/TLS",
+            "TLS": "STARTTLS"
         }
     },
     "labels": {
         "Create EmailAccount": "Tạo tài khoản email",
+        "IMAP": "IMAP",
         "Main": "Chính",
         "Test Connection": "Kiểm tra kết nối",
-        "Send Test Email": "Gửi email thử"
+        "Send Test Email": "Gửi email thử",
+        "SMTP": "SMTP"
+    },
+    "presetFilters": {
+        "active": "Đang hoạt động"
     },
     "messages": {
-        "couldNotConnectToImap": "Không thể kết nối đến máy chủ IMAP",
-        "connectionIsOk": "Kế nối thành công"
+        "resetFetchData": "Email sẽ được tải lại kể từ ngày đã chỉ định. Các email hiện có sẽ không bị trùng lặp.",
+        "noFolder": "Thư mục được ánh xạ không tồn tại.",
+        "couldNotConnectToImap": "Không thể kết nối với máy chủ IMAP",
+        "connectionIsOk": "Kết nối thành công",
+        "imapNotConnected": "Không thể kết nối với [tài khoản IMAP](#EmailAccount/view/{id})."
+    },
+    "tooltips": {
+        "useSmtp": "Cho phép gửi email.",
+        "emailAddress": "Để gửi thư từ tài khoản này, bản ghi của người dùng được giao phải có cùng địa chỉ email với tài khoản.",
+        "monitoredFolders": "Chọn các thư mục IMAP cần nhập. Bạn có thể ánh xạ chúng tới các thư mục trong Espo.\n\nBạn có thể thêm thư mục 'Sent' để đồng bộ email gửi từ ứng dụng email bên ngoài.",
+        "storeSentEmails": "Email đã gửi sẽ được lưu trên máy chủ IMAP. Trường Địa chỉ email phải khớp với địa chỉ dùng để gửi email."
     }
 }

@@ -1,0 +1,22 @@
+{
+    "labels": {
+        "Create Pipeline": "Tạo quy trình bán hàng"
+    },
+    "fields": {
+        "order": "Thứ tự",
+        "status": "Trạng thái",
+        "entityType": "Loại thực thể",
+        "field": "Trường",
+        "isAvailableForAll": "Dành cho tất cả",
+        "color": "Màu"
+    },
+    "links": {
+        "stages": "Giai đoạn"
+    },
+    "options": {
+        "status": {
+            "Active": "Đang hoạt động",
+            "Inactive": "Không hoạt động"
+        }
+    }
+}

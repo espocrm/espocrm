@@ -1,8 +1,11 @@
 {
     "fields": {
-        "layout": "Bố cục"
+        "layout": "Bố cục",
+        "append": "Thêm vào cuối (giữ các tab của người dùng)"
     },
     "labels": {
-        "Create DashboardTemplate": "Tạo template"
+        "Create DashboardTemplate": "Tạo mẫu",
+        "Deploy to Users": "Triển khai cho người dùng",
+        "Deploy to Team": "Triển khai cho nhóm"
     }
 }

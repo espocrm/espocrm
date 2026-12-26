@@ -3,24 +3,39 @@
         "name": "Tên",
         "status": "Trạng thái",
         "job": "Công việc",
-        "scheduling": "Scheduling (crontab notation)"
+        "scheduling": "Lịch chạy (cú pháp crontab)"
     },
     "links": {
         "log": "Nhật ký"
     },
     "labels": {
+        "As often as possible": "Thường xuyên nhất có thể",
         "Create ScheduledJob": "Lên lịch công việc"
     },
     "options": {
         "job": {
             "Cleanup": "Dọn dẹp",
-            "CheckInboundEmails": "Kiểm tra hộp thư đến",
-            "SendEmailReminders": "Gửi email nhắc hẹn",
-            "CheckNewVersion": "Kiểm tra phiên bản mới"
+            "CheckInboundEmails": "Kiểm tra tài khoản email nhóm",
+            "CheckEmailAccounts": "Kiểm tra tài khoản email cá nhân",
+            "SendEmailReminders": "Gửi lời nhắc qua email",
+            "AuthTokenControl": "Kiểm soát mã xác thực",
+            "SendEmailNotifications": "Gửi thông báo qua email",
+            "CheckNewVersion": "Kiểm tra phiên bản mới",
+            "ProcessWebhookQueue": "Xử lý hàng đợi webhook",
+            "SendScheduledEmails": "Gửi email đã lên lịch"
+        },
+        "cronSetup": {
+            "linux": "Lưu ý: Thêm dòng sau vào tệp crontab để chạy các công việc đã lên lịch của Espo:",
+            "mac": "Lưu ý: Thêm dòng sau vào tệp crontab để chạy các công việc đã lên lịch của Espo:",
+            "windows": "Lưu ý: Tạo tệp lệnh theo lô với các lệnh sau để chạy các công việc đã lên lịch của Espo bằng Windows Scheduled Tasks:",
+            "default": "Lưu ý: Thêm lệnh sau vào công việc cron (tác vụ đã lên lịch):"
         },
         "status": {
             "Active": "Đang hoạt động",
-            "Inactive": "Chưa hoạt động"
+            "Inactive": "Không hoạt động"
         }
+    },
+    "tooltips": {
+        "scheduling": "Cú pháp crontab xác định tần suất chạy công việc.\n\n`*/5 * * * *` - 5 phút một lần\n\n`0 */2 * * *` - 2 giờ một lần\n\n`30 1 * * *` - mỗi ngày lúc 01:30\n\n`0 0 1 * *` - vào ngày đầu tháng"
     }
 }

@@ -1,0 +1,8 @@
+{
+    "fields": {
+        "method": "Phương thức"
+    },
+    "labels": {
+        "Create AuthenticationProvider": "Tạo nhà cung cấp"
+    }
+}

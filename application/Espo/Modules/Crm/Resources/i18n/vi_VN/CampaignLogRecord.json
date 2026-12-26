@@ -5,28 +5,40 @@
         "data": "Dữ liệu",
         "campaign": "Chiến dịch",
         "parent": "Đối tượng",
-        "object": "Chủ đề",
-        "application": "Ứng dụng"
+        "object": "Đối tượng",
+        "application": "Ứng dụng",
+        "queueItem": "Mục trong hàng đợi",
+        "stringData": "Dữ liệu dạng chuỗi",
+        "stringAdditionalData": "Dữ liệu bổ sung dạng chuỗi",
+        "isTest": "Là bản thử nghiệm"
     },
     "links": {
-        "object": "Chủ đề",
+        "queueItem": "Mục trong hàng đợi",
+        "parent": "Bản ghi cha",
+        "object": "Đối tượng",
         "campaign": "Chiến dịch"
     },
     "options": {
         "action": {
-            "Sent": "Gửi",
+            "Sent": "Đã gửi",
             "Opened": "Đã mở",
-            "Clicked": "Đã nhấp chuột",
-            "Lead Created": "Đã tạo khách tiềm năng"
+            "Opted Out": "Đã từ chối nhận",
+            "Bounced": "Thư bị trả lại",
+            "Clicked": "Đã nhấp",
+            "Lead Created": "Đã tạo khách hàng tiềm năng",
+            "Opted In": "Đã đồng ý nhận"
         }
     },
     "labels": {
         "All": "Tất cả"
     },
     "presetFilters": {
-        "sent": "Gửi",
+        "sent": "Đã gửi",
         "opened": "Đã mở",
-        "clicked": "Đã click",
+        "optedOut": "Đã từ chối nhận",
+        "optedIn": "Đã đồng ý nhận",
+        "bounced": "Thư bị trả lại",
+        "clicked": "Đã nhấp",
         "leadCreated": "Đã tạo khách hàng tiềm năng"
     }
 }
