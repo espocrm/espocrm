@@ -1,0 +1,14 @@
+{
+    "fields": {
+        "activityStatusList": "סטטוסי פעילות",
+        "historyStatusList": "סטטוסי היסטוריה",
+        "completedStatusList": "סטטוסי השלמה",
+        "canceledStatusList": "סטטוסי ביטול"
+    },
+    "tooltips": {
+        "activityStatusList": "ערכי סטטוס הקובעים שרשומת פעילות תוצג בלוח הפעילויות ותיחשב כאקטואלית.",
+        "historyStatusList": "ערכי סטטוס הקובעים שרשומת פעילות תוצג בלוח ההיסטוריה.",
+        "completedStatusList": "ערכי סטטוס הקובעים שפעילות הושלמה.",
+        "canceledStatusList": "ערכי סטטוס הקובעים שפעילות בוטלה ולא תילקח בחשבון בטווחי פנוי/עסוק."
+    }
+}

@@ -1,0 +1,30 @@
+{
+    "fields": {
+        "status": "סטטוס",
+        "executeTime": "לביצוע בתאריך",
+        "attempts": "נסיונות שנותרו",
+        "failedAttempts": "נסיונות כושלים",
+        "scheduledJob": "משימה מתוזמנת",
+        "data": "נתונים",
+        "scheduledJobJob": "שם המשימה המתוזמנת",
+        "executedAt": "בוצע בתאריך",
+        "startedAt": "התחיל בתאריך",
+        "targetType": "סוג יעד",
+        "targetId": "מזהה יעד",
+        "number": "מספר",
+        "queue": "תור",
+        "job": "משימה",
+        "group": "קבוצה",
+        "className": "שם מחלקה",
+        "targetGroup": "קבוצת יעד",
+        "pid": "PID"
+    },
+    "options": {
+        "status": {
+            "Pending": "ממתין",
+            "Success": "הצלחה",
+            "Running": "פועל",
+            "Failed": "כישלון"
+        }
+    }
+}

@@ -1,0 +1,64 @@
+{
+    "fields": {
+        "name": "שם",
+        "parent": "הורה",
+        "status": "סטטוס",
+        "dateStart": "תאריך התחלה",
+        "dateEnd": "תאריך סיום",
+        "duration": "משך זמן",
+        "description": "תיאור",
+        "users": "משתמשים",
+        "contacts": "אנשי קשר",
+        "leads": "לידים",
+        "reminders": "תזכורות",
+        "account": "חשבון",
+        "acceptanceStatus": "סטטוס אישור השתתפות",
+        "dateStartDate": "תאריך התחלה (כל היום)",
+        "dateEndDate": "תאריך סיום (כל היום)",
+        "isAllDay": "כל היום",
+        "sourceEmail": "דוא\"ל מקור",
+        "uid": "UID",
+        "joinUrl": "כתובת URL להצטרפות",
+        "externalService": "מיקום מקוון"
+    },
+    "options": {
+        "status": {
+            "Planned": "מתוכננת",
+            "Held": "התקיימה",
+            "Not Held": "לא התקיימה"
+        },
+        "acceptanceStatus": {
+            "None": "ללא",
+            "Accepted": "אושר",
+            "Declined": "נדחה",
+            "Tentative": "אולי"
+        }
+    },
+    "massActions": {
+        "setHeld": "סמן כהתקיימה",
+        "setNotHeld": "סמן כלא התקיימה"
+    },
+    "labels": {
+        "Create Meeting": "צור פגישה",
+        "Set Held": "סמן כהתקיימה",
+        "Set Not Held": "סמן כלא התקיימה",
+        "Send Invitations": "שלח הזמנות",
+        "on time": "בזמן",
+        "before": "לפני",
+        "All-Day": "כל היום",
+        "Send Cancellation": "שלח ביטול",
+        "Acceptance": "אישור השתתפות"
+    },
+    "presetFilters": {
+        "planned": "מתוכננות",
+        "held": "התקיימו",
+        "todays": "של היום"
+    },
+    "messages": {
+        "nothingHasBeenSent": "לא נשלח דבר",
+        "selectAcceptanceStatus": "הגדר את סטטוס אישור ההשתתפות שלך.",
+        "sendInvitationsToSelectedAttendees": "הודעות הזמנה יישלחו בדוא\"ל למשתתפים שנבחרו.",
+        "sendCancellationsToSelectedAttendees": "הודעות ביטול יישלחו בדוא\"ל למשתתפים שנבחרו.",
+        "invitationsSentTo": "הודעות הזמנה נשלחו בדוא\"ל אל: {recipients}.\n\nלא ניתן היה לשלוח אל: {failedRecipients}."
+    }
+}

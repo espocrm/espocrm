@@ -1,0 +1,25 @@
+{
+    "labels": {
+        "Create OAuthProvider": "צור ספק OAuth"
+    },
+    "fields": {
+        "isActive": "פעיל",
+        "clientId": "מזהה לקוח (Client ID)",
+        "clientSecret": "סוד לקוח (Client Secret)",
+        "authorizationEndpoint": "נקודת קצה להרשאה",
+        "tokenEndpoint": "נקודת קצה לאסימון",
+        "authorizationRedirectUri": "כתובת הפניה להרשאה (Redirect URI)",
+        "scopes": "תחומים",
+        "scopeSeparator": "מפריד תחומים",
+        "hasAccessToken": "יש אסימון גישה",
+        "authorizationPrompt": "הנחיית הרשאה (Prompt)",
+        "authorizationParams": "פרמטרים להרשאה",
+        "authorizationPkce": "השתמש ב-PKCE"
+    },
+    "links": {
+        "accounts": "חשבונות"
+    },
+    "tooltips": {
+        "authorizationParams": "פרמטרי שאילתה נוספים שיישלחו לנקודת הקצה להרשאה. מצוינים בפורמט JSON."
+    }
+}

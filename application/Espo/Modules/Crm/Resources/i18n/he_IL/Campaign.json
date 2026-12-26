@@ -1,0 +1,90 @@
+{
+    "fields": {
+        "name": "שם",
+        "description": "תיאור",
+        "status": "סטטוס",
+        "type": "סוג",
+        "startDate": "תאריך התחלה",
+        "endDate": "תאריך סיום",
+        "targetLists": "רשימות יעד",
+        "excludingTargetLists": "רשימות יעד מוחרגות",
+        "sentCount": "נשלחו",
+        "openedCount": "נפתחו",
+        "clickedCount": "הקליקו",
+        "optedOutCount": "ביטלו הרשמה",
+        "bouncedCount": "חזרו",
+        "hardBouncedCount": "חזרו (קשיח)",
+        "softBouncedCount": "חזרו (רך)",
+        "leadCreatedCount": "לידים שנוצרו",
+        "revenue": "הכנסה",
+        "revenueConverted": "הכנסה (מומר)",
+        "budget": "תקציב",
+        "budgetConverted": "תקציב (מומר)",
+        "contactsTemplate": "תבנית אנשי קשר",
+        "leadsTemplate": "תבנית לידים",
+        "accountsTemplate": "תבנית חשבונות",
+        "usersTemplate": "תבנית משתמשים",
+        "mailMergeOnlyWithAddress": "דלג על רשומות ללא כתובת מלאה",
+        "optedInCount": "נרשמו",
+        "budgetCurrency": "מטבע התקציב"
+    },
+    "links": {
+        "targetLists": "רשימות יעד",
+        "excludingTargetLists": "רשימות יעד מוחרגות",
+        "accounts": "חשבונות",
+        "contacts": "אנשי קשר",
+        "leads": "לידים",
+        "opportunities": "הזדמנויות",
+        "campaignLogRecords": "יומן",
+        "massEmails": "דיוורים המוניים",
+        "trackingUrls": "כתובות URL למעקב",
+        "contactsTemplate": "תבנית אנשי קשר",
+        "leadsTemplate": "תבנית לידים",
+        "accountsTemplate": "תבנית חשבונות",
+        "usersTemplate": "תבנית משתמשים"
+    },
+    "options": {
+        "type": {
+            "Email": "דוא\"ל",
+            "Web": "אינטרנט",
+            "Television": "טלוויזיה",
+            "Radio": "רדיו",
+            "Newsletter": "ניוזלטר",
+            "Mail": "דואר",
+            "Informational Email": "דוא\"ל מידע"
+        },
+        "status": {
+            "Planning": "בתכנון",
+            "Active": "פעיל",
+            "Inactive": "לא פעיל",
+            "Complete": "הושלם"
+        }
+    },
+    "labels": {
+        "Create Campaign": "צור קמפיין",
+        "Target Lists": "רשימות יעד",
+        "Statistics": "סטטיסטיקה",
+        "hard": "קשיח",
+        "soft": "רך",
+        "Unsubscribe": "בטל הרשמה",
+        "Mass Emails": "דיוורים המוניים",
+        "Email Templates": "תבניות דוא\"ל",
+        "Unsubscribe again": "בטל הרשמה שוב",
+        "Subscribe again": "הירשם שוב",
+        "Create Target List": "צור רשימת יעד",
+        "Mail Merge": "מיזוג דואר",
+        "Generate Mail Merge PDF": "צור PDF של מיזוג דואר"
+    },
+    "presetFilters": {
+        "active": "פעיל"
+    },
+    "messages": {
+        "unsubscribed": "הוסרת מרשימת התפוצה שלנו.",
+        "subscribedAgain": "נרשמת שוב.",
+        "cannotChangeType": "לא ניתן לשנות את הסוג."
+    },
+    "tooltips": {
+        "targetLists": "יעדים שאמורים לקבל הודעות.",
+        "excludingTargetLists": "יעדים שלא אמורים לקבל הודעות."
+    }
+}

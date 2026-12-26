@@ -1,0 +1,44 @@
+{
+    "fields": {
+        "action": "פעולה",
+        "actionDate": "תאריך",
+        "data": "נתונים",
+        "campaign": "קמפיין",
+        "parent": "יעד",
+        "object": "אובייקט",
+        "application": "יישום",
+        "queueItem": "פריט תור",
+        "stringData": "נתוני מחרוזת",
+        "stringAdditionalData": "נתוני מחרוזת נוספים",
+        "isTest": "בדיקה"
+    },
+    "links": {
+        "queueItem": "פריט תור",
+        "parent": "הורה",
+        "object": "אובייקט",
+        "campaign": "קמפיין"
+    },
+    "options": {
+        "action": {
+            "Sent": "נשלח",
+            "Opened": "נפתח",
+            "Opted Out": "ביטל הרשמה",
+            "Bounced": "חזר",
+            "Clicked": "הקליק",
+            "Lead Created": "נוצר ליד",
+            "Opted In": "נרשם"
+        }
+    },
+    "labels": {
+        "All": "הכל"
+    },
+    "presetFilters": {
+        "sent": "נשלח",
+        "opened": "נפתח",
+        "optedOut": "ביטל הרשמה",
+        "bounced": "חזר",
+        "clicked": "הקליק",
+        "leadCreated": "נוצר ליד",
+        "optedIn": "נרשם"
+    }
+}

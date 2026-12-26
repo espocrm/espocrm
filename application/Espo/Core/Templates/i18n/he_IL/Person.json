@@ -1,0 +1,13 @@
+{
+    "fields": {
+        "address": "כתובת"
+    },
+    "links": {
+        "meetings": "פגישות",
+        "calls": "שיחות",
+        "tasks": "משימות"
+    },
+    "labels": {
+        "Create {entityType}": "צור {entityTypeTranslated}"
+    }
+}

@@ -1,0 +1,15 @@
+{
+    "fields": {
+        "message": "הודעה",
+        "code": "קוד",
+        "level": "רמה",
+        "exceptionClass": "מחלקת חריגה",
+        "file": "קובץ",
+        "line": "שורה",
+        "requestMethod": "שיטת בקשה",
+        "requestResourcePath": "נתיב משאב הבקשה"
+    },
+    "presetFilters": {
+        "errors": "שגיאות"
+    }
+}

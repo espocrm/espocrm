@@ -1,0 +1,58 @@
+{
+    "fields": {
+        "name": "שם",
+        "status": "סטטוס",
+        "storeSentEmails": "שמור הודעות שנשלחו",
+        "startAt": "תאריך התחלה",
+        "fromAddress": "כתובת השולח",
+        "fromName": "שם השולח",
+        "replyToAddress": "כתובת להשבה",
+        "replyToName": "שם להשבה",
+        "campaign": "קמפיין",
+        "emailTemplate": "תבנית דוא\"ל",
+        "inboundEmail": "חשבון דוא\"ל",
+        "targetLists": "רשימות יעד",
+        "excludingTargetLists": "רשימות יעד מוחרגות",
+        "optOutEntirely": "ביטול הרשמה מלא",
+        "smtpAccount": "חשבון SMTP"
+    },
+    "links": {
+        "targetLists": "רשימות יעד",
+        "excludingTargetLists": "רשימות יעד מוחרגות",
+        "queueItems": "פריטי תור",
+        "campaign": "קמפיין",
+        "emailTemplate": "תבנית דוא\"ל",
+        "inboundEmail": "חשבון דוא\"ל"
+    },
+    "options": {
+        "status": {
+            "Draft": "טיוטה",
+            "Pending": "ממתין",
+            "In Process": "בתהליך",
+            "Complete": "הושלם",
+            "Canceled": "בוטל",
+            "Failed": "נכשל"
+        }
+    },
+    "labels": {
+        "Create MassEmail": "צור דיוור המוני",
+        "Send Test": "שלח בדיקה",
+        "System SMTP": "SMTP של המערכת",
+        "system": "מערכת",
+        "group": "קבוצה"
+    },
+    "messages": {
+        "selectAtLeastOneTarget": "בחר לפחות יעד אחד.",
+        "testSent": "הודעות הבדיקה אמורות להישלח"
+    },
+    "tooltips": {
+        "optOutEntirely": "כתובות הדוא\"ל של נמענים שביטלו הרשמה יסומנו בהתאם, והם לא יקבלו עוד דיוורים המוניים.",
+        "targetLists": "יעדים שאמורים לקבל הודעות.",
+        "excludingTargetLists": "יעדים שלא אמורים לקבל הודעות.",
+        "storeSentEmails": "ההודעות יישמרו ב-CRM."
+    },
+    "presetFilters": {
+        "complete": "הושלם",
+        "actual": "פעיל"
+    }
+}

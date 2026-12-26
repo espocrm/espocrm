@@ -1,0 +1,10 @@
+{
+    "links": {
+        "targetLists": "רשימות יעד"
+    },
+    "fields": {
+        "acceptanceStatus": "סטטוס אישור השתתפות",
+        "acceptanceStatusMeetings": "סטטוס אישור השתתפות (פגישות)",
+        "acceptanceStatusCalls": "סטטוס אישור השתתפות (שיחות)"
+    }
+}

@@ -1,0 +1,20 @@
+{
+    "fields": {
+        "code": "קוד",
+        "status": "סטטוס",
+        "label": "תווית",
+        "symbol": "סמל",
+        "isBase": "מטבע בסיס",
+        "rate": "שער",
+        "rateDate": "תאריך שער"
+    },
+    "links": {
+        "rates": "שערים"
+    },
+    "options": {
+        "status": {
+            "Active": "פעיל",
+            "Inactive": "לא פעיל"
+        }
+    }
+}

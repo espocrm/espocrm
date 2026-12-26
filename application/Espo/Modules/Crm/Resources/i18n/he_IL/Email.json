@@ -1,0 +1,13 @@
+{
+    "labels": {
+        "Create Lead": "צור ליד",
+        "Create Contact": "צור איש קשר",
+        "Create Task": "צור משימה",
+        "Create Case": "צור פנייה",
+        "Add to Contact": "הוסף לאיש קשר",
+        "Add to Lead": "הוסף לליד"
+    },
+    "fields": {
+        "tasks": "משימות"
+    }
+}

@@ -1,0 +1,44 @@
+{
+    "fields": {
+        "name": "שם",
+        "description": "תיאור",
+        "entryCount": "מספר רשומות",
+        "campaigns": "קמפיינים",
+        "endDate": "תאריך סיום",
+        "targetLists": "רשימות יעד",
+        "includingActionList": "כולל",
+        "excludingActionList": "לא כולל",
+        "optedOutCount": "מספר מבטלי הרשמה",
+        "targetStatus": "סטטוס יעד",
+        "isOptedOut": "ביטל הרשמה",
+        "sourceCampaign": "קמפיין מקור",
+        "category": "קטגוריה"
+    },
+    "links": {
+        "accounts": "חשבונות",
+        "contacts": "אנשי קשר",
+        "leads": "לידים",
+        "campaigns": "קמפיינים",
+        "massEmails": "דיוורים המוניים",
+        "category": "קטגוריה"
+    },
+    "options": {
+        "type": {
+            "Email": "דוא\"ל",
+            "Web": "אינטרנט",
+            "Television": "טלוויזיה",
+            "Radio": "רדיו",
+            "Newsletter": "ניוזלטר"
+        },
+        "targetStatus": {
+            "Opted Out": "ביטל הרשמה",
+            "Listed": "ברשימה"
+        }
+    },
+    "labels": {
+        "Create TargetList": "צור רשימת יעד",
+        "Opted Out": "ביטל הרשמה",
+        "Cancel Opt-Out": "שחזר הרשמה",
+        "Opt-Out": "בטל הרשמה"
+    }
+}

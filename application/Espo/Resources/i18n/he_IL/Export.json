@@ -1,0 +1,31 @@
+{
+    "fields": {
+        "fieldList": "רשימת השדות",
+        "exportAllFields": "ייצוא כל השדות",
+        "format": "פורמט",
+        "status": "סטטוס",
+        "xlsxLite": "קל (Lite)",
+        "xlsxRecordLinks": "קישורי רשומות",
+        "xlsxTitle": "כותרת"
+    },
+    "options": {
+        "format": {
+            "csv": "CSV",
+            "xlsx": "אקסל (Excel)"
+        },
+        "status": {
+            "Pending": "ממתין",
+            "Running": "מתבצע",
+            "Success": "הצליח",
+            "Failed": "נכשל"
+        }
+    },
+    "messages": {
+        "exportProcessed": "הייצוא הסתיים. הורד את [הקובץ]({url}).",
+        "infoText": "הייצוא מעובד במצב סרק על ידי cron. ייתכן שיחלוף זמן מה עד שיסתיים. סגירת תיבת דו-שיח מודאלית זו לא תשפיע על תהליך הביצוע."
+    },
+    "tooltips": {
+        "xlsxLite": "צורך הרבה פחות זיכרון. מומלץ אם מיוצאים מספר גדול של רשומות.",
+        "xlsxTitle": "הדפס כותרת ותאריך נוכחי בכותרת העליונה"
+    }
+}

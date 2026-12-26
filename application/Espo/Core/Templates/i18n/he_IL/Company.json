@@ -1,0 +1,15 @@
+{
+    "fields": {
+        "billingAddress": "כתובת לחיוב",
+        "shippingAddress": "כתובת למשלוח",
+        "website": "אתר אינטרנט"
+    },
+    "links": {
+        "meetings": "פגישות",
+        "calls": "שיחות",
+        "tasks": "משימות"
+    },
+    "labels": {
+        "Create {entityType}": "צור {entityTypeTranslated}"
+    }
+}

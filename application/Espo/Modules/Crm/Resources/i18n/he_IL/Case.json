@@ -1,0 +1,63 @@
+{
+    "fields": {
+        "name": "שם",
+        "number": "מספר",
+        "status": "סטטוס",
+        "account": "חשבון",
+        "contact": "איש קשר",
+        "contacts": "אנשי קשר",
+        "priority": "עדיפות",
+        "type": "סוג",
+        "description": "תיאור",
+        "lead": "ליד",
+        "attachments": "קבצים מצורפים",
+        "inboundEmail": "חשבון דוא\"ל קבוצתי",
+        "originalEmail": "דוא\"ל מקורי",
+        "isInternal": "מוסתר מהפורטל"
+    },
+    "links": {
+        "account": "חשבון",
+        "contact": "איש קשר (ראשי)",
+        "Contacts": "אנשי קשר",
+        "meetings": "פגישות",
+        "calls": "שיחות",
+        "tasks": "משימות",
+        "emails": "הודעות דוא\"ל",
+        "articles": "מאמרי מאגר ידע",
+        "lead": "ליד",
+        "attachments": "קבצים מצורפים",
+        "inboundEmail": "חשבון דוא\"ל קבוצתי"
+    },
+    "options": {
+        "status": {
+            "New": "חדשה",
+            "Assigned": "הוקצתה",
+            "Pending": "ממתינה",
+            "Closed": "סגורה",
+            "Rejected": "נדחתה",
+            "Duplicate": "כפולה"
+        },
+        "priority": {
+            "Low": "נמוכה",
+            "Normal": "רגילה",
+            "High": "גבוהה",
+            "Urgent": "דחופה"
+        },
+        "type": {
+            "Question": "שאלה",
+            "Incident": "תקרית",
+            "Problem": "בעיה"
+        }
+    },
+    "labels": {
+        "Create Case": "צור פנייה",
+        "Close": "סגור",
+        "Reject": "דחה",
+        "Closed": "סגורה",
+        "Rejected": "נדחתה"
+    },
+    "presetFilters": {
+        "open": "פתוחות",
+        "closed": "סגורות"
+    }
+}

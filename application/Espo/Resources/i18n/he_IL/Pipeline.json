@@ -1,0 +1,22 @@
+{
+    "labels": {
+        "Create Pipeline": "צור פייפליין"
+    },
+    "fields": {
+        "order": "סדר",
+        "status": "סטטוס",
+        "entityType": "סוג ישות",
+        "field": "שדה",
+        "isAvailableForAll": "זמין לכולם",
+        "color": "צבע"
+    },
+    "links": {
+        "stages": "שלבים"
+    },
+    "options": {
+        "status": {
+            "Active": "פעיל",
+            "Inactive": "לא פעיל"
+        }
+    }
+}

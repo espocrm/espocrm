@@ -1,0 +1,8 @@
+{
+    "options": {
+        "job": {
+            "ProcessMassEmail": "שליחת דיוורים המוניים",
+            "ControlKnowledgeBaseArticleStatus": "בקרת סטטוס מאמרי מאגר ידע"
+        }
+    }
+}

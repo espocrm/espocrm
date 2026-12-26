@@ -1,0 +1,25 @@
+{
+    "fields": {
+        "hash": "גיבוב",
+        "status": "סטטוס",
+        "client": "לקוח",
+        "user": "משתמש",
+        "expiresAt": "פג תוקף ב",
+        "redirectUri": "כתובת להפניה (Redirect URI)",
+        "scopes": "תחומים"
+    },
+    "links": {
+        "client": "לקוח",
+        "user": "משתמש"
+    },
+    "options": {
+        "status": {
+            "Active": "פעיל",
+            "Revoked": "בוטל",
+            "Expired": "פג תוקף"
+        }
+    },
+    "massActions": {
+        "revoke": "בטל"
+    }
+}

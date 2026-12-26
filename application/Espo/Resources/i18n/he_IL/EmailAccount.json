@@ -1,0 +1,76 @@
+{
+    "fields": {
+        "name": "שם",
+        "status": "סטטוס",
+        "host": "שרת",
+        "username": "שם משתמש",
+        "password": "סיסמה",
+        "port": "פורט",
+        "monitoredFolders": "תיקיות במעקב",
+        "fetchSince": "הורד מתאריך",
+        "emailAddress": "כתובת אימייל",
+        "sentFolder": "תיקיית נשלח",
+        "storeSentEmails": "שמור אימיילים שנשלחו",
+        "keepFetchedEmailsUnread": "שמור אימיילים שהורדו כלא נקראו",
+        "emailFolder": "שים בתיקייה",
+        "useSmtp": "השתמש ב-SMTP",
+        "smtpHost": "שרת SMTP",
+        "smtpPort": "פורט SMTP",
+        "smtpAuth": "אימות SMTP",
+        "smtpSecurity": "אבטחת SMTP",
+        "smtpUsername": "שם משתמש SMTP",
+        "smtpPassword": "סיסמת SMTP",
+        "useImap": "הורד אימיילים",
+        "smtpAuthMechanism": "מנגנון אימות SMTP",
+        "security": "אבטחה",
+        "connectedAt": "מחובר מאז",
+        "folderMap": "מיפוי תיקיות"
+    },
+    "links": {
+        "filters": "מסננים",
+        "emails": "אימיילים"
+    },
+    "options": {
+        "status": {
+            "Active": "פעיל",
+            "Inactive": "לא פעיל"
+        },
+        "smtpAuthMechanism": {
+            "plain": "PLAIN",
+            "login": "LOGIN",
+            "crammd5": "CRAM-MD5"
+        },
+        "smtpSecurity": {
+            "SSL": "SSL/TLS",
+            "TLS": "STARTTLS"
+        },
+        "security": {
+            "SSL": "SSL/TLS",
+            "TLS": "STARTTLS"
+        }
+    },
+    "labels": {
+        "Create EmailAccount": "צור חשבון אימייל",
+        "IMAP": "IMAP",
+        "Main": "ראשי",
+        "Test Connection": "בדוק חיבור",
+        "Send Test Email": "שלח אימייל בדיקה",
+        "SMTP": "SMTP"
+    },
+    "messages": {
+        "couldNotConnectToImap": "לא ניתן להתחבר לשרת IMAP",
+        "connectionIsOk": "החיבור תקין",
+        "imapNotConnected": "לא ניתן להתחבר ל[חשבון IMAP](#EmailAccount/view/{id}).",
+        "noFolder": "התיקייה הממופה אינה קיימת.",
+        "resetFetchData": "אימיילים יורדו מחדש החל מהתאריך שצוין. אימיילים קיימים לא ישוכפלו."
+    },
+    "tooltips": {
+        "storeSentEmails": "אימיילים שנשלחו יישמרו בשרת ה-IMAP. שדה כתובת האימייל חייב להתאים לכתובת ממנה יישלחו האימיילים.",
+        "useSmtp": "האפשרות לשלוח אימיילים.",
+        "emailAddress": "לרשומת המשתמש (המשתמש המשויך) צריכה להיות אותה כתובת אימייל כדי שיוכל להשתמש בחשבון אימייל זה לשליחה.",
+        "monitoredFolders": "בחר תיקיות IMAP לייבוא. ניתן גם למפות אותן לתיקיות Espo.\n\nניתן להוסיף את תיקיית 'Sent' כדי לסנכרן אימיילים שנשלחו מתוכנת אימייל חיצונית."
+    },
+    "presetFilters": {
+        "active": "פעיל"
+    }
+}

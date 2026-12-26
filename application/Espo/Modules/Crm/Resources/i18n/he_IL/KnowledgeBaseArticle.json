@@ -1,0 +1,49 @@
+{
+    "labels": {
+        "Create KnowledgeBaseArticle": "צור מאמר",
+        "Any": "כלשהו",
+        "Send in Email": "שלח בדוא\"ל",
+        "Move Up": "הזז למעלה",
+        "Move Down": "הזז למטה",
+        "Move to Top": "העבר לראש הרשימה",
+        "Move to Bottom": "העבר לסוף הרשימה"
+    },
+    "fields": {
+        "name": "שם",
+        "status": "סטטוס",
+        "type": "סוג",
+        "attachments": "קבצים מצורפים",
+        "publishDate": "תאריך פרסום",
+        "expirationDate": "תאריך תפוגה",
+        "description": "תיאור",
+        "body": "תוכן",
+        "categories": "קטגוריות",
+        "language": "שפה",
+        "portals": "פורטלים",
+        "bodyPlain": "תוכן (טקסט פשוט)",
+        "isHtml": "HTML"
+    },
+    "links": {
+        "cases": "פניות",
+        "opportunities": "הזדמנויות",
+        "categories": "קטגוריות",
+        "portals": "פורטלים"
+    },
+    "options": {
+        "status": {
+            "In Review": "בבדיקה",
+            "Draft": "טיוטה",
+            "Archived": "בארכיון",
+            "Published": "פורסם"
+        },
+        "type": {
+            "Article": "מאמר"
+        }
+    },
+    "presetFilters": {
+        "published": "פורסמו"
+    },
+    "tooltips": {
+        "portals": "המאמר יהיה זמין רק בפורטלים שצוינו."
+    }
+}
