@@ -173,5 +173,6 @@
     "collection": {
         "orderBy": "createdAt",
         "order": "desc"
-    }
+    },
+    "optimisticConcurrencyControl": true
 }

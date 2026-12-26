@@ -359,5 +359,6 @@
         "createdAt": {
             "columns": ["createdAt", "deleted"]
         }
-    }
+    },
+    "optimisticConcurrencyControl": true
 }
