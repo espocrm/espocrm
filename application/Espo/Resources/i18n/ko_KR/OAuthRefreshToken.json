@@ -1,0 +1,25 @@
+{
+    "fields": {
+        "hash": "해시",
+        "status": "상태",
+        "client": "클라이언트",
+        "user": "사용자",
+        "accessToken": "액세스 토큰",
+        "expiresAt": "만료 시간"
+    },
+    "links": {
+        "accessToken": "액세스 토큰",
+        "client": "클라이언트",
+        "user": "사용자"
+    },
+    "options": {
+        "status": {
+            "Active": "활성",
+            "Revoked": "해지됨",
+            "Expired": "만료됨"
+        }
+    },
+    "massActions": {
+        "revoke": "해지"
+    }
+}

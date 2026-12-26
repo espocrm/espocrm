@@ -1,0 +1,17 @@
+{
+    "fields": {
+        "status": "상태",
+        "processedCount": "처리된 수"
+    },
+    "options": {
+        "status": {
+            "Pending": "대기",
+            "Running": "실행 중",
+            "Success": "성공",
+            "Failed": "실패"
+        }
+    },
+    "messages": {
+        "infoText": "일괄 작업이 크론에 의해 유휴 상태에서 처리되고 있습니다. 완료하는 데 시간이 좀 걸릴 수 있습니다. 이 모달 대화 상자를 닫아도 실행 프로세스에는 영향을 미치지 않습니다."
+    }
+}

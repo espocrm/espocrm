@@ -1,0 +1,12 @@
+{
+    "layouts": {
+        "detailConvert": "잠재 고객 전환",
+        "listForAccount": "목록(고객사용)",
+        "listForContact": "목록(담당자용)"
+    },
+    "templates": {
+        "invitation": "초대",
+        "reminder": "미리 알림",
+        "cancellation": "취소 안내"
+    }
+}

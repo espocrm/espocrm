@@ -1,0 +1,39 @@
+{
+    "fields": {
+        "username": "사용자 이름",
+        "ipAddress": "IP 주소",
+        "requestTime": "요청 시간",
+        "createdAt": "요청 시간",
+        "isDenied": "거부됨",
+        "denialReason": "거부 이유",
+        "portal": "포털",
+        "user": "사용자",
+        "authToken": "인증 토큰이 생성됨",
+        "requestUrl": "요청 URL",
+        "requestMethod": "요청 방법",
+        "authTokenIsActive": "인증 토큰이 활성화되었습니다.",
+        "authenticationMethod": "인증 방법"
+    },
+    "links": {
+        "authToken": "인증 토큰이 생성됨",
+        "user": "사용자",
+        "portal": "포털",
+        "actionHistoryRecords": "액션 이력"
+    },
+    "presetFilters": {
+        "denied": "거부됨",
+        "accepted": "허용됨"
+    },
+    "options": {
+        "denialReason": {
+            "CREDENTIALS": "잘못된 자격 증명",
+            "INACTIVE_USER": "비활성 사용자",
+            "IS_PORTAL_USER": "포털 사용자",
+            "IS_NOT_PORTAL_USER": "포털 사용자가 아닙니다",
+            "USER_IS_NOT_IN_PORTAL": "사용자가 포털과 관련이 없습니다.",
+            "IS_SYSTEM_USER": "시스템 사용자입니다",
+            "FORBIDDEN": "금지됨",
+            "WRONG_CODE": "잘못된 코드"
+        }
+    }
+}

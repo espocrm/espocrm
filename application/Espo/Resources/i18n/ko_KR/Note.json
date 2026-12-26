@@ -1,0 +1,67 @@
+{
+    "fields": {
+        "post": "게시물",
+        "attachments": "첨부파일",
+        "targetType": "대상",
+        "teams": "팀",
+        "users": "사용자",
+        "portals": "포털",
+        "type": "유형",
+        "isGlobal": "글로벌",
+        "isInternal": "내부용(내부 사용자용)",
+        "related": "관련",
+        "createdByGender": "생성자 성별",
+        "data": "데이터",
+        "number": "번호",
+        "isPinned": "고정됨"
+    },
+    "filters": {
+        "all": "모두",
+        "posts": "게시물",
+        "updates": "업데이트",
+        "activity": "활동"
+    },
+    "messages": {
+        "writeMessage": "여기에 메시지를 적어주세요",
+        "pinnedMaxCountExceeded": "노트를 더 이상 고정할 수 없습니다. 최대 허용 개수는 {count}개입니다."
+    },
+    "options": {
+        "type": {
+            "Post": "게시물",
+            "Create": "등록",
+            "CreateRelated": "관련 레코드 생성",
+            "Update": "수정",
+            "Status": "상태",
+            "Assign": "할당",
+            "Relate": "연결",
+            "Unrelate": "연결 해제",
+            "EmailReceived": "이메일 수신됨",
+            "EmailSent": "이메일 전송됨"
+        },
+        "targetType": {
+            "self": "자신",
+            "users": "사용자",
+            "teams": "팀",
+            "all": "모든 내부 사용자",
+            "portals": "포털 사용자"
+        }
+    },
+    "links": {
+        "superParent": "최상위 레코드",
+        "related": "관련",
+        "portals": "포털",
+        "attachments": "첨부파일"
+    },
+    "labels": {
+        "View Posts": "게시물 보기",
+        "View Activity": "활동 보기",
+        "Pin": "고정",
+        "Unpin": "고정 해제",
+        "Pinned": "고정됨",
+        "Quote Reply": "인용 답장",
+        "View Attachments": "첨부파일 보기"
+    },
+    "otherFields": {
+        "to": "받는 사람"
+    }
+}

@@ -1,0 +1,15 @@
+{
+    "fields": {
+        "billingAddress": "청구지 주소",
+        "shippingAddress": "배송지 주소",
+        "website": "웹사이트"
+    },
+    "links": {
+        "meetings": "미팅",
+        "calls": "통화",
+        "tasks": "할 일"
+    },
+    "labels": {
+        "Create {entityType}": "{entityTypeTranslated} 생성"
+    }
+}

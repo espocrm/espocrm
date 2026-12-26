@@ -1,0 +1,11 @@
+{
+    "fields": {
+        "layout": "레이아웃",
+        "append": "추가(사용자 탭을 제거하지 않음)"
+    },
+    "labels": {
+        "Create DashboardTemplate": "템플릿 생성",
+        "Deploy to Users": "사용자에게 배포",
+        "Deploy to Team": "팀에 배포"
+    }
+}

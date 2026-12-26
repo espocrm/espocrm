@@ -1,0 +1,22 @@
+{
+    "labels": {
+        "Create Pipeline": "파이프라인 생성"
+    },
+    "fields": {
+        "order": "순서",
+        "status": "상태",
+        "entityType": "엔터티 유형",
+        "field": "필드",
+        "isAvailableForAll": "모두에게 사용 가능",
+        "color": "색상"
+    },
+    "links": {
+        "stages": "단계"
+    },
+    "options": {
+        "status": {
+            "Active": "활성",
+            "Inactive": "비활성"
+        }
+    }
+}

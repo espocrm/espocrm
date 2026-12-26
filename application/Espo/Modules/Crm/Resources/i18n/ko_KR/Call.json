@@ -1,0 +1,51 @@
+{
+    "fields": {
+        "name": "이름",
+        "parent": "관련 항목",
+        "status": "상태",
+        "dateStart": "시작 일시",
+        "dateEnd": "종료 일시",
+        "direction": "수·발신 구분",
+        "duration": "소요 시간",
+        "description": "설명",
+        "users": "사용자",
+        "contacts": "담당자",
+        "leads": "잠재 고객",
+        "reminders": "미리 알림",
+        "account": "고객사",
+        "acceptanceStatus": "참석 여부",
+        "uid": "UID"
+    },
+    "options": {
+        "status": {
+            "Planned": "예정",
+            "Held": "완료",
+            "Not Held": "미실시"
+        },
+        "direction": {
+            "Outbound": "발신",
+            "Inbound": "수신"
+        },
+        "acceptanceStatus": {
+            "None": "없음",
+            "Accepted": "참석",
+            "Declined": "불참",
+            "Tentative": "미정"
+        }
+    },
+    "massActions": {
+        "setHeld": "완료 처리",
+        "setNotHeld": "미실시 처리"
+    },
+    "labels": {
+        "Create Call": "통화 등록",
+        "Set Held": "완료 처리",
+        "Set Not Held": "미실시 처리",
+        "Send Invitations": "초대장 보내기"
+    },
+    "presetFilters": {
+        "planned": "예정",
+        "held": "완료",
+        "todays": "오늘"
+    }
+}

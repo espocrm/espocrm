@@ -1,0 +1,23 @@
+{
+    "modes": {
+        "month": "월",
+        "week": "주",
+        "agendaWeek": "주",
+        "day": "일",
+        "agendaDay": "일",
+        "timeline": "타임라인"
+    },
+    "labels": {
+        "Today": "오늘",
+        "Create": "등록",
+        "Shared": "공유",
+        "Add User": "사용자 추가",
+        "current": "현재",
+        "time": "시간",
+        "User List": "사용자 목록",
+        "View Calendar": "일정 보기",
+        "Create Shared View": "공유 보기 생성",
+        "Edit Shared View": "공유 보기 수정",
+        "Shared Mode Options": "공유 모드 옵션"
+    }
+}

@@ -1,0 +1,29 @@
+{
+    "fields": {
+        "name": "이름",
+        "status": "상태",
+        "target": "대상",
+        "sentAt": "발송일",
+        "attemptCount": "시도 횟수",
+        "emailAddress": "이메일 주소",
+        "massEmail": "대량 이메일",
+        "isTest": "테스트 여부"
+    },
+    "links": {
+        "target": "대상",
+        "massEmail": "대량 이메일"
+    },
+    "options": {
+        "status": {
+            "Pending": "대기",
+            "Sent": "발송",
+            "Failed": "실패",
+            "Sending": "발송 중"
+        }
+    },
+    "presetFilters": {
+        "pending": "대기",
+        "sent": "발송",
+        "failed": "실패"
+    }
+}

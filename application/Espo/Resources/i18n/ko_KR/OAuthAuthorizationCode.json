@@ -1,0 +1,25 @@
+{
+    "fields": {
+        "hash": "해시",
+        "status": "상태",
+        "client": "클라이언트",
+        "user": "사용자",
+        "expiresAt": "만료 시간",
+        "redirectUri": "리디렉션 URI",
+        "scopes": "범위"
+    },
+    "links": {
+        "client": "클라이언트",
+        "user": "사용자"
+    },
+    "options": {
+        "status": {
+            "Active": "활성",
+            "Revoked": "해지됨",
+            "Expired": "만료됨"
+        }
+    },
+    "massActions": {
+        "revoke": "해지"
+    }
+}

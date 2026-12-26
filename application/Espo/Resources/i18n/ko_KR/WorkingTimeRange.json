@@ -1,0 +1,31 @@
+{
+    "labels": {
+        "Calendars": "캘린더",
+        "Create WorkingTimeRange": "예외 생성"
+    },
+    "fields": {
+        "timeRanges": "일정",
+        "dateStart": "시작 일시",
+        "dateEnd": "종료 일시",
+        "type": "유형",
+        "calendars": "캘린더",
+        "users": "사용자"
+    },
+    "links": {
+        "calendars": "캘린더",
+        "users": "사용자"
+    },
+    "options": {
+        "type": {
+            "Non-working": "휴무",
+            "Working": "근무"
+        }
+    },
+    "presetFilters": {
+        "actual": "현재 유효"
+    },
+    "tooltips": {
+        "calendars": "예외를 적용할 캘린더입니다. 선택한 캘린더의 모든 사용자에게 예외가 적용됩니다.\n\n특정 사용자에게만 예외를 적용하려면 해당 필드를 비워두세요.",
+        "users": "예외를 적용할 특정 사용자입니다."
+    }
+}

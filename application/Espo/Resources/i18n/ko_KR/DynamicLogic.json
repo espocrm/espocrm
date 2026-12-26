@@ -1,0 +1,36 @@
+{
+    "options": {
+        "operators": {
+            "equals": "같음",
+            "notEquals": "같지 않음",
+            "greaterThan": "보다 큼",
+            "lessThan": "보다 작음",
+            "greaterThanOrEquals": "보다 크거나 같음",
+            "lessThanOrEquals": "보다 작거나 같음",
+            "in": "다음 중 하나",
+            "notIn": "다음에 포함되지 않음",
+            "inPast": "과거임",
+            "inFuture": "미래임",
+            "isToday": "오늘임",
+            "isTrue": "참임",
+            "isFalse": "거짓임",
+            "isEmpty": "비어 있음",
+            "isNotEmpty": "비어 있지 않음",
+            "contains": "다음을 포함",
+            "has": "다음을 포함",
+            "notContains": "포함하지 않음",
+            "notHas": "포함하지 않음",
+            "startsWith": "다음으로 시작",
+            "endsWith": "다음으로 끝남",
+            "matches": "일치(정규 표현식)"
+        }
+    },
+    "labels": {
+        "Field": "필드"
+    },
+    "fields": {
+        "localField": "로컬 필드",
+        "foreignField": "외부 필드",
+        "matchRequired": "일치 필수"
+    }
+}

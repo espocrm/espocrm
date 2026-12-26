@@ -1,0 +1,22 @@
+{
+    "labels": {
+        "Create Webhook": "웹훅 생성"
+    },
+    "fields": {
+        "event": "이벤트",
+        "url": "URL",
+        "isActive": "활성화됨",
+        "user": "API 사용자",
+        "entityType": "엔터티 유형",
+        "field": "필드",
+        "secretKey": "비밀키",
+        "skipOwn": "본인 이벤트 건너뛰기"
+    },
+    "links": {
+        "user": "사용자",
+        "queueItems": "대기열 항목"
+    },
+    "tooltips": {
+        "skipOwn": "웹훅을 소유한 사용자가 이벤트를 시작한 경우 보내지 마세요."
+    }
+}

@@ -1,0 +1,58 @@
+{
+    "fields": {
+        "name": "이름",
+        "status": "상태",
+        "storeSentEmails": "보낸 이메일 저장",
+        "startAt": "시작 일시",
+        "fromAddress": "보내는 주소",
+        "fromName": "보내는 사람 이름",
+        "replyToAddress": "회신 주소",
+        "replyToName": "회신 이름",
+        "campaign": "캠페인",
+        "emailTemplate": "이메일 템플릿",
+        "inboundEmail": "이메일 계정",
+        "targetLists": "대상 목록",
+        "excludingTargetLists": "제외 대상 목록",
+        "optOutEntirely": "전체 수신 거부",
+        "smtpAccount": "SMTP 계정"
+    },
+    "links": {
+        "targetLists": "대상 목록",
+        "excludingTargetLists": "제외 대상 목록",
+        "queueItems": "대기열 항목",
+        "campaign": "캠페인",
+        "emailTemplate": "이메일 템플릿",
+        "inboundEmail": "이메일 계정"
+    },
+    "options": {
+        "status": {
+            "Draft": "임시 저장",
+            "Pending": "대기",
+            "In Process": "처리 중",
+            "Complete": "완료",
+            "Canceled": "취소",
+            "Failed": "실패"
+        }
+    },
+    "labels": {
+        "Create MassEmail": "대량 이메일 생성",
+        "Send Test": "테스트 발송",
+        "System SMTP": "시스템 SMTP",
+        "system": "시스템",
+        "group": "그룹"
+    },
+    "messages": {
+        "selectAtLeastOneTarget": "대상을 하나 이상 선택하세요.",
+        "testSent": "테스트 이메일 발송 예정"
+    },
+    "tooltips": {
+        "optOutEntirely": "구독을 취소한 수신자의 이메일 주소는 수신 거부로 표시되며 더 이상 대량 이메일을 받을 수 없습니다.",
+        "targetLists": "메시지를 받을 대상입니다.",
+        "excludingTargetLists": "메시지 발송에서 제외할 대상입니다.",
+        "storeSentEmails": "발송된 이메일을 CRM에 저장합니다."
+    },
+    "presetFilters": {
+        "complete": "완료",
+        "actual": "활성"
+    }
+}

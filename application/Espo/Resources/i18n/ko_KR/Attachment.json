@@ -1,0 +1,29 @@
+{
+    "insertFromSourceLabels": {
+        "Document": "문서 삽입"
+    },
+    "fields": {
+        "role": "역할",
+        "related": "관련",
+        "file": "파일",
+        "type": "유형",
+        "field": "필드",
+        "sourceId": "소스 ID",
+        "storage": "저장소",
+        "size": "크기(바이트)",
+        "isBeingUploaded": "업로드 중"
+    },
+    "options": {
+        "role": {
+            "Attachment": "첨부파일",
+            "Inline Attachment": "인라인 첨부",
+            "Import File": "가져오기 파일",
+            "Export File": "내보내기 파일",
+            "Mail Merge": "메일 병합",
+            "Mass Pdf": "대량 PDF"
+        }
+    },
+    "presetFilters": {
+        "orphan": "연결되지 않음"
+    }
+}

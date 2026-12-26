@@ -1,0 +1,14 @@
+{
+    "fields": {
+        "activityStatusList": "활동 상태",
+        "historyStatusList": "이력 상태",
+        "completedStatusList": "완료 상태",
+        "canceledStatusList": "취소 상태"
+    },
+    "tooltips": {
+        "activityStatusList": "활동 레코드가 활동 패널에 표시되고 현재 유효한 것으로 간주되도록 결정하는 상태 값입니다.",
+        "historyStatusList": "활동 레코드가 이력 패널에 표시되도록 결정하는 상태 값입니다.",
+        "completedStatusList": "활동이 완료되었음을 결정하는 상태 값입니다.",
+        "canceledStatusList": "활동이 취소되었으며 약속 있음/없음 범위에서 고려되지 않음을 결정하는 상태 값입니다."
+    }
+}

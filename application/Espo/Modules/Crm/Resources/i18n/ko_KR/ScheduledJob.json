@@ -1,0 +1,8 @@
+{
+    "options": {
+        "job": {
+            "ProcessMassEmail": "대량 이메일 발송",
+            "ControlKnowledgeBaseArticleStatus": "지식 문서 상태 관리"
+        }
+    }
+}

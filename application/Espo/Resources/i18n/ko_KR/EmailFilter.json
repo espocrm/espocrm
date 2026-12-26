@@ -1,0 +1,40 @@
+{
+    "fields": {
+        "from": "보낸 사람",
+        "to": "받는 사람",
+        "subject": "제목",
+        "bodyContains": "본문에 포함",
+        "action": "작업",
+        "isGlobal": "글로벌",
+        "emailFolder": "폴더",
+        "groupEmailFolder": "그룹 이메일 폴더",
+        "markAsRead": "읽음으로 표시",
+        "bodyContainsAll": "본문에 모두 포함",
+        "skipNotification": "알림 건너뛰기"
+    },
+    "labels": {
+        "Create EmailFilter": "이메일 필터 생성",
+        "Emails": "이메일"
+    },
+    "options": {
+        "action": {
+            "Skip": "무시",
+            "Move to Folder": "폴더에 넣기",
+            "None": "없음",
+            "Move to Group Folder": "그룹 폴더에 넣기"
+        }
+    },
+    "tooltips": {
+        "name": "필터에 설명이 포함된 이름을 지정합니다.",
+        "bodyContains": "이메일 본문에 지정된 단어나 문구 중 하나라도 포함된 경우입니다.",
+        "isGlobal": "시스템으로 들어오는 모든 이메일에 이 필터를 적용합니다.",
+        "bodyContainsAll": "이메일 본문에는 지정된 모든 단어나 문구가 포함되어 있습니다.",
+        "subject": "와일드카드 사용(`*`):\n\n * `text*` – text로 시작\n * `*text*` – text 포함\n * `*text` – text로 끝남",
+        "from": "지정된 주소에서 보낸 이메일이 필터링됩니다. 필요하지 않은 경우 비워 두세요. 와일드카드(`*`)를 사용할 수 있습니다.",
+        "to": "지정된 주소로 전송된 이메일이 필터링됩니다. 필요하지 않은 경우 비워 두세요. 와일드카드(`*`)를 사용할 수 있습니다."
+    },
+    "links": {
+        "emailFolder": "폴더",
+        "groupEmailFolder": "그룹 이메일 폴더"
+    }
+}

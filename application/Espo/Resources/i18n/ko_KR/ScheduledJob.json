@@ -1,0 +1,41 @@
+{
+    "fields": {
+        "name": "이름",
+        "status": "상태",
+        "job": "백그라운드 작업",
+        "scheduling": "실행 일정"
+    },
+    "links": {
+        "log": "로그"
+    },
+    "labels": {
+        "Create ScheduledJob": "예약된 작업 생성",
+        "As often as possible": "가능한 한 자주"
+    },
+    "options": {
+        "job": {
+            "Cleanup": "정리",
+            "CheckInboundEmails": "그룹 이메일 계정 확인",
+            "CheckEmailAccounts": "개인 이메일 계정 확인",
+            "SendEmailReminders": "이메일 미리 알림 보내기",
+            "AuthTokenControl": "인증 토큰 제어",
+            "SendEmailNotifications": "이메일 알림 보내기",
+            "CheckNewVersion": "새 버전 확인",
+            "ProcessWebhookQueue": "웹훅 대기열 처리",
+            "SendScheduledEmails": "예약된 이메일 보내기"
+        },
+        "cronSetup": {
+            "linux": "참고: Espo 예약 작업을 실행하려면 crontab 파일에 다음 줄을 추가하세요.",
+            "mac": "참고: Espo 예약 작업을 실행하려면 crontab 파일에 다음 줄을 추가하세요.",
+            "windows": "참고: Windows 예약 작업을 사용하여 Espo 예약 작업을 실행하려면 다음 명령을 사용하여 배치 파일을 만듭니다.",
+            "default": "참고: Cron 작업(예약된 작업)에 이 명령을 추가합니다."
+        },
+        "status": {
+            "Active": "활성",
+            "Inactive": "비활성"
+        }
+    },
+    "tooltips": {
+        "scheduling": "Crontab 표기법. 작업 실행 빈도를 정의합니다.\n\n`*/5 * * * *` - 5분마다\n\n`0 */2 * * *` - 2시간마다\n\n`30 1 * * *` - 01:30에 하루에 한 번\n\n`0 0 1 * *` - 매월 1일"
+    }
+}

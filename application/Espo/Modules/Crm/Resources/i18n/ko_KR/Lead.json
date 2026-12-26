@@ -1,0 +1,73 @@
+{
+    "labels": {
+        "Converted To": "전환 결과",
+        "Create Lead": "잠재 고객 등록",
+        "Convert": "전환",
+        "convert": "전환"
+    },
+    "fields": {
+        "name": "이름",
+        "emailAddress": "이메일",
+        "title": "직책",
+        "website": "웹사이트",
+        "phoneNumber": "전화번호",
+        "accountName": "고객사명",
+        "doNotCall": "전화 수신 거부",
+        "address": "주소",
+        "status": "상태",
+        "source": "유입 경로",
+        "opportunityAmount": "예상 매출",
+        "opportunityAmountConverted": "예상 매출(환산)",
+        "description": "설명",
+        "createdAccount": "고객사",
+        "createdContact": "담당자",
+        "createdOpportunity": "영업 기회",
+        "campaign": "캠페인",
+        "targetLists": "대상 목록",
+        "targetList": "대상 목록",
+        "industry": "업종",
+        "acceptanceStatus": "참석 여부",
+        "opportunityAmountCurrency": "예상 매출 통화",
+        "acceptanceStatusMeetings": "미팅 참석 여부",
+        "acceptanceStatusCalls": "통화 참석 여부",
+        "convertedAt": "전환 일시",
+        "originalEmail": "원본 이메일",
+        "pipeline": "파이프라인"
+    },
+    "links": {
+        "targetLists": "대상 목록",
+        "campaignLogRecords": "캠페인 로그",
+        "campaign": "캠페인",
+        "createdAccount": "고객사",
+        "createdContact": "담당자",
+        "createdOpportunity": "영업 기회",
+        "cases": "장애 처리",
+        "documents": "문서",
+        "pipeline": "파이프라인"
+    },
+    "options": {
+        "status": {
+            "New": "신규",
+            "Assigned": "할당됨",
+            "In Process": "처리 중",
+            "Converted": "전환 완료",
+            "Recycled": "재검토",
+            "Dead": "종료"
+        },
+        "source": {
+            "Call": "통화",
+            "Email": "이메일",
+            "Existing Customer": "기존 고객",
+            "Partner": "파트너",
+            "Public Relations": "홍보",
+            "Web Site": "웹사이트",
+            "Campaign": "캠페인",
+            "Other": "기타"
+        }
+    },
+    "presetFilters": {
+        "active": "활성",
+        "converted": "전환 완료",
+        "actual": "진행 중"
+    }
+}

@@ -1,0 +1,13 @@
+{
+    "fields": {
+        "address": "주소"
+    },
+    "links": {
+        "meetings": "미팅",
+        "calls": "통화",
+        "tasks": "할 일"
+    },
+    "labels": {
+        "Create {entityType}": "{entityTypeTranslated} 생성"
+    }
+}

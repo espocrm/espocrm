@@ -1,0 +1,10 @@
+{
+    "fields": {
+        "skipNotifications": "알림 건너뛰기"
+    },
+    "labels": {
+        "Create EmailFolder": "폴더 생성",
+        "Manage Folders": "폴더 관리",
+        "Emails": "이메일"
+    }
+}

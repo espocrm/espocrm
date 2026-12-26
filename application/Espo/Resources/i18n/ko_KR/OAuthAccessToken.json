@@ -1,0 +1,27 @@
+{
+    "fields": {
+        "identifier": "식별자",
+        "status": "상태",
+        "client": "클라이언트",
+        "user": "사용자",
+        "expiresAt": "만료 시간",
+        "scopes": "범위"
+    },
+    "links": {
+        "client": "클라이언트",
+        "user": "사용자"
+    },
+    "options": {
+        "status": {
+            "Active": "활성",
+            "Revoked": "해지됨",
+            "Expired": "만료됨"
+        }
+    },
+    "massActions": {
+        "revoke": "해지"
+    },
+    "messages": {
+        "massRevokeDone": "{count}개 해지됨"
+    }
+}

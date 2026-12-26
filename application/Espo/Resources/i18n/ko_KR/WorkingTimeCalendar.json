@@ -1,0 +1,31 @@
+{
+    "labels": {
+        "Create WorkingTimeCalendar": "캘린더 생성"
+    },
+    "fields": {
+        "timeZone": "시간대",
+        "timeRanges": "근무일정",
+        "weekday0": "일",
+        "weekday1": "월",
+        "weekday2": "화",
+        "weekday3": "수",
+        "weekday4": "목",
+        "weekday5": "금",
+        "weekday6": "토",
+        "weekday0TimeRanges": "일요일 일정",
+        "weekday1TimeRanges": "월요일 일정",
+        "weekday2TimeRanges": "화요일 일정",
+        "weekday3TimeRanges": "수요일 일정",
+        "weekday4TimeRanges": "목요일 일정",
+        "weekday5TimeRanges": "금요일 일정",
+        "weekday6TimeRanges": "토요일 일정",
+        "isDefault": "기본값"
+    },
+    "links": {
+        "ranges": "예외",
+        "users": "사용자"
+    },
+    "tooltips": {
+        "isDefault": "이 달력이 시스템 기본값인지 여부를 나타냅니다. 기본 근무 시간 달력은 관리 > 설정 > 근무 시간 달력에서 구성할 수 있습니다."
+    }
+}

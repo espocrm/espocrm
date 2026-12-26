@@ -1,0 +1,14 @@
+{
+    "labels": {
+        "Create EmailTemplateCategory": "카테고리 생성",
+        "Manage Categories": "카테고리 관리",
+        "EmailTemplates": "이메일 템플릿"
+    },
+    "fields": {
+        "order": "순서",
+        "childList": "하위 목록"
+    },
+    "links": {
+        "emailTemplates": "이메일 템플릿"
+    }
+}

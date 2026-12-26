@@ -1,0 +1,49 @@
+{
+    "fields": {
+        "title": "제목",
+        "dateFrom": "시작 날짜",
+        "dateTo": "종료 날짜",
+        "autorefreshInterval": "자동 새로 고침 간격",
+        "displayRecords": "기록 표시",
+        "isDoubleHeight": "높이 2x",
+        "mode": "모드",
+        "enabledScopeList": "표시할 내용",
+        "users": "사용자",
+        "entityType": "엔터티 유형",
+        "primaryFilter": "기본 필터",
+        "boolFilterList": "추가 필터",
+        "expandedLayout": "레이아웃",
+        "dateFilter": "날짜 필터",
+        "skipOwn": "자신의 기록을 표시하지 않음",
+        "url": "URL",
+        "text": "텍스트",
+        "folder": "폴더",
+        "includeShared": "공유 포함",
+        "sortBy": "정렬 기준",
+        "sortDirection": "정렬 방향"
+    },
+    "options": {
+        "mode": {
+            "agendaWeek": "주(일정 목록)",
+            "basicWeek": "주",
+            "month": "월",
+            "basicDay": "일",
+            "agendaDay": "일(일정 목록)",
+            "timeline": "타임라인"
+        },
+        "sortDirection": {
+            "asc": "오름차순",
+            "desc": "내림차순"
+        }
+    },
+    "messages": {
+        "selectEntityType": "dashlet 옵션에서 엔터티 유형을 선택합니다."
+    },
+    "tooltips": {
+        "skipOwn": "사용자 계정에서 수행한 작업은 표시되지 않습니다."
+    },
+    "otherFields": {
+        "soft": "부드러운 색상",
+        "small": "작은 글꼴"
+    }
+}

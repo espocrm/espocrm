@@ -1,0 +1,16 @@
+{
+    "messages": {
+        "infoMention": "게시물에서 사용자를 멘션하려면 **@username**을 입력하세요.",
+        "infoSyntax": "사용 가능한 마크다운 구문",
+        "couldNotAddFollowerUserHasNoAccessToStream": "'{userName}' 사용자를 팔로워에 추가할 수 없습니다. 사용자에게 레코드에 대한 '활동 피드' 액세스 권한이 없습니다."
+    },
+    "syntaxItems": {
+        "code": "코드",
+        "multilineCode": "여러줄 코드",
+        "strongText": "굵은 텍스트",
+        "emphasizedText": "강조된 텍스트",
+        "deletedText": "삭제된 텍스트",
+        "blockquote": "인용구",
+        "link": "링크 텍스트"
+    }
+}

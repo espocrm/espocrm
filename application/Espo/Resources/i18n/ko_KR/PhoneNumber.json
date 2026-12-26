@@ -1,0 +1,11 @@
+{
+    "fields": {
+        "type": "유형",
+        "optOut": "수신 거부",
+        "invalid": "유효하지 않음",
+        "numeric": "숫자 값"
+    },
+    "presetFilters": {
+        "orphan": "연결되지 않음"
+    }
+}

@@ -1,0 +1,43 @@
+{
+    "labels": {
+        "Create OAuthClient": "OAuth 클라이언트 등록"
+    },
+    "fields": {
+        "status": "상태",
+        "clientType": "클라이언트 유형",
+        "identifier": "클라이언트 ID",
+        "redirectUris": "리디렉션 URI",
+        "scopes": "범위"
+    },
+    "links": {
+        "secrets": "클라이언트 비밀번호"
+    },
+    "options": {
+        "clientType": {
+            "Confidential": "기밀",
+            "Public": "공개"
+        },
+        "status": {
+            "Active": "활성",
+            "Inactive": "비활성"
+        }
+    },
+    "strings": {
+        "allow": "액세스 허용",
+        "authorizationCodes": "인증 코드",
+        "accessTokens": "액세스 토큰",
+        "refreshTokens": "새로 고침 토큰",
+        "revoke": "해지"
+    },
+    "scopeDescriptions": {
+        "Global": "모든 항목에 대한 액세스 권한입니다.",
+        "GlobalAdmin": "모든 항목에 대한 액세스 권한입니다(관리 기능 제외).",
+        "Admin": "관리 기능에 대한 액세스 권한입니다."
+    },
+    "tooltips": {
+        "scopes": "특수 범위:\n\n- `Global` – Admin을 제외한 모든 범위를 부여합니다.\n- `Admin` – 관리 기능입니다. 관리자에게만 적용됩니다. 관리자에게 이 범위가 없으면 관리 기능이 제거됩니다."
+    },
+    "messages": {
+        "allowAccessInfo": "**{clientName}**에서 *{username}* 사용자로 **{applicationName}**에 액세스하려고 합니다. 액세스를 허용하면 {clientName}에서 아래 나열된 범위에 액세스할 수 있습니다."
+    }
+}

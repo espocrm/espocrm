@@ -1,0 +1,20 @@
+{
+    "fields": {
+        "code": "코드",
+        "status": "상태",
+        "label": "레이블",
+        "symbol": "기호",
+        "isBase": "기준 통화 여부",
+        "rate": "환율",
+        "rateDate": "환율 날짜"
+    },
+    "links": {
+        "rates": "환율"
+    },
+    "options": {
+        "status": {
+            "Active": "활성",
+            "Inactive": "비활성"
+        }
+    }
+}

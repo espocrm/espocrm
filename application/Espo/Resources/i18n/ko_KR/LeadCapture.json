@@ -1,0 +1,65 @@
+{
+    "fields": {
+        "name": "이름",
+        "campaign": "캠페인",
+        "isActive": "활성화됨",
+        "subscribeToTargetList": "대상 목록 구독",
+        "subscribeContactToTargetList": "기존 담당자가 있으면 대상 목록에 추가",
+        "targetList": "대상 목록",
+        "fieldList": "페이로드 필드",
+        "optInConfirmation": "이중 수신 동의",
+        "optInConfirmationEmailTemplate": "수신 동의 확인 이메일 템플릿",
+        "optInConfirmationLifetime": "수신 동의 확인 유효 기간(시간)",
+        "optInConfirmationSuccessMessage": "수신 동의 확인 후 표시할 텍스트",
+        "leadSource": "유입 경로",
+        "apiKey": "API 키",
+        "targetTeam": "대상 팀",
+        "exampleRequestMethod": "방법",
+        "exampleRequestUrl": "URL",
+        "exampleRequestPayload": "페이로드",
+        "createLeadBeforeOptInConfirmation": "확인 전 잠재 고객 생성",
+        "duplicateCheck": "중복 확인",
+        "skipOptInConfirmationIfSubscribed": "잠재 고객이 이미 대상 목록에 있으면 확인 생략",
+        "smtpAccount": "SMTP 계정",
+        "inboundEmail": "그룹 이메일 계정",
+        "exampleRequestHeaders": "헤더",
+        "phoneNumberCountry": "전화 국가번호",
+        "fieldParams": "필드 매개변수",
+        "formId": "양식 ID",
+        "formEnabled": "웹 양식",
+        "formUrl": "양식 URL",
+        "formSuccessText": "양식 제출 후 표시할 텍스트",
+        "formText": "양식에 표시할 텍스트",
+        "formSuccessRedirectUrl": "양식 제출 후 리디렉션할 URL",
+        "formLanguage": "양식에 사용되는 언어",
+        "formFrameAncestors": "양식 포함을 위해 허용된 호스트",
+        "formCaptcha": "보안문자 사용",
+        "formTitle": "양식 제목",
+        "formTheme": "양식 테마"
+    },
+    "links": {
+        "targetList": "대상 목록",
+        "campaign": "캠페인",
+        "optInConfirmationEmailTemplate": "수신 동의 확인 이메일 템플릿",
+        "targetTeam": "대상 팀",
+        "logRecords": "로그",
+        "inboundEmail": "그룹 이메일 계정"
+    },
+    "labels": {
+        "Create LeadCapture": "진입점 생성",
+        "Generate New API Key": "새 API 키 생성",
+        "Request": "요청",
+        "Confirm Opt-In": "수신 동의 확인",
+        "Generate New Form ID": "새 양식 ID 생성",
+        "Web Form": "웹 양식"
+    },
+    "messages": {
+        "generateApiKey": "새 API 키 생성",
+        "optInConfirmationExpired": "수신 동의 확인 링크가 만료되었습니다.",
+        "optInIsConfirmed": "수신 동의가 확인되었습니다."
+    },
+    "tooltips": {
+        "optInConfirmationSuccessMessage": "마크다운이 지원됩니다.",
+        "formCaptcha": "보안문자를 사용하려면 **관리** > **통합**에서 보안문자를 구성해야 합니다."
+    }
+}

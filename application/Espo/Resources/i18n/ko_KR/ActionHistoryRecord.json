@@ -1,0 +1,30 @@
+{
+    "fields": {
+        "user": "사용자",
+        "action": "작업",
+        "createdAt": "날짜",
+        "target": "대상",
+        "targetType": "대상 유형",
+        "authToken": "인증 토큰",
+        "ipAddress": "IP 주소",
+        "authLogRecord": "인증 로그 기록",
+        "userType": "사용자 유형"
+    },
+    "links": {
+        "authToken": "인증 토큰",
+        "user": "사용자",
+        "target": "대상",
+        "authLogRecord": "인증 로그 기록"
+    },
+    "presetFilters": {
+        "onlyMy": "내 항목만"
+    },
+    "options": {
+        "action": {
+            "read": "조회",
+            "update": "수정",
+            "delete": "삭제",
+            "create": "등록"
+        }
+    }
+}

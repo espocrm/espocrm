@@ -1,0 +1,11 @@
+{
+    "labels": {
+        "Connect": "연결",
+        "Connected": "연결됨",
+        "Disconnect": "연결 끊기",
+        "Disconnected": "연결이 끊어졌습니다"
+    },
+    "messages": {
+        "externalAccountNoConnectDisabled": "'{integration}' 통합을 위한 외부 계정이 연결할 수 없어 비활성화되었습니다."
+    }
+}

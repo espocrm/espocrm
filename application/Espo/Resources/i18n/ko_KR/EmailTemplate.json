@@ -1,0 +1,40 @@
+{
+    "fields": {
+        "name": "이름",
+        "status": "상태",
+        "body": "본문",
+        "subject": "제목",
+        "attachments": "첨부파일",
+        "oneOff": "일회성",
+        "category": "카테고리",
+        "insertField": "자리 표시자",
+        "isHtml": "HTML"
+    },
+    "labels": {
+        "Create EmailTemplate": "이메일 템플릿 생성",
+        "Info": "정보",
+        "Available placeholders": "사용 가능한 자리 표시자"
+    },
+    "tooltips": {
+        "oneOff": "이 템플릿을 한 번만 사용할 경우 선택하세요. 예: 대량 이메일용."
+    },
+    "placeholderTexts": {
+        "optOutLink": "구독 취소 링크",
+        "today": "오늘 날짜",
+        "now": "현재 날짜 및 시간",
+        "currentYear": "현재 연도",
+        "optOutUrl": "구독 취소 링크 URL"
+    },
+    "messages": {
+        "infoText": "사용 가능한 자리 표시자:\n\n{optOutUrl} &#8211; 구독 취소 링크의 URL입니다.\n\n{optOutLink} &#8211; 구독 취소 링크."
+    },
+    "options": {
+        "status": {
+            "Active": "활성",
+            "Inactive": "비활성"
+        }
+    },
+    "presetFilters": {
+        "actual": "활성"
+    }
+}

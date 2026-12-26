@@ -1,0 +1,44 @@
+{
+    "fields": {
+        "action": "작업",
+        "actionDate": "날짜",
+        "data": "데이터",
+        "campaign": "캠페인",
+        "parent": "대상",
+        "object": "객체",
+        "application": "애플리케이션",
+        "queueItem": "대기열 항목",
+        "stringData": "문자열 데이터",
+        "stringAdditionalData": "추가 문자열 데이터",
+        "isTest": "테스트 여부"
+    },
+    "links": {
+        "queueItem": "대기열 항목",
+        "parent": "관련 항목",
+        "object": "객체",
+        "campaign": "캠페인"
+    },
+    "options": {
+        "action": {
+            "Sent": "발송",
+            "Opened": "열람",
+            "Opted Out": "수신 거부",
+            "Bounced": "반송",
+            "Clicked": "클릭",
+            "Lead Created": "잠재 고객 생성",
+            "Opted In": "수신 동의"
+        }
+    },
+    "labels": {
+        "All": "모두"
+    },
+    "presetFilters": {
+        "sent": "발송",
+        "opened": "열람",
+        "optedOut": "수신 거부",
+        "bounced": "반송",
+        "clicked": "클릭",
+        "leadCreated": "잠재 고객 생성",
+        "optedIn": "수신 동의"
+    }
+}
