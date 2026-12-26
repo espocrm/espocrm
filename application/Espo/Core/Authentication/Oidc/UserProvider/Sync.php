@@ -69,7 +69,7 @@ class Sync
         ]);
 
         $this->userInfoPopulator->populate($userInfo, $user);
-        $user->set($this->getUserTeamsDataFromToken($userInfo));
+        $user->setMultiple($this->getUserTeamsDataFromToken($userInfo));
 
         if ($this->applicationState->isPortal()) {
             $portalId = $this->applicationState->getPortalId();
@@ -102,7 +102,7 @@ class Sync
         if ($this->configDataProvider->syncTeams()) {
             $user->loadLinkMultipleField(Field::TEAMS);
 
-            $user->set($this->getUserTeamsDataFromToken($payload));
+            $user->setMultiple($this->getUserTeamsDataFromToken($payload));
 
             $clearAclCache = $user->isAttributeChanged('teamsIds');
         }
