@@ -1,5 +1,6 @@
 {
     "fields": {
+        "status": "Statut",
         "processedCount": "Nombre traité"
     },
     "options": {
@@ -11,6 +12,6 @@
         }
     },
     "messages": {
-        "infoText": "L'exportation est traitée indépendamment par cron. Cela peut prendre un certain temps avant de se terminer. La fermeture de cette boîte de dialogue n'affectera pas le processus d'exécution."
+        "infoText": "L'action groupée est traitée indépendamment par cron. Cela peut prendre un certain temps avant de se terminer. La fermeture de cette boîte de dialogue n'affectera pas le processus d'exécution."
     }
 }

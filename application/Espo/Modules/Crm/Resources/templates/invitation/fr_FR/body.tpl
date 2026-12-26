@@ -7,7 +7,7 @@
 {{/if}}
 <p>
     <a href="{{acceptLink}}" style="font-size: 1.2em">Accepter</a> &middot;
-    <a href="{{tentativeLink}}" style="font-size: 1.2em">Tentative</a> &middot;
+    <a href="{{tentativeLink}}" style="font-size: 1.2em">Provisoire</a> &middot;
     <a href="{{declineLink}}" style="font-size: 1.2em">Décliner</a>
 </p>
 {{#if joinUrl}}

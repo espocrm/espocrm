@@ -8,15 +8,19 @@
         "leadSource": "Source du prospect",
         "doNotCall": "Ne pas appeler",
         "closeDate": "Date de fermeture",
-        "contact": "Contact (Parent)",
+        "contact": "Contact (principal)",
         "amountConverted": "Montant (converti)",
         "amountWeightedConverted": "Montant pondéré",
         "campaign": "Campagne",
+        "originalLead": "Prospect d'origine",
+        "amountCurrency": "Devise du montant",
+        "contactRole": "Rôle du contact",
         "lastStage": "Dernière étape"
     },
     "links": {
-        "contact": "Contact (Parent)",
-        "campaign": "Campagne"
+        "contact": "Contact (principal)",
+        "campaign": "Campagne",
+        "originalLead": "Prospect d'origine"
     },
     "options": {
         "stage": {
@@ -24,7 +28,7 @@
             "Proposal": "Proposition",
             "Negotiation": "Négociation",
             "Needs Analysis": "Analyse des besoins",
-            "Value Proposition": "Valeur de la proposition",
+            "Value Proposition": "Proposition de valeur",
             "Id. Decision Makers": "Id. Decisionnaire",
             "Perception Analysis": "Analyse de la perception",
             "Proposal/Price Quote": "Proposition/devis",

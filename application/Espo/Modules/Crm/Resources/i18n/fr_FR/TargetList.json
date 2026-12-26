@@ -2,10 +2,12 @@
     "fields": {
         "name": "Nom",
         "entryCount": "Compteur d'entrées",
-        "optedOutCount": "Décompté",
+        "optedOutCount": "Nombre de désinscrits",
         "campaigns": "Campagnes",
         "endDate": "Date de fin",
         "targetLists": "Listes de diffusion",
+        "includingActionList": "Inclure",
+        "excludingActionList": "Exclure",
         "targetStatus": "Statut cible",
         "isOptedOut": "Est exclu",
         "sourceCampaign": "Campagne Source",
@@ -30,6 +32,7 @@
     "labels": {
         "Create TargetList": "Créer une liste de diffusion",
         "Opted Out": "Désinscrit",
-        "Cancel Opt-Out": "Annuler Opt-Out"
+        "Cancel Opt-Out": "Annuler Opt-Out",
+        "Opt-Out": "Désinscrire"
     }
 }

@@ -1,1 +1,9 @@
-{}
+{
+    "fields": {
+        "skipNotifications": "Ignorer les notifications"
+    },
+    "labels": {
+        "Create EmailFolder": "Créer un dossier",
+        "Manage Folders": "Gérer les dossiers"
+    }
+}

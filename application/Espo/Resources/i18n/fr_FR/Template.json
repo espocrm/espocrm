@@ -2,7 +2,7 @@
     "fields": {
         "name": "Nom",
         "body": "Corps de texte",
-        "entityType": "Type de Fonctionnalité",
+        "entityType": "Type d'entité",
         "header": "Entête",
         "footer": "Pied de page",
         "leftMargin": "Marge gauche",
@@ -13,30 +13,39 @@
         "printHeader": "Impression de l'entête",
         "footerPosition": "Position des pieds de page",
         "headerPosition": "Position de l'entête",
+        "variables": "Espaces réservés disponibles",
         "pageOrientation": "Orientation de la page",
         "pageFormat": "Format de papier",
         "pageWidth": "Largeur de page (mm)",
         "pageHeight": "Hauteur de la page (mm)",
         "fontFace": "Police de caractère",
-        "title": "Titre"
+        "title": "Titre",
+        "status": "Statut",
+        "filename": "Nom du fichier"
     },
     "labels": {
         "Create Template": "Créer un modèle"
     },
     "options": {
+        "status": {
+            "Active": "Actif",
+            "Inactive": "Inactif"
+        },
         "pageOrientation": {
             "Landscape": "Paysage"
         },
         "pageFormat": {
-            "Custom": "Douane"
+            "Custom": "Personnalisé"
         },
         "placeholders": {
             "pagebreak": "Saut de page",
-            "today": "La date d'aujourd'hui)",
+            "today": "Aujourd'hui (date)",
             "now": "Maintenant (date-heure)"
         }
     },
     "tooltips": {
+        "body": "Consultez la [documentation](https://docs.espocrm.com/user-guide/printing-to-pdf/#templates).\n\nUtilisez l'affichage du code pour modifier précisément le balisage.\n\nAttributs de balise supplémentaires :\n- `x-if`\n- `iterate`",
+        "filename": "Un nom de fichier facultatif. Les attributs de l'entité peuvent être utilisés comme espaces réservés.\n\nEspace réservé supplémentaire :\n- `{{today}}`\n\nExemple :\n`Document_{{today}}_{{name}}`",
         "footer": "Utiliser {pageNumber} pour indiquer le numéro de la page.",
         "variables": "Copiez-collez le code court dans l'entête, le corps ou le pieds de le page."
     }

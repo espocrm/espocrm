@@ -1,0 +1,25 @@
+{
+    "fields": {
+        "identifier": "Identifiant",
+        "status": "Statut",
+        "user": "Utilisateur",
+        "expiresAt": "Expire à",
+        "scopes": "Portées"
+    },
+    "links": {
+        "user": "Utilisateur"
+    },
+    "options": {
+        "status": {
+            "Active": "Actif",
+            "Revoked": "Révoqué",
+            "Expired": "Expiré"
+        }
+    },
+    "massActions": {
+        "revoke": "Révoquer"
+    },
+    "messages": {
+        "massRevokeDone": "{count} révoqué(s)"
+    }
+}

@@ -1,6 +1,6 @@
 {
     "names": {
-        "AED": "United Arab Emirates Dirham\n",
+        "AED": "Dirham des Émirats arabes unis",
         "AFN": "Afghani Afghan",
         "ALL": "Lek Albanais",
         "AMD": "Dram Arménien",
@@ -59,7 +59,7 @@
         "GNF": "Franc guinéen",
         "GTQ": "Quetzal guatémaltèque",
         "GYD": "Dollar guyanien",
-        "HKD": "Dollar de Hong Kong\n",
+        "HKD": "Dollar de Hong Kong",
         "HNL": "Lempira hondurien",
         "HRK": "Kuna croate",
         "HTG": "Gourde haïtienne",
@@ -120,7 +120,7 @@
         "RON": "Leu roumain",
         "RSD": "Dinar serbe",
         "RUB": "Rouble russe",
-        "RWF": "Franc rwandais\n",
+        "RWF": "Franc rwandais",
         "SAR": "Riyal saoudien",
         "SBD": "Dollar des Îles Salomon",
         "SCR": "Roupie Seychelloise",
@@ -128,9 +128,11 @@
         "SEK": "Couronne suédoise",
         "SGD": "Dollar de Singapour",
         "SHP": "Livre de Sainte-Hélène",
+        "SLL": "Leone sierra-léonais",
         "SOS": "Shilling somalien",
         "SRD": "Dollar surinamais",
         "SSP": "Livre sud-soudanaise",
+        "STN": "Dobra de Sao Tomé-et-Principe (2018)",
         "SYP": "Livre syrienne",
         "SZL": "Lilangeni du Swaziland",
         "SVC": "Colon salvadorien",
@@ -151,6 +153,7 @@
         "UZS": "Som ouzbek",
         "VEF": "Bolivar vénézuélien",
         "VND": "Dong vietnamien",
+        "VUV": "Vatu du Vanuatu",
         "WST": "Tala samoan",
         "XAF": "Franc CFA d’Afrique centrale",
         "XCD": "Dollar des Caraïbes orientales",
@@ -160,5 +163,8 @@
         "ZAR": "Rand sud-africain",
         "ZMW": "Kwacha zambien",
         "ZWL": "Dollar du Zimbabwe"
+    },
+    "messages": {
+        "rateOnDateAlreadyExists": "Un taux existe déjà à cette date."
     }
 }

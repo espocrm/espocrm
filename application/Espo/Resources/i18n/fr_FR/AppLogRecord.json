@@ -5,7 +5,7 @@
         "file": "Fichier",
         "line": "Ligne",
         "requestMethod": "Méthode de requête",
-        "requestResourcePath": "Demande de chemin d'accès aux ressources"
+        "requestResourcePath": "Chemin de la ressource demandée"
     },
     "presetFilters": {
         "errors": "Erreurs"

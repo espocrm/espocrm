@@ -8,6 +8,9 @@
         "xlsxTitle": "Titre"
     },
     "options": {
+        "format": {
+            "xlsx": "XLSX · Feuille de calcul"
+        },
         "status": {
             "Pending": "En attente",
             "Running": "En cours",
@@ -20,7 +23,7 @@
         "xlsxTitle": "Imprimez un titre et la date actuelle dans l'en-tête."
     },
     "messages": {
-        "exportProcessed": "L'exportation a été traitée. Téléchargez le [file] ({url}).",
+        "exportProcessed": "L'exportation a été traitée. Téléchargez le [fichier]({url}).",
         "infoText": "L'exportation est traitée indépendamment par cron. Cela peut prendre un certain temps avant de se terminer. La fermeture de cette boîte de dialogue n'affectera pas le processus d'exécution."
     }
 }

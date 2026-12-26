@@ -15,7 +15,9 @@
         "targetList": "Liste de diffusion",
         "portalUser": "Utilisateur Portail",
         "hasPortalUser": "Dispose d'un utilisateur de Portail",
+        "originalLead": "Prospect d'origine",
         "acceptanceStatus": "Statut d'acceptation",
+        "accountIsInactive": "Compte inactif",
         "acceptanceStatusMeetings": "Statut d'acceptation (Rendez-vous)",
         "acceptanceStatusCalls": "Statut d'acceptation (Appels)",
         "originalEmail": "Email original"
@@ -24,14 +26,15 @@
         "opportunities": "Opportunités",
         "cases": "Tickets",
         "targetLists": "Listes de diffusion",
-        "campaignLogRecords": "Rapporter une campagne",
+        "campaignLogRecords": "Journal de campagne",
         "campaign": "Campagne",
         "account": "Compte (principal)",
         "accounts": "Comptes",
         "casesPrimary": "Tickets (principal)",
         "tasksPrimary": "Tâches (développées)",
-        "opportunitiesPrimary": "Opportunités (Parentes)",
-        "portalUser": "Utilisateur Portail"
+        "opportunitiesPrimary": "Opportunités (principales)",
+        "portalUser": "Utilisateur Portail",
+        "originalLead": "Prospect d'origine"
     },
     "labels": {
         "Create Contact": "Créer un Contact"
@@ -45,6 +48,7 @@
     },
     "presetFilters": {
         "portalUsers": "Utilisateurs Portail",
-        "notPortalUsers": "N'est pas un utilisateur Portail"
+        "notPortalUsers": "N'est pas un utilisateur Portail",
+        "accountActive": "Relation active"
     }
 }

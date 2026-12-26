@@ -14,7 +14,8 @@
         "dateEndDate": "Date de fin (toute la journée)",
         "isAllDay": "Est toute la journée",
         "sourceEmail": "Source E-mail",
-        "joinUrl": "Rejoindre l'URL"
+        "joinUrl": "URL de connexion",
+        "externalService": "Lieu en ligne"
     },
     "options": {
         "status": {
@@ -25,7 +26,8 @@
         "acceptanceStatus": {
             "None": "Aucun",
             "Accepted": "Accepté",
-            "Declined": "Décliné"
+            "Declined": "Décliné",
+            "Tentative": "Provisoire"
         }
     },
     "massActions": {
@@ -39,7 +41,7 @@
         "Send Invitations": "Envoyer des Invitations",
         "Send Cancellation": "Envoyer l'annulation",
         "on time": "à l'heure",
-        "before": "en avance",
+        "before": "avant",
         "All-Day": "Toute la journée",
         "Acceptance": "Acceptation"
     },
@@ -52,6 +54,7 @@
         "sendInvitationsToSelectedAttendees": "Des eMails d'invitation seront envoyés aux sélectionnés.",
         "sendCancellationsToSelectedAttendees": "Des eMails d'annulation seront envoyés aux sélectionnés.",
         "selectAcceptanceStatus": "Définissez votre statut d'acceptation.",
-        "nothingHasBeenSent": "Aucun envoi effectué"
+        "nothingHasBeenSent": "Aucun envoi effectué",
+        "invitationsSentTo": "Les emails d'invitation ont été envoyés à : {recipients}.\n\nÉchec de l'envoi à : {failedRecipients}."
     }
 }

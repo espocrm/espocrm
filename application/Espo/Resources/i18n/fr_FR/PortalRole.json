@@ -11,6 +11,10 @@
     "labels": {
         "Access": "Accès",
         "Create PortalRole": "Créer un rôle Portail",
-        "Scope Level": "Niveau de vision"
+        "Scope Level": "Niveau de vision",
+        "Field Level": "Niveau des champs"
+    },
+    "messages": {
+        "cannotRemoveWithUsers": "Impossible de supprimer le rôle car il a des utilisateurs."
     }
 }

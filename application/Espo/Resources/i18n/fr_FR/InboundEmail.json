@@ -2,6 +2,7 @@
     "fields": {
         "name": "Nom",
         "emailAddress": "Adresse email",
+        "team": "Équipe cible",
         "status": "Statut",
         "assignToUser": "Assigner à l'utilisateur",
         "host": "Hôte",
@@ -17,8 +18,10 @@
         "replyFromAddress": "Adresse de réponse",
         "replyToAddress": "Adresse de  destination",
         "replyFromName": "Nom pour répondre",
+        "targetUserPosition": "Poste des utilisateurs cibles",
         "fetchSince": "Récupérer depuis",
         "addAllTeamUsers": "Pour tous les membres de l'équipe",
+        "teams": "Équipes",
         "sentFolder": "Dossier envoyé",
         "storeSentEmails": "Stocker les emails envoyés",
         "keepFetchedEmailsUnread": "Conserver les e-mails non lus",
@@ -32,8 +35,8 @@
         "smtpSecurity": "Sécurité SMTP",
         "smtpAuthMechanism": "Mécanisme d'authentification SMTP",
         "smtpUsername": "Nom d'utilisateur SMTP",
-        "smtpPassword": "Mot de passe SMTP\n",
-        "fromName": "De nom",
+        "smtpPassword": "Mot de passe SMTP",
+        "fromName": "Nom de l'expéditeur",
         "smtpIsShared": "SMTP est partagé",
         "smtpIsForMassEmail": "SMTP est pour le courrier électronique en masse",
         "groupEmailFolder": "Dossier email du groupe",
@@ -42,7 +45,16 @@
     "tooltips": {
         "isSystem": "Est le compte e-mail du système.",
         "useSmtp": "Capacité à envoyer des courriels",
+        "reply": "Informer les expéditeurs que leurs emails ont été reçus.\n\n Un seul email sera envoyé à un même destinataire pendant une certaine période afin d'éviter les boucles.",
         "createCase": "Création automatique de tickets à partir des emails entrant",
+        "replyToAddress": "Pour acheminer les réponses vers ce compte email, indiquez l'adresse email de ce compte.",
+        "caseDistribution": "Comment les tickets seront assignés : directement à un utilisateur ou répartis au sein de l'équipe.",
+        "assignToUser": "Utilisateur auquel les tickets seront assignés.",
+        "team": "Équipe à laquelle les tickets seront assignés.",
+        "teams": "Équipes auxquelles les emails seront assignés.",
+        "targetUserPosition": "Les tickets seront répartis entre les utilisateurs occupant le poste spécifié.",
+        "addAllTeamUsers": "Les emails apparaîtront dans la boîte de réception de tous les utilisateurs des équipes spécifiées.",
+        "monitoredFolders": "Les dossiers multiples doivent être séparés par des virgules.",
         "smtpIsShared": "Si cette case est cochée, les utilisateurs pourront envoyer des courriels à l'aide de ce protocole SMTP. La disponibilité est contrôlée par les rôles via l'autorisation Compte de groupe électronique.",
         "smtpIsForMassEmail": "Si cette case est cochée, SMTP sera disponible pour le courrier électronique en masse.",
         "storeSentEmails": "Les emails envoyés seront stockés sur le serveur IMAP.",
@@ -60,11 +72,10 @@
             "Inactive": "Inactif"
         },
         "caseDistribution": {
-            "": "Aucun"
-        },
-        "smtpAuthMechanism": {
-            "plain": "PLAINE",
-            "login": "S'IDENTIFIER"
+            "": "Aucun",
+            "Direct-Assignment": "Attribution directe",
+            "Round-Robin": "Tour à tour",
+            "Least-Busy": "Le moins occupé"
         }
     },
     "labels": {

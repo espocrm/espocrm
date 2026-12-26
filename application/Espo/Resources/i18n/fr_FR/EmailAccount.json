@@ -7,14 +7,23 @@
         "password": "Mot de passe",
         "monitoredFolders": "Dossiers surveillés",
         "security": "Sécurité",
-        "fetchSince": "Apporté depuis",
+        "fetchSince": "Récupérer depuis",
         "emailAddress": "Adresse eMail",
         "sentFolder": "Dossier d'envoi",
         "storeSentEmails": "Conserver les eMails envoyés",
         "keepFetchedEmailsUnread": "Conserver les eMails reçu non lus",
+        "emailFolder": "Mettre dans le dossier",
         "connectedAt": "Connecté à",
         "useImap": "Récupérer des emails",
-        "smtpAuthMechanism": "Mécanisme d'authentification SMTP"
+        "useSmtp": "Utiliser SMTP",
+        "smtpHost": "Hôte SMTP",
+        "smtpPort": "Port SMTP",
+        "smtpAuth": "Authentification SMTP",
+        "smtpSecurity": "Sécurité SMTP",
+        "smtpAuthMechanism": "Mécanisme d'authentification SMTP",
+        "smtpUsername": "Nom d'utilisateur SMTP",
+        "smtpPassword": "Mot de passe SMTP",
+        "folderMap": "Correspondance des dossiers"
     },
     "links": {
         "filters": "Filtres"
@@ -23,10 +32,6 @@
         "status": {
             "Active": "Actif",
             "Inactive": "Inactif"
-        },
-        "smtpAuthMechanism": {
-            "plain": "PLAINE",
-            "login": "S'IDENTIFIER"
         }
     },
     "labels": {
@@ -39,12 +44,16 @@
         "active": "Actif"
     },
     "messages": {
+        "resetFetchData": "Les emails seront récupérés à nouveau à partir de la date spécifiée. Les emails existants ne seront pas dupliqués.",
+        "noFolder": "Le dossier associé n'existe pas.",
         "couldNotConnectToImap": "Impossible de se connecter au serveur IMAP",
         "connectionIsOk": "Connexion établie",
-        "imapNotConnected": "Ne peut pas se connecter au [compte IMAP] \n(#EmailAccount/view/{id})."
+        "imapNotConnected": "Impossible de se connecter au [compte IMAP](#EmailAccount/view/{id})."
     },
     "tooltips": {
         "useSmtp": "Possibilité d'envoyer des courriels.",
-        "emailAddress": "L'enregistrement utilisateur (utilisateur attribué) doit avoir la même adresse e-mail pour pouvoir envoyer depuis ce compte de messagerie."
+        "emailAddress": "L'enregistrement utilisateur (utilisateur attribué) doit avoir la même adresse e-mail pour pouvoir envoyer depuis ce compte de messagerie.",
+        "monitoredFolders": "Sélectionnez les dossiers IMAP à importer. Vous pouvez également les associer à des dossiers Espo.\n\nVous pouvez ajouter le dossier 'Envoyés' pour synchroniser les emails envoyés depuis un client de messagerie externe.",
+        "storeSentEmails": "Les emails envoyés seront stockés sur le serveur IMAP. Le champ Adresse email doit correspondre à l'adresse depuis laquelle les emails seront envoyés."
     }
 }

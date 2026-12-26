@@ -1,5 +1,6 @@
 {
     "fields": {
+        "name": "Nom (Objet)",
         "status": "Statut",
         "dateSent": "Date d'envoi",
         "from": "De",
@@ -8,7 +9,7 @@
         "replyToString": "Répondre à (texte)",
         "personStringData": "Données de chaîne de personne",
         "body": "Corps",
-        "bodyPlain": "Corps (plaine)",
+        "bodyPlain": "Corps (texte brut)",
         "subject": "Objet",
         "attachments": "Pièces-jointes",
         "selectTemplate": "Sélectionner un modèle",
@@ -22,19 +23,28 @@
         "isRead": "Lu",
         "isNotRead": "Non lu",
         "isImportant": "Important",
+        "isReplied": "Est répondu",
+        "isNotReplied": "Non répondu",
         "isUsers": "Utilisateurs",
         "isUsersSent": "Est envoyé par l'utilisateur",
         "inTrash": "Supprimé",
         "inArchive": "En archive",
+        "folder": "Dossier",
+        "folderString": "Dossier",
+        "inboundEmails": "Comptes communs",
+        "emailAccounts": "Comptes personnels",
+        "hasAttachment": "A une pièce jointe",
+        "assignedUsers": "Utilisateurs assignés",
+        "sentBy": "Envoyé par",
         "toEmailAddresses": "Vers les adresses e-mail",
         "ccEmailAddresses": "Adresses mail CC",
-        "bccEmailAddresses": "BBC les adresses e-mail",
+        "bccEmailAddresses": "Adresses e-mail BCC",
         "replyToEmailAddresses": "Adresses e-mail de réponse",
         "messageId": "ID du message",
         "messageIdInternal": "Identifiant du message (interne)",
         "folderId": "ID de dossier",
-        "fromName": "De nom",
-        "fromString": "De la corde",
+        "fromName": "Nom de l'expéditeur",
+        "fromString": "De (texte)",
         "fromAddress": "Depuis l'adresse",
         "replyToName": "Nom de réponse",
         "replyToAddress": "Répondre à l'adresse",
@@ -42,16 +52,21 @@
         "icsContents": "Contenu de l'ICS",
         "icsEventData": "Données d'événement ICS",
         "icsEventUid": "UID de l'événement ICS",
-        "createdEvent": "Créer un évènement",
+        "createdEvent": "Évènement créé",
         "event": "Évènement",
         "icsEventDateStart": "Date de début de l'événement ICS",
         "groupFolder": "Dossier du groupe",
         "groupStatusFolder": "Dossier D'état Du Groupe",
-        "sendAt": "Envoyer à"
+        "sendAt": "Date d'envoi prévue",
+        "isAutoReply": "Est une réponse automatique"
     },
     "links": {
         "replied": "Répondu",
         "replies": "Réponses",
+        "inboundEmails": "Comptes communs",
+        "emailAccounts": "Comptes personnels",
+        "assignedUsers": "Utilisateurs assignés",
+        "sentBy": "Envoyé par",
         "attachments": "Les pièces jointes",
         "fromEmailAddress": "De l'adresse e-mail",
         "toEmailAddresses": "Email destinataires",
@@ -71,6 +86,7 @@
             "Failed": "Échec"
         },
         "groupStatusFolder": {
+            "Archive": "Archives",
             "Trash": "Corbeille"
         }
     },
@@ -100,8 +116,11 @@
         "Unmark Importance": "Marquer comme non important",
         "Move to Trash": "Mettre à la corbeille",
         "Retrieve from Trash": "Enlever de la corbeille",
+        "Move to Folder": "Déplacer vers un dossier",
         "Moved to Archive": "Déplacé vers l'archive",
         "No Records Moved": "Aucun enregistrement déplacé",
+        "Filters": "Filtres",
+        "Folders": "Dossiers",
         "Group Folders": "Dossier de groupe",
         "No Subject": "Aucun Objet",
         "View Users": "Afficher les utilisateurs",
@@ -142,15 +161,20 @@
         "archived": "Importé",
         "inbox": "Boite de réception",
         "drafts": "Brouillons",
-        "trash": "Corbeille"
+        "trash": "Corbeille",
+        "archive": "Archives"
+    },
+    "actions": {
+        "moveToArchive": "Archiver"
     },
     "massActions": {
-        "markAsRead": "Marquer commer lu",
+        "markAsRead": "Marquer comme lu",
         "markAsNotRead": "Marquer comme non-lu",
         "markAsImportant": "Marquer comme important",
         "markAsNotImportant": "Marquer comme non important",
         "moveToTrash": "Mettre à la corbeille",
         "moveToFolder": "Deplacer vers",
+        "moveToArchive": "Archiver",
         "retrieveFromTrash": "Récupérer de la corbeille"
     },
     "otherFields": {

@@ -1,4 +1,12 @@
 {
+    "fields": {
+        "address": "Adresse"
+    },
+    "links": {
+        "meetings": "Rendez-vous",
+        "calls": "Appels",
+        "tasks": "Tâches"
+    },
     "labels": {
         "Create {entityType}": "Créer un {entityTypeTranslated}"
     }

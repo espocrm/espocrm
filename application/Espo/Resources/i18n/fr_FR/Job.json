@@ -1,7 +1,7 @@
 {
     "fields": {
         "status": "Statut",
-        "executeTime": "Exécuté à",
+        "executeTime": "À exécuter à",
         "executedAt": "Exécuté à",
         "startedAt": "Commencé à",
         "attempts": "Tentatives restantes",
@@ -12,10 +12,11 @@
         "targetType": "Type de cible",
         "targetId": "ID cible",
         "number": "Nombre",
+        "queue": "File d'attente",
         "group": "Groupe",
         "className": "Nom de classe",
         "targetGroup": "Groupe cible",
-        "job": "Emploi"
+        "job": "Tâche"
     },
     "options": {
         "status": {

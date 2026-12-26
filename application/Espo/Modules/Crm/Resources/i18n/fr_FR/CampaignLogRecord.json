@@ -4,12 +4,15 @@
         "campaign": "Campagne",
         "parent": "Cible",
         "object": "Objet",
-        "queueItem": "Mettre en file d'attente",
-        "stringData": "Chaîne de texte"
+        "queueItem": "Élément de la file d'attente",
+        "stringData": "Chaîne de texte",
+        "stringAdditionalData": "Données supplémentaires (texte)",
+        "isTest": "Est un test"
     },
     "links": {
-        "queueItem": "Mettre en file d'attente",
-        "object": "Objet"
+        "queueItem": "Élément de la file d'attente",
+        "object": "Objet",
+        "campaign": "Campagne"
     },
     "options": {
         "action": {
@@ -30,6 +33,7 @@
         "opened": "Ouvert",
         "optedOut": "Désinscrit",
         "optedIn": "A opté pour",
+        "bounced": "Renvoyé",
         "clicked": "Cliqué",
         "leadCreated": "Prospect créé"
     }

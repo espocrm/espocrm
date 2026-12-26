@@ -1,1 +1,13 @@
-{}
+{
+    "fields": {
+        "event": "Événement",
+        "target": "Cible",
+        "data": "Données",
+        "isProcessed": "Est traité",
+        "user": "Utilisateur"
+    },
+    "links": {
+        "target": "Cible",
+        "user": "Utilisateur"
+    }
+}

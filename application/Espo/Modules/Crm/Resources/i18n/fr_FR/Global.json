@@ -13,9 +13,12 @@
         "Campaign": "Campagne",
         "TargetList": "Liste de diffusion",
         "MassEmail": "Emails groupé",
+        "EmailQueueItem": "Élément de la file d'attente d'emails",
+        "CampaignTrackingUrl": "URL de suivi",
         "Activities": "Activités",
         "KnowledgeBaseArticle": "Article de la base de connaissance",
         "KnowledgeBaseCategory": "Catégorie de la base de connaissance",
+        "CampaignLogRecord": "Enregistrement du journal de campagne",
         "TargetListCategory": "Catégorie de liste diffusion"
     },
     "scopeNamesPlural": {
@@ -33,6 +36,7 @@
         "TargetList": "Listes de diffusion",
         "MassEmail": "Emails groupés",
         "EmailQueueItem": "File d'attente",
+        "CampaignTrackingUrl": "URL de suivi",
         "Activities": "Activités",
         "KnowledgeBaseArticle": "Base de connaissance",
         "KnowledgeBaseCategory": "Catégories de la base de connaissance",
@@ -99,7 +103,9 @@
         "accounts": "Comptes",
         "cases": "Tickets",
         "account": "Compte",
-        "opportunity": "Opportunité"
+        "opportunity": "Opportunité",
+        "meetingsChildren": "Rendez-vous (enfants)",
+        "callsChildren": "Appels (enfants)"
     },
     "notificationMessages": {
         "eventAttendee": "{user} vous a ajouté à {entityType} {entity}"

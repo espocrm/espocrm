@@ -2,14 +2,34 @@
     "fields": {
         "dateStart": "Date de début",
         "dateEnd": "Date de fin",
+        "duration": "Durée",
+        "status": "Statut",
         "reminders": "Rappels",
         "dateStartDate": "Date de début (toute la journée)",
         "dateEndDate": "Date de fin (toute la journée)",
         "isAllDay": "Est toute la journée"
     },
+    "options": {
+        "status": {
+            "Planned": "Prévu",
+            "Held": "Effectué",
+            "Not Held": "Non effectué"
+        }
+    },
     "labels": {
         "Create {entityType}": "Créer un {entityTypeTranslated}",
         "Schedule {entityType}": "Programmer un {entityTypeTranslated}",
-        "Log {entityType}": "Log de {entityTypeTranslated}"
+        "Log {entityType}": "Log de {entityTypeTranslated}",
+        "Set Held": "Définir comme effectué",
+        "Set Not Held": "Définir comme non effectué"
+    },
+    "massActions": {
+        "setHeld": "Définir comme effectué",
+        "setNotHeld": "Définir comme non effectué"
+    },
+    "presetFilters": {
+        "planned": "Prévu",
+        "held": "Effectué",
+        "todays": "Aujourd'hui"
     }
 }

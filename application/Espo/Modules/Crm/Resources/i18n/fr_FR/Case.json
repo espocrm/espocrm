@@ -8,7 +8,7 @@
         "inboundEmail": "Compte de messagerie de groupe",
         "lead": "Prospect",
         "attachments": "Les pièces jointes",
-        "originalEmail": "\n",
+        "originalEmail": "Email original",
         "isInternal": "Caché du portail"
     },
     "links": {
@@ -29,7 +29,7 @@
             "Pending": "En cours",
             "Closed": "Fermé",
             "Rejected": "Rejeté",
-            "Duplicate": "Dupliquer"
+            "Duplicate": "Doublon"
         },
         "priority": {
             "Low": "Basse",

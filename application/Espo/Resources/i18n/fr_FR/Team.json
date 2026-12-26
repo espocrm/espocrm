@@ -2,25 +2,29 @@
     "fields": {
         "name": "Nom",
         "roles": "Rôles",
-        "layoutSet": "Thèmes",
+        "layoutSet": "Jeu de mises en page",
         "workingTimeCalendar": "Calendriers des jours travaillés",
-        "positionList": "Position de liste",
+        "positionList": "Liste des postes",
         "userRole": "Rôle de l'utilisateur"
     },
     "links": {
         "users": "Utilisateurs",
         "roles": "Rôles",
-        "layoutSet": "Thèmes",
+        "layoutSet": "Jeu de mises en page",
         "workingTimeCalendar": "Calendriers des jours travaillés",
+        "inboundEmails": "Comptes email communs",
         "groupEmailFolders": "Dossiers eMail de groupe"
     },
     "tooltips": {
         "workingTimeCalendar": "Un calendrier sera appliqué aux utilisateurs pour lesquels cette équipe est définie comme équipe par défaut.",
-        "layoutSet": "Offre la possibilité d’avoir des mises en page différentes des mises en page standard. Le jeu de mise en page sera appliqué aux utilisateurs pour lesquels cette équipe est définie comme équipe par défaut.",
+        "layoutSet": "Offre la possibilité d’avoir des mises en page différentes des mises en page standard. Le jeu de mises en page sera appliqué aux utilisateurs pour lesquels cette équipe est définie comme équipe par défaut.",
         "roles": "Permissions. Les utilisateurs de cette équipe obtiennent le niveau d'accès des rôles sélectionnés.",
         "positionList": "Postes disponibles dans cette équipe. Par exemple : conseiller, manager."
     },
     "labels": {
         "Create Team": "Créer une équipe"
+    },
+    "messages": {
+        "cannotRemoveWithUsers": "Impossible de supprimer l'équipe car elle a des utilisateurs."
     }
 }

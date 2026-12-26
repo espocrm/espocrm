@@ -1,0 +1,42 @@
+{
+    "labels": {
+        "Create OAuthClient": "Enregistrer un client OAuth"
+    },
+    "fields": {
+        "status": "Statut",
+        "clientType": "Type de client",
+        "identifier": "ID client",
+        "redirectUris": "URI de redirection",
+        "scopes": "Portées"
+    },
+    "links": {
+        "secrets": "Secrets client"
+    },
+    "options": {
+        "clientType": {
+            "Confidential": "Confidentiel"
+        },
+        "status": {
+            "Active": "Actif",
+            "Inactive": "Inactif"
+        }
+    },
+    "strings": {
+        "allow": "Autoriser l'accès",
+        "authorizationCodes": "Codes d'autorisation",
+        "accessTokens": "Jetons d'accès",
+        "refreshTokens": "Jetons d'actualisation",
+        "revoke": "Révoquer"
+    },
+    "scopeDescriptions": {
+        "Global": "Accès à tout.",
+        "GlobalAdmin": "Accès à tout (sauf aux fonctions d'administration).",
+        "Admin": "Accès aux fonctions d'administration."
+    },
+    "tooltips": {
+        "scopes": "Portées spéciales :\n\n- `Global` – Accorde toutes les portées possibles sauf Admin.\n- `Admin` – Fonctions d'administration. Applicable uniquement aux administrateurs. Si un administrateur ne dispose pas de cette portée, ses droits d'administration seront retirés."
+    },
+    "messages": {
+        "allowAccessInfo": "**{clientName}** souhaite accéder à **{applicationName}** en tant que *{username}*. En accordant l'accès, vous autorisez {clientName} à accéder aux portées listées ci-dessous."
+    }
+}

@@ -8,10 +8,12 @@
         "isDoubleHeight": "Hauteur 2x",
         "enabledScopeList": "Afficher",
         "users": "Utilisateurs",
-        "entityType": "Type de Fonctionnalités",
+        "entityType": "Type d'entité",
+        "primaryFilter": "Filtre primaire",
+        "boolFilterList": "Filtres supplémentaires",
         "sortBy": "Trier par",
         "sortDirection": "Direction de l'ordre",
-        "expandedLayout": "Thème",
+        "expandedLayout": "Mise en page",
         "skipOwn": "Ne pas montrer ses propres dossiers",
         "dateFilter": "Filtre de date",
         "text": "Texte",
@@ -33,7 +35,7 @@
         }
     },
     "messages": {
-        "selectEntityType": "Sélectionnez un Type de Fonctionnalité parmi les options."
+        "selectEntityType": "Sélectionnez un type d'entité parmi les options."
     },
     "tooltips": {
         "skipOwn": "Les actions effectuées par votre compte d'utilisateur ne seront pas affichées."

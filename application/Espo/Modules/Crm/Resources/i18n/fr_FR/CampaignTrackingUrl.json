@@ -6,6 +6,9 @@
     "links": {
         "campaign": "Campagne"
     },
+    "labels": {
+        "Create CampaignTrackingUrl": "Créer une URL de suivi"
+    },
     "options": {
         "action": {
             "Redirect": "Rediriger",

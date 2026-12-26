@@ -8,16 +8,23 @@
         "weekday0": "Dim",
         "weekday1": "Lun",
         "weekday2": "Mar",
-        "weekday3": "Mercr",
+        "weekday3": "Mer",
         "weekday4": "Jeu",
-        "weekday5": "Vendr",
-        "weekday6": "Samedi",
+        "weekday5": "Ven",
+        "weekday6": "Sam",
         "weekday0TimeRanges": "Horaire du dimanche",
         "weekday1TimeRanges": "Horaire du Lundi",
         "weekday2TimeRanges": "Horaire du Mardi",
         "weekday3TimeRanges": "Horaire du Mercredi",
         "weekday4TimeRanges": "Horaire du Jeudi",
         "weekday5TimeRanges": "Horaire du Vendredi",
-        "weekday6TimeRanges": "Horaire du Samedi"
+        "weekday6TimeRanges": "Horaire du Samedi",
+        "isDefault": "Par défaut"
+    },
+    "links": {
+        "users": "Utilisateurs"
+    },
+    "tooltips": {
+        "isDefault": "Indique si ce calendrier est celui par défaut du système. Le calendrier des jours travaillés par défaut peut être configuré dans : Administration > Paramètres > Calendriers des jours travaillés."
     }
 }

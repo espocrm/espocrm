@@ -9,26 +9,28 @@
         "quickCreateList": "Liste de création rapide",
         "theme": "Thème",
         "language": "Langue",
-        "dashboardLayout": "Thème de Tableau de bords",
+        "dashboardLayout": "Mise en page du tableau de bord",
         "dateFormat": "Format date",
         "timeFormat": "Format heure",
         "timeZone": "Fuseau",
         "weekStart": "Premier jour de la semaine",
         "defaultCurrency": "Devise par défaut",
-        "layoutSet": "Agencements des champs",
+        "layoutSet": "Jeu de mises en page",
         "authenticationProvider": "Prestataire d'authentification",
         "customUrl": "Lien personnalisé",
+        "customId": "ID personnalisé",
         "authTokenLifetime": "Durée de vie du jeton d'authentification (heures)",
         "authTokenMaxIdleTime": "Jeton d'authentification Temps d'inactivité maximal (heures)"
     },
     "links": {
         "users": "Utilisateurs",
         "portalRoles": "Rôles",
-        "layoutSet": "Agencements des champs",
+        "layoutSet": "Jeu de mises en page",
         "authenticationProvider": "Prestataire d'authentification"
     },
     "tooltips": {
-        "layoutSet": "Offre la possibilité d’avoir des mises en page différentes des mises en page standard."
+        "layoutSet": "Offre la possibilité d’avoir des mises en page différentes des mises en page standard.",
+        "portalRoles": "Les rôles Portail spécifiés seront appliqués à tous les utilisateurs de ce portail."
     },
     "labels": {
         "Create Portal": "Créer un Portail",

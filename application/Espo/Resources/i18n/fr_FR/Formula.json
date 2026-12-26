@@ -5,8 +5,7 @@
     },
     "fields": {
         "target": "Cible",
-        "targetType": "Cible type",
-        "script": "Scripte",
+        "targetType": "Type de cible",
         "output": "Sortie",
         "error": "Erreur"
     },
@@ -15,7 +14,8 @@
         "runError": "Erreur.",
         "checkSyntaxSuccess": "La syntaxe est bonne.",
         "checkSyntaxError": "Erreur de syntaxe.",
-        "emptyScript": "Le script est vide."
+        "emptyScript": "Le script est vide.",
+        "checkSyntaxErrorPosition": "Ligne : `{line}`\nColonne : `{column}`"
     },
     "tooltips": {
         "output": "Imprimer les valeurs avec la fonction `output\\printLine`."

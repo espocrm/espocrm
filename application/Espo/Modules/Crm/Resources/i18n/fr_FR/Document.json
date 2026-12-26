@@ -27,6 +27,8 @@
         },
         "type": {
             "Contract": "Contrat",
+            "NDA": "Accord de confidentialité",
+            "EULA": "CLUF",
             "License Agreement": "Accord de licence"
         }
     },

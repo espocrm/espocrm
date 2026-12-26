@@ -1,0 +1,22 @@
+{
+    "fields": {
+        "status": "Statut",
+        "user": "Utilisateur",
+        "expiresAt": "Expire à",
+        "redirectUri": "URI de redirection",
+        "scopes": "Portées"
+    },
+    "links": {
+        "user": "Utilisateur"
+    },
+    "options": {
+        "status": {
+            "Active": "Actif",
+            "Revoked": "Révoqué",
+            "Expired": "Expiré"
+        }
+    },
+    "massActions": {
+        "revoke": "Révoquer"
+    }
+}

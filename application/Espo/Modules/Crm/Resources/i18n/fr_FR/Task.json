@@ -42,6 +42,7 @@
     "presetFilters": {
         "actual": "Ouvert",
         "completed": "Terminés",
+        "deferred": "Reportées",
         "todays": "Aujourd'hui",
         "overdue": "En retard"
     },
