@@ -11,6 +11,7 @@
         "Install": "Namestite"
     },
     "messages": {
-        "uninstalled": "Razširitev {name} je bila odstranjena"
+        "uninstalled": "Razširitev {name} je bila odstranjena",
+        "fileExceedsMaxUploadSize": "Velikost datoteke presega največjo dovoljeno velikost nalaganja {maxSize}. Razmislite o povečanju vrednosti `post_max_size` ali namestite razširitev prek CLI."
     }
 }

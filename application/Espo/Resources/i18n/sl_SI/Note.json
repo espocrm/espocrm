@@ -1,34 +1,67 @@
 {
     "fields": {
-        "post": "Objavi",
-        "attachments": "priloge",
-        "targetType": "Tarča",
+        "post": "Objava",
+        "attachments": "Priloge",
+        "targetType": "Cilj",
         "teams": "Ekipe",
         "users": "Uporabniki",
         "portals": "Portali",
         "type": "Vrsta",
         "isGlobal": "Je globalno",
         "isInternal": "Je interno (za interne uporabnike)",
+        "isPinned": "Je pripeto",
         "related": "Povezano",
-        "createdByGender": "Ustvarjeno glede na spol",
-        "data": "podatki",
-        "number": "številka"
+        "createdByGender": "Spol ustvarjalca",
+        "data": "Podatki",
+        "number": "Številka"
     },
     "filters": {
         "all": "Vse",
         "posts": "Objave",
-        "updates": "Posodobitve"
-    },
-    "messages": {
-        "writeMessage": "Tukaj napišite svoje sporočilo"
+        "updates": "Posodobitve",
+        "activity": "Dejavnost"
     },
     "options": {
+        "targetType": {
+            "self": "Sebi",
+            "users": "Uporabnikom",
+            "teams": "Ekipam",
+            "all": "Vsem internim uporabnikom",
+            "portals": "Uporabnikom portala"
+        },
         "type": {
-            "Post": "Objavi"
+            "Post": "Objava",
+            "Create": "Ustvarjanje",
+            "CreateRelated": "Ustvarjanje povezanega zapisa",
+            "Update": "Posodobitev",
+            "Status": "Stanje",
+            "Assign": "Dodelitev",
+            "Relate": "Povezovanje",
+            "Unrelate": "Prekinitev povezave",
+            "EmailReceived": "Prejeta e-pošta",
+            "EmailSent": "Poslana e-pošta"
         }
     },
+    "labels": {
+        "View Posts": "Ogled objav",
+        "View Attachments": "Ogled prilog",
+        "View Activity": "Ogled dejavnosti",
+        "Pin": "Pripni",
+        "Unpin": "Odpni",
+        "Pinned": "Pripeto",
+        "Quote Reply": "Odgovori s citatom"
+    },
+    "messages": {
+        "writeMessage": "Tukaj napišite svoje sporočilo",
+        "pinnedMaxCountExceeded": "Več opomb ni mogoče pripeti. Največje dovoljeno število je {count}."
+    },
     "links": {
-        "superParent": "Super starš",
+        "portals": "Portali",
+        "attachments": "Priloge",
+        "superParent": "Glavni nadrejeni zapis",
         "related": "Povezano"
+    },
+    "otherFields": {
+        "to": "Za"
     }
 }

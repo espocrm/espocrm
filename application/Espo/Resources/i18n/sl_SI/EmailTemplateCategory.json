@@ -5,8 +5,8 @@
         "EmailTemplates": "E-poštne predloge"
     },
     "fields": {
-        "order": "naročilo",
-        "childList": "Seznam otrok"
+        "order": "Vrstni red",
+        "childList": "Seznam podrejenih"
     },
     "links": {
         "emailTemplates": "E-poštne predloge"

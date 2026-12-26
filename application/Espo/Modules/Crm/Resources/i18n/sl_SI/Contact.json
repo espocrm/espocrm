@@ -2,41 +2,42 @@
     "fields": {
         "name": "Ime",
         "emailAddress": "E-naslov",
-        "accountRole": "Naslov",
-        "account": "račun",
-        "accounts": "Računi",
+        "title": "Naziv v podjetju",
+        "account": "Podjetje",
+        "accounts": "Podjetja",
         "phoneNumber": "Telefon",
-        "accountType": "Vrsta računa",
+        "accountType": "Vrsta podjetja",
         "doNotCall": "Ne kliči",
         "address": "Naslov",
-        "opportunityRole": "Priložnostna vloga",
+        "opportunityRole": "Vloga pri priložnosti",
+        "accountRole": "Naziv",
         "description": "Opis",
         "campaign": "Kampanja",
         "targetLists": "Seznami ciljev",
         "targetList": "Ciljni seznam",
         "portalUser": "Uporabnik portala",
-        "originalLead": "Originalni svinec",
+        "hasPortalUser": "Ima uporabnika portala",
+        "originalLead": "Izvorna potencialna stranka",
         "acceptanceStatus": "Status sprejema",
-        "accountIsInactive": "Račun neaktiven",
+        "accountIsInactive": "Podjetje neaktivno",
         "acceptanceStatusMeetings": "Status sprejema (sestanki)",
         "acceptanceStatusCalls": "Stanje sprejema (klici)",
-        "title": "Naslov računa",
-        "hasPortalUser": "Ima uporabnika portala"
+        "originalEmail": "Izvirna e-pošta"
     },
     "links": {
         "opportunities": "Priložnosti",
         "cases": "Primeri",
         "targetLists": "Seznami ciljev",
-        "campaignLogRecords": "Dnevnik akcije",
+        "campaignLogRecords": "Dnevnik kampanje",
         "campaign": "Kampanja",
-        "account": "Račun (primarni)",
-        "accounts": "Računi",
+        "account": "Podjetje (primarno)",
+        "accounts": "Podjetja",
         "casesPrimary": "Primeri (primarni)",
-        "portalUser": "Uporabnik portala",
-        "originalLead": "Originalni svinec",
-        "documents": "Dokumenti",
         "tasksPrimary": "Naloge (razširjeno)",
-        "opportunitiesPrimary": "Priložnosti (primarno)"
+        "opportunitiesPrimary": "Priložnosti (primarno)",
+        "portalUser": "Uporabnik portala",
+        "originalLead": "Izvorna potencialna stranka",
+        "documents": "Dokumenti"
     },
     "labels": {
         "Create Contact": "Ustvari stik"
@@ -45,11 +46,12 @@
         "opportunityRole": {
             "Decision Maker": "Odločevalec",
             "Evaluator": "Ocenjevalec",
-            "Influencer": "vplivnež"
+            "Influencer": "Vplivnež"
         }
     },
     "presetFilters": {
         "portalUsers": "Uporabniki portala",
-        "notPortalUsers": "Ne uporabniki portala"
+        "notPortalUsers": "Ne uporabniki portala",
+        "accountActive": "Aktivno razmerje"
     }
 }

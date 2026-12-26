@@ -1,1 +1,31 @@
-{}
+{
+    "labels": {
+        "Create WorkingTimeRange": "Ustvari izjemo",
+        "Calendars": "Koledarji"
+    },
+    "fields": {
+        "timeRanges": "Razpored",
+        "dateStart": "Datum začetka",
+        "dateEnd": "Datum konca",
+        "type": "Vrsta",
+        "calendars": "Koledarji",
+        "users": "Uporabniki"
+    },
+    "links": {
+        "calendars": "Koledarji",
+        "users": "Uporabniki"
+    },
+    "options": {
+        "type": {
+            "Non-working": "Dela prosto",
+            "Working": "Delovno"
+        }
+    },
+    "presetFilters": {
+        "actual": "Aktualno"
+    },
+    "tooltips": {
+        "calendars": "Koledarji, za katere velja izjema. Izjema bo uporabljena za vse uporabnike izbranih koledarjev.\n\nČe želite izjemo uporabiti samo za določene uporabnike, pustite polje prazno.",
+        "users": "Določeni uporabniki, za katere velja izjema."
+    }
+}

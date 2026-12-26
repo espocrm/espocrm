@@ -1,11 +1,11 @@
 {
     "labels": {
-        "Create Lead": "Ustvari možno stranko",
+        "Create Lead": "Ustvari potencialno stranko",
         "Create Contact": "Ustvari stik",
+        "Add to Contact": "Dodaj k stiku",
+        "Add to Lead": "Dodaj k potencialni stranki",
         "Create Task": "Ustvari nalogo",
-        "Create Case": "Ustvari primer",
-        "Add to Contact": "Dodaj v stik",
-        "Add to Lead": "Dodaj v Lead"
+        "Create Case": "Ustvari primer"
     },
     "fields": {
         "tasks": "Naloge"

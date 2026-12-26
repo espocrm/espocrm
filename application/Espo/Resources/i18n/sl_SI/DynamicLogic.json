@@ -1,4 +1,7 @@
 {
+    "labels": {
+        "Field": "Polje"
+    },
     "options": {
         "operators": {
             "equals": "Enako",
@@ -7,13 +10,13 @@
             "lessThan": "Manj kot",
             "greaterThanOrEquals": "Večje kot ali enako",
             "lessThanOrEquals": "Manj kot ali enako",
-            "in": "notri",
-            "notIn": "Ni notri",
+            "in": "V",
+            "notIn": "Ni v",
             "inPast": "V preteklosti",
             "inFuture": "Je prihodnost",
             "isToday": "Je danes",
             "isTrue": "Je res",
-            "isFalse": "Je False",
+            "isFalse": "Ni res",
             "isEmpty": "Je prazno",
             "isNotEmpty": "Ni prazno",
             "contains": "Vsebuje",
@@ -25,7 +28,9 @@
             "matches": "Ujemanja (reg exp)"
         }
     },
-    "labels": {
-        "Field": "Polje"
+    "fields": {
+        "localField": "Lokalno polje",
+        "foreignField": "Tuje polje",
+        "matchRequired": "Ujemanje je obvezno"
     }
 }

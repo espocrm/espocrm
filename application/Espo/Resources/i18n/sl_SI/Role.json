@@ -3,23 +3,46 @@
         "name": "Ime",
         "roles": "Vloge",
         "assignmentPermission": "Dovoljenje za dodelitev",
-        "userPermission": "Uporabniško dovoljenje",
+        "userPermission": "Dovoljenje za uporabnike",
+        "messagePermission": "Dovoljenje za sporočila",
         "portalPermission": "Dovoljenje za portal",
         "groupEmailAccountPermission": "Dovoljenje za skupinski e-poštni račun",
         "exportPermission": "Izvozno dovoljenje",
-        "dataPrivacyPermission": "Dovoljenje za zasebnost podatkov",
         "massUpdatePermission": "Dovoljenje za množično posodabljanje",
-        "followerManagementPermission": "Dovoljenje za upravljanje sledilcev"
+        "followerManagementPermission": "Dovoljenje za upravljanje sledilcev",
+        "dataPrivacyPermission": "Dovoljenje za zasebnost podatkov",
+        "auditPermission": "Dovoljenje za revizijo",
+        "mentionPermission": "Dovoljenje za omembe",
+        "userCalendarPermission": "Dovoljenje za koledarje uporabnikov",
+        "lockPermission": "Dovoljenje za zaklepanje",
+        "data": "Podatki",
+        "fieldData": "Podatki polj"
     },
     "links": {
         "users": "Uporabniki",
         "teams": "Ekipe"
     },
+    "tooltips": {
+        "lockPermission": "Omogoča zaklepanje in odklepanje zapisov.",
+        "messagePermission": "Omogoča pošiljanje sporočil drugim uporabnikom.\n\n* vse – lahko pošilja vsem\n* ekipa – lahko pošilja samo članom ekipe\n* ne – ne more pošiljati",
+        "assignmentPermission": "Omogoča dodeljevanje zapisov drugim uporabnikom.\n\n* vse – brez omejitev\n* ekipa – lahko dodeljuje samo članom ekipe\n* ne – lahko dodeli samo sebi",
+        "userPermission": "Omogoča ogled toka drugih uporabnikov. Uporabnikom omogoča ogled ravni dostopa, ki jih imajo drugi uporabniki do določenih zapisov.",
+        "userCalendarPermission": "Omogoča ogled koledarjev drugih uporabnikov.",
+        "portalPermission": "Dostop do informacij portala in možnost objavljanja sporočil uporabnikom portala.",
+        "groupEmailAccountPermission": "Dostop do skupinskih e-poštnih računov in možnost pošiljanja e-pošte prek skupinskega SMTP.",
+        "exportPermission": "Omogoča izvoz zapisov.",
+        "massUpdatePermission": "Možnost množičnega posodabljanja zapisov.",
+        "followerManagementPermission": "Omogoča upravljanje sledilcev določenih zapisov.",
+        "dataPrivacyPermission": "Omogoča ogled in brisanje osebnih podatkov.",
+        "auditPermission": "Omogoča ogled revizijskega dnevnika.",
+        "mentionPermission": "Omogoča omenjanje drugih uporabnikov v toku.\n\n* vse – lahko omeni vse\n* ekipa – lahko omeni samo člane ekipe\n* ne – ne more omenjati"
+    },
     "labels": {
         "Access": "Dostop",
         "Create Role": "Ustvari vlogo",
         "Scope Level": "Raven obsega",
-        "Field Level": "Raven polja"
+        "Field Level": "Raven polja",
+        "Baseline": "Osnovna"
     },
     "options": {
         "accessList": {
@@ -30,11 +53,11 @@
         "levelList": {
             "all": "vse",
             "team": "ekipa",
-            "account": "račun",
+            "account": "podjetje",
             "contact": "stik",
-            "own": "lasten",
-            "no": "št",
-            "yes": "ja",
+            "own": "lastno",
+            "no": "ne",
+            "yes": "da",
             "not-set": "ni nastavljeno"
         }
     },
@@ -46,10 +69,8 @@
         "create": "Ustvari"
     },
     "messages": {
-        "changesAfterClearCache": "Vse spremembe v nadzoru dostopa bodo uporabljene po čiščenju predpomnilnika."
-    },
-    "tooltips": {
-        "dataPrivacyPermission": "Omogoča ogled in brisanje osebnih podatkov.",
-        "followerManagementPermission": "Omogoča upravljanje sledilcev določenih zapisov."
+        "changesAfterClearCache": "Vse spremembe v nadzoru dostopa bodo uporabljene po čiščenju predpomnilnika.",
+        "cannotRemoveWithUsers": "Vloge ni mogoče odstraniti, ker ima uporabnike.",
+        "cannotRemoveWithTeams": "Vloge ni mogoče odstraniti, ker ima ekipe."
     }
 }

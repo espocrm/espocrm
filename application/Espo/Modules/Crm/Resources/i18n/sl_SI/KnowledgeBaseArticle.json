@@ -1,10 +1,10 @@
 {
     "labels": {
         "Create KnowledgeBaseArticle": "Ustvari članek",
-        "Any": "Kaj",
+        "Any": "Kateri koli",
         "Send in Email": "Pošlji po e-pošti",
         "Move Up": "Pomakni se navzgor",
-        "Move Down": "Premik navzdol",
+        "Move Down": "Pomakni se navzdol",
         "Move to Top": "Premakni se na vrh",
         "Move to Bottom": "Premakni se na dno"
     },
@@ -12,19 +12,20 @@
         "name": "Ime",
         "status": "Stanje",
         "type": "Vrsta",
-        "attachments": "priloge",
+        "attachments": "Priloge",
         "publishDate": "Datum objave",
-        "expirationDate": "Rok trajanja",
+        "expirationDate": "Datum poteka",
         "description": "Opis",
         "body": "Telo",
-        "categories": "kategorije",
+        "categories": "Kategorije",
         "language": "Jezik",
-        "portals": "Portali"
+        "portals": "Portali",
+        "bodyPlain": "Telo (golo besedilo)"
     },
     "links": {
         "cases": "Primeri",
         "opportunities": "Priložnosti",
-        "categories": "kategorije",
+        "categories": "Kategorije",
         "portals": "Portali"
     },
     "options": {
@@ -38,10 +39,10 @@
             "Article": "Članek"
         }
     },
-    "presetFilters": {
-        "published": "Objavljeno"
-    },
     "tooltips": {
         "portals": "Članek bo na voljo le na določenih portalih."
+    },
+    "presetFilters": {
+        "published": "Objavljeno"
     }
 }

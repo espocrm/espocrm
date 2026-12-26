@@ -1,28 +1,29 @@
 {
-    "insertFromSourceLabels": {
-        "Document": "Vstavi dokument"
-    },
     "fields": {
         "role": "Vloga",
         "related": "Povezano",
-        "file": "mapa",
+        "file": "Datoteka",
         "type": "Vrsta",
         "field": "Polje",
         "sourceId": "ID vira",
-        "storage": "Shranjevanje",
-        "size": "Velikost (bajti)"
+        "storage": "Shramba",
+        "size": "Velikost (bajti)",
+        "isBeingUploaded": "Se nalaga"
     },
     "options": {
         "role": {
             "Attachment": "Priponka",
             "Inline Attachment": "Vgrajena priloga",
-            "Import File": "Uvozi datoteko",
-            "Export File": "Izvozi datoteko",
+            "Import File": "Uvozna datoteka",
+            "Export File": "Izvozna datoteka",
             "Mail Merge": "Spajanje dokumentov",
-            "Mass Pdf": "Masa Pdf"
+            "Mass Pdf": "Množični PDF"
         }
     },
+    "insertFromSourceLabels": {
+        "Document": "Vstavi dokument"
+    },
     "presetFilters": {
-        "orphan": "sirota"
+        "orphan": "Osirotelo"
     }
 }

@@ -1,14 +1,14 @@
 {
     "fields": {
-        "number": "številka",
-        "data": "podatki",
-        "target": "Tarča",
-        "leadCapture": "Lead Capture",
-        "createdAt": "Vstopil pri",
+        "number": "Številka",
+        "data": "Podatki",
+        "target": "Cilj",
+        "leadCapture": "Zajem potencialnih strank",
+        "createdAt": "Vneseno ob",
         "isCreated": "Je potencialna stranka ustvarjena"
     },
     "links": {
-        "leadCapture": "Lead Capture",
-        "target": "Tarča"
+        "leadCapture": "Zajem potencialnih strank",
+        "target": "Cilj"
     }
 }

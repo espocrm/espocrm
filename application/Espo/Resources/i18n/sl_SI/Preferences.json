@@ -4,47 +4,81 @@
         "timeFormat": "Format časa",
         "timeZone": "Časovni pas",
         "weekStart": "Prvi dan v tednu",
-        "thousandSeparator": "Ločilo tisoč",
+        "thousandSeparator": "Ločilo tisočic",
         "decimalMark": "Decimalna oznaka",
         "defaultCurrency": "Privzeta valuta",
         "currencyList": "Seznam valut",
         "language": "Jezik",
         "exportDelimiter": "Izvozno ločilo",
+        "receiveAssignmentEmailNotifications": "E-poštna obvestila ob dodelitvi",
+        "receiveMentionEmailNotifications": "E-poštna obvestila o omembah v objavah",
+        "receiveStreamEmailNotifications": "E-poštna obvestila o objavah in posodobitvah stanja",
+        "assignmentNotificationsIgnoreEntityTypeList": "Obvestila o dodelitvah v aplikaciji",
+        "assignmentEmailNotificationsIgnoreEntityTypeList": "E-poštna obvestila o dodelitvah",
+        "reactionNotifications": "Obvestila o odzivih v aplikaciji",
+        "reactionNotificationsNotFollowed": "Obvestila o odzivih za zapise, ki jih ne spremljate",
+        "notificationGrouping": "Združi obvestila",
+        "notificationSound": "Zvok obvestil",
+        "autoFollowEntityTypeList": "Globalno samodejno sledenje",
         "signature": "E-poštni podpis",
         "dashboardTabList": "Seznam zavihkov",
         "tabList": "Seznam zavihkov",
         "defaultReminders": "Privzeti opomniki",
+        "defaultRemindersTask": "Privzeti opomniki za naloge",
         "theme": "Tema",
+        "pageContentWidth": "Širina vsebine",
+        "recordContentWidth": "Širina vsebine zapisa",
         "useCustomTabList": "Seznam zavihkov po meri",
-        "receiveAssignmentEmailNotifications": "E-poštna obvestila ob dodelitvi",
-        "receiveMentionEmailNotifications": "E-poštna obvestila o omembah v objavah",
-        "receiveStreamEmailNotifications": "E-poštna obvestila o objavah in posodobitvah stanja",
-        "dashboardLayout": "Postavitev armaturne plošče",
+        "addCustomTabs": "Dodaj zavihke po meri",
+        "emailReplyToAllByDefault": "Privzeto odgovori vsem na e-pošto",
+        "dashboardLayout": "Postavitev nadzorne plošče",
+        "dashboardLocked": "Zakleni nadzorno ploščo",
         "emailReplyForceHtml": "Odgovor po e-pošti v HTML",
-        "autoFollowEntityTypeList": "Globalno samodejno sledenje",
-        "emailReplyToAllByDefault": "E-pošta Privzeto odgovori vsem",
-        "doNotFillAssignedUserIfNotRequired": "Pri ustvarjanju zapisa ne vnesite vnaprej dodeljenega uporabnika",
-        "followEntityOnStreamPost": "Samodejno sledenje zapisu po objavi v Streamu",
+        "doNotFillAssignedUserIfNotRequired": "Pri ustvarjanju zapisa ne izpolni vnaprej dodeljenega uporabnika",
+        "followEntityOnStreamPost": "Samodejno sledenje zapisu po objavi v toku",
         "followCreatedEntities": "Samodejno sledi ustvarjenim zapisom",
         "followCreatedEntityTypeList": "Samodejno sledenje ustvarjenim zapisom določenih vrst entitet",
+        "followAsCollaborator": "Samodejno sledi, ko sem dodan kot sodelujoči",
         "emailUseExternalClient": "Uporabite zunanji e-poštni odjemalec",
-        "assignmentNotificationsIgnoreEntityTypeList": "Obvestila o dodelitvah v aplikaciji",
-        "assignmentEmailNotificationsIgnoreEntityTypeList": "E-poštna obvestila o dodelitvah"
+        "textSearchStoringDisabled": "Onemogoči shranjevanje besedilnega filtra",
+        "calendarSlotDuration": "Trajanje termina v koledarju",
+        "calendarScrollHour": "Pomik koledarja na uro"
     },
     "options": {
         "weekStart": {
             "0": "nedelja",
             "1": "ponedeljek"
+        },
+        "pageContentWidth": {
+            "": "Običajna",
+            "Wide": "Široka",
+            "Full": "Polna"
+        },
+        "recordContentWidth": {
+            "": "Običajna",
+            "Wide": "Široka",
+            "Full": "Polna"
         }
     },
     "labels": {
         "Notifications": "Obvestila",
         "User Interface": "Uporabniški vmesnik",
-        "Misc": "razno",
+        "Misc": "Razno",
         "Locale": "Locale",
         "Reset Dashboard to Default": "Ponastavite nadzorno ploščo na privzeto"
     },
     "tooltips": {
-        "autoFollowEntityTypeList": "Samodejno sledi VSEM novim zapisom (ki jih ustvari kateri koli uporabnik) izbranih vrst entitet. Da lahko vidite informacije v toku in prejemate obvestila o vseh zapisih v sistemu."
+        "pageContentWidth": "Največja širina območja vsebine. Običajna omogoča boljšo preglednost, široka pa prikaz več stolpcev na seznamih.",
+        "recordContentWidth": "Največja širina območja podrobnega pogleda zapisa. Polna zapolni celotno območje vsebine strani.",
+        "addCustomTabs": "Če je označeno, bodo zavihki po meri dodani privzetim zavihkom. Sicer bodo uporabljeni namesto privzetih.",
+        "autoFollowEntityTypeList": "Samodejno sledi VSEM novim zapisom (ki jih ustvari kateri koli uporabnik) izbranih vrst entitet. Da lahko vidite informacije v toku in prejemate obvestila o vseh zapisih v sistemu.",
+        "doNotFillAssignedUserIfNotRequired": "Pri ustvarjanju novega zapisa dodeljeni uporabnik ne bo vnaprej izpolnjen z vami. Če je polje dodeljenega uporabnika obvezno, ta parameter nima učinka.",
+        "followCreatedEntities": "Ustvarjenim zapisom boste samodejno sledili ne glede na to, komu so dodeljeni.",
+        "followCreatedEntityTypeList": "Zapisom izbranih vrst entitet boste samodejno sledili ne glede na to, komu so dodeljeni. S tem parametrom lahko sledite samo določenim vrstam entitet."
+    },
+    "tabFields": {
+        "label": "Oznaka",
+        "iconClass": "Ikona",
+        "color": "Barva"
     }
 }

@@ -7,12 +7,13 @@
         "startDate": "Začetni datum",
         "endDate": "Končni datum",
         "targetLists": "Seznami ciljev",
-        "excludingTargetLists": "Izključitev ciljnih seznamov",
+        "excludingTargetLists": "Izključeni ciljni seznami",
         "sentCount": "Poslano",
         "openedCount": "Odprto",
-        "clickedCount": "Kliknil",
+        "clickedCount": "Kliknjeno",
         "optedOutCount": "Izključeno",
         "bouncedCount": "Odbito",
+        "optedInCount": "Prijavljeno",
         "hardBouncedCount": "Trdo odbito",
         "softBouncedCount": "Mehko odbito",
         "leadCreatedCount": "Potencialne stranke ustvarjene",
@@ -20,18 +21,17 @@
         "revenueConverted": "Prihodek (pretvorjen)",
         "budget": "Proračun",
         "budgetConverted": "Proračun (pretvorjen)",
+        "budgetCurrency": "Proračunska valuta",
         "contactsTemplate": "Predloga stikov",
         "leadsTemplate": "Predloga potencialnih strank",
-        "accountsTemplate": "Predloga računov",
+        "accountsTemplate": "Predloga podjetij",
         "usersTemplate": "Uporabniška predloga",
-        "mailMergeOnlyWithAddress": "Preskoči zapise brez izpolnjenega naslova",
-        "optedInCount": "Prijavljeno",
-        "budgetCurrency": "Proračunska valuta"
+        "mailMergeOnlyWithAddress": "Preskoči zapise brez izpolnjenega naslova"
     },
     "links": {
         "targetLists": "Seznami ciljev",
-        "excludingTargetLists": "Izključitev ciljnih seznamov",
-        "accounts": "Računi",
+        "excludingTargetLists": "Izključeni ciljni seznami",
+        "accounts": "Podjetja",
         "contacts": "Kontakti",
         "leads": "Potencialne stranke",
         "opportunities": "Priložnosti",
@@ -40,14 +40,15 @@
         "trackingUrls": "URL-ji za sledenje",
         "contactsTemplate": "Predloga stikov",
         "leadsTemplate": "Predloga potencialnih strank",
-        "accountsTemplate": "Predloga računov",
+        "accountsTemplate": "Predloga podjetij",
         "usersTemplate": "Uporabniška predloga"
     },
     "options": {
         "type": {
-            "Email": "E-naslov",
+            "Email": "E-pošta",
+            "Informational Email": "Informativna e-pošta",
             "Web": "Splet",
-            "Television": "televizija",
+            "Television": "Televizija",
             "Radio": "Radio",
             "Newsletter": "Glasilo",
             "Mail": "Pošta"
@@ -56,14 +57,14 @@
             "Planning": "Načrtovanje",
             "Active": "Aktiven",
             "Inactive": "Neaktiven",
-            "Complete": "Popolna"
+            "Complete": "Končano"
         }
     },
     "labels": {
-        "Create Campaign": "Ustvari oglaševalsko akcijo",
+        "Create Campaign": "Ustvari kampanjo",
         "Target Lists": "Seznami ciljev",
         "Statistics": "Statistika",
-        "hard": "težko",
+        "hard": "trdo",
         "soft": "mehko",
         "Unsubscribe": "Odjavi se",
         "Mass Emails": "Množična e-poštna sporočila",
@@ -78,11 +79,12 @@
         "active": "Aktiven"
     },
     "messages": {
+        "cannotChangeType": "Vrste ni mogoče spremeniti.",
         "unsubscribed": "Odjavljeni ste bili z našega poštnega seznama.",
         "subscribedAgain": "Ponovno ste naročeni."
     },
     "tooltips": {
-        "targetLists": "Tarče, ki bi morale prejemati sporočila.",
-        "excludingTargetLists": "Tarče, ki ne smejo prejemati sporočil."
+        "targetLists": "Cilji, ki naj prejmejo sporočila.",
+        "excludingTargetLists": "Cilji, ki ne smejo prejeti sporočil."
     }
 }

@@ -1,20 +1,23 @@
 {
     "fields": {
         "name": "Ime",
-        "number": "številka",
+        "number": "Številka",
         "status": "Stanje",
-        "account": "račun",
+        "account": "Podjetje",
         "contact": "Kontakt",
         "contacts": "Kontakti",
         "priority": "Prioriteta",
         "type": "Vrsta",
         "description": "Opis",
+        "inboundEmail": "E-poštni račun skupine",
         "lead": "Potencialna stranka",
-        "attachments": "priloge",
-        "inboundEmail": "E-poštni račun skupine"
+        "attachments": "Priloge",
+        "originalEmail": "Izvirna e-pošta",
+        "isInternal": "Skrito na portalu"
     },
     "links": {
-        "account": "račun",
+        "inboundEmail": "E-poštni račun skupine",
+        "account": "Podjetje",
         "contact": "Kontakt (glavni)",
         "Contacts": "Kontakti",
         "meetings": "Srečanja",
@@ -22,28 +25,27 @@
         "tasks": "Naloge",
         "emails": "E-poštna sporočila",
         "articles": "Članki iz zbirke znanja",
-        "lead": "Svinec",
-        "attachments": "priloge",
-        "inboundEmail": "E-poštni račun skupine"
+        "lead": "Potencialna stranka",
+        "attachments": "Priloge"
     },
     "options": {
         "status": {
             "New": "Novo",
             "Assigned": "Dodeljeno",
-            "Pending": "V teku",
+            "Pending": "Na čakanju",
             "Closed": "Zaprto",
             "Rejected": "Zavrnjeno",
             "Duplicate": "Dvojnik"
         },
         "priority": {
             "Low": "Nizka",
-            "Normal": "normalno",
-            "High": "visoko",
-            "Urgent": "Nujno"
+            "Normal": "Normalna",
+            "High": "Visoka",
+            "Urgent": "Nujna"
         },
         "type": {
-            "Question": "vprašanje",
-            "Incident": "Nezgoda",
+            "Question": "Vprašanje",
+            "Incident": "Incident",
             "Problem": "Težava"
         }
     },

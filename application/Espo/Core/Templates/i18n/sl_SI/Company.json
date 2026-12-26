@@ -1,7 +1,7 @@
 {
     "fields": {
         "billingAddress": "Naslov za pošiljanje računa",
-        "shippingAddress": "naslov za pošiljanje",
+        "shippingAddress": "Naslov za pošiljanje",
         "website": "Spletna stran"
     },
     "links": {

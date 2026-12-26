@@ -1,1 +1,24 @@
-{}
+{
+    "fields": {
+        "status": "Stanje",
+        "client": "Odjemalec",
+        "user": "Uporabnik",
+        "accessToken": "Žeton za dostop",
+        "expiresAt": "Poteče ob"
+    },
+    "links": {
+        "accessToken": "Žeton za dostop",
+        "client": "Odjemalec",
+        "user": "Uporabnik"
+    },
+    "options": {
+        "status": {
+            "Active": "Aktiven",
+            "Revoked": "Preklican",
+            "Expired": "Potekel"
+        }
+    },
+    "massActions": {
+        "revoke": "Prekliči"
+    }
+}

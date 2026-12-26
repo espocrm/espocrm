@@ -6,27 +6,27 @@
     "fields": {
         "name": "Ime",
         "status": "Stanje",
-        "file": "mapa",
+        "file": "Datoteka",
         "type": "Vrsta",
         "publishDate": "Datum objave",
-        "expirationDate": "Rok trajanja",
+        "expirationDate": "Datum poteka",
         "description": "Opis",
-        "accounts": "Računi",
+        "accounts": "Podjetja",
         "folder": "Mapa"
     },
     "links": {
-        "accounts": "Računi",
+        "accounts": "Podjetja",
         "opportunities": "Priložnosti",
         "folder": "Mapa",
-        "leads": "vodi",
+        "leads": "Potencialne stranke",
         "contacts": "Kontakti"
     },
     "options": {
         "status": {
             "Active": "Aktiven",
             "Draft": "Osnutek",
-            "Expired": "potekel",
-            "Canceled": "Prekinjeno"
+            "Expired": "Potekel",
+            "Canceled": "Preklicano"
         },
         "type": {
             "Contract": "Pogodba",

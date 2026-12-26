@@ -2,17 +2,30 @@
     "fields": {
         "name": "Ime",
         "roles": "Vloge",
+        "layoutSet": "Nabor postavitev",
+        "workingTimeCalendar": "Koledar delovnega časa",
         "positionList": "Seznam položajev",
-        "layoutSet": "Nabor postavitve"
+        "userRole": "Vloga uporabnika"
     },
     "links": {
         "users": "Uporabniki",
         "notes": "Opombe",
         "roles": "Vloge",
+        "layoutSet": "Nabor postavitev",
+        "workingTimeCalendar": "Koledar delovnega časa",
         "inboundEmails": "Skupinski e-poštni računi",
-        "layoutSet": "Nabor postavitve"
+        "groupEmailFolders": "Skupinske e-poštne mape"
+    },
+    "tooltips": {
+        "workingTimeCalendar": "Koledar bo uporabljen za uporabnike, ki imajo to ekipo nastavljeno kot privzeto.",
+        "layoutSet": "Omogoča uporabo postavitev, ki se razlikujejo od standardnih. Nabor postavitev bo uporabljen za uporabnike, ki imajo to ekipo nastavljeno kot privzeto.",
+        "roles": "Vloge za dostop. Uporabniki te ekipe pridobijo raven nadzora dostopa iz navedenih vlog.",
+        "positionList": "Položaji, ki so na voljo v tej ekipi. Na primer prodajalec, vodja."
     },
     "labels": {
         "Create Team": "Ustvari ekipo"
+    },
+    "messages": {
+        "cannotRemoveWithUsers": "Ekipe ni mogoče odstraniti, ker ima uporabnike."
     }
 }

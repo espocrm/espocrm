@@ -1,7 +1,7 @@
 {
     "fields": {
         "title": "Naslov",
-        "dateFrom": "Datum, od",
+        "dateFrom": "Datum od",
         "dateTo": "Datum do",
         "autorefreshInterval": "Interval samodejnega osveževanja",
         "displayRecords": "Prikaži zapise",
@@ -12,25 +12,38 @@
         "entityType": "Vrsta entitete",
         "primaryFilter": "Primarni filter",
         "boolFilterList": "Dodatni filtri",
+        "sortBy": "Razvrsti po",
+        "sortDirection": "Smer razvrščanja",
         "expandedLayout": "Postavitev",
-        "dateFilter": "Datumski filter",
         "skipOwn": "Ne pokaži lastnih zapisov",
-        "url": "URL"
+        "url": "URL",
+        "dateFilter": "Datumski filter",
+        "text": "Besedilo",
+        "folder": "Mapa",
+        "includeShared": "Vključi skupno rabo"
     },
     "options": {
         "mode": {
             "agendaWeek": "Teden (dnevni red)",
-            "basicWeek": "teden",
-            "month": "mesec",
-            "basicDay": "dan",
+            "basicWeek": "Teden",
+            "month": "Mesec",
+            "basicDay": "Dan",
             "agendaDay": "Dan (dnevni red)",
             "timeline": "Časovnica"
+        },
+        "sortDirection": {
+            "asc": "Naraščajoče",
+            "desc": "Padajoče"
         }
     },
     "messages": {
-        "selectEntityType": "Izberite Vrsta subjekta v možnostih dashleta."
+        "selectEntityType": "Izberite vrsto entitete v možnostih dashleta."
     },
     "tooltips": {
         "skipOwn": "Dejanja vašega uporabniškega računa ne bodo prikazana."
+    },
+    "otherFields": {
+        "soft": "Nežna barva",
+        "small": "Majhna pisava"
     }
 }

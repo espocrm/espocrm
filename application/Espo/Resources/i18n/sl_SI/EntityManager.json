@@ -2,10 +2,11 @@
     "labels": {
         "Fields": "Polja",
         "Relationships": "Odnosi",
-        "Schedule": "Urnik",
-        "Log": "Dnevnik",
+        "Layouts": "Postavitve",
+        "Schedule": "Načrtuj",
+        "Log": "Zabeleži",
         "Formula": "Formula",
-        "Layouts": "Postavitve"
+        "Parameters": "Parametri"
     },
     "fields": {
         "name": "Ime",
@@ -15,69 +16,124 @@
         "stream": "Tok",
         "label": "Oznaka",
         "linkType": "Vrsta povezave",
-        "entityForeign": "Tuji subjekt",
+        "entity": "Entiteta",
+        "entityForeign": "Tuja entiteta",
         "linkForeign": "Tuja povezava",
         "link": "Povezava",
-        "labelForeign": "Tuja etiketa",
-        "relationName": "Srednje ime tabele",
-        "linkMultipleField": "Poveži več polj",
-        "linkMultipleFieldForeign": "Več polj tujih povezav",
+        "labelForeign": "Tuja oznaka",
+        "sortBy": "Privzeto polje za razvrščanje",
+        "sortDirection": "Privzeta smer razvrščanja",
+        "relationName": "Ime vmesne tabele",
+        "linkMultipleField": "Polje z več povezavami",
+        "linkMultipleFieldForeign": "Tuje polje z več povezavami",
         "disabled": "Onemogočeno",
         "textFilterFields": "Polja besedilnega filtra",
         "audited": "Revidirano",
         "auditedForeign": "Tuje revidirano",
         "statusField": "Polje stanja",
-        "beforeSaveCustomScript": "Pred shranjevanjem skripta po meri",
-        "color": "barva",
+        "beforeSaveCustomScript": "Skript po meri pred shranjevanjem",
+        "beforeSaveApiScript": "Skript API pred shranjevanjem",
+        "color": "Barva",
         "kanbanViewMode": "Pogled Kanban",
         "kanbanStatusIgnoreList": "Prezrte skupine v pogledu Kanban",
         "iconClass": "Ikona",
-        "fullTextSearch": "Iskanje po celotnem besedilu",
         "countDisabled": "Onemogoči štetje zapisov",
+        "fullTextSearch": "Iskanje po celotnem besedilu",
         "parentEntityTypeList": "Vrste nadrejenih entitet",
         "foreignLinkEntityTypeList": "Tuje povezave",
-        "entity": "Entiteta",
-        "optimisticConcurrencyControl": "Optimistični nadzor sočasnosti"
+        "optimisticConcurrencyControl": "Optimistični nadzor sočasnosti",
+        "preserveAuditLog": "Ohrani revizijski dnevnik",
+        "updateDuplicateCheck": "Preverjanje dvojnikov ob posodobitvi",
+        "duplicateCheckFieldList": "Polja za preverjanje dvojnikov",
+        "stars": "Zvezdice",
+        "layout": "Postavitev",
+        "selectFilter": "Filter izbire",
+        "author": "Avtor",
+        "module": "Modul",
+        "version": "Različica",
+        "primaryFilters": "Primarni filtri",
+        "assignedUsers": "Več dodeljenih uporabnikov",
+        "collaborators": "Sodelujoči",
+        "aclContactLink": "Povezava ACL s stikom",
+        "aclAccountLink": "Povezava ACL s podjetjem",
+        "categories": "Kategorije",
+        "lockable": "Možnost zaklepanja",
+        "transactionalSave": "Transakcijsko shranjevanje",
+        "pipelines": "Lijaki"
     },
     "options": {
         "type": {
             "": "Noben",
             "Base": "Osnova",
             "Person": "Oseba",
-            "CategoryTree": "Drevo kategorije",
+            "CategoryTree": "Drevo kategorij",
             "Event": "Dogodek",
             "BasePlus": "Base Plus",
             "Company": "Podjetje"
         },
         "linkType": {
-            "manyToMany": "Mnogi proti mnogim",
+            "manyToMany": "Mnogo proti mnogo",
             "oneToMany": "Eden proti mnogo",
             "manyToOne": "Več proti enemu",
-            "parentToChildren": "Od staršev do otrok",
-            "childrenToParent": "Otroci staršem",
-            "oneToOneRight": "Pravica ena proti ena",
-            "oneToOneLeft": "Ena proti ena levo"
+            "oneToOneRight": "Ena proti ena (desno)",
+            "oneToOneLeft": "Ena proti ena (levo)",
+            "parentToChildren": "Nadrejeni proti podrejenim",
+            "childrenToParent": "Podrejeni proti nadrejenemu"
         },
         "sortDirection": {
             "asc": "Naraščajoče",
-            "desc": "Sestopanje"
+            "desc": "Padajoče"
+        },
+        "module": {
+            "Custom": "Po meri"
         }
     },
     "messages": {
+        "urlHashCopiedToClipboard": "Fragment URL-ja za filter *{name}* je kopiran v odložišče. Dodate ga lahko v navigacijsko vrstico.",
+        "confirmRemoveLink": "Ali ste prepričani, da želite odstraniti razmerje *{link}*?",
+        "nameIsAlreadyUsed": "Ime '{name}' je že uporabljeno.",
+        "nameIsNotAllowed": "Ime '{name}' ni dovoljeno.",
+        "nameIsTooLong": "Ime je predolgo.",
+        "confirmRemove": "Ali ste prepričani, da želite odstraniti vrsto entitete iz sistema?",
         "entityCreated": "Entiteta je bila ustvarjena",
         "linkAlreadyExists": "Konflikt imena povezave.",
         "linkConflict": "Konflikt imena: povezava ali polje z istim imenom že obstaja.",
-        "confirmRemove": "Ali ste prepričani, da želite odstraniti vrsto entitete iz sistema?"
+        "beforeSaveCustomScript": "Skript, ki se zažene vsakič pred shranjevanjem entitete. Uporabite ga za nastavljanje izračunanih polj.",
+        "beforeSaveApiScript": "Skript, ki se zažene ob zahtevah API za ustvarjanje in posodabljanje, preden se entiteta shrani. Uporabite ga za preverjanje veljavnosti po meri in preverjanje dvojnikov.",
+        "cannotEnablePipelinesWithNoStatusField": "Lijakov ni mogoče omogočiti, ker vrsta entitete nima polja stanja. Po potrebi ustvarite polje Enum za stanje in ga nato izberite v parametru Polje stanja.",
+        "cannotEnableCategoriesWithKanbanViewMode": "Kategorije niso združljive s pogledom Kanban. Onemogočite eno ali drugo."
     },
     "tooltips": {
+        "pipelines": "Omogoči več lijakov. Lijake lahko nastavite v Administracija > Lijaki.",
+        "transactionalSave": "Shranjevanje in odstranjevanje zapisov bo potekalo znotraj transakcij podatkovne baze.",
+        "lockable": "Omogoči zaklepanje zapisov.",
+        "categories": "Omogoči drevo kategorij. Zapise je mogoče razvrstiti v kategorije.",
+        "aclContactLink": "Povezava s stikom, ki se uporablja pri nadzoru dostopa za uporabnike portala.",
+        "aclAccountLink": "Povezava s podjetjem, ki se uporablja pri nadzoru dostopa za uporabnike portala.",
+        "collaborators": "Možnost deljenja zapisov z določenimi uporabniki.",
+        "assignedUsers": "Možnost dodelitve zapisa več uporabnikom.\n\nUpoštevajte, da po omogočitvi parametra obstoječi dodeljeni uporabniki ne bodo preneseni v novo polje *Dodeljeni uporabniki*.",
+        "duplicateCheckFieldList": "Polja, ki se preverijo pri iskanju dvojnikov.",
+        "updateDuplicateCheck": "Preveri dvojnike ob posodobitvi zapisa.",
+        "optimisticConcurrencyControl": "Preprečuje konflikte pri zapisovanju.",
+        "preserveAuditLog": "Onemogoči čiščenje revizijskega dnevnika. Ta parameter se uporablja samo, če je tok onemogočen. Če je tok omogočen, se zapisi revizijskega dnevnika ne brišejo.",
+        "stars": "Možnost označevanja zapisov z zvezdico. Uporabniki lahko z zvezdicami ustvarjajo zaznamke zapisov.",
         "statusField": "Posodobitve tega polja se beležijo v toku.",
         "textFilterFields": "Polja, uporabljena pri iskanju po besedilu.",
-        "disabled": "Preverite, ali te entitete ne potrebujete v svojem sistemu.",
-        "linkAudited": "Ustvarjanje povezanega zapisa in povezovanje z obstoječim zapisom bo zabeleženo v Stream.",
+        "stream": "Ali ima entiteta tok.",
+        "disabled": "Označite, če te entitete v svojem sistemu ne potrebujete.",
+        "linkAudited": "Ustvarjanje povezanega zapisa in povezovanje z obstoječim zapisom bo zabeleženo v toku.",
         "linkMultipleField": "Polje Več povezav ponuja priročen način za urejanje odnosov. Ne uporabljajte ga, če imate lahko veliko število povezanih zapisov.",
-        "entityType": "Base Plus - ima plošče Dejavnosti, Zgodovina in Opravila. Dogodek – na voljo v plošči Koledar in dejavnosti.",
-        "fullTextSearch": "Zahtevana je zagon obnove.",
+        "linkSelectFilter": "Primarni filter, ki se privzeto uporabi pri izbiri zapisa.",
+        "entityType": "Base Plus - ima plošče Dejavnosti, Zgodovina in Naloge.\n\nDogodek - na voljo v koledarju in na plošči Dejavnosti.",
         "countDisabled": "Skupno število ne bo prikazano v pogledu seznama. Lahko zmanjša čas nalaganja, ko je tabela baze podatkov velika.",
-        "optimisticConcurrencyControl": "Preprečuje pisne konflikte."
+        "fullTextSearch": "Potreben je zagon obnove.",
+        "linkParamReadOnly": "Povezave samo za branje ni mogoče urejati z zahtevama API *link* in *unlink*. Zapisov ne bo mogoče povezati ali jim prekiniti povezave na plošči odnosov. Povezave samo za branje je še vedno mogoče urejati prek polj povezave in polj z več povezavami.",
+        "linkParamCascadeRemoval": "Če je omogočeno, bodo ob odstranitvi nadrejenega zapisa odstranjeni tudi z njim povezani zapisi."
+    },
+    "entityNameParts": {
+        "Category": "Kategorija"
+    },
+    "entityNamePartsPlural": {
+        "Category": "Kategorije"
     }
 }

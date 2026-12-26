@@ -1,1 +1,20 @@
-{}
+{
+    "fields": {
+        "code": "Koda",
+        "status": "Stanje",
+        "label": "Oznaka",
+        "symbol": "Simbol",
+        "isBase": "Je osnovna",
+        "rate": "Tečaj",
+        "rateDate": "Datum tečaja"
+    },
+    "links": {
+        "rates": "Tečaji"
+    },
+    "options": {
+        "status": {
+            "Active": "Aktivna",
+            "Inactive": "Neaktivna"
+        }
+    }
+}

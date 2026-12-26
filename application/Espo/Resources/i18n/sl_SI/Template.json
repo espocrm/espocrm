@@ -10,36 +10,45 @@
         "rightMargin": "Desni rob",
         "bottomMargin": "Spodnji rob",
         "printFooter": "Natisni nogo",
+        "printHeader": "Natisni glavo",
         "footerPosition": "Položaj noge",
+        "headerPosition": "Položaj glave",
         "variables": "Razpoložljivi nadomestni znaki",
         "pageOrientation": "Orientacija strani",
         "pageFormat": "Papirni format",
-        "fontFace": "Pisava",
         "pageWidth": "Širina strani (mm)",
         "pageHeight": "Višina strani (mm)",
-        "headerPosition": "Položaj glave",
-        "printHeader": "Natisni glavo",
-        "title": "Naslov"
+        "fontFace": "Pisava",
+        "title": "Naslov",
+        "style": "Slog",
+        "status": "Stanje",
+        "filename": "Ime datoteke"
     },
     "labels": {
         "Create Template": "Ustvari predlogo"
     },
-    "tooltips": {
-        "footer": "Uporabite {pageNumber} za tiskanje številke strani.",
-        "variables": "Kopirajte in prilepite potrebno ogrado v glavo, telo ali nogo."
-    },
     "options": {
-        "pageOrientation": {
-            "Portrait": "Portret",
-            "Landscape": "Pokrajina"
+        "status": {
+            "Active": "Aktivna",
+            "Inactive": "Neaktivna"
         },
-        "placeholders": {
-            "today": "Danes (datum)",
-            "now": "Zdaj (datum-čas)",
-            "pagebreak": "Prelom strani"
+        "pageOrientation": {
+            "Portrait": "Pokončno",
+            "Landscape": "Ležeče"
         },
         "pageFormat": {
             "Custom": "Po meri"
+        },
+        "placeholders": {
+            "pagebreak": "Prelom strani",
+            "today": "Danes (datum)",
+            "now": "Zdaj (datum-čas)"
         }
+    },
+    "tooltips": {
+        "body": "Glejte [dokumentacijo](https://docs.espocrm.com/user-guide/printing-to-pdf/#templates).\n\nZa natančno urejanje označevanja uporabite pogled kode.\n\nDodatni atributi oznak:\n- `x-if`\n- `iterate`",
+        "filename": "Neobvezno ime datoteke. Kot nadomestne znake je mogoče uporabiti atribute entitete.\n\nDodatni nadomestni znak:\n- `{{today}}`\n\nPrimer:\n`Document_{{today}}_{{name}}`",
+        "footer": "Uporabite {pageNumber} za tiskanje številke strani.",
+        "variables": "Kopirajte in prilepite potreben nadomestni znak v glavo, telo ali nogo."
     }
 }

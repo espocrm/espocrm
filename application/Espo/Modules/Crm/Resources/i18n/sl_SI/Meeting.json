@@ -1,28 +1,30 @@
 {
     "fields": {
         "name": "Ime",
-        "parent": "starš",
+        "parent": "Nadrejeni zapis",
         "status": "Stanje",
-        "dateStart": "Začetek datuma",
-        "dateEnd": "Konec datuma",
+        "dateStart": "Datum začetka",
+        "dateEnd": "Datum konca",
         "duration": "Trajanje",
         "description": "Opis",
         "users": "Uporabniki",
         "contacts": "Kontakti",
-        "leads": "vodi",
+        "leads": "Potencialne stranke",
         "reminders": "Opomniki",
-        "account": "račun",
+        "account": "Podjetje",
         "acceptanceStatus": "Status sprejema",
         "dateStartDate": "Datum začetka (ves dan)",
-        "dateEndDate": "Konec datuma (ves dan)",
-        "isAllDay": "Je celodnevna",
-        "sourceEmail": "Izvorni e-poštni naslov"
+        "dateEndDate": "Datum konca (ves dan)",
+        "isAllDay": "Celodnevno",
+        "sourceEmail": "Izvorna e-pošta",
+        "joinUrl": "URL za pridružitev",
+        "externalService": "Spletna lokacija"
     },
     "options": {
         "status": {
             "Planned": "Načrtovano",
-            "Held": "Zadržano",
-            "Not Held": "Ni zadržano"
+            "Held": "Izvedeno",
+            "Not Held": "Ni izvedeno"
         },
         "acceptanceStatus": {
             "None": "Noben",
@@ -32,25 +34,30 @@
         }
     },
     "massActions": {
-        "setHeld": "Nastavitev Zadržano",
-        "setNotHeld": "Set ni zadržan"
+        "setHeld": "Označi kot izvedeno",
+        "setNotHeld": "Označi kot neizvedeno"
     },
     "labels": {
         "Create Meeting": "Ustvari srečanje",
-        "Set Held": "Nastavitev Zadržano",
-        "Set Not Held": "Set ni zadržan",
+        "Set Held": "Označi kot izvedeno",
+        "Set Not Held": "Označi kot neizvedeno",
         "Send Invitations": "Pošljite vabila",
+        "Send Cancellation": "Pošlji odpoved",
         "on time": "pravočasno",
         "before": "prej",
-        "All-Day": "Celodnevni"
+        "All-Day": "Celodnevni",
+        "Acceptance": "Sprejem"
     },
     "presetFilters": {
         "planned": "Načrtovano",
-        "held": "Zadržano",
+        "held": "Izvedeno",
         "todays": "Današnji"
     },
     "messages": {
+        "sendInvitationsToSelectedAttendees": "Izbranim udeležencem bodo poslana e-poštna vabila.",
+        "sendCancellationsToSelectedAttendees": "Izbranim udeležencem bodo poslana e-poštna sporočila o odpovedi.",
+        "selectAcceptanceStatus": "Nastavite status sprejema.",
         "nothingHasBeenSent": "Nič ni bilo poslano",
-        "selectAcceptanceStatus": "Nastavite status sprejema."
+        "invitationsSentTo": "E-poštna vabila so bila poslana: {recipients}.\n\nNi bilo mogoče poslati: {failedRecipients}."
     }
 }

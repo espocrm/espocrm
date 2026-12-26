@@ -1,1 +1,16 @@
-{}
+{
+    "labels": {
+        "Create OAuthAccount": "Ustvari račun OAuth",
+        "Connection": "Povezava"
+    },
+    "fields": {
+        "provider": "Ponudnik",
+        "hasAccessToken": "Ima žeton za dostop",
+        "user": "Uporabnik",
+        "providerIsActive": "Ponudnik je aktiven",
+        "data": "Podatki"
+    },
+    "links": {
+        "provider": "Ponudnik"
+    }
+}

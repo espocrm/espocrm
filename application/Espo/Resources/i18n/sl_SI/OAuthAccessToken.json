@@ -1,1 +1,27 @@
-{}
+{
+    "fields": {
+        "identifier": "Identifikator",
+        "status": "Stanje",
+        "client": "Odjemalec",
+        "user": "Uporabnik",
+        "expiresAt": "Poteče ob",
+        "scopes": "Obsegi"
+    },
+    "links": {
+        "client": "Odjemalec",
+        "user": "Uporabnik"
+    },
+    "options": {
+        "status": {
+            "Active": "Aktiven",
+            "Revoked": "Preklican",
+            "Expired": "Potekel"
+        }
+    },
+    "massActions": {
+        "revoke": "Prekliči"
+    },
+    "messages": {
+        "massRevokeDone": "Preklicano: {count}"
+    }
+}

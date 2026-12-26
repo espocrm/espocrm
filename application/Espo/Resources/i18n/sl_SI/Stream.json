@@ -5,11 +5,12 @@
         "couldNotAddFollowerUserHasNoAccessToStream": "Uporabnika '{userName}' ni bilo mogoče dodati med spremljevalce. Uporabnik nima 'stream' dostopa do zapisa."
     },
     "syntaxItems": {
-        "code": "Koda",
+        "code": "koda",
         "multilineCode": "večvrstična koda",
-        "strongText": "močno besedilo",
+        "strongText": "krepko besedilo",
         "emphasizedText": "poudarjeno besedilo",
         "deletedText": "izbrisano besedilo",
-        "blockquote": "citat bloka"
+        "blockquote": "citat bloka",
+        "link": "besedilo povezave"
     }
 }

@@ -1,4 +1,10 @@
 {
+    "fields": {
+        "exportPermission": "Izvozno dovoljenje",
+        "massUpdatePermission": "Dovoljenje za množično posodabljanje",
+        "data": "Podatki",
+        "fieldData": "Podatki polj"
+    },
     "links": {
         "users": "Uporabniki"
     },
@@ -8,8 +14,7 @@
         "Scope Level": "Raven obsega",
         "Field Level": "Raven polja"
     },
-    "fields": {
-        "exportPermission": "Izvozno dovoljenje",
-        "massUpdatePermission": "Dovoljenje za množično posodabljanje"
+    "messages": {
+        "cannotRemoveWithUsers": "Vloge ni mogoče odstraniti, ker ima uporabnike."
     }
 }

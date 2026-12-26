@@ -1,1 +1,15 @@
-{}
+{
+    "fields": {
+        "message": "Sporočilo",
+        "code": "Koda",
+        "level": "Raven",
+        "exceptionClass": "Razred izjeme",
+        "file": "Datoteka",
+        "line": "Vrstica",
+        "requestMethod": "Metoda zahteve",
+        "requestResourcePath": "Pot vira zahteve"
+    },
+    "presetFilters": {
+        "errors": "Napake"
+    }
+}

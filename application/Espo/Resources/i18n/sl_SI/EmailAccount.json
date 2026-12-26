@@ -5,24 +5,26 @@
         "host": "Gostitelj",
         "username": "Uporabniško ime",
         "password": "Geslo",
-        "port": "Pristanišče",
+        "port": "Vrata",
         "monitoredFolders": "Nadzorovane mape",
+        "security": "Varnost",
         "fetchSince": "Pridobi od",
         "emailAddress": "Email naslov",
-        "sentFolder": "Poslana mapa",
+        "sentFolder": "Mapa poslanih",
         "storeSentEmails": "Shranjujte poslana e-poštna sporočila",
         "keepFetchedEmailsUnread": "Ohranite pridobljena e-poštna sporočila neprebrana",
         "emailFolder": "Daj v mapo",
+        "connectedAt": "Povezano ob",
+        "useImap": "Pridobi e-pošto",
         "useSmtp": "Uporabi SMTP",
         "smtpHost": "Gostitelj SMTP",
         "smtpPort": "Vrata SMTP",
         "smtpAuth": "SMTP Auth",
         "smtpSecurity": "Varnost SMTP",
+        "smtpAuthMechanism": "Mehanizem avtentikacije SMTP",
         "smtpUsername": "Uporabniško ime SMTP",
         "smtpPassword": "Geslo SMTP",
-        "useImap": "Pridobi e-pošto",
-        "smtpAuthMechanism": "Avtoristični mehanizem SMTP",
-        "security": "Varnost"
+        "folderMap": "Preslikava map"
     },
     "links": {
         "filters": "Filtri",
@@ -34,8 +36,8 @@
             "Inactive": "Neaktiven"
         },
         "smtpAuthMechanism": {
-            "plain": "NAVADNO",
-            "login": "VPIŠI SE",
+            "plain": "PLAIN",
+            "login": "LOGIN",
             "crammd5": "CRAM-MD5"
         }
     },
@@ -43,17 +45,24 @@
         "Create EmailAccount": "Ustvari e-poštni račun",
         "IMAP": "IMAP",
         "Main": "Glavni",
-        "Test Connection": "Testna povezava",
+        "Test Connection": "Preizkusi povezavo",
         "Send Test Email": "Pošlji testno e-pošto",
         "SMTP": "SMTP"
     },
+    "presetFilters": {
+        "active": "Aktiven"
+    },
     "messages": {
+        "resetFetchData": "E-pošta bo znova pridobljena od navedenega datuma naprej. Obstoječa e-poštna sporočila ne bodo podvojena.",
+        "noFolder": "Preslikana mapa ne obstaja.",
         "couldNotConnectToImap": "Ni bilo mogoče vzpostaviti povezave s strežnikom IMAP",
-        "connectionIsOk": "Povezava je OK"
+        "connectionIsOk": "Povezava je OK",
+        "imapNotConnected": "Povezave z [računom IMAP](#EmailAccount/view/{id}) ni bilo mogoče vzpostaviti."
     },
     "tooltips": {
-        "storeSentEmails": "Poslana e-pošta bo shranjena na strežniku IMAP. Polje za e-poštni naslov se mora ujemati z naslovom, s katerega bodo poslana e-poštna sporočila.",
         "useSmtp": "Možnost pošiljanja e-pošte.",
-        "emailAddress": "Zapis uporabnika (dodeljeni uporabnik) mora imeti isti e-poštni naslov, da lahko ta e-poštni račun uporablja za pošiljanje."
+        "emailAddress": "Zapis uporabnika (dodeljeni uporabnik) mora imeti isti e-poštni naslov, da lahko ta e-poštni račun uporablja za pošiljanje.",
+        "monitoredFolders": "Izberite mape IMAP za uvoz. Po želji jih preslikajte v mape Espo.\n\nDodate lahko mapo poslanih sporočil, da sinhronizirate e-pošto, poslano iz zunanjega e-poštnega odjemalca.",
+        "storeSentEmails": "Poslana e-pošta bo shranjena na strežniku IMAP. Polje za e-poštni naslov se mora ujemati z naslovom, s katerega bodo poslana e-poštna sporočila."
     }
 }

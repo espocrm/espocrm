@@ -1,1 +1,13 @@
-{}
+{
+    "labels": {
+        "Create PipelineStage": "Ustvari stopnjo"
+    },
+    "fields": {
+        "order": "Vrstni red",
+        "pipeline": "Lijak",
+        "mappedStatus": "Preslikano stanje"
+    },
+    "links": {
+        "pipeline": "Lijak"
+    }
+}

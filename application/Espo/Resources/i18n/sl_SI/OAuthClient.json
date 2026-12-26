@@ -1,1 +1,43 @@
-{}
+{
+    "labels": {
+        "Create OAuthClient": "Registriraj odjemalca OAuth"
+    },
+    "fields": {
+        "status": "Stanje",
+        "clientType": "Vrsta odjemalca",
+        "identifier": "ID odjemalca",
+        "redirectUris": "URI-ji preusmeritve",
+        "scopes": "Obsegi"
+    },
+    "links": {
+        "secrets": "Skrivnosti odjemalca"
+    },
+    "options": {
+        "clientType": {
+            "Confidential": "Zaupni",
+            "Public": "Javni"
+        },
+        "status": {
+            "Active": "Aktiven",
+            "Inactive": "Neaktiven"
+        }
+    },
+    "strings": {
+        "allow": "Dovoli dostop",
+        "authorizationCodes": "Avtorizacijske kode",
+        "accessTokens": "Žetoni za dostop",
+        "refreshTokens": "Žetoni za osveževanje",
+        "revoke": "Prekliči"
+    },
+    "scopeDescriptions": {
+        "Global": "Dostop do vsega.",
+        "GlobalAdmin": "Dostop do vsega (razen skrbniških zmožnosti).",
+        "Admin": "Dostop do skrbniških zmožnosti."
+    },
+    "tooltips": {
+        "scopes": "Posebni obsegi:\n\n- `Global` – Dodeli vse možne obsege razen Admin.\n- `Admin` – Skrbniške zmožnosti. Velja samo za skrbniške uporabnike. Če skrbniški uporabnik nima tega obsega, bodo njegove skrbniške zmožnosti odstranjene."
+    },
+    "messages": {
+        "allowAccessInfo": "**{clientName}** želi dostopati do **{applicationName}** kot *{username}*. Če dovolite dostop, bo {clientName} lahko uporabljal spodaj navedene obsege."
+    }
+}

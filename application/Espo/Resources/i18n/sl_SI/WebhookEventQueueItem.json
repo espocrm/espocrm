@@ -1,1 +1,13 @@
-{}
+{
+    "fields": {
+        "event": "Dogodek",
+        "target": "Cilj",
+        "data": "Podatki",
+        "isProcessed": "Je obdelano",
+        "user": "Uporabnik"
+    },
+    "links": {
+        "target": "Cilj",
+        "user": "Uporabnik"
+    }
+}

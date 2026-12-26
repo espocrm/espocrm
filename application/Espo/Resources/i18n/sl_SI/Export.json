@@ -1,20 +1,28 @@
 {
     "fields": {
-        "fieldList": "Seznam polj",
         "exportAllFields": "Izvozi vsa polja",
+        "fieldList": "Seznam polj",
         "format": "Oblika",
-        "status": "Stanje"
+        "status": "Stanje",
+        "xlsxLite": "Lahka različica",
+        "xlsxRecordLinks": "Povezave do zapisov",
+        "xlsxTitle": "Naslov"
     },
     "options": {
         "format": {
-            "csv": "CSV"
+            "csv": "CSV",
+            "xlsx": "XLSX · Preglednica"
         },
         "status": {
-            "Pending": "V teku",
-            "Running": "tek",
+            "Pending": "Na čakanju",
+            "Running": "Se izvaja",
             "Success": "Uspeh",
             "Failed": "Ni uspelo"
         }
+    },
+    "tooltips": {
+        "xlsxLite": "Porabi precej manj pomnilnika. Priporočljivo pri izvozu velikega števila zapisov.",
+        "xlsxTitle": "V glavi natisne naslov in trenutni datum."
     },
     "messages": {
         "exportProcessed": "Izvoz je bil obdelan. Prenesite [datoteko]({url}).",
