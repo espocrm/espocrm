@@ -3,12 +3,12 @@
         "Create Webhook": "Opprett webhook"
     },
     "fields": {
-        "event": "Handling",
-        "isActive": "Er Aktiv",
-        "user": "API-Bruker",
+        "event": "Hendelse",
+        "isActive": "Er aktiv",
+        "user": "API-bruker",
         "entityType": "Enhetstype",
         "field": "Felt",
-        "secretKey": "Hemmelig Nøkkel",
+        "secretKey": "Hemmelig nøkkel",
         "skipOwn": "Hopp over egne"
     },
     "links": {

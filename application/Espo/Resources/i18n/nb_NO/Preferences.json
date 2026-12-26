@@ -10,36 +10,39 @@
         "currencyList": "Valutaliste",
         "language": "Språk",
         "exportDelimiter": "Skilletegn for eksport",
-        "receiveAssignmentEmailNotifications": "Epostvarsel når du blir tildelt noe",
-        "receiveMentionEmailNotifications": "Epostvarsel når du nevnes i poster",
-        "receiveStreamEmailNotifications": "Epostvarsel om post- og statusoppdateringer",
+        "receiveAssignmentEmailNotifications": "E-postvarsel når du blir tildelt noe",
+        "receiveMentionEmailNotifications": "E-postvarsler når du nevnes i innlegg",
+        "receiveStreamEmailNotifications": "E-postvarsler om innlegg og statusoppdateringer",
         "assignmentNotificationsIgnoreEntityTypeList": "Varsler om tildeling i appen",
         "assignmentEmailNotificationsIgnoreEntityTypeList": "E-postvarsler om tildeling",
         "reactionNotifications": "Varsler i appen om reaksjoner",
         "reactionNotificationsNotFollowed": "Varsler om reaksjoner for poster som ikke følges",
-        "autoFollowEntityTypeList": "Følg automatisk",
-        "signature": "Epostsignatur",
+        "notificationGrouping": "Grupper varsler",
+        "notificationSound": "Varslingslyd",
+        "autoFollowEntityTypeList": "Global automatisk følging",
+        "signature": "E-postsignatur",
         "dashboardTabList": "Menyliste",
         "tabList": "Menyliste",
         "defaultReminders": "Forvalgte påminnelser",
-        "defaultRemindersTask": "Standardpåminnelser for oppgaver",
+        "defaultRemindersTask": "Standardpåminnelser for gjøremål",
         "theme": "Stiltema",
         "pageContentWidth": "Innholdsbredde",
+        "recordContentWidth": "Innholdsbredde for oppføringer",
         "useCustomTabList": "Egendefinert menyliste",
         "addCustomTabs": "Legg til egendefinerte faner",
-        "emailReplyToAllByDefault": "Epostsvar sendes til alle som forvalg",
-        "dashboardLayout": "Kontrollpanel Utforming",
-        "dashboardLocked": "Lås instrumentbord",
-        "emailReplyForceHtml": "Send epost med HTML-formatering",
-        "doNotFillAssignedUserIfNotRequired": "Ikke fyll ut 'tildelt bruker' hvis det ikke er påkrevd",
-        "followEntityOnStreamPost": "Følg enhet automatisk etter posting i strøm.",
+        "emailReplyToAllByDefault": "E-postsvar sendes til alle som forvalg",
+        "dashboardLayout": "Dashbordoppsett",
+        "dashboardLocked": "Lås dashbord",
+        "emailReplyForceHtml": "Svar på e-post i HTML",
+        "doNotFillAssignedUserIfNotRequired": "Ikke forhåndsutfyll tildelt bruker ved oppretting av oppføringer",
+        "followEntityOnStreamPost": "Følg oppføring automatisk etter innlegg i strømmen",
         "followCreatedEntities": "Auto-følg opprettede oppføringer",
         "followCreatedEntityTypeList": "Auto-følg opprettede oppføringer for spesifikke enhetstyper",
         "followAsCollaborator": "Følg automatisk når lagt til som samarbeidspartner",
         "emailUseExternalClient": "Bruk en ekstern e-postklient",
         "textSearchStoringDisabled": "Deaktiver lagring av tekstfilter",
         "calendarSlotDuration": "Varighet på kalenderspor",
-        "calendarScrollHour": "Kalender rull til time"
+        "calendarScrollHour": "Rull kalenderen til klokkeslett"
     },
     "options": {
         "weekStart": {
@@ -47,6 +50,9 @@
             "1": "Mandag"
         },
         "pageContentWidth": {
+            "Wide": "Bred"
+        },
+        "recordContentWidth": {
             "Wide": "Bred"
         }
     },
@@ -58,6 +64,8 @@
         "Reset Dashboard to Default": "Tilbakestill dashbord til standard"
     },
     "tooltips": {
+        "pageContentWidth": "Maksimal bredde på innholdsområdet. Normal gir bedre lesbarhet, mens Bred gjør at flere kolonner kan vises i lister.",
+        "recordContentWidth": "Maksimal bredde på området for detaljvisning av oppføringer. Full fyller hele sidens innholdsområde.",
         "addCustomTabs": "Hvis avkrysset, blir egendefinerte faner lagt til standardfanene. Ellers brukes egendefinerte faner i stedet for standardfanene.",
         "autoFollowEntityTypeList": "Brukeren vil automatisk følge alle nye oppføringer til de valgte enhetstypene, motta varsler og se informasjonen i strømmen.",
         "doNotFillAssignedUserIfNotRequired": "Når du oppretter en ny post, vil ikke tildelt bruker forhåndsutfylles med egen bruker. Hvis feltet tildelt bruker er påkrevd, har denne parameteren ingen effekt.",

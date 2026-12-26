@@ -7,7 +7,7 @@
     "links": {
         "meetings": "Møter",
         "calls": "Samtaler",
-        "tasks": "Oppgaver"
+        "tasks": "Gjøremål"
     },
     "labels": {
         "Create {entityType}": "Opprett {entityTypeTranslated}"

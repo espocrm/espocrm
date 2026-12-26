@@ -2,29 +2,28 @@
     "fields": {
         "name": "Navn",
         "description": "Beskrivelse",
-        "entryCount": "Antall enheter",
+        "entryCount": "Antall oppføringer",
         "optedOutCount": "Antall avmeldte",
         "campaigns": "Kampanjer",
         "endDate": "Sluttdato",
         "targetLists": "Målgrupper",
         "includingActionList": "Inkludert",
-        "excludingActionList": "Eksludert",
+        "excludingActionList": "Ekskludert",
         "targetStatus": "Målstatus",
-        "isOptedOut": "Har reservert seg",
+        "isOptedOut": "Er avmeldt",
         "sourceCampaign": "Kildekampanje",
         "category": "Kategori"
     },
     "links": {
         "accounts": "Kontoer",
         "contacts": "Kontakter",
-        "leads": "Ledetråder",
         "campaigns": "Kampanjer",
-        "massEmails": "Masseutsendte eposter",
+        "massEmails": "Masseutsendte e-poster",
         "category": "Kategori"
     },
     "options": {
         "type": {
-            "Email": "Epost",
+            "Email": "E-post",
             "Web": "Nettside",
             "Television": "Fjernsyn",
             "Newsletter": "Nyhetsbrev"
@@ -38,6 +37,6 @@
         "Create TargetList": "Opprett målgruppe",
         "Opted Out": "Avmeldt",
         "Cancel Opt-Out": "Angre avmelding",
-        "Opt-Out": "Avmeld"
+        "Opt-Out": "Meld av"
     }
 }

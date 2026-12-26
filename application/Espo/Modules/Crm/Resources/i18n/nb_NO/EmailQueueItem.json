@@ -4,13 +4,13 @@
         "target": "Mål",
         "sentAt": "Dato sendt",
         "attemptCount": "Forsøk",
-        "emailAddress": "Epostadresse",
-        "massEmail": "Masseutsendt epost",
+        "emailAddress": "E-postadresse",
+        "massEmail": "Masseutsendt e-post",
         "isTest": "Er test"
     },
     "links": {
         "target": "Mål",
-        "massEmail": "Masseutsendt epost"
+        "massEmail": "Masseutsendt e-post"
     },
     "options": {
         "status": {

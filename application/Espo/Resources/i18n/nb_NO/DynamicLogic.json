@@ -14,7 +14,7 @@
             "notIn": "Ikke i",
             "inPast": "I fortiden",
             "inFuture": "I fremtiden",
-            "isToday": "Er idag",
+            "isToday": "Er i dag",
             "isTrue": "Er sann",
             "isFalse": "Er falsk",
             "isEmpty": "Er tom",
@@ -27,5 +27,10 @@
             "endsWith": "Slutter med",
             "matches": "Samsvarer (reg. uttrykk)"
         }
+    },
+    "fields": {
+        "localField": "Lokalt felt",
+        "foreignField": "Fremmed felt",
+        "matchRequired": "Samsvar påkrevd"
     }
 }

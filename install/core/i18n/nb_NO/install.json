@@ -1,6 +1,6 @@
 {
     "labels": {
-        "headerTitle": "EspoCRM Installasjon",
+        "headerTitle": "EspoCRM-installasjon",
         "Main page title": "Velkommen til EspoCRM",
         "Start page title": "Lisensavtale",
         "Step1 page title": "Lisensavtale",
@@ -9,7 +9,7 @@
         "Step2 page title": "Databasekonfigurasjon",
         "Step3 page title": "Administratoroppsett",
         "Step4 page title": "Systeminnstillinger",
-        "Step5 page title": "SMTP-innstillinger for utgående epost",
+        "Step5 page title": "SMTP-innstillinger for utgående e-post",
         "Errors page title": "Feilmeldinger",
         "Finish page title": "Installasjonen er fullført",
         "Congratulation! Welcome to EspoCRM": "Gratulerer! EspoCRM har blitt installert uten problemer.",
@@ -18,17 +18,17 @@
         "blog": "blogg",
         "Installation Guide": "Installasjonsveiledning",
         "Locale": "Språk og nasjonalitet",
-        "Outbound Email Configuration": "Innstillinger for utgående epost",
+        "Outbound Email Configuration": "Innstillinger for utgående e-post",
         "Back": "Tilbake",
         "Next": "Neste",
         "Go to EspoCRM": "Gå til EspoCRM",
         "Re-check": "Sjekk på nytt",
         "Version": "Versjon",
         "Test settings": "Test tilkobling",
-        "Database Settings Description": "Oppgi tilkoblingsinformasjonen til MySQL-databasen (tjenernavn, brukernavn og passord). Du kan spesifisere tjenerens port slik: localhost:3306.",
+        "Database Settings Description": "Oppgi tilkoblingsinformasjonen for databasen. Du kan angi tjenerporten sammen med tjenernavnet, for eksempel `localhost:3306`.",
         "Install": "Installér",
         "SetupConfirmation page title": "Systemkrav",
-        "PHP Configuration": "PHP innstillinger",
+        "PHP Configuration": "PHP-innstillinger",
         "MySQL Configuration": "Databaseinnstillinger",
         "Permission Requirements": "Tillatelser",
         "Configuration Instructions": "Konfigurasjonsinstruks",
@@ -74,17 +74,17 @@
         "smtpAuth": "Autentisering",
         "smtpSecurity": "Sikkerhet",
         "smtpUsername": "Brukernavn",
-        "emailAddress": "Epost"
+        "emailAddress": "E-post"
     },
     "messages": {
         "1045": "Tilgang nektet for brukeren",
         "1049": "Ukjent database",
         "2005": "Ukjent MySQL-tjener",
-        "Bad init Permission": "Tillatelse nektet for katalogen \"{*}\". Vennligst sett 775 for \"{*}\" eller kjør bare denne kommandoen i terminalen <pre><b>{C}</b></pre> Er operasjonen ikke tillatt? Prøv denne: {CSU}",
+        "Bad init Permission": "Tillatelse nektet for katalogen \"{*}\". Vennligst sett 775 for \"{*}\" eller kjør denne kommandoen i terminalen: <pre>{C}</pre> Er operasjonen ikke tillatt? Prøv denne: <pre>{CSU}</pre>",
         "Some errors occurred!": "Det oppstod noen feil!",
-        "phpVersion": "Din PHP-versjon er ikke støtte av EspoCRM, Vennligst oppgrader til {minVersion} eller nyere.",
-        "requiredMysqlVersion": "Din MySQL-versjon er ikke støttet av EspoCRM. Vennligst oppgrader til {minVersion} eller nyere.",
-        "requiredMariadbVersion": "Din MariaDB-versjon er ikke støttet av EspoCRM. Vennligst oppgrader til {minVersion} eller nyere.",
+        "phpVersion": "Din PHP-versjon er ikke støttet av EspoCRM, vennligst oppgrader til PHP {minVersion} eller nyere",
+        "requiredMysqlVersion": "Din MySQL-versjon er ikke støttet av EspoCRM, vennligst oppgrader til MySQL {minVersion} eller nyere",
+        "requiredMariadbVersion": "Din MariaDB-versjon er ikke støttet av EspoCRM, vennligst oppgrader til MariaDB {minVersion} eller nyere",
         "The PHP extension was not found...": "PHP-feil: Utvidelsen <b>{extName}</b> ble ikke funnet.",
         "All Settings correct": "Alle innstillingene er riktig",
         "Failed to connect to database": "Klarte ikke å koble til databasen",
@@ -106,7 +106,7 @@
         "Can not save settings": "Kan ikke lagre innstillinger",
         "Cannot save preferences": "Kan ikke lagre preferanser",
         "Thousand Separator and Decimal Mark equal": "Tusentallsdeler og desimaltegn kan ikke være det samme",
-        "extension": "{0} utvidelser mangler",
+        "extension": "Utvidelsen {0} mangler",
         "option": "Anbefalt verdi er {0}",
         "mysqlSettingError": "EspoCRM krever at MySQL-innstillingen \"{NAME}\" endres til {VALUE}"
     },
@@ -128,13 +128,13 @@
         }
     },
     "systemRequirements": {
-        "requiredPhpVersion": "PHP-Versjon",
-        "requiredMysqlVersion": "MySQL versjon",
-        "requiredMariadbVersion": "MariaDB Versjon",
+        "requiredPhpVersion": "PHP-versjon",
+        "requiredMysqlVersion": "MySQL-versjon",
+        "requiredMariadbVersion": "MariaDB-versjon",
         "host": "Tjenernavn",
         "dbname": "Databasenavn",
         "user": "Brukernavn",
-        "writable": "Skrivetillatelse",
+        "writable": "Skrivbar",
         "readable": "Lesbar"
     }
 }

@@ -13,9 +13,9 @@
         "role": {
             "Attachment": "Vedlegg",
             "Inline Attachment": "Innebygd vedlegg",
-            "Import File": "Importer fil",
-            "Export File": "Eksporter Fil",
-            "Mail Merge": "E-post Sammenfletting",
+            "Import File": "Importfil",
+            "Export File": "Eksportfil",
+            "Mail Merge": "Utskriftsfletting",
             "Mass Pdf": "Masse-PDF"
         }
     },

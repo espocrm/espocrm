@@ -15,7 +15,8 @@
         "runError": "Feil.",
         "checkSyntaxSuccess": "Syntaksen er korrekt.",
         "checkSyntaxError": "Syntaksfeil.",
-        "emptyScript": "Skriptet er tomt."
+        "emptyScript": "Skriptet er tomt.",
+        "checkSyntaxErrorPosition": "Linje: `{line}`\nKolonne: `{column}`"
     },
     "tooltips": {
         "output": "Skriv ut verdier med funksjonen `output\\printLine`."

@@ -1,0 +1,23 @@
+{
+    "fields": {
+        "client": "Klient",
+        "user": "Bruker",
+        "expiresAt": "Utløper den",
+        "redirectUri": "Videresendings-URI",
+        "scopes": "Omfang"
+    },
+    "links": {
+        "client": "Klient",
+        "user": "Bruker"
+    },
+    "options": {
+        "status": {
+            "Active": "Aktiv",
+            "Revoked": "Tilbakekalt",
+            "Expired": "Utløpt"
+        }
+    },
+    "massActions": {
+        "revoke": "Tilbakekall"
+    }
+}

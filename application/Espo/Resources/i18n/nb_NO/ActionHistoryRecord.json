@@ -6,18 +6,18 @@
         "userType": "Brukertype",
         "target": "Mål",
         "targetType": "Måltype",
-        "authToken": "Autentisering Nøkkel",
+        "authToken": "Autentiseringstoken",
         "ipAddress": "IP-adresse",
-        "authLogRecord": "Autentisering Log Historie"
+        "authLogRecord": "Autentiseringsloggoppføring"
     },
     "links": {
-        "authToken": "Autentisering Nøkkel",
-        "authLogRecord": "Autentisering Log Historie",
+        "authToken": "Autentiseringstoken",
+        "authLogRecord": "Autentiseringsloggoppføring",
         "user": "Bruker",
         "target": "Mål"
     },
     "presetFilters": {
-        "onlyMy": "Kun Min"
+        "onlyMy": "Kun mine"
     },
     "options": {
         "action": {

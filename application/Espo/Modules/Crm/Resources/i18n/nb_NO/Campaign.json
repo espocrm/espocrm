@@ -4,26 +4,26 @@
         "description": "Beskrivelse",
         "startDate": "Startdato",
         "endDate": "Sluttdato",
-        "targetLists": "Målgruppe",
-        "excludingTargetLists": "Ekskluder følgende målgrupper",
+        "targetLists": "Målgrupper",
+        "excludingTargetLists": "Ekskluderte målgrupper",
         "sentCount": "Sendt",
         "openedCount": "Åpnet",
         "clickedCount": "Klikket på",
         "optedOutCount": "Avmeldt",
-        "bouncedCount": "Avslått",
+        "bouncedCount": "Returnert",
         "optedInCount": "Påmeldt",
-        "hardBouncedCount": "Tydelig avslått",
-        "softBouncedCount": "Diffust avslått",
-        "leadCreatedCount": "Opprettede ledetråder",
+        "hardBouncedCount": "Permanent returnert",
+        "softBouncedCount": "Midlertidig returnert",
+        "leadCreatedCount": "Opprettede leads",
         "revenue": "Omsetning",
         "revenueConverted": "Omsetning (konvertert)",
         "budget": "Budsjett",
         "budgetConverted": "Budsjett (konvertert)",
         "budgetCurrency": "Budsjettvaluta",
-        "contactsTemplate": "Kontakter Mal",
-        "leadsTemplate": "Ledetråd Mal",
+        "contactsTemplate": "Kontaktmal",
+        "leadsTemplate": "Lead-mal",
         "accountsTemplate": "Kontomal",
-        "usersTemplate": "Brukere mal",
+        "usersTemplate": "Brukermal",
         "mailMergeOnlyWithAddress": "Hopp over poster uten utfylt adresse"
     },
     "links": {
@@ -31,19 +31,18 @@
         "excludingTargetLists": "Ekskluderte målgrupper",
         "accounts": "Kontoer",
         "contacts": "Kontakter",
-        "leads": "Ledetråder",
         "opportunities": "Muligheter",
         "campaignLogRecords": "Logg",
-        "massEmails": "Masseutsendte eposter",
+        "massEmails": "Masseutsendte e-poster",
         "trackingUrls": "Sporingslenker",
-        "contactsTemplate": "Kontakter Mal",
-        "leadsTemplate": "Ledetråd Mal",
+        "contactsTemplate": "Kontaktmal",
+        "leadsTemplate": "Lead-mal",
         "accountsTemplate": "Kontomal",
-        "usersTemplate": "Brukere mal"
+        "usersTemplate": "Brukermal"
     },
     "options": {
         "type": {
-            "Email": "Epost",
+            "Email": "E-post",
             "Informational Email": "Informasjons-e-post",
             "Web": "Nettside",
             "Television": "Fjernsyn",
@@ -51,7 +50,7 @@
             "Mail": "Post"
         },
         "status": {
-            "Planning": "Planlegger",
+            "Planning": "Planlegging",
             "Active": "Aktiv",
             "Inactive": "Inaktiv",
             "Complete": "Ferdig"
@@ -59,24 +58,25 @@
     },
     "labels": {
         "Create Campaign": "Opprett kampanje",
-        "Target Lists": "Målgruppe",
+        "Target Lists": "Målgrupper",
         "Statistics": "Statistikk",
-        "soft": "myk",
+        "hard": "permanent",
+        "soft": "midlertidig",
         "Unsubscribe": "Meld meg av",
-        "Mass Emails": "Masseutsendte eposter",
-        "Email Templates": "Epostmaler",
-        "Unsubscribe again": "Avmeld igjen",
-        "Subscribe again": "Påmeld igjen",
+        "Mass Emails": "Masseutsendte e-poster",
+        "Email Templates": "E-postmaler",
+        "Unsubscribe again": "Meld meg av igjen",
+        "Subscribe again": "Meld meg på igjen",
         "Create Target List": "Opprett målgruppe",
-        "Mail Merge": "E-post Sammenfletting",
-        "Generate Mail Merge PDF": "Generer e-postfletting-PDF"
+        "Mail Merge": "Utskriftsfletting",
+        "Generate Mail Merge PDF": "Generer PDF for utskriftsfletting"
     },
     "presetFilters": {
         "active": "Aktiv"
     },
     "messages": {
         "cannotChangeType": "Kan ikke endre type.",
-        "unsubscribed": "Du er ikke lenger oppført i vår epostliste.",
+        "unsubscribed": "Du er ikke lenger oppført i vår e-postliste.",
         "subscribedAgain": "Du er påmeldt igjen."
     },
     "tooltips": {

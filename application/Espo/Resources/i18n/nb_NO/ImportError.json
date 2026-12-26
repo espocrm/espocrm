@@ -1,7 +1,6 @@
 {
     "fields": {
         "validationFailures": "Valideringsfeil",
-        "import": "Importer",
         "rowIndex": "Radindeks",
         "exportRowIndex": "Eksport-radindeks",
         "lineNumber": "Linjenummer",

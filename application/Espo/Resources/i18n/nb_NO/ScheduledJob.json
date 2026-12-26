@@ -1,7 +1,7 @@
 {
     "fields": {
         "name": "Navn",
-        "job": "Oppgave",
+        "job": "Jobb",
         "scheduling": "Planlegging"
     },
     "links": {
@@ -9,25 +9,25 @@
     },
     "labels": {
         "As often as possible": "Så ofte som mulig",
-        "Create ScheduledJob": "Opprett planlagt oppgave"
+        "Create ScheduledJob": "Opprett planlagt jobb"
     },
     "options": {
         "job": {
             "Cleanup": "Opprydning",
-            "CheckInboundEmails": "Sjekk gruppenes epostkontoer",
-            "CheckEmailAccounts": "Sjekk personlige epostkontoer",
-            "SendEmailReminders": "Send epostpåminnelser",
+            "CheckInboundEmails": "Sjekk gruppenes e-postkontoer",
+            "CheckEmailAccounts": "Sjekk personlige e-postkontoer",
+            "SendEmailReminders": "Send e-postpåminnelser",
             "AuthTokenControl": "Kontroll av autentiseringstoken",
-            "SendEmailNotifications": "Send epostvarsler",
+            "SendEmailNotifications": "Send e-postvarsler",
             "CheckNewVersion": "Se etter ny versjon",
             "ProcessWebhookQueue": "Behandle webhook-kø",
             "SendScheduledEmails": "Send planlagte e-poster"
         },
         "cronSetup": {
-            "linux": "Merk: Legg denne linjen til crontab-filen som kjører EspoCRMs planlagte oppgaver:",
-            "mac": "Merk: Legg denne linjen til crontab-filen som kjører EspoCRMs planlagte oppgaver:",
-            "windows": "Merk: Opprett en batch-fil med følgende kommandoer for å kjøre EspoCRMs planlagte oppgaver via Windows Scheduled Tasks:",
-            "default": "Merk: Legg denne kommandoen til Cron Job (planlagte oppgaver):"
+            "linux": "Merk: Legg til denne linjen i crontab-filen for å kjøre Espos planlagte jobber:",
+            "mac": "Merk: Legg til denne linjen i crontab-filen for å kjøre Espos planlagte jobber:",
+            "windows": "Merk: Opprett en batch-fil med følgende kommandoer for å kjøre Espos planlagte jobber via Windows Scheduled Tasks:",
+            "default": "Merk: Legg til denne kommandoen i Cron Job (planlagt oppgave):"
         },
         "status": {
             "Active": "Aktiv",

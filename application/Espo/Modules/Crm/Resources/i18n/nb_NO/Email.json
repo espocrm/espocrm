@@ -1,13 +1,13 @@
 {
     "labels": {
-        "Create Lead": "Opprett ledetråd",
+        "Create Lead": "Opprett lead",
         "Create Contact": "Opprett kontakt",
-        "Add to Contact": "Legg til Kontakt",
-        "Add to Lead": "Legg til Ledetråd",
-        "Create Task": "Opprett oppgave",
+        "Add to Contact": "Legg til i kontakt",
+        "Add to Lead": "Legg til i lead",
+        "Create Task": "Opprett gjøremål",
         "Create Case": "Opprett sak"
     },
     "fields": {
-        "tasks": "Oppgaver"
+        "tasks": "Gjøremål"
     }
 }

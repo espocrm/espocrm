@@ -1,13 +1,13 @@
 {
     "fields": {
         "name": "Navn",
-        "emailAddress": "Epost",
-        "title": "Konto Tittel",
+        "emailAddress": "E-post",
+        "title": "Kontotittel",
         "account": "Konto",
         "accounts": "Kontoer",
         "phoneNumber": "Telefon",
         "accountType": "Kontotype",
-        "doNotCall": "Ikke forstyrr!",
+        "doNotCall": "Ikke ring",
         "address": "Adresse",
         "opportunityRole": "Mulighetsrolle",
         "accountRole": "Tittel",
@@ -16,12 +16,12 @@
         "targetLists": "Målgrupper",
         "targetList": "Målgruppe",
         "portalUser": "Portalbruker",
-        "hasPortalUser": "Har Portal Bruker",
-        "originalLead": "Original ledetråd",
+        "hasPortalUser": "Har portalbruker",
+        "originalLead": "Opprinnelig lead",
         "acceptanceStatus": "Akseptstatus",
         "accountIsInactive": "Konto inaktiv",
-        "acceptanceStatusMeetings": "Akseptstatus(Møter)",
-        "acceptanceStatusCalls": "Akseptstatus (Telefon Samtaler)",
+        "acceptanceStatusMeetings": "Akseptstatus (møter)",
+        "acceptanceStatusCalls": "Akseptstatus (samtaler)",
         "originalEmail": "Opprinnelig e-post"
     },
     "links": {
@@ -34,9 +34,9 @@
         "accounts": "Kontoer",
         "casesPrimary": "Saker (primær)",
         "tasksPrimary": "Gjøremål (utvidet)",
-        "opportunitiesPrimary": "Salgsmuligheter (primær)",
+        "opportunitiesPrimary": "Muligheter (primær)",
         "portalUser": "Portalbruker",
-        "originalLead": "Original ledetråd",
+        "originalLead": "Opprinnelig lead",
         "documents": "Dokumenter"
     },
     "labels": {
@@ -45,6 +45,7 @@
     "options": {
         "opportunityRole": {
             "Decision Maker": "Beslutningstager",
+            "Evaluator": "Evaluerer",
             "Influencer": "Påvirker"
         }
     },

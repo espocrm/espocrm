@@ -12,15 +12,20 @@
         "weekday4": "Tor",
         "weekday5": "Fre",
         "weekday6": "Lør",
-        "weekday0TimeRanges": "Søn dagsplan",
-        "weekday1TimeRanges": "Man dagsplan",
-        "weekday2TimeRanges": "Tir dagsplan",
-        "weekday3TimeRanges": "Ons dagsplan",
-        "weekday4TimeRanges": "Tor dagsplan",
-        "weekday5TimeRanges": "Fre dagsplan",
-        "weekday6TimeRanges": "Lør dagsplan"
+        "weekday0TimeRanges": "Søndagsplan",
+        "weekday1TimeRanges": "Mandagsplan",
+        "weekday2TimeRanges": "Tirsdagsplan",
+        "weekday3TimeRanges": "Onsdagsplan",
+        "weekday4TimeRanges": "Torsdagsplan",
+        "weekday5TimeRanges": "Fredagsplan",
+        "weekday6TimeRanges": "Lørdagsplan",
+        "isDefault": "Er forvalg"
     },
     "links": {
+        "users": "Brukere",
         "ranges": "Unntak"
+    },
+    "tooltips": {
+        "isDefault": "Angir om denne kalenderen er systemets forvalg. Forvalgt arbeidstidskalender kan konfigureres under: Administrasjon > Innstillinger > Arbeidstidskalender."
     }
 }

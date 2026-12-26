@@ -4,7 +4,7 @@
         "roles": "Roller",
         "layoutSet": "Oppsettsett",
         "workingTimeCalendar": "Arbeidstidskalender",
-        "positionList": "Posisjonliste",
+        "positionList": "Stillingsliste",
         "userRole": "Brukerrolle"
     },
     "links": {
@@ -13,16 +13,19 @@
         "roles": "Roller",
         "layoutSet": "Oppsettsett",
         "workingTimeCalendar": "Arbeidstidskalender",
-        "inboundEmails": "Epostkontoer for grupper",
+        "inboundEmails": "E-postkontoer for grupper",
         "groupEmailFolders": "E-postmapper for grupper"
     },
     "tooltips": {
-        "workingTimeCalendar": "En kalender vil bli brukt for brukere som har dette teamet satt som standardteam.",
-        "layoutSet": "Gir muligheten til å ha oppsett som avviker fra standardoppsettene. Oppsettsett vil bli brukt for brukere som har dette teamet satt som Standardteam.",
-        "roles": "Tilgangsroller. Brukere i dette teamet får tilgangskontrollnivå fra de angitte rollene.",
-        "positionList": "Stillinger tilgjengelig i dette teamet. For eksempel, selger, leder."
+        "workingTimeCalendar": "En kalender vil bli brukt for brukere som har denne gruppen satt som forvalgt gruppe.",
+        "layoutSet": "Gir muligheten til å ha oppsett som avviker fra standardoppsettene. Oppsettsett vil bli brukt for brukere som har denne gruppen satt som forvalgt gruppe.",
+        "roles": "Tilgangsroller. Brukere i denne gruppen får tilgangskontrollnivå fra de angitte rollene.",
+        "positionList": "Stillinger tilgjengelig i denne gruppen. For eksempel selger, leder."
     },
     "labels": {
         "Create Team": "Opprett gruppe"
+    },
+    "messages": {
+        "cannotRemoveWithUsers": "Kan ikke fjerne gruppen fordi den har brukere."
     }
 }

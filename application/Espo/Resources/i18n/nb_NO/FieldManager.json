@@ -34,7 +34,7 @@
         },
         "dateDefault": {
             "": "Ingen",
-            "javascript: return this.dateTime.getToday();": "Idag",
+            "javascript: return this.dateTime.getToday();": "I dag",
             "javascript: return this.dateTime.getDateShiftedFromToday(1, 'days');": "+1 dag",
             "javascript: return this.dateTime.getDateShiftedFromToday(2, 'days');": "+2 dager",
             "javascript: return this.dateTime.getDateShiftedFromToday(3, 'days');": "+3 dager",
@@ -45,6 +45,7 @@
             "javascript: return this.dateTime.getDateShiftedFromToday(8, 'days');": "+8 dager",
             "javascript: return this.dateTime.getDateShiftedFromToday(9, 'days');": "+9 dager",
             "javascript: return this.dateTime.getDateShiftedFromToday(10, 'days');": "+10 dager",
+            "javascript: return this.dateTime.getDateShiftedFromToday(30, 'days');": "+30 dager",
             "javascript: return this.dateTime.getDateShiftedFromToday(1, 'weeks');": "+1 uke",
             "javascript: return this.dateTime.getDateShiftedFromToday(2, 'weeks');": "+2 uker",
             "javascript: return this.dateTime.getDateShiftedFromToday(3, 'weeks');": "+3 uker",
@@ -63,7 +64,7 @@
         },
         "barcodeType": {
             "pharmacode": "Farmakode",
-            "QRcode": "QR kode"
+            "QRcode": "QR-kode"
         },
         "globalRestrictions": {
             "forbidden": "Forbudt",
@@ -74,19 +75,21 @@
         }
     },
     "tooltips": {
+        "notLockable": "Hvis aktivert, forblir dette feltet redigerbart når oppføringen er låst.",
+        "imageCapture": "Angir hvilket kamera som skal brukes til opptak av bildedata.",
         "optionsReference": "Gjenbruk alternativer fra et annet felt.",
         "currencyDecimal": "Bruk DB-typen Decimal. I appen vil verdier bli representert som strenger. Merk av denne parameteren hvis presisjon er påkrevd.",
-        "cutHeight": "Tekst som er lengre enn en spesifisert verdi vil bli kuttet med en «vis mer»-knapp.",
+        "cutHeight": "Tekst som er høyere enn den angitte verdien, vil bli kuttet og en «vis mer»-knapp vises.",
         "urlStrip": "Fjern en protokoll og en avsluttende skråstrek.",
         "audited": "Endringer vil bli logget i strømmen.",
-        "required": "Felt vil bli påkrevd. Kan ikke være tom.",
+        "required": "Feltet blir påkrevd. Det kan ikke være tomt.",
         "default": "Verdi vil angis som forvalg ved ny oppføring.",
         "min": "Minste aksepterte verdi.",
         "max": "Høyeste aksepterte verdi.",
         "seeMoreDisabled": "Hvis ikke krysset av, vil lange tekster bli forkortet.",
         "lengthOfCut": "Hvor lange tekster kan være før de forkortes.",
         "maxLength": "Maksimal lengde på tekst.",
-        "before": "Datoverdien må være tidligere en datoverdien spesifisert i feltet.",
+        "before": "Datoverdien må være tidligere enn datoverdien i det angitte feltet.",
         "after": "Datoverdien må være senere enn datoverdien spesifisert i feltet.",
         "readOnly": "Feltets verdi kan ikke endres av brukeren, kan kun vise resultat fra formel.",
         "readOnlyAfterCreate": "Feltverdien kan angis når du oppretter en ny post. Etter det blir feltet skrivebeskyttet. Det kan fortsatt beregnes med formel.",
@@ -111,14 +114,14 @@
             "city": "By",
             "state": "Fylke",
             "country": "Land",
-            "postalCode": "Postkode",
+            "postalCode": "Postnummer",
             "map": "Kart"
         },
         "personName": {
             "salutation": "Titulering",
-            "first": "Første",
-            "middle": "Midten",
-            "last": "Siste"
+            "first": "Fornavn",
+            "middle": "Mellomnavn",
+            "last": "Etternavn"
         },
         "currency": {
             "converted": "(Konvertert)",
@@ -130,10 +133,10 @@
     },
     "fieldInfo": {
         "varchar": "En tekst på én linje.",
-        "decimal": "Et desimaltall med fast punkt-presisjon.",
-        "enum": "Velgeboks, bare én verdi kan velges.",
+        "decimal": "Et desimaltall med fastpunktpresisjon.",
+        "enum": "Valgboks, bare én verdi kan velges.",
         "text": "En flerlinjet tekst med støtte for markdown.",
-        "date": "Dato uten Tid",
+        "date": "Dato uten klokkeslett.",
         "datetime": "Dato og klokkeslett",
         "currency": "En valutaverdi. Et flyttall med en valutakode.",
         "int": "Et heltall.",
@@ -142,7 +145,7 @@
         "multiEnum": "En liste med verdier, flere verdier kan velges. Listen er sortert.",
         "checklist": "En liste med avkrysningsbokser.",
         "array": "En liste med verdier, tilsvarende Multi-Enum-feltet.",
-        "address": "En adresse med gate, by, delstat, postnummer og land.",
+        "address": "En adresse med gate, by, fylke, postnummer og land.",
         "url": "For lagring av lenker.",
         "urlMultiple": "Flere lenker.",
         "wysiwyg": "En tekst med støtte for HTML.",
@@ -156,7 +159,7 @@
         "phone": "Et sett med telefonnumre med parametere: Type, Avmeldt, Ugyldig, Primær.",
         "foreign": "Et felt i en relatert post. Skrivebeskyttet.",
         "link": "En post relatert via Belongs-To (mange-til-én eller én-til-én)-relasjon.",
-        "linkParent": "En post relatert via Belongs-To-Parent-relasjon. Kan være av ulike entitetstyper.",
+        "linkParent": "En post relatert via Belongs-To-Parent-relasjon. Kan være av ulike enhetstyper.",
         "linkMultiple": "Et sett med poster knyttet sammen gjennom en Has-Many-relasjon (mange-til-mange eller én-til-mange). Ikke alle relasjoner har sine link-multiple-felter. Bare de har det der parameteren(e) Link-Multiple er aktivert."
     },
     "messages": {

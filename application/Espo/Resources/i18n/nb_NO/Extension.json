@@ -7,11 +7,11 @@
         "checkVersionUrl": "En URL for å sjekke nye versjoner"
     },
     "labels": {
-        "Uninstall": "Avinstallert",
+        "Uninstall": "Avinstaller",
         "Install": "Installér"
     },
     "messages": {
-        "uninstalled": "Utvidelsen <em>{name}</em> har blitt avinstallert",
+        "uninstalled": "Utvidelsen {name} har blitt avinstallert",
         "fileExceedsMaxUploadSize": "Filstørrelsen overskrider maksimal opplastingsstørrelse {maxSize}. Vurder å øke `post_max_size` eller installer utvidelsen via CLI."
     }
 }

@@ -17,8 +17,8 @@
         "groupEmailFolder": "E-postmappe for gruppe"
     },
     "labels": {
-        "Create EmailFilter": "Nytt epostfilter",
-        "Emails": "Eposter"
+        "Create EmailFilter": "Nytt e-postfilter",
+        "Emails": "E-poster"
     },
     "options": {
         "action": {
@@ -31,10 +31,10 @@
     "tooltips": {
         "name": "Gi filteret et beskrivende navn.",
         "subject": "Bruk et jokertegn (`*`): \n\n * `text*` – starter med tekst\n * `*text*` – inneholder tekst\n * `*text` – slutter med tekst",
-        "bodyContains": "Epostens brødtekst inneholder en eller flere av de spesifiserte ordene eller frasene.",
+        "bodyContains": "E-postens brødtekst inneholder en eller flere av de spesifiserte ordene eller frasene.",
         "bodyContainsAll": "En e-postbrødtekst inneholder alle de angitte ordene eller frasene.",
         "from": "E-poster sendt fra den angitte adressen vil bli filtrert. La stå tomt hvis det ikke er nødvendig. Du kan bruke et jokertegn (`*`).",
         "to": "E-poster sendt til den angitte adressen vil bli filtrert. La stå tomt hvis det ikke er nødvendig. Du kan bruke et jokertegn (`*`).",
-        "isGlobal": "Bruker dette filteret for alle eposter som kommer inn til applikasjonen."
+        "isGlobal": "Bruker dette filteret for alle e-poster som kommer inn til applikasjonen."
     }
 }

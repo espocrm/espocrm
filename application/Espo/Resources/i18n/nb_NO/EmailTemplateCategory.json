@@ -2,13 +2,13 @@
     "labels": {
         "Create EmailTemplateCategory": "Opprett kategori",
         "Manage Categories": "Administrer kategorier",
-        "EmailTemplates": "Epostmaler"
+        "EmailTemplates": "E-postmaler"
     },
     "fields": {
         "order": "Sortering",
         "childList": "Underliste"
     },
     "links": {
-        "emailTemplates": "Epostmaler"
+        "emailTemplates": "E-postmaler"
     }
 }

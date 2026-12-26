@@ -1,0 +1,23 @@
+{
+    "fields": {
+        "client": "Klient",
+        "user": "Bruker",
+        "accessToken": "Tilgangstoken",
+        "expiresAt": "Utløper den"
+    },
+    "links": {
+        "accessToken": "Tilgangstoken",
+        "client": "Klient",
+        "user": "Bruker"
+    },
+    "options": {
+        "status": {
+            "Active": "Aktiv",
+            "Revoked": "Tilbakekalt",
+            "Expired": "Utløpt"
+        }
+    },
+    "massActions": {
+        "revoke": "Tilbakekall"
+    }
+}

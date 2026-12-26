@@ -1,5 +1,6 @@
 {
     "fields": {
+        "post": "Innlegg",
         "attachments": "Vedlegg",
         "targetType": "Mål",
         "teams": "Grupper",
@@ -9,24 +10,25 @@
         "isInternal": "Er intern (for interne brukere)",
         "isPinned": "Er festet",
         "related": "Relatert",
-        "createdByGender": "Opprettet av kjønn",
+        "createdByGender": "Kjønn på den som opprettet",
         "number": "Nummer"
     },
     "filters": {
         "all": "Alle",
-        "posts": "Poster",
+        "posts": "Innlegg",
         "updates": "Oppdateringer",
         "activity": "Aktivitet"
     },
     "options": {
         "targetType": {
-            "self": "Selv",
+            "self": "Meg selv",
             "users": "Brukere",
-            "teams": "Team",
+            "teams": "Grupper",
             "all": "Alle interne brukere",
             "portals": "Portalbrukere"
         },
         "type": {
+            "Post": "Innlegg",
             "Create": "Opprett",
             "CreateRelated": "Opprett relatert",
             "Update": "Oppdater",

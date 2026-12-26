@@ -4,16 +4,19 @@
         "ipAddress": "IP-adresse",
         "lastAccess": "Forrige pålogging",
         "createdAt": "Påloggingsdato",
-        "isActive": "Er Aktiv"
+        "isActive": "Er aktiv"
     },
     "links": {
-        "actionHistoryRecords": "Behandlingshistorikk"
+        "actionHistoryRecords": "Handlingshistorikk"
     },
     "presetFilters": {
         "active": "Aktiv",
         "inactive": "Inaktiv"
     },
     "labels": {
-        "Set Inactive": "Set Inaktiv"
+        "Set Inactive": "Sett som inaktiv"
+    },
+    "massActions": {
+        "setInactive": "Sett som inaktiv"
     }
 }

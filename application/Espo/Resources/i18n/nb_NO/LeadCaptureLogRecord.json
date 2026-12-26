@@ -2,9 +2,9 @@
     "fields": {
         "number": "Nummer",
         "target": "Mål",
-        "leadCapture": "Prospektinnsamling",
+        "leadCapture": "Lead-innsamling",
         "createdAt": "Registrert kl.",
-        "isCreated": "Er lead opprettet"
+        "isCreated": "Lead er opprettet"
     },
     "links": {
         "leadCapture": "Lead-innsamling",

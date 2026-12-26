@@ -8,13 +8,13 @@
         "dateEndDate": "Sluttdato (hele dagen)",
         "priority": "Prioritet",
         "description": "Beskrivelse",
-        "isOverdue": "På overtid",
+        "isOverdue": "Er forfalt",
         "account": "Konto",
-        "dateCompleted": "Gjennomført",
+        "dateCompleted": "Dato fullført",
         "attachments": "Vedlegg",
         "reminders": "Påminnelser",
         "contact": "Kontakt",
-        "originalEmail": "Original e-post"
+        "originalEmail": "Opprinnelig e-post"
     },
     "links": {
         "attachments": "Vedlegg",
@@ -38,16 +38,16 @@
         }
     },
     "labels": {
-        "Create Task": "Opprett oppgave",
-        "Complete": "Gjennomført",
-        "overdue": "På overtid"
+        "Create Task": "Opprett gjøremål",
+        "Complete": "Fullfør",
+        "overdue": "forfalt"
     },
     "presetFilters": {
         "actual": "Åpne",
         "completed": "Gjennomført",
         "deferred": "Utsatt",
         "todays": "Dagens",
-        "overdue": "På overtid"
+        "overdue": "Forfalt"
     },
     "nameOptions": {
         "replyToEmail": "Svar på e-post"

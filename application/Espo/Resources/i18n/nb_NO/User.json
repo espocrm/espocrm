@@ -5,12 +5,12 @@
         "title": "Tittel",
         "isAdmin": "Er admin",
         "defaultTeam": "Forvalgt gruppe",
-        "emailAddress": "Epost",
+        "emailAddress": "E-post",
         "phoneNumber": "Telefon",
         "roles": "Roller",
         "portals": "Portaler",
         "portalRoles": "Portalroller",
-        "teamRole": "Posisjon",
+        "teamRole": "Stilling",
         "password": "Passord",
         "currentPassword": "Nåværende passord",
         "passwordConfirm": "Bekreft passord",
@@ -18,24 +18,24 @@
         "newPasswordConfirm": "Bekreft nytt passord",
         "yourPassword": "Ditt gjeldende passord",
         "avatarColor": "Avatarfarge",
-        "isActive": "Er Aktiv",
+        "isActive": "Er aktiv",
         "isPortalUser": "Er portalbruker",
         "contact": "Kontakt",
         "accounts": "Kontoer",
-        "account": "Konto (Primær)",
-        "sendAccessInfo": "Send tilgangsinformasjonen på epost til brukeren",
+        "account": "Konto (primær)",
+        "sendAccessInfo": "Send tilgangsinformasjonen på e-post til brukeren",
         "gender": "Kjønn",
-        "position": "Posisjon i gruppen",
+        "position": "Stilling i gruppen",
         "ipAddress": "IP-adresse",
         "passwordPreview": "Forhåndsvis passord",
         "isSuperAdmin": "Er superadministrator",
         "lastAccess": "Sist tilgang",
         "apiKey": "API-nøkkel",
-        "secretKey": "Hemmelig Nøkkel",
-        "dashboardTemplate": "Kontrollpanel mal",
+        "secretKey": "Hemmelig nøkkel",
+        "dashboardTemplate": "Dashbordmal",
         "workingTimeCalendar": "Arbeidstidskalender",
         "authMethod": "Autentiseringsmetode",
-        "auth2FAEnable": "Aktiver 2 faktor-autentisering",
+        "auth2FAEnable": "Aktiver tofaktorautentisering",
         "auth2FAMethod": "2FA-metode",
         "auth2FATotpSecret": "2FA TOTP-hemmelighet",
         "layoutSet": "Oppsettsett"
@@ -49,10 +49,10 @@
         "portalRoles": "Portalroller",
         "contact": "Kontakt",
         "accounts": "Kontoer",
-        "account": "Konto (Primær)",
-        "tasks": "Oppgaver",
+        "account": "Konto (primær)",
+        "tasks": "Gjøremål",
         "userData": "Brukerdata",
-        "dashboardTemplate": "Kontrollpanel mal",
+        "dashboardTemplate": "Dashbordmal",
         "workingTimeCalendar": "Arbeidstidskalender",
         "workingTimeRanges": "Unntak for arbeidstid",
         "layoutSet": "Oppsettsett"
@@ -65,13 +65,13 @@
         "Change Password": "Endre passord",
         "Teams and Access Control": "Grupper og tilgangskontroll",
         "Forgot Password?": "Glemt passordet?",
-        "Password Change Request": "Spør om å få bytte passord",
-        "Email Address": "Epostadresse",
+        "Password Change Request": "Forespørsel om passordendring",
+        "Email Address": "E-postadresse",
         "External Accounts": "Eksterne kontoer",
-        "Email Accounts": "Epostkontoer",
+        "Email Accounts": "E-postkontoer",
         "Create Portal User": "Opprett portalbruker",
         "Proceed w/o Contact": "Fortsett uten kontakt",
-        "Generate New API Key": "Generer ny API-Nøkkel",
+        "Generate New API Key": "Generer ny API-nøkkel",
         "Generate New Password": "Generer nytt passord",
         "Send Password Change Link": "Send lenke for passordendring",
         "Back to login form": "Tilbake til innloggingsskjema",
@@ -81,7 +81,8 @@
         "Code": "Kode",
         "Secret": "Hemmelighet",
         "Send Code": "Send kode",
-        "Login Link": "Innloggingslenke"
+        "Login Link": "Innloggingslenke",
+        "Connected Apps": "Tilkoblede apper"
     },
     "tooltips": {
         "defaultTeam": "Alle oppføringer som opprettes av denne brukeren vil bli relatert til denne gruppen som forvalg.",
@@ -89,8 +90,8 @@
         "isAdmin": "Adminbruker har tilgang til alt.",
         "isActive": "Hvis ikke krysset av, vil ikke brukeren kunne logge inn.",
         "teams": "Grupper som denne brukeren tilhører. Tilgangsnivået arves fra gruppens roller.",
-        "roles": "Ytterligere tilgangsroller. Benyttes hvis brukeren ikke tilhører til noen gruppe eller når du har behov for å utvide tilgangsnivået for kun en bruker.",
-        "portalRoles": "Ytterligere portalroller. Benyttes for å utvide tilgangsnivået for kun en bruker.",
+        "roles": "Ytterligere tilgangsroller. Benyttes hvis brukeren ikke tilhører noen gruppe, eller når du har behov for å utvide tilgangsnivået kun for denne brukeren.",
+        "portalRoles": "Ytterligere portalroller. Benyttes for å utvide tilgangsnivået kun for denne brukeren.",
         "portals": "Portaler som brukeren har tilgang til.",
         "layoutSet": "Oppsett fra det angitte oppsettsettet vil bli brukt for brukeren. Standardoppsettene vil bli overstyrt."
     },
@@ -104,18 +105,18 @@
         "passwordStrengthNumberCount": "Må inneholde minst {count} siffer.",
         "passwordStrengthSpecialCharacterCount": "Må inneholde minst {count} spesialtegn.",
         "passwordStrengthBothCases": "Må inneholde både store og små bokstaver.",
-        "passwordWillBeSent": "Passordet vil sendes til brukerens epostadresse.",
+        "passwordWillBeSent": "Passordet vil sendes til brukerens e-postadresse.",
         "passwordChanged": "Passordet er endret.",
         "userCantBeEmpty": "Brukernavn-feltet må fylles ut",
-        "wrongUsernamePassword": "Feil brukernavn og / eller passord",
+        "wrongUsernamePassword": "Feil brukernavn/passord",
         "failedToLogIn": "Kunne ikke logge inn",
-        "emailAddressCantBeEmpty": "Epostadresse-feltet må fylles ut",
-        "userNameEmailAddressNotFound": "Brukernavn og / eller passordet finnes ikke",
-        "forbidden": "Ikke tillat, prøv igjen senere",
-        "uniqueLinkHasBeenSent": "Den unike lenken er sendt til den angitte epostadressen.",
+        "emailAddressCantBeEmpty": "E-postadresse-feltet må fylles ut",
+        "userNameEmailAddressNotFound": "Brukernavnet/e-postadressen finnes ikke",
+        "forbidden": "Ikke tillatt, prøv igjen senere",
+        "uniqueLinkHasBeenSent": "Den unike lenken er sendt til den angitte e-postadressen.",
         "passwordChangedByRequest": "Passordet er endret.",
-        "setupSmtpBefore": "Du må sette opp [SMTP settings]({url}) for at systemet skal kunne sende ut passord via E-post.",
-        "userNameExists": "Brukernavn",
+        "setupSmtpBefore": "Du må sette opp [SMTP-innstillinger]({url}) for at systemet skal kunne sende passord via e-post.",
+        "userNameExists": "Brukernavnet finnes allerede",
         "loginError": "Det oppstod en feil",
         "wrongCode": "Feil kode",
         "codeIsRequired": "Kode er påkrevd",
@@ -129,10 +130,10 @@
         "generateAndSendNewPassword": "Et nytt passord vil bli generert og sendt til brukerens e-postadresse.",
         "security2FaResetConfirmation": "Er du sikker på at du vil tilbakestille de gjeldende 2FA-innstillingene?",
         "auth2FARequiredHeader": "Tofaktorautentisering kreves",
-        "auth2FARequired": "Du må sette opp 2 faktor autentisering. Bruk en autentikator på din mobil (for eks. Google Authenticatio).",
+        "auth2FARequired": "Du må sette opp tofaktorautentisering. Bruk en autentiseringsapp på mobiltelefonen din (f.eks. Google Authenticator).",
         "ldapUserInEspoNotFound": "Brukeren finnes ikke i EspoCRM. Kontakt administratoren din for å opprette brukeren.",
         "passwordChangeRequestNotFound": "Forespørselen om passordendring ble ikke funnet. Den kan ha utløpt. Prøv å starte en ny passordgjenoppretting fra [innloggingssiden]({url}).",
-        "defaultTeamIsNotUsers": "Standardteamet må være ett av brukerens team"
+        "defaultTeamIsNotUsers": "Forvalgt gruppe må være en av brukerens grupper"
     },
     "options": {
         "gender": {
@@ -143,7 +144,6 @@
         },
         "type": {
             "regular": "Vanlig",
-            "system": "system",
             "super-admin": "Superadministrator"
         },
         "authMethod": {
@@ -157,9 +157,12 @@
     "presetFilters": {
         "active": "Aktiv",
         "activePortal": "Aktiv portal",
-        "activeApi": "API aktiv"
+        "activeApi": "Aktiv API"
     },
     "actions": {
-        "changePosition": "Endre posisjon"
+        "changePosition": "Endre stilling"
+    },
+    "strings": {
+        "revokeAllAuthenticationTokens": "Tilbakekall alle autentiseringstokener"
     }
 }
