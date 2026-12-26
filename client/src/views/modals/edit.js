@@ -492,6 +492,12 @@ class EditModalView extends ModalView {
                 returnDispatchParams: this.options.returnDispatchParams || null,
             };
 
+            if (this.getRecordView().hasChanged()) {
+                options.attributes = this.getRecordView().getPreSaveAttributes();
+                // Will set attributes in the record view and mark the form as changed.
+                options.options = {attributes: attributes};
+            }
+
             if (this.options.rootUrl) {
                 options.rootUrl = this.options.rootUrl;
             }
@@ -514,13 +520,18 @@ class EditModalView extends ModalView {
             model.setMultiple(this.getRecordView().getPreSaveAttributes(), {sync: true});
 
             options = {
-                attributes: attributes,
                 returnUrl: this.options.returnUrl || Backbone.history.fragment,
                 returnDispatchParams: this.options.returnDispatchParams || null,
                 model: model,
                 id: this.id,
                 noFetch: true,
             };
+
+            // Check to prevent a false confirm leave-out form in cases where the fetched form values have more
+            // attributes than the model.
+            if (this.getRecordView().hasChanged()) {
+                options.attributes = attributes;
+            }
 
             if (this.options.rootUrl) {
                 options.rootUrl = this.options.rootUrl;
@@ -532,15 +543,8 @@ class EditModalView extends ModalView {
             }, 10);
         }
 
-        const isChanged = this.getRecordView().hasChanged();
-
         this.trigger('leave');
         this.dialog.close();
-
-        if (isChanged) {
-            // Establish for the full-form view.
-            this.getRouter().confirmLeaveOut = true;
-        }
     }
 
     async beforeCollapse() {

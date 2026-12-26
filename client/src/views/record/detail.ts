@@ -2118,8 +2118,17 @@ class DetailRecordView<S extends DetailRecordViewSchema = DetailRecordViewSchema
 
         this.attributes = this.model.getClonedAttributes();
 
-        if (this.options.attributes) {
-            this.model.setMultiple(this.options.attributes);
+        if (this.options.attributes && this.mode === this.MODE_EDIT) {
+            const attributes = this.options.attributes;
+
+            this.model.setMultiple(attributes);
+
+            const isChanged = Object.keys(attributes)
+                .some(attribute => this.checkAttributeIsChanged(attribute));
+
+            if (isChanged) {
+                this.setIsChanged();
+            }
         }
 
         this.listenTo(this.model, 'sync', () => {
