@@ -1,7 +1,7 @@
 {
     "labels": {
         "headerTitle": "Instalação do EspoCRM",
-        "Main page title": "Bem Vindo ao EspoCRM",
+        "Main page title": "Bem-vindo ao EspoCRM",
         "Start page title": "Contrato de licença",
         "Step1 page title": "Contrato de licença",
         "License Agreement": "Contrato de licença",
@@ -9,6 +9,7 @@
         "Step2 page title": "Configuração da base de dados",
         "Step3 page title": "Configuração do Administrador",
         "Step4 page title": "Configuração de sistema",
+        "Step5 page title": "Configurações SMTP para emails de saída",
         "Errors page title": "Erros",
         "Finish page title": "Instalação completa",
         "Congratulation! Welcome to EspoCRM": "Parabéns! EspoCRM configurado corretamente",

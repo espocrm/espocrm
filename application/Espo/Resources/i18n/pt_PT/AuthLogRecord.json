@@ -1,6 +1,6 @@
 {
     "fields": {
-        "username": "Utilizador",
+        "username": "Nome de utilizador",
         "ipAddress": "Endereço IP",
         "requestTime": "Hora do pedido",
         "createdAt": "Pedido em",

@@ -102,7 +102,7 @@
     },
     "messages": {
         "2faMethodNotConfigured": "O método 2FA não está totalmente configurado no sistema.",
-        "loginAs": "Abra o link de login em uma janela anônima para preservar sua sessão atual. Use suas credenciais de administrador para fazer login.",
+        "loginAs": "Abra o link de login numa janela anónima para preservar a sua sessão atual. Utilize as suas credenciais de administrador para iniciar sessão.",
         "sendPasswordChangeLinkConfirmation": "Um e-mail com um link exclusivo será enviado ao utilizador permitindo que ele altere sua senha. O link expirará após um determinado período de tempo.",
         "passwordRecoverySentIfMatched": "Supondo que os dados inseridos correspondam a qualquer conta de utilizador.",
         "passwordStrengthLength": "Deve ter, pelo menos, {length} caracteres.",

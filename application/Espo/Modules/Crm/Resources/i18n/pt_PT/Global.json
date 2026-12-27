@@ -57,7 +57,7 @@
         "Campaign": "Campanhas",
         "TargetList": "Públicos Alvo",
         "MassEmail": "emails em massa",
-        "EmailQueueItem": "Items de fila de email",
+        "EmailQueueItem": "Itens da fila de email",
         "CampaignTrackingUrl": "URLs de seguimento",
         "Activities": "Atividades",
         "KnowledgeBaseArticle": "Base de Conhecimento",
@@ -101,8 +101,8 @@
         "addressCity": "Cidade",
         "billingAddressCountry": "País",
         "addressCountry": "País",
-        "billingAddressPostalCode": "Código-postal",
-        "addressPostalCode": "Código-postal",
+        "billingAddressPostalCode": "Código postal",
+        "addressPostalCode": "Código postal",
         "billingAddressState": "Distrito",
         "addressState": "Distrito",
         "billingAddressStreet": "Rua",
@@ -113,7 +113,7 @@
         "shippingAddressStreet": "Rua (envio)",
         "shippingAddressCountry": "País (envio)",
         "shippingAddressState": "Distrito (envio)",
-        "shippingAddressPostalCode": "Código-postal (envio)",
+        "shippingAddressPostalCode": "Código postal (envio)",
         "shippingAddressMap": "Mapa (envio)"
     },
     "options": {

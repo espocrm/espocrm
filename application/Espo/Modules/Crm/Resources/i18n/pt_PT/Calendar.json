@@ -12,11 +12,11 @@
         "Create": "Criar",
         "Shared": "Partilhado",
         "Add User": "Adicionar utilizador",
-        "current": "corrente",
-        "time": "tempo",
+        "current": "hora",
+        "time": "atual",
         "User List": "Lista de utilizadores",
         "View Calendar": "Ver calendário",
-        "Create Shared View": "Criar vistas partilhadas",
+        "Create Shared View": "Criar vista partilhada",
         "Edit Shared View": "Editar vista partilhada",
         "Shared Mode Options": "Opções do modo partilhado"
     }

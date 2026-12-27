@@ -285,7 +285,7 @@
         "oidcFallback": "Permitir login por utilizador/senha",
         "oidcCreateUser": "Criar um novo utilizador no Espo quando não é encontrado um utilizador correspondente.",
         "oidcSync": "Sincronizar dados do utilizador (em cada login).",
-        "oidcSyncTeams": "Sincronizar dados da equipa (em cada login).",
+        "oidcSyncTeams": "Sincronizar as equipas do utilizador em cada início de sessão.",
         "oidcUsernameClaim": "Uma declaração a ser usada para um nome de utilizador (para correspondência e criação de utilizadores).",
         "oidcTeams": "Equipas do Espo mapeadas em relação a grupos/equipas/funções do provedor de identidade. Equipas com um valor de mapeamento vazio serão sempre atribuídas a um utilizador (ao criar ou sincronizar).",
         "oidcLogoutUrl": "Um URL para o qual o navegador redirecionará após sair do Espo. Destinado a limpar as informações da sessão no navegador e fazer o logout no lado do provedor. Normalmente, o URL contém um parâmetro de URL de redirecionamento, para retornar ao Espo.\n\nEspaços reservados disponíveis:\n* `{siteUrl}`\n* `{clientId}`",

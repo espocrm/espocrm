@@ -69,6 +69,8 @@
         "create": "Criar"
     },
     "messages": {
-        "changesAfterClearCache": "Todas as alterações de um controlo de acesso serão aplicadas após o cache ser limpo."
+        "changesAfterClearCache": "Todas as alterações de um controlo de acesso serão aplicadas após o cache ser limpo.",
+        "cannotRemoveWithUsers": "Não é possível remover o perfil, pois tem utilizadores associados.",
+        "cannotRemoveWithTeams": "Não é possível remover o perfil, pois tem equipas associadas."
     }
 }
