@@ -14,8 +14,8 @@
         "account": "חשבון",
         "opportunity": "הזדמנות",
         "contact": "איש קשר",
-        "meetingsChildren": "פגישות (ילדים)",
-        "callsChildren": "שיחות (ילדים)"
+        "meetingsChildren": "פגישות (רשומות בנות)",
+        "callsChildren": "שיחות (רשומות בנות)"
     },
     "scopeNames": {
         "Account": "חשבון",

@@ -5,7 +5,7 @@
         "target": "יעד",
         "data": "נתונים",
         "status": "מצב",
-        "processedAt": "הועבד בתאריך",
+        "processedAt": "עובד בתאריך",
         "attempts": "מספר ניסיונות",
         "processAt": "יעובד בתאריך"
     },
