@@ -168,11 +168,11 @@ class Language {
     }
 
     /**
-     * Clear a language cache.
+     * Clear the language cache. For all cached languages.
      */
     clearCache() {
         if (this.cache) {
-            this.cache.clear('app', 'language-' + this.name);
+            this.cache.clear('app', 'language-');
         }
     }
 
