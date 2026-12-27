@@ -1,0 +1,25 @@
+{
+    "fields": {
+        "hash": "التجزئة (Hash)",
+        "status": "الحالة",
+        "client": "العميل",
+        "user": "المستخدم",
+        "accessToken": "رمز الوصول",
+        "expiresAt": "تنتهي الصلاحية في"
+    },
+    "links": {
+        "accessToken": "رمز الوصول",
+        "client": "العميل",
+        "user": "المستخدم"
+    },
+    "options": {
+        "status": {
+            "Active": "نشط",
+            "Revoked": "ملغى",
+            "Expired": "منتهي الصلاحية"
+        }
+    },
+    "massActions": {
+        "revoke": "إلغاء"
+    }
+}

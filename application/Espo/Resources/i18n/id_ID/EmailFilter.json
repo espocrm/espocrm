@@ -1,18 +1,40 @@
 {
     "fields": {
         "from": "Dari",
-        "to": "Untuk",
-        "subject": "Subyek",
-        "bodyContains": "Isi "
+        "to": "Kepada",
+        "subject": "Subjek",
+        "bodyContains": "Isi Mengandung",
+        "bodyContainsAll": "Isi Mengandung Semua",
+        "action": "Tindakan",
+        "isGlobal": "Berlaku Global",
+        "emailFolder": "Folder",
+        "groupEmailFolder": "Folder Email Grup",
+        "markAsRead": "Tandai sebagai Sudah Dibaca",
+        "skipNotification": "Lewati Pemberitahuan"
+    },
+    "links": {
+        "emailFolder": "Folder",
+        "groupEmailFolder": "Folder Email Grup"
     },
     "labels": {
-        "Create EmailFilter": "Buat Email Filter"
+        "Create EmailFilter": "Buat Filter Email",
+        "Emails": "Email"
+    },
+    "options": {
+        "action": {
+            "None": "Tidak Ada",
+            "Skip": "Abaikan",
+            "Move to Folder": "Masukkan ke Folder",
+            "Move to Group Folder": "Masukkan ke Folder Grup"
+        }
     },
     "tooltips": {
-        "name": "Hanya nama filter.",
-        "subject": "Gunakan wildcard *:\n\nteks * - dimulai dengan teks,\n* Text * - berisi teks,\n* Text - berakhir dengan teks.",
-        "bodyContains": "Tubuh email mengandung salah satu dari kata-kata atau frasa tertentu.",
-        "from": "Email yang dikirim dari alamat yang ditentukan. Biarkan kosong jika tidak diperlukan. Anda dapat menggunakan wildcard *.",
-        "to": "Email yang dikirim ke alamat yang ditentukan. Biarkan kosong jika tidak diperlukan. Anda dapat menggunakan wildcard *."
+        "name": "Beri nama yang menjelaskan fungsi filter.",
+        "subject": "Gunakan karakter pengganti (`*`).\n\n * `text*` – diawali dengan text\n * `*text*` – mengandung text\n * `*text` – diakhiri dengan text",
+        "bodyContains": "Isi email mengandung salah satu kata atau frasa yang ditentukan.",
+        "bodyContainsAll": "Isi email mengandung semua kata atau frasa yang ditentukan.",
+        "from": "Email yang dikirim dari alamat yang ditentukan akan difilter. Kosongkan jika tidak diperlukan. Anda dapat menggunakan karakter pengganti (`*`).",
+        "to": "Email yang dikirim ke alamat yang ditentukan akan difilter. Kosongkan jika tidak diperlukan. Anda dapat menggunakan karakter pengganti (`*`).",
+        "isGlobal": "Terapkan filter ini ke semua email yang masuk ke sistem."
     }
 }

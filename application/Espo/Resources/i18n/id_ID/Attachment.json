@@ -1,5 +1,29 @@
 {
+    "fields": {
+        "role": "Peran",
+        "related": "Terkait",
+        "file": "Berkas",
+        "type": "Jenis",
+        "field": "Kolom",
+        "sourceId": "ID Sumber",
+        "storage": "Penyimpanan",
+        "size": "Ukuran (bita)",
+        "isBeingUploaded": "Sedang Diunggah"
+    },
+    "options": {
+        "role": {
+            "Attachment": "Lampiran",
+            "Inline Attachment": "Lampiran Sebaris",
+            "Import File": "Berkas Impor",
+            "Export File": "Berkas Ekspor",
+            "Mail Merge": "Surat Massal",
+            "Mass Pdf": "PDF Massal"
+        }
+    },
     "insertFromSourceLabels": {
-        "Document": "Insert Dokumen"
+        "Document": "Sisipkan Dokumen"
+    },
+    "presetFilters": {
+        "orphan": "Tanpa Induk"
     }
 }

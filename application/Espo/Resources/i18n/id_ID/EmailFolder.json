@@ -1,1 +1,10 @@
-{}
+{
+    "fields": {
+        "skipNotifications": "Lewati Pemberitahuan"
+    },
+    "labels": {
+        "Create EmailFolder": "Buat Folder",
+        "Manage Folders": "Kelola Folder",
+        "Emails": "Email"
+    }
+}

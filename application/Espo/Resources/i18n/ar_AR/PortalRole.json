@@ -1,15 +1,20 @@
 {
     "fields": {
         "exportPermission": "إذن التصدير",
-        "massUpdatePermission": "إذن التحديث الشامل"
+        "massUpdatePermission": "إذن التحديث الجماعي",
+        "data": "البيانات",
+        "fieldData": "بيانات الحقول"
     },
     "links": {
-        "users": "المستخدمين"
+        "users": "المستخدمون"
     },
     "labels": {
-        "Access": "طريقة الدخول",
-        "Create PortalRole": "إنشاء دور علي البوابة",
+        "Access": "الوصول",
+        "Create PortalRole": "إنشاء دور بوابة",
         "Scope Level": "مستوى النطاق",
-        "Field Level": "مستوي الخانات"
+        "Field Level": "مستوى الحقول"
+    },
+    "messages": {
+        "cannotRemoveWithUsers": "لا يمكن إزالة الدور لأنه مرتبط بمستخدمين."
     }
 }

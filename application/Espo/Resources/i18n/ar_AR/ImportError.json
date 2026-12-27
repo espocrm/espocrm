@@ -4,20 +4,21 @@
         "validationFailures": "فشل التحقق من الصحة",
         "import": "استيراد",
         "rowIndex": "مؤشر الصف",
-        "exportRowIndex": "تصدير مؤشر الصف",
+        "exportRowIndex": "رقم الصف في ملف التصدير",
         "lineNumber": "رقم السطر",
-        "exportLineNumber": "تصدير رقم السطر",
-        "row": "صف"
+        "exportLineNumber": "رقم السطر في ملف التصدير",
+        "row": "صف",
+        "entityType": "نوع الكيان"
     },
     "options": {
         "type": {
-            "Validation": "مصادقة",
-            "Access": "ولوج",
+            "Validation": "التحقق من الصحة",
+            "Access": "الوصول",
             "Not-Found": "غير موجود"
         }
     },
     "tooltips": {
         "lineNumber": "رقم السطر في ملف CSV الأصلي.",
-        "exportLineNumber": "رقم السطر في ملف التصدير CSV."
+        "exportLineNumber": "رقم السطر في ملف CSV المُصدَّر."
     }
 }

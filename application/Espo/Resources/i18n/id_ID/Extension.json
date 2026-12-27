@@ -3,12 +3,15 @@
         "name": "Nama",
         "version": "Versi",
         "description": "Deskripsi",
-        "isInstalled": "Terpasang"
+        "isInstalled": "Terpasang",
+        "checkVersionUrl": "URL untuk memeriksa versi baru"
     },
     "labels": {
-        "Install": "Memasang"
+        "Uninstall": "Hapus Instalasi",
+        "Install": "Pasang"
     },
     "messages": {
-        "uninstalled": "Ekstensi {name} telah dihapus"
+        "uninstalled": "Ekstensi {name} telah dihapus",
+        "fileExceedsMaxUploadSize": "Ukuran berkas melebihi batas unggahan {maxSize}. Pertimbangkan untuk menaikkan nilai `post_max_size` atau memasang ekstensi melalui CLI."
     }
 }

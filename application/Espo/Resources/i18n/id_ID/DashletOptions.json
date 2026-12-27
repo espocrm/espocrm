@@ -1,12 +1,26 @@
 {
     "fields": {
         "title": "Judul",
-        "dateFrom": "Tanggal Dari",
-        "dateTo": "Tanggal Untuk",
-        "displayRecords": "tampilan Rekaman",
-        "isDoubleHeight": "2x tinggi",
-        "enabledScopeList": "Apa yang akan ditampilkan",
-        "users": "pengguna"
+        "dateFrom": "Tanggal Mulai",
+        "dateTo": "Tanggal Akhir",
+        "autorefreshInterval": "Interval Penyegaran Otomatis",
+        "displayRecords": "Tampilkan Catatan",
+        "isDoubleHeight": "Tinggi 2x",
+        "mode": "Mode",
+        "enabledScopeList": "Konten yang ditampilkan",
+        "users": "Pengguna",
+        "entityType": "Jenis Entitas",
+        "primaryFilter": "Filter Utama",
+        "boolFilterList": "Filter Tambahan",
+        "sortBy": "Urutkan Berdasarkan",
+        "sortDirection": "Arah Pengurutan",
+        "expandedLayout": "Tata Letak",
+        "skipOwn": "Sembunyikan catatan sendiri",
+        "url": "URL",
+        "dateFilter": "Filter Tanggal",
+        "text": "Teks",
+        "folder": "Folder",
+        "includeShared": "Sertakan yang Dibagikan"
     },
     "options": {
         "mode": {
@@ -14,7 +28,22 @@
             "basicWeek": "Minggu",
             "month": "Bulan",
             "basicDay": "Hari",
-            "agendaDay": "Hari (agenda)"
+            "agendaDay": "Hari (agenda)",
+            "timeline": "Linimasa"
+        },
+        "sortDirection": {
+            "asc": "Menaik",
+            "desc": "Menurun"
         }
+    },
+    "messages": {
+        "selectEntityType": "Pilih jenis entitas di opsi dashlet."
+    },
+    "tooltips": {
+        "skipOwn": "Tindakan yang dilakukan oleh akun Anda tidak akan ditampilkan."
+    },
+    "otherFields": {
+        "soft": "Warna Lembut",
+        "small": "Huruf Kecil"
     }
 }

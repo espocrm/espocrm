@@ -1,1 +1,65 @@
-{}
+{
+    "fields": {
+        "name": "Nama",
+        "campaign": "Kampanye",
+        "isActive": "Aktif",
+        "subscribeToTargetList": "Berlangganan Daftar Target",
+        "subscribeContactToTargetList": "Daftarkan Kontak jika sudah ada",
+        "targetList": "Daftar Target",
+        "fieldList": "Kolom Muatan Data",
+        "optInConfirmation": "Konfirmasi Berlangganan Dua Tahap",
+        "optInConfirmationEmailTemplate": "Templat email konfirmasi berlangganan",
+        "optInConfirmationLifetime": "Masa berlaku konfirmasi berlangganan (jam)",
+        "optInConfirmationSuccessMessage": "Teks yang ditampilkan setelah konfirmasi berlangganan",
+        "leadSource": "Sumber Prospek",
+        "apiKey": "Kunci API",
+        "targetTeam": "Tim Target",
+        "exampleRequestMethod": "Metode",
+        "exampleRequestUrl": "URL",
+        "exampleRequestPayload": "Muatan Data",
+        "exampleRequestHeaders": "Header",
+        "createLeadBeforeOptInConfirmation": "Buat Prospek sebelum konfirmasi",
+        "skipOptInConfirmationIfSubscribed": "Lewati konfirmasi jika prospek sudah ada dalam daftar target",
+        "smtpAccount": "Akun SMTP",
+        "inboundEmail": "Akun Email Grup",
+        "duplicateCheck": "Pemeriksaan Duplikat",
+        "phoneNumberCountry": "Kode telepon negara",
+        "fieldParams": "Parameter Kolom",
+        "formId": "ID Formulir",
+        "formEnabled": "Formulir Web",
+        "formUrl": "URL Formulir",
+        "formTitle": "Judul Formulir",
+        "formTheme": "Tema Formulir",
+        "formSuccessText": "Teks yang ditampilkan setelah formulir dikirim",
+        "formText": "Teks yang ditampilkan pada formulir",
+        "formSuccessRedirectUrl": "URL pengalihan setelah formulir dikirim",
+        "formLanguage": "Bahasa formulir",
+        "formFrameAncestors": "Host yang diizinkan menyematkan formulir",
+        "formCaptcha": "Gunakan CAPTCHA"
+    },
+    "links": {
+        "targetList": "Daftar Target",
+        "campaign": "Kampanye",
+        "optInConfirmationEmailTemplate": "Templat email konfirmasi berlangganan",
+        "targetTeam": "Tim Target",
+        "inboundEmail": "Akun Email Grup",
+        "logRecords": "Log"
+    },
+    "labels": {
+        "Create LeadCapture": "Buat Titik Masuk",
+        "Generate New API Key": "Buat Kunci API Baru",
+        "Request": "Permintaan",
+        "Confirm Opt-In": "Konfirmasikan Langganan",
+        "Generate New Form ID": "Buat ID Formulir Baru",
+        "Web Form": "Formulir Web"
+    },
+    "messages": {
+        "generateApiKey": "Buat kunci API baru",
+        "optInConfirmationExpired": "Tautan konfirmasi berlangganan telah kedaluwarsa.",
+        "optInIsConfirmed": "Langganan telah dikonfirmasi."
+    },
+    "tooltips": {
+        "formCaptcha": "Untuk menggunakan CAPTCHA, Anda perlu mengaturnya di **Administrasi** > **Integrasi**.",
+        "optInConfirmationSuccessMessage": "Mendukung Markdown."
+    }
+}

@@ -1,0 +1,9 @@
+{
+    "fields": {
+        "layoutList": "Tata Letak"
+    },
+    "labels": {
+        "Create LayoutSet": "Buat Kumpulan Tata Letak",
+        "Edit Layouts": "Edit Tata Letak"
+    }
+}

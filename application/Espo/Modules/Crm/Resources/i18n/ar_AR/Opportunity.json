@@ -3,51 +3,51 @@
         "name": "الاسم",
         "account": "الحساب",
         "stage": "المرحلة",
-        "amount": "القيمة",
-        "probability": "الإحتمالية, %",
-        "leadSource": "مصدر الفرصة",
+        "amount": "المبلغ",
+        "probability": "الاحتمالية, %",
+        "leadSource": "مصدر العميل المحتمل",
         "doNotCall": "لا تتصل",
-        "closeDate": "تاريخ الإقفال",
-        "contacts": "جهات الإتصال",
+        "closeDate": "تاريخ الإغلاق",
+        "contacts": "جهات الاتصال",
         "contact": "جهة اتصال (أساسية)",
         "description": "الوصف",
-        "amountConverted": "القيمة (المحولة)",
+        "amountConverted": "المبلغ (المحوّل)",
         "amountWeightedConverted": "المبلغ المرجح",
         "campaign": "الحملة",
-        "originalLead": "الفرصة الأصلية",
-        "amountCurrency": "العملة كمية",
-        "contactRole": "دور الاتصال",
-        "lastStage": "اخر مرحلة"
+        "originalLead": "العميل المحتمل الأصلي",
+        "amountCurrency": "عملة المبلغ",
+        "contactRole": "دور جهة الاتصال",
+        "lastStage": "آخر مرحلة"
     },
     "links": {
-        "contacts": "جهات الإتصال",
+        "contacts": "جهات الاتصال",
         "contact": "جهة اتصال (أساسية)",
         "documents": "المستندات",
         "campaign": "الحملة",
-        "originalLead": "الفرصة الأصلية"
+        "originalLead": "العميل المحتمل الأصلي"
     },
     "options": {
         "stage": {
             "Prospecting": "التنقيب",
-            "Qualification": "المُؤهّل",
+            "Qualification": "التأهيل",
             "Proposal": "عرض",
             "Negotiation": "تفاوض",
-            "Needs Analysis": "يحتاج إلى تحليل",
-            "Value Proposition": "موقع ذو قيمة",
-            "Id. Decision Makers": "في انتظار صناع القرار",
+            "Needs Analysis": "تحليل الاحتياجات",
+            "Value Proposition": "عرض القيمة",
+            "Id. Decision Makers": "تحديد صناع القرار",
             "Perception Analysis": "تحليل التصور",
             "Proposal/Price Quote": "عرض سعر",
-            "Negotiation/Review": "التفاوض/مراجعة",
-            "Closed Won": "ناجحة",
-            "Closed Lost": "مغلق فقدت"
+            "Negotiation/Review": "التفاوض/المراجعة",
+            "Closed Won": "مغلقة - رابحة",
+            "Closed Lost": "مغلقة - خاسرة"
         }
     },
     "labels": {
-        "Create Opportunity": "إنشاء صفقة"
+        "Create Opportunity": "إنشاء فرصة"
     },
     "presetFilters": {
         "open": "مفتوح",
-        "won": "ربح",
-        "lost": "خسارة"
+        "won": "رابحة",
+        "lost": "خاسرة"
     }
 }

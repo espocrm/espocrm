@@ -1,28 +1,29 @@
 {
     "fields": {
         "status": "الحالة",
-        "executeTime": "تنفيذ في",
-        "executedAt": "أعدم في",
-        "startedAt": "بدأت في",
+        "executeTime": "موعد التنفيذ",
+        "executedAt": "وقت التنفيذ",
+        "startedAt": "وقت البدء",
         "attempts": "عدد المحاولات المتبقية",
         "failedAttempts": "المحاولات الفاشلة",
-        "scheduledJob": "الوظيفة المقررة",
+        "scheduledJob": "الوظيفة المجدولة",
         "scheduledJobJob": "اسم الوظيفة المجدولة",
         "data": "بيانات",
         "targetType": "نوع الهدف",
         "targetId": "معرف الهدف",
         "number": "رقم",
         "queue": "طابور",
-        "group": "مجموعه",
-        "className": "اسم الفصل",
+        "group": "مجموعة",
+        "className": "اسم الفئة (Class)",
         "targetGroup": "المجموعة المستهدفة",
-        "job": "مهنة"
+        "job": "الوظيفة",
+        "pid": "PID"
     },
     "options": {
         "status": {
-            "Pending": "معلق",
+            "Pending": "قيد الانتظار",
             "Success": "نجاح",
-            "Running": "تشغيل",
+            "Running": "قيد التشغيل",
             "Failed": "فشل"
         }
     }

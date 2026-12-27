@@ -2,37 +2,43 @@
     "fields": {
         "action": "Tindakan",
         "actionDate": "Tanggal",
+        "data": "Data",
         "campaign": "Kampanye",
-        "object": "Obyek",
+        "parent": "Target",
+        "object": "Objek",
         "application": "Aplikasi",
-        "queueItem": "antrian Barang",
-        "stringData": "data String",
-        "stringAdditionalData": "String Data Tambahan"
+        "queueItem": "Item Antrean",
+        "stringData": "Data String",
+        "stringAdditionalData": "Data String Tambahan",
+        "isTest": "Uji Coba"
     },
     "links": {
-        "queueItem": "antrian Barang",
+        "queueItem": "Item Antrean",
         "parent": "Induk",
-        "object": "Obyek"
+        "object": "Objek",
+        "campaign": "Kampanye"
     },
     "options": {
         "action": {
-            "Sent": "mengirim",
-            "Opened": "dibuka",
-            "Opted Out": "Memilih keluar",
-            "Bounced": "terpental",
-            "Clicked": "diklik",
-            "Lead Created": "memimpin Dibuat"
+            "Sent": "Terkirim",
+            "Opened": "Dibuka",
+            "Opted Out": "Berhenti Berlangganan",
+            "Bounced": "Gagal Terkirim",
+            "Clicked": "Diklik",
+            "Lead Created": "Prospek Dibuat",
+            "Opted In": "Berlangganan"
         }
     },
     "labels": {
         "All": "Semua"
     },
     "presetFilters": {
-        "sent": "mengirim",
-        "opened": "dibuka",
-        "optedOut": "Memilih keluar",
-        "bounced": "terpental",
-        "clicked": "diklik",
-        "leadCreated": "memimpin Dibuat"
+        "sent": "Terkirim",
+        "opened": "Dibuka",
+        "optedOut": "Berhenti Berlangganan",
+        "optedIn": "Berlangganan",
+        "bounced": "Gagal Terkirim",
+        "clicked": "Diklik",
+        "leadCreated": "Prospek Dibuat"
     }
 }

@@ -4,13 +4,19 @@
     },
     "fields": {
         "event": "حدث",
+        "url": "URL",
         "isActive": "نشط",
         "user": "مستخدم API",
         "entityType": "نوع الكيان",
-        "field": "مجال",
-        "secretKey": "المفتاح السري"
+        "field": "الحقل",
+        "secretKey": "المفتاح السري",
+        "skipOwn": "تخطي الخاصة بي"
     },
     "links": {
-        "user": "المستعمل"
+        "user": "المستخدم",
+        "queueItems": "عناصر قائمة الانتظار"
+    },
+    "tooltips": {
+        "skipOwn": "عدم الإرسال إذا كان الحدث ناتجًا عن المستخدم المالك للـ Webhook."
     }
 }

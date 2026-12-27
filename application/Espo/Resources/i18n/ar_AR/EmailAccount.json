@@ -6,14 +6,15 @@
         "username": "اسم المستخدم",
         "password": "كلمة المرور",
         "port": "المنفذ",
-        "monitoredFolders": "المجلدات التي تمت مراقبتها",
-        "security": "حماية",
+        "monitoredFolders": "المجلدات المراقبة",
+        "security": "الأمان",
         "fetchSince": "الجلب منذ",
         "emailAddress": "البريد الإلكتروني",
-        "sentFolder": "مجلد المرسل",
+        "sentFolder": "مجلد الرسائل المرسلة",
         "storeSentEmails": "تخزين رسائل البريد الإلكتروني المرسلة",
-        "keepFetchedEmailsUnread": "الاحتفاظ بالبريد الإلكتروني غير المرغوب فيه غير مقروءة",
+        "keepFetchedEmailsUnread": "إبقاء رسائل البريد الإلكتروني المجلوبة غير مقروءة",
         "emailFolder": "وضع في مجلد",
+        "connectedAt": "تم الاتصال في",
         "useImap": "إحضار رسائل البريد الإلكتروني",
         "useSmtp": "استخدام SMTP",
         "smtpHost": "مضيف SMTP",
@@ -22,7 +23,8 @@
         "smtpSecurity": "أمان SMTP",
         "smtpAuthMechanism": "آلية مصادقة SMTP",
         "smtpUsername": "اسم مستخدم SMTP",
-        "smtpPassword": "كلمة مرور SMTP"
+        "smtpPassword": "كلمة مرور SMTP",
+        "folderMap": "ربط المجلدات"
     },
     "links": {
         "filters": "الفلاتر",
@@ -34,24 +36,41 @@
             "Inactive": "غير نشط"
         },
         "smtpAuthMechanism": {
-            "plain": "عادي",
-            "login": "تسجيل الدخول",
-            "crammd5": "كرام MD5"
+            "plain": "PLAIN",
+            "login": "LOGIN",
+            "crammd5": "CRAM-MD5"
+        },
+        "smtpSecurity": {
+            "SSL": "SSL/TLS",
+            "TLS": "STARTTLS"
+        },
+        "security": {
+            "SSL": "SSL/TLS",
+            "TLS": "STARTTLS"
         }
     },
     "labels": {
-        "Create EmailAccount": "إنشاء بريد إلكتروني",
+        "Create EmailAccount": "إنشاء حساب بريد إلكتروني",
+        "IMAP": "IMAP",
         "Main": "الرئيسي",
-        "Test Connection": "إختبر الإتصال",
-        "Send Test Email": "إرسال اختبار البريد الإلكتروني"
+        "Test Connection": "اختبار الاتصال",
+        "Send Test Email": "إرسال بريد إلكتروني تجريبي",
+        "SMTP": "SMTP"
+    },
+    "presetFilters": {
+        "active": "نشط"
     },
     "messages": {
+        "resetFetchData": "سيتم إعادة جلب رسائل البريد الإلكتروني بدءًا من التاريخ المحدد. لن يتم تكرار الرسائل الموجودة.",
+        "noFolder": "المجلد المرتبط غير موجود.",
         "couldNotConnectToImap": "تعذر الاتصال بسيرفر IMAP",
-        "connectionIsOk": "الإتصال يعمل بشكل جيد"
+        "connectionIsOk": "الاتصال يعمل بشكل جيد",
+        "imapNotConnected": "تعذر الاتصال بـ [حساب IMAP](#EmailAccount/view/{id})."
     },
     "tooltips": {
         "useSmtp": "القدرة على إرسال رسائل البريد الإلكتروني.",
         "emailAddress": "يجب أن يكون لسجل المستخدم (المستخدم المعين) نفس عنوان البريد الإلكتروني لتتمكن من استخدام حساب البريد الإلكتروني هذا للإرسال.",
-        "storeSentEmails": "سيتم تخزين رسائل البريد الإلكتروني المرسلة على سيرفر IMAP. يجب أن تتطابق خانة عنوان البريد الإلكتروني مع عنوان البريد الإلكتروني الذي سيتم الإرسال منه."
+        "monitoredFolders": "حدد مجلدات IMAP المراد استيرادها. يمكنك اختياريًا ربطها بمجلدات Espo.\n\nيمكنك إضافة مجلد 'المرسل' لمزامنة الرسائل المرسلة من برنامج بريد إلكتروني خارجي.",
+        "storeSentEmails": "سيتم تخزين رسائل البريد الإلكتروني المرسلة على خادم IMAP. يجب أن يتطابق حقل عنوان البريد الإلكتروني مع العنوان الذي سيتم الإرسال منه."
     }
 }

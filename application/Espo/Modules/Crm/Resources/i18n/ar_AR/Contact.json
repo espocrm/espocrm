@@ -2,55 +2,56 @@
     "fields": {
         "name": "الاسم",
         "emailAddress": "البريد الإلكتروني",
-        "title": "عنوان الحساب",
-        "account": "الحساب ",
-        "accounts": "حساسبات العملاء",
-        "phoneNumber": "رقم التليفون",
+        "title": "المسمى الوظيفي في الحساب",
+        "account": "الحساب",
+        "accounts": "الحسابات",
+        "phoneNumber": "رقم الهاتف",
         "accountType": "نوع الحساب",
         "doNotCall": "لا تتصل",
         "address": "العنوان",
-        "opportunityRole": "دور الصفقة",
-        "accountRole": "الوظيفة",
+        "opportunityRole": "الدور في الفرصة",
+        "accountRole": "المسمى الوظيفي",
         "description": "الوصف",
-        "campaign": "حملة اعلانية",
+        "campaign": "الحملة",
         "targetLists": "قوائم الاستهداف",
         "targetList": "قائمة الاستهداف",
         "portalUser": "مستخدم البوابة",
-        "hasPortalUser": "مستخدم البوابة",
-        "originalLead": "الفرصة الأصلية",
+        "hasPortalUser": "لديه مستخدم بوابة",
+        "originalLead": "العميل المحتمل الأصلي",
         "acceptanceStatus": "حالة القبول",
         "accountIsInactive": "الحساب غير نشط",
         "acceptanceStatusMeetings": "حالة القبول (اجتماعات)",
-        "acceptanceStatusCalls": "حالة القبول (المكالمات)"
+        "acceptanceStatusCalls": "حالة القبول (المكالمات)",
+        "originalEmail": "البريد الإلكتروني الأصلي"
     },
     "links": {
-        "opportunities": "الصفقات",
-        "cases": "تذاكر",
+        "opportunities": "الفرص",
+        "cases": "التذاكر",
         "targetLists": "قوائم الاستهداف",
         "campaignLogRecords": "سجل الحملة",
-        "campaign": "حملة اعلانية",
-        "account": "الحساب (المبدئي)",
+        "campaign": "الحملة",
+        "account": "الحساب (الأساسي)",
         "accounts": "الحسابات",
-        "casesPrimary": "التذاكر (المبدئية)",
+        "casesPrimary": "التذاكر (الأساسية)",
         "tasksPrimary": "المهام (موسعة)",
         "opportunitiesPrimary": "الفرص (الأساسية)",
         "portalUser": "مستخدم البوابة",
-        "originalLead": "الفرصة الأصلية",
-        "documents": "وثائق"
+        "originalLead": "العميل المحتمل الأصلي",
+        "documents": "المستندات"
     },
     "labels": {
-        "Create Contact": "انشاء جهة اتصال"
+        "Create Contact": "إنشاء جهة اتصال"
     },
     "options": {
         "opportunityRole": {
             "Decision Maker": "صانع القرار",
-            "Evaluator": "مقيم الاداء",
+            "Evaluator": "المقيّم",
             "Influencer": "المؤثر"
         }
     },
     "presetFilters": {
-        "portalUsers": "مستخدمي البوابة",
-        "notPortalUsers": "لا يوجد مستخدمين للبوابة",
-        "accountActive": "نشيط"
+        "portalUsers": "مستخدمو البوابة",
+        "notPortalUsers": "ليسوا مستخدمي بوابة",
+        "accountActive": "العلاقة النشطة"
     }
 }

@@ -2,44 +2,63 @@
     "fields": {
         "name": "Nama",
         "parent": "Induk",
-        "dateStart": "Tanggal mulai",
-        "dateEnd": "Tanggal akhir",
-        "duration": "Lamanya",
+        "status": "Status",
+        "dateStart": "Tanggal Mulai",
+        "dateEnd": "Tanggal Akhir",
+        "duration": "Durasi",
         "description": "Deskripsi",
-        "users": "pengguna",
-        "contacts": "kontak",
-        "leads": "memimpin",
-        "reminders": "pengingat",
-        "account": "Akun"
+        "users": "Pengguna",
+        "contacts": "Kontak",
+        "leads": "Prospek",
+        "reminders": "Pengingat",
+        "account": "Akun",
+        "acceptanceStatus": "Status Penerimaan",
+        "dateStartDate": "Tanggal Mulai (sepanjang hari)",
+        "dateEndDate": "Tanggal Akhir (sepanjang hari)",
+        "isAllDay": "Sepanjang Hari",
+        "sourceEmail": "Email Sumber",
+        "uid": "UID",
+        "joinUrl": "URL untuk Bergabung",
+        "externalService": "Lokasi Daring"
     },
     "options": {
         "status": {
-            "Planned": "Berencana",
-            "Held": "diadakan",
-            "Not Held": "tidak diadakan"
+            "Planned": "Direncanakan",
+            "Held": "Terlaksana",
+            "Not Held": "Tidak Terlaksana"
         },
         "acceptanceStatus": {
-            "None": "tak satupun",
-            "Accepted": "diterima",
-            "Declined": "ditolak",
-            "Tentative": "Sementara"
+            "None": "Tidak Ada",
+            "Accepted": "Diterima",
+            "Declined": "Ditolak",
+            "Tentative": "Belum Pasti"
         }
     },
     "massActions": {
-        "setHeld": "set diadakan",
-        "setNotHeld": "Set Tidak diadakan"
+        "setHeld": "Tandai Terlaksana",
+        "setNotHeld": "Tandai Tidak Terlaksana"
     },
     "labels": {
         "Create Meeting": "Buat Rapat",
-        "Set Held": "set diadakan",
-        "Set Not Held": "Set Tidak diadakan",
-        "Send Invitations": "Kirim undangan",
+        "Set Held": "Tandai Terlaksana",
+        "Set Not Held": "Tandai Tidak Terlaksana",
+        "Send Invitations": "Kirim Undangan",
+        "Send Cancellation": "Kirim Pembatalan",
         "on time": "tepat waktu",
-        "before": "sebelum"
+        "before": "sebelum",
+        "All-Day": "Sepanjang Hari",
+        "Acceptance": "Penerimaan"
     },
     "presetFilters": {
-        "planned": "Berencana",
-        "held": "diadakan",
-        "todays": "hari ini"
+        "planned": "Direncanakan",
+        "held": "Terlaksana",
+        "todays": "Hari ini"
+    },
+    "messages": {
+        "sendInvitationsToSelectedAttendees": "Email undangan akan dikirim kepada peserta yang dipilih.",
+        "sendCancellationsToSelectedAttendees": "Email pembatalan akan dikirim kepada peserta yang dipilih.",
+        "selectAcceptanceStatus": "Tetapkan status penerimaan Anda.",
+        "nothingHasBeenSent": "Tidak ada yang dikirim",
+        "invitationsSentTo": "Email undangan telah dikirim kepada {recipients}.\n\nGagal mengirim kepada {failedRecipients}."
     }
 }

@@ -1,14 +1,14 @@
 {
     "labels": {
-        "Converted To": "تحويل لـ",
-        "Create Lead": "إنشاء فرصة",
+        "Converted To": "تم التحويل إلى",
+        "Create Lead": "إنشاء عميل محتمل",
         "Convert": "تحويل",
-        "convert": "يتحول"
+        "convert": "تحويل"
     },
     "fields": {
         "name": "الاسم",
-        "emailAddress": "الإيميل",
-        "title": "العنوان",
+        "emailAddress": "البريد الإلكتروني",
+        "title": "المسمى الوظيفي",
         "website": "الموقع الإلكتروني",
         "phoneNumber": "رقم الهاتف",
         "accountName": "اسم الحساب",
@@ -16,54 +16,58 @@
         "address": "العنوان",
         "status": "الحالة",
         "source": "المصدر",
-        "opportunityAmount": "قيمة الصفقة",
-        "opportunityAmountConverted": "مبلغ الفرصة (تم تحويله)",
+        "opportunityAmount": "مبلغ الفرصة",
+        "opportunityAmountConverted": "مبلغ الفرصة (المحوّل)",
         "description": "الوصف",
         "createdAccount": "الحساب",
-        "createdContact": "اتصل",
-        "createdOpportunity": "الصفقات",
-        "convertedAt": "تم التحويل عند",
+        "createdContact": "جهة الاتصال",
+        "createdOpportunity": "الفرصة",
+        "convertedAt": "تاريخ التحويل",
         "campaign": "الحملة",
-        "targetLists": "القوائم الهدف",
-        "targetList": "القائمة الهدف",
-        "industry": "صناعة",
+        "targetLists": "قوائم الاستهداف",
+        "targetList": "قائمة الاستهداف",
+        "industry": "الصناعة",
         "acceptanceStatus": "حالة القبول",
-        "opportunityAmountCurrency": "قيمة عملة الصفقة",
+        "opportunityAmountCurrency": "عملة مبلغ الفرصة",
         "acceptanceStatusMeetings": "حالة القبول (اجتماعات)",
-        "acceptanceStatusCalls": "حالة القبول (المكالمات)"
+        "acceptanceStatusCalls": "حالة القبول (المكالمات)",
+        "originalEmail": "البريد الإلكتروني الأصلي",
+        "pipeline": "المسار"
     },
     "links": {
-        "targetLists": "القوائم الهدف",
+        "targetLists": "قوائم الاستهداف",
         "campaignLogRecords": "سجل الحملة",
         "campaign": "الحملة",
         "createdAccount": "حساب",
         "createdContact": "جهة اتصال",
-        "createdOpportunity": "صفقة",
+        "createdOpportunity": "الفرصة",
         "cases": "تذاكر",
-        "documents": "وثاق"
+        "documents": "المستندات",
+        "pipeline": "المسار"
     },
     "options": {
         "status": {
             "New": "جديد",
-            "Assigned": "مخصص",
+            "Assigned": "تم التعيين",
             "In Process": "تحت المعالجة",
             "Converted": "تم التحويل",
-            "Recycled": "المعاد تدويره",
-            "Dead": "في ذمة الله تعالى"
+            "Recycled": "معاد تدويره",
+            "Dead": "غير مجدٍ"
         },
         "source": {
-            "Call": "اتصال",
+            "Call": "مكالمة",
             "Email": "البريد الإلكتروني",
-            "Existing Customer": "زبون موجود",
+            "Existing Customer": "عميل حالي",
             "Partner": "شريك",
-            "Public Relations": "علاقة عامة",
+            "Public Relations": "العلاقات العامة",
             "Web Site": "موقع ويب",
             "Campaign": "حملة",
             "Other": "غير ذلك"
         }
     },
     "presetFilters": {
-        "active": "فعال",
+        "active": "نشط",
+        "actual": "مفتوح",
         "converted": "تم تحويله"
     }
 }

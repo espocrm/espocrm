@@ -1,33 +1,34 @@
 {
     "fields": {
         "name": "اسم",
-        "parent": "الأبوين",
-        "status": "الحاله",
-        "dateStart": "تاريخ البدايه",
+        "parent": "الأصل",
+        "status": "الحالة",
+        "dateStart": "تاريخ البداية",
         "dateEnd": "تاريخ الاستحقاق",
-        "dateStartDate": "تاريخ البدايه (لكل الايام)",
-        "dateEndDate": "تاريخ النهايه (لكل الايام)",
-        "priority": "الاولويات",
+        "dateStartDate": "تاريخ البداية (طوال اليوم)",
+        "dateEndDate": "تاريخ النهاية (طوال اليوم)",
+        "priority": "الأولوية",
         "description": "الوصف",
         "isOverdue": "متأخر",
         "account": "حساب",
         "dateCompleted": "تاريخ الإنهاء",
         "attachments": "المرفقات",
-        "reminders": "تذكير",
-        "contact": "اتصال"
+        "reminders": "التذكيرات",
+        "contact": "جهة الاتصال",
+        "originalEmail": "البريد الإلكتروني الأصلي"
     },
     "links": {
         "attachments": "المرفقات",
         "account": "الحساب",
-        "contact": "جهة إتصال",
-        "email": "بريد"
+        "contact": "جهة اتصال",
+        "email": "البريد الإلكتروني"
     },
     "options": {
         "status": {
             "Not Started": "لم تبدأ",
             "Started": "بدأت",
             "Completed": "انتهت",
-            "Canceled": "تم إلغاءها",
+            "Canceled": "تم إلغاؤها",
             "Deferred": "تم تأجيلها"
         },
         "priority": {
@@ -43,12 +44,13 @@
         "overdue": "متأخر"
     },
     "presetFilters": {
-        "completed": "تم إنهاءها",
+        "actual": "مفتوحة",
+        "completed": "تم إنهاؤها",
         "deferred": "مؤجل",
         "todays": "اليوم",
         "overdue": "مُتأخّر"
     },
     "nameOptions": {
-        "replyToEmail": "الرد ع البريد"
+        "replyToEmail": "الرد على البريد الإلكتروني"
     }
 }

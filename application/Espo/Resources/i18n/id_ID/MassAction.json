@@ -1,0 +1,17 @@
+{
+    "fields": {
+        "status": "Status",
+        "processedCount": "Jumlah yang Diproses"
+    },
+    "options": {
+        "status": {
+            "Pending": "Tertunda",
+            "Running": "Berjalan",
+            "Success": "Berhasil",
+            "Failed": "Gagal"
+        }
+    },
+    "messages": {
+        "infoText": "Cron sedang memproses tindakan massal di latar belakang. Proses ini mungkin memerlukan waktu. Menutup dialog ini tidak akan memengaruhi proses."
+    }
+}

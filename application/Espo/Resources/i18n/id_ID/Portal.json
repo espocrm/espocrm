@@ -1,32 +1,45 @@
 {
     "fields": {
         "name": "Nama",
-        "portalRoles": "peran",
+        "logo": "Logo",
+        "companyLogo": "Logo",
+        "url": "URL",
+        "portalRoles": "Peran",
         "isActive": "Aktif",
-        "isDefault": "Atur ",
-        "tabList": "Daftar tabel",
-        "quickCreateList": "Buat Daftar Cepat",
+        "isDefault": "Bawaan",
+        "tabList": "Daftar Tab",
+        "applicationName": "Nama Aplikasi",
+        "quickCreateList": "Daftar Buat Cepat",
         "theme": "Tema",
         "language": "Bahasa",
-        "dashboardLayout": "dashboard Layout",
-        "dateFormat": "Format tanggal",
-        "timeFormat": "Format waktu",
-        "timeZone": "Zona waktu",
-        "weekStart": "Hari Pertama dalam satu minggu",
-        "defaultCurrency": "Setelan mata uang"
+        "dashboardLayout": "Tata Letak Dasbor",
+        "dateFormat": "Format Tanggal",
+        "timeFormat": "Format Waktu",
+        "timeZone": "Zona Waktu",
+        "weekStart": "Hari Pertama dalam Seminggu",
+        "defaultCurrency": "Mata Uang Bawaan",
+        "layoutSet": "Kumpulan Tata Letak",
+        "authenticationProvider": "Penyedia Autentikasi",
+        "customUrl": "URL Khusus",
+        "customId": "ID Khusus",
+        "authTokenLifetime": "Masa Berlaku Token Autentikasi (jam)",
+        "authTokenMaxIdleTime": "Batas Waktu Tidak Aktif Token Autentikasi (jam)"
     },
     "links": {
-        "users": "pengguna",
-        "portalRoles": "peran",
+        "users": "Pengguna",
+        "portalRoles": "Peran",
+        "layoutSet": "Kumpulan Tata Letak",
+        "authenticationProvider": "Penyedia Autentikasi",
         "notes": "Catatan"
     },
     "tooltips": {
-        "portalRoles": "Peran spesifik Portal akan diterapkan untuk semua pengguna portal ini."
+        "layoutSet": "Memungkinkan penggunaan tata letak yang berbeda dari tata letak standar.",
+        "portalRoles": "Peran portal yang ditentukan akan diterapkan kepada semua pengguna portal ini."
     },
     "labels": {
         "Create Portal": "Buat Portal",
-        "User Interface": "Antarmuka pengguna",
+        "User Interface": "Antarmuka Pengguna",
         "General": "Umum",
-        "Settings": "pengaturan"
+        "Settings": "Pengaturan"
     }
 }

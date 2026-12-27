@@ -1,6 +1,6 @@
 {
     "labels": {
-        "Create Document": "إنشاء وثيقة",
+        "Create Document": "إنشاء مستند",
         "Details": "تفاصيل"
     },
     "fields": {
@@ -9,7 +9,7 @@
         "file": "ملف",
         "type": "النوع",
         "publishDate": "تاريخ النشر",
-        "expirationDate": "تاريخ إنتهاء الصلاحية",
+        "expirationDate": "تاريخ انتهاء الصلاحية",
         "description": "الوصف",
         "accounts": "الحسابات",
         "folder": "المجلد"
@@ -17,8 +17,8 @@
     "links": {
         "accounts": "الحسابات",
         "opportunities": "الفرص",
-        "folder": "ملف",
-        "leads": "الفرص",
+        "folder": "المجلد",
+        "leads": "العملاء المحتملون",
         "contacts": "جهات الاتصال"
     },
     "options": {
@@ -30,6 +30,8 @@
         },
         "type": {
             "Contract": "عقد",
+            "NDA": "NDA",
+            "EULA": "EULA",
             "License Agreement": "اتفاقية الترخيص"
         }
     },

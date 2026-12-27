@@ -1,0 +1,27 @@
+{
+    "fields": {
+        "identifier": "Pengenal",
+        "status": "Status",
+        "client": "Klien",
+        "user": "Pengguna",
+        "expiresAt": "Kedaluwarsa Pada",
+        "scopes": "Cakupan"
+    },
+    "links": {
+        "client": "Klien",
+        "user": "Pengguna"
+    },
+    "options": {
+        "status": {
+            "Active": "Aktif",
+            "Revoked": "Dicabut",
+            "Expired": "Kedaluwarsa"
+        }
+    },
+    "massActions": {
+        "revoke": "Cabut"
+    },
+    "messages": {
+        "massRevokeDone": "{count} dicabut"
+    }
+}

@@ -1,0 +1,15 @@
+{
+    "labels": {
+        "Create CurrencyRecordRate": "إنشاء سعر صرف"
+    },
+    "fields": {
+        "record": "العملة",
+        "baseCode": "العملة الأساسية",
+        "date": "التاريخ",
+        "rate": "سعر الصرف",
+        "number": "الرقم"
+    },
+    "links": {
+        "record": "العملة"
+    }
+}

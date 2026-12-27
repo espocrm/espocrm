@@ -1,5 +1,7 @@
 {
     "fields": {
-        "executionTime": "Waktu eksekusi"
+        "status": "Status",
+        "executionTime": "Waktu eksekusi",
+        "target": "Target"
     }
 }

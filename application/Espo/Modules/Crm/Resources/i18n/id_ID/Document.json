@@ -1,37 +1,42 @@
 {
     "labels": {
         "Create Document": "Buat Dokumen",
-        "Details": "rincian"
+        "Details": "Detail"
     },
     "fields": {
         "name": "Nama",
+        "status": "Status",
         "file": "Berkas",
-        "type": "Mengetik",
-        "publishDate": "mempublikasikan Tanggal",
-        "expirationDate": "Tanggal kadaluarsa",
+        "type": "Jenis",
+        "publishDate": "Tanggal Publikasi",
+        "expirationDate": "Tanggal Kedaluwarsa",
         "description": "Deskripsi",
         "accounts": "Akun",
-        "folder": "Direktori"
+        "folder": "Folder"
     },
     "links": {
         "accounts": "Akun",
-        "opportunities": "peluang",
-        "folder": "Direktori"
+        "opportunities": "Peluang",
+        "folder": "Folder",
+        "leads": "Prospek",
+        "contacts": "Kontak"
     },
     "options": {
         "status": {
             "Active": "Aktif",
-            "Draft": "Konsep",
-            "Expired": "kedaluwarsa",
+            "Draft": "Draf",
+            "Expired": "Kedaluwarsa",
             "Canceled": "Dibatalkan"
         },
         "type": {
             "Contract": "Kontrak",
-            "License Agreement": "Perjanjian lisensi"
+            "NDA": "Perjanjian Kerahasiaan (NDA)",
+            "EULA": "Perjanjian Lisensi Pengguna Akhir (EULA)",
+            "License Agreement": "Perjanjian Lisensi"
         }
     },
     "presetFilters": {
         "active": "Aktif",
-        "draft": "Konsep"
+        "draft": "Draf"
     }
 }

@@ -1,4 +1,9 @@
 {
+    "fields": {
+        "acceptanceStatus": "Status Penerimaan",
+        "acceptanceStatusMeetings": "Status Penerimaan (Rapat)",
+        "acceptanceStatusCalls": "Status Penerimaan (Panggilan)"
+    },
     "links": {
         "targetLists": "Daftar Target"
     }

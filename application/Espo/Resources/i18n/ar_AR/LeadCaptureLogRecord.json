@@ -2,13 +2,13 @@
     "fields": {
         "number": "رقم",
         "data": "بيانات",
-        "target": "استهداف",
-        "leadCapture": "القبض على الرصاص",
-        "createdAt": "دخلت في",
-        "isCreated": "يتم إنشاء الرصاص"
+        "target": "الهدف",
+        "leadCapture": "التقاط العملاء المحتملين",
+        "createdAt": "وقت الإدخال",
+        "isCreated": "تم إنشاء عميل محتمل"
     },
     "links": {
-        "leadCapture": "القبض على الرصاص",
-        "target": "استهداف"
+        "leadCapture": "التقاط العملاء المحتملين",
+        "target": "الهدف"
     }
 }

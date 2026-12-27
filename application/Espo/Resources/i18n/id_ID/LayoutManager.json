@@ -1,13 +1,58 @@
 {
     "fields": {
-        "width": "Lebar (%)",
+        "width": "Lebar",
         "link": "Tautan",
-        "align": "Rata"
+        "notSortable": "Tidak Dapat Diurutkan",
+        "align": "Perataan",
+        "panelName": "Nama Panel",
+        "style": "Gaya",
+        "sticked": "Tempelkan ke atas",
+        "isMuted": "Warna redup",
+        "isLarge": "Ukuran huruf besar",
+        "hidden": "Tersembunyi",
+        "noLabel": "Tanpa Label",
+        "dynamicLogicVisible": "Syarat agar panel terlihat",
+        "dynamicLogicStyled": "Syarat penerapan gaya",
+        "tabLabel": "Label Tab",
+        "tabBreak": "Pemisah Tab",
+        "noteText": "Teks Catatan",
+        "noteStyle": "Gaya Catatan"
     },
     "options": {
         "align": {
             "left": "Kiri",
             "right": "Kanan"
+        },
+        "style": {
+            "default": "Bawaan",
+            "success": "Berhasil",
+            "danger": "Bahaya",
+            "info": "Informasi",
+            "warning": "Peringatan",
+            "primary": "Utama"
         }
+    },
+    "labels": {
+        "New panel": "Panel baru",
+        "Layout": "Tata Letak"
+    },
+    "messages": {
+        "alreadyExists": "Tata letak `{name}` sudah ada.",
+        "createInfo": "Tata letak daftar khusus dapat digunakan oleh panel relasi.",
+        "cantBeEmpty": "Tata letak tidak boleh kosong.",
+        "fieldsIncompatible": "Kolom berikut tidak boleh berada dalam satu tata letak sekaligus. {fields}."
+    },
+    "tooltips": {
+        "noteText": "Teks yang akan ditampilkan di panel. Mendukung Markdown.",
+        "tabBreak": "Tab terpisah untuk panel ini dan semua panel berikutnya hingga pemisah tab selanjutnya.",
+        "noLabel": "Sembunyikan label kolom di bagian kepala tabel.",
+        "notSortable": "Nonaktifkan pengurutan berdasarkan kolom ini.",
+        "width": "Lebar kolom. Sebaiknya biarkan lebar satu kolom tidak ditentukan, biasanya kolom *Nama*.",
+        "sticked": "Panel akan menempel pada panel di atasnya tanpa jarak.",
+        "hiddenPanel": "Klik 'Tampilkan lebih banyak' untuk melihat panel.",
+        "panelStyle": "Warna panel.",
+        "dynamicLogicVisible": "Jika diatur, panel akan disembunyikan kecuali syarat terpenuhi.",
+        "dynamicLogicStyled": "Warna akan diterapkan jika syarat tertentu terpenuhi. Warna ditentukan oleh parameter *Gaya*.",
+        "link": "Jika dicentang, nilai kolom akan ditampilkan sebagai tautan ke tampilan detail catatan. Biasanya digunakan untuk kolom *Nama*."
     }
 }

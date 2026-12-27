@@ -1,0 +1,25 @@
+{
+    "labels": {
+        "Create OAuthProvider": "Buat Penyedia OAuth"
+    },
+    "fields": {
+        "isActive": "Aktif",
+        "clientId": "ID Klien",
+        "clientSecret": "Rahasia Klien",
+        "authorizationEndpoint": "Endpoint Otorisasi",
+        "tokenEndpoint": "Endpoint Token",
+        "authorizationRedirectUri": "URI Pengalihan Otorisasi",
+        "scopes": "Cakupan",
+        "scopeSeparator": "Pemisah Cakupan",
+        "hasAccessToken": "Memiliki Token Akses",
+        "authorizationPrompt": "Permintaan Otorisasi",
+        "authorizationParams": "Parameter Otorisasi",
+        "authorizationPkce": "Gunakan PKCE"
+    },
+    "links": {
+        "accounts": "Akun"
+    },
+    "tooltips": {
+        "authorizationParams": "Parameter kueri tambahan yang akan dikirim ke endpoint otorisasi. Tentukan dalam format JSON."
+    }
+}

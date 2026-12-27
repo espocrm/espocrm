@@ -1,0 +1,43 @@
+{
+    "labels": {
+        "Create OAuthClient": "تسجيل عميل OAuth"
+    },
+    "fields": {
+        "status": "الحالة",
+        "clientType": "نوع العميل",
+        "identifier": "معرّف العميل",
+        "redirectUris": "روابط إعادة التوجيه",
+        "scopes": "النطاقات"
+    },
+    "links": {
+        "secrets": "أسرار العميل"
+    },
+    "options": {
+        "clientType": {
+            "Confidential": "سري",
+            "Public": "عام"
+        },
+        "status": {
+            "Active": "نشط",
+            "Inactive": "غير نشط"
+        }
+    },
+    "strings": {
+        "allow": "السماح بالوصول",
+        "authorizationCodes": "رموز التفويض",
+        "accessTokens": "رموز الوصول",
+        "refreshTokens": "رموز التحديث",
+        "revoke": "إلغاء"
+    },
+    "scopeDescriptions": {
+        "Global": "الوصول إلى كل شيء.",
+        "GlobalAdmin": "الوصول إلى كل شيء (باستثناء الصلاحيات الإدارية).",
+        "Admin": "الوصول إلى الصلاحيات الإدارية."
+    },
+    "tooltips": {
+        "scopes": "نطاقات خاصة:\n\n- `Global` – يمنح جميع النطاقات الممكنة باستثناء Admin.\n- `Admin` – الصلاحيات الإدارية. ينطبق فقط على المستخدمين المسؤولين. إذا لم يكن لدى المستخدم المسؤول هذا النطاق، فستتم إزالة صلاحياته الإدارية."
+    },
+    "messages": {
+        "allowAccessInfo": "يرغب **{clientName}** في الوصول إلى **{applicationName}** باسم *{username}*. بمنح حق الوصول، ستسمح لـ {clientName} بالوصول إلى النطاقات المدرجة أدناه."
+    }
+}

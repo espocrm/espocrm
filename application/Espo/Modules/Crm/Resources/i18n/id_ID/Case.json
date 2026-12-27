@@ -1,39 +1,47 @@
 {
     "fields": {
         "name": "Nama",
-        "number": "Jumlah",
+        "number": "Nomor",
+        "status": "Status",
         "account": "Akun",
         "contact": "Kontak",
-        "contacts": "kontak",
+        "contacts": "Kontak",
         "priority": "Prioritas",
-        "type": "Mengetik",
+        "type": "Jenis",
         "description": "Deskripsi",
-        "lead": "Memimpin"
+        "inboundEmail": "Akun Email Grup",
+        "lead": "Prospek",
+        "attachments": "Lampiran",
+        "originalEmail": "Email Asli",
+        "isInternal": "Disembunyikan dari Portal"
     },
     "links": {
+        "inboundEmail": "Akun Email Grup",
         "account": "Akun",
-        "contact": "Kontak (Primer)",
-        "Contacts": "kontak",
-        "meetings": "rapat",
-        "calls": "panggilan",
-        "tasks": "tugas",
-        "emails": "email",
-        "articles": "Basis Pengetahuan Artikel",
-        "lead": "Memimpin"
+        "contact": "Kontak (Utama)",
+        "Contacts": "Kontak",
+        "meetings": "Rapat",
+        "calls": "Panggilan",
+        "tasks": "Tugas",
+        "emails": "Email",
+        "articles": "Artikel Basis Pengetahuan",
+        "lead": "Prospek",
+        "attachments": "Lampiran"
     },
     "options": {
         "status": {
             "New": "Baru",
-            "Assigned": "ditugaskan",
-            "Pending": "tertunda",
+            "Assigned": "Ditugaskan",
+            "Pending": "Tertunda",
             "Closed": "Tertutup",
             "Rejected": "Ditolak",
             "Duplicate": "Duplikat"
         },
         "priority": {
             "Low": "Rendah",
+            "Normal": "Normal",
             "High": "Tinggi",
-            "Urgent": "Penting"
+            "Urgent": "Mendesak"
         },
         "type": {
             "Question": "Pertanyaan",
@@ -42,14 +50,14 @@
         }
     },
     "labels": {
-        "Create Case": "Buat Case",
+        "Create Case": "Buat Kasus",
         "Close": "Tutup",
-        "Reject": "Menolak",
+        "Reject": "Tolak",
         "Closed": "Tertutup",
         "Rejected": "Ditolak"
     },
     "presetFilters": {
-        "open": "Buka",
+        "open": "Terbuka",
         "closed": "Tertutup"
     }
 }

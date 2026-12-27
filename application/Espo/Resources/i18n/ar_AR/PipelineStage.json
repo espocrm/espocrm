@@ -1,0 +1,13 @@
+{
+    "labels": {
+        "Create PipelineStage": "إنشاء مرحلة"
+    },
+    "fields": {
+        "order": "الترتيب",
+        "pipeline": "المسار",
+        "mappedStatus": "الحالة المقابلة"
+    },
+    "links": {
+        "pipeline": "المسار"
+    }
+}

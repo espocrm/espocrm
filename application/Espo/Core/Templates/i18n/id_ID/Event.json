@@ -1,5 +1,39 @@
 {
+    "fields": {
+        "parent": "Induk",
+        "dateStart": "Tanggal Mulai",
+        "dateEnd": "Tanggal Akhir",
+        "duration": "Durasi",
+        "status": "Status",
+        "reminders": "Pengingat",
+        "dateStartDate": "Tanggal Mulai (sepanjang hari)",
+        "dateEndDate": "Tanggal Akhir (sepanjang hari)",
+        "isAllDay": "Sepanjang Hari"
+    },
+    "links": {
+        "parent": "Induk"
+    },
+    "options": {
+        "status": {
+            "Planned": "Direncanakan",
+            "Held": "Terlaksana",
+            "Not Held": "Tidak Terlaksana"
+        }
+    },
     "labels": {
-        "Create {entityType}": "Buat {entityTypeTranslated}"
+        "Create {entityType}": "Buat {entityTypeTranslated}",
+        "Schedule {entityType}": "Jadwalkan {entityTypeTranslated}",
+        "Log {entityType}": "Catat {entityTypeTranslated}",
+        "Set Held": "Tandai Terlaksana",
+        "Set Not Held": "Tandai Tidak Terlaksana"
+    },
+    "massActions": {
+        "setHeld": "Tandai Terlaksana",
+        "setNotHeld": "Tandai Tidak Terlaksana"
+    },
+    "presetFilters": {
+        "planned": "Direncanakan",
+        "held": "Terlaksana",
+        "todays": "Hari ini"
     }
 }

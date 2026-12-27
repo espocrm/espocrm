@@ -1,0 +1,25 @@
+{
+    "fields": {
+        "hash": "التجزئة (Hash)",
+        "status": "الحالة",
+        "client": "العميل",
+        "user": "المستخدم",
+        "expiresAt": "تنتهي الصلاحية في",
+        "redirectUri": "رابط إعادة التوجيه",
+        "scopes": "النطاقات"
+    },
+    "links": {
+        "client": "العميل",
+        "user": "المستخدم"
+    },
+    "options": {
+        "status": {
+            "Active": "نشط",
+            "Revoked": "ملغى",
+            "Expired": "منتهي الصلاحية"
+        }
+    },
+    "massActions": {
+        "revoke": "إلغاء"
+    }
+}

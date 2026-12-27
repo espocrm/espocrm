@@ -1,9 +1,9 @@
 {
     "labels": {
-        "Create Lead": "إنشاء فرصة",
+        "Create Lead": "إنشاء عميل محتمل",
         "Create Contact": "إنشاء جهة اتصال",
-        "Add to Contact": "إضافة لقائمة المتصلين",
-        "Add to Lead": "أضف للفرصة",
+        "Add to Contact": "إضافة إلى جهة اتصال",
+        "Add to Lead": "إضافة إلى عميل محتمل",
         "Create Task": "إنشاء مهمة",
         "Create Case": "إنشاء تذكرة"
     },

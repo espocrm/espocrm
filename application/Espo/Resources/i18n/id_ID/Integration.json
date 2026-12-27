@@ -1,12 +1,26 @@
 {
     "fields": {
         "enabled": "Diaktifkan",
-        "clientId": "ID klien",
-        "clientSecret": "klien Rahasia",
-        "redirectUri": "redirect URI"
+        "clientId": "ID Klien",
+        "clientSecret": "Rahasia Klien",
+        "redirectUri": "URI Pengalihan",
+        "apiKey": "Kunci API",
+        "siteKey": "Kunci Situs",
+        "secretKey": "Kunci Rahasia",
+        "scoreThreshold": "Ambang Skor",
+        "mapId": "ID Peta"
+    },
+    "titles": {
+        "GoogleMaps": "Google Maps",
+        "GoogleReCaptcha": "Google reCAPTCHA"
     },
     "messages": {
         "selectIntegration": "Pilih integrasi dari menu.",
         "noIntegrations": "Tidak ada integrasi tersedia."
+    },
+    "help": {
+        "GoogleReCaptcha": "Dapatkan Kunci Situs dan Kunci Rahasia dari [Google](https://www.google.com/recaptcha/).",
+        "Google": "**Dapatkan kredensial OAuth 2.0 dari Google Developers Console.**\n\nKunjungi [Google Developers Console](https://console.developers.google.com/project) untuk memperoleh kredensial OAuth 2.0 seperti ID Klien dan Rahasia Klien yang dikenali oleh Google dan aplikasi EspoCRM.",
+        "GoogleMaps": "Dapatkan kunci API [di sini](https://developers.google.com/maps/documentation/javascript/get-api-key)."
     }
 }

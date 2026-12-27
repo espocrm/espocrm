@@ -1,7 +1,7 @@
 {
     "fields": {
         "team": "فريق",
-        "futureDays": "X أيام القادمة",
+        "futureDays": "الأيام الـ X القادمة",
         "useLastStage": "تجميع حسب آخر مرحلة وصلت"
     }
 }

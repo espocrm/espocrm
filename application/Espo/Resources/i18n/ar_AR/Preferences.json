@@ -2,49 +2,83 @@
     "fields": {
         "dateFormat": "صيغة التاريخ",
         "timeFormat": "صيغة الوقت",
-        "timeZone": "وحدة زمنية",
+        "timeZone": "المنطقة الزمنية",
         "weekStart": "اليوم الأول من الأسبوع",
-        "thousandSeparator": "ألف فاصل",
+        "thousandSeparator": "فاصل الآلاف",
         "decimalMark": "علامة عشرية",
         "defaultCurrency": "العملة الافتراضية",
         "currencyList": "قائمة العملات",
         "language": "لغة",
-        "exportDelimiter": "محدد الادخال من الخارج",
-        "receiveAssignmentEmailNotifications": "اشعارات البريد الإلكتروني على الاحالة",
-        "receiveMentionEmailNotifications": "إشعارات البريد الإلكتروني حول الإشارات في النشرات",
-        "receiveStreamEmailNotifications": "إشعارات البريد الإلكتروني حول المشاركات وتحديثات الحالة",
-        "assignmentNotificationsIgnoreEntityTypeList": "إخطارات التخصيص داخل التطبيق",
-        "assignmentEmailNotificationsIgnoreEntityTypeList": "إخطارات تعيين البريد الإلكتروني",
-        "autoFollowEntityTypeList": "المتابعة التلقائية العالمية",
+        "exportDelimiter": "فاصل التصدير",
+        "receiveAssignmentEmailNotifications": "إشعارات البريد الإلكتروني عند التعيين",
+        "receiveMentionEmailNotifications": "إشعارات البريد الإلكتروني حول الإشارات في المنشورات",
+        "receiveStreamEmailNotifications": "إشعارات البريد الإلكتروني حول المنشورات وتحديثات الحالة",
+        "assignmentNotificationsIgnoreEntityTypeList": "إشعارات التعيين داخل التطبيق",
+        "assignmentEmailNotificationsIgnoreEntityTypeList": "إشعارات التعيين عبر البريد الإلكتروني",
+        "reactionNotifications": "إشعارات داخل التطبيق حول التفاعلات",
+        "reactionNotificationsNotFollowed": "إشعارات حول التفاعلات للسجلات غير المتابَعة",
+        "notificationGrouping": "تجميع الإشعارات",
+        "notificationSound": "صوت الإشعار",
+        "autoFollowEntityTypeList": "المتابعة التلقائية العامة",
         "signature": "إمضاء البريد الإلكتروني",
         "dashboardTabList": "قائمة علامات التبويب",
         "tabList": "قائمة علامات التبويب",
         "defaultReminders": "التذكيرات الافتراضية",
+        "defaultRemindersTask": "التذكيرات الافتراضية للمهام",
         "theme": "المظهر",
-        "useCustomTabList": "قائمة علامة تبويب مخصصة",
+        "pageContentWidth": "عرض المحتوى",
+        "recordContentWidth": "عرض محتوى السجل",
+        "useCustomTabList": "قائمة علامات تبويب مخصصة",
+        "addCustomTabs": "إضافة علامات تبويب مخصصة",
         "emailReplyToAllByDefault": "الرد بالبريد الإلكتروني على الكل افتراضيًا",
-        "dashboardLayout": "مظهر الرئيسية",
+        "dashboardLayout": "تخطيط لوحة القيادة",
+        "dashboardLocked": "قفل لوحة القيادة",
         "emailReplyForceHtml": "الرد بالبريد الإلكتروني بتنسيق HTML",
-        "doNotFillAssignedUserIfNotRequired": "لا تملأ المستخدم المعين مسبقًا عند إنشاء السجل",
-        "followEntityOnStreamPost": "سجل المتابعة التلقائي بعد النشر في الدفق",
-        "followCreatedEntities": "السجلات التي تم إنشاؤها بالمتابعة التلقائية",
-        "followCreatedEntityTypeList": "تم إنشاء سجلات المتابعة التلقائية لأنواع كيانات معينة",
-        "emailUseExternalClient": "استخدم عميل بريد إلكتروني خارجي"
+        "doNotFillAssignedUserIfNotRequired": "عدم ملء المستخدم المعيَّن مسبقًا عند إنشاء السجل",
+        "followEntityOnStreamPost": "متابعة السجل تلقائيًا بعد النشر في الأحداث",
+        "followCreatedEntities": "متابعة السجلات المنشأة تلقائيًا",
+        "followCreatedEntityTypeList": "متابعة السجلات المنشأة لأنواع كيانات محددة تلقائيًا",
+        "followAsCollaborator": "المتابعة التلقائية عند الإضافة كمتعاون",
+        "emailUseExternalClient": "استخدام برنامج بريد إلكتروني خارجي",
+        "textSearchStoringDisabled": "تعطيل حفظ فلتر النص",
+        "calendarSlotDuration": "مدة الخانة الزمنية في التقويم",
+        "calendarScrollHour": "تمرير التقويم إلى الساعة"
     },
     "options": {
         "weekStart": {
             "0": "الأحد",
-            "1": "الإثنين"
+            "1": "الاثنين"
+        },
+        "pageContentWidth": {
+            "": "عادي",
+            "Wide": "عريض",
+            "Full": "كامل"
+        },
+        "recordContentWidth": {
+            "": "عادي",
+            "Wide": "عريض",
+            "Full": "كامل"
         }
     },
     "labels": {
         "Notifications": "الإشعارات",
         "User Interface": "واجهة المستخدم",
-        "Misc": "موسيقى",
-        "Locale": "محلي",
-        "Reset Dashboard to Default": "إعادة تعيين لوحة التحكم إلى الافتراضي"
+        "Misc": "متفرقات",
+        "Locale": "الإعدادات الإقليمية",
+        "Reset Dashboard to Default": "إعادة تعيين لوحة القيادة إلى الافتراضي"
     },
     "tooltips": {
-        "autoFollowEntityTypeList": "اتبع تلقائيًا جميع السجلات الجديدة (التي أنشأها أي مستخدم) لأنواع الكيانات المحددة. لتتمكن من رؤية المعلومات في الدفق وتلقي الإخطارات حول جميع السجلات في النظام."
+        "pageContentWidth": "الحد الأقصى لعرض منطقة المحتوى. يوفر العرض العادي سهولة أكبر في القراءة السريعة، بينما يسمح العرض العريض بعرض المزيد من الأعمدة في القوائم.",
+        "recordContentWidth": "الحد الأقصى لعرض منطقة تفاصيل السجل. يملأ العرض الكامل منطقة محتوى الصفحة بأكملها.",
+        "addCustomTabs": "إذا تم تحديده، فستُضاف علامات التبويب المخصصة إلى علامات التبويب الافتراضية. وإلا فستُستخدم علامات التبويب المخصصة بدلًا من الافتراضية.",
+        "autoFollowEntityTypeList": "متابعة جميع السجلات الجديدة (التي أنشأها أي مستخدم) من أنواع الكيانات المحددة تلقائيًا، لتتمكن من رؤية المعلومات في الأحداث وتلقي الإشعارات حول جميع السجلات في النظام.",
+        "doNotFillAssignedUserIfNotRequired": "عند إنشاء سجل جديد، لن يتم ملء المستخدم المعيَّن مسبقًا بالمستخدم الحالي. إذا كان حقل المستخدم المعيَّن مطلوبًا، فلن يكون لهذه المعلمة أي تأثير.",
+        "followCreatedEntities": "ستتم متابعة السجلات المنشأة تلقائيًا، بغض النظر عن المستخدم المعيَّنة له.",
+        "followCreatedEntityTypeList": "ستتم متابعة السجلات من أنواع الكيانات المحددة تلقائيًا، بغض النظر عن المستخدم المعيَّنة له. استخدم هذه المعلمة لمتابعة أنواع كيانات محددة فقط."
+    },
+    "tabFields": {
+        "label": "التسمية",
+        "iconClass": "الأيقونة",
+        "color": "اللون"
     }
 }

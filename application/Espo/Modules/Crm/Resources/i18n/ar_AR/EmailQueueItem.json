@@ -3,27 +3,27 @@
         "name": "الاسم",
         "status": "الحالة",
         "target": "الهدف",
-        "sentAt": "تاريخ الارسال",
+        "sentAt": "تاريخ الإرسال",
         "attemptCount": "المحاولات",
         "emailAddress": "البريد الإلكتروني",
-        "massEmail": "البريد الإلكتروني المتعدد",
-        "isTest": "تحت الاختبار"
+        "massEmail": "البريد الإلكتروني الجماعي",
+        "isTest": "اختباري"
     },
     "links": {
         "target": "الهدف",
-        "massEmail": "البريد الإلكتروني المتعدد"
+        "massEmail": "البريد الإلكتروني الجماعي"
     },
     "options": {
         "status": {
-            "Pending": "قيد النتظار",
-            "Sent": "ارسل",
+            "Pending": "قيد الانتظار",
+            "Sent": "تم الإرسال",
             "Failed": "فشل",
-            "Sending": "إرسال"
+            "Sending": "جارٍ الإرسال"
         }
     },
     "presetFilters": {
-        "pending": "قيد النتظار",
-        "sent": "ارسل",
+        "pending": "قيد الانتظار",
+        "sent": "تم الإرسال",
         "failed": "فشل"
     }
 }

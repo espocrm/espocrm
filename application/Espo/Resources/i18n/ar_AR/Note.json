@@ -4,31 +4,64 @@
         "attachments": "مرفقات",
         "targetType": "هدف",
         "teams": "فرق",
-        "users": "مستخدمين",
+        "users": "المستخدمون",
         "portals": "بوابات",
-        "type": "يكتب",
-        "isGlobal": "هو عالمي",
+        "type": "النوع",
+        "isGlobal": "عام",
         "isInternal": "داخلي (للمستخدمين الداخليين)",
-        "related": "متعلق ب",
-        "createdByGender": "تم إنشاؤها حسب الجنس",
+        "isPinned": "مثبّت",
+        "related": "مرتبط بـ",
+        "createdByGender": "جنس المُنشئ",
         "data": "بيانات",
         "number": "رقم"
     },
     "filters": {
         "all": "الكل",
-        "posts": "المشاركات",
-        "updates": "تحديثات"
+        "posts": "المنشورات",
+        "updates": "تحديثات",
+        "activity": "النشاط"
     },
     "options": {
+        "targetType": {
+            "self": "لنفسي",
+            "users": "المستخدمون",
+            "teams": "الفرق",
+            "all": "جميع المستخدمين الداخليين",
+            "portals": "مستخدمو البوابة"
+        },
         "type": {
-            "Post": "بريد"
+            "Post": "منشور",
+            "Create": "إنشاء",
+            "CreateRelated": "إنشاء مرتبط",
+            "Update": "تحديث",
+            "Status": "الحالة",
+            "Assign": "تعيين",
+            "Relate": "ربط",
+            "Unrelate": "فك الربط",
+            "EmailReceived": "بريد إلكتروني مستلم",
+            "EmailSent": "بريد إلكتروني مرسل"
         }
     },
+    "labels": {
+        "View Posts": "عرض المنشورات",
+        "View Attachments": "عرض المرفقات",
+        "View Activity": "عرض النشاط",
+        "Pin": "تثبيت",
+        "Unpin": "إلغاء التثبيت",
+        "Pinned": "مثبّت",
+        "Quote Reply": "الرد مع اقتباس"
+    },
     "messages": {
-        "writeMessage": "قم بكتابة رسالتك هنا"
+        "writeMessage": "قم بكتابة رسالتك هنا",
+        "pinnedMaxCountExceeded": "لا يمكن تثبيت المزيد من الملاحظات. الحد الأقصى المسموح به هو {count}."
     },
     "links": {
-        "superParent": "سوبر الوالد",
-        "related": "متعلق ب"
+        "portals": "البوابات",
+        "attachments": "المرفقات",
+        "superParent": "الأصل الأعلى",
+        "related": "مرتبط بـ"
+    },
+    "otherFields": {
+        "to": "إلى"
     }
 }

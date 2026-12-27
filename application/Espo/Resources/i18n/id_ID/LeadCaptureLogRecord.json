@@ -1,1 +1,14 @@
-{}
+{
+    "fields": {
+        "number": "Nomor",
+        "data": "Data",
+        "target": "Target",
+        "leadCapture": "Penjaringan Prospek",
+        "createdAt": "Dimasukkan Pada",
+        "isCreated": "Prospek Dibuat"
+    },
+    "links": {
+        "leadCapture": "Penjaringan Prospek",
+        "target": "Target"
+    }
+}

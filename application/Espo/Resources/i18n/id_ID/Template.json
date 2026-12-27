@@ -1,19 +1,54 @@
 {
     "fields": {
         "name": "Nama",
-        "body": "Tubuh",
-        "entityType": "Jenis entitas",
+        "body": "Isi",
+        "entityType": "Jenis Entitas",
+        "header": "Kepala Halaman",
+        "footer": "Kaki Halaman",
         "leftMargin": "Batas Kiri",
         "topMargin": "Batas Atas",
-        "rightMargin": "Batas kanan",
+        "rightMargin": "Batas Kanan",
         "bottomMargin": "Batas Bawah",
-        "printFooter": "cetak Footer",
-        "footerPosition": "Posisi Footer "
+        "printFooter": "Cetak Kaki Halaman",
+        "printHeader": "Cetak Kepala Halaman",
+        "footerPosition": "Posisi Kaki Halaman",
+        "headerPosition": "Posisi Kepala Halaman",
+        "variables": "Penanda Isian yang Tersedia",
+        "pageOrientation": "Orientasi Halaman",
+        "pageFormat": "Format Kertas",
+        "pageWidth": "Lebar Halaman (mm)",
+        "pageHeight": "Tinggi Halaman (mm)",
+        "fontFace": "Jenis Huruf",
+        "title": "Judul",
+        "style": "Gaya",
+        "status": "Status",
+        "filename": "Nama Berkas"
     },
     "labels": {
-        "Create Template": "Buat Template"
+        "Create Template": "Buat Templat"
+    },
+    "options": {
+        "status": {
+            "Active": "Aktif",
+            "Inactive": "Tidak Aktif"
+        },
+        "pageOrientation": {
+            "Portrait": "Tegak",
+            "Landscape": "Mendatar"
+        },
+        "pageFormat": {
+            "Custom": "Khusus"
+        },
+        "placeholders": {
+            "pagebreak": "Pemisah halaman",
+            "today": "Hari ini (tanggal)",
+            "now": "Sekarang (tanggal dan waktu)"
+        }
     },
     "tooltips": {
-        "footer": "Gunakan {PageNumber} untuk mencetak nomor halaman."
+        "body": "Lihat [dokumentasi](https://docs.espocrm.com/user-guide/printing-to-pdf/#templates).\n\nGunakan Tampilan Kode untuk mengedit markah dengan tepat.\n\nAtribut tag tambahan\n- `x-if`\n- `iterate`",
+        "filename": "Nama berkas opsional. Atribut entitas dapat digunakan sebagai penanda isian.\n\nPenanda isian tambahan\n- `{{today}}`\n\nContoh\n`Document_{{today}}_{{name}}`",
+        "footer": "Gunakan {pageNumber} untuk mencetak nomor halaman.",
+        "variables": "Salin dan tempel penanda isian yang diperlukan ke Kepala Halaman, Isi, atau Kaki Halaman."
     }
 }

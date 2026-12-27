@@ -2,28 +2,47 @@
     "fields": {
         "name": "الاسم",
         "roles": "الأدوار",
-        "assignmentPermission": "إذن التخصيص",
+        "assignmentPermission": "إذن التعيين",
         "userPermission": "إذن المستخدم",
+        "messagePermission": "إذن المراسلة",
         "portalPermission": "إذن البوابة",
-        "groupEmailAccountPermission": "إذن حساب البريد الإلكتروني الجماعي",
+        "groupEmailAccountPermission": "إذن حساب البريد الإلكتروني للمجموعة",
         "exportPermission": "إذن التصدير",
-        "massUpdatePermission": "إذن التحديث الشامل",
-        "followerManagementPermission": "إذن إدارة التابع",
-        "dataPrivacyPermission": "إذن خصوصية البيانات"
+        "massUpdatePermission": "إذن التحديث الجماعي",
+        "followerManagementPermission": "إذن إدارة المتابعين",
+        "dataPrivacyPermission": "إذن خصوصية البيانات",
+        "auditPermission": "إذن التدقيق",
+        "mentionPermission": "إذن الإشارة",
+        "userCalendarPermission": "إذن تقويم المستخدمين",
+        "lockPermission": "إذن القفل",
+        "data": "البيانات",
+        "fieldData": "بيانات الحقول"
     },
     "links": {
-        "users": "المستخدمين",
+        "users": "المستخدمون",
         "teams": "الفرق"
     },
     "tooltips": {
+        "lockPermission": "يسمح بقفل السجلات وإلغاء قفلها.",
+        "messagePermission": "يسمح بإرسال الرسائل إلى المستخدمين الآخرين.\n\n* الكل – يمكن الإرسال إلى الجميع\n* فريق – يمكن الإرسال إلى زملاء الفريق فقط\n* لا – لا يمكن الإرسال",
+        "assignmentPermission": "يسمح بتعيين السجلات للمستخدمين الآخرين.\n\n* الكل – بدون قيود\n* فريق – يمكن التعيين لزملاء الفريق فقط\n* لا – يمكن التعيين للنفس فقط",
+        "userPermission": "يسمح بعرض أحداث المستخدمين الآخرين. يسمح للمستخدمين بعرض مستويات الوصول التي يملكها المستخدمون الآخرون لسجلات محددة.",
+        "userCalendarPermission": "يسمح بعرض تقويمات المستخدمين الآخرين.",
+        "portalPermission": "الوصول إلى معلومات البوابة، وإمكانية نشر الرسائل لمستخدمي البوابة.",
+        "groupEmailAccountPermission": "الوصول إلى حسابات البريد الإلكتروني للمجموعة، وإمكانية إرسال رسائل البريد الإلكتروني من SMTP المجموعة.",
+        "exportPermission": "يسمح بتصدير السجلات.",
+        "massUpdatePermission": "إمكانية إجراء التحديث الجماعي للسجلات.",
         "followerManagementPermission": "يسمح بإدارة متابعي سجلات محددة.",
-        "dataPrivacyPermission": "يسمح لعرض ومحو البيانات الشخصية."
+        "dataPrivacyPermission": "يسمح بعرض البيانات الشخصية ومحوها.",
+        "auditPermission": "يسمح بعرض سجل التدقيق.",
+        "mentionPermission": "يسمح بالإشارة إلى المستخدمين الآخرين في الأحداث.\n\n* الكل – يمكن الإشارة إلى الجميع\n* فريق – يمكن الإشارة إلى زملاء الفريق فقط\n* لا – لا يمكن الإشارة"
     },
     "labels": {
-        "Access": "طريقة الدخول",
+        "Access": "الوصول",
         "Create Role": "إنشاء دور",
         "Scope Level": "مستوى النطاق",
-        "Field Level": "مستوي الخانات"
+        "Field Level": "مستوى الحقول",
+        "Baseline": "الأساس"
     },
     "options": {
         "accessList": {
@@ -35,8 +54,8 @@
             "all": "الكل",
             "team": "فريق",
             "account": "حساب",
-            "contact": "جهة إتصال",
-            "own": "ما يملكه",
+            "contact": "جهة اتصال",
+            "own": "الخاصة به",
             "no": "لا",
             "yes": "نعم",
             "not-set": "غير مضبوط"
@@ -46,10 +65,12 @@
         "read": "قراءة",
         "edit": "تعديل",
         "delete": "حذف",
-        "stream": "مشاركة في الاحداث",
+        "stream": "الأحداث",
         "create": "إنشاء"
     },
     "messages": {
-        "changesAfterClearCache": "سيتم تطبيق جميع التغييرات في التحكم في الدخول بعد مسح ذاكرة التخزين المؤقت."
+        "changesAfterClearCache": "سيتم تطبيق جميع التغييرات في التحكم في الدخول بعد مسح ذاكرة التخزين المؤقت.",
+        "cannotRemoveWithUsers": "لا يمكن إزالة الدور لأنه مرتبط بمستخدمين.",
+        "cannotRemoveWithTeams": "لا يمكن إزالة الدور لأنه مرتبط بفرق."
     }
 }

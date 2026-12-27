@@ -3,14 +3,15 @@
         "name": "الاسم",
         "version": "الإصدار",
         "description": "الوصف",
-        "isInstalled": "تم التنصيب",
+        "isInstalled": "مثبّتة",
         "checkVersionUrl": "عنوان URL لفحص الإصدارات الجديدة"
     },
     "labels": {
-        "Uninstall": "الغاء التثبيت",
+        "Uninstall": "إلغاء التثبيت",
         "Install": "تثبيت"
     },
     "messages": {
-        "uninstalled": "إضافة {name} تم إلغاء تثبيتها"
+        "uninstalled": "تم إلغاء تثبيت الإضافة {name}",
+        "fileExceedsMaxUploadSize": "يتجاوز حجم الملف الحد الأقصى لحجم الرفع {maxSize}. يمكنك زيادة `post_max_size` أو تثبيت الإضافة عبر CLI."
     }
 }

@@ -1,37 +1,84 @@
 {
     "fields": {
-        "dateFormat": "Format tanggal",
-        "timeFormat": "Format waktu",
-        "timeZone": "Zona waktu",
-        "weekStart": "Hari Pertama dalam satu minggu",
-        "decimalMark": "Tanda desimal",
-        "defaultCurrency": "Setelan mata uang",
-        "currencyList": "Daftar mata uang",
+        "dateFormat": "Format Tanggal",
+        "timeFormat": "Format Waktu",
+        "timeZone": "Zona Waktu",
+        "weekStart": "Hari Pertama dalam Seminggu",
+        "thousandSeparator": "Pemisah Ribuan",
+        "decimalMark": "Tanda Desimal",
+        "defaultCurrency": "Mata Uang Bawaan",
+        "currencyList": "Daftar Mata Uang",
         "language": "Bahasa",
         "exportDelimiter": "Pembatas Ekspor",
-        "receiveAssignmentEmailNotifications": "Menerima Pemberitahuan Email pada Tugas",
-        "autoFollowEntityTypeList": "Auto-Follow",
-        "signature": "email Signature",
-        "dashboardTabList": "Daftar tabel",
-        "tabList": "Daftar tabel",
-        "defaultReminders": "Atur Pengingat",
+        "receiveAssignmentEmailNotifications": "Pemberitahuan email saat penugasan",
+        "receiveMentionEmailNotifications": "Pemberitahuan email tentang sebutan dalam postingan",
+        "receiveStreamEmailNotifications": "Pemberitahuan email tentang postingan dan pembaruan status",
+        "assignmentNotificationsIgnoreEntityTypeList": "Pemberitahuan penugasan dalam aplikasi",
+        "assignmentEmailNotificationsIgnoreEntityTypeList": "Pemberitahuan penugasan melalui email",
+        "reactionNotifications": "Pemberitahuan reaksi dalam aplikasi",
+        "reactionNotificationsNotFollowed": "Pemberitahuan reaksi untuk catatan yang tidak diikuti",
+        "notificationGrouping": "Kelompokkan pemberitahuan",
+        "notificationSound": "Suara Pemberitahuan",
+        "autoFollowEntityTypeList": "Ikuti Otomatis secara Global",
+        "signature": "Tanda Tangan Email",
+        "dashboardTabList": "Daftar Tab",
+        "tabList": "Daftar Tab",
+        "defaultReminders": "Pengingat Bawaan",
+        "defaultRemindersTask": "Pengingat Bawaan untuk Tugas",
         "theme": "Tema",
-        "useCustomTabList": "Daftar Tabel Biasa",
-        "emailReplyToAllByDefault": "Email Balas ke Semua sebagai pengaturan"
+        "pageContentWidth": "Lebar Konten",
+        "recordContentWidth": "Lebar Konten Catatan",
+        "useCustomTabList": "Daftar Tab Khusus",
+        "addCustomTabs": "Tambahkan Tab Khusus",
+        "emailReplyToAllByDefault": "Jadikan Balas ke Semua sebagai pilihan bawaan untuk email",
+        "dashboardLayout": "Tata Letak Dasbor",
+        "dashboardLocked": "Kunci Dasbor",
+        "emailReplyForceHtml": "Balas Email dalam HTML",
+        "doNotFillAssignedUserIfNotRequired": "Jangan isi otomatis pengguna yang ditugaskan saat membuat catatan",
+        "followEntityOnStreamPost": "Ikuti catatan secara otomatis setelah mengirim postingan di Aliran",
+        "followCreatedEntities": "Ikuti otomatis catatan yang dibuat",
+        "followCreatedEntityTypeList": "Ikuti otomatis catatan yang dibuat untuk jenis entitas tertentu",
+        "followAsCollaborator": "Ikuti otomatis saat ditambahkan sebagai kolaborator",
+        "emailUseExternalClient": "Gunakan aplikasi email eksternal",
+        "textSearchStoringDisabled": "Nonaktifkan penyimpanan filter teks",
+        "calendarSlotDuration": "Durasi Slot Kalender",
+        "calendarScrollHour": "Gulir Kalender ke Jam"
     },
     "options": {
         "weekStart": {
             "0": "Minggu",
             "1": "Senin"
+        },
+        "pageContentWidth": {
+            "": "Normal",
+            "Wide": "Lebar",
+            "Full": "Penuh"
+        },
+        "recordContentWidth": {
+            "": "Normal",
+            "Wide": "Lebar",
+            "Full": "Penuh"
         }
     },
     "labels": {
-        "Notifications": "pemberitahuan",
-        "User Interface": "Antarmuka pengguna",
+        "Notifications": "Pemberitahuan",
+        "User Interface": "Antarmuka Pengguna",
         "Misc": "Lain-lain",
-        "Locale": "lokal"
+        "Locale": "Bahasa dan Wilayah",
+        "Reset Dashboard to Default": "Pulihkan Dasbor Bawaan"
     },
     "tooltips": {
-        "autoFollowEntityTypeList": "Pengguna secara otomatis akan mengikuti semua catatan baru jenis entitas yang dipilih, akan melihat informasi yang mengalir dan menerima pemberitahuan."
+        "pageContentWidth": "Lebar maksimum area konten. Opsi Normal memudahkan pembacaan sekilas, sedangkan Lebar memungkinkan lebih banyak kolom ditampilkan dalam daftar.",
+        "recordContentWidth": "Lebar maksimum area tampilan detail catatan. Opsi Penuh menggunakan seluruh area konten halaman.",
+        "addCustomTabs": "Jika dicentang, tab khusus akan ditambahkan setelah tab bawaan. Jika tidak, tab khusus akan menggantikan tab bawaan.",
+        "autoFollowEntityTypeList": "Ikuti otomatis SEMUA catatan baru yang dibuat oleh siapa pun untuk jenis entitas yang dipilih. Anda dapat melihat informasi di aliran dan menerima pemberitahuan tentang semua catatan dalam sistem.",
+        "doNotFillAssignedUserIfNotRequired": "Saat membuat catatan baru, nama Anda tidak akan otomatis diisikan sebagai pengguna yang ditugaskan. Parameter ini tidak berpengaruh jika kolom pengguna yang ditugaskan wajib diisi.",
+        "followCreatedEntities": "Catatan yang dibuat akan otomatis diikuti, siapa pun yang ditugaskan.",
+        "followCreatedEntityTypeList": "Catatan untuk jenis entitas yang dipilih akan otomatis diikuti, siapa pun yang ditugaskan. Gunakan parameter ini untuk mengikuti jenis entitas tertentu saja."
+    },
+    "tabFields": {
+        "label": "Label",
+        "iconClass": "Ikon",
+        "color": "Warna"
     }
 }

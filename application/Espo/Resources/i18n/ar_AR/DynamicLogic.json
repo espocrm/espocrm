@@ -1,31 +1,36 @@
 {
     "labels": {
-        "Field": "خانة"
+        "Field": "الحقل"
     },
     "options": {
         "operators": {
             "equals": "يساوي",
-            "notEquals": "لا تُساوي",
+            "notEquals": "لا يساوي",
             "greaterThan": "أكبر من",
             "lessThan": "أقل من",
-            "greaterThanOrEquals": "أكبر من أو تُساوي",
-            "lessThanOrEquals": "أقل من أو تُساوي",
+            "greaterThanOrEquals": "أكبر من أو يساوي",
+            "lessThanOrEquals": "أقل من أو يساوي",
             "in": "في",
-            "notIn": "لا تحتوي",
-            "inPast": "في السابق",
+            "notIn": "ليس في",
+            "inPast": "في الماضي",
             "inFuture": "في المستقبل",
-            "isToday": "في اليوم",
-            "isTrue": "حقيقي",
+            "isToday": "اليوم",
+            "isTrue": "صحيح",
             "isFalse": "خاطئ",
             "isEmpty": "فارغ",
-            "isNotEmpty": "ليس فارغاً",
+            "isNotEmpty": "ليس فارغًا",
             "contains": "يحتوي",
             "has": "يحتوي",
             "notContains": "لا يحتوي",
             "notHas": "لا يحتوي",
-            "startsWith": "ابدا ب",
+            "startsWith": "يبدأ بـ",
             "endsWith": "ينتهي بـ",
-            "matches": "المطابقات (reg exp)"
+            "matches": "يطابق (تعبير نمطي)"
         }
+    },
+    "fields": {
+        "localField": "الحقل المحلي",
+        "foreignField": "الحقل المرتبط",
+        "matchRequired": "المطابقة مطلوبة"
     }
 }

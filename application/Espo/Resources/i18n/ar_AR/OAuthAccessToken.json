@@ -1,0 +1,27 @@
+{
+    "fields": {
+        "identifier": "المعرّف",
+        "status": "الحالة",
+        "client": "العميل",
+        "user": "المستخدم",
+        "expiresAt": "تنتهي الصلاحية في",
+        "scopes": "النطاقات"
+    },
+    "links": {
+        "client": "العميل",
+        "user": "المستخدم"
+    },
+    "options": {
+        "status": {
+            "Active": "نشط",
+            "Revoked": "ملغى",
+            "Expired": "منتهي الصلاحية"
+        }
+    },
+    "massActions": {
+        "revoke": "إلغاء"
+    },
+    "messages": {
+        "massRevokeDone": "تم إلغاء {count}"
+    }
+}

@@ -4,14 +4,20 @@
         "week": "Minggu",
         "agendaWeek": "Minggu",
         "day": "Hari",
-        "agendaDay": "Hari"
+        "agendaDay": "Hari",
+        "timeline": "Linimasa"
     },
     "labels": {
         "Today": "Hari ini",
-        "Create": "Membuat",
+        "Create": "Buat",
         "Shared": "Bersama",
-        "Add User": "Tambahkan pengguna",
-        "current": "arus",
-        "time": "waktu"
+        "Add User": "Tambah Pengguna",
+        "current": "saat ini",
+        "time": "waktu",
+        "User List": "Daftar Pengguna",
+        "View Calendar": "Lihat Kalender",
+        "Create Shared View": "Buat Tampilan Bersama",
+        "Edit Shared View": "Edit Tampilan Bersama",
+        "Shared Mode Options": "Opsi Mode Bersama"
     }
 }

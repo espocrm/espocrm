@@ -1,11 +1,20 @@
 {
+    "fields": {
+        "exportPermission": "Izin Ekspor",
+        "massUpdatePermission": "Izin Pembaruan Massal",
+        "data": "Data",
+        "fieldData": "Data Kolom"
+    },
     "links": {
-        "users": "pengguna"
+        "users": "Pengguna"
     },
     "labels": {
         "Access": "Akses",
-        "Create PortalRole": "Buat Portal Peran",
-        "Scope Level": "lingkup Tingkat",
+        "Create PortalRole": "Buat Peran Portal",
+        "Scope Level": "Tingkat Cakupan",
         "Field Level": "Tingkat Kolom"
+    },
+    "messages": {
+        "cannotRemoveWithUsers": "Peran tidak dapat dihapus karena masih digunakan oleh pengguna."
     }
 }

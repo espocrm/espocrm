@@ -5,7 +5,7 @@
         "EmailTemplates": "قوالب البريد الإلكتروني"
     },
     "fields": {
-        "order": "ترتيب",
+        "order": "الترتيب",
         "childList": "قائمة فرعية"
     },
     "links": {

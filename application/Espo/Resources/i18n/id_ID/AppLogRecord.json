@@ -1,0 +1,15 @@
+{
+    "fields": {
+        "message": "Pesan",
+        "code": "Kode",
+        "level": "Tingkat",
+        "exceptionClass": "Kelas Pengecualian",
+        "file": "Berkas",
+        "line": "Baris",
+        "requestMethod": "Metode Permintaan",
+        "requestResourcePath": "Jalur Sumber Daya Permintaan"
+    },
+    "presetFilters": {
+        "errors": "Kesalahan"
+    }
+}

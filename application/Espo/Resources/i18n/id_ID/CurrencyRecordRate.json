@@ -1,0 +1,15 @@
+{
+    "labels": {
+        "Create CurrencyRecordRate": "Buat Kurs"
+    },
+    "fields": {
+        "record": "Mata Uang",
+        "baseCode": "Mata Uang Dasar",
+        "date": "Tanggal",
+        "rate": "Kurs",
+        "number": "Nomor"
+    },
+    "links": {
+        "record": "Mata Uang"
+    }
+}

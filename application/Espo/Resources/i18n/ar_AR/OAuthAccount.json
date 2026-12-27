@@ -1,1 +1,16 @@
-{}
+{
+    "labels": {
+        "Create OAuthAccount": "إنشاء حساب OAuth",
+        "Connection": "الاتصال"
+    },
+    "fields": {
+        "provider": "المزود",
+        "hasAccessToken": "لديه رمز وصول",
+        "user": "المستخدم",
+        "providerIsActive": "المزود نشط",
+        "data": "البيانات"
+    },
+    "links": {
+        "provider": "المزود"
+    }
+}

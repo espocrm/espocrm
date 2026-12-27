@@ -1,33 +1,39 @@
 {
     "fields": {
-        "name": "إسم",
+        "name": "الاسم",
         "logo": "شعار",
         "companyLogo": "شعار",
         "url": "رابط",
-        "portalRoles": "البوابات",
+        "portalRoles": "الأدوار",
         "isActive": "نشط",
-        "isDefault": "إفتراضي",
+        "isDefault": "افتراضي",
         "tabList": "قائمة علامات التبويب",
-        "quickCreateList": "إنشاء سريع للقائمة",
+        "applicationName": "اسم التطبيق",
+        "quickCreateList": "قائمة الإنشاء السريع",
         "theme": "المظهر",
         "language": "لغة",
-        "dashboardLayout": "مظهرالرئيسية",
+        "dashboardLayout": "تخطيط لوحة القيادة",
         "dateFormat": "صيغة التاريخ",
         "timeFormat": "صيغة الوقت",
         "timeZone": "المنطقة الزمنية",
-        "weekStart": "أول ايام الإسبوع",
-        "defaultCurrency": "العملة الإفتراضية",
+        "weekStart": "أول أيام الأسبوع",
+        "defaultCurrency": "العملة الافتراضية",
         "layoutSet": "مجموعة التخطيط",
-        "customUrl": "رابط العميل",
-        "customId": "معرف مخصص"
+        "authenticationProvider": "مزود المصادقة",
+        "customUrl": "رابط مخصص",
+        "customId": "معرف مخصص",
+        "authTokenLifetime": "مدة صلاحية رمز المصادقة (بالساعات)",
+        "authTokenMaxIdleTime": "الحد الأقصى لمدة خمول رمز المصادقة (بالساعات)"
     },
     "links": {
-        "users": "المستخدمين",
+        "users": "المستخدمون",
         "portalRoles": "الأدوار",
         "layoutSet": "مجموعة التخطيط",
+        "authenticationProvider": "مزود المصادقة",
         "notes": "الملاحظات"
     },
     "tooltips": {
+        "layoutSet": "يوفر إمكانية استخدام تخطيطات تختلف عن التخطيطات القياسية.",
         "portalRoles": "سيتم تطبيق أدوار البوابة المحددة على جميع مستخدمي هذه البوابة."
     },
     "labels": {

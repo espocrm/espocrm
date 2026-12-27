@@ -1,0 +1,14 @@
+{
+    "fields": {
+        "activityStatusList": "Status Kegiatan",
+        "historyStatusList": "Status Riwayat",
+        "completedStatusList": "Status Selesai",
+        "canceledStatusList": "Status Dibatalkan"
+    },
+    "tooltips": {
+        "activityStatusList": "Nilai status yang menentukan bahwa catatan kegiatan harus ditampilkan di panel Kegiatan dan dianggap masih berlaku.",
+        "historyStatusList": "Nilai status yang menentukan bahwa catatan kegiatan harus ditampilkan di panel Riwayat.",
+        "completedStatusList": "Nilai status yang menandakan kegiatan telah selesai.",
+        "canceledStatusList": "Nilai status yang menandakan kegiatan dibatalkan dan tidak akan diperhitungkan dalam rentang waktu luang atau sibuk."
+    }
+}

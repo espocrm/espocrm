@@ -1,11 +1,12 @@
 {
     "layouts": {
-        "detailConvert": "تحويل الفرصة",
+        "detailConvert": "تحويل العميل المحتمل",
         "listForAccount": "قائمة (للحساب)",
-        "listForContact": "قائمة (للاتصال)"
+        "listForContact": "قائمة (لجهة الاتصال)"
     },
     "templates": {
         "invitation": "رسالة دعوة",
+        "cancellation": "إلغاء",
         "reminder": "تذكير"
     }
 }

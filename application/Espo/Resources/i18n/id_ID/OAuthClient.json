@@ -1,0 +1,43 @@
+{
+    "labels": {
+        "Create OAuthClient": "Daftarkan Klien OAuth"
+    },
+    "fields": {
+        "status": "Status",
+        "clientType": "Jenis Klien",
+        "identifier": "ID Klien",
+        "redirectUris": "URI Pengalihan",
+        "scopes": "Cakupan"
+    },
+    "links": {
+        "secrets": "Rahasia Klien"
+    },
+    "options": {
+        "clientType": {
+            "Confidential": "Rahasia",
+            "Public": "Publik"
+        },
+        "status": {
+            "Active": "Aktif",
+            "Inactive": "Tidak Aktif"
+        }
+    },
+    "strings": {
+        "allow": "Izinkan Akses",
+        "authorizationCodes": "Kode Otorisasi",
+        "accessTokens": "Token Akses",
+        "refreshTokens": "Token Penyegaran",
+        "revoke": "Cabut"
+    },
+    "scopeDescriptions": {
+        "Global": "Akses ke semua fitur.",
+        "GlobalAdmin": "Akses ke semua fitur kecuali fungsi administrasi.",
+        "Admin": "Akses ke fungsi administrasi."
+    },
+    "tooltips": {
+        "scopes": "Cakupan khusus\n\n- `Global` – Memberikan semua cakupan yang tersedia kecuali Admin.\n- `Admin` – Fungsi administrasi. Hanya berlaku bagi administrator. Administrator yang tidak memiliki cakupan ini akan kehilangan fungsi administrasinya."
+    },
+    "messages": {
+        "allowAccessInfo": "**{clientName}** ingin mengakses **{applicationName}** sebagai *{username}*. Dengan memberikan izin, Anda mengizinkan {clientName} mengakses cakupan yang tercantum di bawah ini."
+    }
+}

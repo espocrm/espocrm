@@ -1,1 +1,20 @@
-{}
+{
+    "labels": {
+        "Create AddressCountry": "إنشاء دولة للعناوين",
+        "Populate": "ملء القائمة"
+    },
+    "fields": {
+        "code": "الرمز",
+        "isPreferred": "مفضلة"
+    },
+    "tooltips": {
+        "code": "رمز ISO 3166-1 alpha-2.",
+        "isPreferred": "تظهر الدول المفضلة أولًا في قائمة الاختيار."
+    },
+    "messages": {
+        "confirmPopulateDefaults": "سيتم حذف جميع الدول الموجودة وإنشاء قائمة الدول الافتراضية. لن يكون من الممكن التراجع عن هذه العملية.\n\nهل أنت متأكد؟"
+    },
+    "strings": {
+        "populateDefaults": "الملء بقائمة الدول الافتراضية"
+    }
+}

@@ -2,47 +2,50 @@
     "fields": {
         "name": "Nama",
         "parent": "Induk",
-        "dateStart": "Tanggal mulai",
-        "dateEnd": "Tanggal akhir",
+        "status": "Status",
+        "dateStart": "Tanggal Mulai",
+        "dateEnd": "Tanggal Akhir",
         "direction": "Arah",
-        "duration": "Lamanya",
+        "duration": "Durasi",
         "description": "Deskripsi",
-        "users": "pengguna",
-        "contacts": "kontak",
-        "leads": "memimpin",
-        "reminders": "pengingat",
-        "account": "Rekening"
+        "users": "Pengguna",
+        "contacts": "Kontak",
+        "leads": "Prospek",
+        "reminders": "Pengingat",
+        "account": "Akun",
+        "acceptanceStatus": "Status Penerimaan",
+        "uid": "UID"
     },
     "options": {
         "status": {
-            "Planned": "Berencana",
-            "Held": "diadakan",
-            "Not Held": "tidak Dimiliki"
+            "Planned": "Direncanakan",
+            "Held": "Terlaksana",
+            "Not Held": "Tidak Terlaksana"
         },
         "direction": {
             "Outbound": "Keluar",
             "Inbound": "Masuk"
         },
         "acceptanceStatus": {
-            "None": "tak satupun",
-            "Accepted": "diterima",
-            "Declined": "ditolak",
-            "Tentative": "Sementara"
+            "None": "Tidak Ada",
+            "Accepted": "Diterima",
+            "Declined": "Ditolak",
+            "Tentative": "Belum Pasti"
         }
     },
     "massActions": {
-        "setHeld": "set Dimiliki",
-        "setNotHeld": "Set Tidak Dimiliki"
+        "setHeld": "Tandai Terlaksana",
+        "setNotHeld": "Tandai Tidak Terlaksana"
     },
     "labels": {
         "Create Call": "Buat Panggilan",
-        "Set Held": "set Dimiliki",
-        "Set Not Held": "Set Tidak Dimiliki",
-        "Send Invitations": "Mengirim undangan"
+        "Set Held": "Tandai Terlaksana",
+        "Set Not Held": "Tandai Tidak Terlaksana",
+        "Send Invitations": "Kirim Undangan"
     },
     "presetFilters": {
-        "planned": "Berencana",
-        "held": "diadakan",
-        "todays": "hari ini"
+        "planned": "Direncanakan",
+        "held": "Terlaksana",
+        "todays": "Hari ini"
     }
 }

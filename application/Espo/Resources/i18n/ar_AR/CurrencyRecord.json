@@ -1,0 +1,20 @@
+{
+    "fields": {
+        "code": "الرمز",
+        "status": "الحالة",
+        "label": "التسمية",
+        "symbol": "رمز العملة",
+        "isBase": "أساسية",
+        "rate": "سعر الصرف",
+        "rateDate": "تاريخ سعر الصرف"
+    },
+    "links": {
+        "rates": "أسعار الصرف"
+    },
+    "options": {
+        "status": {
+            "Active": "نشطة",
+            "Inactive": "غير نشطة"
+        }
+    }
+}

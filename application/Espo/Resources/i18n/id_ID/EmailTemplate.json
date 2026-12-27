@@ -1,20 +1,40 @@
 {
     "fields": {
         "name": "Nama",
-        "isHtml": "Apakah Html",
+        "status": "Status",
+        "isHtml": "HTML",
         "body": "Isi",
-        "subject": "Subyek",
-        "attachments": "lampiran",
-        "oneOff": "Satu-off",
-        "insertField": "Insert kolom"
+        "subject": "Subjek",
+        "attachments": "Lampiran",
+        "oneOff": "Sekali Pakai",
+        "category": "Kategori",
+        "insertField": "Penanda Isian"
     },
     "labels": {
-        "Create EmailTemplate": "Buat Template Email"
+        "Create EmailTemplate": "Buat Templat Email",
+        "Info": "Informasi",
+        "Available placeholders": "Penanda Isian yang Tersedia"
+    },
+    "options": {
+        "status": {
+            "Active": "Aktif",
+            "Inactive": "Tidak Aktif"
+        }
+    },
+    "messages": {
+        "infoText": "Penanda isian yang tersedia\n\n{optOutUrl} &#8211; URL untuk tautan berhenti berlangganan\n\n{optOutLink} &#8211; tautan berhenti berlangganan."
     },
     "tooltips": {
-        "oneOff": "Periksa apakah Anda akan menggunakan template ini hanya sekali. Misalnya. untuk Mass Email."
+        "oneOff": "Centang jika templat ini hanya akan digunakan sekali, misalnya untuk email massal."
     },
     "presetFilters": {
-        "actual": "Aktual"
+        "actual": "Aktif"
+    },
+    "placeholderTexts": {
+        "today": "Tanggal hari ini",
+        "now": "Tanggal dan waktu saat ini",
+        "currentYear": "Tahun Ini",
+        "optOutUrl": "URL untuk tautan berhenti berlangganan",
+        "optOutLink": "tautan berhenti berlangganan"
     }
 }

@@ -1,6 +1,12 @@
 {
     "layouts": {
-        "detailConvert": "mengkonversi Timbal",
-        "listForAccount": "Daftar (untuk Account)"
+        "detailConvert": "Konversi Prospek",
+        "listForAccount": "Daftar (untuk Akun)",
+        "listForContact": "Daftar (untuk Kontak)"
+    },
+    "templates": {
+        "invitation": "Undangan",
+        "cancellation": "Pembatalan",
+        "reminder": "Pengingat"
     }
 }

@@ -1,0 +1,22 @@
+{
+    "labels": {
+        "Create Pipeline": "Buat Alur Penjualan"
+    },
+    "fields": {
+        "order": "Urutan",
+        "status": "Status",
+        "entityType": "Jenis Entitas",
+        "field": "Kolom",
+        "isAvailableForAll": "Tersedia untuk Semua",
+        "color": "Warna"
+    },
+    "links": {
+        "stages": "Tahap"
+    },
+    "options": {
+        "status": {
+            "Active": "Aktif",
+            "Inactive": "Tidak Aktif"
+        }
+    }
+}

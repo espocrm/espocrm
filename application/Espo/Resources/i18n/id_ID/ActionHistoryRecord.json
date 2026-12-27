@@ -1,1 +1,30 @@
-{}
+{
+    "fields": {
+        "user": "Pengguna",
+        "action": "Tindakan",
+        "createdAt": "Tanggal",
+        "userType": "Jenis Pengguna",
+        "target": "Target",
+        "targetType": "Jenis Target",
+        "authToken": "Token Autentikasi",
+        "ipAddress": "Alamat IP",
+        "authLogRecord": "Catatan Log Autentikasi"
+    },
+    "links": {
+        "authToken": "Token Autentikasi",
+        "authLogRecord": "Catatan Log Autentikasi",
+        "user": "Pengguna",
+        "target": "Target"
+    },
+    "presetFilters": {
+        "onlyMy": "Hanya Milik Saya"
+    },
+    "options": {
+        "action": {
+            "read": "Baca",
+            "update": "Perbarui",
+            "delete": "Hapus",
+            "create": "Buat"
+        }
+    }
+}

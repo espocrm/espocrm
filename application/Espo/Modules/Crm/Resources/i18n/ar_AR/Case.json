@@ -4,26 +4,28 @@
         "number": "الرقم",
         "status": "الحالة",
         "account": "حساب",
-        "contact": "جهة إتصال",
-        "contacts": "جهات إتصال",
+        "contact": "جهة اتصال",
+        "contacts": "جهات اتصال",
         "priority": "الأولوية",
         "type": "نوع",
         "description": "الوصف",
         "inboundEmail": "حساب البريد الإلكتروني للمجموعة",
-        "lead": "فرصة",
-        "attachments": "مرفقات"
+        "lead": "العميل المحتمل",
+        "attachments": "مرفقات",
+        "originalEmail": "البريد الإلكتروني الأصلي",
+        "isInternal": "مخفية عن البوابة"
     },
     "links": {
         "inboundEmail": "حساب البريد الإلكتروني للمجموعة",
         "account": "حساب",
-        "contact": "جهة الاتصال (المبدئية)",
-        "Contacts": "جهات الإتصال",
-        "meetings": "إجتماعات",
+        "contact": "جهة الاتصال (الأساسية)",
+        "Contacts": "جهات الاتصال",
+        "meetings": "اجتماعات",
         "calls": "المكالمات",
         "tasks": "المهام",
         "emails": "رسائل البريد الإلكتروني",
-        "articles": "مقالات قاعدة المعلومات",
-        "lead": "فرصة",
+        "articles": "مقالات قاعدة المعرفة",
+        "lead": "العميل المحتمل",
         "attachments": "مرفقات"
     },
     "options": {
@@ -31,15 +33,15 @@
             "New": "جديد",
             "Assigned": "تم التعيين",
             "Pending": "معلق",
-            "Closed": "تم الإنتهاء",
+            "Closed": "مغلقة",
             "Rejected": "مرفوض",
             "Duplicate": "مكرر"
         },
         "priority": {
-            "Low": "ضعيف",
-            "Normal": "عادي",
-            "High": "مرتفع",
-            "Urgent": "ضروري"
+            "Low": "منخفضة",
+            "Normal": "عادية",
+            "High": "مرتفعة",
+            "Urgent": "عاجلة"
         },
         "type": {
             "Question": "سؤال",
@@ -49,13 +51,13 @@
     },
     "labels": {
         "Create Case": "إنشاء تذكرة",
-        "Close": "غلق",
+        "Close": "إغلاق",
         "Reject": "رفض",
-        "Closed": "تم الإنتهاء",
+        "Closed": "مغلقة",
         "Rejected": "مرفوض"
     },
     "presetFilters": {
         "open": "مفتوح",
-        "closed": "تم الإنتهاء"
+        "closed": "مغلقة"
     }
 }

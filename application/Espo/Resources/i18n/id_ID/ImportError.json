@@ -1,0 +1,24 @@
+{
+    "fields": {
+        "type": "Jenis",
+        "validationFailures": "Kegagalan Validasi",
+        "import": "Impor",
+        "rowIndex": "Indeks Baris",
+        "exportRowIndex": "Indeks Baris Ekspor",
+        "lineNumber": "Nomor Baris",
+        "exportLineNumber": "Nomor Baris Ekspor",
+        "row": "Baris",
+        "entityType": "Jenis Entitas"
+    },
+    "options": {
+        "type": {
+            "Validation": "Validasi",
+            "Access": "Akses",
+            "Not-Found": "Tidak Ditemukan"
+        }
+    },
+    "tooltips": {
+        "lineNumber": "Nomor baris dalam CSV asli.",
+        "exportLineNumber": "Nomor baris dalam CSV hasil ekspor."
+    }
+}

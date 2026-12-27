@@ -1,1 +1,36 @@
-{}
+{
+    "labels": {
+        "Field": "Kolom"
+    },
+    "options": {
+        "operators": {
+            "equals": "Sama dengan",
+            "notEquals": "Tidak sama dengan",
+            "greaterThan": "Lebih besar dari",
+            "lessThan": "Kurang dari",
+            "greaterThanOrEquals": "Lebih besar dari atau sama dengan",
+            "lessThanOrEquals": "Kurang dari atau sama dengan",
+            "in": "Termasuk dalam",
+            "notIn": "Tidak Termasuk dalam",
+            "inPast": "Sudah Berlalu",
+            "inFuture": "Akan Datang",
+            "isToday": "Hari Ini",
+            "isTrue": "Benar",
+            "isFalse": "Salah",
+            "isEmpty": "Kosong",
+            "isNotEmpty": "Tidak Kosong",
+            "contains": "Mengandung",
+            "has": "Mengandung",
+            "notContains": "Tidak Mengandung",
+            "notHas": "Tidak Mengandung",
+            "startsWith": "Dimulai dengan",
+            "endsWith": "Berakhir dengan",
+            "matches": "Cocok dengan (ekspresi reguler)"
+        }
+    },
+    "fields": {
+        "localField": "Kolom Lokal",
+        "foreignField": "Kolom Terkait",
+        "matchRequired": "Harus Cocok"
+    }
+}

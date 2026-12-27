@@ -1,0 +1,13 @@
+{
+    "fields": {
+        "event": "Peristiwa",
+        "target": "Target",
+        "data": "Data",
+        "isProcessed": "Sudah Diproses",
+        "user": "Pengguna"
+    },
+    "links": {
+        "target": "Target",
+        "user": "Pengguna"
+    }
+}

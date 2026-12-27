@@ -5,8 +5,9 @@
         "Invalid": "غير صالح"
     },
     "fields": {
-        "optOut": "انسحبت",
-        "invalid": "غير صالح"
+        "optOut": "تم إلغاء الاشتراك",
+        "invalid": "غير صالح",
+        "lower": "الاسم بأحرف صغيرة"
     },
     "presetFilters": {
         "orphan": "يتيم"

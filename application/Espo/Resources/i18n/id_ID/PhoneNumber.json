@@ -1,0 +1,11 @@
+{
+    "fields": {
+        "type": "Jenis",
+        "optOut": "Berhenti Berlangganan",
+        "invalid": "Tidak Valid",
+        "numeric": "Nilai Numerik"
+    },
+    "presetFilters": {
+        "orphan": "Tanpa Induk"
+    }
+}

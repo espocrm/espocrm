@@ -1,39 +1,39 @@
 {
     "fields": {
-        "parent": "الأبوين",
+        "parent": "الأصل",
         "dateStart": "تاريخ البدء",
         "dateEnd": "تاريخ الانتهاء",
         "duration": "مدة",
         "status": "حالة",
-        "reminders": "تذكير",
+        "reminders": "التذكيرات",
         "dateStartDate": "تاريخ البدء (طوال اليوم)",
         "dateEndDate": "تاريخ الانتهاء (طوال اليوم)",
         "isAllDay": "طوال اليوم"
     },
     "links": {
-        "parent": "الأبوين"
+        "parent": "الأصل"
     },
     "options": {
         "status": {
-            "Planned": "مخطط",
-            "Held": "محتجز",
-            "Not Held": "لم يعقد"
+            "Planned": "مخطط له",
+            "Held": "تم عقده",
+            "Not Held": "لم يتم عقده"
         }
     },
     "labels": {
-        "Create {entityType}": "إنشاء {الكيانTypeTranslated}",
-        "Schedule {entityType}": "جدولة {الكيانTypeTranslated}",
-        "Log {entityType}": "سجل {الكيانTypeTranslated}",
-        "Set Held": "مجموعة معلقة",
-        "Set Not Held": "التعيين لم يتم عقده"
+        "Create {entityType}": "إنشاء {entityTypeTranslated}",
+        "Schedule {entityType}": "جدولة {entityTypeTranslated}",
+        "Log {entityType}": "تسجيل {entityTypeTranslated}",
+        "Set Held": "وضع علامة تم عقده",
+        "Set Not Held": "وضع علامة لم يتم عقده"
     },
     "massActions": {
-        "setHeld": "مجموعة معلقة",
-        "setNotHeld": "التعيين لم يتم عقده"
+        "setHeld": "وضع علامة تم عقده",
+        "setNotHeld": "وضع علامة لم يتم عقده"
     },
     "presetFilters": {
-        "planned": "مخطط",
-        "held": "محتجز",
+        "planned": "مخطط له",
+        "held": "تم عقده",
         "todays": "اليوم"
     }
 }

@@ -1,56 +1,64 @@
 {
     "fields": {
-        "name": "الإسم",
-        "parent": "الأبوين",
-        "status": "الحاله",
-        "dateStart": "تاريخ البدايه",
+        "name": "الاسم",
+        "parent": "الأصل",
+        "status": "الحالة",
+        "dateStart": "تاريخ البداية",
         "dateEnd": "تاريخ النهاية",
-        "duration": "المده",
+        "duration": "المدة",
         "description": "الوصف",
-        "users": "المستخدمين",
+        "users": "المستخدمون",
         "contacts": "جهات الاتصال",
-        "leads": "الفرص",
+        "leads": "العملاء المحتملون",
         "reminders": "التذكيرات",
         "account": "الحساب",
         "acceptanceStatus": "حالة القبول",
         "dateStartDate": "تاريخ البدء (طوال اليوم)",
         "dateEndDate": "تاريخ الانتهاء (طوال اليوم)",
         "isAllDay": "طوال اليوم",
-        "sourceEmail": "البريد الإلكتروني المصدر"
+        "sourceEmail": "البريد الإلكتروني المصدر",
+        "uid": "UID",
+        "joinUrl": "رابط الانضمام",
+        "externalService": "الموقع عبر الإنترنت"
     },
     "options": {
         "status": {
             "Planned": "مخطط له",
-            "Held": "تم حضوره",
-            "Not Held": "لم يتم حضوره"
+            "Held": "تم عقده",
+            "Not Held": "لم يتم عقده"
         },
         "acceptanceStatus": {
-            "None": "لاشئ",
+            "None": "لا شيء",
             "Accepted": "تم القبول",
             "Declined": "تم الرفض",
             "Tentative": "مُتَردِّد"
         }
     },
     "massActions": {
-        "setHeld": "حفظ على أنه تم الحضور",
-        "setNotHeld": "حفظ على أنه لم يتم الحضور"
+        "setHeld": "وضع علامة تم عقده",
+        "setNotHeld": "وضع علامة لم يتم عقده"
     },
     "labels": {
-        "Create Meeting": "إنشاء إجتماع",
-        "Set Held": "حفظ على أنه تم الحضور",
-        "Set Not Held": "حفظ على أنه لم يتم الحضور",
+        "Create Meeting": "إنشاء اجتماع",
+        "Set Held": "وضع علامة تم عقده",
+        "Set Not Held": "وضع علامة لم يتم عقده",
         "Send Invitations": "إرسال الدعوات",
+        "Send Cancellation": "إرسال إشعار الإلغاء",
         "on time": "في الوقت",
         "before": "قبل",
-        "All-Day": "طوال اليوم"
+        "All-Day": "طوال اليوم",
+        "Acceptance": "القبول"
     },
     "presetFilters": {
         "planned": "مخطط له",
-        "held": "تم الحضور",
-        "todays": "في هذا اليوم"
+        "held": "تم عقده",
+        "todays": "اليوم"
     },
     "messages": {
+        "sendInvitationsToSelectedAttendees": "سيتم إرسال رسائل الدعوة إلى الحاضرين المحددين.",
+        "sendCancellationsToSelectedAttendees": "سيتم إرسال رسائل الإلغاء إلى الحاضرين المحددين.",
         "selectAcceptanceStatus": "قم بتعيين حالة القبول الخاصة بك.",
-        "nothingHasBeenSent": "لم يتم إرسال أي شيء"
+        "nothingHasBeenSent": "لم يتم إرسال أي شيء",
+        "invitationsSentTo": "تم إرسال رسائل الدعوة إلى: {recipients}.\n\nتعذر الإرسال إلى: {failedRecipients}."
     }
 }

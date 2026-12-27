@@ -1,7 +1,8 @@
 {
     "labels": {
         "Create KnowledgeBaseCategory": "Buat Kategori",
-        "Manage Categories": "mengelola Kategori"
+        "Manage Categories": "Kelola Kategori",
+        "Articles": "Artikel"
     },
     "links": {
         "articles": "Artikel"

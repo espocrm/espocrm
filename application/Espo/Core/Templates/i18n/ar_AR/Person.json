@@ -8,6 +8,6 @@
         "tasks": "مهام"
     },
     "labels": {
-        "Create {entityType}": "إنشاء {الكيانTypeTranslated}"
+        "Create {entityType}": "إنشاء {entityTypeTranslated}"
     }
 }

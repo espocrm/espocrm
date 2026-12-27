@@ -1,0 +1,31 @@
+{
+    "labels": {
+        "Create WorkingTimeCalendar": "Buat Kalender"
+    },
+    "fields": {
+        "timeZone": "Zona Waktu",
+        "timeRanges": "Jadwal Hari Kerja",
+        "weekday0": "Min",
+        "weekday1": "Sen",
+        "weekday2": "Sel",
+        "weekday3": "Rab",
+        "weekday4": "Kam",
+        "weekday5": "Jum",
+        "weekday6": "Sab",
+        "weekday0TimeRanges": "Jadwal Minggu",
+        "weekday1TimeRanges": "Jadwal Senin",
+        "weekday2TimeRanges": "Jadwal Selasa",
+        "weekday3TimeRanges": "Jadwal Rabu",
+        "weekday4TimeRanges": "Jadwal Kamis",
+        "weekday5TimeRanges": "Jadwal Jumat",
+        "weekday6TimeRanges": "Jadwal Sabtu",
+        "isDefault": "Bawaan"
+    },
+    "links": {
+        "users": "Pengguna",
+        "ranges": "Pengecualian"
+    },
+    "tooltips": {
+        "isDefault": "Menunjukkan apakah kalender ini merupakan kalender bawaan sistem. Kalender kerja bawaan dapat diatur di Administrasi > Pengaturan > Kalender Kerja."
+    }
+}

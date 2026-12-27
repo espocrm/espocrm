@@ -1,32 +1,33 @@
 {
     "fields": {
-        "name": "الأسم",
+        "name": "الاسم",
         "parent": "الأصل",
         "status": "الحالة",
         "dateStart": "تاريخ البداية",
-        "dateEnd": "تاريخ النتهاء",
+        "dateEnd": "تاريخ الانتهاء",
         "direction": "اتجاه",
-        "duration": "المدة الزمنية",
+        "duration": "المدة",
         "description": "وصف",
-        "users": "المستخدمين",
+        "users": "المستخدمون",
         "contacts": "جهات الاتصال",
-        "leads": "الفرص",
+        "leads": "العملاء المحتملون",
         "reminders": "تنبيهات",
         "account": "حساب",
-        "acceptanceStatus": "حالة القبول"
+        "acceptanceStatus": "حالة القبول",
+        "uid": "UID"
     },
     "options": {
         "status": {
             "Planned": "مخططة",
             "Held": "تمت",
-            "Not Held": "لم يعقد"
+            "Not Held": "لم تتم"
         },
         "direction": {
             "Outbound": "صادرة",
             "Inbound": "واردة"
         },
         "acceptanceStatus": {
-            "None": "لاشئ",
+            "None": "لا شيء",
             "Accepted": "تم القبول",
             "Declined": "تم الرفض",
             "Tentative": "متردد"
@@ -37,14 +38,14 @@
         "setNotHeld": "لم تتم"
     },
     "labels": {
-        "Create Call": "إنشئ مكالمة",
+        "Create Call": "إنشاء مكالمة",
         "Set Held": "تمت",
         "Set Not Held": "لم تتم",
-        "Send Invitations": "إرسل دعاوي"
+        "Send Invitations": "إرسال الدعوات"
     },
     "presetFilters": {
         "planned": "مخططة",
         "held": "تمت",
-        "todays": "اليوم الحاضر"
+        "todays": "اليوم"
     }
 }

@@ -1,12 +1,25 @@
 {
     "fields": {
-        "urlToUse": "Kode untuk menyisipkan bukan URL",
+        "url": "URL",
+        "action": "Tindakan",
+        "urlToUse": "Kode pengganti URL",
+        "message": "Pesan",
         "campaign": "Kampanye"
     },
     "links": {
         "campaign": "Kampanye"
     },
     "labels": {
-        "Create CampaignTrackingUrl": "Buat Tracking URL"
+        "Create CampaignTrackingUrl": "Buat URL Pelacakan"
+    },
+    "options": {
+        "action": {
+            "Redirect": "Alihkan",
+            "Show Message": "Tampilkan Pesan"
+        }
+    },
+    "tooltips": {
+        "url": "Penerima akan dialihkan ke lokasi ini setelah membuka tautan.",
+        "message": "Pesan akan ditampilkan kepada penerima setelah membuka tautan. Mendukung Markdown."
     }
 }
