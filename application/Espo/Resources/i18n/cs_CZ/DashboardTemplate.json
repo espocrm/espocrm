@@ -1,11 +1,11 @@
 {
     "fields": {
         "layout": "Vzhled",
-        "append": "Připojit"
+        "append": "Přidat (zachovat stávající záložky uživatele)"
     },
     "labels": {
         "Create DashboardTemplate": "Vytvořit šablonu",
-        "Deploy to Users": "Přiřadit uživateli",
+        "Deploy to Users": "Přiřadit uživatelům",
         "Deploy to Team": "Přiřadit do týmu"
     }
 }

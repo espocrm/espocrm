@@ -38,8 +38,8 @@
     },
     "messages": {
         "alreadyExists": "Layout `{name}` již existuje.",
-        "createInfo": "Vlastní layout seznamu mohou být použita panely vztahů.",
-        "cantBeEmpty": "Layout nemůže být prázdné.",
+        "createInfo": "Vlastní rozvržení seznamu lze použít v panelech vztahů.",
+        "cantBeEmpty": "Layout nemůže být prázdný.",
         "fieldsIncompatible": "Pole nemohou být v layoutu společně: {fields}."
     },
     "tooltips": {

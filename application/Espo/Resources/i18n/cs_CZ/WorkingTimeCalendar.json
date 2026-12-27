@@ -15,10 +15,10 @@
         "weekday0TimeRanges": "Rozvrh neděle",
         "weekday1TimeRanges": "Rozvrh pondělí",
         "weekday2TimeRanges": "Rozvrh úterý",
-        "weekday3TimeRanges": "Rozvrh středa",
-        "weekday4TimeRanges": "Rozvrh čtvrtek",
-        "weekday5TimeRanges": "Rozvrh pátek",
-        "weekday6TimeRanges": "Rozvrh sobota",
+        "weekday3TimeRanges": "Rozvrh středy",
+        "weekday4TimeRanges": "Rozvrh čtvrtka",
+        "weekday5TimeRanges": "Rozvrh pátku",
+        "weekday6TimeRanges": "Rozvrh soboty",
         "isDefault": "Je výchozí"
     },
     "links": {

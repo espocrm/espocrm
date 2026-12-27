@@ -26,7 +26,7 @@
         "Re-check": "Znovu zkontrolovat",
         "Version": "Verze",
         "Test settings": "Otestovat připojení",
-        "Database Settings Description": "Zadejte informace pro připojení k MySQL databázi (název hostitele, uživatelské jméno a heslo). Port serveru můžete zadat jako localhost:3306.",
+        "Database Settings Description": "Zadejte údaje pro připojení k databázi. U názvu hostitele můžete uvést také port serveru, například `localhost:3306`.",
         "Install": "Instalovat",
         "SetupConfirmation page title": "Systémové požadavky",
         "PHP Configuration": "Nastavení PHP",
