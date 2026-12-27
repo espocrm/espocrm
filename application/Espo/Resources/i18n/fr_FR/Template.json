@@ -47,6 +47,6 @@
         "body": "Consultez la [documentation](https://docs.espocrm.com/user-guide/printing-to-pdf/#templates).\n\nUtilisez l'affichage du code pour modifier précisément le balisage.\n\nAttributs de balise supplémentaires :\n- `x-if`\n- `iterate`",
         "filename": "Un nom de fichier facultatif. Les attributs de l'entité peuvent être utilisés comme espaces réservés.\n\nEspace réservé supplémentaire :\n- `{{today}}`\n\nExemple :\n`Document_{{today}}_{{name}}`",
         "footer": "Utiliser {pageNumber} pour indiquer le numéro de la page.",
-        "variables": "Copiez-collez le code court dans l'entête, le corps ou le pieds de le page."
+        "variables": "Copiez-collez le code court dans l’en-tête, le corps ou le pied de page."
     }
 }

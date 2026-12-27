@@ -12,7 +12,7 @@
         "DocumentFolder": "Dossier",
         "Campaign": "Campagne",
         "TargetList": "Liste de diffusion",
-        "MassEmail": "Emails groupé",
+        "MassEmail": "Email groupé",
         "EmailQueueItem": "Élément de la file d'attente d'emails",
         "CampaignTrackingUrl": "URL de suivi",
         "Activities": "Activités",
@@ -54,7 +54,7 @@
         "OpportunitiesByStage": "Opportunités par étape",
         "OpportunitiesByLeadSource": "Opportunités par source de prospects",
         "SalesByMonth": "Ventes par mois",
-        "SalesPipeline": "Canaux de vente",
+        "SalesPipeline": "Pipeline de vente",
         "Activities": "Mes activités"
     },
     "labels": {
