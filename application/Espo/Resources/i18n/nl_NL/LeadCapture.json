@@ -7,7 +7,7 @@
         "subscribeContactToTargetList": "Abonneren Contactpersoon als die bestaat",
         "targetList": "Doellijst",
         "fieldList": "Payload velden",
-        "optInConfirmation": "Dubbele inschrijving",
+        "optInConfirmation": "Inschrijving met dubbele bevestiging",
         "optInConfirmationEmailTemplate": "Inschrijving bevestiging e-mailsjabloon",
         "optInConfirmationLifetime": "Inschrijving bevestiging levensduur (uren)",
         "optInConfirmationSuccessMessage": "Tekst die moet worden weergegeven na bevestiging van de inschrijving",

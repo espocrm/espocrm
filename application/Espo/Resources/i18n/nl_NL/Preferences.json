@@ -14,7 +14,7 @@
         "receiveMentionEmailNotifications": "E-mailmeldingen over vermeldingen in berichten",
         "receiveStreamEmailNotifications": "E-mailberichten over berichten en statusupdates",
         "assignmentNotificationsIgnoreEntityTypeList": "Kennisgevingen van toewijzing in de applicatie",
-        "assignmentEmailNotificationsIgnoreEntityTypeList": "Kennisgevingen van e-mailtoewijzingen",
+        "assignmentEmailNotificationsIgnoreEntityTypeList": "E-mailmeldingen bij toewijzingen",
         "reactionNotifications": "In-app meldingen over reacties",
         "reactionNotificationsNotFollowed": "Meldingen over reacties op niet-gevolgde records",
         "notificationGrouping": "Meldingen groeperen",
@@ -40,7 +40,7 @@
         "followAsCollaborator": "Automatisch volgen wanneer toegevoegd als medewerker",
         "emailUseExternalClient": "Gebruik een externe e-mailclient",
         "textSearchStoringDisabled": "Tekstfilter opslaan uitschakelen",
-        "calendarSlotDuration": "Kalenderduur",
+        "calendarSlotDuration": "Duur van een tijdvak in de agenda",
         "calendarScrollHour": "Kalender blader naar uur"
     },
     "options": {

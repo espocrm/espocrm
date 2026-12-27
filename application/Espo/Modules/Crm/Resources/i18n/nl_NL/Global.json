@@ -109,12 +109,12 @@
         "addressStreet": "Straat",
         "billingAddressMap": "Kaart",
         "addressMap": "Kaart",
-        "shippingAddressCity": "Plaats (Vestigingsadres)",
-        "shippingAddressStreet": "Straat (Vestigingsadres)",
-        "shippingAddressCountry": "Land (Vestigingsadres)",
-        "shippingAddressState": "Provincie (Vestigingsadres)",
-        "shippingAddressPostalCode": "Postcode (Vestigingsadres)",
-        "shippingAddressMap": "Kaart (Vestigingsadres)"
+        "shippingAddressCity": "Plaats (Afleveradres)",
+        "shippingAddressStreet": "Straat (Afleveradres)",
+        "shippingAddressCountry": "Land (Afleveradres)",
+        "shippingAddressState": "Provincie (Afleveradres)",
+        "shippingAddressPostalCode": "Postcode (Afleveradres)",
+        "shippingAddressMap": "Kaart (Afleveradres)"
     },
     "options": {
         "reminderTypes": {
