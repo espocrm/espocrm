@@ -24,8 +24,8 @@
         "createdOpportunity": "Oportunidad",
         "convertedAt": "Convertido el",
         "campaign": "Campaña",
-        "targetLists": "Listas de Intereses",
-        "targetList": "Lista de Intereses",
+        "targetLists": "Listas de Destinatarios",
+        "targetList": "Lista de Destinatarios",
         "industry": "Industria",
         "acceptanceStatus": "Estatus de Aceptación",
         "opportunityAmountCurrency": "Moneda del Importe de la Oportunidad",
@@ -35,7 +35,7 @@
         "pipeline": "Pipeline"
     },
     "links": {
-        "targetLists": "Listas de Intereses",
+        "targetLists": "Listas de Destinatarios",
         "campaignLogRecords": "Historial de Campaña",
         "campaign": "Campaña",
         "createdAccount": "Cuenta",

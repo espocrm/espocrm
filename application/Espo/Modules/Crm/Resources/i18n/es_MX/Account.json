@@ -13,8 +13,8 @@
         "contactRole": "Cargo",
         "contactIsInactive": "Inactivo",
         "campaign": "Campaña",
-        "targetLists": "Listas de Intereses",
-        "targetList": "Lista de Intereses",
+        "targetLists": "Listas de Destinatarios",
+        "targetList": "Lista de Destinatarios",
         "originalLead": "Referencia Original"
     },
     "links": {
@@ -27,7 +27,7 @@
         "callsPrimary": "Llamadas (ampliado)",
         "tasksPrimary": "Tareas (ampliado)",
         "emailsPrimary": "Correos (ampliado)",
-        "targetLists": "Listas de Intereses",
+        "targetLists": "Listas de Destinatarios",
         "campaignLogRecords": "Historial de Campañas",
         "campaign": "Campaña",
         "portalUsers": "Usuarios del Portal",

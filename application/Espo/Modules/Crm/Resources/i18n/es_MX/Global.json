@@ -21,7 +21,7 @@
         "Account": "Cuenta",
         "Contact": "Contacto",
         "Lead": "Referencia",
-        "Target": "Interés",
+        "Target": "Destinatario",
         "Opportunity": "Oportunidad",
         "Meeting": "Reunión",
         "Calendar": "Calendario",
@@ -31,7 +31,7 @@
         "Document": "Documento",
         "DocumentFolder": "Carpeta de Documento",
         "Campaign": "Campaña",
-        "TargetList": "Lista de Intereses",
+        "TargetList": "Lista de Destinatarios",
         "MassEmail": "Correo Masivo",
         "EmailQueueItem": "Ítem en Cola de Correo",
         "CampaignTrackingUrl": "URL de Seguimiento",
@@ -39,13 +39,13 @@
         "KnowledgeBaseArticle": "Artículo de la Base de Conocimientos",
         "KnowledgeBaseCategory": "Categoría de la Base de Conocimientos",
         "CampaignLogRecord": "Historial de Campañas",
-        "TargetListCategory": "Categoría de Listas de Intereses"
+        "TargetListCategory": "Categoría de Listas de Destinatarios"
     },
     "scopeNamesPlural": {
         "Account": "Cuentas",
         "Contact": "Contactos",
         "Lead": "Referencias",
-        "Target": "Intereses",
+        "Target": "Destinatarios",
         "Opportunity": "Oportunidades",
         "Meeting": "Reuniones",
         "Calendar": "Calendario",
@@ -55,7 +55,7 @@
         "Document": "Documentos",
         "DocumentFolder": "Carpetas de Documentos",
         "Campaign": "Campañas",
-        "TargetList": "Listas de Intereses",
+        "TargetList": "Listas de Destinatarios",
         "MassEmail": "Correos Masivos",
         "EmailQueueItem": "Ítems en Cola de Correo",
         "CampaignTrackingUrl": "URLs de Seguimiento",
@@ -63,7 +63,7 @@
         "KnowledgeBaseArticle": "Base de Conocimientos",
         "KnowledgeBaseCategory": "Categorías de la Base de Conocimientos",
         "CampaignLogRecord": "Historial de Campañas",
-        "TargetListCategory": "Categorías de Listas de Intereses"
+        "TargetListCategory": "Categorías de Listas de Destinatarios"
     },
     "dashlets": {
         "Leads": "Mis Referencias",

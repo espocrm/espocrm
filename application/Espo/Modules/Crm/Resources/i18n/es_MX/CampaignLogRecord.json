@@ -4,7 +4,7 @@
         "actionDate": "Fecha",
         "data": "Datos",
         "campaign": "Campaña",
-        "parent": "Interés",
+        "parent": "Destinatario",
         "object": "Objeto",
         "application": "Aplicación",
         "queueItem": "Elemento de la Cola",

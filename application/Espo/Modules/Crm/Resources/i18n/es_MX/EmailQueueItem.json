@@ -2,7 +2,7 @@
     "fields": {
         "name": "Nombre",
         "status": "Estatus",
-        "target": "Interés",
+        "target": "Destinatario",
         "sentAt": "Fecha de envío",
         "attemptCount": "Intentos",
         "emailAddress": "Correo Electrónico",
@@ -10,7 +10,7 @@
         "isTest": "Es una prueba"
     },
     "links": {
-        "target": "Interés",
+        "target": "Destinatario",
         "massEmail": "Correo Masivo"
     },
     "options": {
