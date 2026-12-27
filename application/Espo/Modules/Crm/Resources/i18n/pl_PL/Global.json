@@ -19,7 +19,7 @@
     },
     "scopeNames": {
         "Account": "Klient",
-        "Contact": "Kontakty",
+        "Contact": "Kontakt",
         "Lead": "Potencjalny Kontakt",
         "Target": "Cel",
         "Opportunity": "Szansa sprzedaży",
@@ -69,12 +69,12 @@
         "Leads": "Moje Potencjalne Kontakty",
         "Opportunities": "Moje Szanse Sprzedaży",
         "Tasks": "Moje Zadania",
-        "Cases": "Moje Zlecenia",
+        "Cases": "Moje sprawy",
         "Calendar": "Kalendarz",
         "Calls": "Moje Telefony",
         "Meetings": "Moje Spotkania",
         "OpportunitiesByStage": "Szanse według etapu",
-        "OpportunitiesByLeadSource": "Szanse według potencjalnych kontaktów",
+        "OpportunitiesByLeadSource": "Szanse według źródła potencjalnego kontaktu",
         "SalesByMonth": "Sprzedaż Miesięczna",
         "SalesPipeline": "Lejek Sprzedaży",
         "Activities": "Moje aktywności"

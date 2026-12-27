@@ -94,7 +94,7 @@
         "max": "Maksymalna akceptowalna wartość.",
         "seeMoreDisabled": "Jeśli nie zaznaczono, długie teksty będą skracane.",
         "lengthOfCut": "Jak długi może być tekst, zanim zostanie wycięty.",
-        "maxLength": "Maksymalna akceptowalna długość pola testowego.",
+        "maxLength": "Maksymalna akceptowalna długość tekstu.",
         "before": "Wartość daty powinna być wcześniejsza niż wartość daty określonego pola.",
         "after": "Wartość daty powinna być późniejsza niż wartość daty w określonym polu.",
         "readOnly": "Wartość pola nie może być określona przez użytkownika. Ale można to obliczyć według formuły.",

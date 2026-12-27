@@ -5,7 +5,7 @@
         "EmailTemplates": "Szablony e-mail"
     },
     "fields": {
-        "order": "Zamówienie",
+        "order": "Kolejność",
         "childList": "Lista podrzędna"
     },
     "links": {

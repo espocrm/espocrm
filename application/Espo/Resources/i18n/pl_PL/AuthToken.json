@@ -2,7 +2,7 @@
     "fields": {
         "user": "Użytkownik",
         "ipAddress": "IP Adres",
-        "lastAccess": "Data ostatniego logowania",
+        "lastAccess": "Data ostatniego dostępu",
         "createdAt": "Data Logowania",
         "isActive": "Jest aktywny",
         "portal": "Portal"

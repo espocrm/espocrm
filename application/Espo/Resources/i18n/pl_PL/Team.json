@@ -1,7 +1,7 @@
 {
     "fields": {
         "name": "Nazwa",
-        "roles": "Rola",
+        "roles": "Role",
         "layoutSet": "Zestaw układu",
         "workingTimeCalendar": "Kalendarz czasu pracy",
         "positionList": "Lista stanowisk",

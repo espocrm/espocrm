@@ -2,7 +2,7 @@
     "fields": {
         "name": "Nazwa",
         "emailAddress": "E-mail",
-        "title": "Tytuł konta",
+        "title": "Stanowisko w firmie",
         "account": "Klient",
         "accounts": "Klienci",
         "phoneNumber": "Telefon",

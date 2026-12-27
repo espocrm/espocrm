@@ -20,9 +20,9 @@
         "opportunityAmountConverted": "Wartość szansy sprzedaży (konwertowana)",
         "description": "Opis",
         "createdAccount": "Klient",
-        "createdContact": "Kontakty",
+        "createdContact": "Kontakt",
         "createdOpportunity": "Szansa sprzedaży",
-        "convertedAt": "Przekonwertowano na",
+        "convertedAt": "Data konwersji",
         "campaign": "Kampania",
         "targetLists": "Listy docelowe",
         "targetList": "Lista docelowa",
@@ -41,7 +41,7 @@
         "createdAccount": "Klient",
         "createdContact": "Kontakt",
         "createdOpportunity": "Szansa sprzedaży",
-        "cases": "Zadania",
+        "cases": "Sprawy",
         "documents": "Dokumenty",
         "pipeline": "Lejek"
     },
@@ -51,7 +51,7 @@
             "Assigned": "Przypisany",
             "In Process": "W trakcie",
             "Converted": "Przekształcony",
-            "Recycled": "Usunięty",
+            "Recycled": "Do ponownej kwalifikacji",
             "Dead": "Martwy"
         },
         "source": {
@@ -59,7 +59,7 @@
             "Email": "E-mail",
             "Existing Customer": "Istniejący klient",
             "Partner": "Partner",
-            "Public Relations": "Relacje",
+            "Public Relations": "Public relations",
             "Web Site": "Strona Internetowa",
             "Campaign": "Kampania",
             "Other": "Inny"

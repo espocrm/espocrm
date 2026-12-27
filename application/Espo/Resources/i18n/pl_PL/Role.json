@@ -7,7 +7,7 @@
         "messagePermission": "Uprawnienia do wysyłania wiadomości",
         "portalPermission": "Uprawnienia do portalu",
         "groupEmailAccountPermission": "Uprawnienia do grupowego konta e-mail",
-        "exportPermission": "Eksportuj uprawnienia",
+        "exportPermission": "Uprawnienie do eksportu",
         "massUpdatePermission": "Uprawnienie do masowej aktualizacji",
         "followerManagementPermission": "Uprawnienia do zarządzania obserwatorami",
         "dataPrivacyPermission": "Uprawnienia do danych osobowych",
@@ -39,7 +39,7 @@
     },
     "labels": {
         "Access": "Dostęp",
-        "Create Role": "Utwórz Role",
+        "Create Role": "Utwórz rolę",
         "Scope Level": "Poziom modułów",
         "Field Level": "Poziom pól",
         "Baseline": "Bazowa"
@@ -62,7 +62,7 @@
         }
     },
     "actions": {
-        "read": "Przeczytany",
+        "read": "Odczyt",
         "edit": "Edytuj",
         "delete": "Usuń",
         "stream": "Komunikator",

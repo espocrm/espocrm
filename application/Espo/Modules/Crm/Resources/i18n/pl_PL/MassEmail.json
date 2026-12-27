@@ -43,7 +43,7 @@
     },
     "messages": {
         "selectAtLeastOneTarget": "Wybierz przynajmniej jeden cel.",
-        "testSent": "Testowe emaile które mają zostać wysłane"
+        "testSent": "Zlecono wysłanie wiadomości testowych."
     },
     "tooltips": {
         "optOutEntirely": "Adresy e-mail odbiorców, którzy zrezygnowali z subskrypcji, zostaną oznaczone jako wypisane i nie będą już otrzymywać żadnej poczty masowej.",

@@ -23,7 +23,7 @@
     "labels": {
         "Create {entityType}": "Utwórz {entityTypeTranslated}",
         "Schedule {entityType}": "Zaplanuj {entityTypeTranslated}",
-        "Log {entityType}": "Dziennik {entityTypeTranslated}",
+        "Log {entityType}": "Zarejestruj {entityTypeTranslated}",
         "Set Held": "Ustaw jako Odbyte",
         "Set Not Held": "Ustaw jako Nieodbyte"
     },
@@ -33,7 +33,7 @@
     },
     "presetFilters": {
         "planned": "Planowane",
-        "held": "Trzymany",
+        "held": "Odbyte",
         "todays": "Dzisiejsze"
     }
 }
