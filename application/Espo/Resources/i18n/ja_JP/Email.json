@@ -20,7 +20,7 @@
         "deliveryDate": "配信日",
         "account": "アカウント",
         "users": "ユーザー",
-        "replied": "返信済み",
+        "replied": "返信元メール",
         "replies": "返信",
         "isRead": "既読",
         "isNotRead": "未読",
@@ -63,7 +63,7 @@
         "isAutoReply": "自動返信"
     },
     "links": {
-        "replied": "返信済み",
+        "replied": "返信元メール",
         "replies": "返信",
         "inboundEmails": "グループアカウント",
         "emailAccounts": "個人アカウント",
