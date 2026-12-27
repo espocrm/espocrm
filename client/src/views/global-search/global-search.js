@@ -428,6 +428,12 @@ class GlobalSearchView extends SiteNavbarItemView {
                                 this.getLanguage().translatePath(it.labelTranslation) :
                                 this.translate(it.label, 'labels', 'Admin');
 
+                            if (typeof label !== 'string') {
+                                console.warn(`Bad admin panel label.`, it);
+
+                                return;
+                            }
+
                             list.push({
                                 label: label,
                                 url: it.url,
