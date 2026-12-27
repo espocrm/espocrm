@@ -423,7 +423,7 @@ class GlobalSearchView extends SiteNavbarItemView {
             }
         }
 
-        if (this.getUser().isAdmin()) {
+        if (this.getUser().isEffectiveAdmin()) {
             /** @type {
              *     Record<string, {
              *         order?: number,
