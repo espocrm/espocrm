@@ -451,8 +451,6 @@ class GlobalSearchView extends SiteNavbarItemView {
                                 this.translate(it.label, 'labels', 'Admin');
 
                             if (typeof label !== 'string') {
-                                console.warn(`Bad admin panel label.`, it);
-
                                 return;
                             }
 
