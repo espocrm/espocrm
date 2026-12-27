@@ -35,7 +35,7 @@
         "pipeline": "Pipeline"
     },
     "links": {
-        "targetLists": "Lista de objetivos",
+        "targetLists": "Listas de objetivos",
         "campaignLogRecords": "Registros de la campaña",
         "campaign": "Campaña",
         "createdAccount": "Cuenta",

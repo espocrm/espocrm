@@ -114,7 +114,7 @@
         "permissionInstruction": "<br>Ejecute este comando en la Terminal:<pre><b>\"{C}\"</b></pre>",
         "operationNotPermitted": "¿La operación no está permitida? Pruebe este: <br><br> {CSU}",
         "Can not save settings": "No se pueden guardar los ajustes",
-        "Cannot save preferences": "No se puede grabar preferencias",
+        "Cannot save preferences": "No se pueden guardar las preferencias",
         "Thousand Separator and Decimal Mark equal": "El separador de miles y el separador decimal no pueden ser iguales",
         "extension": "Falta la extensión {0}",
         "option": "El valor recomendado es {0}",

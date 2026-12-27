@@ -13,7 +13,7 @@
         "accountRole": "Cargo",
         "description": "Descripción",
         "campaign": "Campaña",
-        "targetLists": "Lista de objetivos",
+        "targetLists": "Listas de objetivos",
         "targetList": "Lista de objetivos",
         "portalUser": "Usuario del portal",
         "hasPortalUser": "Tiene usuario del portal",
@@ -27,7 +27,7 @@
     "links": {
         "opportunities": "Oportunidades",
         "cases": "Tickets",
-        "targetLists": "Lista de objetivos",
+        "targetLists": "Listas de objetivos",
         "campaignLogRecords": "Registro de Campaña",
         "campaign": "Campaña",
         "account": "Cuenta (principal)",
