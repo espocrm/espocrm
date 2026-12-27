@@ -1,6 +1,6 @@
 {
     "fields": {
-        "exportPermission": "Eksportuj uprawnienia",
+        "exportPermission": "Uprawnienie do eksportu",
         "massUpdatePermission": "Uprawnienie do masowej aktualizacji",
         "data": "Dane",
         "fieldData": "Dane pól"

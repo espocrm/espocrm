@@ -87,7 +87,7 @@
         }
     },
     "messages": {
-        "urlHashCopiedToClipboard": "URL fragment pro filter *{name}* byl zkopírován do schránky. Můžete jej přidat do navbaru.",
+        "urlHashCopiedToClipboard": "URL fragment pro filtr *{name}* byl zkopírován do schránky. Můžete jej přidat do navbaru.",
         "confirmRemoveLink": "Opravdu chcete odstranit vztah *{link}*?",
         "nameIsAlreadyUsed": "Název '{name}' je již používán.",
         "nameIsNotAllowed": "Název '{name}' není povolen.",

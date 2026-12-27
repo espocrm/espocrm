@@ -22,7 +22,7 @@
         "deliveryDate": "Fecha Entrega",
         "account": "Cuenta",
         "users": "Usuarios",
-        "replied": "Respondió",
+        "replied": "En respuesta a",
         "replies": "Respuestas",
         "isRead": "Fue leído",
         "isNotRead": "No Leído",
@@ -65,7 +65,7 @@
         "isAutoReply": "Es respuesta automática"
     },
     "links": {
-        "replied": "Respondió",
+        "replied": "En respuesta a",
         "replies": "Respuestas",
         "inboundEmails": "Cuentas de Grupo",
         "emailAccounts": "Cuentas Personales",

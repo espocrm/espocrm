@@ -4,12 +4,12 @@
         "parent": "Rodzic",
         "status": "Status",
         "dateStart": "Data rozpoczęcia",
-        "dateEnd": "Data zwrotu",
+        "dateEnd": "Termin wykonania",
         "dateStartDate": "Data rozpoczęcia",
         "dateEndDate": "Data zakończenia",
         "priority": "Priorytet",
         "description": "Opis",
-        "isOverdue": "Przegrzany",
+        "isOverdue": "Po terminie",
         "account": "Klient",
         "dateCompleted": "Data ukończenia",
         "attachments": "Załączniki",
@@ -48,7 +48,7 @@
         "completed": "Ukończone",
         "deferred": "Odroczone",
         "todays": "Dzisiaj",
-        "overdue": "Przegrzane"
+        "overdue": "Zaległe"
     },
     "nameOptions": {
         "replyToEmail": "Odpowiedz na e-mail"

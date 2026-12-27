@@ -13,8 +13,8 @@
     },
     "options": {
         "status": {
-            "Active": "Activ",
-            "Inactive": "Inactiv"
+            "Active": "Activă",
+            "Inactive": "Inactivă"
         }
     }
 }

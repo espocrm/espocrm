@@ -5,7 +5,7 @@
         "website": "Website",
         "phoneNumber": "Telefoon",
         "billingAddress": "Factuuradres",
-        "shippingAddress": "Vestigingsadres",
+        "shippingAddress": "Afleveradres",
         "description": "Beschrijving",
         "sicCode": "Sic Code",
         "industry": "Industrie",

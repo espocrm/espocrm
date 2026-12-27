@@ -6,12 +6,12 @@
         "sentAt": "Date d'envoi",
         "attemptCount": "Tentatives",
         "emailAddress": "Adresse email",
-        "massEmail": "Emails groupé",
+        "massEmail": "Email groupé",
         "isTest": "Test"
     },
     "links": {
         "target": "Cible",
-        "massEmail": "Emails groupé"
+        "massEmail": "Email groupé"
     },
     "options": {
         "status": {

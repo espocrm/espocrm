@@ -93,7 +93,7 @@
     },
     "labels": {
         "Create Account": "Opprett konto",
-        "Copy Billing": "Kopier fakturering",
+        "Copy Billing": "Kopier faktureringsadresse",
         "Set Primary": "Angi som primær"
     },
     "presetFilters": {

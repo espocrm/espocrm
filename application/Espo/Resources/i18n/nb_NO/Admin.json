@@ -288,7 +288,7 @@
         "layoutManager": "Tilpass oppsett (liste, detalj, rediger, søk, masseoppdatering).",
         "entityManager": "Opprett egne enheter og rediger eksisterende. Administrer felt og relasjoner.",
         "userInterface": "Konfigurer hvilke elementer som skal vises i grensesnittet.",
-        "authTokens": "Aktive tilgangssesjoner, se IP-adresser og dato for forrige pålogging.",
+        "authTokens": "Aktive autentiseringsøkter. IP-adresse og tidspunkt for siste tilgang.",
         "authentication": "Autentiseringsinnstillinger.",
         "currency": "Valutainnstillinger og valutakurser.",
         "extensions": "Installer eller fjern utvidelser.",

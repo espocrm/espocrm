@@ -67,7 +67,7 @@
     },
     "presetFilters": {
         "active": "啟用",
-        "actual": "進行中",
+        "actual": "未結",
         "converted": "已轉換"
     }
 }

@@ -9,7 +9,7 @@
         "defaultCurrency": "Výchozí měna",
         "currencyList": "Seznam měn",
         "language": "Jazyk",
-        "exportDelimiter": "Exportovat oddělovač",
+        "exportDelimiter": "Oddělovač pro export",
         "receiveAssignmentEmailNotifications": "E-mailová oznámení o přiřazení",
         "receiveMentionEmailNotifications": "Emailová oznámení o zmínkách v příspěvcích",
         "receiveStreamEmailNotifications": "Emailová upozornění na příspěvky a aktualizace stavu",

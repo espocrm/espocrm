@@ -2,13 +2,13 @@
     "fields": {
         "number": "Número",
         "data": "Datos",
-        "target": "Interés",
+        "target": "Registro de Destino",
         "leadCapture": "Capturar Referencia",
         "createdAt": "Ingresado el",
         "isCreated": "La Referencia fue creada"
     },
     "links": {
         "leadCapture": "Capturar Referencia",
-        "target": "Interés"
+        "target": "Registro de Destino"
     }
 }

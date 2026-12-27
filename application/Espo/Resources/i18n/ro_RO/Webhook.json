@@ -10,7 +10,7 @@
         "entityType": "Tip de entitate",
         "field": "Câmp",
         "secretKey": "Cheie secretă",
-        "skipOwn": "Omite proprii"
+        "skipOwn": "Omite evenimentele proprii"
     },
     "links": {
         "user": "Utilizator",

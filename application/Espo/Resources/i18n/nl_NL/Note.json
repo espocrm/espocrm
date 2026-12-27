@@ -11,7 +11,7 @@
         "isInternal": "Is intern (voor interne gebruikers)",
         "isPinned": "Is vastgemaakt",
         "related": "Verwant",
-        "createdByGender": "Gemaakt door geslacht",
+        "createdByGender": "Geslacht van de maker",
         "data": "Data",
         "number": "Nummer"
     },

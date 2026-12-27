@@ -10,7 +10,7 @@
         "name": "Navn",
         "labelSingular": "Betegnelse Ental",
         "labelPlural": "Betegnelse Flertal",
-        "stream": "Aktiviteter",
+        "stream": "Aktivitetsstrøm",
         "label": "Betegnelse",
         "linkType": "Relationstype",
         "entity": "Entitet",

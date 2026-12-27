@@ -8,14 +8,14 @@
         "denialReason": "拒绝原因",
         "portal": "门户",
         "user": "用户",
-        "authToken": "授权令牌已创建",
+        "authToken": "身份验证令牌已创建",
         "requestUrl": "请求网址",
         "requestMethod": "请求方法",
-        "authTokenIsActive": "授权令牌已启用",
+        "authTokenIsActive": "身份验证令牌已启用",
         "authenticationMethod": "身份验证方法"
     },
     "links": {
-        "authToken": "授权令牌已创建",
+        "authToken": "身份验证令牌已创建",
         "user": "用户",
         "portal": "门户",
         "actionHistoryRecords": "动作历史"

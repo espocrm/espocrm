@@ -2,7 +2,7 @@
     "messages": {
         "infoMention": "Skriv **@brugernavn** for at omtale en bruger i opslaget.",
         "infoSyntax": "Tilgængelig markdown-syntaks",
-        "couldNotAddFollowerUserHasNoAccessToStream": "Kunne ikke tilføje brugeren '{userName}' til følgerne. Brugeren har ikke 'aktiviteter'-adgang til posten."
+        "couldNotAddFollowerUserHasNoAccessToStream": "Kunne ikke tilføje brugeren '{userName}' til følgerne. Brugeren har ikke adgang til postens aktivitetsstrøm."
     },
     "syntaxItems": {
         "code": "kode",

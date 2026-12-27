@@ -28,7 +28,7 @@
         "linkMultipleFieldForeign": "外部多重关联字段",
         "disabled": "已禁用",
         "textFilterFields": "文本过滤字段",
-        "audited": "已审核",
+        "audited": "记录变更",
         "auditedForeign": "外部审计",
         "statusField": "状态字段",
         "beforeSaveCustomScript": "保存前自定义脚本",

@@ -11,14 +11,14 @@
         "campaign": "Campaña",
         "emailTemplate": "Plantilla de correo",
         "inboundEmail": "Cuenta de correo",
-        "targetLists": "Lista de objetivos",
-        "excludingTargetLists": "Lista de objetivos excluidos",
+        "targetLists": "Listas de objetivos",
+        "excludingTargetLists": "Listas de objetivos que se excluirán",
         "optOutEntirely": "Dar de baja completamente",
         "smtpAccount": "Cuenta SMTP"
     },
     "links": {
-        "targetLists": "Lista de objetivos",
-        "excludingTargetLists": "Lista de objetivos excluidos",
+        "targetLists": "Listas de objetivos",
+        "excludingTargetLists": "Listas de objetivos que se excluirán",
         "queueItems": "Elementos en cola",
         "campaign": "Campaña",
         "emailTemplate": "Plantilla de correo",

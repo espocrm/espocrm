@@ -10,7 +10,7 @@
         "enabledScopeList": "Co má být zobrazeno",
         "users": "Uživatelé",
         "entityType": "Typ entity",
-        "primaryFilter": "Základní filter",
+        "primaryFilter": "Základní filtr",
         "boolFilterList": "Další filtry",
         "sortBy": "Pořadí podle",
         "sortDirection": "Typ řazení",
@@ -41,7 +41,7 @@
         "skipOwn": "Nezobrazovat moje akce"
     },
     "otherFields": {
-        "soft": "Měkký",
-        "small": "Malý"
+        "soft": "Tlumená barva",
+        "small": "Malé písmo"
     }
 }

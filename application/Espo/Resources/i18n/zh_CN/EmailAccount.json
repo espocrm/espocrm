@@ -19,7 +19,7 @@
         "useSmtp": "使用SMTP",
         "smtpHost": "SMTP主机",
         "smtpPort": "SMTP端口",
-        "smtpAuth": "SMTP授权",
+        "smtpAuth": "SMTP 身份验证",
         "smtpSecurity": "SMTP安全协议",
         "smtpAuthMechanism": "SMTP 验证机制",
         "smtpUsername": "SMTP用户名",

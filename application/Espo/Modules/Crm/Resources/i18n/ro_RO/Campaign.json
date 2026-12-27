@@ -55,9 +55,9 @@
         },
         "status": {
             "Planning": "Planificare",
-            "Active": "Activ",
-            "Inactive": "Inactiv",
-            "Complete": "Finalizat"
+            "Active": "Activă",
+            "Inactive": "Inactivă",
+            "Complete": "Finalizată"
         }
     },
     "labels": {

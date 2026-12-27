@@ -12,7 +12,7 @@
         "ExternalAccount": "Ekstern Konto",
         "Extension": "Udvidelse",
         "InboundEmail": "Gruppe-emailkonto",
-        "Stream": "Aktiviteter",
+        "Stream": "Aktivitetsstrøm",
         "ImportError": "Importfejl",
         "Template": "PDF-skabelon",
         "EmailFilter": "Emailfilter",
@@ -53,7 +53,7 @@
         "WorkingTimeCalendar": "Arbejdstidskalender",
         "WorkingTimeRange": "Arbejdstidsundtagelse",
         "AuthenticationProvider": "Autentifikationsudbyder",
-        "GlobalStream": "Globale aktiviteter",
+        "GlobalStream": "Global aktivitetsstrøm",
         "AddressCountry": "Adresseland",
         "AppSecret": "App-hemmelighed",
         "OAuthProvider": "OAuth-udbyder",
@@ -82,7 +82,7 @@
         "InboundEmail": "Gruppe-emailkonti",
         "EmailAddress": "Emailadresser",
         "PhoneNumber": "Telefonnumre",
-        "Stream": "Aktiviteter",
+        "Stream": "Aktivitetsstrøm",
         "Import": "Importer",
         "ImportError": "Importfejl",
         "Template": "PDF-skabeloner",
@@ -114,7 +114,7 @@
         "WorkingTimeCalendar": "Arbejdstidskalendere",
         "WorkingTimeRange": "Arbejdstidsundtagelser",
         "AuthenticationProvider": "Autentifikationsudbydere",
-        "GlobalStream": "Globale aktiviteter",
+        "GlobalStream": "Global aktivitetsstrøm",
         "AddressCountry": "Adresselande",
         "AppSecret": "App-hemmeligheder",
         "OAuthProvider": "OAuth-udbydere",
@@ -238,7 +238,7 @@
         "Inactive": "Inaktiv",
         "Write your comment here": "Skriv din kommentar her",
         "Post": "Slå op",
-        "Stream": "Aktiviteter",
+        "Stream": "Aktivitetsstrøm",
         "Show more": "Vis mere",
         "Dashlet Options": "Dashletmuligheder",
         "Full Form": "Komplet formular",
@@ -507,7 +507,7 @@
         "modifiedAt": "Ændret",
         "createdBy": "Oprettet af",
         "modifiedBy": "Ændret af",
-        "streamUpdatedAt": "Aktiviteter opdateret",
+        "streamUpdatedAt": "Aktivitetsstrøm opdateret",
         "description": "Beskrivelse",
         "address": "Adresse",
         "phoneNumber": "Telefon",
@@ -545,7 +545,7 @@
         "pipelineStage": "Pipelinestadie"
     },
     "dashlets": {
-        "Stream": "Aktiviteter",
+        "Stream": "Aktivitetsstrøm",
         "Emails": "Min Indbakke",
         "Records": "Postliste",
         "Memo": "Huskeseddel"
@@ -973,9 +973,9 @@
         "read": "Læs",
         "edit": "Rediger",
         "delete": "Slet",
-        "stream": "Aktiviteter"
+        "stream": "Aktivitetsstrøm"
     },
     "tabs": {
-        "Stream": "Aktiviteter"
+        "Stream": "Aktivitetsstrøm"
     }
 }

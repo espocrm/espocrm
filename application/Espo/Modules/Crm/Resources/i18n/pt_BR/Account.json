@@ -7,7 +7,7 @@
         "billingAddress": "Endereço de Cobrança",
         "shippingAddress": "Endereço de Entrega",
         "description": "Descrição",
-        "sicCode": "CNPJ",
+        "sicCode": "Código SIC",
         "industry": "Ramo de Atividade",
         "type": "Tipo",
         "contactRole": "Cargo",

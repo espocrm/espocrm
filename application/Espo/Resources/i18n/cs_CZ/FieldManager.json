@@ -88,7 +88,7 @@
         "max": "Maximální přijatelná hodnota.",
         "seeMoreDisabled": "Pokud není zaškrtnuto, budou dlouhé texty zkráceny.",
         "lengthOfCut": "Jak dlouhý může být text, než bude oříznut.",
-        "maxLength": "Maximální přijatelná délka textu (počet bajtů v databázi).",
+        "maxLength": "Maximální povolená délka textu ve znacích.",
         "before": "Datum by mělo být před datem zadaného pole.",
         "after": "Datum by mělo být po datu zadaného pole.",
         "readOnly": "Hodnotu pole nelze určit uživatelem. Lze jej však vypočítat podle vzorce.",

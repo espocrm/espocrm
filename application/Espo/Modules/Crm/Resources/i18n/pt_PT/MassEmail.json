@@ -5,7 +5,7 @@
         "storeSentEmails": "Armazenar emails enviados",
         "startAt": "Data de início",
         "fromAddress": "Endereço do remetente",
-        "fromName": "A partir do nome",
+        "fromName": "Nome do remetente",
         "replyToAddress": "Endereço para resposta",
         "replyToName": "Nome para resposta",
         "campaign": "Campanha",
@@ -13,7 +13,7 @@
         "inboundEmail": "Conta de email",
         "targetLists": "Públicos Alvo",
         "excludingTargetLists": "Excluir dos Públicos Alvo",
-        "optOutEntirely": "Desativar totalmente",
+        "optOutEntirely": "Cancelar a subscrição de todos os emails em massa",
         "smtpAccount": "Conta SMTP"
     },
     "links": {

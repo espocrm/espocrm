@@ -5,8 +5,8 @@
         "Send in Email": "Odeslat emailem",
         "Move Up": "Posunout nahoru",
         "Move Down": "Posunout dolů",
-        "Move to Top": "Přesunout nahoru",
-        "Move to Bottom": "Přesunout dolů"
+        "Move to Top": "Přesunout na začátek",
+        "Move to Bottom": "Přesunout na konec"
     },
     "fields": {
         "name": "Název",

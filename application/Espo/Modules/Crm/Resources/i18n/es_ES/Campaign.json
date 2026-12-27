@@ -6,8 +6,8 @@
         "type": "Tipo",
         "startDate": "Fecha de inicio",
         "endDate": "Fecha de finalización",
-        "targetLists": "Lista de objetivos",
-        "excludingTargetLists": "Lista de objetivos excluidos",
+        "targetLists": "Listas de objetivos",
+        "excludingTargetLists": "Listas de objetivos que se excluirán",
         "sentCount": "Enviado",
         "openedCount": "Abierto",
         "clickedCount": "Cliqueados",
@@ -25,12 +25,12 @@
         "contactsTemplate": "Plantilla de contactos",
         "leadsTemplate": "Plantilla de posible cliente",
         "accountsTemplate": "Plantilla de cuentas",
-        "usersTemplate": "Plantillas de usuarios",
+        "usersTemplate": "Plantilla de usuarios",
         "mailMergeOnlyWithAddress": "Saltar registros sin dirección completa"
     },
     "links": {
-        "targetLists": "Lista de objetivos",
-        "excludingTargetLists": "Lista de objetivos excluidos",
+        "targetLists": "Listas de objetivos",
+        "excludingTargetLists": "Listas de objetivos que se excluirán",
         "accounts": "Cuentas",
         "contacts": "Contactos",
         "leads": "Posibles clientes",
@@ -41,7 +41,7 @@
         "contactsTemplate": "Plantilla de contactos",
         "leadsTemplate": "Plantilla de posible cliente",
         "accountsTemplate": "Plantilla de cuentas",
-        "usersTemplate": "Plantillas de usuarios"
+        "usersTemplate": "Plantilla de usuarios"
     },
     "options": {
         "type": {
@@ -62,7 +62,7 @@
     },
     "labels": {
         "Create Campaign": "Crear campaña",
-        "Target Lists": "Lista de objetivos",
+        "Target Lists": "Listas de objetivos",
         "Statistics": "Estadísticas",
         "hard": "duro",
         "soft": "suave",

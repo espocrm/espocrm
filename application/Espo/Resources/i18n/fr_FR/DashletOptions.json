@@ -14,7 +14,7 @@
         "sortBy": "Trier par",
         "sortDirection": "Direction de l'ordre",
         "expandedLayout": "Mise en page",
-        "skipOwn": "Ne pas montrer ses propres dossiers",
+        "skipOwn": "Ne pas afficher ses propres enregistrements",
         "dateFilter": "Filtre de date",
         "text": "Texte",
         "folder": "Dossier",

@@ -26,7 +26,7 @@
         "doNotFillAssignedUserIfNotRequired": "אל תמלא משתמש מוקצה אוטומטית אם לא חובה",
         "followEntityOnStreamPost": "מעקב אוטומטי אחרי רשומה לאחר פרסום בזרם",
         "followCreatedEntities": "מעקב אוטומטי אחרי רשומות חדשות",
-        "followCreatedEntityTypeList": "מעקב אוטומטי אחרי סוגי רשומות מסוימים",
+        "followCreatedEntityTypeList": "מעקב אוטומטי אחרי רשומות שיצרתי מסוגים מסוימים",
         "emailUseExternalClient": "השתמש בתוכנת מייל חיצונית",
         "assignmentNotificationsIgnoreEntityTypeList": "התראות הקצאה בתוך המערכת",
         "assignmentEmailNotificationsIgnoreEntityTypeList": "התראות הקצאה במייל",

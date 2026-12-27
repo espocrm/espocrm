@@ -16,7 +16,7 @@
         "caseDistribution": "Distribuce servisních požadavků",
         "replyEmailTemplate": "Odpověď: Šablona",
         "replyFromAddress": "Odpověď: Od",
-        "replyToAddress": "Odpověď: Komu",
+        "replyToAddress": "Adresa pro odpověď",
         "replyFromName": "Odpověď: Jméno",
         "targetUserPosition": "Pozice cílového uživatele",
         "fetchSince": "Načíst od",
@@ -42,7 +42,7 @@
         "isSystem": "Systémový email"
     },
     "tooltips": {
-        "isSystem": "Jedná se o email systémového uživatele",
+        "isSystem": "Jedná se o systémový e-mailový účet.",
         "useSmtp": "Možnost odesílat e-maily.",
         "reply": "Upozornit odesílatele emailů, že jejich emaily byly přijaty.\n\n Pro potlačení zacyklení, pouze jeden email za časové období bude poslán každému příjemci.",
         "createCase": "Automaticky vytvořit servisní požadavek z příchozích emailů.",

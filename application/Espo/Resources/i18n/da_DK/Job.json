@@ -1,6 +1,6 @@
 {
     "fields": {
-        "executeTime": "Udfør når",
+        "executeTime": "Planlagt kørselstidspunkt",
         "executedAt": "Udført",
         "startedAt": "Startet",
         "attempts": "Forsøg tilbage",

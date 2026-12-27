@@ -8,8 +8,8 @@
         "dateStart": "Data de início",
         "dateEnd": "Data de fim",
         "type": "Tipo",
-        "calendars": "Calendário",
-        "users": "Utilizador"
+        "calendars": "Calendários",
+        "users": "Utilizadores"
     },
     "links": {
         "calendars": "Calendário",

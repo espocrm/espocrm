@@ -28,7 +28,7 @@
         "linkMultipleFieldForeign": "Främmande fält för flera länkar",
         "disabled": "Inaktiverad",
         "textFilterFields": "Textfilterfält",
-        "audited": "Granskad",
+        "audited": "Logga ändringar",
         "auditedForeign": "Främmande granskad",
         "statusField": "Statusfält",
         "beforeSaveCustomScript": "Anpassat skript före sparande",

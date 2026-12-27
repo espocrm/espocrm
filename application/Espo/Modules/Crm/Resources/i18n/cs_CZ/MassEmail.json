@@ -43,7 +43,7 @@
     },
     "messages": {
         "selectAtLeastOneTarget": "Vyberte alespoň jeden cíl.",
-        "testSent": "Testovací e-maily, které mají být odeslány."
+        "testSent": "Testovací e-maily by měly být odeslány."
     },
     "tooltips": {
         "optOutEntirely": "E-mailové adresy příjemců, kteří se odhlásili, budou označeni jako odhlášeni a již nebudou dostávat žádné hromadné e-maily.",

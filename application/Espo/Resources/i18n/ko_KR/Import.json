@@ -84,8 +84,8 @@
             "Failed": "실패",
             "In Process": "처리 중",
             "Complete": "완료",
-            "Standby": "대기",
-            "Pending": "대기"
+            "Standby": "수동 실행 대기",
+            "Pending": "자동 실행 대기"
         },
         "personNameFormat": {
             "f l": "이름 성",

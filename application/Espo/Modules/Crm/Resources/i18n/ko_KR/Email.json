@@ -3,9 +3,9 @@
         "Create Lead": "잠재 고객 등록",
         "Create Contact": "담당자 등록",
         "Create Task": "할 일 등록",
-        "Create Case": "장애 처리 등록",
-        "Add to Contact": "담당자로 추가",
-        "Add to Lead": "잠재 고객으로 추가"
+        "Create Case": "지원 요청 등록",
+        "Add to Contact": "기존 담당자에 이메일 주소 추가",
+        "Add to Lead": "기존 잠재 고객에 이메일 주소 추가"
     },
     "fields": {
         "tasks": "할 일"

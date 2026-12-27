@@ -14,8 +14,8 @@
         "account": "Cont",
         "opportunity": "Oportunitate",
         "contact": "Contact",
-        "meetingsChildren": "Întâlnirile copiilor",
-        "callsChildren": "Apelurile copiilor"
+        "meetingsChildren": "Întâlniri subordonate",
+        "callsChildren": "Apeluri subordonate"
     },
     "scopeNames": {
         "Account": "Cont",

@@ -6,7 +6,7 @@
         "startAt": "Date de début",
         "fromAddress": "Adresse de l’émetteur",
         "fromName": "Nom de l'expéditeur",
-        "replyToAddress": "Addresse de réponse",
+        "replyToAddress": "Adresse de réponse",
         "replyToName": "Nom pour répondre",
         "campaign": "Campagne",
         "emailTemplate": "Modèle d'email",

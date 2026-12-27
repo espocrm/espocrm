@@ -50,7 +50,7 @@
         }
     },
     "labels": {
-        "Create Case": "장애 처리 등록",
+        "Create Case": "지원 요청 등록",
         "Close": "종료 처리",
         "Reject": "거절",
         "Closed": "종료",

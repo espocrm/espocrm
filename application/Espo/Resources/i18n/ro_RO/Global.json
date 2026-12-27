@@ -308,7 +308,7 @@
         "Default": "Implicit",
         "Number": "Număr",
         "From": "De la",
-        "To": "Către",
+        "To": "Până la",
         "Create Post": "Creează postare",
         "Previous Entry": "Intrarea anterioară",
         "Next Entry": "Intrarea următoare",
@@ -406,7 +406,7 @@
         "fieldIsUploading": "Încărcare în curs",
         "fieldExceedsMaxCount": "Numărul depășește maximul permis de {maxCount}",
         "barcodeInvalid": "Câmpul {field} nu este un {type} valid",
-        "arrayItemMaxLength": "Elementul nu trebuie să fie mai lung de {max} caractere",
+        "arrayItemMaxLength": "Numărul maxim de caractere permis pentru un element este {max}",
         "arrayInputNotEmpty": "Elementul este introdus, dar nu a fost adăugat",
         "resetPreferencesDone": "Preferințele au fost resetate la valorile implicite",
         "confirmation": "Confirmați?",
@@ -416,11 +416,11 @@
         "unlinkRecordConfirmation": "Sigur doriți să dezasociați înregistrarea asociată?",
         "removeSelectedRecordsConfirmation": "Sigur doriți să eliminați înregistrările selectate?",
         "unlinkSelectedRecordsConfirmation": "Sigur doriți să dezasociați înregistrările selectate?",
-        "massUpdateResult": "{count} înregistrări au fost actualizate",
+        "massUpdateResult": "Înregistrări actualizate: {count}",
         "massUpdateResultSingle": "{count} înregistrare a fost actualizată",
         "recalculateFormulaConfirmation": "Sigur doriți să recalculați formula pentru înregistrările selectate?",
         "noRecordsUpdated": "Nicio înregistrare nu a fost actualizată",
-        "massRemoveResult": "{count} înregistrări au fost eliminate",
+        "massRemoveResult": "Înregistrări eliminate: {count}",
         "massRemoveResultSingle": "{count} înregistrare a fost eliminată",
         "noRecordsRemoved": "Nicio înregistrare nu a fost eliminată",
         "changesLossConfirmation": "Modificările nesalvate se vor pierde. Confirmați?",
@@ -438,8 +438,8 @@
         "confirmMassUpdate": "Sigur doriți să actualizați în masă înregistrările selectate?",
         "confirmMassFollow": "Sigur doriți să urmăriți înregistrările selectate?",
         "confirmMassUnfollow": "Sigur doriți să nu mai urmăriți înregistrările selectate?",
-        "massFollowResult": "{count} înregistrări sunt acum urmărite",
-        "massUnfollowResult": "{count} înregistrări nu mai sunt urmărite",
+        "massFollowResult": "Înregistrări pe care le urmăriți acum: {count}",
+        "massUnfollowResult": "Înregistrări pe care nu le mai urmăriți: {count}",
         "massFollowResultSingle": "{count} înregistrare este acum urmărită",
         "massUnfollowResultSingle": "{count} înregistrare nu mai este urmărită",
         "massFollowZeroResult": "Nicio înregistrare nu a fost adăugată la cele urmărite",
@@ -481,8 +481,8 @@
         "confirmMassUnlock": "Sigur doriți să deblocați înregistrările selectate?",
         "locked": "Înregistrarea este blocată",
         "unlocked": "Înregistrarea este deblocată",
-        "massLockDone": "{count} blocate",
-        "massUnlockDone": "{count} deblocate",
+        "massLockDone": "Înregistrări blocate: {count}",
+        "massUnlockDone": "Înregistrări deblocate: {count}",
         "cannotModifyLockedRecord": "Câmpul *{field}* nu poate fi modificat. Înregistrarea este blocată.",
         "cannotRemoveLockedRecord": "O înregistrare blocată nu poate fi eliminată.",
         "noPipeline": "Niciun pipeline."
@@ -596,7 +596,7 @@
         "groupUpdatesMultiple": "{entityType} {entity} – {number} activități noi",
         "groupUpdatesOne": "{entityType} {entity} – activitate nouă",
         "groupUpdates": "{entityType} {entity}",
-        "groupEmailsReceivedNew": "Emailuri primite – {number} noi",
+        "groupEmailsReceivedNew": "Emailuri noi primite: {number}",
         "groupEmailsReceived": "Emailuri primite"
     },
     "streamMessages": {
@@ -735,7 +735,7 @@
         "salutationName": {
             "Mr.": "Dl",
             "Mrs.": "Dna",
-            "Ms.": "Dra",
+            "Ms.": "Dna",
             "Dr.": "Dr."
         },
         "dateSearchRanges": {
@@ -810,7 +810,7 @@
             "2": "2 minute",
             "5": "5 minute",
             "10": "10 minute",
-            "0.5": "30 secunde"
+            "0.5": "30 de secunde"
         },
         "phoneNumber": {
             "Mobile": "Mobil",

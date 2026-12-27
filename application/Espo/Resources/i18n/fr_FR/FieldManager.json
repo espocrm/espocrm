@@ -142,7 +142,7 @@
         "url": "Pour stocker des liens.",
         "urlMultiple": "Multiples liens.",
         "wysiwyg": "Un texte en HTML",
-        "file": "Pour l'envois de fichiers.",
+        "file": "Pour l’envoi de fichiers.",
         "image": "Pour envoyer une image",
         "attachmentMultiple": "Permet d'envoyer plusieurs fichiers.",
         "number": "Un nombre auto-incrémenté de type chaîne avec un préfixe possible et une longueur définie.",

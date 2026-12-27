@@ -4,7 +4,7 @@
         "campaign": "Campagne",
         "isActive": "Actif",
         "subscribeToTargetList": "S'abonner à la liste des cibles",
-        "subscribeContactToTargetList": "S'abonner Contact si existe",
+        "subscribeContactToTargetList": "Inscrire le contact s’il existe",
         "targetList": "Liste de diffusion",
         "fieldList": "Champs de charge utile",
         "optInConfirmation": "Double opt-in",

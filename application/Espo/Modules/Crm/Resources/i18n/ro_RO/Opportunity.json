@@ -38,8 +38,8 @@
             "Perception Analysis": "Analiza percepției",
             "Proposal/Price Quote": "Propunere/ofertă de preț",
             "Negotiation/Review": "Negociere/revizuire",
-            "Closed Won": "Închis câștigat",
-            "Closed Lost": "Închis pierdut"
+            "Closed Won": "Închisă – câștigată",
+            "Closed Lost": "Închisă – pierdută"
         }
     },
     "labels": {

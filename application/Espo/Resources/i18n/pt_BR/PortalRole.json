@@ -13,5 +13,8 @@
         "Create PortalRole": "Criar Função de Portal",
         "Scope Level": "Nível do Escopo",
         "Field Level": "Nível do Campo"
+    },
+    "messages": {
+        "cannotRemoveWithUsers": "Não é possível remover a função do portal, pois ela possui usuários associados."
     }
 }

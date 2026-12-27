@@ -28,7 +28,7 @@
     },
     "options": {
         "stage": {
-            "Prospecting": "I Spotkanie",
+            "Prospecting": "Poszukiwanie potencjalnych klientów",
             "Qualification": "Kwalifikacja",
             "Proposal": "Oferta Cenowa",
             "Negotiation": "Negocjacje",
@@ -43,7 +43,7 @@
         }
     },
     "labels": {
-        "Create Opportunity": "Utwórz Szanse"
+        "Create Opportunity": "Utwórz szansę sprzedaży"
     },
     "presetFilters": {
         "open": "Otwarte",

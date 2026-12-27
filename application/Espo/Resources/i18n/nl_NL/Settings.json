@@ -33,7 +33,7 @@
         "ldapHost": "Host",
         "ldapPort": "Poort",
         "ldapAuth": "Auth",
-        "ldapUsername": "Gebruikersnaam",
+        "ldapUsername": "Volledige DN van de gebruiker",
         "ldapPassword": "Wachtwoord",
         "ldapBindRequiresDn": "Bind vereist DN",
         "ldapBaseDn": "Basis Dn",

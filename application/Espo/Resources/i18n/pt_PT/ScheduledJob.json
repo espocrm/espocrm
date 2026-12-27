@@ -25,10 +25,10 @@
             "SendScheduledEmails": "Enviar emails agendados"
         },
         "cronSetup": {
-            "linux": "Linha do [Crontab](https://docs.espocrm.com/administration/jobs/#cron):",
-            "mac": "Linha do [Crontab](https://docs.espocrm.com/administration/jobs/#cron):",
-            "default": "Linha do [Crontab](https://docs.espocrm.com/administration/jobs/#cron):",
-            "windows": "Crie um ficheiro batch com os seguintes comandos para executar os trabalhos agendados através das Tarefas Agendadas do Windows:"
+            "linux": "Adicione a seguinte linha ao ficheiro crontab para executar as tarefas agendadas do EspoCRM:",
+            "mac": "Adicione a seguinte linha ao ficheiro crontab para executar as tarefas agendadas do EspoCRM:",
+            "windows": "Crie um ficheiro batch com os seguintes comandos para executar os trabalhos agendados através das Tarefas Agendadas do Windows:",
+            "default": "Adicione o seguinte comando à tarefa cron (tarefa agendada):"
         },
         "status": {
             "Active": "Ativo",

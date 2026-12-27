@@ -7,7 +7,7 @@
         "billingAddress": "Endereço de faturação",
         "shippingAddress": "Endereço de envio",
         "description": "Descrição",
-        "sicCode": "NIF",
+        "sicCode": "Código SIC",
         "industry": "Indústria",
         "type": "Tipo",
         "contactRole": "Título",

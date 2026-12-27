@@ -118,7 +118,7 @@
         "forbidden": "Tato operace není povolena, prosím zkuste to později",
         "uniqueLinkHasBeenSent": "Unikátní link byl poslán na zadanou emailovou adresu.",
         "passwordChangedByRequest": "Heslo bylo změněno.",
-        "setupSmtpBefore": "Abyste mohli systému odesílat heslo e-mailem, musíte nastavit [Nastavení SMTP]({url}).",
+        "setupSmtpBefore": "Aby systém mohl odesílat hesla e-mailem, musíte nakonfigurovat [SMTP]({url}).",
         "userNameExists": "Uživatelské jméno již existuje",
         "loginError": "Došlo k chybě",
         "wrongCode": "Špatný kód",

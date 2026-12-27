@@ -467,7 +467,7 @@
         "noPipeline": "Ingen pipeline."
     },
     "boolFilters": {
-        "onlyMy": "Bara min",
+        "onlyMy": "Endast mina",
         "onlyMyTeam": "Mitt team",
         "followed": "Följda",
         "shared": "Delade"
@@ -744,7 +744,7 @@
             "isNotOneOf": "Ingen av",
             "noneOf": "Ingen av",
             "allOf": "Alla av",
-            "any": "Någon"
+            "any": "Oavsett värde"
         },
         "varcharSearchRanges": {
             "equals": "Är lika med",

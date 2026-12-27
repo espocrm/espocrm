@@ -386,7 +386,7 @@
         "fieldPhoneTooShort": "{field} が短すぎます",
         "fieldPhoneTooLong": "{field} が長すぎます",
         "fieldPhoneInvalidCharacters": "数字、ラテン文字、および文字 `-+_@:#().` のみが許可されます",
-        "fieldPhoneExtensionTooLong": "拡張子は {maxLength} より長くてはいけません",
+        "fieldPhoneExtensionTooLong": "内線番号は{maxLength}桁以内で入力してください",
         "fieldShouldBeEmail": "{field} は有効なメールアドレスである必要があります",
         "fieldShouldBeFloat": "{field}は有効な浮動小数点数である必要があります",
         "fieldShouldBeInt": "{field} は有効な整数である必要があります",
@@ -755,12 +755,12 @@
             "nextXDays": "次のX日",
             "ever": "全期間",
             "isEmpty": "空です",
-            "olderThanXDays": "X日以上経過",
-            "afterXDays": "X日後",
+            "olderThanXDays": "X日より前",
+            "afterXDays": "X日後より後",
             "currentFiscalYear": "現在の会計年度",
             "lastFiscalYear": "前年度",
             "currentFiscalQuarter": "現在の会計四半期",
-            "lastFiscalQuarter": "前四半期"
+            "lastFiscalQuarter": "前会計四半期"
         },
         "searchRanges": {
             "is": "である",
@@ -777,8 +777,8 @@
         },
         "varcharSearchRanges": {
             "equals": "等しい",
-            "like": "に類似（％）",
-            "notLike": "に類似しない（％）",
+            "like": "パターンに一致（%）",
+            "notLike": "パターンに一致しない（%）",
             "startsWith": "で始まる",
             "endsWith": "で終わる",
             "contains": "含む",

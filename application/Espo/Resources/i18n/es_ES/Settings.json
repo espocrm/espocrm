@@ -271,7 +271,7 @@
         "streamEmailNotificationsEntityList": "Notificaciones por correo sobre actualizaciones en la historia de los registros seguidos. Los usuarios recibirán notificaciones por correo solo para los tipos de entidad especificados.",
         "authTokenPreventConcurrent": "Los usuarios no podrán iniciar sesión en varios dispositivos simultáneamente.",
         "emailAddressIsOptedOutByDefault": "Al crear un nuevo registro, la dirección de correo se marcará como excluida.",
-        "cleanupDeletedRecords": "Los registros eliminados se eliminarán de la base de datos después de un tiempo.",
+        "cleanupDeletedRecords": "Los registros marcados como eliminados se borrarán permanentemente de la base de datos una vez transcurrido el período de conservación.",
         "jobRunInParallel": "Los trabajos se ejecutarán en procesos paralelos.",
         "jobPoolConcurrencyNumber": "Número máximo de procesos ejecutados simultáneamente.",
         "jobMaxPortion": "Número máximo de trabajos procesados por una ejecución.",

@@ -288,7 +288,7 @@
         "portals": "포털 관리.",
         "portalRoles": "포털의 역할.",
         "outboundEmails": "발신 이메일에 대한 SMTP 설정.",
-        "groupEmailAccounts": "그룹 IMAP 이메일 계정. 이메일 가져오기 및 Email-to-Case.",
+        "groupEmailAccounts": "그룹 IMAP 이메일 계정. 이메일 가져오기 및 수신 이메일로 지원 요청 자동 생성.",
         "personalEmailAccounts": "사용자 이메일 계정.",
         "emailTemplates": "아웃바운드 이메일용 템플릿.",
         "import": "CSV 파일에서 데이터를 가져옵니다.",

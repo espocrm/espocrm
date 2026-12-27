@@ -1,7 +1,7 @@
 {
     "fields": {
         "name": "Nom",
-        "number": "Nombre",
+        "number": "Numéro",
         "status": "Statut",
         "account": "Compte",
         "priority": "Priorité",

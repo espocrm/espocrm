@@ -11,14 +11,14 @@
         "campaign": "Campaña",
         "emailTemplate": "Plantilla de Correo",
         "inboundEmail": "Cuenta de correo",
-        "targetLists": "Lista de Intereses",
-        "excludingTargetLists": "Listas de Intereses Excluidas",
+        "targetLists": "Listas de Destinatarios",
+        "excludingTargetLists": "Listas de Destinatarios Excluidas",
         "optOutEntirely": "Excluir por Completo",
         "smtpAccount": "Cuenta SMTP"
     },
     "links": {
-        "targetLists": "Listas de Intereses",
-        "excludingTargetLists": "Listas de Intereses Excluidas",
+        "targetLists": "Listas de Destinatarios",
+        "excludingTargetLists": "Listas de Destinatarios Excluidas",
         "queueItems": "Ítems en cola",
         "campaign": "Campaña",
         "emailTemplate": "Plantilla de Correo",
@@ -42,13 +42,13 @@
         "group": "grupo"
     },
     "messages": {
-        "selectAtLeastOneTarget": "Seleccione al menos un interés",
+        "selectAtLeastOneTarget": "Seleccione al menos un destinatario.",
         "testSent": "Se supone que los correos de prueba ya se enviaron"
     },
     "tooltips": {
         "optOutEntirely": "Los correos de destinatarios que cancelaron su suscripción serán marcados como excluidos y ya no recibirán correos masivos.",
-        "targetLists": "Los intereses que deben recibir los mensajes.",
-        "excludingTargetLists": "Los intereses que no deben recibir mensajes.",
+        "targetLists": "Destinatarios que deben recibir los mensajes.",
+        "excludingTargetLists": "Destinatarios que no deben recibir los mensajes.",
         "storeSentEmails": "Los correos se guardarán en el CRM."
     },
     "presetFilters": {

@@ -6,10 +6,10 @@
         "optedOutCount": "Contador de Exclusiones",
         "campaigns": "Campañas",
         "endDate": "Fecha de Fin",
-        "targetLists": "Listas de Intereses",
+        "targetLists": "Listas de Destinatarios",
         "includingActionList": "Incluyendo",
         "excludingActionList": "Excluyendo",
-        "targetStatus": "Estatus del Interés",
+        "targetStatus": "Estatus del Destinatario",
         "isOptedOut": "Se ha Excluido",
         "sourceCampaign": "Campaña de origen",
         "category": "Categoría"
@@ -36,7 +36,7 @@
         }
     },
     "labels": {
-        "Create TargetList": "Crear lista de Intereses",
+        "Create TargetList": "Crear Lista de Destinatarios",
         "Opted Out": "Excluido",
         "Cancel Opt-Out": "Cancelar Exclusión",
         "Opt-Out": "Excluir"

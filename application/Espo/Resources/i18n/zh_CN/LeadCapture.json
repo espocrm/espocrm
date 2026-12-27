@@ -11,7 +11,7 @@
         "optInConfirmationEmailTemplate": "订阅确认邮件模板",
         "optInConfirmationLifetime": "订阅确认有效期（小时）",
         "optInConfirmationSuccessMessage": "订阅确认后显示的文本",
-        "leadSource": "客户来源",
+        "leadSource": "潜在客户来源",
         "apiKey": "API 密钥",
         "targetTeam": "目标团队",
         "exampleRequestMethod": "方法",

@@ -9,7 +9,7 @@
         "dateEndDate": "Data de încheiere (toată ziua)",
         "priority": "Prioritate",
         "description": "Descriere",
-        "isOverdue": "Restant",
+        "isOverdue": "Restantă",
         "account": "Cont",
         "dateCompleted": "Data finalizării",
         "attachments": "Atașamente",
@@ -41,7 +41,7 @@
     "labels": {
         "Create Task": "Creează sarcină",
         "Complete": "Finalizează",
-        "overdue": "restant"
+        "overdue": "restantă"
     },
     "presetFilters": {
         "actual": "Deschise",

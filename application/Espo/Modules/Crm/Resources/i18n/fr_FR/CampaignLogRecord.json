@@ -22,7 +22,7 @@
             "Bounced": "Renvoyé",
             "Clicked": "Cliqué",
             "Lead Created": "Prospect créé",
-            "Opted In": "A opté pour"
+            "Opted In": "Inscrit"
         }
     },
     "labels": {
@@ -32,7 +32,7 @@
         "sent": "Envoyé",
         "opened": "Ouvert",
         "optedOut": "Désinscrit",
-        "optedIn": "A opté pour",
+        "optedIn": "Inscrit",
         "bounced": "Renvoyé",
         "clicked": "Cliqué",
         "leadCreated": "Prospect créé"

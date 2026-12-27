@@ -21,7 +21,7 @@
             "AuthTokenControl": "Kontrola tokenu uwierzytelniającego",
             "SendEmailNotifications": "Wysyłaj powiadomienia e-mail",
             "CheckNewVersion": "Sprawdź nową wersję",
-            "ProcessWebhookQueue": "Kolejka Webhook procesów",
+            "ProcessWebhookQueue": "Przetwarzanie kolejki webhooków",
             "SendScheduledEmails": "Wyślij zaplanowane wiadomości e-mail"
         },
         "cronSetup": {
@@ -32,10 +32,10 @@
         },
         "status": {
             "Active": "Aktywny",
-            "Inactive": "Nie Aktywny"
+            "Inactive": "Nieaktywny"
         }
     },
     "tooltips": {
-        "scheduling": "Notacja Crontab. Określa częstotliwość wykonywania zadań.\n\n`* / 5 * * * *` - co 5 minut\n\n`0 * / 2 * * *` - co 2 godziny\n\n`30 1 * * *` - o 01:30 raz dziennie\n\n`0 0 1 * *` - pierwszego dnia miesiąca"
+        "scheduling": "Notacja Crontab. Określa częstotliwość wykonywania zadań.\n\n`*/5 * * * *` - co 5 minut\n\n`0 */2 * * *` - co 2 godziny\n\n`30 1 * * *` - o 01:30 raz dziennie\n\n`0 0 1 * *` - pierwszego dnia miesiąca"
     }
 }

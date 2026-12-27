@@ -30,7 +30,7 @@
         "recordContentWidth": "记录内容宽度",
         "useCustomTabList": "自定义标签页列表",
         "addCustomTabs": "添加自定义标签页",
-        "emailReplyToAllByDefault": "默认回复全部邮件",
+        "emailReplyToAllByDefault": "默认回复所有收件人",
         "dashboardLayout": "仪表板布局",
         "dashboardLocked": "锁定仪表盘",
         "emailReplyForceHtml": "以 HTML 格式回复邮件",

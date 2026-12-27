@@ -2,7 +2,7 @@
     "fields": {
         "name": "Namn",
         "emailAddress": "E-post",
-        "title": "Kontotitel",
+        "title": "Befattning hos företaget",
         "account": "Konto",
         "accounts": "Konton",
         "phoneNumber": "Telefon",

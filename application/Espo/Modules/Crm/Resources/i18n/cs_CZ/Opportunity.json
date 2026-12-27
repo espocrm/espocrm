@@ -7,7 +7,7 @@
         "probability": "Pravděpodobnost",
         "leadSource": "Zdroj potenciálu",
         "doNotCall": "Nevolat",
-        "closeDate": "Deadline",
+        "closeDate": "Datum uzavření",
         "contacts": "Kontakty",
         "contact": "Kontakt",
         "description": "Popis",
@@ -47,7 +47,7 @@
     },
     "presetFilters": {
         "open": "Otevřené",
-        "won": "Vyhráné",
+        "won": "Vyhrané",
         "lost": "Ztracené"
     }
 }

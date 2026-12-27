@@ -329,7 +329,7 @@
         "Save & New": "Opslaan & Nieuw",
         "Field": "Veld",
         "Fields": "Velden",
-        "Resolution": "Resolutie",
+        "Resolution": "Oplossing",
         "Resolve Conflict": "Conflict oplossen",
         "Download": "Download",
         "Global Search": "Uitgebreid zoeken",
@@ -431,7 +431,7 @@
         "massFollowResultSingle": "{count} record wordt nu gevolgd",
         "massUnfollowResultSingle": "{count} record wordt nu niet gevolgd",
         "massFollowZeroResult": "Er wordt niets gevolgd",
-        "massUnfollowZeroResult": "Niets ontvolgt",
+        "massUnfollowZeroResult": "Niets ontvolgd",
         "erasePersonalDataConfirmation": "De aangevinkte velden worden permanent verwijderd. Weet u het zeker?",
         "maintenanceModeError": "De applicatie staat momenteel in onderhoudsmodus.",
         "maintenanceMode": "De applicatie staat momenteel in onderhoudsmodus. Alleen beheerders hebben toegang.\n\nDe onderhoudsmodus kan worden uitgeschakeld via Beheer → Instellingen.",
@@ -612,9 +612,9 @@
         "createThis": "{user} creëerde deze {entityType}",
         "createAssignedThis": "{user} creëerde deze {entityType} toegewezen aan {assignee}",
         "createAssigned": "{user} creëerde {entityType} {entity} en wees toe aan {assignee}",
-        "createAssignedYou": "{user} heeft {entityType} {entity} aan u toegewezen",
-        "createAssignedThisSelf": "{user} heeft dit {entityType} zelf toegewezen",
-        "createAssignedSelf": "{user} heeft {entityType} {entity} zelf toegewezen",
+        "createAssignedYou": "{user} heeft {entityType} {entity} aangemaakt en aan u toegewezen",
+        "createAssignedThisSelf": "{user} heeft deze {entityType} aangemaakt en aan zichzelf toegewezen",
+        "createAssignedSelf": "{user} heeft {entityType} {entity} aangemaakt en aan zichzelf toegewezen",
         "assign": "{user} wees {entityType} {entity} toe aan {assignee}",
         "assignThis": "{user} wees deze {entityType} toe aan {assignee}",
         "assignMultiAddThis": "{user} wees deze {entityType} toe aan {assignee}",
@@ -875,8 +875,8 @@
                 "h6": "Koptekst 6"
             },
             "lists": {
-                "unordered": "Ongesorteerde lijst",
-                "ordered": "Gesorteerde lijst"
+                "unordered": "Opsommingslijst",
+                "ordered": "Genummerde lijst"
             },
             "options": {
                 "help": "Hulp",
