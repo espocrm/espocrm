@@ -31,7 +31,7 @@
             "In Review": "Venter på Godkendelse",
             "Draft": "Kladde",
             "Archived": "Arkiveret",
-            "Published": "Publiseret"
+            "Published": "Publiceret"
         },
         "type": {
             "Article": "Artikel"
@@ -41,6 +41,6 @@
         "portals": "Artiklen vil kun være tilgængelig i de angivne portaler."
     },
     "presetFilters": {
-        "published": "Publiseret"
+        "published": "Publiceret"
     }
 }

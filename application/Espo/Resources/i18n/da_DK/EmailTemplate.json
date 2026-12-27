@@ -32,7 +32,7 @@
         "today": "Dags dato",
         "now": "Nuværende dato og tid",
         "currentYear": "Nuværende år",
-        "optOutUrl": "URL for et afmeldningslink",
-        "optOutLink": "et afmeldningslink"
+        "optOutUrl": "URL til et afmeldingslink",
+        "optOutLink": "et afmeldingslink"
     }
 }

@@ -63,7 +63,7 @@
         "portalStreamEmailNotifications": "Notifikationer om opdateringer i aktivitetsstrømmen for portalbrugere",
         "streamEmailNotificationsEntityList": "Omfang af emailnotifikationer om aktivitetsstrømmen",
         "streamEmailNotificationsTypeList": "Hvad der skal notificeres om",
-        "streamEmailWithContentEntityTypeList": "Entiteter med emailens indhold i aktivitetsnotater",
+        "streamEmailWithContentEntityTypeList": "Entiteter med emailens indhold i notater i aktivitetsstrømmen",
         "emailNotificationsDelay": "Forsinkelse af emailnotifikationer (i sekunder)",
         "b2cMode": "B2C-tilstand",
         "avatarsDisabled": "Deaktiver avatarer",
