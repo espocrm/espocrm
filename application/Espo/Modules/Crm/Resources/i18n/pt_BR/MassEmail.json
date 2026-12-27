@@ -13,7 +13,7 @@
         "inboundEmail": "Conta de E-mail",
         "targetLists": "Listas de Alvos",
         "excludingTargetLists": "Excluindo Listas de Alvos",
-        "optOutEntirely": "Cancelado Completamente",
+        "optOutEntirely": "Cancelar inscrição em todos os e-mails em massa",
         "smtpAccount": "Conta SMTP"
     },
     "links": {
@@ -46,7 +46,7 @@
         "testSent": "Os e-mails de teste devem ter sido enviados"
     },
     "tooltips": {
-        "optOutEntirely": "Os endereços de e-mail de destinatários que cancelaram a assinatura serão marcados como cancelados e não receberão mais e-mails em massa.",
+        "optOutEntirely": "Os endereços de e-mail dos destinatários que cancelarem a inscrição serão marcados como não inscritos e não receberão mais e-mails em massa.",
         "targetLists": "Alvos que devem receber mensagens.",
         "excludingTargetLists": "Alvos que não devem receber mensagens.",
         "storeSentEmails": "Os e-mails serão armazenados no CRM."
