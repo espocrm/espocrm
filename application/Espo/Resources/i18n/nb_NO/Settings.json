@@ -56,7 +56,7 @@
         "ldapUserPhoneNumberAttribute": "Telefonnummer-egenskap for bruker",
         "ldapPortalUserPortals": "Forvalgte portaler for en portalbruker",
         "ldapPortalUserRoles": "Forvalgte roller for en portalbruker",
-        "exportDisabled": "Deaktiver eksport (kun tillat for admin)",
+        "exportDisabled": "Deaktiver eksport (kun tillatt for administratorer)",
         "assignmentNotificationsEntityList": "Enheter som varsles ved tildeling",
         "assignmentEmailNotifications": "Varslinger ved tildeling",
         "assignmentEmailNotificationsEntityList": "E-postvarslenes omfang ved tildeling",
@@ -280,7 +280,7 @@
     "labels": {
         "Group Tab": "Gruppefane",
         "Divider": "Skillelinje",
-        "Locale": "Språk og nasjonalitet",
+        "Locale": "Språk og regionale innstillinger",
         "Search": "Søk",
         "Misc": "Diverse",
         "General": "Generelt",

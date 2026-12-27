@@ -2,7 +2,7 @@
     "fields": {
         "user": "Bruker",
         "ipAddress": "IP-adresse",
-        "lastAccess": "Forrige pålogging",
+        "lastAccess": "Siste tilgang",
         "createdAt": "Påloggingsdato",
         "isActive": "Er aktiv"
     },

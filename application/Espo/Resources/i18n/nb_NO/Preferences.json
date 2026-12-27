@@ -60,7 +60,7 @@
         "Notifications": "Varsler",
         "User Interface": "Brukergrensesnitt",
         "Misc": "Diverse",
-        "Locale": "Språk og nasjonalitet",
+        "Locale": "Språk og regionale innstillinger",
         "Reset Dashboard to Default": "Tilbakestill dashbord til standard"
     },
     "tooltips": {

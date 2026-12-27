@@ -21,7 +21,7 @@
         }
     },
     "presetFilters": {
-        "actual": "Faktisk"
+        "actual": "Gjeldende og fremtidige"
     },
     "tooltips": {
         "calendars": "Kalendere som unntaket skal gjelde for. Unntaket vil gjelde for alle brukere av de valgte kalenderne.\n\nLa feltet stå tomt hvis du bare trenger å bruke unntaket for bestemte brukere.",

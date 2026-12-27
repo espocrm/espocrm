@@ -2,7 +2,7 @@
     "fields": {
         "name": "Navn",
         "emailAddress": "E-post",
-        "title": "Kontotittel",
+        "title": "Stilling i firmaet",
         "account": "Konto",
         "accounts": "Kontoer",
         "phoneNumber": "Telefon",
