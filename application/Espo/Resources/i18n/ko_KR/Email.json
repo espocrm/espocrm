@@ -18,9 +18,9 @@
         "deliveryDate": "전달일",
         "account": "고객사",
         "users": "사용자",
-        "replied": "답장 완료",
+        "replied": "답장 대상 이메일",
         "replies": "답장",
-        "isRead": "읽음됨",
+        "isRead": "읽음",
         "isNotRead": "읽지 않음",
         "isImportant": "중요",
         "isUsers": "사용자의 이메일",
@@ -65,7 +65,7 @@
         "isAutoReply": "자동 회신임"
     },
     "links": {
-        "replied": "답장 완료",
+        "replied": "답장 대상 이메일",
         "replies": "답장",
         "inboundEmails": "그룹 계정",
         "emailAccounts": "개인 계정",

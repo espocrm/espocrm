@@ -119,7 +119,7 @@
         "auth2FA": "2단계 인증 활성화",
         "auth2FAMethodList": "사용 가능한 2FA 방법",
         "personNameFormat": "사람 이름 형식",
-        "newNotificationCountInTitle": "페이지 제목에 새 알림 번호 표시",
+        "newNotificationCountInTitle": "페이지 제목에 새 알림 개수 표시",
         "massEmailVerp": "VERP 사용",
         "emailAddressLookupEntityTypeList": "이메일 주소 조회 범위",
         "busyRangesEntityList": "한가함/바쁨 엔터티 목록",
@@ -187,7 +187,7 @@
         "ldapBaseDn": "사용자 검색에 사용되는 기본 Base DN입니다. 예: \"OU=users,OU=espocrm,DC=test, DC=lan\".",
         "ldapTryUsernameSplit": "사용자 이름을 도메인과 분할하는 옵션입니다.",
         "ldapOptReferrals": "LDAP 클라이언트가 참조(referral)를 따를지 여부입니다.",
-        "ldapCreateEspoUser": "이 옵션을 사용하면 EspoCRM이 LDAP에서 사용자를 생성할 수 있습니다.",
+        "ldapCreateEspoUser": "이 옵션을 사용하면 LDAP의 사용자 정보를 기반으로 EspoCRM에 사용자를 생성할 수 있습니다.",
         "ldapUserFirstNameAttribute": "사용자의 이름(성 제외)을 결정하는 데 사용되는 LDAP 속성입니다. 예: \"givenname\".",
         "ldapUserLastNameAttribute": "사용자의 성을 결정하는 데 사용되는 LDAP 속성입니다. 예: \"sn\".",
         "ldapUserTitleAttribute": "사용자의 직책을 결정하는 데 사용되는 LDAP 속성입니다. 예: \"title\".",
@@ -299,7 +299,7 @@
     },
     "options": {
         "currencyFormat": {
-            "1": "10달러",
+            "1": "10 USD",
             "2": "$10",
             "3": "10 $"
         },

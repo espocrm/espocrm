@@ -48,7 +48,7 @@
         "todays": "오늘",
         "overdue": "기한 초과",
         "deferred": "보류",
-        "actual": "진행 중"
+        "actual": "시작 전 및 진행 중"
     },
     "nameOptions": {
         "replyToEmail": "이메일 답장"

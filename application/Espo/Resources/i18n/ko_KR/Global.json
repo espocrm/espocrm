@@ -270,7 +270,7 @@
         "Total": "합계",
         "Print to PDF": "PDF로 인쇄",
         "Default": "기본값",
-        "Number": "번호",
+        "Number": "숫자",
         "From": "부터",
         "To": "까지",
         "Create Post": "게시물 작성",
@@ -752,7 +752,7 @@
             "currentFiscalYear": "현재 회계연도",
             "lastFiscalYear": "지난 회계연도",
             "currentFiscalQuarter": "현재 회계 분기",
-            "lastFiscalQuarter": "마지막 회계 분기"
+            "lastFiscalQuarter": "지난 회계 분기"
         },
         "searchRanges": {
             "is": "같음",
