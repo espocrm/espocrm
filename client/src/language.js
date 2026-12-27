@@ -305,11 +305,17 @@ class Language {
 
         let pointer = this.data;
 
-        path.forEach(key => {
-            if (key in pointer) {
-                pointer = pointer[key];
+        for (const key of path) {
+            if (pointer === null || typeof pointer !== 'object' || !(key in pointer)) {
+                const fullPath = path.join('.');
+
+                console.warn(`Bad translation path '${fullPath}'.`);
+
+                return fullPath;
             }
-        });
+
+            pointer = pointer[key];
+        }
 
         return pointer;
     }
