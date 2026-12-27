@@ -28,7 +28,7 @@
         "linkMultipleFieldForeign": "外部連結多個欄位",
         "disabled": "已停用",
         "textFilterFields": "文字過濾欄位",
-        "audited": "已審核",
+        "audited": "記錄變更",
         "auditedForeign": "外部已審核",
         "statusField": "狀態欄位",
         "beforeSaveCustomScript": "儲存前自訂指令碼",

@@ -18,7 +18,7 @@
             "CheckInboundEmails": "检查群组邮箱帐户",
             "CheckEmailAccounts": "检查个人邮箱帐户",
             "SendEmailReminders": "发送邮件提醒",
-            "AuthTokenControl": "授权令牌控制",
+            "AuthTokenControl": "身份验证令牌控制",
             "SendEmailNotifications": "发送邮件通知",
             "CheckNewVersion": "检查新版本",
             "ProcessWebhookQueue": "处理 Webhook 队列",

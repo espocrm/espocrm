@@ -44,7 +44,7 @@
         "overdue": "逾期"
     },
     "presetFilters": {
-        "actual": "進行中",
+        "actual": "未結",
         "completed": "已完成",
         "deferred": "遞延",
         "todays": "今天的",
