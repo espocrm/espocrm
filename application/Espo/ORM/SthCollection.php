@@ -237,12 +237,13 @@ class SthCollection implements Collection, IteratorAggregate, Countable
             return false;
         }
 
-        $attributes = array_map(
-            fn ($item) => $item->getAlias() ?? $item->getExpression()->getValue(),
-            $select
-        );
+        if (array_any($select, fn ($it) => $it->getExpression()->getValue() === '*')) {
+            return false;
+        }
 
-        return in_array(Attribute::ID, $attributes) && !in_array('*', $attributes);
+        $attributes = array_map(fn ($it) => $it->getAlias() ?? $it->getExpression()->getValue(), $select);
+
+        return in_array(Attribute::ID, $attributes);
     }
 
     /**
