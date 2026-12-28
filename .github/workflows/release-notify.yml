@@ -1,0 +1,94 @@
+name: Notify website about release
+
+# Tells the website that the files of a release are uploaded.
+# The request carries only the tag.
+#
+# Called by `release-upload.yml` after the upload. Run manually to re-send the notification.
+#
+# To generate a secret: `openssl rand -hex 32`.
+
+on:
+  workflow_call:
+    inputs:
+      tag:
+        required: true
+        type: string
+    secrets:
+      SITE_WEBHOOK_URL:
+        required: true
+      SITE_WEBHOOK_SECRET:
+        required: true
+  workflow_dispatch:
+    inputs:
+      tag:
+        description: Release tag, *.*.*.
+        required: true
+        type: string
+
+permissions: {}
+
+defaults:
+  run:
+    shell: bash
+
+jobs:
+  notify:
+    name: Notify website
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    environment: site
+    env:
+      TAG: ${{ inputs.tag }}
+      WEBHOOK_URL: ${{ secrets.SITE_WEBHOOK_URL }}
+      WEBHOOK_SECRET: ${{ secrets.SITE_WEBHOOK_SECRET }}
+    steps:
+      # Only the full URL is masked as a secret. curl errors print just the host, so it is masked too.
+      # The mask applies to all later steps of the job.
+      - name: Mask webhook host
+        run: |
+          host=${WEBHOOK_URL#*://}
+          host=${host%%[/:?#]*}
+
+          if [[ -n "$host" ]]; then
+            echo "::add-mask::$host"
+          fi
+
+      - name: Validate input
+        run: |
+          if [[ ! "$TAG" =~ ^[0-9]+\.[0-9]+\.[0-9]+(-[0-9A-Za-z.]+)?$ ]]; then
+            echo "::error::Invalid tag '$TAG'."
+            exit 1
+          fi
+
+          if [[ -z "$WEBHOOK_URL" || -z "$WEBHOOK_SECRET" ]]; then
+            echo "::error::SITE_WEBHOOK_URL or SITE_WEBHOOK_SECRET is not set in the 'site' environment."
+            exit 1
+          fi
+
+      # The signature is HMAC-SHA256 of `{timestamp}.{body}`, hex-encoded. The website recomputes it
+      # with the shared secret and rejects requests with an old timestamp.
+      - name: Send webhook
+        run: |
+          body=$(jq -n -c --arg tag "$TAG" '{tag: $tag}')
+          timestamp=$(date +%s)
+
+          # The secret is read from the environment, so it does not appear in the process arguments.
+          signature=$(
+            printf '%s.%s' "$timestamp" "$body" |
+              python3 -I -c 'import hashlib, hmac, os, sys; print(hmac.new(os.environb[b"WEBHOOK_SECRET"], sys.stdin.buffer.read(), hashlib.sha256).hexdigest())'
+          )
+
+          curl \
+            --fail-with-body \
+            --silent \
+            --show-error \
+            --max-time 30 \
+            --retry 3 \
+            --retry-connrefused \
+            --retry-delay 10 \
+            --request POST \
+            --header "Content-Type: application/json" \
+            --header "X-Webhook-Timestamp: $timestamp" \
+            --header "X-Webhook-Signature: sha256=$signature" \
+            --data-binary "$body" \
+            "$WEBHOOK_URL"
