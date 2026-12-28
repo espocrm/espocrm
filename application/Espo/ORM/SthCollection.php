@@ -218,13 +218,31 @@ class SthCollection implements Collection, IteratorAggregate, Countable
         $obj->entityType = $entityType;
         $obj->query = $query;
 
-        $select = $query->getSelect();
-
-        if ($select !== [] && !array_find($select, fn ($it) => $it->getExpression()->getValue() === '*')) {
-            $obj->isPartiallyLoaded = true;
-        }
+        $obj->isPartiallyLoaded = self::isEligibleForPartialLoading($query);
 
         return $obj;
+    }
+
+    private static function isEligibleForPartialLoading(SelectQuery $query): bool
+    {
+        $select = $query->getSelect();
+
+        // Means all attributes are loaded. A legacy quirk.
+        if ($select === []) {
+            return false;
+        }
+
+        // Grouped rows are not records.
+        if ($query->getGroup() !== []) {
+            return false;
+        }
+
+        $attributes = array_map(
+            fn ($item) => $item->getAlias() ?? $item->getExpression()->getValue(),
+            $select
+        );
+
+        return in_array(Attribute::ID, $attributes) && !in_array('*', $attributes);
     }
 
     /**

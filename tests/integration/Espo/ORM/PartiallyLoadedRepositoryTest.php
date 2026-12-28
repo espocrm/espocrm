@@ -150,6 +150,46 @@ class PartiallyLoadedRepositoryTest extends BaseTestCase
         $this->assertNotPartial($account);
     }
 
+    public function testFindWithSelectWithoutId(): void
+    {
+        $id = $this->createAccount();
+
+        $collection = $this->getRepository()
+            ->select([Field::NAME])
+            ->where([Attribute::ID => $id])
+            ->find();
+
+        $this->assertNotLoadable($this->getSingle($collection));
+    }
+
+    public function testFindGroupedWithoutId(): void
+    {
+        $this->createAccount();
+        $this->createAccount();
+
+        $collection = $this->getRepository()
+            ->select([Field::NAME])
+            ->where([Field::NAME => 'Test'])
+            ->group(Field::NAME)
+            ->find();
+
+        $this->assertNotLoadable($this->getSingle($collection));
+    }
+
+    public function testFindGroupedWithId(): void
+    {
+        $id = $this->createAccount();
+
+        $collection = $this->getRepository()
+            ->select([Attribute::ID, Field::NAME])
+            ->where([Attribute::ID => $id])
+            ->group(Attribute::ID)
+            ->group(Field::NAME)
+            ->find();
+
+        $this->assertNotLoadable($this->getSingle($collection));
+    }
+
     private function assertPartial(BaseEntity $entity): void
     {
         $this->assertTrue($entity->isPartiallyLoaded());
@@ -163,6 +203,15 @@ class PartiallyLoadedRepositoryTest extends BaseTestCase
     {
         $this->assertFalse($entity->isPartiallyLoaded());
         $this->assertEquals(self::DESCRIPTION, $entity->get('description'));
+    }
+
+    private function assertNotLoadable(BaseEntity $entity): void
+    {
+        $this->assertFalse($entity->isPartiallyLoaded());
+        $this->assertEquals('Test', $entity->get(Field::NAME));
+
+        // Behavioral check: the unselected attribute is not loaded lazily.
+        $this->assertNull($entity->get('description'));
     }
 
     /**
