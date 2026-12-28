@@ -38,6 +38,7 @@ jobs:
         php-version: ${{ matrix.php-versions }}
         tools: composer:v2
         ini-values: memory_limit=1024M
+        coverage: none
 
     - name: Cache Vendor
       id: cache-vendor
