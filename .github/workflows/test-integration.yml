@@ -47,6 +47,7 @@ jobs:
         php-version: ${{ matrix.php-versions }}
         tools: composer:v2
         ini-values: memory_limit=1024M
+        coverage: none
 
     - name: Start MySQL service
       run: sudo systemctl start mysql
