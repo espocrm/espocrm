@@ -51,6 +51,13 @@ jobs:
       if: steps.cache-vendor.outputs.cache-hit != 'true'
       run: composer install
 
+    - name: Cache PHPStan results
+      uses: actions/cache@v4
+      with:
+        path: /tmp/phpstan
+        key: ${{ runner.os }}-phpstan-${{ matrix.php-versions }}-${{ github.run_id }}
+        restore-keys: ${{ runner.os }}-phpstan-${{ matrix.php-versions }}-
+
     - name: Static analysis
       run: vendor/bin/phpstan
 
