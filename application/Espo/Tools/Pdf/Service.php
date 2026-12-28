@@ -124,7 +124,9 @@ class Service
 
         $pdfA = $this->metadata->get("pdfDefs.{$entity->getEntityType()}.pdfA") ?? false;
 
-        $params = $params->withPdfA($pdfA);
+        if ($pdfA) {
+            $params = $params->withPdfA();
+        }
 
         $data = $this->dataLoaderManager->load($entity, $params, $data);
         $engine = $this->config->get('pdfEngine') ?? self::DEFAULT_ENGINE;
