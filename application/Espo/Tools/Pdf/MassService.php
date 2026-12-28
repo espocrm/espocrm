@@ -78,16 +78,21 @@ class MassService
      * Generate a PDF for multiple records.
      *
      * @param string[] $idList
+     * @param bool $withAcl Deprecated. Use $params. Ignored if $params is passed.
+     * @param ?Params $params Params. If null, a params with the apply-acl will be used.
      * @throws Error
      * @throws NotFound
      * @throws Forbidden
      * @throws BadRequest
+     *
+     * @todo Remove $withAcl if v12.0. Then, the fallback Params should be creted with `withAcl` with true.
      */
     public function generate(
         string $entityType,
         array $idList,
         string $templateId,
-        bool $withAcl = true
+        bool $withAcl = true,
+        ?Params $params = null,
     ): string {
 
         $service = $this->serviceContainer->get($entityType);
@@ -105,9 +110,11 @@ class MassService
             throw new NotFound();
         }
 
-        $params = Params::create();
+        $params ??= Params::create()->withAcl($withAcl);
 
-        if ($withAcl) {
+        $applyAcl = $params->applyAcl();
+
+        if ($applyAcl) {
             if (!$this->acl->check($template)) {
                 throw new Forbidden();
             }
@@ -115,15 +122,13 @@ class MassService
             if (!$this->acl->checkScope($entityType)) {
                 throw new Forbidden();
             }
-
-            $params = $params->withAcl();
         }
 
         $selectBuilder = $this->selectBuilderFactory
             ->create()
             ->from($entityType);
 
-        if ($withAcl) {
+        if ($applyAcl) {
             $selectBuilder->withAccessControlFilter();
         }
 
@@ -139,7 +144,9 @@ class MassService
 
         $pdfA = $this->metadata->get("pdfDefs.$entityType.pdfA") ?? false;
 
-        $params = $params->withPdfA($pdfA);
+        if ($pdfA) {
+            $params = $params->withPdfA();
+        }
 
         foreach ($collection as $entity) {
             $service->loadAdditionalFields($entity);
