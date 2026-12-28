@@ -85,7 +85,7 @@ class MassService
      * @throws Forbidden
      * @throws BadRequest
      *
-     * @todo Remove $withAcl if v12.0. Then, the fallback Params should be creted with `withAcl` with true.
+     * @todo Remove $withAcl if v12.0. Then, the fallback Params should be created with `withAcl` with true.
      */
     public function generate(
         string $entityType,
