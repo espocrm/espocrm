@@ -32,7 +32,7 @@
         "status": {
             "New": "Нов",
             "Assigned": "Назначен",
-            "Pending": "Отворен",
+            "Pending": "Изчакващ",
             "Closed": "Затворен",
             "Rejected": "Отхвърлен",
             "Duplicate": "Дублиран"

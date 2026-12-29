@@ -18,7 +18,7 @@
     "filters": {
         "all": "Всички",
         "posts": "Публикации",
-        "updates": "Активност",
+        "updates": "Обновления",
         "activity": "Активност"
     },
     "options": {
@@ -58,7 +58,7 @@
     "links": {
         "portals": "Портали",
         "attachments": "Прикачени файлове",
-        "superParent": "Супер-майка",
+        "superParent": "Основен родител",
         "related": "Свързани"
     },
     "otherFields": {

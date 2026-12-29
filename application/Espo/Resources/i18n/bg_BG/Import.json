@@ -24,6 +24,7 @@
         "File (CSV)": "Файл (CSV)",
         "First Row Value": "Стойност на първия ред",
         "Skip": "Пропускане",
+        "Header Row Value": "Стойност на заглавния ред",
         "Field": "Поле",
         "What to Import?": "Какво да импортирам?",
         "Entity Type": "Тип на обекта",

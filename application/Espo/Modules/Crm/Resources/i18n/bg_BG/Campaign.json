@@ -35,13 +35,13 @@
         "contacts": "Контакти",
         "leads": "Потенциални продажби",
         "opportunities": "Сделки",
-        "campaignLogRecords": "Вход",
+        "campaignLogRecords": "Журнал",
         "massEmails": "Масови имейли",
-        "trackingUrls": "Проследяване на URL адреси",
+        "trackingUrls": "URL адреси за проследяване",
         "contactsTemplate": "Шаблон за контакти",
         "leadsTemplate": "Шаблон за потенциални продажби",
         "accountsTemplate": "Шаблон за Клиенти",
-        "usersTemplate": "Потребителите на шаблона"
+        "usersTemplate": "Шаблон за потребители"
     },
     "options": {
         "type": {
@@ -51,7 +51,7 @@
             "Television": "Телевизия",
             "Radio": "Радио",
             "Newsletter": "Имейл бюлетин",
-            "Mail": "Електронна поща"
+            "Mail": "Поща"
         },
         "status": {
             "Planning": "Планиране",

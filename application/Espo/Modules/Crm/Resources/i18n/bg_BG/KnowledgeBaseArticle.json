@@ -30,7 +30,7 @@
     },
     "options": {
         "status": {
-            "In Review": "Чернова",
+            "In Review": "За преглед",
             "Draft": "Чернова",
             "Archived": "Архив",
             "Published": "Публикувана"

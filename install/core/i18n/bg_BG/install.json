@@ -28,6 +28,7 @@
         "Re-check": "Повторна проверка",
         "Version": "Версия",
         "Test settings": "Тест на конфигурацията",
+        "Database Settings Description": "Въведете данните за връзка с базата данни. Можете да посочите порта на сървъра към името на хоста, например `localhost:3306`.",
         "Install": "Инсталирай",
         "SetupConfirmation page title": "Системни изисквания",
         "PHP Configuration": "Настройки на PHP",
@@ -62,7 +63,7 @@
         "User Name": "Потребителско име",
         "Password": "Парола",
         "smtpPassword": "Парола",
-        "Confirm Password": "Потвърдите паролата",
+        "Confirm Password": "Потвърдете паролата",
         "From Address": "От Адрес",
         "From Name": "От име",
         "Is Shared": "Споделен с другите потребители",
@@ -85,7 +86,7 @@
         "1045": "Отказан достъп за потребителя",
         "1049": "Неизвестна база данни",
         "2005": "Неизвестен хост за базата данни",
-        "Bad init Permission": "Нямате достатъчно права за директорията „{*}“. Моля, задайте права 775 за \"{*}\" или просто изпълнете тази команда в терминала <pre><b>{C}</b></pre> Операцията не е разрешена? Опитайте това: {CSU}",
+        "Bad init Permission": "Нямате достатъчно права за директорията „{*}“. Моля, задайте права 775 за \"{*}\" или просто изпълнете тази команда в терминала <pre><b>{C}</b></pre> Операцията не е разрешена? Опитайте това: <pre>{CSU}</pre>",
         "Some errors occurred!": "Имате грешка в конфигурацията!",
         "phpVersion": "Вашата PHP версия не се поддържа от EspoCRM, моля обновете до PHP {minVersion}.",
         "requiredMysqlVersion": "Вашата MySQL версия не се поддържа от EspoCRM, моля обновете до MySQL {minVersion}.",
@@ -119,7 +120,17 @@
         "modRewriteTitle": {
             "apache": "<h3>Грешка в API: API интерфейса на системата не е наличен.</h3><br>Направете само необходимите стъпки. След всяка стъпка проверявайте дали проблемът е решен.",
             "nginx": "<h3>Грешка в API: API на EspoCRM не е наличен.</h3>",
-            "microsoft-iis": "<h3>Грешка в API: API на EspoCRM не е наличен.</h3><br> Възможен проблем: деактивирано „URL Rewrite“. Моля, проверете и активирайте модула „URL Rewrite“ в IIS сървъра"
+            "microsoft-iis": "<h3>Грешка в API: API на EspoCRM не е наличен.</h3><br> Възможен проблем: деактивирано „URL Rewrite“. Моля, проверете и активирайте модула „URL Rewrite“ в IIS сървъра",
+            "default": "<h3>Грешка в API: API на EspoCRM не е наличен.</h3><br> Възможни проблеми: деактивиран Rewrite модул. Моля, проверете и активирайте Rewrite модула на вашия сървър (напр. mod_rewrite в Apache) и поддръжката на .htaccess."
+        },
+        "modRewriteInstruction": {
+            "apache": {
+                "linux": "<br><br><h4>1. Активирайте \"mod_rewrite\".</h4>За да активирате <i>mod_rewrite</i>, изпълнете тези команди в терминал:<br><br><pre>{APACHE1}</pre><hr><h4>2. Ако предишната стъпка не е помогнала, опитайте да активирате поддръжката на .htaccess.</h4> Добавете/редактирайте настройките за конфигурация на сървъра <code>{APACHE2_PATH1}</code> или <code>{APACHE2_PATH2}</code> (или <code>{APACHE2_PATH3}</code>):<br><br><pre>{APACHE2}</pre>\n След това изпълнете тази команда в терминал:<br><br><pre>{APACHE3}</pre><hr><h4>3. Ако предишната стъпка не е помогнала, опитайте да добавите пътя RewriteBase.</h4>Отворете файла <code>{API_PATH}.htaccess</code> и заменете следния ред:<br><br><pre>{APACHE4}</pre>С<br><br><pre>{APACHE5}</pre><hr>За повече информация вижте ръководството <a href=\"{APACHE_LINK}\" target=\"_blank\">Конфигурация на Apache сървър за EspoCRM</a>.<br><br>",
+                "windows": "<br><br> <h4>1. Намерете файла httpd.conf.</h4>Обикновено се намира в папка с име \"conf\", \"config\" или подобно.<br><br><h4>2. Редактирайте файла httpd.conf.</h4> Във файла httpd.conf разкоментирайте реда <code>{WINDOWS_APACHE1}</code> (премахнете знака '#' в началото на реда).<br><br><h4>3. Проверете останалите параметри.</h4>Проверете също дали редът <code>ClearModuleList</code> е разкоментиран и се уверете, че редът <code>AddModule mod_rewrite.c</code> не е коментиран.\n"
+            },
+            "nginx": {
+                "linux": "<br> Добавете този код към конфигурационния файл на вашия Nginx сървър <code>{NGINX_PATH}</code> в секцията \"server\":<br><br><pre>{NGINX}</pre> <br> За повече информация вижте ръководството <a href=\"{NGINX_LINK}\" target=\"_blank\">Конфигурация на Nginx сървър за EspoCRM</a>.<br><br>"
+            }
         }
     },
     "systemRequirements": {
@@ -128,6 +139,8 @@
         "requiredMariadbVersion": "MariaDB версия",
         "host": "Сървър",
         "dbname": "Име на базата данни",
-        "user": "Потребителско име"
+        "user": "Потребителско име",
+        "writable": "Разрешен запис",
+        "readable": "Разрешено четене"
     }
 }

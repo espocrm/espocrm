@@ -15,7 +15,8 @@
         "runError": "Грешка.",
         "checkSyntaxSuccess": "Синтаксисът е правилен.",
         "checkSyntaxError": "Синтаксисът е грешен.",
-        "emptyScript": "Скриптът е празен."
+        "emptyScript": "Скриптът е празен.",
+        "checkSyntaxErrorPosition": "Ред: `{line}`\nКолона: `{column}`"
     },
     "tooltips": {
         "output": "Отпечатайте стойности с функцията `output\\printLine`."

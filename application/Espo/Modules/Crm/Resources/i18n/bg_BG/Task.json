@@ -46,7 +46,7 @@
     "presetFilters": {
         "actual": "Отворени",
         "completed": "Завършени",
-        "deferred": "Разсрочено",
+        "deferred": "Отложени",
         "todays": "Днешните",
         "overdue": "Просрочени"
     },

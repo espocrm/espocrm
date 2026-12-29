@@ -4,7 +4,7 @@
         "validationFailures": "Грешки при валидирането",
         "import": "Импортиране",
         "rowIndex": "Индекс на ред",
-        "exportRowIndex": "Експортиране на индекс на ред",
+        "exportRowIndex": "Индекс на ред в експорта",
         "lineNumber": "Номер на ред",
         "exportLineNumber": "Номер на ред за експортиране",
         "row": "Ред",

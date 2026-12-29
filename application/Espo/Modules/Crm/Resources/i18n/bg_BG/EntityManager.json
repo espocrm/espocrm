@@ -1,6 +1,6 @@
 {
     "fields": {
-        "activityStatusList": "Статуси на активностите",
+        "activityStatusList": "Статуси на дейностите",
         "historyStatusList": "Статус (история)",
         "completedStatusList": "Статус (завършени)",
         "canceledStatusList": "Статус (отказани)"

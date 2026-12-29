@@ -6,7 +6,8 @@
         "subject": "Заглавие",
         "attachments": "Прикачени файлове",
         "oneOff": "Еднократно",
-        "category": "Категория"
+        "category": "Категория",
+        "insertField": "Заместители"
     },
     "labels": {
         "Create EmailTemplate": "Създаване на Шаблон за имейл",

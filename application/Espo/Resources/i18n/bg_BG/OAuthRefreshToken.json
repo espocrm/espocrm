@@ -1,0 +1,25 @@
+{
+    "fields": {
+        "hash": "Хеш",
+        "status": "Статус",
+        "client": "OAuth клиент",
+        "user": "Потребител",
+        "accessToken": "Токен за достъп",
+        "expiresAt": "Изтича на"
+    },
+    "links": {
+        "accessToken": "Токен за достъп",
+        "client": "OAuth клиент",
+        "user": "Потребител"
+    },
+    "options": {
+        "status": {
+            "Active": "Активен",
+            "Revoked": "Анулиран",
+            "Expired": "Изтекъл"
+        }
+    },
+    "massActions": {
+        "revoke": "Анулиране"
+    }
+}

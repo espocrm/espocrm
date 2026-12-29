@@ -11,13 +11,13 @@
         "excludingActionList": "С изключение на",
         "targetStatus": "Целеви статус",
         "isOptedOut": "Отписал се",
-        "sourceCampaign": "Източник на кампанията",
+        "sourceCampaign": "Изходна кампания",
         "category": "Категория"
     },
     "links": {
         "accounts": "Клиенти",
         "contacts": "Контакти",
-        "leads": "Потенциални продажба",
+        "leads": "Потенциални продажби",
         "campaigns": "Кампании",
         "massEmails": "Масови имейли",
         "category": "Категория"

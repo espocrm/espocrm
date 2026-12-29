@@ -15,6 +15,7 @@
         "apiKey": "API ключ",
         "targetTeam": "Целеви екип",
         "exampleRequestMethod": "Метод",
+        "exampleRequestPayload": "Данни на заявката",
         "exampleRequestHeaders": "HTTP Хедъри",
         "createLeadBeforeOptInConfirmation": "Създайте потенциална продажба преди потвърждение",
         "skipOptInConfirmationIfSubscribed": "Пропуснете потвърждението, ако потенциалният клиент вече е в целевия списък",
