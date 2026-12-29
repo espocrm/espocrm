@@ -2,10 +2,11 @@
     "fields": {
         "action": "اقدام",
         "actionDate": "تاریخ",
-        "data": "داده ها",
+        "data": "داده‌ها",
         "campaign": "کمپین",
         "parent": "هدف",
         "object": "موضوع",
+        "application": "برنامه",
         "queueItem": "آیتم صف",
         "stringData": "رشته داده",
         "stringAdditionalData": "رشته داده اضافی",
@@ -13,7 +14,7 @@
     },
     "links": {
         "queueItem": "آیتم صف",
-        "parent": "پدر",
+        "parent": "والد",
         "object": "ابژه",
         "campaign": "کمپین"
     },
@@ -21,8 +22,11 @@
         "action": {
             "Sent": "ارسال شد",
             "Opened": "باز شده",
+            "Opted Out": "لغو اشتراک",
+            "Bounced": "برگشت‌خورده",
             "Clicked": "کلیک کرد",
-            "Lead Created": "ایجاد لید(سرنخ فروش)"
+            "Lead Created": "سرنخ ایجاد شد",
+            "Opted In": "عضو شده"
         }
     },
     "labels": {
@@ -31,9 +35,10 @@
     "presetFilters": {
         "sent": "ارسال شد",
         "opened": "باز شده",
-        "optedOut": "تصمیم گرفتند از",
-        "bounced": "تندرست",
+        "optedOut": "لغو اشتراک",
+        "optedIn": "عضو شده",
+        "bounced": "برگشت‌خورده",
         "clicked": "کلیک کرد",
-        "leadCreated": "ایجاد لید"
+        "leadCreated": "سرنخ ایجاد شد"
     }
 }

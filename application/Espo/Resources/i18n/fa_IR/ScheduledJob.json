@@ -9,20 +9,26 @@
         "log": "لاگ"
     },
     "labels": {
+        "As often as possible": "با بیشترین بسامد ممکن",
         "Create ScheduledJob": "ایجاد کار برنامه ریزی شده"
     },
     "options": {
         "job": {
             "Cleanup": "پاک کردن",
-            "CheckInboundEmails": "حساب های ایمیل گروهی را بررسی کنید",
+            "CheckInboundEmails": "حساب‌های ایمیل گروهی را بررسی کنید",
             "CheckEmailAccounts": "بررسی حسابهای ایمیل شخصی",
             "SendEmailReminders": "ارسال ایمیل یادآوری",
-            "CheckNewVersion": "بررسی برای ورژن جدید"
+            "AuthTokenControl": "کنترل توکن احراز هویت",
+            "SendEmailNotifications": "ارسال اعلان‌های ایمیلی",
+            "CheckNewVersion": "بررسی برای ورژن جدید",
+            "ProcessWebhookQueue": "پردازش صف وب‌هوک",
+            "SendScheduledEmails": "ارسال ایمیل‌های زمان‌بندی‌شده"
         },
         "cronSetup": {
             "linux": "توجه: این خط را به فایل crontab اضافه کنید تا EspoCRM Scheduled Jobs را اجرا کنید:",
             "mac": "توجه: این خط را به فایل crontab اضافه کنید تا EspoCRM Scheduled Jobs را اجرا کنید:",
-            "windows": "نکته: یک فایل دسته ای با دستورات زیر برای اجرای برنامه های EspoCRM Scheduled با استفاده از وظایف برنامه ریزی شده ویندوز ایجاد کنید:"
+            "windows": "نکته: یک فایل دسته ای با دستورات زیر برای اجرای برنامه‌های EspoCRM Scheduled با استفاده از وظایف برنامه ریزی شده ویندوز ایجاد کنید:",
+            "default": "توجه: این دستور را به کرون (وظیفهٔ زمان‌بندی‌شده) اضافه کنید:"
         },
         "status": {
             "Active": "فعال",
@@ -30,6 +36,6 @@
         }
     },
     "tooltips": {
-        "scheduling": "نماد Crontab تعریف فرکانس کارهای اجرا می شود.\n\n* / 5 * * * * - هر 5 دقیقه\n\n0 * / 2 * * * - هر 2 ساعت\n\n30 1 * * * - در 01:30 یک بار در روز\n\n0 0 1 * * - در اولین روز ماه"
+        "scheduling": "قالب Crontab برای تعیین تناوب اجرای کار.\n\n`*/5 * * * *` – هر ۵ دقیقه\n\n`0 */2 * * *` – هر ۲ ساعت\n\n`30 1 * * *` – هر روز ساعت ۰۱:۳۰\n\n`0 0 1 * *` – اولین روز هر ماه"
     }
 }

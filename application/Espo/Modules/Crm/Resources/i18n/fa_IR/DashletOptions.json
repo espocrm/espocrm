@@ -1,6 +1,7 @@
 {
     "fields": {
-        "futureDays": "بعد از X روز",
+        "team": "تیم",
+        "futureDays": "X روز آینده",
         "useLastStage": "گروه بندی شده توسط مرحله آخر"
     }
 }

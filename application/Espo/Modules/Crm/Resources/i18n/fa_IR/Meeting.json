@@ -1,17 +1,25 @@
 {
     "fields": {
         "name": "نام",
+        "parent": "والد",
         "status": "وضعیت",
         "dateStart": "تاریخ شروع",
         "dateEnd": "تاریخ پایان",
         "duration": "مدت زمان",
         "description": "توضیحات",
         "users": "کاربران",
-        "contacts": "مخاطب ها",
-        "leads": "لیدها",
-        "reminders": "یادآوری ها",
+        "contacts": "مخاطبان",
+        "leads": "سرنخ‌ها",
+        "reminders": "یادآوری‌ها",
         "account": "حساب",
-        "acceptanceStatus": "وضعیت پذیرش"
+        "acceptanceStatus": "وضعیت پذیرش",
+        "dateStartDate": "تاریخ شروع (تمام روز)",
+        "dateEndDate": "تاریخ پایان (تمام‌روز)",
+        "isAllDay": "تمام‌روز",
+        "sourceEmail": "ایمیل مبدأ",
+        "uid": "شناسهٔ یکتا",
+        "joinUrl": "پیوند پیوستن",
+        "externalService": "مکان آنلاین"
     },
     "options": {
         "status": {
@@ -34,9 +42,12 @@
         "Create Meeting": "ایجاد جلسه",
         "Set Held": "تنظیم برگذاری",
         "Set Not Held": "تنظیم عدم برگذاری",
-        "Send Invitations": "ارسال دعوت نامه ها",
+        "Send Invitations": "ارسال دعوت نامه‌ها",
+        "Send Cancellation": "ارسال پیام لغو",
         "on time": "به موقع",
-        "before": "قبل"
+        "before": "قبل",
+        "All-Day": "تمام‌روز",
+        "Acceptance": "پذیرش"
     },
     "presetFilters": {
         "planned": "برنامه ریزی شده",
@@ -44,6 +55,10 @@
         "todays": "امروزه"
     },
     "messages": {
-        "nothingHasBeenSent": "چیزی ارسال نشده"
+        "sendInvitationsToSelectedAttendees": "دعوت‌نامه برای شرکت‌کنندگان انتخاب‌شده ایمیل می‌شود.",
+        "sendCancellationsToSelectedAttendees": "پیام لغو برای شرکت‌کنندگان انتخاب‌شده ایمیل می‌شود.",
+        "selectAcceptanceStatus": "وضعیت پذیرش خود را تعیین کنید.",
+        "nothingHasBeenSent": "چیزی ارسال نشده",
+        "invitationsSentTo": "دعوت‌نامه برای این افراد ارسال شد: {recipients}.\n\nارسال به این افراد ناموفق بود: {failedRecipients}."
     }
 }

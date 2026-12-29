@@ -9,13 +9,15 @@
     },
     "labels": {
         "Today": "امروز",
-        "Create": "ايجاد كردن",
+        "Create": "ایجاد",
         "Shared": "به اشتراک گذاشته شده",
         "Add User": "افزودن کاربر",
         "current": "فعلی",
         "time": "زمان",
         "User List": "فهرست کاربران",
         "View Calendar": "مشاهده‌ی تقویم",
-        "Create Shared View": "ایجاد نمایه اشتراکی"
+        "Create Shared View": "ایجاد نمایه اشتراکی",
+        "Edit Shared View": "ویرایش نمای مشترک",
+        "Shared Mode Options": "گزینه‌های حالت مشترک"
     }
 }

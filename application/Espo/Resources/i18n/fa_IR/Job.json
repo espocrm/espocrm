@@ -2,8 +2,22 @@
     "fields": {
         "status": "وضعیت",
         "executeTime": "اجرا کردن",
-        "failedAttempts": "تلاش های ناموفق",
-        "data": "داده ها"
+        "executedAt": "زمان اجرا",
+        "startedAt": "زمان شروع",
+        "attempts": "تعداد تلاش‌های باقی‌مانده",
+        "failedAttempts": "تلاش‌های ناموفق",
+        "scheduledJob": "کار برنامه ریزی شده",
+        "scheduledJobJob": "نام کار زمان‌بندی‌شده",
+        "data": "داده‌ها",
+        "targetType": "نوع هدف",
+        "targetId": "شناسهٔ هدف",
+        "number": "عدد",
+        "queue": "صف",
+        "group": "گروه",
+        "className": "نام کلاس",
+        "targetGroup": "گروه هدف",
+        "job": "کار",
+        "pid": "شناسهٔ فرایند"
     },
     "options": {
         "status": {

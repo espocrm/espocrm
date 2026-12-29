@@ -1,0 +1,24 @@
+{
+    "labels": {
+        "Check Syntax": "بررسی نحو",
+        "Run": "اجرا"
+    },
+    "fields": {
+        "target": "هدف",
+        "targetType": "نوع هدف",
+        "script": "اسکریپت",
+        "output": "خروجی",
+        "error": "خطا\n"
+    },
+    "messages": {
+        "runSuccess": "با موفقیت اجرا شد.",
+        "runError": "خطا.",
+        "checkSyntaxSuccess": "نحو درست است.",
+        "checkSyntaxError": "خطای نحوی.",
+        "emptyScript": "اسکریپت خالی است.",
+        "checkSyntaxErrorPosition": "خط: `{line}`\nستون: `{column}`"
+    },
+    "tooltips": {
+        "output": "مقادیر را با تابع `output\\printLine` چاپ کنید."
+    }
+}

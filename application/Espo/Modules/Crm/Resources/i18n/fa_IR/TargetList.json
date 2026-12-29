@@ -3,19 +3,24 @@
         "name": "نام",
         "description": "توضیحات",
         "entryCount": "تعداد ورودی",
-        "campaigns": "کمپین ها",
+        "optedOutCount": "تعداد لغو اشتراک",
+        "campaigns": "کمپین‌ها",
         "endDate": "تاریخ پایان",
-        "targetLists": "لیست های هدف",
+        "targetLists": "فهرست‌های هدف",
         "includingActionList": "شامل",
-        "excludingActionList": "یادآوری ها",
-        "targetStatus": "وضعیت هدف"
+        "excludingActionList": "یادآوری‌ها",
+        "targetStatus": "وضعیت هدف",
+        "isOptedOut": "اشتراک لغو شده است",
+        "sourceCampaign": "کمپین مبدأ",
+        "category": "دسته بندی"
     },
     "links": {
-        "accounts": "حساب ها",
-        "contacts": "مخاطب ها",
-        "leads": "لید ها",
-        "campaigns": "کمپین ها",
-        "massEmails": "ایمیل های انبوه"
+        "accounts": "حساب‌ها",
+        "contacts": "مخاطبان",
+        "leads": "سرنخ‌ها",
+        "campaigns": "کمپین‌ها",
+        "massEmails": "ایمیل‌های انبوه",
+        "category": "دسته بندی"
     },
     "options": {
         "type": {
@@ -26,12 +31,14 @@
             "Newsletter": "خبرنامه"
         },
         "targetStatus": {
+            "Opted Out": "لغو اشتراک",
             "Listed": "لیست بده"
         }
     },
     "labels": {
         "Create TargetList": "ایجاد لیست هدف",
-        "Opted Out": "تصمیم گرفتند از",
-        "Cancel Opt-Out": "لغو مجوز"
+        "Opted Out": "لغو اشتراک",
+        "Cancel Opt-Out": "لغو مجوز",
+        "Opt-Out": "لغو اشتراک"
     }
 }

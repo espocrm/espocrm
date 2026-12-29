@@ -1,0 +1,16 @@
+{
+    "labels": {
+        "Create OAuthAccount": "ایجاد حساب OAuth",
+        "Connection": "اتصال"
+    },
+    "fields": {
+        "provider": "سرویس دهنده",
+        "hasAccessToken": "دارای توکن دسترسی",
+        "user": "کاربر",
+        "providerIsActive": "ارائه‌دهنده فعال است",
+        "data": "داده"
+    },
+    "links": {
+        "provider": "سرویس دهنده"
+    }
+}

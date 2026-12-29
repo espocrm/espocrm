@@ -1,14 +1,17 @@
 {
     "fields": {
-        "parent": "پدر",
+        "parent": "والد",
         "dateStart": "تاریخ شروع",
         "dateEnd": "تاریخ پایان",
         "duration": "مدت زمان",
         "status": "وضعیت",
-        "reminders": "یادآوری ها"
+        "reminders": "یادآوری‌ها",
+        "dateStartDate": "تاریخ شروع (تمام روز)",
+        "dateEndDate": "تاریخ پایان (تمام‌روز)",
+        "isAllDay": "تمام‌روز"
     },
     "links": {
-        "parent": "پدر"
+        "parent": "والد"
     },
     "options": {
         "status": {
@@ -19,6 +22,8 @@
     },
     "labels": {
         "Create {entityType}": "ایجاد {entityTypeTranslated}",
+        "Schedule {entityType}": "زمان‌بندی {entityTypeTranslated}",
+        "Log {entityType}": "ثبت {entityTypeTranslated}",
         "Set Held": "تنظیم برگذاری",
         "Set Not Held": "تنظیم عدم برگذاری"
     },

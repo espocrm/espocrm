@@ -1,16 +1,26 @@
 {
     "fields": {
         "enabled": "فعال کردن",
-        "clientId": "شنایه کلایت",
-        "clientSecret": "کلاینت امن",
-        "redirectUri": "تغییر مسیر URI",
-        "apiKey": "کلید API"
+        "clientId": "شناسهٔ کلاینت",
+        "clientSecret": "کلید محرمانهٔ کلاینت",
+        "redirectUri": "نشانی بازگشت",
+        "apiKey": "کلید API",
+        "siteKey": "کلید سایت",
+        "secretKey": "کلید محرمانه",
+        "scoreThreshold": "آستانهٔ امتیاز",
+        "mapId": "شناسهٔ نقشه"
     },
     "titles": {
-        "GoogleMaps": "نقشه‌ی گوگل"
+        "GoogleMaps": "نقشه‌ی گوگل",
+        "GoogleReCaptcha": "Google reCAPTCHA"
     },
     "messages": {
         "selectIntegration": "یکسان سازی را از منو را انتخاب کنید",
         "noIntegrations": "هیچ یکپارچگی در دسترس نیست"
+    },
+    "help": {
+        "GoogleReCaptcha": "کلید سایت و کلید محرمانه را از [گوگل](https://www.google.com/recaptcha/) دریافت کنید.",
+        "Google": "**اطلاعات احراز هویت OAuth 2.0 را از کنسول توسعه‌دهندگان گوگل دریافت کنید.**\n\nبرای دریافت اطلاعات احراز هویت OAuth 2.0 از جمله شناسه و کلید محرمانهٔ کلاینت که بین گوگل و برنامهٔ EspoCRM مشترک هستند، به [کنسول توسعه‌دهندگان گوگل](https://console.developers.google.com/project) بروید.",
+        "GoogleMaps": "کلید API را از [اینجا](https://developers.google.com/maps/documentation/javascript/get-api-key) دریافت کنید."
     }
 }

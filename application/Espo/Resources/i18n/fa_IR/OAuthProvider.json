@@ -1,0 +1,25 @@
+{
+    "labels": {
+        "Create OAuthProvider": "ایجاد ارائه‌دهندهٔ OAuth"
+    },
+    "fields": {
+        "isActive": "فعال است",
+        "clientId": "شناسهٔ کلاینت",
+        "clientSecret": "کلید محرمانهٔ کلاینت",
+        "authorizationEndpoint": "نقطهٔ پایانی مجوزدهی",
+        "tokenEndpoint": "نقطهٔ پایانی توکن",
+        "authorizationRedirectUri": "نشانی بازگشت مجوزدهی",
+        "scopes": "دامنه‌های دسترسی",
+        "scopeSeparator": "جداکنندهٔ دامنه‌های دسترسی",
+        "hasAccessToken": "دارای توکن دسترسی",
+        "authorizationPrompt": "درخواست مجوز",
+        "authorizationParams": "پارامترهای مجوزدهی",
+        "authorizationPkce": "استفاده از PKCE"
+    },
+    "links": {
+        "accounts": "حساب‌ها"
+    },
+    "tooltips": {
+        "authorizationParams": "پارامترهای اضافی پرس‌وجو که به نقطهٔ پایانی مجوزدهی ارسال می‌شوند. در قالب JSON مشخص کنید."
+    }
+}

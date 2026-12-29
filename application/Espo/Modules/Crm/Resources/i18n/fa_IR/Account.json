@@ -7,24 +7,31 @@
         "billingAddress": "آدرس صورت‌حساب",
         "shippingAddress": "آدرس تحویل",
         "description": "شرح",
+        "sicCode": "کد SIC",
         "industry": "صنعت",
         "type": "نوع",
         "contactRole": "عنوان",
         "contactIsInactive": "غیرفعال",
         "campaign": "کمپین",
-        "originalLead": "لید اصلی"
+        "targetLists": "فهرست‌های هدف",
+        "targetList": "فهرست هدف",
+        "originalLead": "سرنخ اصلی"
     },
     "links": {
-        "contacts": "مخاطب ها",
+        "contacts": "مخاطبان",
+        "contactsPrimary": "مخاطبان اصلی",
         "opportunities": "فرصت‌ها",
         "cases": "پرونده‌ها",
         "documents": "مستندات",
         "meetingsPrimary": "جلسات (بسط یافته)",
         "callsPrimary": "تماس‌ها (بسط یافته)",
         "tasksPrimary": "وظایف (بسط یافته)",
+        "emailsPrimary": "ایمیل‌ها (گسترده)",
+        "targetLists": "فهرست‌های هدف",
+        "campaignLogRecords": "لاگ کمپین",
         "campaign": "کمپین",
         "portalUsers": "کاربران پورتال",
-        "originalLead": "لید اصلی"
+        "originalLead": "سرنخ اصلی"
     },
     "options": {
         "type": {
@@ -63,7 +70,7 @@
             "Insurance": "بیمه",
             "Legal": "حقوقی",
             "Manufacturing": "ساخت",
-            "Mass Media": "رسانه های جمعی",
+            "Mass Media": "رسانه‌های جمعی",
             "Mining": "معدن",
             "Music": "موزیک",
             "Marketing": "بازار یابی",
@@ -74,7 +81,7 @@
             "Shipping": "حمل دریایی",
             "Service": "سرویس",
             "Support": "پشتیبانی",
-            "Sports": "ورزش ها",
+            "Sports": "ورزش‌ها",
             "Software": "نرم افزار",
             "Technology": "تکنولوژی",
             "Telecommunications": "ارتباطات مخابراتی",
@@ -96,5 +103,9 @@
         "customers": "مشتریان",
         "partners": "همکاران",
         "recentlyCreated": "به تازگی ایجاد شده است"
+    },
+    "tabs": {
+        "Account": "حساب",
+        "Support": "پشتیبانی"
     }
 }

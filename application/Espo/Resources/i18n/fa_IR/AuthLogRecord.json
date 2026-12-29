@@ -8,10 +8,14 @@
         "denialReason": "دلیل ردکردن",
         "portal": "پورتال",
         "user": "کاربر",
+        "authToken": "توکن احراز هویت ایجاد شد",
         "requestUrl": "درخواست URL",
-        "requestMethod": "روش درخواست"
+        "requestMethod": "روش درخواست",
+        "authTokenIsActive": "توکن احراز هویت فعال است",
+        "authenticationMethod": "روش احراز هویت"
     },
     "links": {
+        "authToken": "توکن احراز هویت ایجاد شد",
         "user": "کاربر",
         "portal": "پورتال",
         "actionHistoryRecords": "سابقه فعالیت"
@@ -23,10 +27,13 @@
     "options": {
         "denialReason": {
             "CREDENTIALS": "مجوز دسترسی نامعتبر",
+            "WRONG_CODE": "کد نادرست است",
             "INACTIVE_USER": "کاربر غیرفعال",
             "IS_PORTAL_USER": "کاربر پورتال",
             "IS_NOT_PORTAL_USER": "کاربر پورتال نیست",
-            "USER_IS_NOT_IN_PORTAL": "کاربر به پورتال مرتبط نیست"
+            "USER_IS_NOT_IN_PORTAL": "کاربر به پورتال مرتبط نیست",
+            "IS_SYSTEM_USER": "کاربر سیستمی است",
+            "FORBIDDEN": "دسترسی ممنوع"
         }
     }
 }

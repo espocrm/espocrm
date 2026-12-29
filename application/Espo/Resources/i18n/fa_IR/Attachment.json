@@ -1,5 +1,29 @@
 {
+    "fields": {
+        "role": "نقش",
+        "related": "مرتبط",
+        "file": "فایل",
+        "type": "نوع",
+        "field": "فیلد",
+        "sourceId": "شناسهٔ منبع",
+        "storage": "فضای ذخیره‌سازی",
+        "size": "اندازه (بایت)",
+        "isBeingUploaded": "در حال بارگذاری"
+    },
+    "options": {
+        "role": {
+            "Attachment": "پیوست",
+            "Inline Attachment": "پیوست درون‌متنی",
+            "Import File": "فایل درون‌ریزی",
+            "Export File": "فایل برون‌بری",
+            "Mail Merge": "ادغام ایمیل",
+            "Mass Pdf": "تولید گروهی PDF"
+        }
+    },
     "insertFromSourceLabels": {
         "Document": "سند را وارد کنید"
+    },
+    "presetFilters": {
+        "orphan": "بدون وابستگی"
     }
 }

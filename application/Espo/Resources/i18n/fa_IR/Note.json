@@ -1,13 +1,15 @@
 {
     "fields": {
-        "attachments": "پیوست ها",
+        "post": "پست",
+        "attachments": "پیوست‌ها",
         "targetType": "هدف",
-        "teams": "تیم ها",
+        "teams": "تیم‌ها",
         "users": "کاربران",
-        "portals": "پرتال ها",
+        "portals": "پرتال‌ها",
         "type": "نوع",
         "isGlobal": "جهانی است",
         "isInternal": "آیا داخلی است (برای کاربران داخلی)",
+        "isPinned": "سنجاق شده است",
         "related": "مرتبط",
         "createdByGender": "ایجاد شده توسط جنسیت",
         "data": "اطلاعات",
@@ -15,21 +17,51 @@
     },
     "filters": {
         "all": "همه",
-        "updates": "آپدیت ها"
+        "posts": "پست‌ها",
+        "updates": "آپدیت‌ها",
+        "activity": "فعالیت"
     },
     "options": {
         "targetType": {
             "self": "به خودم",
             "users": "به کاربر(های) معین",
             "teams": "به تیم(های) معین",
-            "all": "به تمام کاربران داخلی"
+            "all": "به تمام کاربران داخلی",
+            "portals": "کاربران پورتال"
+        },
+        "type": {
+            "Post": "پست",
+            "Create": "ایجاد",
+            "CreateRelated": "ایجاد رکورد مرتبط",
+            "Update": "به‌روزرسانی",
+            "Status": "وضعیت",
+            "Assign": "تخصیص",
+            "Relate": "ایجاد ارتباط",
+            "Unrelate": "قطع ارتباط",
+            "EmailReceived": "ایمیل دریافت شد",
+            "EmailSent": "ایمیل ارسال شد"
         }
     },
+    "labels": {
+        "View Posts": "مشاهدهٔ پست‌ها",
+        "View Attachments": "مشاهدهٔ پیوست‌ها",
+        "View Activity": "مشاهدهٔ فعالیت",
+        "Pin": "سنجاق کردن",
+        "Unpin": "برداشتن سنجاق",
+        "Pinned": "سنجاق‌شده",
+        "Quote Reply": "پاسخ با نقل‌قول"
+    },
     "messages": {
-        "writeMessage": "پیام خود را اینجا بنویسید"
+        "writeMessage": "پیام خود را اینجا بنویسید",
+        "pinnedMaxCountExceeded": "نمی‌توان یادداشت‌های بیشتری سنجاق کرد. حداکثر تعداد مجاز {count} است."
     },
     "links": {
+        "portals": "پورتال‌ها",
+        "attachments": "پیوست‌ها",
         "superParent": "آدم",
         "related": "مرتبط"
+    },
+    "otherFields": {
+        "to": "به"
     }
 }

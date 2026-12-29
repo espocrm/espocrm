@@ -1,6 +1,14 @@
 {
     "fields": {
         "number": "عدد",
-        "data": "داده"
+        "data": "داده",
+        "target": "هدف",
+        "leadCapture": "جذب سرنخ",
+        "createdAt": "زمان ورود",
+        "isCreated": "سرنخ ایجاد شده است"
+    },
+    "links": {
+        "leadCapture": "جذب سرنخ",
+        "target": "هدف"
     }
 }

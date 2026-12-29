@@ -1,1 +1,16 @@
-{}
+{
+    "messages": {
+        "infoMention": "برای اشاره به کاربر در پست، **@username** را تایپ کنید.",
+        "infoSyntax": "دستورهای قابل استفادهٔ مارک‌داون",
+        "couldNotAddFollowerUserHasNoAccessToStream": "افزودن کاربر «{userName}» به دنبال‌کنندگان ممکن نشد. این کاربر به جریان رکورد دسترسی ندارد."
+    },
+    "syntaxItems": {
+        "code": "کد",
+        "multilineCode": "کد چندخطی",
+        "strongText": "متن پررنگ",
+        "emphasizedText": "متن تأکیدشده",
+        "deletedText": "متن خط‌خورده",
+        "blockquote": "نقل‌قول بلوکی",
+        "link": "متن پیوند"
+    }
+}

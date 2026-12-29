@@ -4,39 +4,73 @@
         "status": "وضعیت",
         "host": "هاست",
         "username": "نام کاربری",
-        "password": "پسورد",
+        "password": "گذرواژه",
         "port": "پورت",
-        "monitoredFolders": "پوشه های نظارت شده",
+        "monitoredFolders": "پوشه‌های نظارت شده",
+        "security": "امنیت",
         "fetchSince": "دریافت از زمان",
         "emailAddress": "آدرس ایمیل",
         "sentFolder": "ارسال پوشه",
-        "storeSentEmails": "ذخیره ایمیل های ارسالی",
-        "keepFetchedEmailsUnread": "نگهداری تمامی ایمیل های دریافتی به صورت خوانده نشده",
+        "storeSentEmails": "ذخیره ایمیل‌های ارسالی",
+        "keepFetchedEmailsUnread": "نگهداری تمامی ایمیل‌های دریافتی به صورت خوانده نشده",
         "emailFolder": "قرار دادن در پوشه",
-        "useSmtp": "آیا نهاد دارای جریان است"
+        "connectedAt": "زمان اتصال",
+        "useImap": "دریافت ایمیل‌ها",
+        "useSmtp": "آیا نهاد دارای جریان است",
+        "smtpHost": "میزبان SMTP",
+        "smtpPort": "درگاه SMTP",
+        "smtpAuth": "احراز هویت SMTP",
+        "smtpSecurity": "امنیت SMTP",
+        "smtpAuthMechanism": "سازوکار احراز هویت SMTP",
+        "smtpUsername": "نام کاربری SMTP",
+        "smtpPassword": "گذرواژهٔ SMTP",
+        "folderMap": "نگاشت پوشه‌ها"
     },
     "links": {
         "filters": "فیلترها",
-        "emails": "ایمیل ها"
+        "emails": "ایمیل‌ها"
     },
     "options": {
         "status": {
             "Active": "فعال",
             "Inactive": "غیر فعال"
+        },
+        "smtpAuthMechanism": {
+            "plain": "PLAIN",
+            "login": "LOGIN",
+            "crammd5": "CRAM-MD5"
+        },
+        "smtpSecurity": {
+            "SSL": "SSL/TLS",
+            "TLS": "STARTTLS"
+        },
+        "security": {
+            "SSL": "SSL/TLS",
+            "TLS": "STARTTLS"
         }
     },
     "labels": {
         "Create EmailAccount": "ایجاد حساب ایمیل",
+        "IMAP": "IMAP",
         "Main": "اصلی",
         "Test Connection": "اتصال تست",
-        "Send Test Email": "ارسال ایمیل تست"
+        "Send Test Email": "ارسال ایمیل تست",
+        "SMTP": "SMTP"
+    },
+    "presetFilters": {
+        "active": "فعال"
     },
     "messages": {
-        "couldNotConnectToImap": "نمی توانم به سرور IMAP وصل شوم",
-        "connectionIsOk": "ارتباط برقرار می باشد"
+        "resetFetchData": "ایمیل‌ها از تاریخ تعیین‌شده به بعد دوباره دریافت می‌شوند. ایمیل‌های موجود تکرار نخواهند شد.",
+        "noFolder": "پوشهٔ نگاشت‌شده وجود ندارد.",
+        "couldNotConnectToImap": "نمی‌توانم به سرور IMAP وصل شوم",
+        "connectionIsOk": "ارتباط برقرار می‌باشد",
+        "imapNotConnected": "اتصال به [حساب IMAP](#EmailAccount/view/{id}) ممکن نشد."
     },
     "tooltips": {
-        "monitoredFolders": "پوشه های چندگانه باید با کاما جدا شوند.\n\nشما می توانید پوشه \"ارسال شده\" را برای همگام سازی ایمیل های فرستاده شده از یک کلاینت ایمیل خارجی اضافه کنید.",
-        "storeSentEmails": "ایمیل های ارسال شده در سرور IMAP ذخیره خواهند شد. فیلد آدرس ایمیل باید مطابق با آدرس ایمیل از ارسال شود."
+        "useSmtp": "امکان ارسال ایمیل.",
+        "emailAddress": "برای ارسال ایمیل از این حساب، همین نشانی ایمیل باید در رکورد کاربر مسئول ثبت شده باشد.",
+        "monitoredFolders": "پوشه‌های چندگانه باید با کاما جدا شوند.\n\nشما می‌توانید پوشه \"ارسال شده\" را برای همگام سازی ایمیل‌های فرستاده شده از یک کلاینت ایمیل خارجی اضافه کنید.",
+        "storeSentEmails": "ایمیل‌های ارسال شده در سرور IMAP ذخیره خواهند شد. فیلد آدرس ایمیل باید مطابق با آدرس ایمیل از ارسال شود."
     }
 }

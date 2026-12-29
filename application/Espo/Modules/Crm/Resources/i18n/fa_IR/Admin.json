@@ -1,7 +1,12 @@
 {
     "layouts": {
-        "detailConvert": "تبدیل لید(سرنخ فروش)",
+        "detailConvert": "تبدیل سرنخ",
         "listForAccount": "فهرست (برای حساب)",
         "listForContact": "لیست (برای تماس)"
+    },
+    "templates": {
+        "invitation": "دعوت‌نامه",
+        "cancellation": "لغو",
+        "reminder": "یادآوری"
     }
 }

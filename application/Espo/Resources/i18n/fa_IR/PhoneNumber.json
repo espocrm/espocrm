@@ -1,0 +1,11 @@
+{
+    "fields": {
+        "type": "نوع",
+        "optOut": "لغو اشتراک",
+        "invalid": "نامعتبر",
+        "numeric": "مقدار عددی"
+    },
+    "presetFilters": {
+        "orphan": "بدون وابستگی"
+    }
+}

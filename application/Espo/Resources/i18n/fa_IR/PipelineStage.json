@@ -1,0 +1,13 @@
+{
+    "labels": {
+        "Create PipelineStage": "ایجاد مرحله"
+    },
+    "fields": {
+        "order": "ترتیب",
+        "pipeline": "مسیر فروش",
+        "mappedStatus": "وضعیت متناظر"
+    },
+    "links": {
+        "pipeline": "مسیر فروش"
+    }
+}

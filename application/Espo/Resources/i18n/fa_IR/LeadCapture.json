@@ -1,1 +1,65 @@
-{}
+{
+    "fields": {
+        "name": "نام",
+        "campaign": "کمپین",
+        "isActive": "فعال است",
+        "subscribeToTargetList": "عضویت در فهرست هدف",
+        "subscribeContactToTargetList": "عضو کردن مخاطب در صورت وجود",
+        "targetList": "فهرست هدف",
+        "fieldList": "فیلدهای دادهٔ ارسالی",
+        "optInConfirmation": "تأیید دومرحله‌ای عضویت",
+        "optInConfirmationEmailTemplate": "الگوی ایمیل تأیید عضویت",
+        "optInConfirmationLifetime": "مهلت تأیید عضویت (ساعت)",
+        "optInConfirmationSuccessMessage": "متن پس از تأیید عضویت",
+        "leadSource": "منبع سرنخ",
+        "apiKey": "کلید API",
+        "targetTeam": "تیم هدف",
+        "exampleRequestMethod": "روش",
+        "exampleRequestUrl": "نشانی اینترنتی",
+        "exampleRequestPayload": "دادهٔ ارسالی",
+        "exampleRequestHeaders": "سرآیندها",
+        "createLeadBeforeOptInConfirmation": "ایجاد سرنخ پیش از تأیید",
+        "skipOptInConfirmationIfSubscribed": "صرف‌نظر از تأیید در صورت وجود سرنخ در فهرست هدف",
+        "smtpAccount": "حساب SMTP",
+        "inboundEmail": "حساب ایمیل گروهی",
+        "duplicateCheck": "بررسی موارد تکراری",
+        "phoneNumberCountry": "پیش‌شمارهٔ تلفن کشور",
+        "fieldParams": "پارامترهای فیلد",
+        "formId": "شناسهٔ فرم",
+        "formEnabled": "فرم وب",
+        "formUrl": "نشانی فرم",
+        "formTitle": "عنوان فرم",
+        "formTheme": "پوستهٔ فرم",
+        "formSuccessText": "متن پس از ارسال فرم",
+        "formText": "متن روی فرم",
+        "formSuccessRedirectUrl": "نشانی مقصد پس از ارسال فرم",
+        "formLanguage": "زبان فرم",
+        "formFrameAncestors": "میزبان‌های مجاز برای تعبیهٔ فرم",
+        "formCaptcha": "استفاده از کپچا"
+    },
+    "links": {
+        "targetList": "فهرست هدف",
+        "campaign": "کمپین",
+        "optInConfirmationEmailTemplate": "الگوی ایمیل تأیید عضویت",
+        "targetTeam": "تیم هدف",
+        "inboundEmail": "حساب ایمیل گروهی",
+        "logRecords": "لاگ"
+    },
+    "labels": {
+        "Create LeadCapture": "ایجاد نقطهٔ ورود",
+        "Generate New API Key": "تولید کلید API جدید",
+        "Request": "درخواست",
+        "Confirm Opt-In": "تأیید عضویت",
+        "Generate New Form ID": "تولید شناسهٔ جدید فرم",
+        "Web Form": "فرم وب"
+    },
+    "messages": {
+        "generateApiKey": "ایجاد کلید API جدید",
+        "optInConfirmationExpired": "پیوند تأیید عضویت منقضی شده است.",
+        "optInIsConfirmed": "عضویت تأیید شد."
+    },
+    "tooltips": {
+        "formCaptcha": "برای استفاده از کپچا، آن را در بخش **مدیریت** > **یکپارچه‌سازی‌ها** پیکربندی کنید.",
+        "optInConfirmationSuccessMessage": "از مارک‌داون پشتیبانی می‌شود."
+    }
+}
