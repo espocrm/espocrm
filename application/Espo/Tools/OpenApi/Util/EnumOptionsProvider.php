@@ -54,7 +54,7 @@ class EnumOptionsProvider
             $path = "entityDefs.$refEntityType.fields.$refField.options";
         }
 
-        /** @var string[]|false|null $optionList */
+        /** @var ?string[] $optionList */
         $optionList = $path ?
             $this->metadata->get($path) :
             $fieldDefs->getParam('options');
