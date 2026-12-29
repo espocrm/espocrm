@@ -1,0 +1,30 @@
+{
+    "fields": {
+        "status": "Olek",
+        "executeTime": "Kavandatud käivitusaeg",
+        "executedAt": "Täitmise aeg",
+        "startedAt": "Alustamise aeg",
+        "attempts": "Katseid jäänud",
+        "failedAttempts": "Nurjunud katsed",
+        "scheduledJob": "Ajastatud töö",
+        "scheduledJobJob": "Ajastatud töö nimi",
+        "data": "Andmed",
+        "targetType": "Sihtobjekti tüüp",
+        "targetId": "Sihtobjekti ID",
+        "number": "Number",
+        "queue": "Järjekord",
+        "group": "Rühm",
+        "className": "Klassi nimi",
+        "targetGroup": "Sihtrühm",
+        "job": "Töö",
+        "pid": "PID"
+    },
+    "options": {
+        "status": {
+            "Pending": "Ootel",
+            "Success": "Õnnestus",
+            "Running": "Töös",
+            "Failed": "Nurjunud"
+        }
+    }
+}

@@ -3,6 +3,7 @@
         "title": "عنوان",
         "dateFrom": "تاریخ از",
         "dateTo": "تاریخ به",
+        "autorefreshInterval": "فاصلهٔ به‌روزرسانی خودکار",
         "displayRecords": "نمایش سوابق",
         "isDoubleHeight": "ارتفاع 2x",
         "mode": "حالت",
@@ -13,8 +14,13 @@
         "boolFilterList": "فیلترهای اضافی",
         "sortBy": "سفارش (فیلد)",
         "sortDirection": "سفارش (جهت)",
-        "expandedLayout": "طرح",
-        "dateFilter": "فیلتر تاریخ"
+        "expandedLayout": "چیدمان",
+        "skipOwn": "رکوردهای خودم نمایش داده نشوند",
+        "url": "نشانی اینترنتی",
+        "dateFilter": "فیلتر تاریخ",
+        "text": "متن",
+        "folder": "پوشه",
+        "includeShared": "شامل موارد مشترک"
     },
     "options": {
         "mode": {
@@ -24,9 +30,20 @@
             "basicDay": "روز",
             "agendaDay": "روز (دستور کار)",
             "timeline": "گاهشمار"
+        },
+        "sortDirection": {
+            "asc": "صعودی",
+            "desc": "نزولی"
         }
     },
     "messages": {
-        "selectEntityType": "انتخاب نوع موجودیت در گزینه های dashlet ."
+        "selectEntityType": "انتخاب نوع موجودیت در گزینه‌های dashlet ."
+    },
+    "tooltips": {
+        "skipOwn": "اقداماتی که با حساب کاربری شما انجام شده‌اند نمایش داده نمی‌شوند."
+    },
+    "otherFields": {
+        "soft": "رنگ ملایم",
+        "small": "قلم کوچک"
     }
 }

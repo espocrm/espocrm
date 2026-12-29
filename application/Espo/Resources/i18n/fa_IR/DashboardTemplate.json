@@ -1,1 +1,11 @@
-{}
+{
+    "fields": {
+        "layout": "چیدمان",
+        "append": "افزودن (زبانه‌های کاربر حذف نشوند)"
+    },
+    "labels": {
+        "Create DashboardTemplate": "ایجاد الگو",
+        "Deploy to Users": "اعمال برای کاربران",
+        "Deploy to Team": "اعمال برای تیم"
+    }
+}

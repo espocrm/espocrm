@@ -1,0 +1,20 @@
+{
+    "labels": {
+        "Create AddressCountry": "Lisää maa osoitekenttien valikoimaan",
+        "Populate": "Täytä maaluettelo"
+    },
+    "fields": {
+        "code": "Koodi",
+        "isPreferred": "Ensisijainen"
+    },
+    "tooltips": {
+        "code": "ISO 3166-1 alpha-2 -koodi.",
+        "isPreferred": "Ensisijaiset maat näkyvät valintaluettelossa ensimmäisinä."
+    },
+    "messages": {
+        "confirmPopulateDefaults": "Nykyinen maaluettelo korvataan oletusmaaluettelolla. Toimintoa ei voi kumota.\n\nHaluatko jatkaa?"
+    },
+    "strings": {
+        "populateDefaults": "Käytä oletusmaaluetteloa"
+    }
+}

@@ -1,25 +1,27 @@
 {
     "fields": {
         "name": "نام",
-        "parent": "پدر",
+        "parent": "والد",
         "status": "وضعیت",
         "dateStart": "تاریخ شروع",
         "dateEnd": "موعد مقرر",
         "dateStartDate": "تاریخ شروع (تمام روز)",
-        "dateEndDate": "پایان تاریخ (تمام روز)",
+        "dateEndDate": "تاریخ پایان (تمام‌روز)",
         "priority": "اولویت",
         "description": "توضیحات",
         "isOverdue": "عقب افتاده است",
         "account": "حساب",
         "dateCompleted": "تاریخ تکمیل شده است",
-        "attachments": "پیوست ها",
-        "reminders": "یاداوری ها",
-        "contact": "مخاطب"
+        "attachments": "پیوست‌ها",
+        "reminders": "یاداوری‌ها",
+        "contact": "مخاطب",
+        "originalEmail": "ایمیل اصلی"
     },
     "links": {
-        "attachments": "پیوست ها",
+        "attachments": "پیوست‌ها",
         "account": "حساب",
-        "contact": "مخاطب"
+        "contact": "مخاطب",
+        "email": "ایمیل"
     },
     "options": {
         "status": {
@@ -38,7 +40,8 @@
     },
     "labels": {
         "Create Task": "ایجاد وظیفه",
-        "Complete": "تکمیل"
+        "Complete": "تکمیل",
+        "overdue": "سررسید گذشته"
     },
     "presetFilters": {
         "actual": "واقعی",
@@ -46,5 +49,8 @@
         "deferred": "تعلیق شده",
         "todays": "امروزه",
         "overdue": "عقب افتاده"
+    },
+    "nameOptions": {
+        "replyToEmail": "پاسخ به ایمیل"
     }
 }

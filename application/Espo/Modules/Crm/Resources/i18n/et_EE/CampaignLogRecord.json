@@ -1,0 +1,44 @@
+{
+    "fields": {
+        "action": "Toiming",
+        "actionDate": "Kuupäev",
+        "data": "Andmed",
+        "campaign": "Kampaania",
+        "parent": "Saaja",
+        "object": "Objekt",
+        "application": "Rakendus",
+        "queueItem": "Järjekorra üksus",
+        "stringData": "Andmed stringina",
+        "stringAdditionalData": "Lisaandmed stringina",
+        "isTest": "Test"
+    },
+    "links": {
+        "queueItem": "Järjekorra üksus",
+        "parent": "Ülemkirje",
+        "object": "Objekt",
+        "campaign": "Kampaania"
+    },
+    "options": {
+        "action": {
+            "Sent": "Saadetud",
+            "Opened": "Avatud",
+            "Opted Out": "Tellimusest loobunud",
+            "Bounced": "Tagasi tulnud",
+            "Clicked": "Klõpsatud",
+            "Lead Created": "Müügivihje loodud",
+            "Opted In": "Nõusoleku andnud"
+        }
+    },
+    "labels": {
+        "All": "Kõik"
+    },
+    "presetFilters": {
+        "sent": "Saadetud",
+        "opened": "Avatud",
+        "optedOut": "Tellimusest loobunud",
+        "optedIn": "Nõusoleku andnud",
+        "bounced": "Tagasi tulnud",
+        "clicked": "Klõpsatud",
+        "leadCreated": "Müügivihje loodud"
+    }
+}

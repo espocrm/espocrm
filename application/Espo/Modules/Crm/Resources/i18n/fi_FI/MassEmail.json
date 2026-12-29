@@ -1,0 +1,58 @@
+{
+    "fields": {
+        "name": "Nimi",
+        "status": "Tila",
+        "storeSentEmails": "Tallenna lähetetyt sähköpostit",
+        "startAt": "Alkamisaika",
+        "fromAddress": "Lähettäjän osoite",
+        "fromName": "Lähettäjän nimi",
+        "replyToAddress": "Vastausosoite",
+        "replyToName": "Vastauksen vastaanottajan nimi",
+        "campaign": "Kampanja",
+        "emailTemplate": "Sähköpostimalli",
+        "inboundEmail": "Sähköpostitili",
+        "targetLists": "Kohdeluettelot",
+        "excludingTargetLists": "Pois jätettävät kohdeluettelot",
+        "optOutEntirely": "Tilauksen peruutus koskee kaikkia joukkosähköposteja",
+        "smtpAccount": "SMTP-tili"
+    },
+    "links": {
+        "targetLists": "Kohdeluettelot",
+        "excludingTargetLists": "Pois jätettävät kohdeluettelot",
+        "queueItems": "Jonon kohteet",
+        "campaign": "Kampanja",
+        "emailTemplate": "Sähköpostimalli",
+        "inboundEmail": "Sähköpostitili"
+    },
+    "options": {
+        "status": {
+            "Draft": "Luonnos",
+            "Pending": "Odottaa",
+            "In Process": "Käsitellään",
+            "Complete": "Valmis",
+            "Canceled": "Peruutettu",
+            "Failed": "Epäonnistui"
+        }
+    },
+    "labels": {
+        "Create MassEmail": "Luo joukkosähköposti",
+        "Send Test": "Lähetä testiviesti",
+        "System SMTP": "Järjestelmän SMTP",
+        "system": "järjestelmä",
+        "group": "ryhmä"
+    },
+    "messages": {
+        "selectAtLeastOneTarget": "Valitse vähintään yksi kohde.",
+        "testSent": "Testiviestit on välitetty lähetettäviksi"
+    },
+    "tooltips": {
+        "optOutEntirely": "Kun vastaanottaja peruuttaa tilauksen, hänen sähköpostiosoitteelleen asetetaan lähetyskielto. Hän ei enää saa joukkosähköposteja.",
+        "targetLists": "Kohteet, joille viestit lähetetään.",
+        "excludingTargetLists": "Kohteet, joille viestejä ei lähetetä.",
+        "storeSentEmails": "Sähköpostit tallennetaan CRM-järjestelmään."
+    },
+    "presetFilters": {
+        "actual": "Aktiiviset",
+        "complete": "Valmiit"
+    }
+}

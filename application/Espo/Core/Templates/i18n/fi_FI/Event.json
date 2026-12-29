@@ -1,0 +1,39 @@
+{
+    "fields": {
+        "parent": "Ylätietue",
+        "dateStart": "Alkamisaika",
+        "dateEnd": "Päättymisaika",
+        "duration": "Kesto",
+        "status": "Tila",
+        "reminders": "Muistutukset",
+        "dateStartDate": "Alkamispäivä (koko päivä)",
+        "dateEndDate": "Päättymispäivä (koko päivä)",
+        "isAllDay": "Koko päivän tapahtuma"
+    },
+    "links": {
+        "parent": "Ylätietue"
+    },
+    "options": {
+        "status": {
+            "Planned": "Suunniteltu",
+            "Held": "Pidetty",
+            "Not Held": "Ei pidetty"
+        }
+    },
+    "labels": {
+        "Create {entityType}": "Luo {entityTypeTranslated}",
+        "Schedule {entityType}": "Ajoita {entityTypeTranslated}",
+        "Log {entityType}": "Kirjaa {entityTypeTranslated}",
+        "Set Held": "Merkitse pidetyksi",
+        "Set Not Held": "Merkitse pitämättömäksi"
+    },
+    "massActions": {
+        "setHeld": "Merkitse pidetyksi",
+        "setNotHeld": "Merkitse pitämättömäksi"
+    },
+    "presetFilters": {
+        "planned": "Suunnitellut",
+        "held": "Pidetyt",
+        "todays": "Tämän päivän"
+    }
+}

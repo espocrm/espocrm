@@ -1,0 +1,44 @@
+{
+    "fields": {
+        "action": "Toiminto",
+        "actionDate": "Päivämäärä",
+        "data": "Tiedot",
+        "campaign": "Kampanja",
+        "parent": "Kohde",
+        "object": "Objekti",
+        "application": "Sovellus",
+        "queueItem": "Jonon kohde",
+        "stringData": "Tiedot merkkijonona",
+        "stringAdditionalData": "Lisätiedot merkkijonona",
+        "isTest": "Testi"
+    },
+    "links": {
+        "queueItem": "Jonon kohde",
+        "parent": "Ylätietue",
+        "object": "Objekti",
+        "campaign": "Kampanja"
+    },
+    "options": {
+        "action": {
+            "Sent": "Lähetetty",
+            "Opened": "Avattu",
+            "Opted Out": "Tilaus peruutettu",
+            "Bounced": "Palautunut",
+            "Clicked": "Napsautettu",
+            "Lead Created": "Liidi luotu",
+            "Opted In": "Tilaus vahvistettu"
+        }
+    },
+    "labels": {
+        "All": "Kaikki"
+    },
+    "presetFilters": {
+        "sent": "Lähetetty",
+        "opened": "Avattu",
+        "optedOut": "Tilaus peruutettu",
+        "optedIn": "Tilaus vahvistettu",
+        "bounced": "Palautunut",
+        "clicked": "Napsautettu",
+        "leadCreated": "Liidi luotu"
+    }
+}

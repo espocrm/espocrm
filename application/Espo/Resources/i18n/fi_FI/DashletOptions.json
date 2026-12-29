@@ -1,0 +1,49 @@
+{
+    "fields": {
+        "title": "Otsikko",
+        "dateFrom": "Alkupäivä",
+        "dateTo": "Loppupäivä",
+        "autorefreshInterval": "Automaattisen päivityksen väli",
+        "displayRecords": "Näytettävien tietueiden määrä",
+        "isDoubleHeight": "Kaksinkertainen korkeus",
+        "mode": "Tila",
+        "enabledScopeList": "Näytettävät tiedot",
+        "users": "Käyttäjät",
+        "entityType": "Entiteettityyppi",
+        "primaryFilter": "Ensisijainen suodatin",
+        "boolFilterList": "Lisäsuodattimet",
+        "sortBy": "Lajitteluperuste",
+        "sortDirection": "Lajittelusuunta",
+        "expandedLayout": "Asettelu",
+        "skipOwn": "Piilota omat tietueet",
+        "url": "URL-osoite",
+        "dateFilter": "Päivämääräsuodatin",
+        "text": "Teksti",
+        "folder": "Kansio",
+        "includeShared": "Sisällytä jaetut"
+    },
+    "options": {
+        "mode": {
+            "agendaWeek": "Viikko (aikataulu)",
+            "basicWeek": "Viikko",
+            "month": "Kuukausi",
+            "basicDay": "Päivä",
+            "agendaDay": "Päivä (aikataulu)",
+            "timeline": "Aikajana"
+        },
+        "sortDirection": {
+            "asc": "Nouseva",
+            "desc": "Laskeva"
+        }
+    },
+    "messages": {
+        "selectEntityType": "Valitse entiteettityyppi pienoisohjelman asetuksista."
+    },
+    "tooltips": {
+        "skipOwn": "Käyttäjätililläsi tehtyjä toimintoja ei näytetä."
+    },
+    "otherFields": {
+        "soft": "Pehmeä väri",
+        "small": "Pieni fontti"
+    }
+}

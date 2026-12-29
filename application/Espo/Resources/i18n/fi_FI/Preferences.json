@@ -1,0 +1,84 @@
+{
+    "fields": {
+        "dateFormat": "Päivämäärän muoto",
+        "timeFormat": "Kellonajan muoto",
+        "timeZone": "Aikavyöhyke",
+        "weekStart": "Viikon ensimmäinen päivä",
+        "thousandSeparator": "Tuhaterotin",
+        "decimalMark": "Desimaalierotin",
+        "defaultCurrency": "Oletusvaluutta",
+        "currencyList": "Valuuttaluettelo",
+        "language": "Kieli",
+        "exportDelimiter": "Viennin erotinmerkki",
+        "receiveAssignmentEmailNotifications": "Ilmoita sähköpostitse, kun minut nimetään vastuuhenkilöksi",
+        "receiveMentionEmailNotifications": "Ilmoita sähköpostitse, kun minut mainitaan julkaisussa",
+        "receiveStreamEmailNotifications": "Ilmoita julkaisuista ja tilapäivityksistä sähköpostitse",
+        "assignmentNotificationsIgnoreEntityTypeList": "Uudet vastuut – sovellusilmoitukset tietuetyypeittäin",
+        "assignmentEmailNotificationsIgnoreEntityTypeList": "Uudet vastuut – sähköposti-ilmoitukset tietuetyypeittäin",
+        "reactionNotifications": "Sovelluksen sisäiset ilmoitukset reaktioista",
+        "reactionNotificationsNotFollowed": "Ilmoitukset reaktioista tietueisiin, joita en seuraa",
+        "notificationGrouping": "Ryhmittele ilmoitukset",
+        "notificationSound": "Ilmoitusääni",
+        "autoFollowEntityTypeList": "Yleinen automaattinen seuranta",
+        "signature": "Sähköpostin allekirjoitus",
+        "dashboardTabList": "Välilehtiluettelo",
+        "tabList": "Välilehtiluettelo",
+        "defaultReminders": "Oletusmuistutukset",
+        "defaultRemindersTask": "Tehtävien oletusmuistutukset",
+        "theme": "Teema",
+        "pageContentWidth": "Sisällön leveys",
+        "recordContentWidth": "Tietueen sisällön leveys",
+        "useCustomTabList": "Oma välilehtiluettelo",
+        "addCustomTabs": "Lisää omat välilehdet",
+        "emailReplyToAllByDefault": "Vastaa oletuksena kaikille",
+        "dashboardLayout": "Koontinäytön asettelu",
+        "dashboardLocked": "Lukitse koontinäyttö",
+        "emailReplyForceHtml": "Vastaa sähköpostiin HTML-muodossa",
+        "doNotFillAssignedUserIfNotRequired": "Älä esitäytä vastuuhenkilöä tietuetta luotaessa",
+        "followEntityOnStreamPost": "Seuraa tietuetta automaattisesti, kun julkaisen viestin sen tapahtumavirrassa",
+        "followCreatedEntities": "Seuraa luomiani tietueita automaattisesti",
+        "followCreatedEntityTypeList": "Seuraa luomiani tietueita automaattisesti valituissa tietuetyypeissä",
+        "followAsCollaborator": "Seuraa tietuetta automaattisesti, kun minut lisätään yhteistyökumppaniksi",
+        "emailUseExternalClient": "Käytä ulkoista sähköpostiohjelmaa",
+        "textSearchStoringDisabled": "Estä tekstisuodattimen tallentaminen",
+        "calendarSlotDuration": "Kalenterin aikavälin kesto",
+        "calendarScrollHour": "Kalenteria avattaessa näytettävä kellonaika"
+    },
+    "options": {
+        "weekStart": {
+            "0": "Sunnuntai",
+            "1": "Maanantai"
+        },
+        "pageContentWidth": {
+            "": "Normaali",
+            "Wide": "Leveä",
+            "Full": "Koko leveys"
+        },
+        "recordContentWidth": {
+            "": "Normaali",
+            "Wide": "Leveä",
+            "Full": "Koko leveys"
+        }
+    },
+    "labels": {
+        "Notifications": "Ilmoitukset",
+        "User Interface": "Käyttöliittymä",
+        "Misc": "Muut",
+        "Locale": "Alueasetukset",
+        "Reset Dashboard to Default": "Palauta koontinäytön oletusasetukset"
+    },
+    "tooltips": {
+        "pageContentWidth": "Sisältöalueen enimmäisleveys. Normaali leveys helpottaa tietojen silmäilyä. Leveässä näkymässä luetteloihin mahtuu enemmän sarakkeita.",
+        "recordContentWidth": "Tietonäkymän enimmäisleveys. Jos valitset ”Koko leveys”, näkymä täyttää sivun koko sisältöalueen.",
+        "addCustomTabs": "Jos valitset tämän, omat välilehdet lisätään oletusvälilehtien perään. Muussa tapauksessa omat välilehdet korvaavat oletusvälilehdet.",
+        "autoFollowEntityTypeList": "Seuraa automaattisesti KAIKKIA valittujen entiteettityyppien uusia tietueita niiden luojasta riippumatta. Näin näet niiden tiedot tapahtumavirrassa ja saat ilmoituksia kaikista kyseisistä tietueista.",
+        "doNotFillAssignedUserIfNotRequired": "Sinua ei merkitä automaattisesti vastuuhenkilöksi, kun luot tietueen. Asetuksella ei ole vaikutusta, jos vastuuhenkilö on pakollinen.",
+        "followCreatedEntities": "Luomiasi tietueita seurataan automaattisesti vastuuhenkilöstä riippumatta.",
+        "followCreatedEntityTypeList": "Valittujen entiteettityyppien tietueita seurataan automaattisesti vastuuhenkilöstä riippumatta. Tällä asetuksella voit rajata seurannan tiettyihin entiteettityyppeihin."
+    },
+    "tabFields": {
+        "label": "Nimike",
+        "iconClass": "Kuvake",
+        "color": "Väri"
+    }
+}

@@ -1,0 +1,58 @@
+{
+    "fields": {
+        "width": "Leveys",
+        "link": "Linkki",
+        "notSortable": "Ei lajiteltavissa",
+        "align": "Tasaus",
+        "panelName": "Paneelin nimi",
+        "style": "Tyyli",
+        "sticked": "Kiinnitä ylempään paneeliin",
+        "isMuted": "Hillitty väri",
+        "isLarge": "Suuri fonttikoko",
+        "hidden": "Piilotettu",
+        "noLabel": "Ei nimikettä",
+        "dynamicLogicVisible": "Paneelin näyttämisen ehdot",
+        "dynamicLogicStyled": "Tyylin käyttämisen ehdot",
+        "tabLabel": "Välilehden nimike",
+        "tabBreak": "Uusi välilehti",
+        "noteText": "Huomautuksen teksti",
+        "noteStyle": "Huomautuksen tyyli"
+    },
+    "options": {
+        "align": {
+            "left": "Vasen",
+            "right": "Oikea"
+        },
+        "style": {
+            "default": "Oletus",
+            "success": "Onnistuminen",
+            "danger": "Vaara",
+            "info": "Tiedot",
+            "warning": "Varoitus",
+            "primary": "Ensisijainen"
+        }
+    },
+    "labels": {
+        "New panel": "Uusi paneeli",
+        "Layout": "Asettelu"
+    },
+    "messages": {
+        "alreadyExists": "Asettelu `{name}` on jo olemassa.",
+        "createInfo": "Suhdepaneeleissa voi käyttää mukautettuja luetteloasetteluja.",
+        "cantBeEmpty": "Asettelu ei voi olla tyhjä.",
+        "fieldsIncompatible": "Seuraavat kentät eivät voi olla samassa asettelussa: {fields}."
+    },
+    "tooltips": {
+        "noteText": "Paneelissa näytettävä teksti. Markdown-muotoilua tuetaan.",
+        "tabBreak": "Aloittaa erillisen välilehden, johon kuuluvat tämä paneeli ja kaikki seuraavat paneelit seuraavaan välilehden vaihtoon asti.",
+        "noLabel": "Piilota sarakkeen nimike otsikkoriviltä.",
+        "notSortable": "Estää lajittelun tämän sarakkeen mukaan.",
+        "width": "Sarakkeen leveys. Suosittelemme jättämään yhden sarakkeen, yleensä *Nimi*-kentän, leveyden määrittämättä.",
+        "sticked": "Kiinnittää paneelin suoraan ylemmän paneelin alle ilman väliä.",
+        "hiddenPanel": "Paneeli tulee näkyviin napsauttamalla Näytä lisää.",
+        "panelStyle": "Paneelin väri.",
+        "dynamicLogicVisible": "Jos ehto on määritetty, paneeli näkyy vain ehdon täyttyessä.",
+        "dynamicLogicStyled": "Väri otetaan käyttöön ehdon täyttyessä. Väri määritetään *Tyyli*-asetuksella.",
+        "link": "Jos valitset tämän, kentän arvo näytetään linkkinä tietueen tietonäkymään. Tätä käytetään yleensä *Nimi*-kentissä."
+    }
+}

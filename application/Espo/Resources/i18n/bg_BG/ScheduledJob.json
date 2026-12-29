@@ -21,6 +21,7 @@
             "AuthTokenControl": "Управление на сесии и токъни за достъп",
             "SendEmailNotifications": "Изпращане на имейл известия",
             "CheckNewVersion": "Проверка за нова версия",
+            "ProcessWebhookQueue": "Обработка на опашката на Webhook",
             "SendScheduledEmails": "Изпращане на планирани имейли"
         },
         "cronSetup": {

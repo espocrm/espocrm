@@ -7,7 +7,7 @@
         "status": {
             "Pending": "باقی",
             "Running": "چل رہا ہے",
-            "Success": "مکمل",
+            "Success": "کامیاب",
             "Failed": "ناکام"
         }
     },

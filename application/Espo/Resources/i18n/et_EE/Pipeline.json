@@ -1,0 +1,22 @@
+{
+    "labels": {
+        "Create Pipeline": "Loo müügitoru"
+    },
+    "fields": {
+        "order": "Järjekord",
+        "status": "Olek",
+        "entityType": "Olemitüüp",
+        "field": "Väli",
+        "isAvailableForAll": "Kõigile saadaval",
+        "color": "Värv"
+    },
+    "links": {
+        "stages": "Etapid"
+    },
+    "options": {
+        "status": {
+            "Active": "Aktiivne",
+            "Inactive": "Mitteaktiivne"
+        }
+    }
+}

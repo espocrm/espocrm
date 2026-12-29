@@ -1,0 +1,13 @@
+{
+    "fields": {
+        "address": "Aadress"
+    },
+    "links": {
+        "meetings": "Kohtumised",
+        "calls": "Kõned",
+        "tasks": "Ülesanded"
+    },
+    "labels": {
+        "Create {entityType}": "Loo {entityTypeTranslated}"
+    }
+}

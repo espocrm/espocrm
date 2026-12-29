@@ -1,0 +1,17 @@
+{
+    "fields": {
+        "status": "Tila",
+        "processedCount": "Käsiteltyjen määrä"
+    },
+    "options": {
+        "status": {
+            "Pending": "Odottaa",
+            "Running": "Käynnissä",
+            "Success": "Onnistui",
+            "Failed": "Epäonnistui"
+        }
+    },
+    "messages": {
+        "infoText": "Cron käsittelee joukkotoimintoa taustalla. Tämä voi kestää jonkin aikaa. Voit sulkea tämän ikkunan keskeyttämättä toimintoa."
+    }
+}

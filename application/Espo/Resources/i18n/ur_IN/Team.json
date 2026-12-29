@@ -3,7 +3,7 @@
         "name": "نام",
         "roles": "کردار",
         "layoutSet": "لے آؤٹ سیٹ",
-        "workingTimeCalendar": "کام کرنے کا وقت کیلنڈر",
+        "workingTimeCalendar": "کام کے اوقات کا کیلنڈر",
         "positionList": "پوزیشن کی فہرست",
         "userRole": "صارف کا کردار"
     },
@@ -12,7 +12,7 @@
         "notes": "نوٹ",
         "roles": "کردار",
         "layoutSet": "لے آؤٹ سیٹ",
-        "workingTimeCalendar": "کام کرنے کا وقت کیلنڈر",
+        "workingTimeCalendar": "کام کے اوقات کا کیلنڈر",
         "inboundEmails": "گروپ ای میل اکاؤنٹس",
         "groupEmailFolders": "گروپ ای میل فولڈرز"
     },
@@ -24,5 +24,8 @@
     },
     "labels": {
         "Create Team": "ٹیم بنائیں"
+    },
+    "messages": {
+        "cannotRemoveWithUsers": "ٹیم میں صارفین موجود ہیں، اس لیے اسے حذف نہیں کیا جا سکتا۔"
     }
 }

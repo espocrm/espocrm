@@ -20,7 +20,7 @@
         "opportunityAmountConverted": "مواقع کی رقم (تبدیل)",
         "description": "تفصیل",
         "createdAccount": "اکاؤنٹ",
-        "createdContact": "رابطہ کریں",
+        "createdContact": "رابطہ",
         "createdOpportunity": "موقع",
         "convertedAt": "میں تبدیل",
         "campaign": "مہم",
@@ -31,17 +31,19 @@
         "opportunityAmountCurrency": "مواقع کی رقم کی کرنسی",
         "acceptanceStatusMeetings": "قبولیت کی حیثیت (ملاقاتیں)",
         "acceptanceStatusCalls": "قبولیت کی حیثیت (کالز)",
-        "originalEmail": "اصل ای میل"
+        "originalEmail": "اصل ای میل",
+        "pipeline": "پائپ لائن"
     },
     "links": {
         "targetLists": "ہدف کی فہرستیں",
         "campaignLogRecords": "مہم لاگ",
         "campaign": "مہم",
         "createdAccount": "اکاؤنٹ",
-        "createdContact": "رابطہ کریں",
+        "createdContact": "رابطہ",
         "createdOpportunity": "موقع",
-        "cases": "معاملات",
-        "documents": "دستاویزات"
+        "cases": "کیسز",
+        "documents": "دستاویزات",
+        "pipeline": "پائپ لائن"
     },
     "options": {
         "status": {
@@ -50,10 +52,10 @@
             "In Process": "عمل میں",
             "Converted": "تبدیل",
             "Recycled": "ری سائیکلڈ",
-            "Dead": "مردہ"
+            "Dead": "غیر مؤثر"
         },
         "source": {
-            "Call": "کال کریں",
+            "Call": "کال",
             "Email": "ای میل",
             "Existing Customer": "موجودہ گاہک",
             "Partner": "ساتھی",
@@ -64,7 +66,7 @@
         }
     },
     "presetFilters": {
-        "active": "متحرک",
+        "active": "فعال",
         "actual": "کھلا",
         "converted": "تبدیل"
     }

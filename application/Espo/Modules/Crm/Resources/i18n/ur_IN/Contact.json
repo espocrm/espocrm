@@ -26,7 +26,7 @@
     },
     "links": {
         "opportunities": "مواقع",
-        "cases": "معاملات",
+        "cases": "کیسز",
         "targetLists": "ہدف کی فہرستیں",
         "campaignLogRecords": "مہم لاگ",
         "campaign": "مہم",
@@ -51,6 +51,7 @@
     },
     "presetFilters": {
         "portalUsers": "پورٹل صارفین",
-        "notPortalUsers": "پورٹل صارفین نہیں"
+        "notPortalUsers": "پورٹل صارفین نہیں",
+        "accountActive": "فعال تعلق"
     }
 }

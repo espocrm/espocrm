@@ -1,0 +1,25 @@
+{
+    "fields": {
+        "hash": "هش",
+        "status": "وضعیت",
+        "client": "کلاینت",
+        "user": "کاربر",
+        "accessToken": "توکن دسترسی",
+        "expiresAt": "زمان انقضا"
+    },
+    "links": {
+        "accessToken": "توکن دسترسی",
+        "client": "کلاینت",
+        "user": "کاربر"
+    },
+    "options": {
+        "status": {
+            "Active": "فعال",
+            "Revoked": "باطل‌شده",
+            "Expired": "منقضی شده"
+        }
+    },
+    "massActions": {
+        "revoke": "باطل کردن"
+    }
+}

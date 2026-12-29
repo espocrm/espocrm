@@ -11,15 +11,15 @@
         "publishDate": "تاریخ انتشار",
         "expirationDate": "تاریخ انقضا",
         "description": "توضیحات",
-        "accounts": "حساب ها",
+        "accounts": "حساب‌ها",
         "folder": "پوشه"
     },
     "links": {
-        "accounts": "حساب ها",
-        "opportunities": "فرصت ها",
+        "accounts": "حساب‌ها",
+        "opportunities": "فرصت‌ها",
         "folder": "پوشه",
-        "leads": "لید ها",
-        "contacts": "مخاطب ها"
+        "leads": "سرنخ‌ها",
+        "contacts": "مخاطبان"
     },
     "options": {
         "status": {

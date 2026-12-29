@@ -8,14 +8,14 @@
         "denialReason": "انکار کی وجہ",
         "portal": "پورٹل",
         "user": "صارف",
-        "authToken": "Auth ٹوکن نے تخلیق کیا",
+        "authToken": "بنایا گیا تصدیقی ٹوکن",
         "requestUrl": "یو آر ایل کی درخواست کریں",
         "requestMethod": "درخواست کا طریقہ",
-        "authTokenIsActive": "Auth ٹوکن متحرک ہے",
+        "authTokenIsActive": "تصدیقی ٹوکن فعال ہے",
         "authenticationMethod": "توثیق کا طریقہ"
     },
     "links": {
-        "authToken": "Auth ٹوکن نے تخلیق کیا",
+        "authToken": "بنایا گیا تصدیقی ٹوکن",
         "user": "صارف",
         "portal": "پورٹل",
         "actionHistoryRecords": "ایکشن کی تاریخ"

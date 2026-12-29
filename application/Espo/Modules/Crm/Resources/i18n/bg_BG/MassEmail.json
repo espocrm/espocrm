@@ -7,13 +7,13 @@
         "fromAddress": "От адрес",
         "fromName": "От име",
         "replyToAddress": "Адрес за отговор",
-        "replyToName": "Отговор до Наименование",
+        "replyToName": "Име за отговор",
         "campaign": "Кампания",
         "emailTemplate": "Шаблон за имейл",
         "inboundEmail": "Имейл акаунт",
         "targetLists": "Целеви списъци",
         "excludingTargetLists": "С изключение на целевите списъци",
-        "optOutEntirely": "Отказ от Изцяло",
+        "optOutEntirely": "Пълно отписване",
         "smtpAccount": "SMTP профил"
     },
     "links": {

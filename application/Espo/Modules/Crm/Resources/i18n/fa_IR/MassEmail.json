@@ -2,6 +2,7 @@
     "fields": {
         "name": "نام",
         "status": "وضعیت",
+        "storeSentEmails": "ذخیره ایمیل‌های ارسالی",
         "startAt": "تاریخ شروع",
         "fromAddress": "از آدرس",
         "fromName": "از نام",
@@ -10,11 +11,13 @@
         "campaign": "کمپین",
         "emailTemplate": "قالب ایمیل",
         "inboundEmail": "حساب ایمیل",
-        "targetLists": "لیست های هدف",
-        "excludingTargetLists": "به غیر از لیست هدف"
+        "targetLists": "فهرست‌های هدف",
+        "excludingTargetLists": "به غیر از لیست هدف",
+        "optOutEntirely": "لغو کامل اشتراک",
+        "smtpAccount": "حساب SMTP"
     },
     "links": {
-        "targetLists": "لیست های هدف",
+        "targetLists": "فهرست‌های هدف",
         "excludingTargetLists": "به غیر از لیست هدف",
         "queueItems": "آیتم صف",
         "campaign": "کمپین",
@@ -34,6 +37,7 @@
     "labels": {
         "Create MassEmail": "ایجاد ایمیل انبوه",
         "Send Test": "ارسال تست",
+        "System SMTP": "SMTP سیستم",
         "system": "سیستم",
         "group": "گروه"
     },
@@ -42,10 +46,10 @@
         "testSent": "تست ایمیل (ها) قرار است فرستاده شود"
     },
     "tooltips": {
-        "optOutEntirely": "آدرس های ایمیل گیرندگان که لغو اشتراک را علامت گذاری کرده اند و دیگر ایمیل های انبوه دریافت نمی کنند به عنوان حذف شده.",
-        "targetLists": "اهداف که باید پیام ها را دریافت کنند",
-        "excludingTargetLists": "اهدافی که نباید پیام ها را دریافت کنند",
-        "storeSentEmails": "ایمیل ها در CRM ذخیره خواهند شد."
+        "optOutEntirely": "آدرس‌های ایمیل گیرندگان که لغو اشتراک را علامت گذاری کرده اند و دیگر ایمیل‌های انبوه دریافت نمی‌کنند به عنوان حذف شده.",
+        "targetLists": "اهداف که باید پیام‌ها را دریافت کنند",
+        "excludingTargetLists": "اهدافی که نباید پیام‌ها را دریافت کنند",
+        "storeSentEmails": "ایمیل‌ها در CRM ذخیره خواهند شد."
     },
     "presetFilters": {
         "actual": "حقیقی",

@@ -1,0 +1,31 @@
+{
+    "fields": {
+        "exportAllFields": "Ekspordi kõik väljad",
+        "fieldList": "Väljade loend",
+        "format": "Vorming",
+        "status": "Olek",
+        "xlsxLite": "Lihtsustatud",
+        "xlsxRecordLinks": "Kirjete lingid",
+        "xlsxTitle": "Pealkiri"
+    },
+    "options": {
+        "format": {
+            "csv": "CSV",
+            "xlsx": "XLSX · Arvutustabel"
+        },
+        "status": {
+            "Pending": "Ootel",
+            "Running": "Töös",
+            "Success": "Õnnestus",
+            "Failed": "Nurjunud"
+        }
+    },
+    "tooltips": {
+        "xlsxLite": "Kasutab märksa vähem mälu. Soovitatav suure hulga kirjete eksportimiseks.",
+        "xlsxTitle": "Lisa päisesse pealkiri ja tänane kuupäev."
+    },
+    "messages": {
+        "exportProcessed": "Eksport on valmis. Laadi [fail]({url}) alla.",
+        "infoText": "Cron töötleb eksporti taustal. See võib veidi aega võtta. Dialoogiakna sulgemine ei katkesta eksporti."
+    }
+}

@@ -1,0 +1,49 @@
+{
+    "fields": {
+        "title": "Pealkiri",
+        "dateFrom": "Alguskuupäev",
+        "dateTo": "Lõppkuupäev",
+        "autorefreshInterval": "Automaatse värskendamise intervall",
+        "displayRecords": "Kuvatavaid kirjeid",
+        "isDoubleHeight": "Kahekordne kõrgus",
+        "mode": "Režiim",
+        "enabledScopeList": "Kuvatav sisu",
+        "users": "Kasutajad",
+        "entityType": "Olemitüüp",
+        "primaryFilter": "Põhifilter",
+        "boolFilterList": "Lisafiltrid",
+        "sortBy": "Sortimisalus",
+        "sortDirection": "Sortimissuund",
+        "expandedLayout": "Paigutus",
+        "skipOwn": "Peida minu kirjed",
+        "url": "URL",
+        "dateFilter": "Kuupäevafilter",
+        "text": "Tekst",
+        "folder": "Kaust",
+        "includeShared": "Kaasa jagatud"
+    },
+    "options": {
+        "mode": {
+            "agendaWeek": "Nädal (päevakava)",
+            "basicWeek": "Nädal",
+            "month": "Kuu",
+            "basicDay": "Päev",
+            "agendaDay": "Päev (päevakava)",
+            "timeline": "Ajajoon"
+        },
+        "sortDirection": {
+            "asc": "Kasvav",
+            "desc": "Kahanev"
+        }
+    },
+    "messages": {
+        "selectEntityType": "Vali töölauavidina seadetes olemitüüp."
+    },
+    "tooltips": {
+        "skipOwn": "Sinu kasutajakontoga tehtud toiminguid ei kuvata."
+    },
+    "otherFields": {
+        "soft": "Mahe värv",
+        "small": "Väike kiri"
+    }
+}

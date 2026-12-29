@@ -5,8 +5,8 @@
     },
     "fields": {
         "timeRanges": "نظام الاوقات",
-        "dateStart": "تاریخ شروع",
-        "dateEnd": "تاریخ اختتام",
+        "dateStart": "آغاز کی تاریخ",
+        "dateEnd": "اختتامی تاریخ",
         "type": "قسم",
         "calendars": "کیلنڈر",
         "users": "صارفین"

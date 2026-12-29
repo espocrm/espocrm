@@ -1,0 +1,63 @@
+{
+    "fields": {
+        "name": "Nimi",
+        "number": "Numero",
+        "status": "Tila",
+        "account": "Asiakkuus",
+        "contact": "Yhteyshenkilö",
+        "contacts": "Yhteyshenkilöt",
+        "priority": "Kiireellisyys",
+        "type": "Tyyppi",
+        "description": "Kuvaus",
+        "inboundEmail": "Ryhmän sähköpostitili",
+        "lead": "Liidi",
+        "attachments": "Liitteet",
+        "originalEmail": "Alkuperäinen sähköposti",
+        "isInternal": "Piilotettu portaalista"
+    },
+    "links": {
+        "inboundEmail": "Ryhmän sähköpostitili",
+        "account": "Asiakkuus",
+        "contact": "Yhteyshenkilö (ensisijainen)",
+        "Contacts": "Yhteyshenkilöt",
+        "meetings": "Tapaamiset",
+        "calls": "Puhelut",
+        "tasks": "Tehtävät",
+        "emails": "Sähköpostit",
+        "articles": "Tietämyskannan artikkelit",
+        "lead": "Liidi",
+        "attachments": "Liitteet"
+    },
+    "options": {
+        "status": {
+            "New": "Uusi",
+            "Assigned": "Vastuuhenkilö määritetty",
+            "Pending": "Odottaa",
+            "Closed": "Suljettu",
+            "Rejected": "Hylätty",
+            "Duplicate": "Kaksoiskappale"
+        },
+        "priority": {
+            "Low": "Matala",
+            "Normal": "Normaali",
+            "High": "Korkea",
+            "Urgent": "Kiireellinen"
+        },
+        "type": {
+            "Question": "Kysymys",
+            "Incident": "Häiriö",
+            "Problem": "Ongelma"
+        }
+    },
+    "labels": {
+        "Create Case": "Luo tukipyyntö",
+        "Close": "Sulje",
+        "Reject": "Hylkää",
+        "Closed": "Suljettu",
+        "Rejected": "Hylätty"
+    },
+    "presetFilters": {
+        "open": "Avoimet",
+        "closed": "Suljetut"
+    }
+}

@@ -1,0 +1,43 @@
+{
+    "labels": {
+        "Create OAuthClient": "ثبت کلاینت OAuth"
+    },
+    "fields": {
+        "status": "وضعیت",
+        "clientType": "نوع کلاینت",
+        "identifier": "شناسهٔ کلاینت",
+        "redirectUris": "نشانی‌های بازگشت",
+        "scopes": "دامنه‌های دسترسی"
+    },
+    "links": {
+        "secrets": "کسرنخ‌های محرمانهٔ کلاینت"
+    },
+    "options": {
+        "clientType": {
+            "Confidential": "محرمانه",
+            "Public": "عمومی"
+        },
+        "status": {
+            "Active": "فعال",
+            "Inactive": "غیرفعال"
+        }
+    },
+    "strings": {
+        "allow": "اجازهٔ دسترسی",
+        "authorizationCodes": "کدهای مجوز",
+        "accessTokens": "توکن‌های دسترسی",
+        "refreshTokens": "توکن‌های نوسازی",
+        "revoke": "باطل کردن"
+    },
+    "scopeDescriptions": {
+        "Global": "دسترسی به همهٔ امکانات.",
+        "GlobalAdmin": "دسترسی به همهٔ امکانات به‌جز قابلیت‌های مدیریتی.",
+        "Admin": "دسترسی به قابلیت‌های مدیریتی."
+    },
+    "tooltips": {
+        "scopes": "دامنه‌های دسترسی ویژه:\n\n- `Global` – همهٔ دسترسی‌ها به‌جز Admin را اعطا می‌کند.\n- `Admin` – قابلیت‌های مدیریتی، مختص مدیران. اگر مدیر این دسترسی را نداشته باشد، قابلیت‌های مدیریتی او حذف می‌شوند."
+    },
+    "messages": {
+        "allowAccessInfo": "**{clientName}** می‌خواهد با نام کاربری *{username}* به **{applicationName}** دسترسی پیدا کند. با تأیید این درخواست، به {clientName} اجازهٔ دسترسی به موارد زیر را می‌دهید."
+    }
+}

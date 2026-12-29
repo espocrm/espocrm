@@ -1,7 +1,7 @@
 {
     "labels": {
         "Converted To": "تبدیل به",
-        "Create Lead": "تبدیل لید",
+        "Create Lead": "ایجاد سرنخ",
         "Convert": "تبدیل",
         "convert": "تبدیل"
     },
@@ -22,23 +22,28 @@
         "createdAccount": "حساب",
         "createdContact": "مخاطب",
         "createdOpportunity": "فرصت",
+        "convertedAt": "زمان تبدیل",
         "campaign": "کمپین",
-        "targetLists": "لیست های هدف",
-        "targetList": "لیست هدف",
+        "targetLists": "فهرست‌های هدف",
+        "targetList": "فهرست هدف",
         "industry": "صنعت",
         "acceptanceStatus": "وضعیت پذیرش",
         "opportunityAmountCurrency": "فرصت مقدار ارز",
         "acceptanceStatusMeetings": "وضعیت پذیرش (جلسات)",
-        "acceptanceStatusCalls": "وضعیت پذیرش (تماس ها)"
+        "acceptanceStatusCalls": "وضعیت پذیرش (تماس‌ها)",
+        "originalEmail": "ایمیل اصلی",
+        "pipeline": "مسیر فروش"
     },
     "links": {
-        "targetLists": "لیست های هدف",
+        "targetLists": "فهرست‌های هدف",
         "campaignLogRecords": "لاگ کمپین",
         "campaign": "کمپین",
         "createdAccount": "حساب",
         "createdContact": "مخاطب",
         "createdOpportunity": "فرصت",
-        "documents": "اسناد"
+        "cases": "پرونده‌ها",
+        "documents": "اسناد",
+        "pipeline": "مسیر فروش"
     },
     "options": {
         "status": {
@@ -50,9 +55,10 @@
             "Dead": "مرده"
         },
         "source": {
-            "Call": "تماس",
+            "Call": "تماس تلفنی",
             "Email": "ایمیل",
             "Existing Customer": "مشتری موجود",
+            "Partner": "همکار",
             "Public Relations": "روابط عمومی",
             "Web Site": "وب سایت",
             "Campaign": "کمپین",

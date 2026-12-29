@@ -1,0 +1,8 @@
+{
+    "options": {
+        "job": {
+            "ProcessMassEmail": "Saada masspostitused",
+            "ControlKnowledgeBaseArticleStatus": "Kontrolli teadmusbaasi artiklite olekut"
+        }
+    }
+}

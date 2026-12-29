@@ -1,0 +1,16 @@
+{
+    "labels": {
+        "Create OAuthAccount": "Luo OAuth-tili",
+        "Connection": "Yhteys"
+    },
+    "fields": {
+        "provider": "Palveluntarjoaja",
+        "hasAccessToken": "Käyttötunniste on olemassa",
+        "user": "Käyttäjä",
+        "providerIsActive": "Palveluntarjoaja on aktiivinen",
+        "data": "Tiedot"
+    },
+    "links": {
+        "provider": "Palveluntarjoaja"
+    }
+}

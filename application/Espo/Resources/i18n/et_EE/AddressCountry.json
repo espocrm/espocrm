@@ -1,0 +1,20 @@
+{
+    "labels": {
+        "Create AddressCountry": "Lisa aadressi riik",
+        "Populate": "Täida"
+    },
+    "fields": {
+        "code": "Kood",
+        "isPreferred": "Eelistatud"
+    },
+    "tooltips": {
+        "code": "ISO 3166-1 kahetäheline kood.",
+        "isPreferred": "Eelistatud riigid kuvatakse valikuloendi alguses."
+    },
+    "messages": {
+        "confirmPopulateDefaults": "Kõik olemasolevad riigid kustutatakse ja taastatakse esialgne riikide loend. Seda toimingut ei saa tagasi võtta.\n\nKas soovid jätkata?"
+    },
+    "strings": {
+        "populateDefaults": "Taasta esialgne riikide loend"
+    }
+}

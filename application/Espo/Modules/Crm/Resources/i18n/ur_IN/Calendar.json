@@ -1,8 +1,8 @@
 {
     "modes": {
         "month": "مہینہ",
-        "week": "ہفتے",
-        "agendaWeek": "ہفتے",
+        "week": "ہفتہ",
+        "agendaWeek": "ہفتہ",
         "day": "دن",
         "agendaDay": "دن",
         "timeline": "ٹائم لائن"
@@ -16,8 +16,8 @@
         "time": "وقت",
         "User List": "صارف کی فہرست",
         "View Calendar": "کیلنڈر دیکھیں",
-        "Create Shared View": "مشترکہ نظریہ بنائیں",
-        "Edit Shared View": "مشترکہ نقطہ نظر میں ترمیم کریں",
+        "Create Shared View": "مشترکہ ویو بنائیں",
+        "Edit Shared View": "مشترکہ ویو میں ترمیم کریں",
         "Shared Mode Options": "مشترکہ موڈ کے اختیارات"
     }
 }

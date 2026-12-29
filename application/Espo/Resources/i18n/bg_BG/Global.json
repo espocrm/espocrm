@@ -15,7 +15,7 @@
         "Extension": "Разширение",
         "Dashboard": "Начално табло",
         "InboundEmail": "Групов имейл акаунт",
-        "Stream": "Коментари/история",
+        "Stream": "Активност",
         "Import": "Импортиране",
         "ImportError": "Грешка при импортиране",
         "Template": "Шаблон",
@@ -70,7 +70,12 @@
         "CurrencyRecord": "Валута",
         "CurrencyRecordRate": "Валутен курс",
         "Pipeline": "Пайплайн",
-        "PipelineStage": "Етап на пайплайна"
+        "PipelineStage": "Етап на пайплайна",
+        "OAuthClient": "OAuth клиент",
+        "OAuthClientSecret": "Тайна на OAuth клиент",
+        "OAuthAuthorizationCode": "OAuth код за оторизация",
+        "OAuthAccessToken": "OAuth токен за достъп",
+        "OAuthRefreshToken": "OAuth токен за обновяване"
     },
     "scopeNamesPlural": {
         "Note": "Коментари",
@@ -90,7 +95,7 @@
         "InboundEmail": "Групови имейл акаунти",
         "EmailAddress": "Имейл адреси",
         "PhoneNumber": "Телефонни номера",
-        "Stream": "Коментари/история",
+        "Stream": "Активност",
         "Import": "Импортиране",
         "ImportError": "Грешки при импортиране",
         "Template": "Шаблони",
@@ -112,6 +117,7 @@
         "AppLogRecord": "Логове на приложението",
         "AuthLogRecord": "Логове на влизанията",
         "AuthFailLogRecord": "Логове на неуспешни влизания",
+        "LeadCapture": "Форми за потенциални продажби",
         "LeadCaptureLogRecord": "Записи от Lead Capture",
         "ArrayValue": "Стойности на масив",
         "DashboardTemplate": "Шаблони за работно табло",
@@ -130,9 +136,15 @@
         "CurrencyRecord": "Валути",
         "CurrencyRecordRate": "Валутни курсове",
         "Pipeline": "Пайплайни",
-        "PipelineStage": "Етапи на пайплайна"
+        "PipelineStage": "Етапи на пайплайна",
+        "OAuthClient": "OAuth клиенти",
+        "OAuthClientSecret": "Тайни на OAuth клиенти",
+        "OAuthAuthorizationCode": "OAuth кодове за оторизация",
+        "OAuthAccessToken": "OAuth токени за достъп",
+        "OAuthRefreshToken": "OAuth токени за обновяване"
     },
     "labels": {
+        "Disconnect": "Изключване",
         "Previous Page": "Предишна страница",
         "Next Page": "Следваща страница",
         "First Page": "Първа страница",
@@ -194,13 +206,14 @@
         "Filter": "Филтър",
         "Edit Dashboard": "Редактиране на таблото",
         "Add": "Добави",
-        "Add Item": "Добавете артикул",
+        "Add Item": "Добавяне на елемент",
         "Reset": "Нулиране",
         "Menu": "Меню",
         "More": "Повече ▼",
         "Search": "Търсене",
         "Only My": "Само мои",
         "Open": "Отворени",
+        "Admin": "Админ",
         "About": "Относно",
         "Refresh": "Обновяване",
         "Remove": "Премахване",
@@ -244,7 +257,7 @@
         "Inactive": "Неактивен",
         "Write your comment here": "Напишете коментара си тук",
         "Post": "Публикуване",
-        "Stream": "Коментари / история",
+        "Stream": "Активност",
         "Show more": "Покажи повече",
         "Dashlet Options": "Dashlet опции",
         "Full Form": "Пълна форма",
@@ -277,6 +290,7 @@
         "Close": "Затваряне",
         "Yes": "Да",
         "No": "Не",
+        "Check All": "Избери всички",
         "Select All Results": "Изберете всички резултати",
         "Value": "Стойност",
         "Edit Item": "Редактиране",
@@ -284,7 +298,7 @@
         "List View": "Лист интерфейс",
         "Tree View": "Дървовиден интерфейс",
         "Unlink All": "Отсвържи всички",
-        "Total": "Обща сума",
+        "Total": "Общо",
         "Print": "Принтиране",
         "Print to PDF": "Принтирай PDF",
         "Default": "По подразбиране",
@@ -347,7 +361,7 @@
         "pleaseWait": "Моля изчакайте...",
         "loading": "Зареждане...",
         "saving": "Се запазва ...",
-        "confirmLeaveOutMessage": "Сигурни ли сте, искате да напуснете формата?",
+        "confirmLeaveOutMessage": "Сигурни ли сте, че искате да напуснете формата?",
         "notModified": "Нямате нови промени по текущия запис",
         "duplicate": "Записът, който създавате може вече да съществува",
         "dropToAttach": "Пуснете файла тук за да го прикачите",
@@ -383,7 +397,7 @@
         "fieldShouldBeLess": "Стойността на {field} не трябва да бъде по-голяма от {value}",
         "fieldShouldBeGreater": "Стойността на {field} не трябва да бъде по-малко от {value}",
         "fieldBadPasswordConfirm": "{field} не е потвърдено правилно",
-        "fieldMaxFileSizeError": "Файла не трябва да надвишава {макс} Mb",
+        "fieldMaxFileSizeError": "Файлът не трябва да надвишава {max} Mb",
         "fieldValueDuplicate": "Дублирана стойност",
         "fieldIsUploading": "Качването в процес на изпълнение",
         "fieldExceedsMaxCount": "Броят надвишава максимално позволения - {maxCount}",
@@ -395,7 +409,7 @@
         "unlinkAllConfirmation": "Сигурни ли сте, че искате да отсвържете всички свързани записи?",
         "resetPreferencesConfirmation": "Сигурни ли сте, че искате да възстановите предпочитания по подразбиране?",
         "removeRecordConfirmation": "Сигурни ли сте, че искате да изтриете записа?",
-        "unlinkRecordConfirmation": "Сигурни ли сте, искате да отсвържете свързания запис?",
+        "unlinkRecordConfirmation": "Сигурни ли сте, че искате да отсвържете свързания запис?",
         "removeSelectedRecordsConfirmation": "Сигурни ли сте, че искате да премахнете избраните записи?",
         "unlinkSelectedRecordsConfirmation": "Наистина ли искате да отсвържете избраните записи?",
         "massUpdateResult": "{count} записа бяха актуализирани",
@@ -425,7 +439,7 @@
         "massFollowResultSingle": "{count} запис беше последван",
         "massUnfollowResultSingle": "{count} запис беше отследван",
         "massFollowZeroResult": "Нищо не беше последвано",
-        "massUnfollowZeroResult": "Нищо не беше беше отследвано",
+        "massUnfollowZeroResult": "Нищо не беше отследвано",
         "erasePersonalDataConfirmation": "Избраните полета ще бъдат изтрити завинаги. Сигурен ли си?",
         "maintenanceModeError": "В момента приложението е в режим на поддръжка.",
         "maintenanceMode": "Приложението в момента е в режим на поддръжка. Само администратори имат достъп.\n\nРежимът на поддръжка може да бъде деактивиран в Администриране → Настройки.",
@@ -517,7 +531,7 @@
         "modifiedAt": "Променен в",
         "createdBy": "Създаден от",
         "modifiedBy": "Променен от",
-        "streamUpdatedAt": "Потокът е актуализиран на",
+        "streamUpdatedAt": "Активността е обновена на",
         "description": "Описание",
         "address": "Адрес",
         "phoneNumber": "Телефон",
@@ -529,7 +543,7 @@
         "phoneNumberData": "Данни за телефонен номер",
         "phoneNumberIsOptedOut": "Телефонния номер е отписан",
         "phoneNumberIsInvalid": "Телефонния номер е невалиден",
-        "order": "Поръчка",
+        "order": "Подредба",
         "parent": "Родител",
         "children": "Свързани записи",
         "ids": "ID-та",
@@ -560,7 +574,7 @@
         "pipelineStage": "Етап на пайплайна"
     },
     "dashlets": {
-        "Stream": "Дейности",
+        "Stream": "Активност",
         "Emails": "Входящи имейли",
         "Records": "Списък със записи",
         "Memo": "Записки"
@@ -610,8 +624,8 @@
         "assignThis": "{user} назначи {entityType} към {assignee}",
         "assignMultiAddThis": "{user} назначи {entityType} към {assignee}",
         "assignYou": "{user} назначи {entityType} {entity} към теб",
-        "assignThisVoid": "{user} премахна самоназначаване от {entityType}",
-        "assignVoid": "{user} премахна самоназначаване от {entityType} {entity}",
+        "assignThisVoid": "{user} премахна назначението на {entityType}",
+        "assignVoid": "{user} премахна назначението на {entityType} {entity}",
         "assignThisSelf": "{user} самоназначи {entityType}",
         "assignSelf": "{user} самоназначи {entityType} {entity}",
         "assignMultiAdd": "{user} възложи {entity} на {assignee}",
@@ -648,6 +662,20 @@
         "postTargetSelfAndOthers": "{user} публикува в {target}"
     },
     "lists": {
+        "monthNames": [
+            "Януари",
+            "Февруари",
+            "Март",
+            "Април",
+            "Май",
+            "Юни",
+            "Юли",
+            "Август",
+            "Септември",
+            "Октомври",
+            "Ноември",
+            "Декември"
+        ],
         "monthNamesShort": [
             "Ян.",
             "Фев.",
@@ -698,10 +726,10 @@
     },
     "options": {
         "salutationName": {
-            "Mr.": "Г-н.",
-            "Mrs.": "Г-жа.",
-            "Ms.": "Г-ца.",
-            "Dr.": "Д-р."
+            "Mr.": "Г-н",
+            "Mrs.": "Г-жа",
+            "Ms.": "Г-ца",
+            "Dr.": "Д-р"
         },
         "dateSearchRanges": {
             "on": "На",
@@ -722,7 +750,7 @@
             "lastSevenDays": "Последните 7 дни",
             "lastXDays": "Последните X Дни",
             "nextXDays": "Следващите X Дни",
-            "ever": "Някога",
+            "ever": "По всяко време",
             "isEmpty": "Е празно",
             "olderThanXDays": "По-старо от X Дни",
             "afterXDays": "След X дни",
@@ -811,6 +839,7 @@
                 "resizeQuarter": "Оразмеряване в една четвърт",
                 "floatLeft": "Float в ляво",
                 "floatRight": "Float в дясно",
+                "floatNone": "Без Float",
                 "dragImageHere": "Плъзнете изображение тук",
                 "selectFromFiles": "Изберете от Файлове",
                 "url": "URL адрес на изображението",
@@ -830,7 +859,7 @@
                 "videoLink": "Видео Link",
                 "insert": "Вмъкване на видео",
                 "url": "Видео URL адрес?",
-                "providers": "(YouTube, Vimeo, лоза, Instagram, или DailyMotion)"
+                "providers": "(YouTube, Vimeo, Vine, Instagram, или DailyMotion)"
             },
             "table": {
                 "table": "Таблица"
@@ -842,14 +871,20 @@
                 "style": "стил",
                 "normal": "нормален",
                 "blockquote": "цитат",
-                "pre": "код"
+                "pre": "код",
+                "h1": "Заглавие 1",
+                "h2": "Заглавие 2",
+                "h3": "Заглавие 3",
+                "h4": "Заглавие 4",
+                "h5": "Заглавие 5",
+                "h6": "Заглавие 6"
             },
             "lists": {
                 "unordered": "Неподреден списък",
                 "ordered": "Подреден списък"
             },
             "options": {
-                "help": "Помогне",
+                "help": "Помощ",
                 "fullscreen": "Цял екран",
                 "codeview": "Код View"
             },
@@ -860,29 +895,37 @@
                 "left": "Подравняване вляво",
                 "center": "Центриране",
                 "right": "Подравняване вдясно",
-                "justify": "Обосновете пълен"
+                "justify": "Двустранно подравняване"
             },
             "color": {
-                "recent": "Последно Цвят",
-                "more": "По Цвят",
-                "background": "Цвят на задната част",
+                "recent": "Последен цвят",
+                "more": "Още цветове",
+                "background": "Цвят на фона",
                 "foreground": "Цвят на шрифт",
                 "transparent": "прозрачен",
-                "setTransparent": "Комплект прозрачен",
+                "setTransparent": "Направи прозрачен",
                 "reset": "Нулиране",
                 "resetToDefault": "Обновявам до първоначалното"
             },
             "shortcut": {
                 "shortcuts": "Комбинация от клавиши",
-                "close": "Близо",
+                "close": "Затваряне",
                 "textFormatting": "форматиране на текст",
                 "action": "действие",
                 "paragraphFormatting": "Параграф форматиране",
                 "documentStyle": "Документ Style"
+            },
+            "history": {
+                "undo": "Отмяна",
+                "redo": "Повторение"
             }
         }
     },
+    "listViewModes": {
+        "list": "Списък"
+    },
     "themes": {
+        "Dark": "Тъмна",
         "Light": "Светла"
     },
     "themeNavbars": {
@@ -925,7 +968,7 @@
         "Business": "Бизнес",
         "Marketing": "Маркетинг",
         "Support": "Поддръжка",
-        "Activities": "Активности"
+        "Activities": "Дейности"
     },
     "wysiwygLabels": {
         "cell": "Клетка",
@@ -954,7 +997,7 @@
         "detail": "Детайли"
     },
     "strings": {
-        "yesterdayShort": "Да"
+        "yesterdayShort": "Вчера"
     },
     "reactions": {
         "Smile": "Усмивка",
@@ -971,9 +1014,9 @@
         "read": "Четене",
         "edit": "Редактиране",
         "delete": "Изтриване",
-        "stream": "Коментар"
+        "stream": "Активност"
     },
     "tabs": {
-        "Stream": "Коментари"
+        "Stream": "Активност"
     }
 }

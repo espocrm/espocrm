@@ -1,0 +1,31 @@
+{
+    "labels": {
+        "Create WorkingTimeRange": "Loo erand",
+        "Calendars": "Kalendrid"
+    },
+    "fields": {
+        "timeRanges": "Ajakava",
+        "dateStart": "Alguskuupäev",
+        "dateEnd": "Lõppkuupäev",
+        "type": "Tüüp",
+        "calendars": "Kalendrid",
+        "users": "Kasutajad"
+    },
+    "links": {
+        "calendars": "Kalendrid",
+        "users": "Kasutajad"
+    },
+    "options": {
+        "type": {
+            "Non-working": "Tööväline aeg",
+            "Working": "Tööaeg"
+        }
+    },
+    "presetFilters": {
+        "actual": "Praegused ja tulevased"
+    },
+    "tooltips": {
+        "calendars": "Kalendrid, millele erandit rakendada. Erand kehtib kõigile valitud kalendrite kasutajatele.\n\nKui soovid rakendada erandit ainult kindlatele kasutajatele, jäta väli tühjaks.",
+        "users": "Kasutajad, kellele erandit rakendada."
+    }
+}

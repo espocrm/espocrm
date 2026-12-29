@@ -1,0 +1,25 @@
+{
+    "fields": {
+        "hash": "ہیش",
+        "status": "حیثیت",
+        "client": "کلائنٹ",
+        "user": "صارف",
+        "expiresAt": "میعاد کا اختتام",
+        "redirectUri": "ری ڈائریکٹ URI",
+        "scopes": "رسائی کے دائرے"
+    },
+    "links": {
+        "client": "کلائنٹ",
+        "user": "صارف"
+    },
+    "options": {
+        "status": {
+            "Active": "فعال",
+            "Revoked": "منسوخ شدہ",
+            "Expired": "میعاد ختم"
+        }
+    },
+    "massActions": {
+        "revoke": "منسوخ کریں"
+    }
+}

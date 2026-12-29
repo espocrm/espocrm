@@ -1,0 +1,20 @@
+{
+    "fields": {
+        "code": "کد",
+        "status": "وضعیت",
+        "label": "برچسب",
+        "symbol": "نماد",
+        "isBase": "ارز پایه",
+        "rate": "نرخ",
+        "rateDate": "تاریخ نرخ"
+    },
+    "links": {
+        "rates": "نرخ‌ها"
+    },
+    "options": {
+        "status": {
+            "Active": "فعال",
+            "Inactive": "غیرفعال"
+        }
+    }
+}

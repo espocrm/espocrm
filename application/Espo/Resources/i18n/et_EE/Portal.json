@@ -1,0 +1,45 @@
+{
+    "fields": {
+        "name": "Nimi",
+        "logo": "Logo",
+        "companyLogo": "Logo",
+        "url": "URL",
+        "portalRoles": "Rollid",
+        "isActive": "Aktiivne",
+        "isDefault": "Vaikeportaal",
+        "tabList": "Vahekaartide loend",
+        "applicationName": "Rakenduse nimi",
+        "quickCreateList": "Kiirloomise loend",
+        "theme": "Kujundus",
+        "language": "Keel",
+        "dashboardLayout": "Töölaua paigutus",
+        "dateFormat": "Kuupäevavorming",
+        "timeFormat": "Kellaajavorming",
+        "timeZone": "Ajavöönd",
+        "weekStart": "Nädala esimene päev",
+        "defaultCurrency": "Vaikevaluuta",
+        "layoutSet": "Paigutuste komplekt",
+        "authenticationProvider": "Autentimisteenuse pakkuja",
+        "customUrl": "Kohandatud URL",
+        "customId": "Kohandatud ID",
+        "authTokenLifetime": "Autentimisloa kehtivusaeg (tundides)",
+        "authTokenMaxIdleTime": "Pikim lubatud tegevusetus (tundides)"
+    },
+    "links": {
+        "users": "Kasutajad",
+        "portalRoles": "Rollid",
+        "layoutSet": "Paigutuste komplekt",
+        "authenticationProvider": "Autentimisteenuse pakkuja",
+        "notes": "Märkused"
+    },
+    "tooltips": {
+        "layoutSet": "Võimaldab kasutada tavapärasest erinevaid paigutusi.",
+        "portalRoles": "Määratud portaalirollid rakenduvad selle portaali kõigile kasutajatele."
+    },
+    "labels": {
+        "Create Portal": "Loo portaal",
+        "User Interface": "Kasutajaliides",
+        "General": "Üldine",
+        "Settings": "Seaded"
+    }
+}

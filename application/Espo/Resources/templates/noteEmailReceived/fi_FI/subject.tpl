@@ -1,0 +1,1 @@
+Sähköposti vastaanotettu: [{{entityType}}] {{name}}

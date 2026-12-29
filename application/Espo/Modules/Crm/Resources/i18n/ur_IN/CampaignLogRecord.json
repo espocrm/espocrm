@@ -14,7 +14,7 @@
     },
     "links": {
         "queueItem": "قطار آئٹم",
-        "parent": "والدین",
+        "parent": "مرکزی ریکارڈ",
         "object": "اعتراض",
         "campaign": "مہم"
     },
@@ -22,7 +22,7 @@
         "action": {
             "Sent": "بھیج دیا گیا",
             "Opened": "کھلا",
-            "Opted Out": "آپ کا انتخاب کیا",
+            "Opted Out": "رکنیت منسوخ کر دی",
             "Bounced": "باؤنس",
             "Clicked": "کلک کیا",
             "Lead Created": "لیڈ تخلیق کیا",
@@ -35,7 +35,7 @@
     "presetFilters": {
         "sent": "بھیج دیا گیا",
         "opened": "کھلا",
-        "optedOut": "آپ کا انتخاب کیا",
+        "optedOut": "رکنیت منسوخ کر دی",
         "optedIn": "انتخاب کیا",
         "bounced": "باؤنس",
         "clicked": "کلک کیا",

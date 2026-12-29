@@ -1,0 +1,27 @@
+{
+    "fields": {
+        "identifier": "Identifikaator",
+        "status": "Olek",
+        "client": "Klient",
+        "user": "Kasutaja",
+        "expiresAt": "Aegumisaeg",
+        "scopes": "Pääsuõigused"
+    },
+    "links": {
+        "client": "Klient",
+        "user": "Kasutaja"
+    },
+    "options": {
+        "status": {
+            "Active": "Aktiivne",
+            "Revoked": "Tühistatud",
+            "Expired": "Aegunud"
+        }
+    },
+    "massActions": {
+        "revoke": "Tühista"
+    },
+    "messages": {
+        "massRevokeDone": "Tühistatud lubade arv on {count}"
+    }
+}

@@ -1,0 +1,20 @@
+{
+    "fields": {
+        "code": "Kood",
+        "status": "Olek",
+        "label": "Silt",
+        "symbol": "Sümbol",
+        "isBase": "Baasvaluuta",
+        "rate": "Vahetuskurss",
+        "rateDate": "Kursi kuupäev"
+    },
+    "links": {
+        "rates": "Vahetuskursid"
+    },
+    "options": {
+        "status": {
+            "Active": "Aktiivne",
+            "Inactive": "Mitteaktiivne"
+        }
+    }
+}

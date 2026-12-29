@@ -1,0 +1,7 @@
+{
+    "fields": {
+        "team": "Meeskond",
+        "futureDays": "Järgmised X päeva",
+        "useLastStage": "Rühmita viimati saavutatud etapi järgi"
+    }
+}

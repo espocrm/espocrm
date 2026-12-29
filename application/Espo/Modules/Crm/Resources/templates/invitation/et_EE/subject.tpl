@@ -1,0 +1,1 @@
+Kutse: {{entityTypeLowerFirst}} „{{name}}”

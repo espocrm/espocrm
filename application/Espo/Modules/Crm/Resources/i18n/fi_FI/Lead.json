@@ -1,0 +1,73 @@
+{
+    "labels": {
+        "Converted To": "Muunnettu kohteeksi",
+        "Create Lead": "Luo liidi",
+        "Convert": "Muunna",
+        "convert": "muunna"
+    },
+    "fields": {
+        "name": "Nimi",
+        "emailAddress": "Sähköposti",
+        "title": "Tehtävänimike",
+        "website": "Verkkosivusto",
+        "phoneNumber": "Puhelin",
+        "accountName": "Asiakkuuden nimi",
+        "doNotCall": "Soittokielto",
+        "address": "Osoite",
+        "status": "Tila",
+        "source": "Lähde",
+        "opportunityAmount": "Myyntimahdollisuuden arvo",
+        "opportunityAmountConverted": "Myyntimahdollisuuden arvo (muunnettu)",
+        "description": "Kuvaus",
+        "createdAccount": "Asiakkuus",
+        "createdContact": "Yhteyshenkilö",
+        "createdOpportunity": "Myyntimahdollisuus",
+        "convertedAt": "Muunnosaika",
+        "campaign": "Kampanja",
+        "targetLists": "Kohdeluettelot",
+        "targetList": "Kohdeluettelo",
+        "industry": "Toimiala",
+        "acceptanceStatus": "Osallistumistila",
+        "opportunityAmountCurrency": "Myyntimahdollisuuden valuutta",
+        "acceptanceStatusMeetings": "Osallistumistila (tapaamiset)",
+        "acceptanceStatusCalls": "Osallistumistila (puhelut)",
+        "originalEmail": "Alkuperäinen sähköposti",
+        "pipeline": "Myyntiputki"
+    },
+    "links": {
+        "targetLists": "Kohdeluettelot",
+        "campaignLogRecords": "Kampanjaloki",
+        "campaign": "Kampanja",
+        "createdAccount": "Asiakkuus",
+        "createdContact": "Yhteyshenkilö",
+        "createdOpportunity": "Myyntimahdollisuus",
+        "cases": "Tukipyynnöt",
+        "documents": "Asiakirjat",
+        "pipeline": "Myyntiputki"
+    },
+    "options": {
+        "status": {
+            "New": "Uusi",
+            "Assigned": "Vastuuhenkilö määritetty",
+            "In Process": "Käsitellään",
+            "Converted": "Muunnettu",
+            "Recycled": "Palautettu käsittelyyn",
+            "Dead": "Menetetty"
+        },
+        "source": {
+            "Call": "Puhelu",
+            "Email": "Sähköposti",
+            "Existing Customer": "Nykyinen asiakas",
+            "Partner": "Kumppani",
+            "Public Relations": "Suhdetoiminta",
+            "Web Site": "Verkkosivusto",
+            "Campaign": "Kampanja",
+            "Other": "Muu"
+        }
+    },
+    "presetFilters": {
+        "active": "Aktiiviset",
+        "actual": "Avoimet",
+        "converted": "Muunnetut"
+    }
+}

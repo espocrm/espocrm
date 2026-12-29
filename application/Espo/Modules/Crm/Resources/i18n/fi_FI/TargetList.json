@@ -1,0 +1,44 @@
+{
+    "fields": {
+        "name": "Nimi",
+        "description": "Kuvaus",
+        "entryCount": "Kohteiden määrä",
+        "optedOutCount": "Tilauksen peruuttaneiden määrä",
+        "campaigns": "Kampanjat",
+        "endDate": "Päättymispäivä",
+        "targetLists": "Kohdeluettelot",
+        "includingActionList": "Sisällytettävät toiminnot",
+        "excludingActionList": "Pois jätettävät toiminnot",
+        "targetStatus": "Kohteen tila",
+        "isOptedOut": "Tilaus peruutettu",
+        "sourceCampaign": "Lähdekampanja",
+        "category": "Luokka"
+    },
+    "links": {
+        "accounts": "Asiakkuudet",
+        "contacts": "Yhteyshenkilöt",
+        "leads": "Liidit",
+        "campaigns": "Kampanjat",
+        "massEmails": "Joukkosähköpostit",
+        "category": "Luokka"
+    },
+    "options": {
+        "type": {
+            "Email": "Sähköposti",
+            "Web": "Verkko",
+            "Television": "Televisio",
+            "Radio": "Radio",
+            "Newsletter": "Uutiskirje"
+        },
+        "targetStatus": {
+            "Opted Out": "Tilaus peruutettu",
+            "Listed": "Luettelossa"
+        }
+    },
+    "labels": {
+        "Create TargetList": "Luo kohdeluettelo",
+        "Opted Out": "Tilaus peruutettu",
+        "Cancel Opt-Out": "Kumoa tilauksen peruutus",
+        "Opt-Out": "Peruuta tilaus"
+    }
+}

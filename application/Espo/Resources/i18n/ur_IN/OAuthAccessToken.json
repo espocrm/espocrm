@@ -1,0 +1,27 @@
+{
+    "fields": {
+        "identifier": "شناخت کنندہ",
+        "status": "حیثیت",
+        "client": "کلائنٹ",
+        "user": "صارف",
+        "expiresAt": "میعاد کا اختتام",
+        "scopes": "رسائی کے دائرے"
+    },
+    "links": {
+        "client": "کلائنٹ",
+        "user": "صارف"
+    },
+    "options": {
+        "status": {
+            "Active": "فعال",
+            "Revoked": "منسوخ شدہ",
+            "Expired": "میعاد ختم"
+        }
+    },
+    "massActions": {
+        "revoke": "منسوخ کریں"
+    },
+    "messages": {
+        "massRevokeDone": "{count} ٹوکن منسوخ کر دیے گئے۔"
+    }
+}

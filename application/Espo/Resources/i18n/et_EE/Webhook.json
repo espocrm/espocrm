@@ -1,0 +1,22 @@
+{
+    "labels": {
+        "Create Webhook": "Loo veebihaak"
+    },
+    "fields": {
+        "event": "Sündmus",
+        "url": "URL",
+        "isActive": "Aktiivne",
+        "user": "API kasutaja",
+        "entityType": "Olemitüüp",
+        "field": "Väli",
+        "secretKey": "Salajane võti",
+        "skipOwn": "Jäta enda sündmused vahele"
+    },
+    "links": {
+        "user": "Kasutaja",
+        "queueItems": "Järjekorra üksused"
+    },
+    "tooltips": {
+        "skipOwn": "Ära saada, kui sündmuse algatas veebihaagi omanik."
+    }
+}

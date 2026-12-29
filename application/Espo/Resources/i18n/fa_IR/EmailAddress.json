@@ -1,6 +1,15 @@
 {
     "labels": {
         "Primary": "اولیه",
-        "Invalid": "بی اعتبار"
+        "Opted Out": "لغو اشتراک",
+        "Invalid": "نامعتبر"
+    },
+    "fields": {
+        "optOut": "لغو اشتراک",
+        "invalid": "نامعتبر",
+        "lower": "نام با حروف کوچک"
+    },
+    "presetFilters": {
+        "orphan": "بدون وابستگی"
     }
 }

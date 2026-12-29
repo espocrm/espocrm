@@ -1,0 +1,31 @@
+{
+    "fields": {
+        "name": "Nimi",
+        "roles": "Roolit",
+        "layoutSet": "Asettelukokoelma",
+        "workingTimeCalendar": "Työaikakalenteri",
+        "positionList": "Asemat tiimissä",
+        "userRole": "Käyttäjärooli"
+    },
+    "links": {
+        "users": "Käyttäjät",
+        "notes": "Muistiinpanot",
+        "roles": "Roolit",
+        "layoutSet": "Asettelukokoelma",
+        "workingTimeCalendar": "Työaikakalenteri",
+        "inboundEmails": "Ryhmien sähköpostitilit",
+        "groupEmailFolders": "Ryhmien sähköpostikansiot"
+    },
+    "tooltips": {
+        "workingTimeCalendar": "Kalenteri koskee käyttäjiä, joiden oletustiimi tämä on.",
+        "layoutSet": "Voit korvata oletusasettelut asettelukokoelmalla. Kokoelmaa käytetään kaikilla käyttäjillä, joiden oletustiimi tämä on.",
+        "roles": "Käyttöoikeusroolit. Tiimin käyttäjät saavat käyttöoikeutensa määritetyistä rooleista.",
+        "positionList": "Tässä tiimissä käytettävissä olevat asemat, esimerkiksi myyjä ja esihenkilö."
+    },
+    "labels": {
+        "Create Team": "Luo tiimi"
+    },
+    "messages": {
+        "cannotRemoveWithUsers": "Tiimiä ei voi poistaa, koska sillä on käyttäjiä."
+    }
+}

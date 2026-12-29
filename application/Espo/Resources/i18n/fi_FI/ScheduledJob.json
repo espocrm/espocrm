@@ -1,0 +1,41 @@
+{
+    "fields": {
+        "name": "Nimi",
+        "status": "Tila",
+        "job": "Työ",
+        "scheduling": "Ajastus"
+    },
+    "links": {
+        "log": "Loki"
+    },
+    "labels": {
+        "As often as possible": "Mahdollisimman usein",
+        "Create ScheduledJob": "Luo ajastettu työ"
+    },
+    "options": {
+        "job": {
+            "Cleanup": "Siivous",
+            "CheckInboundEmails": "Tarkista ryhmien sähköpostitilit",
+            "CheckEmailAccounts": "Tarkista henkilökohtaiset sähköpostitilit",
+            "SendEmailReminders": "Lähetä sähköpostimuistutukset",
+            "AuthTokenControl": "Todennustunnisteiden valvonta",
+            "SendEmailNotifications": "Lähetä sähköposti-ilmoitukset",
+            "CheckNewVersion": "Tarkista uuden version saatavuus",
+            "ProcessWebhookQueue": "Käsittele webhook-jono",
+            "SendScheduledEmails": "Lähetä ajastetut sähköpostit"
+        },
+        "cronSetup": {
+            "linux": "Lisää seuraava rivi crontab-tiedostoon EspoCRM:n ajastettujen töiden suorittamiseksi:",
+            "mac": "Lisää seuraava rivi crontab-tiedostoon EspoCRM:n ajastettujen töiden suorittamiseksi:",
+            "windows": "Voit suorittaa EspoCRM:n ajastetut työt Windowsin Tehtävien ajoituksella. Luo komentojonotiedosto, joka sisältää seuraavat komennot:",
+            "default": "Lisää seuraava komento cron-työhön (ajastettuun tehtävään):"
+        },
+        "status": {
+            "Active": "Aktiivinen",
+            "Inactive": "Ei aktiivinen"
+        }
+    },
+    "tooltips": {
+        "scheduling": "Crontab-merkintätapa määrittää, kuinka usein työ suoritetaan.\n\n`*/5 * * * *` – 5 minuutin välein\n\n`0 */2 * * *` – 2 tunnin välein\n\n`30 1 * * *` – kerran päivässä klo 01.30\n\n`0 0 1 * *` – kuukauden ensimmäisenä päivänä"
+    }
+}

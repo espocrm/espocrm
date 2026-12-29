@@ -1,6 +1,7 @@
 {
     "fields": {
         "name": "نام",
+        "body": "بدنه",
         "entityType": "نوع موجودیت",
         "header": "سرتیتر",
         "footer": "پاورقی",
@@ -8,15 +9,29 @@
         "topMargin": "حاشیه بالا",
         "rightMargin": "حاشیه راست",
         "bottomMargin": "حاشیه پایین",
+        "printFooter": "چاپ پاصفحه",
+        "printHeader": "چاپ سرصفحه",
         "footerPosition": "چاپ پاورقی",
+        "headerPosition": "موقعیت سرصفحه",
         "variables": "متغیرهایی موجود",
         "pageOrientation": "جهت صفحه",
-        "pageFormat": "قطع کاغذ"
+        "pageFormat": "قطع کاغذ",
+        "pageWidth": "عرض صفحه (میلی‌متر)",
+        "pageHeight": "ارتفاع صفحه (میلی‌متر)",
+        "fontFace": "قلم",
+        "title": "عنوان",
+        "style": "استایل",
+        "status": "وضعیت",
+        "filename": "نام فایل"
     },
     "labels": {
         "Create Template": "ایجاد الگو"
     },
     "options": {
+        "status": {
+            "Active": "فعال",
+            "Inactive": "غیرفعال"
+        },
         "pageOrientation": {
             "Portrait": "پرتره",
             "Landscape": "دورنما"
@@ -25,11 +40,15 @@
             "Custom": "سفارشی"
         },
         "placeholders": {
+            "pagebreak": "شروع صفحهٔ جدید",
             "today": "امروز (تاریخ)",
             "now": "اکنون (تاریخ-زمان)"
         }
     },
     "tooltips": {
-        "footer": "از شماره {pageNumber} برای چاپ شماره صفحه استفاده کنید."
+        "body": "[مستندات](https://docs.espocrm.com/user-guide/printing-to-pdf/#templates) را ببینید.\n\nبرای ویرایش دقیق نشانه‌گذاری از نمای کد استفاده کنید.\n\nویژگی‌های اضافی برچسب‌ها:\n- `x-if`\n- `iterate`",
+        "filename": "نام فایل اختیاری است. می‌توان از ویژگی‌های موجودیت به‌عنوان جای‌نگهدار استفاده کرد.\n\nجای‌نگهدار اضافی:\n- `{{today}}`\n\nنمونه:\n`Document_{{today}}_{{name}}`",
+        "footer": "از شماره {pageNumber} برای چاپ شماره صفحه استفاده کنید.",
+        "variables": "جای‌نگهدار مورد نیاز را کپی کنید و در سرصفحه، بدنه یا پاصفحه بچسبانید."
     }
 }

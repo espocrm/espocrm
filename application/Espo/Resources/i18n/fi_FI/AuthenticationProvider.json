@@ -1,0 +1,8 @@
+{
+    "fields": {
+        "method": "Menetelmä"
+    },
+    "labels": {
+        "Create AuthenticationProvider": "Luo palveluntarjoaja"
+    }
+}

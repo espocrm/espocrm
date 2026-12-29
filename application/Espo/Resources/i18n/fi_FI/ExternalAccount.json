@@ -1,0 +1,11 @@
+{
+    "labels": {
+        "Connect": "Yhdistä",
+        "Disconnect": "Katkaise yhteys",
+        "Disconnected": "Yhteys katkaistu",
+        "Connected": "Yhdistetty"
+    },
+    "messages": {
+        "externalAccountNoConnectDisabled": "Integraation ”{integration}” ulkoinen tili on poistettu käytöstä, koska yhteyden muodostaminen epäonnistui."
+    }
+}

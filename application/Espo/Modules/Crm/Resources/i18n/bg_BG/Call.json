@@ -28,7 +28,7 @@
         "acceptanceStatus": {
             "None": "Нито един",
             "Accepted": "Прието",
-            "Declined": "Пропуснато",
+            "Declined": "Отказано",
             "Tentative": "Колеблив"
         }
     },

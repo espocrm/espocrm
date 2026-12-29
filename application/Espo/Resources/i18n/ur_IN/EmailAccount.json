@@ -14,11 +14,12 @@
         "storeSentEmails": "اسٹور بھیجے ہوئے ای میلز",
         "keepFetchedEmailsUnread": "بازیافت ای میلز کو بغیر پڑھے رکھیں",
         "emailFolder": "فولڈر میں ڈالیں",
-        "connectedAt": "at",
+        "connectedAt": "کنکشن کا وقت",
         "useImap": "ای میلز لائیں",
         "useSmtp": "ایس ایم ٹی پی کا استعمال کریں",
         "smtpHost": "ایس ایم ٹی پی میزبان",
         "smtpPort": "ایس ایم ٹی پی پورٹ",
+        "smtpAuth": "SMTP توثیق",
         "smtpSecurity": "ایس ایم ٹی پی سیکیورٹی",
         "smtpAuthMechanism": "SMTP AUTH میکانزم",
         "smtpUsername": "ایس ایم ٹی پی صارف نام",
@@ -31,12 +32,13 @@
     },
     "options": {
         "status": {
-            "Active": "متحرک",
+            "Active": "فعال",
             "Inactive": "غیر فعال"
         },
         "smtpAuthMechanism": {
             "plain": "سادہ",
-            "login": "لاگ ان"
+            "login": "لاگ ان",
+            "crammd5": "CRAM-MD5"
         },
         "smtpSecurity": {
             "SSL": "ایس ایس ایل/ٹی ایل ایس",
@@ -56,13 +58,14 @@
         "SMTP": "smtp"
     },
     "presetFilters": {
-        "active": "متحرک"
+        "active": "فعال"
     },
     "messages": {
+        "resetFetchData": "مقررہ تاریخ سے ای میلز دوبارہ حاصل کی جائیں گی۔ موجودہ ای میلز کی نقول نہیں بنیں گی۔",
         "noFolder": "میپڈ فولڈر موجود نہیں ہے۔",
         "couldNotConnectToImap": "IMAP سرور سے رابطہ قائم نہیں کرسکا",
         "connectionIsOk": "کنکشن ٹھیک ہے",
-        "imapNotConnected": "[IMAP اکاؤنٹ] (#ای میل اکاؤنٹ/ویو/{ID}) سے رابطہ قائم نہیں کرسکا۔"
+        "imapNotConnected": "[IMAP اکاؤنٹ](#EmailAccount/view/{id}) سے رابطہ نہیں ہو سکا۔"
     },
     "tooltips": {
         "useSmtp": "ای میل بھیجنے کی صلاحیت۔",

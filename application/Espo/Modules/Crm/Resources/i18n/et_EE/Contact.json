@@ -1,0 +1,57 @@
+{
+    "fields": {
+        "name": "Nimi",
+        "emailAddress": "E-posti aadress",
+        "title": "Ametinimetus ettevõttes",
+        "account": "Ettevõte",
+        "accounts": "Ettevõtted",
+        "phoneNumber": "Telefon",
+        "accountType": "Ettevõtte tüüp",
+        "doNotCall": "Ära helista",
+        "address": "Aadress",
+        "opportunityRole": "Roll müügivõimaluses",
+        "accountRole": "Ametinimetus",
+        "description": "Kirjeldus",
+        "campaign": "Kampaania",
+        "targetLists": "Sihtrühmad",
+        "targetList": "Sihtrühm",
+        "portalUser": "Portaalikasutaja",
+        "hasPortalUser": "Portaalikasutaja on olemas",
+        "originalLead": "Algne müügivihje",
+        "acceptanceStatus": "Osalemise olek",
+        "accountIsInactive": "Seos ettevõttega pole aktiivne",
+        "acceptanceStatusMeetings": "Osalemise olek (kohtumised)",
+        "acceptanceStatusCalls": "Osalemise olek (kõned)",
+        "originalEmail": "Algne e-kiri"
+    },
+    "links": {
+        "opportunities": "Müügivõimalused",
+        "cases": "Pöördumised",
+        "targetLists": "Sihtrühmad",
+        "campaignLogRecords": "Kampaania logi",
+        "campaign": "Kampaania",
+        "account": "Ettevõte (peamine)",
+        "accounts": "Ettevõtted",
+        "casesPrimary": "Pöördumised (peamise kontaktina)",
+        "tasksPrimary": "Ülesanded (laiendatud)",
+        "opportunitiesPrimary": "Müügivõimalused (peamise kontaktina)",
+        "portalUser": "Portaalikasutaja",
+        "originalLead": "Algne müügivihje",
+        "documents": "Dokumendid"
+    },
+    "labels": {
+        "Create Contact": "Loo kontakt"
+    },
+    "options": {
+        "opportunityRole": {
+            "Decision Maker": "Otsustaja",
+            "Evaluator": "Hindaja",
+            "Influencer": "Mõjutaja"
+        }
+    },
+    "presetFilters": {
+        "portalUsers": "Portaalikasutajad",
+        "notPortalUsers": "Portaalikontota kontaktid",
+        "accountActive": "Aktiivne seos"
+    }
+}

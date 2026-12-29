@@ -1,0 +1,67 @@
+{
+    "fields": {
+        "post": "Postitus",
+        "attachments": "Manused",
+        "targetType": "Saaja",
+        "teams": "Meeskonnad",
+        "users": "Kasutajad",
+        "portals": "Portaalid",
+        "type": "Tüüp",
+        "isGlobal": "Üldine",
+        "isInternal": "Sisemine (sisekasutajatele)",
+        "isPinned": "Kinnitatud",
+        "related": "Seotud",
+        "createdByGender": "Looja sugu",
+        "data": "Andmed",
+        "number": "Number"
+    },
+    "filters": {
+        "all": "Kõik",
+        "posts": "Postitused",
+        "updates": "Uuendused",
+        "activity": "Tegevus"
+    },
+    "options": {
+        "targetType": {
+            "self": "Endale",
+            "users": "Kasutajad",
+            "teams": "Meeskonnad",
+            "all": "Kõik sisekasutajad",
+            "portals": "Portaalikasutajad"
+        },
+        "type": {
+            "Post": "Postitus",
+            "Create": "Loomine",
+            "CreateRelated": "Seotud kirje loomine",
+            "Update": "Uuendamine",
+            "Status": "Olek",
+            "Assign": "Vastutaja määramine",
+            "Relate": "Seostamine",
+            "Unrelate": "Seose eemaldamine",
+            "EmailReceived": "E-kiri saabus",
+            "EmailSent": "E-kiri saadeti"
+        }
+    },
+    "labels": {
+        "View Posts": "Vaata postitusi",
+        "View Attachments": "Vaata manuseid",
+        "View Activity": "Vaata tegevust",
+        "Pin": "Kinnita",
+        "Unpin": "Vabasta",
+        "Pinned": "Kinnitatud",
+        "Quote Reply": "Vasta tsitaadiga"
+    },
+    "messages": {
+        "writeMessage": "Kirjuta oma sõnum siia",
+        "pinnedMaxCountExceeded": "Rohkem märkusi ei saa kinnitada. Ülempiir on {count}."
+    },
+    "links": {
+        "portals": "Portaalid",
+        "attachments": "Manused",
+        "superParent": "Kõrgeim ülemkirje",
+        "related": "Seotud"
+    },
+    "otherFields": {
+        "to": "Saaja"
+    }
+}

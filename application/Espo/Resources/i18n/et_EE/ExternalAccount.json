@@ -1,0 +1,11 @@
+{
+    "labels": {
+        "Connect": "Ühenda",
+        "Disconnect": "Katkesta ühendus",
+        "Disconnected": "Ühendus katkestatud",
+        "Connected": "Ühendatud"
+    },
+    "messages": {
+        "externalAccountNoConnectDisabled": "Integratsiooni „{integration}” väliskonto on keelatud, sest sellega ei saanud ühendust."
+    }
+}

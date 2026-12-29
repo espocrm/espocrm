@@ -1,0 +1,76 @@
+{
+    "fields": {
+        "name": "Nimi",
+        "roles": "Rollid",
+        "assignmentPermission": "Vastutaja määramise õigus",
+        "userPermission": "Kasutajaandmete vaatamise õigus",
+        "messagePermission": "Sõnumite saatmise õigus",
+        "portalPermission": "Portaali kasutamise õigus",
+        "groupEmailAccountPermission": "Ühise e-posti konto õigus",
+        "exportPermission": "Eksportimise õigus",
+        "massUpdatePermission": "Hulgimuutmise õigus",
+        "followerManagementPermission": "Jälgijate haldamise õigus",
+        "dataPrivacyPermission": "Isikuandmete haldamise õigus",
+        "auditPermission": "Auditilogi vaatamise õigus",
+        "mentionPermission": "Mainimise õigus",
+        "userCalendarPermission": "Kasutajate kalendrite vaatamise õigus",
+        "lockPermission": "Lukustamise õigus",
+        "data": "Andmed",
+        "fieldData": "Väljade andmed"
+    },
+    "links": {
+        "users": "Kasutajad",
+        "teams": "Meeskonnad"
+    },
+    "tooltips": {
+        "lockPermission": "Lubab kirjeid lukustada ja lukust vabastada.",
+        "messagePermission": "Lubab saata teistele kasutajatele sõnumeid.\n\n* kõik – saab saata kõigile\n* meeskond – saab saata vaid oma meeskonna liikmetele\n* ei – ei saa saata",
+        "assignmentPermission": "Lubab määrata teisi kasutajaid kirjete eest vastutajaks.\n\n* kõik – piiranguteta\n* meeskond – saab määrata ainult oma meeskonna liikmeid\n* ei – saab määrata ainult iseennast",
+        "userPermission": "Lubab vaadata teiste kasutajate vooge ja nende pääsuõigusi konkreetsetele kirjetele.",
+        "userCalendarPermission": "Lubab vaadata teiste kasutajate kalendreid.",
+        "portalPermission": "Annab juurdepääsu portaali teabele ja lubab saata sõnumeid portaalikasutajatele.",
+        "groupEmailAccountPermission": "Annab juurdepääsu ühistele e-posti kontodele ja lubab saata kirju ühise SMTP kaudu.",
+        "exportPermission": "Lubab kirjeid eksportida.",
+        "massUpdatePermission": "Lubab korraga muuta mitut kirjet.",
+        "followerManagementPermission": "Lubab hallata konkreetsete kirjete jälgijaid.",
+        "dataPrivacyPermission": "Lubab isikuandmeid vaadata ja jäädavalt kustutada.",
+        "auditPermission": "Lubab vaadata auditilogi.",
+        "mentionPermission": "Lubab voos teisi kasutajaid mainida.\n\n* kõik – saab mainida kõiki\n* meeskond – saab mainida ainult oma meeskonna liikmeid\n* ei – ei saa mainida"
+    },
+    "labels": {
+        "Access": "Juurdepääs",
+        "Create Role": "Loo roll",
+        "Scope Level": "Olemitasand",
+        "Field Level": "Väljatasand",
+        "Baseline": "Baastase"
+    },
+    "options": {
+        "accessList": {
+            "not-set": "määramata",
+            "enabled": "lubatud",
+            "disabled": "keelatud"
+        },
+        "levelList": {
+            "all": "kõik",
+            "team": "meeskond",
+            "account": "ettevõte",
+            "contact": "kontakt",
+            "own": "enda",
+            "no": "ei",
+            "yes": "jah",
+            "not-set": "määramata"
+        }
+    },
+    "actions": {
+        "read": "Lugemine",
+        "edit": "Muutmine",
+        "delete": "Kustutamine",
+        "stream": "Voog",
+        "create": "Loomine"
+    },
+    "messages": {
+        "changesAfterClearCache": "Kõik pääsuõiguste muudatused jõustuvad pärast vahemälu tühjendamist.",
+        "cannotRemoveWithUsers": "Rolli ei saa eemaldada, sest sellega on seotud kasutajaid.",
+        "cannotRemoveWithTeams": "Rolli ei saa eemaldada, sest sellega on seotud meeskondi."
+    }
+}

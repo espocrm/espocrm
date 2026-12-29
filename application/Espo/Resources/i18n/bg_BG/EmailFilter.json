@@ -4,7 +4,7 @@
         "to": "До",
         "subject": "Заглавие",
         "bodyContains": "В съдържанието се съдържа",
-        "bodyContainsAll": "В съдържанието се съдържа",
+        "bodyContainsAll": "В съдържанието се съдържат всички",
         "action": "Действие",
         "isGlobal": "Е глобален",
         "emailFolder": "Папка",

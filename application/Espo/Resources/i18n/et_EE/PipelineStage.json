@@ -1,0 +1,13 @@
+{
+    "labels": {
+        "Create PipelineStage": "Loo etapp"
+    },
+    "fields": {
+        "order": "Järjekord",
+        "pipeline": "Müügitoru",
+        "mappedStatus": "Vastendatud olek"
+    },
+    "links": {
+        "pipeline": "Müügitoru"
+    }
+}

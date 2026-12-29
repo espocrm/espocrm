@@ -1,0 +1,22 @@
+{
+    "labels": {
+        "Create Pipeline": "ایجاد مسیر فروش"
+    },
+    "fields": {
+        "order": "ترتیب",
+        "status": "وضعیت",
+        "entityType": "نوع موجودیت",
+        "field": "فیلد",
+        "isAvailableForAll": "در دسترس همه",
+        "color": "رنگ"
+    },
+    "links": {
+        "stages": "مراحل"
+    },
+    "options": {
+        "status": {
+            "Active": "فعال",
+            "Inactive": "غیرفعال"
+        }
+    }
+}

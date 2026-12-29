@@ -1,0 +1,15 @@
+{
+    "labels": {
+        "Primary": "Ensisijainen",
+        "Opted Out": "Lähetyskielto",
+        "Invalid": "Virheellinen"
+    },
+    "fields": {
+        "optOut": "Lähetyskielto",
+        "invalid": "Virheellinen",
+        "lower": "Nimi pienillä kirjaimilla"
+    },
+    "presetFilters": {
+        "orphan": "Ilman liittyvää tietuetta"
+    }
+}

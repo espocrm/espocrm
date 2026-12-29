@@ -1,0 +1,15 @@
+{
+    "fields": {
+        "message": "Sõnum",
+        "code": "Kood",
+        "level": "Tase",
+        "exceptionClass": "Erindi klass",
+        "file": "Fail",
+        "line": "Rida",
+        "requestMethod": "Päringu meetod",
+        "requestResourcePath": "Päritava ressursi tee"
+    },
+    "presetFilters": {
+        "errors": "Vead"
+    }
+}

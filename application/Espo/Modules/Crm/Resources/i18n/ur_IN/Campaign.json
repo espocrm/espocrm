@@ -11,11 +11,11 @@
         "sentCount": "بھیج دیا گیا",
         "openedCount": "کھلا",
         "clickedCount": "کلک کیا",
-        "optedOutCount": "آپ کا انتخاب کیا",
+        "optedOutCount": "رکنیت منسوخ کر دی",
         "bouncedCount": "باؤنس",
         "optedInCount": "انتخاب کیا",
-        "hardBouncedCount": "سخت اچھال",
-        "softBouncedCount": "نرم باؤنس",
+        "hardBouncedCount": "مستقل ناکامی",
+        "softBouncedCount": "عارضی ناکامی",
         "leadCreatedCount": "لیڈز بنائے گئے",
         "revenue": "محصول",
         "revenueConverted": "محصول (تبدیل)",
@@ -36,8 +36,8 @@
         "leads": "لیڈز",
         "opportunities": "مواقع",
         "campaignLogRecords": "لاگ",
-        "massEmails": "بڑے پیمانے پر ای میلز",
-        "trackingUrls": "URL سے باخبر رہنا",
+        "massEmails": "اجتماعی ای میلز",
+        "trackingUrls": "ٹریکنگ URLs",
         "contactsTemplate": "رابطے ٹیمپلیٹ",
         "leadsTemplate": "ٹیمپلیٹ لیڈ کرتا ہے",
         "accountsTemplate": "اکاؤنٹس ٹیمپلیٹ",
@@ -55,7 +55,7 @@
         },
         "status": {
             "Planning": "منصوبہ بندی",
-            "Active": "متحرک",
+            "Active": "فعال",
             "Inactive": "غیر فعال",
             "Complete": "مکمل"
         }
@@ -64,27 +64,27 @@
         "Create Campaign": "مہم بنائیں",
         "Target Lists": "ہدف لسٹ",
         "Statistics": "اعداد و شمار",
-        "hard": "مشکل",
-        "soft": "نرم",
-        "Unsubscribe": "انسبسکرائب",
-        "Mass Emails": "مجموعی ای میلز",
+        "hard": "مستقل",
+        "soft": "عارضی",
+        "Unsubscribe": "رکنیت منسوخ کریں",
+        "Mass Emails": "اجتماعی ای میلز",
         "Email Templates": "ای میل ٹیمپلیٹس",
-        "Unsubscribe again": "ایک بار پھر سبسکرائب کریں",
-        "Subscribe again": "ایک بار پھر سبسکرائب کریں",
+        "Unsubscribe again": "دوبارہ رکنیت منسوخ کریں",
+        "Subscribe again": "دوبارہ رکنیت حاصل کریں",
         "Create Target List": "ہدف کی فہرست بنائیں",
         "Mail Merge": "میل جوڑیں",
         "Generate Mail Merge PDF": "میل کو پی ڈی ایف میں جوڑیں"
     },
     "presetFilters": {
-        "active": "متحرک"
+        "active": "فعال"
     },
     "messages": {
         "cannotChangeType": "قسم تبدیل نہیں کرسکتے ہیں۔",
-        "unsubscribed": "آپ کو ہماری میلنگ لسٹ سے سبسکرائب کیا گیا ہے۔",
-        "subscribedAgain": "آپ کو دوبارہ سبسکرائب کیا گیا ہے۔"
+        "unsubscribed": "ہماری میلنگ لسٹ سے آپ کی رکنیت منسوخ ہو گئی ہے۔",
+        "subscribedAgain": "آپ کی رکنیت بحال ہو گئی ہے۔"
     },
     "tooltips": {
-        "targetLists": "اہداف جو پیغامات وصول کرنا چاہ .۔",
-        "excludingTargetLists": "اہداف جو پیغامات وصول نہیں کرنا چاہئے۔"
+        "targetLists": "وہ افراد جنہیں پیغامات بھیجنے ہیں۔",
+        "excludingTargetLists": "وہ افراد جنہیں پیغامات نہیں بھیجنے ہیں۔"
     }
 }

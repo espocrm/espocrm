@@ -1,0 +1,25 @@
+{
+    "fields": {
+        "hash": "Räsi",
+        "status": "Olek",
+        "client": "Klient",
+        "user": "Kasutaja",
+        "accessToken": "Pääsuluba",
+        "expiresAt": "Aegumisaeg"
+    },
+    "links": {
+        "accessToken": "Pääsuluba",
+        "client": "Klient",
+        "user": "Kasutaja"
+    },
+    "options": {
+        "status": {
+            "Active": "Aktiivne",
+            "Revoked": "Tühistatud",
+            "Expired": "Aegunud"
+        }
+    },
+    "massActions": {
+        "revoke": "Tühista"
+    }
+}

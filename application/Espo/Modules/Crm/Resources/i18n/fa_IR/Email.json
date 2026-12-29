@@ -1,10 +1,13 @@
 {
     "labels": {
-        "Create Lead": "ایجاد لید",
+        "Create Lead": "ایجاد سرنخ",
         "Create Contact": "ایجاد مخاطب",
         "Add to Contact": "اضافه کردن به مخاطب",
-        "Add to Lead": "اضافه کردن به لید",
+        "Add to Lead": "اضافه کردن به سرنخ",
         "Create Task": "ایجاد کار",
         "Create Case": "ایجاد مورد"
+    },
+    "fields": {
+        "tasks": "وظایف"
     }
 }

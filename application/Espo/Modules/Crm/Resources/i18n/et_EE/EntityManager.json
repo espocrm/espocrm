@@ -1,0 +1,14 @@
+{
+    "fields": {
+        "activityStatusList": "Tegevuste olekud",
+        "historyStatusList": "Ajaloo olekud",
+        "completedStatusList": "Lõpetatud tegevuste olekud",
+        "canceledStatusList": "Tühistatud tegevuste olekud"
+    },
+    "tooltips": {
+        "activityStatusList": "Olekud, mille korral kuvatakse kirje tegevuste paneelil ja loetakse tegevus aktuaalseks.",
+        "historyStatusList": "Olekud, mille korral kuvatakse tegevuse kirje ajaloo paneelil.",
+        "completedStatusList": "Olekud, mille korral loetakse tegevus lõpetatuks.",
+        "canceledStatusList": "Olekud, mille korral loetakse tegevus tühistatuks ja jäetakse hõivatuse arvutamisel arvestamata."
+    }
+}

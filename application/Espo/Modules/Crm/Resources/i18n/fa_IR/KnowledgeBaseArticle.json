@@ -12,19 +12,22 @@
         "name": "نام",
         "status": "وضعیت",
         "type": "نوع",
-        "attachments": "پیوست ها",
+        "attachments": "پیوست‌ها",
         "publishDate": "تاریخ انتشار",
         "expirationDate": "تاریخ انقضا",
         "description": "توضیحات",
         "body": "بدنه",
-        "categories": "دسته بندی ها",
+        "categories": "دسته بندی‌ها",
         "language": "زبان",
-        "portals": "پورتال ها"
+        "portals": "پورتال‌ها",
+        "bodyPlain": "متن سادهٔ پیام",
+        "isHtml": "HTML"
     },
     "links": {
-        "opportunities": "فرصت ها",
-        "categories": "دسته بندی ها",
-        "portals": "پورتال ها"
+        "cases": "پرونده‌ها",
+        "opportunities": "فرصت‌ها",
+        "categories": "دسته بندی‌ها",
+        "portals": "پورتال‌ها"
     },
     "options": {
         "status": {
@@ -38,7 +41,7 @@
         }
     },
     "tooltips": {
-        "portals": "مقاله تنها در پورتال های مشخص در دسترس خواهد بود."
+        "portals": "مقاله تنها در پورتال‌های مشخص در دسترس خواهد بود."
     },
     "presetFilters": {
         "published": "منتشر شده"

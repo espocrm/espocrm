@@ -1,0 +1,23 @@
+{
+    "modes": {
+        "month": "Kuu",
+        "week": "Nädal",
+        "agendaWeek": "Nädal",
+        "day": "Päev",
+        "agendaDay": "Päev",
+        "timeline": "Ajajoon"
+    },
+    "labels": {
+        "Today": "Täna",
+        "Create": "Loo",
+        "Shared": "Jagatud",
+        "Add User": "Lisa kasutaja",
+        "current": "praegune",
+        "time": "aeg",
+        "User List": "Kasutajate loend",
+        "View Calendar": "Vaata kalendrit",
+        "Create Shared View": "Loo jagatud vaade",
+        "Edit Shared View": "Muuda jagatud vaadet",
+        "Shared Mode Options": "Jagatud vaate seaded"
+    }
+}

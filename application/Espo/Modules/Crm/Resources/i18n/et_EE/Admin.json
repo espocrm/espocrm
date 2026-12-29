@@ -1,0 +1,12 @@
+{
+    "layouts": {
+        "detailConvert": "Teisenda müügivihje",
+        "listForAccount": "Loend (ettevõte)",
+        "listForContact": "Loend (kontakt)"
+    },
+    "templates": {
+        "invitation": "Kutse",
+        "cancellation": "Tühistamine",
+        "reminder": "Meeldetuletus"
+    }
+}

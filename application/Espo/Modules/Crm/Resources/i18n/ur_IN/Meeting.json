@@ -1,46 +1,47 @@
 {
     "fields": {
         "name": "نام",
-        "parent": "والدین",
+        "parent": "مرکزی ریکارڈ",
         "status": "حیثیت",
-        "dateStart": "تاریخ شروع",
-        "dateEnd": "تاریخ اختتام",
+        "dateStart": "آغاز کی تاریخ",
+        "dateEnd": "اختتامی تاریخ",
         "duration": "دورانیہ",
         "description": "تفصیل",
         "users": "صارفین",
         "contacts": "رابطے",
         "leads": "لیڈز",
-        "reminders": "یاد دہانی",
+        "reminders": "یاد دہانیاں",
         "account": "اکاؤنٹ",
         "acceptanceStatus": "قبولیت کی حیثیت",
-        "dateStartDate": "تاریخ شروع (سارا دن)",
-        "dateEndDate": "تاریخ اختتام (سارا دن)",
+        "dateStartDate": "آغاز کی تاریخ (پورا دن)",
+        "dateEndDate": "اختتامی تاریخ (پورا دن)",
         "isAllDay": "سارا دن ہے",
         "sourceEmail": "ماخذ ای میل",
-        "uid": "uid",
-        "joinUrl": "یو آر ایل میں شامل ہوں"
+        "uid": "UID",
+        "joinUrl": "شمولیت کا لنک",
+        "externalService": "آن لائن مقام"
     },
     "options": {
         "status": {
             "Planned": "منصوبہ بند",
-            "Held": "منعقد",
-            "Not Held": "نہیں رکھا گیا"
+            "Held": "میٹنگ ہوئی",
+            "Not Held": "میٹنگ نہیں ہوئی"
         },
         "acceptanceStatus": {
             "None": "کوئی نہیں",
             "Accepted": "قبول",
             "Declined": "انکار کردیا",
-            "Tentative": "عارضی"
+            "Tentative": "غیر یقینی"
         }
     },
     "massActions": {
-        "setHeld": "سیٹ کیا گیا",
-        "setNotHeld": "سیٹ نہیں ہوا"
+        "setHeld": "«میٹنگ ہوئی» نشان زد کریں",
+        "setNotHeld": "«میٹنگ نہیں ہوئی» نشان زد کریں"
     },
     "labels": {
         "Create Meeting": "میٹنگ بنائیں",
-        "Set Held": "سیٹ کیا گیا",
-        "Set Not Held": "سیٹ نہیں ہوا",
+        "Set Held": "«میٹنگ ہوئی» نشان زد کریں",
+        "Set Not Held": "«میٹنگ نہیں ہوئی» نشان زد کریں",
         "Send Invitations": "دعوت نامے بھیجیں",
         "Send Cancellation": "منسوخی بھیجیں",
         "on time": "وقت پر",
@@ -50,13 +51,14 @@
     },
     "presetFilters": {
         "planned": "منصوبہ بند",
-        "held": "منعقد",
-        "todays": "آج کی بات ہے"
+        "held": "میٹنگ ہوئی",
+        "todays": "آج کی"
     },
     "messages": {
-        "sendInvitationsToSelectedAttendees": "دعوت نامے کے ای میلز منتخب شرکا کو بھیجے جائیں گے۔",
-        "sendCancellationsToSelectedAttendees": "منسوخی کے ای میلز منتخب شرکا کو بھیجے جائیں گے۔",
-        "selectAcceptanceStatus": "اپنی قبولیت کی حیثیت طے کریں۔",
-        "nothingHasBeenSent": "کچھ بھی نہیں بھیجا گیا تھا"
+        "sendInvitationsToSelectedAttendees": "منتخب شرکا کو دعوت نامے بذریعہ ای میل بھیجے جائیں گے۔",
+        "sendCancellationsToSelectedAttendees": "منتخب شرکا کو منسوخی کی اطلاع بذریعہ ای میل بھیجی جائے گی۔",
+        "selectAcceptanceStatus": "«میٹنگ ہوئی» نشان زد کریں",
+        "nothingHasBeenSent": "کچھ بھی نہیں بھیجا گیا تھا",
+        "invitationsSentTo": "شرکت کی دعوت بذریعہ ای میل بھیج دی گئی: {recipients}۔\n\nان افراد کو دعوت نہیں بھیجی جا سکی: {failedRecipients}۔"
     }
 }

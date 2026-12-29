@@ -2,9 +2,11 @@
     "fields": {
         "enabled": "Активирана",
         "clientId": "Клиент ID",
-        "clientSecret": "Клиент Secret",
+        "clientSecret": "Тайна на клиента",
         "redirectUri": "URL за пренасочване",
         "apiKey": "API ключ",
+        "siteKey": "Ключ на сайта",
+        "secretKey": "Секретен ключ",
         "scoreThreshold": "Праг на резултата",
         "mapId": "ID на картата"
     },

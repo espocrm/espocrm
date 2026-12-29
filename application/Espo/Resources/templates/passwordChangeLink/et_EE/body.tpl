@@ -1,0 +1,1 @@
+<p>Parooli muutmiseks ava link <a href="{{link}}">{{link}}</a>. See kordumatu link aegub peagi.</p>

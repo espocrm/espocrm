@@ -1,7 +1,7 @@
 {
     "options": {
         "job": {
-            "ProcessMassEmail": "ارسال ایمیل های انبوه",
+            "ProcessMassEmail": "ارسال ایمیل‌های انبوه",
             "ControlKnowledgeBaseArticleStatus": "کنترل وضعیت پایگاه دانش"
         }
     }

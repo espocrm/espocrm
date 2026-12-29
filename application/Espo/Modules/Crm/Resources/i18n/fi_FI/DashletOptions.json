@@ -1,0 +1,7 @@
+{
+    "fields": {
+        "team": "Tiimi",
+        "futureDays": "Seuraavat X päivää",
+        "useLastStage": "Ryhmittele viimeksi saavutetun vaiheen mukaan"
+    }
+}

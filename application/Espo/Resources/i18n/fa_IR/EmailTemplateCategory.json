@@ -1,13 +1,14 @@
 {
     "labels": {
         "Create EmailTemplateCategory": "ایجاد دسته",
-        "Manage Categories": "مدیریت دسته بندی ها",
-        "EmailTemplates": "قالب های ایمیل"
+        "Manage Categories": "مدیریت دسته بندی‌ها",
+        "EmailTemplates": "قالب‌های ایمیل"
     },
     "fields": {
-        "order": "سفارش"
+        "order": "ترتیب",
+        "childList": "فهرست فرزندان"
     },
     "links": {
-        "emailTemplates": "قالب های ایمیل"
+        "emailTemplates": "قالب‌های ایمیل"
     }
 }

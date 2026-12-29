@@ -6,8 +6,9 @@
         "url": "نشانی اینترنتی",
         "portalRoles": "نقشها",
         "isActive": "فعال است",
-        "isDefault": "پیشفرض",
+        "isDefault": "پیش‌فرض",
         "tabList": "فهرست زبانه",
+        "applicationName": "نام برنامه",
         "quickCreateList": "فهرست سریع ایجاد کنید",
         "theme": "تم",
         "language": "زبان",
@@ -17,15 +18,23 @@
         "timeZone": "منطقه زمانی",
         "weekStart": "اولین روز هفته",
         "defaultCurrency": "ارز پیش فرض",
-        "customUrl": "URL سفارشی"
+        "layoutSet": "مجموعهٔ چیدمان",
+        "authenticationProvider": "ارائه‌دهندهٔ احراز هویت",
+        "customUrl": "URL سفارشی",
+        "customId": "شناسهٔ سفارشی",
+        "authTokenLifetime": "عمر توکن احراز هویت (ساعت)",
+        "authTokenMaxIdleTime": "حداکثر زمان عدم استفاده از توکن احراز هویت (ساعت)"
     },
     "links": {
         "users": "کاربران",
         "portalRoles": "نقشها",
+        "layoutSet": "مجموعهٔ چیدمان",
+        "authenticationProvider": "ارائه‌دهندهٔ احراز هویت",
         "notes": "یادداشت"
     },
     "tooltips": {
-        "portalRoles": " نقش های پورتال مشخص شده برای همه کاربران این پورتال اعمال خواهد شد."
+        "layoutSet": "امکان استفاده از چیدمان‌های متفاوت با چیدمان‌های استاندارد را فراهم می‌کند.",
+        "portalRoles": "نقش‌های پورتال مشخص شده برای همه کاربران این پورتال اعمال خواهد شد."
     },
     "labels": {
         "Create Portal": "ایجاد پورتال",

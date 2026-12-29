@@ -1,0 +1,11 @@
+{
+    "fields": {
+        "layout": "Paigutus",
+        "append": "Lisa lõppu (säilita kasutaja vahekaardid)"
+    },
+    "labels": {
+        "Create DashboardTemplate": "Loo mall",
+        "Deploy to Users": "Jaga kasutajatele",
+        "Deploy to Team": "Jaga meeskonnale"
+    }
+}

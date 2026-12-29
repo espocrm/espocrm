@@ -1,0 +1,27 @@
+{
+    "fields": {
+        "identifier": "شناسه",
+        "status": "وضعیت",
+        "client": "کلاینت",
+        "user": "کاربر",
+        "expiresAt": "زمان انقضا",
+        "scopes": "دامنه‌های دسترسی"
+    },
+    "links": {
+        "client": "کلاینت",
+        "user": "کاربر"
+    },
+    "options": {
+        "status": {
+            "Active": "فعال",
+            "Revoked": "باطل‌شده",
+            "Expired": "منقضی شده"
+        }
+    },
+    "massActions": {
+        "revoke": "باطل کردن"
+    },
+    "messages": {
+        "massRevokeDone": "{count} مورد باطل شد"
+    }
+}

@@ -1,0 +1,112 @@
+{
+    "labels": {
+        "New import with same params": "Uus import samade parameetritega",
+        "Revert Import": "Võta import tagasi",
+        "Return to Import": "Tagasi impordi juurde",
+        "Run Import": "Käivita import",
+        "Back": "Tagasi",
+        "Field Mapping": "Väljade vastendus",
+        "Default Values": "Vaikeväärtused",
+        "Add Field": "Lisa väli",
+        "Created": "Loodud",
+        "Updated": "Uuendatud",
+        "Result": "Tulemus",
+        "Show records": "Kuva kirjed",
+        "Remove Duplicates": "Eemalda duplikaadid",
+        "importedCount": "Imporditud (arv)",
+        "duplicateCount": "Duplikaadid (arv)",
+        "updatedCount": "Uuendatud (arv)",
+        "Create Only": "Ainult loomine",
+        "Create and Update": "Loomine ja uuendamine",
+        "Update Only": "Ainult uuendamine",
+        "Update by": "Uuendamise alus",
+        "Set as Not Duplicate": "Märgi eraldiseisvaks kirjeks",
+        "File (CSV)": "Fail (CSV)",
+        "First Row Value": "Esimese rea väärtus",
+        "Skip": "Jäta vahele",
+        "Header Row Value": "Päiserea väärtus",
+        "Field": "Väli",
+        "What to Import?": "Mida importida?",
+        "Entity Type": "Olemitüüp",
+        "What to do?": "Mida teha?",
+        "Parameters": "Parameetrid",
+        "Header Row": "Päiserida",
+        "Person Name Format": "Isikunime vorming",
+        "John Smith": "Jaan Tamm",
+        "Smith John": "Tamm Jaan",
+        "Smith, John": "Tamm, Jaan",
+        "Field Delimiter": "Väljade eraldaja",
+        "Date Format": "Kuupäevavorming",
+        "Decimal Mark": "Kümnendkoha eraldaja",
+        "Text Qualifier": "Tekstipiiraja",
+        "Time Format": "Kellaajavorming",
+        "Currency": "Valuuta",
+        "Preview": "Eelvaade",
+        "Next": "Edasi",
+        "Step 1": "1. samm",
+        "Step 2": "2. samm",
+        "Double Quote": "Jutumärk",
+        "Single Quote": "Ülakoma",
+        "Imported": "Imporditud",
+        "Duplicates": "Duplikaadid",
+        "Skip searching for duplicates": "Jäta duplikaatide otsing vahele",
+        "Timezone": "Ajavöönd",
+        "Remove Import Log": "Eemalda impordilogi",
+        "New Import": "Uus import",
+        "Import Results": "Impordi tulemused",
+        "Run Manually": "Käivita käsitsi",
+        "Silent Mode": "Vaikne režiim",
+        "Export": "Ekspordi"
+    },
+    "messages": {
+        "importRunning": "Importimine...",
+        "noErrors": "Vigu pole",
+        "utf8": "Kodeering peab olema UTF-8",
+        "duplicatesRemoved": "Duplikaadid eemaldatud",
+        "inIdle": "Käivita taustal (suurte andmemahtude korral croni kaudu)",
+        "revert": "Kõik imporditud kirjed eemaldatakse jäädavalt.",
+        "removeDuplicates": "Kõik duplikaatidena tuvastatud imporditud kirjed eemaldatakse jäädavalt.",
+        "confirmRevert": "Kõik imporditud kirjed eemaldatakse jäädavalt. Kas soovid jätkata?",
+        "confirmRemoveDuplicates": "Kõik duplikaatidena tuvastatud imporditud kirjed eemaldatakse jäädavalt. Kas soovid jätkata?",
+        "confirmRemoveImportLog": "Impordilogi eemaldatakse. Kõik imporditud kirjed jäävad alles. Importi ei saa enam tagasi võtta. Kas soovid jätkata?",
+        "removeImportLog": "Impordilogi eemaldatakse. Kõik imporditud kirjed jäävad alles. Kasuta seda võimalust, kui oled kindel, et import õnnestus."
+    },
+    "params": {
+        "phoneNumberCountry": "Telefoni riigikood"
+    },
+    "fields": {
+        "file": "Fail",
+        "entityType": "Olemitüüp",
+        "imported": "Imporditud kirjed",
+        "duplicates": "Duplikaatkirjed",
+        "updated": "Uuendatud kirjed",
+        "status": "Olek"
+    },
+    "links": {
+        "errors": "Vead"
+    },
+    "options": {
+        "status": {
+            "Failed": "Nurjunud",
+            "Standby": "Ooterežiimis",
+            "Pending": "Ootel",
+            "In Process": "Töötlemisel",
+            "Complete": "Valmis"
+        },
+        "personNameFormat": {
+            "f l": "Eesnimi Perekonnanimi",
+            "l f": "Perekonnanimi Eesnimi",
+            "f m l": "Eesnimi Teine eesnimi Perekonnanimi",
+            "l f m": "Perekonnanimi Eesnimi Teine eesnimi",
+            "l, f": "Perekonnanimi, Eesnimi"
+        }
+    },
+    "strings": {
+        "commandToRun": "Käsurealt käivitatav käsk",
+        "saveAsDefault": "Salvesta vaikeväärtusena"
+    },
+    "tooltips": {
+        "manualMode": "Kui ruut on märgitud, tuleb import käivitada käsitsi käsurealt. Käsk kuvatakse pärast impordi seadistamist.",
+        "silentMode": "Enamik salvestamisjärgseid skripte jäetakse vahele ja voogu ei lisata märkusi. Import on kiirem."
+    }
+}

@@ -1,0 +1,14 @@
+{
+    "labels": {
+        "Create EmailTemplateCategory": "Loo kategooria",
+        "Manage Categories": "Halda kategooriaid",
+        "EmailTemplates": "E-kirjamallid"
+    },
+    "fields": {
+        "order": "Järjekord",
+        "childList": "Alamkategooriate loend"
+    },
+    "links": {
+        "emailTemplates": "E-kirjamallid"
+    }
+}

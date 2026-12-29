@@ -1,0 +1,73 @@
+{
+    "labels": {
+        "Converted To": "Teisendamisel loodud kirjed",
+        "Create Lead": "Loo müügivihje",
+        "Convert": "Teisenda",
+        "convert": "teisenda"
+    },
+    "fields": {
+        "name": "Nimi",
+        "emailAddress": "E-posti aadress",
+        "title": "Ametinimetus",
+        "website": "Veebisait",
+        "phoneNumber": "Telefon",
+        "accountName": "Ettevõtte nimi",
+        "doNotCall": "Ära helista",
+        "address": "Aadress",
+        "status": "Olek",
+        "source": "Allikas",
+        "opportunityAmount": "Müügivõimaluse summa",
+        "opportunityAmountConverted": "Müügivõimaluse summa (teisendatud)",
+        "description": "Kirjeldus",
+        "createdAccount": "Ettevõte",
+        "createdContact": "Kontakt",
+        "createdOpportunity": "Müügivõimalus",
+        "convertedAt": "Teisendamise aeg",
+        "campaign": "Kampaania",
+        "targetLists": "Sihtrühmad",
+        "targetList": "Sihtrühm",
+        "industry": "Tegevusala",
+        "acceptanceStatus": "Osalemise olek",
+        "opportunityAmountCurrency": "Müügivõimaluse summa valuuta",
+        "acceptanceStatusMeetings": "Osalemise olek (kohtumised)",
+        "acceptanceStatusCalls": "Osalemise olek (kõned)",
+        "originalEmail": "Algne e-kiri",
+        "pipeline": "Müügitoru"
+    },
+    "links": {
+        "targetLists": "Sihtrühmad",
+        "campaignLogRecords": "Kampaania logi",
+        "campaign": "Kampaania",
+        "createdAccount": "Ettevõte",
+        "createdContact": "Kontakt",
+        "createdOpportunity": "Müügivõimalus",
+        "cases": "Pöördumised",
+        "documents": "Dokumendid",
+        "pipeline": "Müügitoru"
+    },
+    "options": {
+        "status": {
+            "New": "Uus",
+            "Assigned": "Määratud",
+            "In Process": "Töötlemisel",
+            "Converted": "Teisendatud",
+            "Recycled": "Uuesti töötlemisel",
+            "Dead": "Perspektiivitu"
+        },
+        "source": {
+            "Call": "Kõne",
+            "Email": "E-post",
+            "Existing Customer": "Olemasolev klient",
+            "Partner": "Partner",
+            "Public Relations": "Suhtekorraldus",
+            "Web Site": "Veebisait",
+            "Campaign": "Kampaania",
+            "Other": "Muu"
+        }
+    },
+    "presetFilters": {
+        "active": "Aktiivne",
+        "actual": "Avatud",
+        "converted": "Teisendatud"
+    }
+}

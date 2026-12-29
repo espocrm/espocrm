@@ -1,0 +1,53 @@
+{
+    "fields": {
+        "name": "Nimi",
+        "account": "Asiakkuus",
+        "stage": "Vaihe",
+        "amount": "Summa",
+        "probability": "Todennäköisyys, %",
+        "leadSource": "Liidin lähde",
+        "doNotCall": "Soittokielto",
+        "closeDate": "Päätöspäivä",
+        "contacts": "Yhteyshenkilöt",
+        "contact": "Yhteyshenkilö (ensisijainen)",
+        "description": "Kuvaus",
+        "amountConverted": "Summa (muunnettu)",
+        "amountWeightedConverted": "Painotettu summa",
+        "campaign": "Kampanja",
+        "originalLead": "Alkuperäinen liidi",
+        "amountCurrency": "Summan valuutta",
+        "contactRole": "Yhteyshenkilön rooli",
+        "lastStage": "Viimeksi saavutettu vaihe"
+    },
+    "links": {
+        "contacts": "Yhteyshenkilöt",
+        "contact": "Yhteyshenkilö (ensisijainen)",
+        "documents": "Asiakirjat",
+        "campaign": "Kampanja",
+        "originalLead": "Alkuperäinen liidi"
+    },
+    "options": {
+        "stage": {
+            "Prospecting": "Asiakashankinta",
+            "Qualification": "Soveltuvuuden arviointi",
+            "Proposal": "Ehdotus",
+            "Negotiation": "Neuvottelu",
+            "Needs Analysis": "Tarvekartoitus",
+            "Value Proposition": "Arvolupaus",
+            "Id. Decision Makers": "Päättäjien tunnistaminen",
+            "Perception Analysis": "Mielikuvien analyysi",
+            "Proposal/Price Quote": "Ehdotus tai tarjous",
+            "Negotiation/Review": "Neuvottelu tai arviointi",
+            "Closed Won": "Päättynyt – voitettu",
+            "Closed Lost": "Päättynyt – hävitty"
+        }
+    },
+    "labels": {
+        "Create Opportunity": "Luo myyntimahdollisuus"
+    },
+    "presetFilters": {
+        "open": "Avoimet",
+        "won": "Voitetut",
+        "lost": "Hävityt"
+    }
+}

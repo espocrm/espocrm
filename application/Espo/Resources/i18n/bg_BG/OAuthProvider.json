@@ -4,7 +4,17 @@
     },
     "fields": {
         "isActive": "Е активен",
-        "scopes": "Обхвати"
+        "clientId": "Клиент ID",
+        "clientSecret": "Тайна на клиента",
+        "authorizationEndpoint": "Крайна точка за оторизация",
+        "tokenEndpoint": "Крайна точка за токени",
+        "authorizationRedirectUri": "URL за пренасочване при оторизация",
+        "scopes": "Обхвати",
+        "scopeSeparator": "Разделител на обхватите",
+        "hasAccessToken": "Има токен за достъп",
+        "authorizationPrompt": "Подкана при оторизация",
+        "authorizationParams": "Параметри за оторизация",
+        "authorizationPkce": "Използване на PKCE"
     },
     "links": {
         "accounts": "Акаунти"

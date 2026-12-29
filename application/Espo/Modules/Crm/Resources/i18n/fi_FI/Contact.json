@@ -1,0 +1,57 @@
+{
+    "fields": {
+        "name": "Nimi",
+        "emailAddress": "Sähköposti",
+        "title": "Tehtävänimike asiakasyrityksessä",
+        "account": "Asiakkuus",
+        "accounts": "Asiakkuudet",
+        "phoneNumber": "Puhelin",
+        "accountType": "Asiakkuuden tyyppi",
+        "doNotCall": "Soittokielto",
+        "address": "Osoite",
+        "opportunityRole": "Rooli myyntimahdollisuudessa",
+        "accountRole": "Tehtävänimike",
+        "description": "Kuvaus",
+        "campaign": "Kampanja",
+        "targetLists": "Kohdeluettelot",
+        "targetList": "Kohdeluettelo",
+        "portalUser": "Portaalin käyttäjä",
+        "hasPortalUser": "Yhteyshenkilöllä on portaalin käyttäjätili",
+        "originalLead": "Alkuperäinen liidi",
+        "acceptanceStatus": "Osallistumistila",
+        "accountIsInactive": "Asiakkuus ei ole aktiivinen",
+        "acceptanceStatusMeetings": "Osallistumistila (tapaamiset)",
+        "acceptanceStatusCalls": "Osallistumistila (puhelut)",
+        "originalEmail": "Alkuperäinen sähköposti"
+    },
+    "links": {
+        "opportunities": "Myyntimahdollisuudet",
+        "cases": "Tukipyynnöt",
+        "targetLists": "Kohdeluettelot",
+        "campaignLogRecords": "Kampanjaloki",
+        "campaign": "Kampanja",
+        "account": "Asiakkuus (ensisijainen)",
+        "accounts": "Asiakkuudet",
+        "casesPrimary": "Tukipyynnöt (ensisijaiset)",
+        "tasksPrimary": "Tehtävät (laajennettu)",
+        "opportunitiesPrimary": "Myyntimahdollisuudet (ensisijaiset)",
+        "portalUser": "Portaalin käyttäjä",
+        "originalLead": "Alkuperäinen liidi",
+        "documents": "Asiakirjat"
+    },
+    "labels": {
+        "Create Contact": "Luo yhteyshenkilö"
+    },
+    "options": {
+        "opportunityRole": {
+            "Decision Maker": "Päättäjä",
+            "Evaluator": "Arvioija",
+            "Influencer": "Vaikuttaja"
+        }
+    },
+    "presetFilters": {
+        "portalUsers": "Portaalin käyttäjät",
+        "notPortalUsers": "Ei portaalin käyttäjätiliä",
+        "accountActive": "Aktiivinen suhde"
+    }
+}

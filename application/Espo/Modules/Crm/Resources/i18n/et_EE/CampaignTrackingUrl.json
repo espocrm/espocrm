@@ -1,0 +1,25 @@
+{
+    "fields": {
+        "url": "URL",
+        "action": "Toiming",
+        "urlToUse": "URL-i asemel lisatav kood",
+        "message": "Sõnum",
+        "campaign": "Kampaania"
+    },
+    "links": {
+        "campaign": "Kampaania"
+    },
+    "labels": {
+        "Create CampaignTrackingUrl": "Loo jälgimislink"
+    },
+    "options": {
+        "action": {
+            "Redirect": "Suuna ümber",
+            "Show Message": "Kuva sõnum"
+        }
+    },
+    "tooltips": {
+        "url": "Pärast lingi avamist suunatakse saaja sellele aadressile.",
+        "message": "Sõnum kuvatakse saajale pärast lingi avamist. Toetatud on Markdown."
+    }
+}

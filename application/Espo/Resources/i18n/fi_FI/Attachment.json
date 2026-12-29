@@ -1,0 +1,29 @@
+{
+    "fields": {
+        "role": "Rooli",
+        "related": "Liittyy kohteeseen",
+        "file": "Tiedosto",
+        "type": "Tyyppi",
+        "field": "Kenttä",
+        "sourceId": "Lähteen tunnus",
+        "storage": "Tallennustila",
+        "size": "Koko (tavuina)",
+        "isBeingUploaded": "Lataus käynnissä"
+    },
+    "options": {
+        "role": {
+            "Attachment": "Liite",
+            "Inline Attachment": "Viestin sisäinen liite",
+            "Import File": "Tuontitiedosto",
+            "Export File": "Vientitiedosto",
+            "Mail Merge": "Yhdistämistulostus",
+            "Mass Pdf": "PDF-joukkotulostus"
+        }
+    },
+    "insertFromSourceLabels": {
+        "Document": "Lisää asiakirja"
+    },
+    "presetFilters": {
+        "orphan": "Ilman liittyvää tietuetta"
+    }
+}

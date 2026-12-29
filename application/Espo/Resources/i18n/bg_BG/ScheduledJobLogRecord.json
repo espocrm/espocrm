@@ -1,7 +1,7 @@
 {
     "fields": {
         "status": "Статус",
-        "executionTime": "Срок за изпълнение",
+        "executionTime": "Време на изпълнение",
         "target": "Цел"
     }
 }

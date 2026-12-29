@@ -1,0 +1,25 @@
+{
+    "fields": {
+        "hash": "Tiiviste",
+        "status": "Tila",
+        "client": "Asiakas",
+        "user": "Käyttäjä",
+        "accessToken": "Käyttötunniste",
+        "expiresAt": "Vanhenee"
+    },
+    "links": {
+        "accessToken": "Käyttötunniste",
+        "client": "Asiakas",
+        "user": "Käyttäjä"
+    },
+    "options": {
+        "status": {
+            "Active": "Aktiivinen",
+            "Revoked": "Mitätöity",
+            "Expired": "Vanhentunut"
+        }
+    },
+    "massActions": {
+        "revoke": "Mitätöi"
+    }
+}

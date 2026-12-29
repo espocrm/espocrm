@@ -5,35 +5,80 @@
         "timeZone": "منطقه زمانی",
         "weekStart": "اولین روز هفته",
         "thousandSeparator": "جداکننده هزار",
-        "decimalMark": "مشخصه اعشار",
+        "decimalMark": "ممیز اعشاری",
         "defaultCurrency": "ارز پیش فرض",
         "currencyList": "فهرست ارز",
         "language": "زبان",
-        "exportDelimiter": "جداکننده Export",
+        "exportDelimiter": "جداکنندهٔ برون‌بری",
+        "receiveAssignmentEmailNotifications": "اعلان ایمیلی هنگام تخصیص",
+        "receiveMentionEmailNotifications": "اعلان ایمیلی هنگام اشاره به شما در پست‌ها",
+        "receiveStreamEmailNotifications": "اعلان ایمیلی پست‌ها و تغییرات وضعیت",
+        "assignmentNotificationsIgnoreEntityTypeList": "اعلان درون‌برنامه‌ای تخصیص",
+        "assignmentEmailNotificationsIgnoreEntityTypeList": "اعلان ایمیلی تخصیص",
+        "reactionNotifications": "اعلان درون‌برنامه‌ای واکنش‌ها",
+        "reactionNotificationsNotFollowed": "اعلان واکنش‌ها برای رکوردهای دنبال‌نشده",
+        "notificationGrouping": "گروه‌بندی اعلان‌ها",
+        "notificationSound": "صدای اعلان",
+        "autoFollowEntityTypeList": "دنبال کردن خودکار سراسری",
         "signature": "امضای ایمیل",
         "dashboardTabList": "لیست Tabها",
         "tabList": "لیست Tabها",
-        "defaultReminders": "یادآوری های پیش فرض",
+        "defaultReminders": "یادآوری‌های پیش فرض",
+        "defaultRemindersTask": "یادآوری‌های پیش‌فرض وظایف",
         "theme": "تم",
+        "pageContentWidth": "عرض محتوا",
+        "recordContentWidth": "عرض محتوای رکورد",
         "useCustomTabList": "لیست تب سفارشی",
-        "emailReplyToAllByDefault": "پاسخ به همه ایمیل ها به صورت پیشفرض",
-        "followEntityOnStreamPost": "دنبال کردن خودکار رکورد ها بعد از ",
+        "addCustomTabs": "افزودن زبانه‌های سفارشی",
+        "emailReplyToAllByDefault": "پاسخ به همه ایمیل‌ها به صورت پیش‌فرض",
+        "dashboardLayout": "چیدمان داشبورد",
+        "dashboardLocked": "قفل کردن داشبورد",
+        "emailReplyForceHtml": "پاسخ به ایمیل با قالب HTML",
+        "doNotFillAssignedUserIfNotRequired": "خالی گذاشتن فیلد کاربر مسئول هنگام ایجاد رکورد",
+        "followEntityOnStreamPost": "دنبال کردن خودکار رکورد پس از ارسال پست در جریان",
         "followCreatedEntities": "پیگیری ایجاد شده به صورت خودکار",
-        "followCreatedEntityTypeList": "پیگیری خودکار رکورد ها از انواع موجودیت های خاص"
+        "followCreatedEntityTypeList": "پیگیری خودکار رکورد‌ها از انواع موجودیت‌های خاص",
+        "followAsCollaborator": "دنبال کردن خودکار هنگام افزوده شدن به‌عنوان همکار",
+        "emailUseExternalClient": "استفاده از برنامهٔ ایمیل خارجی",
+        "textSearchStoringDisabled": "غیرفعال کردن ذخیرهٔ فیلتر متنی",
+        "calendarSlotDuration": "طول بازه‌های زمانی تقویم",
+        "calendarScrollHour": "ساعت شروع نمایش تقویم"
     },
     "options": {
         "weekStart": {
             "0": "یکشنبه",
             "1": "دوشنبه"
+        },
+        "pageContentWidth": {
+            "": "معمولی",
+            "Wide": "عریض",
+            "Full": "تمام‌عرض"
+        },
+        "recordContentWidth": {
+            "": "معمولی",
+            "Wide": "عریض",
+            "Full": "تمام‌عرض"
         }
     },
     "labels": {
-        "Notifications": "اعلان ها",
+        "Notifications": "اعلان‌ها",
         "User Interface": "رابط کاربری",
-        "Misc": "درهم",
-        "Locale": "محلی"
+        "Misc": "متفرقه",
+        "Locale": "محلی",
+        "Reset Dashboard to Default": "بازگرداندن داشبورد به حالت پیش‌فرض"
     },
     "tooltips": {
-        "autoFollowEntityTypeList": "به صورت خودکار همه رکوردهای جدید (ایجاد شده توسط هر کاربر) از انواع موجودیت انتخاب شده را دنبال کنید. برای دیدن اطلاعات در جریان و دریافت اطلاعیه ها در مورد تمام سوابق در سیستم."
+        "pageContentWidth": "حداکثر عرض ناحیهٔ محتوا. حالت معمولی مرور محتوا را آسان‌تر می‌کند و حالت عریض ستون‌های بیشتری در فهرست‌ها نمایش می‌دهد.",
+        "recordContentWidth": "حداکثر عرض نمای جزئیات رکورد. حالت تمام‌عرض کل فضای محتوای صفحه را می‌پوشاند.",
+        "addCustomTabs": "اگر فعال باشد، زبانه‌های سفارشی به انتهای زبانه‌های پیش‌فرض اضافه می‌شوند. در غیر این صورت جایگزین آن‌ها می‌شوند.",
+        "autoFollowEntityTypeList": "به صورت خودکار همه رکوردهای جدید (ایجاد شده توسط هر کاربر) از انواع موجودیت انتخاب شده را دنبال کنید. برای دیدن اطلاعات در جریان و دریافت اطلاعیه‌ها در مورد تمام سوابق در سیستم.",
+        "doNotFillAssignedUserIfNotRequired": "هنگام ایجاد رکورد جدید، نام شما به‌طور خودکار در فیلد کاربر مسئول قرار نمی‌گیرد. اگر این فیلد الزامی باشد، این گزینه اثری ندارد.",
+        "followCreatedEntities": "رکوردهای ایجادشده صرف‌نظر از کاربر مسئول، به‌طور خودکار دنبال می‌شوند.",
+        "followCreatedEntityTypeList": "رکوردهای انواع موجودیت انتخاب‌شده، صرف‌نظر از کاربر مسئول، به‌طور خودکار دنبال می‌شوند. از این گزینه برای دنبال کردن انواع خاصی از موجودیت‌ها استفاده کنید."
+    },
+    "tabFields": {
+        "label": "برچسب",
+        "iconClass": "آیکون",
+        "color": "رنگ"
     }
 }

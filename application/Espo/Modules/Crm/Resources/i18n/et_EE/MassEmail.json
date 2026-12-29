@@ -1,0 +1,58 @@
+{
+    "fields": {
+        "name": "Nimi",
+        "status": "Olek",
+        "storeSentEmails": "Salvesta saadetud kirjad",
+        "startAt": "Algus",
+        "fromAddress": "Saatja aadress",
+        "fromName": "Saatja nimi",
+        "replyToAddress": "Vastuse saaja aadress",
+        "replyToName": "Vastuse saaja nimi",
+        "campaign": "Kampaania",
+        "emailTemplate": "E-kirjamall",
+        "inboundEmail": "E-posti konto",
+        "targetLists": "Sihtrühmad",
+        "excludingTargetLists": "Välistatud sihtrühmad",
+        "optOutEntirely": "Loobumine kõigist masspostitustest",
+        "smtpAccount": "SMTP konto"
+    },
+    "links": {
+        "targetLists": "Sihtrühmad",
+        "excludingTargetLists": "Välistatud sihtrühmad",
+        "queueItems": "Järjekorra üksused",
+        "campaign": "Kampaania",
+        "emailTemplate": "E-kirjamall",
+        "inboundEmail": "E-posti konto"
+    },
+    "options": {
+        "status": {
+            "Draft": "Mustand",
+            "Pending": "Ootel",
+            "In Process": "Töötlemisel",
+            "Complete": "Lõpetatud",
+            "Canceled": "Tühistatud",
+            "Failed": "Nurjunud"
+        }
+    },
+    "labels": {
+        "Create MassEmail": "Loo masspostitus",
+        "Send Test": "Saada testkiri",
+        "System SMTP": "Süsteemi SMTP",
+        "system": "süsteem",
+        "group": "ühine"
+    },
+    "messages": {
+        "selectAtLeastOneTarget": "Vali vähemalt üks saaja.",
+        "testSent": "Testkirjad peaksid olema saadetud"
+    },
+    "tooltips": {
+        "optOutEntirely": "Tellimusest loobunud saajate e-posti aadressid märgitakse loobunuks ning neile ei saadeta enam ühtegi masspostitust.",
+        "targetLists": "Sihtrühmad, kes peaksid sõnumeid saama.",
+        "excludingTargetLists": "Sihtrühmad, kes ei peaks sõnumeid saama.",
+        "storeSentEmails": "E-kirjad salvestatakse CRM-i."
+    },
+    "presetFilters": {
+        "actual": "Aktiivne",
+        "complete": "Lõpetatud"
+    }
+}

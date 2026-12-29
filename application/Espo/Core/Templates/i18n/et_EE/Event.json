@@ -1,0 +1,39 @@
+{
+    "fields": {
+        "parent": "Ülemkirje",
+        "dateStart": "Algus",
+        "dateEnd": "Lõpp",
+        "duration": "Kestus",
+        "status": "Olek",
+        "reminders": "Meeldetuletused",
+        "dateStartDate": "Alguskuupäev (kogu päev)",
+        "dateEndDate": "Lõppkuupäev (kogu päev)",
+        "isAllDay": "Kogu päev"
+    },
+    "links": {
+        "parent": "Ülemkirje"
+    },
+    "options": {
+        "status": {
+            "Planned": "Plaanitud",
+            "Held": "Toimus",
+            "Not Held": "Ei toimunud"
+        }
+    },
+    "labels": {
+        "Create {entityType}": "Loo {entityTypeTranslated}",
+        "Schedule {entityType}": "Planeeri {entityTypeTranslated}",
+        "Log {entityType}": "Registreeri {entityTypeTranslated}",
+        "Set Held": "Märgi toimunuks",
+        "Set Not Held": "Märgi mittetoimunuks"
+    },
+    "massActions": {
+        "setHeld": "Märgi toimunuks",
+        "setNotHeld": "Märgi mittetoimunuks"
+    },
+    "presetFilters": {
+        "planned": "Plaanitud",
+        "held": "Toimunud",
+        "todays": "Tänased"
+    }
+}

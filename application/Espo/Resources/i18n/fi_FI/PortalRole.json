@@ -1,0 +1,20 @@
+{
+    "fields": {
+        "exportPermission": "Vientioikeus",
+        "massUpdatePermission": "Joukkopäivitysoikeus",
+        "data": "Tiedot",
+        "fieldData": "Kenttätiedot"
+    },
+    "links": {
+        "users": "Käyttäjät"
+    },
+    "labels": {
+        "Access": "Käyttöoikeus",
+        "Create PortalRole": "Luo portaalirooli",
+        "Scope Level": "Kohdetaso",
+        "Field Level": "Kenttätaso"
+    },
+    "messages": {
+        "cannotRemoveWithUsers": "Roolia ei voi poistaa, koska sillä on käyttäjiä."
+    }
+}

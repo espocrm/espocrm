@@ -1,0 +1,16 @@
+{
+    "messages": {
+        "infoMention": "Mainitse käyttäjä julkaisussa kirjoittamalla **@käyttäjänimi**.",
+        "infoSyntax": "Käytettävissä oleva Markdown-syntaksi",
+        "couldNotAddFollowerUserHasNoAccessToStream": "Käyttäjää ”{userName}” ei voitu lisätä seuraajaksi. Käyttäjällä ei ole oikeutta nähdä tietueen tapahtumavirtaa."
+    },
+    "syntaxItems": {
+        "code": "koodi",
+        "multilineCode": "monirivinen koodi",
+        "strongText": "lihavoitu teksti",
+        "emphasizedText": "korostettu teksti",
+        "deletedText": "poistettu teksti",
+        "blockquote": "lohkolainaus",
+        "link": "linkin teksti"
+    }
+}

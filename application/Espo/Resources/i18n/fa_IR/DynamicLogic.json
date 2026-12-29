@@ -19,8 +19,18 @@
             "isFalse": "منفی است",
             "isEmpty": "خالی است",
             "isNotEmpty": "خالی نیست",
-            "notContains": "شامل نمی شود",
-            "notHas": "شامل نمی شود"
+            "contains": "شامل",
+            "has": "شامل",
+            "notContains": "شامل نمی‌شود",
+            "notHas": "شامل نمی‌شود",
+            "startsWith": "شروع می‌شود با",
+            "endsWith": "تمام می‌شود با",
+            "matches": "مطابقت دارد با (عبارت منظم)"
         }
+    },
+    "fields": {
+        "localField": "فیلد محلی",
+        "foreignField": "فیلد مرتبط",
+        "matchRequired": "تطابق الزامی است"
     }
 }

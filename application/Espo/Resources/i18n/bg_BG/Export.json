@@ -5,7 +5,7 @@
         "format": "Формат",
         "status": "Статус",
         "xlsxLite": "Lite експортиране",
-        "xlsxRecordLinks": "Запис на връзки",
+        "xlsxRecordLinks": "Връзки към записите",
         "xlsxTitle": "Заглавие"
     },
     "options": {

@@ -1,14 +1,17 @@
 {
     "fields": {
         "name": "име",
+        "logo": "Лого",
+        "companyLogo": "Лого",
         "portalRoles": "Роли",
         "isActive": "е активен",
         "isDefault": "Дали по подразбиране",
         "tabList": "Tab Списък",
         "applicationName": "Име на приложението",
-        "quickCreateList": "Бързо Създаване на списък",
+        "quickCreateList": "Списък за бързо създаване",
         "theme": "тема",
         "language": "език",
+        "dashboardLayout": "Оформление на началното табло",
         "dateFormat": "Формат на датата",
         "timeFormat": "Времеви формат",
         "timeZone": "Часова зона",

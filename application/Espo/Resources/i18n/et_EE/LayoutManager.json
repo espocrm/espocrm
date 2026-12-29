@@ -1,0 +1,58 @@
+{
+    "fields": {
+        "width": "Laius",
+        "link": "Link",
+        "notSortable": "Ei saa sortida",
+        "align": "Joondus",
+        "panelName": "Paneeli nimi",
+        "style": "Stiil",
+        "sticked": "Liida ülemise paneeliga",
+        "isMuted": "Tagasihoidlik värv",
+        "isLarge": "Suur kiri",
+        "hidden": "Peidetud",
+        "noLabel": "Ilma sildita",
+        "dynamicLogicVisible": "Paneeli nähtavuse tingimused",
+        "dynamicLogicStyled": "Stiili rakendamise tingimused",
+        "tabLabel": "Vahekaardi silt",
+        "tabBreak": "Vahekaardivahetus",
+        "noteText": "Märkuse tekst",
+        "noteStyle": "Märkuse stiil"
+    },
+    "options": {
+        "align": {
+            "left": "Vasakul",
+            "right": "Paremal"
+        },
+        "style": {
+            "default": "Vaikimisi",
+            "success": "Õnnestumine",
+            "danger": "Oht",
+            "info": "Teave",
+            "warning": "Hoiatus",
+            "primary": "Peamine"
+        }
+    },
+    "labels": {
+        "New panel": "Uus paneel",
+        "Layout": "Paigutus"
+    },
+    "messages": {
+        "alreadyExists": "Paigutus `{name}` on juba olemas.",
+        "createInfo": "Kohandatud loendipaigutusi saab kasutada seoste paneelidel.",
+        "cantBeEmpty": "Paigutus ei tohi olla tühi.",
+        "fieldsIncompatible": "Järgmised väljad ei saa olla samal paigutusel: {fields}."
+    },
+    "tooltips": {
+        "noteText": "Paneelil kuvatav tekst. Toetatud on Markdown.",
+        "tabBreak": "Alusta uut vahekaarti selle paneeli ja kõigi järgnevate paneelide jaoks kuni järgmise vahekaardivahetuseni.",
+        "noLabel": "Peida päises veeru silt.",
+        "notSortable": "Keela selle veeru järgi sortimine.",
+        "width": "Veeru laius. Soovitatav on jätta ühe veeru laius määramata. Tavaliselt sobib selleks väli *Nimi*.",
+        "sticked": "Paneel liidetakse selle kohal oleva paneeliga. Paneelide vahele ei jää tühimikku.",
+        "hiddenPanel": "Paneeli nägemiseks tuleb klõpsata nuppu „Kuva rohkem”.",
+        "panelStyle": "Paneeli värv.",
+        "dynamicLogicVisible": "Tingimuse määramisel kuvatakse paneel ainult siis, kui tingimus on täidetud.",
+        "dynamicLogicStyled": "Tingimuse täitumisel rakendatakse parameetriga *Stiil* määratud värvi.",
+        "link": "Kui ruut on märgitud, kuvatakse välja väärtus lingina kirje detailvaatele. Tavaliselt kasutatakse seda välja *Nimi* puhul."
+    }
+}

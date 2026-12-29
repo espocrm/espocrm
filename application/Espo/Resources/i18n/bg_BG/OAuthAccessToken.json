@@ -1,0 +1,27 @@
+{
+    "fields": {
+        "identifier": "Идентификатор",
+        "status": "Статус",
+        "client": "OAuth клиент",
+        "user": "Потребител",
+        "expiresAt": "Изтича на",
+        "scopes": "Обхвати"
+    },
+    "links": {
+        "client": "OAuth клиент",
+        "user": "Потребител"
+    },
+    "options": {
+        "status": {
+            "Active": "Активен",
+            "Revoked": "Анулиран",
+            "Expired": "Изтекъл"
+        }
+    },
+    "massActions": {
+        "revoke": "Анулиране"
+    },
+    "messages": {
+        "massRevokeDone": "{count} анулирани"
+    }
+}

@@ -1,0 +1,42 @@
+{
+    "labels": {
+        "Create Document": "Luo asiakirja",
+        "Details": "Tiedot"
+    },
+    "fields": {
+        "name": "Nimi",
+        "status": "Tila",
+        "file": "Tiedosto",
+        "type": "Tyyppi",
+        "publishDate": "Julkaisupäivä",
+        "expirationDate": "Vanhenemispäivä",
+        "description": "Kuvaus",
+        "accounts": "Asiakkuudet",
+        "folder": "Kansio"
+    },
+    "links": {
+        "accounts": "Asiakkuudet",
+        "opportunities": "Myyntimahdollisuudet",
+        "folder": "Kansio",
+        "leads": "Liidit",
+        "contacts": "Yhteyshenkilöt"
+    },
+    "options": {
+        "status": {
+            "Active": "Aktiivinen",
+            "Draft": "Luonnos",
+            "Expired": "Vanhentunut",
+            "Canceled": "Peruutettu"
+        },
+        "type": {
+            "Contract": "Sopimus",
+            "NDA": "Salassapitosopimus",
+            "EULA": "Loppukäyttäjän lisenssisopimus",
+            "License Agreement": "Lisenssisopimus"
+        }
+    },
+    "presetFilters": {
+        "active": "Aktiiviset",
+        "draft": "Luonnokset"
+    }
+}

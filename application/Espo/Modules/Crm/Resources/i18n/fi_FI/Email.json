@@ -1,0 +1,13 @@
+{
+    "labels": {
+        "Create Lead": "Luo liidi",
+        "Create Contact": "Luo yhteyshenkilö",
+        "Add to Contact": "Lisää yhteyshenkilölle",
+        "Add to Lead": "Lisää liidille",
+        "Create Task": "Luo tehtävä",
+        "Create Case": "Luo tukipyyntö"
+    },
+    "fields": {
+        "tasks": "Tehtävät"
+    }
+}

@@ -27,5 +27,10 @@
             "endsWith": "کے ساتھ ختم",
             "matches": "میچز (ریگ ایکسپ)"
         }
+    },
+    "fields": {
+        "localField": "مقامی فیلڈ",
+        "foreignField": "متعلقہ ریکارڈ کی فیلڈ",
+        "matchRequired": "مماثلت لازمی ہے"
     }
 }

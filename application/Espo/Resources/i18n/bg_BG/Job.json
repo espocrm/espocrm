@@ -10,6 +10,7 @@
         "scheduledJobJob": "Име на планирана задача",
         "data": "Данни",
         "targetType": "Целеви тип",
+        "targetId": "Целеви ID",
         "number": "Номер",
         "queue": "Опашка",
         "group": "Група",

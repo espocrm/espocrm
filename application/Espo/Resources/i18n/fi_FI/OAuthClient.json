@@ -1,0 +1,43 @@
+{
+    "labels": {
+        "Create OAuthClient": "Rekisteröi OAuth-asiakas"
+    },
+    "fields": {
+        "status": "Tila",
+        "clientType": "Asiakastyyppi",
+        "identifier": "Asiakastunnus",
+        "redirectUris": "Uudelleenohjauksen URI-osoitteet",
+        "scopes": "Käyttöoikeusalueet"
+    },
+    "links": {
+        "secrets": "Asiakassalaisuudet"
+    },
+    "options": {
+        "clientType": {
+            "Confidential": "Luottamuksellinen",
+            "Public": "Julkinen"
+        },
+        "status": {
+            "Active": "Aktiivinen",
+            "Inactive": "Ei aktiivinen"
+        }
+    },
+    "strings": {
+        "allow": "Salli pääsy",
+        "authorizationCodes": "Valtuutuskoodit",
+        "accessTokens": "Käyttötunnisteet",
+        "refreshTokens": "Päivitystunnisteet",
+        "revoke": "Peru käyttöoikeus"
+    },
+    "scopeDescriptions": {
+        "Global": "Pääsy kaikkeen.",
+        "GlobalAdmin": "Pääsy kaikkeen ylläpitotoimintoja lukuun ottamatta.",
+        "Admin": "Pääsy ylläpitotoimintoihin."
+    },
+    "tooltips": {
+        "scopes": "Erityiset käyttöoikeusalueet:\n\n- `Global` – Myöntää kaikki käyttöoikeusalueet lukuun ottamatta ylläpito-oikeuksia.\n- `Admin` – Myöntää ylläpito-oikeudet. Koskee vain ylläpitäjiä. Ilman tätä käyttöoikeusaluetta ylläpitäjäkään ei voi käyttää ylläpitotoimintoja."
+    },
+    "messages": {
+        "allowAccessInfo": "**{clientName}** pyytää pääsyä sovellukseen **{applicationName}** käyttäjänä *{username}*. Jos hyväksyt pyynnön, {clientName} saa alla luetellut käyttöoikeudet."
+    }
+}

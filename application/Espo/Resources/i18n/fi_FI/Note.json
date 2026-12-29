@@ -1,0 +1,67 @@
+{
+    "fields": {
+        "post": "Julkaisu",
+        "attachments": "Liitteet",
+        "targetType": "Kohde",
+        "teams": "Tiimit",
+        "users": "Käyttäjät",
+        "portals": "Portaalit",
+        "type": "Tyyppi",
+        "isGlobal": "Yleinen",
+        "isInternal": "Sisäinen (vain sisäisille käyttäjille)",
+        "isPinned": "Kiinnitetty",
+        "related": "Liittyy kohteeseen",
+        "createdByGender": "Luojan sukupuoli",
+        "data": "Tiedot",
+        "number": "Numero"
+    },
+    "filters": {
+        "all": "Kaikki",
+        "posts": "Julkaisut",
+        "updates": "Päivitykset",
+        "activity": "Toiminta"
+    },
+    "options": {
+        "targetType": {
+            "self": "Itse",
+            "users": "Käyttäjät",
+            "teams": "Tiimit",
+            "all": "Kaikki sisäiset käyttäjät",
+            "portals": "Portaalin käyttäjät"
+        },
+        "type": {
+            "Post": "Julkaisu",
+            "Create": "Luonti",
+            "CreateRelated": "Liittyvän tietueen luonti",
+            "Update": "Päivitys",
+            "Status": "Tila",
+            "Assign": "Vastuuhenkilöksi nimeäminen",
+            "Relate": "Yhdistäminen",
+            "Unrelate": "Yhteyden poistaminen",
+            "EmailReceived": "Sähköposti vastaanotettu",
+            "EmailSent": "Sähköposti lähetetty"
+        }
+    },
+    "labels": {
+        "View Posts": "Näytä julkaisut",
+        "View Attachments": "Näytä liitteet",
+        "View Activity": "Näytä toiminta",
+        "Pin": "Kiinnitä",
+        "Unpin": "Irrota",
+        "Pinned": "Kiinnitetty",
+        "Quote Reply": "Vastaa lainaten"
+    },
+    "messages": {
+        "writeMessage": "Kirjoita viestisi tähän",
+        "pinnedMaxCountExceeded": "Et voi kiinnittää enempää muistiinpanoja. Sallittu enimmäismäärä on {count}."
+    },
+    "links": {
+        "portals": "Portaalit",
+        "attachments": "Liitteet",
+        "superParent": "Ylätietueen ylätietue",
+        "related": "Liittyy kohteeseen"
+    },
+    "otherFields": {
+        "to": "Vastaanottaja"
+    }
+}

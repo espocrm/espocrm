@@ -1,0 +1,25 @@
+{
+    "fields": {
+        "hash": "Tiiviste",
+        "status": "Tila",
+        "client": "Asiakas",
+        "user": "Käyttäjä",
+        "expiresAt": "Vanhenee",
+        "redirectUri": "Uudelleenohjauksen URI",
+        "scopes": "Käyttöoikeusalueet"
+    },
+    "links": {
+        "client": "Asiakas",
+        "user": "Käyttäjä"
+    },
+    "options": {
+        "status": {
+            "Active": "Aktiivinen",
+            "Revoked": "Mitätöity",
+            "Expired": "Vanhentunut"
+        }
+    },
+    "massActions": {
+        "revoke": "Mitätöi"
+    }
+}

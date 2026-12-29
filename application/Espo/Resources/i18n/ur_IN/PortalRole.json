@@ -13,5 +13,8 @@
         "Create PortalRole": "پورٹل کا کردار بنائیں",
         "Scope Level": "رسائی کی سطح",
         "Field Level": "فیلڈ لیول"
+    },
+    "messages": {
+        "cannotRemoveWithUsers": "اس کردار سے صارفین وابستہ ہیں، اس لیے اسے حذف نہیں کیا جا سکتا۔"
     }
 }

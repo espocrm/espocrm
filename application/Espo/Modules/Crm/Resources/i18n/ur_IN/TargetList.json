@@ -2,15 +2,15 @@
     "fields": {
         "name": "نام",
         "description": "تفصیل",
-        "entryCount": "اندراج کی گنتی",
-        "optedOutCount": "گنتی کا انتخاب کیا",
+        "entryCount": "اندراجات کی تعداد",
+        "optedOutCount": "رکنیت منسوخ کرنے والوں کی تعداد",
         "campaigns": "مہمات",
         "endDate": "آخری تاریخ",
         "targetLists": "ہدف کی فہرستیں",
         "includingActionList": "بشمول",
         "excludingActionList": "چھوڑ کر",
         "targetStatus": "ہدف کی حیثیت",
-        "isOptedOut": "آپ کا انتخاب کیا گیا ہے",
+        "isOptedOut": "رکنیت منسوخ کی ہے",
         "sourceCampaign": "ماخذ مہم",
         "category": "زمرہ"
     },
@@ -19,7 +19,7 @@
         "contacts": "رابطے",
         "leads": "لیڈز",
         "campaigns": "مہمات",
-        "massEmails": "بڑے پیمانے پر ای میلز",
+        "massEmails": "اجتماعی ای میلز",
         "category": "زمرہ"
     },
     "options": {
@@ -31,14 +31,14 @@
             "Newsletter": "نیوز لیٹر"
         },
         "targetStatus": {
-            "Opted Out": "آپ کا انتخاب کیا",
+            "Opted Out": "رکنیت منسوخ کر دی",
             "Listed": "درج"
         }
     },
     "labels": {
         "Create TargetList": "ہدف کی فہرست بنائیں",
-        "Opted Out": "آپ کا انتخاب کیا",
-        "Cancel Opt-Out": "آپٹ آؤٹ منسوخ کریں",
-        "Opt-Out": "آپٹ آؤٹ"
+        "Opted Out": "رکنیت منسوخ کر دی",
+        "Cancel Opt-Out": "رکنیت بحال کریں",
+        "Opt-Out": "رکنیت منسوخ کریں"
     }
 }

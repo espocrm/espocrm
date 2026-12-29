@@ -1,0 +1,23 @@
+{
+    "modes": {
+        "month": "Kuukausi",
+        "week": "Viikko",
+        "agendaWeek": "Viikko",
+        "day": "Päivä",
+        "agendaDay": "Päivä",
+        "timeline": "Aikajana"
+    },
+    "labels": {
+        "Today": "Tänään",
+        "Create": "Luo",
+        "Shared": "Jaettu",
+        "Add User": "Lisää käyttäjä",
+        "current": "nykyinen",
+        "time": "aika",
+        "User List": "Käyttäjäluettelo",
+        "View Calendar": "Näytä kalenteri",
+        "Create Shared View": "Luo jaettu näkymä",
+        "Edit Shared View": "Muokkaa jaettua näkymää",
+        "Shared Mode Options": "Jaetun kalenterin asetukset"
+    }
+}

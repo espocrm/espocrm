@@ -1,0 +1,25 @@
+{
+    "fields": {
+        "hash": "ہیش",
+        "status": "حیثیت",
+        "client": "کلائنٹ",
+        "user": "صارف",
+        "accessToken": "رسائی ٹوکن",
+        "expiresAt": "میعاد کا اختتام"
+    },
+    "links": {
+        "accessToken": "رسائی ٹوکن",
+        "client": "کلائنٹ",
+        "user": "صارف"
+    },
+    "options": {
+        "status": {
+            "Active": "فعال",
+            "Revoked": "منسوخ شدہ",
+            "Expired": "میعاد ختم"
+        }
+    },
+    "massActions": {
+        "revoke": "منسوخ کریں"
+    }
+}

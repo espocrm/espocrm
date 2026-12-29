@@ -1,0 +1,49 @@
+{
+    "labels": {
+        "Create KnowledgeBaseArticle": "Loo artikkel",
+        "Any": "Mis tahes",
+        "Send in Email": "Saada e-postiga",
+        "Move Up": "Liiguta üles",
+        "Move Down": "Liiguta alla",
+        "Move to Top": "Liiguta algusesse",
+        "Move to Bottom": "Liiguta lõppu"
+    },
+    "fields": {
+        "name": "Nimi",
+        "status": "Olek",
+        "type": "Tüüp",
+        "attachments": "Manused",
+        "publishDate": "Avaldamiskuupäev",
+        "expirationDate": "Aegumiskuupäev",
+        "description": "Kirjeldus",
+        "body": "Sisu",
+        "categories": "Kategooriad",
+        "language": "Keel",
+        "portals": "Portaalid",
+        "bodyPlain": "Sisu lihttekstina",
+        "isHtml": "HTML"
+    },
+    "links": {
+        "cases": "Pöördumised",
+        "opportunities": "Müügivõimalused",
+        "categories": "Kategooriad",
+        "portals": "Portaalid"
+    },
+    "options": {
+        "status": {
+            "In Review": "Ülevaatamisel",
+            "Draft": "Mustand",
+            "Archived": "Arhiveeritud",
+            "Published": "Avaldatud"
+        },
+        "type": {
+            "Article": "Artikkel"
+        }
+    },
+    "tooltips": {
+        "portals": "Artikkel on saadaval ainult määratud portaalides."
+    },
+    "presetFilters": {
+        "published": "Avaldatud"
+    }
+}

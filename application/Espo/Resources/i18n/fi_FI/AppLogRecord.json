@@ -1,0 +1,15 @@
+{
+    "fields": {
+        "message": "Viesti",
+        "code": "Koodi",
+        "level": "Taso",
+        "exceptionClass": "Poikkeuksen luokka",
+        "file": "Tiedosto",
+        "line": "Rivi",
+        "requestMethod": "Pyynnön menetelmä",
+        "requestResourcePath": "Pyydetyn resurssin polku"
+    },
+    "presetFilters": {
+        "errors": "Virheet"
+    }
+}

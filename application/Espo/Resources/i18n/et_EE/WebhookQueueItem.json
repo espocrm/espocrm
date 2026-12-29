@@ -1,0 +1,22 @@
+{
+    "fields": {
+        "event": "Sündmus",
+        "webhook": "Veebihaak",
+        "target": "Sihtobjekt",
+        "data": "Andmed",
+        "status": "Olek",
+        "processedAt": "Töötlemise aeg",
+        "attempts": "Katsed",
+        "processAt": "Kavandatud töötlemisaeg"
+    },
+    "links": {
+        "webhook": "Veebihaak"
+    },
+    "options": {
+        "status": {
+            "Pending": "Ootel",
+            "Success": "Õnnestus",
+            "Failed": "Nurjunud"
+        }
+    }
+}

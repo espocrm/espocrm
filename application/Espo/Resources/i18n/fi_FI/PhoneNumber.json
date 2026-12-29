@@ -1,0 +1,11 @@
+{
+    "fields": {
+        "type": "Tyyppi",
+        "optOut": "Yhteydenottokielto",
+        "invalid": "Virheellinen",
+        "numeric": "Numeerinen arvo"
+    },
+    "presetFilters": {
+        "orphan": "Ilman liittyvää tietuetta"
+    }
+}

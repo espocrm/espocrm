@@ -1,0 +1,15 @@
+{
+    "labels": {
+        "Create CurrencyRecordRate": "ایجاد نرخ ارز"
+    },
+    "fields": {
+        "record": "واحد پول",
+        "baseCode": "پایه",
+        "date": "تاریخ",
+        "rate": "نرخ",
+        "number": "عدد"
+    },
+    "links": {
+        "record": "واحد پول"
+    }
+}

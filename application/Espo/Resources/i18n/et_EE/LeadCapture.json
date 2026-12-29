@@ -1,0 +1,65 @@
+{
+    "fields": {
+        "name": "Nimi",
+        "campaign": "Kampaania",
+        "isActive": "Aktiivne",
+        "subscribeToTargetList": "Lisa sihtrühma",
+        "subscribeContactToTargetList": "Lisa olemasolev kontakt sihtrühma",
+        "targetList": "Sihtrühm",
+        "fieldList": "Päringu andmeväljad",
+        "optInConfirmation": "Kahekordne nõusolek",
+        "optInConfirmationEmailTemplate": "Nõusoleku kinnituskirja mall",
+        "optInConfirmationLifetime": "Nõusoleku kinnitamise tähtaeg (tundides)",
+        "optInConfirmationSuccessMessage": "Pärast nõusoleku kinnitamist kuvatav tekst",
+        "leadSource": "Müügivihje allikas",
+        "apiKey": "API võti",
+        "targetTeam": "Sihtmeeskond",
+        "exampleRequestMethod": "Meetod",
+        "exampleRequestUrl": "URL",
+        "exampleRequestPayload": "Päringu sisu",
+        "exampleRequestHeaders": "Päised",
+        "createLeadBeforeOptInConfirmation": "Loo müügivihje enne kinnitamist",
+        "skipOptInConfirmationIfSubscribed": "Jäta kinnitamine vahele, kui müügivihje on juba sihtrühmas",
+        "smtpAccount": "SMTP konto",
+        "inboundEmail": "Ühine e-posti konto",
+        "duplicateCheck": "Duplikaatide kontroll",
+        "phoneNumberCountry": "Telefoni riigikood",
+        "fieldParams": "Välja parameetrid",
+        "formId": "Vormi ID",
+        "formEnabled": "Veebivorm",
+        "formUrl": "Vormi URL",
+        "formTitle": "Vormi pealkiri",
+        "formTheme": "Vormi kujundus",
+        "formSuccessText": "Pärast vormi esitamist kuvatav tekst",
+        "formText": "Vormil kuvatav tekst",
+        "formSuccessRedirectUrl": "Ümbersuunamise URL pärast vormi esitamist",
+        "formLanguage": "Vormi keel",
+        "formFrameAncestors": "Hostid, kuhu võib vormi manustada",
+        "formCaptcha": "Kasuta CAPTCHA-t"
+    },
+    "links": {
+        "targetList": "Sihtrühm",
+        "campaign": "Kampaania",
+        "optInConfirmationEmailTemplate": "Nõusoleku kinnituskirja mall",
+        "targetTeam": "Sihtmeeskond",
+        "inboundEmail": "Ühine e-posti konto",
+        "logRecords": "Logi"
+    },
+    "labels": {
+        "Create LeadCapture": "Loo sisendpunkt",
+        "Generate New API Key": "Genereeri uus API võti",
+        "Request": "Päring",
+        "Confirm Opt-In": "Kinnita nõusolek",
+        "Generate New Form ID": "Genereeri uus vormi ID",
+        "Web Form": "Veebivorm"
+    },
+    "messages": {
+        "generateApiKey": "Loo uus API võti",
+        "optInConfirmationExpired": "Nõusoleku kinnitamise link on aegunud.",
+        "optInIsConfirmed": "Nõusolek on kinnitatud."
+    },
+    "tooltips": {
+        "formCaptcha": "CAPTCHA kasutamiseks tuleb see seadistada menüüs **Haldus** > **Integratsioonid**.",
+        "optInConfirmationSuccessMessage": "Toetatud on Markdown."
+    }
+}

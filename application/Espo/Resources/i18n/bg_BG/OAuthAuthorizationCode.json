@@ -1,0 +1,25 @@
+{
+    "fields": {
+        "hash": "Хеш",
+        "status": "Статус",
+        "client": "OAuth клиент",
+        "user": "Потребител",
+        "expiresAt": "Изтича на",
+        "redirectUri": "URL за пренасочване",
+        "scopes": "Обхвати"
+    },
+    "links": {
+        "client": "OAuth клиент",
+        "user": "Потребител"
+    },
+    "options": {
+        "status": {
+            "Active": "Активен",
+            "Revoked": "Анулиран",
+            "Expired": "Изтекъл"
+        }
+    },
+    "massActions": {
+        "revoke": "Анулиране"
+    }
+}

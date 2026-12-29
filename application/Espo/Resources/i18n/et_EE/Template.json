@@ -1,0 +1,54 @@
+{
+    "fields": {
+        "name": "Nimi",
+        "body": "Sisu",
+        "entityType": "Olemitüüp",
+        "header": "Päis",
+        "footer": "Jalus",
+        "leftMargin": "Vasak veeris",
+        "topMargin": "Ülaveeris",
+        "rightMargin": "Parem veeris",
+        "bottomMargin": "Alaveeris",
+        "printFooter": "Prindi jalus",
+        "printHeader": "Prindi päis",
+        "footerPosition": "Jaluse asukoht",
+        "headerPosition": "Päise asukoht",
+        "variables": "Saadaolevad kohatäitjad",
+        "pageOrientation": "Lehe suund",
+        "pageFormat": "Paberivorming",
+        "pageWidth": "Lehe laius (mm)",
+        "pageHeight": "Lehe kõrgus (mm)",
+        "fontFace": "Kirjatüüp",
+        "title": "Pealkiri",
+        "style": "Stiil",
+        "status": "Olek",
+        "filename": "Failinimi"
+    },
+    "labels": {
+        "Create Template": "Loo mall"
+    },
+    "options": {
+        "status": {
+            "Active": "Aktiivne",
+            "Inactive": "Mitteaktiivne"
+        },
+        "pageOrientation": {
+            "Portrait": "Püstpaigutus",
+            "Landscape": "Rõhtpaigutus"
+        },
+        "pageFormat": {
+            "Custom": "Kohandatud"
+        },
+        "placeholders": {
+            "pagebreak": "Leheküljepiir",
+            "today": "Täna (kuupäev)",
+            "now": "Praegu (kuupäev ja kellaaeg)"
+        }
+    },
+    "tooltips": {
+        "body": "Vaata [dokumentatsiooni](https://docs.espocrm.com/user-guide/printing-to-pdf/#templates).\n\nMärgistuse täpseks muutmiseks kasuta koodivaadet.\n\nSiltide lisaatribuudid\n- `x-if`\n- `iterate`",
+        "filename": "Valikuline failinimi. Kohatäitjatena saab kasutada olemi atribuute.\n\nTäiendav kohatäitja\n- `{{today}}`\n\nNäide\n`Document_{{today}}_{{name}}`",
+        "footer": "Leheküljenumbri printimiseks kasuta kohatäitjat {pageNumber}.",
+        "variables": "Kopeeri vajalik kohatäitja ja kleebi see päisesse, sisusse või jalusesse."
+    }
+}

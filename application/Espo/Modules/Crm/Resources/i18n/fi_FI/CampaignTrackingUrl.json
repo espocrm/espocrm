@@ -1,0 +1,25 @@
+{
+    "fields": {
+        "url": "URL-osoite",
+        "action": "Toiminto",
+        "urlToUse": "URL-osoitteen tilalle lisättävä koodi",
+        "message": "Viesti",
+        "campaign": "Kampanja"
+    },
+    "links": {
+        "campaign": "Kampanja"
+    },
+    "labels": {
+        "Create CampaignTrackingUrl": "Luo seurantaosoite"
+    },
+    "options": {
+        "action": {
+            "Redirect": "Ohjaa uudelleen",
+            "Show Message": "Näytä viesti"
+        }
+    },
+    "tooltips": {
+        "url": "Vastaanottaja ohjataan tähän osoitteeseen, kun hän avaa linkin.",
+        "message": "Viesti näytetään vastaanottajalle, kun hän avaa linkin. Markdown-muotoilua tuetaan."
+    }
+}

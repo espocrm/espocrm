@@ -1,0 +1,40 @@
+{
+    "fields": {
+        "name": "Nimi",
+        "status": "Olek",
+        "isHtml": "HTML",
+        "body": "Sisu",
+        "subject": "Teema",
+        "attachments": "Manused",
+        "oneOff": "Ühekordne",
+        "category": "Kategooria",
+        "insertField": "Kohatäitjad"
+    },
+    "labels": {
+        "Create EmailTemplate": "Loo e-kirjamall",
+        "Info": "Teave",
+        "Available placeholders": "Saadaolevad kohatäitjad"
+    },
+    "options": {
+        "status": {
+            "Active": "Aktiivne",
+            "Inactive": "Mitteaktiivne"
+        }
+    },
+    "messages": {
+        "infoText": "Saadaolevad kohatäitjad\n\n{optOutUrl} &#8211; tellimusest loobumise lingi URL\n\n{optOutLink} &#8211; tellimusest loobumise link."
+    },
+    "tooltips": {
+        "oneOff": "Märgi see ruut, kui kavatsed malli kasutada vaid korra, näiteks masspostituseks."
+    },
+    "presetFilters": {
+        "actual": "Aktiivne"
+    },
+    "placeholderTexts": {
+        "today": "Tänane kuupäev",
+        "now": "Praegune kuupäev ja kellaaeg",
+        "currentYear": "Käesolev aasta",
+        "optOutUrl": "Tellimusest loobumise lingi URL",
+        "optOutLink": "tellimusest loobumise link"
+    }
+}

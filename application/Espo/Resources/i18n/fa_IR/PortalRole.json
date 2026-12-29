@@ -1,4 +1,10 @@
 {
+    "fields": {
+        "exportPermission": "مجوز برون‌بری",
+        "massUpdatePermission": "مجوز به‌روزرسانی گروهی",
+        "data": "داده",
+        "fieldData": "داده‌های فیلد"
+    },
     "links": {
         "users": "کاربران"
     },
@@ -7,5 +13,8 @@
         "Create PortalRole": "ایجاد نقش پورتال",
         "Scope Level": "سطح دامنه",
         "Field Level": "سطح فیلد"
+    },
+    "messages": {
+        "cannotRemoveWithUsers": "این نقش به کاربران اختصاص دارد و نمی‌توان آن را حذف کرد."
     }
 }

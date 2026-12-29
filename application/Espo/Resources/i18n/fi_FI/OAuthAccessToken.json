@@ -1,0 +1,27 @@
+{
+    "fields": {
+        "identifier": "Tunniste",
+        "status": "Tila",
+        "client": "Asiakas",
+        "user": "Käyttäjä",
+        "expiresAt": "Vanhenee",
+        "scopes": "Käyttöoikeusalueet"
+    },
+    "links": {
+        "client": "Asiakas",
+        "user": "Käyttäjä"
+    },
+    "options": {
+        "status": {
+            "Active": "Aktiivinen",
+            "Revoked": "Mitätöity",
+            "Expired": "Vanhentunut"
+        }
+    },
+    "massActions": {
+        "revoke": "Mitätöi"
+    },
+    "messages": {
+        "massRevokeDone": "Mitätöity {count}"
+    }
+}

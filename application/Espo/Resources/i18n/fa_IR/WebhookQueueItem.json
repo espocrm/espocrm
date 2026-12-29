@@ -1,0 +1,22 @@
+{
+    "fields": {
+        "event": "رویداد",
+        "webhook": "وب‌هوک",
+        "target": "هدف",
+        "data": "داده",
+        "status": "وضعیت",
+        "processedAt": "زمان پردازش",
+        "attempts": "تلاش‌ها",
+        "processAt": "زمان مقرر پردازش"
+    },
+    "links": {
+        "webhook": "وب‌هوک"
+    },
+    "options": {
+        "status": {
+            "Pending": "در حال بررسی",
+            "Success": "موفقیت",
+            "Failed": "ناموفق"
+        }
+    }
+}

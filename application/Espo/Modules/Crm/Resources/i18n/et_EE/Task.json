@@ -1,0 +1,56 @@
+{
+    "fields": {
+        "name": "Nimi",
+        "parent": "Ülemkirje",
+        "status": "Olek",
+        "dateStart": "Algus",
+        "dateEnd": "Tähtaeg",
+        "dateStartDate": "Alguskuupäev (kogu päev)",
+        "dateEndDate": "Lõppkuupäev (kogu päev)",
+        "priority": "Prioriteet",
+        "description": "Kirjeldus",
+        "isOverdue": "Tähtaeg ületatud",
+        "account": "Ettevõte",
+        "dateCompleted": "Lõpetamise kuupäev",
+        "attachments": "Manused",
+        "reminders": "Meeldetuletused",
+        "contact": "Kontakt",
+        "originalEmail": "Algne e-kiri"
+    },
+    "links": {
+        "attachments": "Manused",
+        "account": "Ettevõte",
+        "contact": "Kontakt",
+        "email": "E-kiri"
+    },
+    "options": {
+        "status": {
+            "Not Started": "Alustamata",
+            "Started": "Alustatud",
+            "Completed": "Lõpetatud",
+            "Canceled": "Tühistatud",
+            "Deferred": "Edasi lükatud"
+        },
+        "priority": {
+            "Low": "Madal",
+            "Normal": "Tavaline",
+            "High": "Kõrge",
+            "Urgent": "Kiireloomuline"
+        }
+    },
+    "labels": {
+        "Create Task": "Loo ülesanne",
+        "Complete": "Märgi lõpetatuks",
+        "overdue": "tähtaeg ületatud"
+    },
+    "presetFilters": {
+        "actual": "Avatud",
+        "completed": "Lõpetatud",
+        "deferred": "Edasi lükatud",
+        "todays": "Tänased",
+        "overdue": "Tähtaeg ületatud"
+    },
+    "nameOptions": {
+        "replyToEmail": "Vasta e-kirjale"
+    }
+}

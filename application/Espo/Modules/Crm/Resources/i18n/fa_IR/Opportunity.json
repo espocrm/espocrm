@@ -5,21 +5,26 @@
         "stage": "مرحله",
         "amount": "مقدار",
         "probability": "احتمال٪",
-        "leadSource": "منبع لید",
+        "leadSource": "منبع سرنخ",
         "doNotCall": "تماس نگیر",
         "closeDate": "تاریخ بستن",
-        "contacts": "مخاطب ها",
+        "contacts": "مخاطبان",
+        "contact": "مخاطب اصلی",
         "description": "توضیحات",
+        "amountConverted": "مبلغ (تبدیل‌شده)",
+        "amountWeightedConverted": "مبلغ وزنی",
         "campaign": "کمپین",
-        "originalLead": "لید اصلی",
+        "originalLead": "سرنخ اصلی",
         "amountCurrency": "مقدار پول",
-        "contactRole": "نقش مخاطب"
+        "contactRole": "نقش مخاطب",
+        "lastStage": "آخرین مرحله"
     },
     "links": {
-        "contacts": "مخاطب ها",
+        "contacts": "مخاطبان",
+        "contact": "مخاطب اصلی",
         "documents": "اسناد",
         "campaign": "کمپین",
-        "originalLead": "لید اصلی"
+        "originalLead": "سرنخ اصلی"
     },
     "options": {
         "stage": {

@@ -177,7 +177,7 @@
         "moveToTrash": "Преместване в кошчето",
         "moveToFolder": "Премести в папка",
         "moveToArchive": "Архивиране",
-        "retrieveFromTrash": "Премахване от кошчето"
+        "retrieveFromTrash": "Връщане от кошчето"
     },
     "otherFields": {
         "file": "Файл"

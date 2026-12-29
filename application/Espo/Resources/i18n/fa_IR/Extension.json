@@ -1,15 +1,17 @@
 {
     "fields": {
         "name": "نام",
-        "version": "ورژن",
+        "version": "نسخه",
         "description": "توضیحات",
-        "isInstalled": "نصب شد"
+        "isInstalled": "نصب شد",
+        "checkVersionUrl": "نشانی بررسی نسخه‌های جدید"
     },
     "labels": {
         "Uninstall": "لغو نصب",
         "Install": "نصب"
     },
     "messages": {
-        "uninstalled": "افزونه {نام} حذف شده است"
+        "uninstalled": "افزونهٔ {name} حذف شد",
+        "fileExceedsMaxUploadSize": "اندازهٔ فایل از سقف مجاز بارگذاری ({maxSize}) بیشتر است. مقدار `post_max_size` را افزایش دهید یا افزونه را از خط فرمان نصب کنید."
     }
 }

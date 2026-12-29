@@ -1,0 +1,26 @@
+{
+    "fields": {
+        "enabled": "Lubatud",
+        "clientId": "Kliendi ID",
+        "clientSecret": "Kliendi saladus",
+        "redirectUri": "Ümbersuunamise URI",
+        "apiKey": "API võti",
+        "siteKey": "Saidi võti",
+        "secretKey": "Salajane võti",
+        "scoreThreshold": "Punktisumma lävend",
+        "mapId": "Kaardi ID"
+    },
+    "titles": {
+        "GoogleMaps": "Google Maps",
+        "GoogleReCaptcha": "Google reCAPTCHA"
+    },
+    "messages": {
+        "selectIntegration": "Vali menüüst integratsioon.",
+        "noIntegrations": "Ühtegi integratsiooni pole saadaval."
+    },
+    "help": {
+        "GoogleReCaptcha": "Hangi saidi võti ja salajane võti [Google’ilt](https://www.google.com/recaptcha/).",
+        "Google": "**Hangi OAuth 2.0 autentimisandmed Google’i arendajakonsoolist.**\n\nAva [Google’i arendajakonsool](https://console.developers.google.com/project), et hankida OAuth 2.0 autentimisandmed, sealhulgas kliendi ID ja kliendi saladus, mida kasutavad nii Google kui ka EspoCRM.",
+        "GoogleMaps": "Hangi API võti [siit](https://developers.google.com/maps/documentation/javascript/get-api-key)."
+    }
+}

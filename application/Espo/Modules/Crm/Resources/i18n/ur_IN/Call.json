@@ -1,51 +1,51 @@
 {
     "fields": {
         "name": "نام",
-        "parent": "والدین",
+        "parent": "مرکزی ریکارڈ",
         "status": "حیثیت",
-        "dateStart": "تاریخ شروع",
-        "dateEnd": "تاریخ اختتام",
+        "dateStart": "آغاز کی تاریخ",
+        "dateEnd": "اختتامی تاریخ",
         "direction": "سمت",
         "duration": "دورانیہ",
         "description": "تفصیل",
         "users": "صارفین",
         "contacts": "رابطے",
         "leads": "لیڈز",
-        "reminders": "یاد دہانی",
+        "reminders": "یاد دہانیاں",
         "account": "اکاؤنٹ",
         "acceptanceStatus": "قبولیت کی حیثیت",
-        "uid": "uid"
+        "uid": "UID"
     },
     "options": {
         "status": {
             "Planned": "منصوبہ بند",
-            "Held": "منعقد",
-            "Not Held": "نہیں رکھا گیا"
+            "Held": "کال ہوئی",
+            "Not Held": "کال نہیں ہوئی"
         },
         "direction": {
-            "Outbound": "آؤٹ باؤنڈ",
-            "Inbound": "باؤنڈ"
+            "Outbound": "کی گئی کال",
+            "Inbound": "موصولہ کال"
         },
         "acceptanceStatus": {
             "None": "کوئی نہیں",
             "Accepted": "قبول",
             "Declined": "انکار کردیا",
-            "Tentative": "عارضی"
+            "Tentative": "غیر یقینی"
         }
     },
     "massActions": {
-        "setHeld": "سیٹ کیا گیا",
-        "setNotHeld": "سیٹ نہیں ہوا"
+        "setHeld": "«کال ہوئی» نشان زد کریں",
+        "setNotHeld": "«کال نہیں ہوئی» نشان زد کریں"
     },
     "labels": {
         "Create Call": "کال بنائیں",
-        "Set Held": "سیٹ کیا گیا",
-        "Set Not Held": "سیٹ نہیں ہوا",
+        "Set Held": "«کال ہوئی» نشان زد کریں",
+        "Set Not Held": "«کال نہیں ہوئی» نشان زد کریں",
         "Send Invitations": "دعوت نامے بھیجیں"
     },
     "presetFilters": {
         "planned": "منصوبہ بند",
-        "held": "منعقد",
-        "todays": "آج کی بات ہے"
+        "held": "کال ہوئی",
+        "todays": "آج کی"
     }
 }

@@ -16,7 +16,7 @@
         "dateStartDate": "Начална дата (цял ден)",
         "dateEndDate": "Крайна дата (цял ден)",
         "isAllDay": "Цял ден",
-        "sourceEmail": "Източник на имейла",
+        "sourceEmail": "Изходен имейл",
         "joinUrl": "URL адрес за присъединяване",
         "externalService": "Онлайн местоположение"
     },
@@ -40,7 +40,7 @@
     "labels": {
         "Create Meeting": "Създаване на среща",
         "Set Held": "Задай като състояла се",
-        "Set Not Held": "Задай като състояла се",
+        "Set Not Held": "Задай като несъстояла се",
         "Send Invitations": "Изпращането на покани",
         "Send Cancellation": "Изпрати Отказ",
         "on time": "на време",

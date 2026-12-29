@@ -1,7 +1,7 @@
 {
     "fields": {
         "name": "نام",
-        "parent": "والدین",
+        "parent": "والد",
         "status": "وضعیت",
         "dateStart": "تاریخ شروع",
         "dateEnd": "تاریخ پایان",
@@ -9,11 +9,12 @@
         "duration": "مدت زمان",
         "description": "شرح",
         "users": "کاربران",
-        "contacts": "مخاطب ها",
-        "leads": "لیدها(سرنخ های فروش)",
-        "reminders": "یادآوری ها",
+        "contacts": "مخاطبان",
+        "leads": "سرنخ‌ها",
+        "reminders": "یادآوری‌ها",
         "account": "حساب",
-        "acceptanceStatus": "وضعیت پذیرش"
+        "acceptanceStatus": "وضعیت پذیرش",
+        "uid": "شناسهٔ یکتا"
     },
     "options": {
         "status": {
@@ -40,7 +41,7 @@
         "Create Call": "ایجاد تماس",
         "Set Held": "تنظیم برگذاری",
         "Set Not Held": "تنظیم عدم برگذاری",
-        "Send Invitations": "ارسال دعوت نامه ها"
+        "Send Invitations": "ارسال دعوت نامه‌ها"
     },
     "presetFilters": {
         "planned": "برنامه ریزی شده",

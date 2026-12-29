@@ -2,7 +2,7 @@
     "messages": {
         "infoMention": "قسم **@صارف نام ** پوسٹ میں صارف کا ذکر کرنے کے لئے۔",
         "infoSyntax": "دستیاب مارک ڈاون نحو",
-        "couldNotAddFollowerUserHasNoAccessToStream": "پیروکاروں میں صارف کو '{صارف نام}' شامل نہیں کرسکا۔ صارف کے پاس ریکارڈ تک 'اسٹریم' رسائی نہیں ہے۔"
+        "couldNotAddFollowerUserHasNoAccessToStream": "صارف «{userName}» کو فالوورز میں شامل نہیں کیا جا سکا۔ صارف کو اس ریکارڈ کی اسٹریم تک رسائی حاصل نہیں ہے۔"
     },
     "syntaxItems": {
         "code": "کوڈ",

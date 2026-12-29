@@ -1,0 +1,24 @@
+{
+    "labels": {
+        "Check Syntax": "Tarkista syntaksi",
+        "Run": "Suorita"
+    },
+    "fields": {
+        "target": "Kohde",
+        "targetType": "Kohteen tyyppi",
+        "script": "Skripti",
+        "output": "Tuloste",
+        "error": "Virhe"
+    },
+    "messages": {
+        "runSuccess": "Suoritus onnistui.",
+        "runError": "Virhe.",
+        "checkSyntaxSuccess": "Syntaksi on oikein.",
+        "checkSyntaxError": "Syntaksivirhe.",
+        "emptyScript": "Skripti on tyhjä.",
+        "checkSyntaxErrorPosition": "Rivi: `{line}`\nSarake: `{column}`"
+    },
+    "tooltips": {
+        "output": "Tulosta arvoja funktiolla `output\\printLine`."
+    }
+}

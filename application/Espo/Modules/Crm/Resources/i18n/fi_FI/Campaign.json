@@ -1,0 +1,90 @@
+{
+    "fields": {
+        "name": "Nimi",
+        "description": "Kuvaus",
+        "status": "Tila",
+        "type": "Tyyppi",
+        "startDate": "Alkamispäivä",
+        "endDate": "Päättymispäivä",
+        "targetLists": "Kohdeluettelot",
+        "excludingTargetLists": "Pois jätettävät kohdeluettelot",
+        "sentCount": "Lähetetty",
+        "openedCount": "Avattu",
+        "clickedCount": "Napsautettu",
+        "optedOutCount": "Tilaus peruutettu",
+        "bouncedCount": "Palautunut",
+        "optedInCount": "Tilaus vahvistettu",
+        "hardBouncedCount": "Pysyvästi epäonnistuneet toimitukset",
+        "softBouncedCount": "Tilapäisesti epäonnistuneet toimitukset",
+        "leadCreatedCount": "Luodut liidit",
+        "revenue": "Tuotot",
+        "revenueConverted": "Tuotot (muunnettu)",
+        "budget": "Budjetti",
+        "budgetConverted": "Budjetti (muunnettu)",
+        "budgetCurrency": "Budjetin valuutta",
+        "contactsTemplate": "Yhteyshenkilöiden malli",
+        "leadsTemplate": "Liidien malli",
+        "accountsTemplate": "Asiakkuuksien malli",
+        "usersTemplate": "Käyttäjien malli",
+        "mailMergeOnlyWithAddress": "Ohita tietueet, joista puuttuu osoite"
+    },
+    "links": {
+        "targetLists": "Kohdeluettelot",
+        "excludingTargetLists": "Pois jätettävät kohdeluettelot",
+        "accounts": "Asiakkuudet",
+        "contacts": "Yhteyshenkilöt",
+        "leads": "Liidit",
+        "opportunities": "Myyntimahdollisuudet",
+        "campaignLogRecords": "Loki",
+        "massEmails": "Joukkosähköpostit",
+        "trackingUrls": "Seurantaosoitteet",
+        "contactsTemplate": "Yhteyshenkilöiden malli",
+        "leadsTemplate": "Liidien malli",
+        "accountsTemplate": "Asiakkuuksien malli",
+        "usersTemplate": "Käyttäjien malli"
+    },
+    "options": {
+        "type": {
+            "Email": "Sähköposti",
+            "Informational Email": "Tiedote sähköpostitse",
+            "Web": "Verkko",
+            "Television": "Televisio",
+            "Radio": "Radio",
+            "Newsletter": "Uutiskirje",
+            "Mail": "Kirjeposti"
+        },
+        "status": {
+            "Planning": "Suunnittelu",
+            "Active": "Aktiivinen",
+            "Inactive": "Ei aktiivinen",
+            "Complete": "Valmis"
+        }
+    },
+    "labels": {
+        "Create Campaign": "Luo kampanja",
+        "Target Lists": "Kohdeluettelot",
+        "Statistics": "Tilastot",
+        "hard": "pysyvä",
+        "soft": "tilapäinen",
+        "Unsubscribe": "Peruuta tilaus",
+        "Mass Emails": "Joukkosähköpostit",
+        "Email Templates": "Sähköpostimallit",
+        "Unsubscribe again": "Peruuta tilaus uudelleen",
+        "Subscribe again": "Tilaa uudelleen",
+        "Create Target List": "Luo kohdeluettelo",
+        "Mail Merge": "Yhdistämistulostus",
+        "Generate Mail Merge PDF": "Luo yhdistämistoiminnolla PDF-tiedosto"
+    },
+    "presetFilters": {
+        "active": "Aktiiviset"
+    },
+    "messages": {
+        "cannotChangeType": "Tyyppiä ei voi muuttaa.",
+        "unsubscribed": "Sinut on poistettu postituslistaltamme.",
+        "subscribedAgain": "Olet liittynyt uudelleen postituslistalle."
+    },
+    "tooltips": {
+        "targetLists": "Kohteet, joille viestit lähetetään.",
+        "excludingTargetLists": "Kohteet, joille viestejä ei lähetetä."
+    }
+}

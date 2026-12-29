@@ -8,7 +8,7 @@
     "fields": {
         "name": "Име",
         "emailAddress": "Електронна поща",
-        "title": "Заглавие",
+        "title": "Длъжност",
         "website": "Уебсайт",
         "phoneNumber": "Телефон",
         "accountName": "Име на клиента",
@@ -25,7 +25,7 @@
         "convertedAt": "Конвертирана на",
         "campaign": "Кампания",
         "targetLists": "Целеви списъци",
-        "targetList": "Целева списък",
+        "targetList": "Целеви списък",
         "industry": "Промишленост",
         "acceptanceStatus": "Статус за приемане",
         "opportunityAmountCurrency": "Валута на сумата в сделката",

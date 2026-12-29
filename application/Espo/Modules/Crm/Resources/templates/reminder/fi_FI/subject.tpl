@@ -1,0 +1,1 @@
+Muistutus: {{{entityTypeLowerFirst}}} ”{{{name}}}”

@@ -1,0 +1,29 @@
+{
+    "fields": {
+        "name": "Nimi",
+        "status": "Olek",
+        "target": "Saaja",
+        "sentAt": "Saatmiskuupäev",
+        "attemptCount": "Katsed",
+        "emailAddress": "E-posti aadress",
+        "massEmail": "Masspostitus",
+        "isTest": "Test"
+    },
+    "links": {
+        "target": "Saaja",
+        "massEmail": "Masspostitus"
+    },
+    "options": {
+        "status": {
+            "Pending": "Ootel",
+            "Sent": "Saadetud",
+            "Failed": "Nurjunud",
+            "Sending": "Saatmisel"
+        }
+    },
+    "presetFilters": {
+        "pending": "Ootel",
+        "sent": "Saadetud",
+        "failed": "Nurjunud"
+    }
+}

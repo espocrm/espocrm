@@ -1,0 +1,30 @@
+{
+    "fields": {
+        "user": "Kasutaja",
+        "action": "Toiming",
+        "createdAt": "Kuupäev",
+        "userType": "Kasutaja tüüp",
+        "target": "Sihtobjekt",
+        "targetType": "Sihtobjekti tüüp",
+        "authToken": "Autentimisluba",
+        "ipAddress": "IP-aadress",
+        "authLogRecord": "Autentimislogi kirje"
+    },
+    "links": {
+        "authToken": "Autentimisluba",
+        "authLogRecord": "Autentimislogi kirje",
+        "user": "Kasutaja",
+        "target": "Sihtobjekt"
+    },
+    "presetFilters": {
+        "onlyMy": "Ainult minu"
+    },
+    "options": {
+        "action": {
+            "read": "Lugemine",
+            "update": "Uuendamine",
+            "delete": "Kustutamine",
+            "create": "Loomine"
+        }
+    }
+}

@@ -1,0 +1,13 @@
+{
+    "fields": {
+        "event": "Tapahtuma",
+        "target": "Kohde",
+        "data": "Tiedot",
+        "isProcessed": "Käsitelty",
+        "user": "Käyttäjä"
+    },
+    "links": {
+        "target": "Kohde",
+        "user": "Käyttäjä"
+    }
+}

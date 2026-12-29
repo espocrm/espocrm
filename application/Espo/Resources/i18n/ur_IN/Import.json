@@ -27,7 +27,7 @@
         "Header Row Value": "ہیڈر قطار کی قیمت",
         "Field": "فیلڈ",
         "What to Import?": "کیا درآمد کریں؟",
-        "Entity Type": "ہستی کی قسم",
+        "Entity Type": "اینٹٹی کی قسم",
         "What to do?": "کیا کرنا ہے؟",
         "Parameters": "پیرامیٹرز",
         "Header Row": "ہیڈر قطار",
@@ -76,7 +76,7 @@
     },
     "fields": {
         "file": "فائل",
-        "entityType": "ہستی کی قسم",
+        "entityType": "اینٹٹی کی قسم",
         "imported": "درآمد شدہ ریکارڈ",
         "duplicates": "ڈپلیکیٹ ریکارڈز",
         "updated": "تازہ ترین ریکارڈ",

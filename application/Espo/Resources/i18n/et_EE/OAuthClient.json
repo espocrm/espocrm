@@ -1,0 +1,43 @@
+{
+    "labels": {
+        "Create OAuthClient": "Registreeri OAuthi klient"
+    },
+    "fields": {
+        "status": "Olek",
+        "clientType": "Kliendi tüüp",
+        "identifier": "Kliendi ID",
+        "redirectUris": "Ümbersuunamise URI-d",
+        "scopes": "Pääsuõigused"
+    },
+    "links": {
+        "secrets": "Kliendi saladused"
+    },
+    "options": {
+        "clientType": {
+            "Confidential": "Konfidentsiaalne",
+            "Public": "Avalik"
+        },
+        "status": {
+            "Active": "Aktiivne",
+            "Inactive": "Mitteaktiivne"
+        }
+    },
+    "strings": {
+        "allow": "Luba juurdepääs",
+        "authorizationCodes": "Autoriseerimiskoodid",
+        "accessTokens": "Pääsuload",
+        "refreshTokens": "Värskendusload",
+        "revoke": "Tühista"
+    },
+    "scopeDescriptions": {
+        "Global": "Täielik juurdepääs.",
+        "GlobalAdmin": "Täielik juurdepääs (v.a haldusfunktsioonid).",
+        "Admin": "Juurdepääs haldusfunktsioonidele."
+    },
+    "tooltips": {
+        "scopes": "Eriõigused\n\n- `Global` – annab kõik õigused peale haldusõiguste.\n- `Admin` – haldusõigused. Kehtib ainult administraatoritele. Kui administraatoril see õigus puudub, ei saa ta haldusfunktsioone kasutada."
+    },
+    "messages": {
+        "allowAccessInfo": "**{clientName}** soovib pääseda rakendusse **{applicationName}** kasutajana *{username}*. Kui annad juurdepääsu, saab {clientName} allpool loetletud õigused."
+    }
+}

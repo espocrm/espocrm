@@ -1,0 +1,31 @@
+{
+    "labels": {
+        "Create WorkingTimeRange": "Luo poikkeus",
+        "Calendars": "Kalenterit"
+    },
+    "fields": {
+        "timeRanges": "Aikataulu",
+        "dateStart": "Alkamisaika",
+        "dateEnd": "Päättymisaika",
+        "type": "Tyyppi",
+        "calendars": "Kalenterit",
+        "users": "Käyttäjät"
+    },
+    "links": {
+        "calendars": "Kalenterit",
+        "users": "Käyttäjät"
+    },
+    "options": {
+        "type": {
+            "Non-working": "Vapaa-aika",
+            "Working": "Työaika"
+        }
+    },
+    "presetFilters": {
+        "actual": "Ajankohtaiset"
+    },
+    "tooltips": {
+        "calendars": "Kalenterit, joita poikkeus koskee. Poikkeus koskee kaikkia valittujen kalenterien käyttäjiä.\n\nJätä kenttä tyhjäksi, jos haluat poikkeuksen koskevan vain tiettyjä käyttäjiä.",
+        "users": "Käyttäjät, joita poikkeus koskee."
+    }
+}

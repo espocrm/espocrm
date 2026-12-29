@@ -1,0 +1,54 @@
+{
+    "fields": {
+        "name": "Nimi",
+        "body": "Sisältö",
+        "entityType": "Entiteettityyppi",
+        "header": "Ylätunniste",
+        "footer": "Alatunniste",
+        "leftMargin": "Vasen marginaali",
+        "topMargin": "Ylämarginaali",
+        "rightMargin": "Oikea marginaali",
+        "bottomMargin": "Alamarginaali",
+        "printFooter": "Tulosta alatunniste",
+        "printHeader": "Tulosta ylätunniste",
+        "footerPosition": "Alatunnisteen sijainti",
+        "headerPosition": "Ylätunnisteen sijainti",
+        "variables": "Käytettävissä olevat paikkamerkit",
+        "pageOrientation": "Sivun suunta",
+        "pageFormat": "Paperikoko",
+        "pageWidth": "Sivun leveys (mm)",
+        "pageHeight": "Sivun korkeus (mm)",
+        "fontFace": "Fontti",
+        "title": "Otsikko",
+        "style": "Tyyli",
+        "status": "Tila",
+        "filename": "Tiedostonimi"
+    },
+    "labels": {
+        "Create Template": "Luo malli"
+    },
+    "options": {
+        "status": {
+            "Active": "Aktiivinen",
+            "Inactive": "Ei aktiivinen"
+        },
+        "pageOrientation": {
+            "Portrait": "Pysty",
+            "Landscape": "Vaaka"
+        },
+        "pageFormat": {
+            "Custom": "Mukautettu"
+        },
+        "placeholders": {
+            "pagebreak": "Sivunvaihto",
+            "today": "Tänään (päivämäärä)",
+            "now": "Nyt (päivämäärä ja kellonaika)"
+        }
+    },
+    "tooltips": {
+        "body": "Katso [ohjeet](https://docs.espocrm.com/user-guide/printing-to-pdf/#templates).\n\nKäytä koodinäkymää merkintöjen tarkkaan muokkaamiseen.\n\nTunnisteiden lisäattribuutit:\n- `x-if`\n- `iterate`",
+        "filename": "Valinnainen tiedostonimi. Entiteetin attribuutteja voi käyttää paikkamerkkeinä.\n\nLisäpaikkamerkki:\n- `{{today}}`\n\nEsimerkki:\n`Asiakirja_{{today}}_{{name}}`",
+        "footer": "Tulosta sivunumero paikkamerkillä {pageNumber}.",
+        "variables": "Kopioi tarvittava paikkamerkki ja liitä se ylätunnisteeseen, sisältöön tai alatunnisteeseen."
+    }
+}

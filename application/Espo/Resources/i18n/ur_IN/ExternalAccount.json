@@ -6,6 +6,6 @@
         "Connected": "منسلک"
     },
     "messages": {
-        "externalAccountNoConnectDisabled": "انضمام کے لئے بیرونی اکاؤنٹ '{انضمام}' کو مربوط کرنے کے قابل نہ ہونے کی وجہ سے غیر فعال کردیا گیا ہے۔"
+        "externalAccountNoConnectDisabled": "رابطہ قائم نہ ہونے کی وجہ سے «{integration}» کے لیے بیرونی اکاؤنٹ غیر فعال کر دیا گیا ہے۔"
     }
 }

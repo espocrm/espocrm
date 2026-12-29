@@ -1,0 +1,13 @@
+{
+    "labels": {
+        "Create PipelineStage": "Luo vaihe"
+    },
+    "fields": {
+        "order": "Järjestys",
+        "pipeline": "Myyntiputki",
+        "mappedStatus": "Vastaava tila"
+    },
+    "links": {
+        "pipeline": "Myyntiputki"
+    }
+}

@@ -7,10 +7,11 @@
         "assignToUser": "اختصاص به کاربر",
         "host": "میزبان",
         "username": "نام کاربری",
-        "password": "پسورد",
+        "password": "گذرواژه",
         "port": "پورت",
-        "monitoredFolders": "پوشه های نظارت شده",
+        "monitoredFolders": "پوشه‌های نظارت شده",
         "trashFolder": "پوشه سطل زباله",
+        "security": "امنیت",
         "createCase": "ایجاد مورد",
         "reply": "پاسخ خودکار",
         "caseDistribution": "توزیع مورد",
@@ -19,30 +20,53 @@
         "replyToAddress": "پاسخ به آدرس",
         "replyFromName": "پاسخ از نام",
         "targetUserPosition": "موقعیت کاربر هدف",
+        "fetchSince": "دریافت از زمان",
         "addAllTeamUsers": "برای همه کاربران تیم",
-        "teams": "تیم ها",
+        "teams": "تیم‌ها",
         "sentFolder": "ارسال پوشه",
         "storeSentEmails": "ذخیره‌ی ایمیل‌های ارسال شده",
+        "keepFetchedEmailsUnread": "نگهداری تمامی ایمیل‌های دریافتی به صورت خوانده نشده",
+        "connectedAt": "زمان اتصال",
+        "excludeFromReply": "حذف از گیرندگان پاسخ",
+        "useImap": "دریافت ایمیل‌ها",
         "useSmtp": "استفاده از SMTP",
+        "smtpHost": "میزبان SMTP",
+        "smtpPort": "درگاه SMTP",
+        "smtpAuth": "احراز هویت SMTP",
+        "smtpSecurity": "امنیت SMTP",
+        "smtpAuthMechanism": "سازوکار احراز هویت SMTP",
+        "smtpUsername": "نام کاربری SMTP",
+        "smtpPassword": "گذرواژهٔ SMTP",
         "fromName": "از نام",
-        "smtpIsShared": "SMTP به اشتراک گذاشته می شود",
-        "smtpIsForMassEmail": "SMTP برای Mass Email است"
+        "smtpIsShared": "SMTP به اشتراک گذاشته می‌شود",
+        "smtpIsForMassEmail": "SMTP برای Mass Email است",
+        "groupEmailFolder": "پوشهٔ ایمیل گروهی",
+        "isSystem": "سیستم است"
     },
     "tooltips": {
-        "reply": "با ارسال ایمیل اعلان،فرستندگان را مطلع کنید که ایمیل های آنها دریافت شده است.\n\n  فقط یک ایمیل برای یک گیرنده خاص طی یک دوره زمانی خاص برای جلوگیری از loop ارسال می شود.",
-        "createCase": "به طور خودکار از ایمیل های دریافتی ایجاد کنید",
+        "isSystem": "این حساب ایمیل سیستم است.",
+        "useSmtp": "امکان ارسال ایمیل.",
+        "reply": "با ارسال ایمیل اعلان،فرستندگان را مطلع کنید که ایمیل‌های آنها دریافت شده است.\n\n  فقط یک ایمیل برای یک گیرنده خاص طی یک دوره زمانی خاص برای جلوگیری از loop ارسال می‌شود.",
+        "createCase": "به طور خودکار از ایمیل‌های دریافتی ایجاد کنید",
         "replyToAddress": "آدرس ایمیل این صندوق پستی را برای ارسال پاسخ ارسال کنید.",
         "caseDistribution": "چگونگی تخصیص موارد. به طور مستقیم به کاربر اختصاص داده شود  یا در تیم",
         "assignToUser": "مواردی که به کاربر اختصاص خواهد یافت",
-        "monitoredFolders": "پوشه های چندگانه باید با کاما جدا شوند.",
-        "smtpIsShared": "در صورت بررسی، کاربران قادر خواهند بود ایمیل ها را با استفاده از این SMTP ارسال کنند. دسترسی توسط رول ها از طریق اجازه دسترسی به حساب ایمیل گروه کنترل می شود.",
+        "team": "تیمی که پرونده‌ها به آن تخصیص می‌یابند.",
+        "teams": "تیم‌هایی که ایمیل‌ها به آن‌ها تخصیص می‌یابند.",
+        "targetUserPosition": "پرونده‌ها بین کاربران دارای سمت تعیین‌شده توزیع می‌شوند.",
+        "addAllTeamUsers": "ایمیل‌ها در صندوق ورودی همهٔ کاربران تیم‌های مشخص‌شده نمایش داده می‌شوند.",
+        "monitoredFolders": "پوشه‌های چندگانه باید با کاما جدا شوند.",
+        "smtpIsShared": "در صورت بررسی، کاربران قادر خواهند بود ایمیل‌ها را با استفاده از این SMTP ارسال کنند. دسترسی توسط رول‌ها از طریق اجازه دسترسی به حساب ایمیل گروه کنترل می‌شود.",
         "smtpIsForMassEmail": "اگر SMTPچک شود، برای Mass Email در دسترس خواهد بود.",
-        "storeSentEmails": "ایمیل های ارسال شده در سرور IMAP ذخیره خواهند شد."
+        "storeSentEmails": "ایمیل‌های ارسال شده در سرور IMAP ذخیره خواهند شد.",
+        "groupEmailFolder": "قرار دادن ایمیل‌های دریافتی در پوشهٔ گروهی.",
+        "excludeFromReply": "هنگام پاسخ به ایمیل‌های ارسال‌شده به این حساب، نشانی ایمیل حساب به فهرست رونوشت اضافه نمی‌شود.\n\nبا فعال کردن این گزینه، نشانی ایمیل حساب برای کاربرانی که اجازهٔ ارسال ایمیل دارند قابل مشاهده خواهد بود."
     },
     "links": {
         "filters": "فیلترها",
         "emails": "ایمیل‌ها",
-        "assignToUser": "تخصیص به کاربر"
+        "assignToUser": "تخصیص به کاربر",
+        "groupEmailFolder": "پوشهٔ ایمیل گروهی"
     },
     "options": {
         "status": {
@@ -52,15 +76,31 @@
         "caseDistribution": {
             "": "هیچ یک",
             "Direct-Assignment": "هبچ کدام",
+            "Round-Robin": "نوبتی",
             "Least-Busy": "کمترین فعالیت"
+        },
+        "smtpAuthMechanism": {
+            "plain": "PLAIN",
+            "login": "LOGIN",
+            "crammd5": "CRAM-MD5"
+        },
+        "smtpSecurity": {
+            "SSL": "SSL/TLS",
+            "TLS": "STARTTLS"
+        },
+        "security": {
+            "SSL": "SSL/TLS",
+            "TLS": "STARTTLS"
         }
     },
     "labels": {
         "Create InboundEmail": "ایجاد حساب ایمیل",
+        "IMAP": "IMAP",
         "Actions": "اقدامات",
         "Main": "اصلی"
     },
     "messages": {
-        "couldNotConnectToImap": "نمی توانم به سرور IMAP وصل شوم"
+        "couldNotConnectToImap": "نمی‌توانم به سرور IMAP وصل شوم",
+        "imapNotConnected": "اتصال به [حساب IMAP](#InboundEmail/view/{id}) گروهی ممکن نشد."
     }
 }

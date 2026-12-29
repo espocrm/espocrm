@@ -1,0 +1,24 @@
+{
+    "labels": {
+        "Check Syntax": "Kontrolli süntaksit",
+        "Run": "Käivita"
+    },
+    "fields": {
+        "target": "Sihtobjekt",
+        "targetType": "Sihtobjekti tüüp",
+        "script": "Skript",
+        "output": "Väljund",
+        "error": "Viga"
+    },
+    "messages": {
+        "runSuccess": "Käivitamine õnnestus.",
+        "runError": "Viga.",
+        "checkSyntaxSuccess": "Süntaks on õige.",
+        "checkSyntaxError": "Süntaksiviga.",
+        "emptyScript": "Skript on tühi.",
+        "checkSyntaxErrorPosition": "Rida `{line}`\nVeerg `{column}`"
+    },
+    "tooltips": {
+        "output": "Väärtuste väljastamiseks kasuta funktsiooni `output\\printLine`."
+    }
+}

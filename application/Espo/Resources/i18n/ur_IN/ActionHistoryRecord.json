@@ -6,23 +6,23 @@
         "userType": "صارف کی قسم",
         "target": "ہدف",
         "targetType": "ہدف کی قسم",
-        "authToken": "Auth ٹوکن",
+        "authToken": "تصدیقی ٹوکن",
         "ipAddress": "IP ایڈریس",
-        "authLogRecord": "Auth لاگ ریکارڈ"
+        "authLogRecord": "توثیق کا لاگ ریکارڈ"
     },
     "links": {
-        "authToken": "Auth ٹوکن",
-        "authLogRecord": "Auth لاگ ریکارڈ",
+        "authToken": "تصدیقی ٹوکن",
+        "authLogRecord": "توثیق کا لاگ ریکارڈ",
         "user": "صارف",
         "target": "ہدف"
     },
     "presetFilters": {
-        "onlyMy": "صرف میرا"
+        "onlyMy": "صرف میرے"
     },
     "options": {
         "action": {
             "read": "پڑھیں",
-            "update": "تازہ کاری",
+            "update": "اپ ڈیٹ کریں",
             "delete": "حذف کریں",
             "create": "تخلیق کریں"
         }

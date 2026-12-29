@@ -33,7 +33,7 @@
             "Post": "پوسٹ",
             "Create": "تخلیق کریں",
             "CreateRelated": "متعلقہ بنائیں",
-            "Update": "تازہ کاری",
+            "Update": "اپ ڈیٹ کریں",
             "Status": "حیثیت",
             "Assign": "تفویض",
             "Relate": "متعلق",
@@ -53,15 +53,15 @@
     },
     "messages": {
         "writeMessage": "اپنا پیغام یہاں لکھیں",
-        "pinnedMaxCountExceeded": "مزید نوٹوں کو پن نہیں کرسکتے ہیں۔ زیادہ سے زیادہ اجازت نمبر {گنتی} ہے۔"
+        "pinnedMaxCountExceeded": "مزید نوٹ پن نہیں کیے جا سکتے۔ زیادہ سے زیادہ {count} نوٹ پن کیے جا سکتے ہیں۔"
     },
     "links": {
         "portals": "پورٹلز",
         "attachments": "منسلکات",
-        "superParent": "سپر والدین",
+        "superParent": "اعلیٰ ترین مرکزی ریکارڈ",
         "related": "متعلقہ"
     },
     "otherFields": {
-        "to": "to"
+        "to": "وصول کنندہ"
     }
 }

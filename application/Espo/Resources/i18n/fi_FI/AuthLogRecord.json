@@ -1,0 +1,39 @@
+{
+    "fields": {
+        "username": "Käyttäjänimi",
+        "ipAddress": "IP-osoite",
+        "requestTime": "Pyynnön aikaleima",
+        "createdAt": "Pyynnön ajankohta",
+        "isDenied": "Estetty",
+        "denialReason": "Eston syy",
+        "portal": "Portaali",
+        "user": "Käyttäjä",
+        "authToken": "Todennustunniste luotu",
+        "requestUrl": "Pyynnön URL-osoite",
+        "requestMethod": "Pyynnön menetelmä",
+        "authTokenIsActive": "Todennustunniste on aktiivinen",
+        "authenticationMethod": "Todennusmenetelmä"
+    },
+    "links": {
+        "authToken": "Todennustunniste luotu",
+        "user": "Käyttäjä",
+        "portal": "Portaali",
+        "actionHistoryRecords": "Toimintohistoria"
+    },
+    "presetFilters": {
+        "denied": "Estetty",
+        "accepted": "Hyväksytty"
+    },
+    "options": {
+        "denialReason": {
+            "CREDENTIALS": "Virheelliset kirjautumistiedot",
+            "WRONG_CODE": "Virheellinen koodi",
+            "INACTIVE_USER": "Käyttäjä ei ole aktiivinen",
+            "IS_PORTAL_USER": "Portaalin käyttäjä",
+            "IS_NOT_PORTAL_USER": "Ei ole portaalin käyttäjä",
+            "USER_IS_NOT_IN_PORTAL": "Käyttäjää ei ole liitetty portaaliin",
+            "IS_SYSTEM_USER": "Järjestelmäkäyttäjä",
+            "FORBIDDEN": "Kielletty"
+        }
+    }
+}

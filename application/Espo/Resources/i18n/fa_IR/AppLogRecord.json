@@ -1,0 +1,15 @@
+{
+    "fields": {
+        "message": "پیام",
+        "code": "کد",
+        "level": "سطح",
+        "exceptionClass": "کلاس استثنا",
+        "file": "فایل",
+        "line": "خط",
+        "requestMethod": "روش درخواست",
+        "requestResourcePath": "مسیر منبع درخواست"
+    },
+    "presetFilters": {
+        "errors": "خطاها"
+    }
+}

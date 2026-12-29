@@ -1,0 +1,13 @@
+{
+    "fields": {
+        "event": "رویداد",
+        "target": "هدف",
+        "data": "داده",
+        "isProcessed": "پردازش شده است",
+        "user": "کاربر"
+    },
+    "links": {
+        "target": "هدف",
+        "user": "کاربر"
+    }
+}

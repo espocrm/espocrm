@@ -1,0 +1,39 @@
+{
+    "fields": {
+        "username": "Kasutajanimi",
+        "ipAddress": "IP-aadress",
+        "requestTime": "Päringu aeg",
+        "createdAt": "Päring esitatud",
+        "isDenied": "Tagasi lükatud",
+        "denialReason": "Tagasilükkamise põhjus",
+        "portal": "Portaal",
+        "user": "Kasutaja",
+        "authToken": "Autentimisluba loodud",
+        "requestUrl": "Päringu URL",
+        "requestMethod": "Päringu meetod",
+        "authTokenIsActive": "Autentimisluba on aktiivne",
+        "authenticationMethod": "Autentimisviis"
+    },
+    "links": {
+        "authToken": "Autentimisluba loodud",
+        "user": "Kasutaja",
+        "portal": "Portaal",
+        "actionHistoryRecords": "Toimingute ajalugu"
+    },
+    "presetFilters": {
+        "denied": "Tagasi lükatud",
+        "accepted": "Lubatud"
+    },
+    "options": {
+        "denialReason": {
+            "CREDENTIALS": "Valed sisselogimisandmed",
+            "WRONG_CODE": "Vale kood",
+            "INACTIVE_USER": "Mitteaktiivne kasutaja",
+            "IS_PORTAL_USER": "Portaalikasutaja",
+            "IS_NOT_PORTAL_USER": "Pole portaalikasutaja",
+            "USER_IS_NOT_IN_PORTAL": "Kasutaja pole portaaliga seotud",
+            "IS_SYSTEM_USER": "Süsteemikasutaja",
+            "FORBIDDEN": "Keelatud"
+        }
+    }
+}

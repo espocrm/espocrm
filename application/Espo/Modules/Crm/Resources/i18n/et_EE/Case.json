@@ -1,0 +1,63 @@
+{
+    "fields": {
+        "name": "Nimi",
+        "number": "Number",
+        "status": "Olek",
+        "account": "Ettevõte",
+        "contact": "Kontakt",
+        "contacts": "Kontaktid",
+        "priority": "Prioriteet",
+        "type": "Tüüp",
+        "description": "Kirjeldus",
+        "inboundEmail": "Ühine e-posti konto",
+        "lead": "Müügivihje",
+        "attachments": "Manused",
+        "originalEmail": "Algne e-kiri",
+        "isInternal": "Portaalis peidetud"
+    },
+    "links": {
+        "inboundEmail": "Ühine e-posti konto",
+        "account": "Ettevõte",
+        "contact": "Kontakt (peamine)",
+        "Contacts": "Kontaktid",
+        "meetings": "Kohtumised",
+        "calls": "Kõned",
+        "tasks": "Ülesanded",
+        "emails": "E-kirjad",
+        "articles": "Teadmusbaasi artiklid",
+        "lead": "Müügivihje",
+        "attachments": "Manused"
+    },
+    "options": {
+        "status": {
+            "New": "Uus",
+            "Assigned": "Määratud",
+            "Pending": "Ootel",
+            "Closed": "Suletud",
+            "Rejected": "Tagasi lükatud",
+            "Duplicate": "Duplikaat"
+        },
+        "priority": {
+            "Low": "Madal",
+            "Normal": "Tavaline",
+            "High": "Kõrge",
+            "Urgent": "Kiireloomuline"
+        },
+        "type": {
+            "Question": "Küsimus",
+            "Incident": "Intsident",
+            "Problem": "Probleem"
+        }
+    },
+    "labels": {
+        "Create Case": "Loo pöördumine",
+        "Close": "Sulge",
+        "Reject": "Lükka tagasi",
+        "Closed": "Suletud",
+        "Rejected": "Tagasi lükatud"
+    },
+    "presetFilters": {
+        "open": "Avatud",
+        "closed": "Suletud"
+    }
+}
