@@ -98,6 +98,7 @@ class Processor
                     $subject = $htmlizer->render(
                         entity: $parent,
                         template: $subject,
+                        skipLinks: $params->skipHandlebarsLinks(),
                     );
                 }
 
@@ -105,6 +106,7 @@ class Processor
                     $body = $htmlizer->render(
                         entity: $parent,
                         template: $body,
+                        skipLinks: $params->skipHandlebarsLinks(),
                         skipInlineAttachmentHandling: true,
                     );
                 }

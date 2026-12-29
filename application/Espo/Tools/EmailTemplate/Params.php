@@ -36,6 +36,7 @@ class Params
 {
     private bool $applyAcl = false;
     private bool $copyAttachments = false;
+    private bool $skipHandlebarsLinks = false;
 
     public function applyAcl(): bool
     {
@@ -45,6 +46,15 @@ class Params
     public function copyAttachments(): bool
     {
         return $this->copyAttachments;
+    }
+
+    /**
+     * @since 11.0.0
+     * @internal
+     */
+    public function skipHandlebarsLinks(): bool
+    {
+        return $this->skipHandlebarsLinks;
     }
 
     /**
@@ -65,6 +75,20 @@ class Params
     {
         $obj = clone $this;
         $obj->copyAttachments = $copyAttachments;
+
+        return $obj;
+    }
+
+    /**
+     * To skip links (which can be accessed with a Handlebars template syntax).
+     *
+     * @since 11.0.0
+     * @internal
+     */
+    public function withSkipHandlebarsLinks(bool $skipLinks = true): self
+    {
+        $obj = clone $this;
+        $obj->skipHandlebarsLinks = $skipLinks;
 
         return $obj;
     }

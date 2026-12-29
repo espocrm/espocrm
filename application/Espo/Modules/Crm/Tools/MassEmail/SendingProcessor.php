@@ -166,6 +166,7 @@ class SendingProcessor
             $emailTemplate,
             TemplateParams::create()
                 ->withApplyAcl(false) // Has access to all fields.
+                ->withSkipHandlebarsLinks($this->toSkipLinks())
                 ->withCopyAttachments(false), // @todo Revise.
             TemplateData::create()
                 ->withParent($target)
@@ -758,5 +759,10 @@ class SendingProcessor
         $this->entityManager->refreshEntity($massEmail);
 
         return $massEmail->getStatus() !== MassEmail::STATUS_IN_PROCESS;
+    }
+
+    private function toSkipLinks(): bool
+    {
+        return $this->config->get('massEmailAllowHandlebarsLinks') !== true;
     }
 }
