@@ -95,11 +95,18 @@ class Processor
                 $htmlizer = $this->createHtmlizer($params, $user);
 
                 if ($handlebarsInSubject) {
-                    $subject = $htmlizer->render($parent, $subject);
+                    $subject = $htmlizer->render(
+                        entity: $parent,
+                        template: $subject,
+                    );
                 }
 
                 if ($handlebarsInBody) {
-                    $body = $htmlizer->render($parent, $body, null, false, true);
+                    $body = $htmlizer->render(
+                        entity: $parent,
+                        template: $body,
+                        skipInlineAttachmentHandling: true,
+                    );
                 }
             }
         }
