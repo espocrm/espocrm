@@ -113,7 +113,7 @@ class CommandRegistry
                     'noInstall' => 'Updates the requirements and the lock file without installing.',
                     'noUpdate' => "Only updates the requirements, without updating the lock file and installing. " .
                         "The lock file can be synced afterwards with 'update'.",
-                    'reinstall' => "If a required package is already installed, re-install it.",
+                    'reinstall' => "Re-installs the specified extensions if they are already installed.",
                     'dryRun' => self::DESC_FLAG_DRY_RUN,
                 ],
             ),
