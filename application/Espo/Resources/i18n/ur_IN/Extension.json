@@ -7,11 +7,11 @@
         "checkVersionUrl": "نئے ورژن کی جانچ پڑتال کے لئے ایک یو آر ایل"
     },
     "labels": {
-        "Uninstall": "انسٹال",
+        "Uninstall": "اَن انسٹال کریں",
         "Install": "انسٹال کریں"
     },
     "messages": {
-        "uninstalled": "توسیع {نام} انسٹال کیا گیا ہے",
-        "fileExceedsMaxUploadSize": "فائل کا سائز زیادہ سے زیادہ اپلوڈ سائز {میکسائز} سے زیادہ ہے۔ `post_max_size` بڑھانے پر غور کریں یا CLI کے ذریعے توسیع انسٹال کریں۔"
+        "uninstalled": "ایکسٹینشن {name} اَن انسٹال کر دی گئی ہے۔",
+        "fileExceedsMaxUploadSize": "فائل کا سائز اپ لوڈ کی حد {maxSize} سے زیادہ ہے۔ `post_max_size` کی قدر بڑھائیں یا CLI کے ذریعے ایکسٹینشن انسٹال کریں۔"
     }
 }

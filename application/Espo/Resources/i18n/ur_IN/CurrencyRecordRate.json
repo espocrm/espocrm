@@ -1,1 +1,15 @@
-{}
+{
+    "labels": {
+        "Create CurrencyRecordRate": "شرح تبادلہ بنائیں"
+    },
+    "fields": {
+        "record": "کرنسی",
+        "baseCode": "بنیادی کرنسی",
+        "date": "تاریخ",
+        "rate": "شرح تبادلہ",
+        "number": "نمبر"
+    },
+    "links": {
+        "record": "کرنسی"
+    }
+}

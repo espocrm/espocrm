@@ -13,7 +13,8 @@
         "scopeSeparator": "دائرہ کار جداکار",
         "hasAccessToken": "رسائی ٹوکن ہے",
         "authorizationPrompt": "اجازت کا اشارہ",
-        "authorizationParams": "اجازت پیرام"
+        "authorizationParams": "اجازت پیرام",
+        "authorizationPkce": "PKCE استعمال کریں"
     },
     "links": {
         "accounts": "اکاؤنٹس"

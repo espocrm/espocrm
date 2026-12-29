@@ -1,1 +1,13 @@
-{}
+{
+    "labels": {
+        "Create PipelineStage": "مرحلہ بنائیں"
+    },
+    "fields": {
+        "order": "ترتیب",
+        "pipeline": "پائپ لائن",
+        "mappedStatus": "منسلک حیثیت"
+    },
+    "links": {
+        "pipeline": "پائپ لائن"
+    }
+}

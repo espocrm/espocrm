@@ -1,7 +1,7 @@
 {
     "labels": {
         "Create AddressCountry": "ایڈریس کنٹری بنائیں",
-        "Populate": "آبادی"
+        "Populate": "فہرست بھریں"
     },
     "fields": {
         "code": "کوڈ",

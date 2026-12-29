@@ -26,17 +26,18 @@
         "sentFolder": "فولڈر بھیجا",
         "storeSentEmails": "اسٹور بھیجے ہوئے ای میلز",
         "keepFetchedEmailsUnread": "بازیافت ای میلز کو بغیر پڑھے رکھیں",
-        "connectedAt": "at",
+        "connectedAt": "کنکشن کا وقت",
         "excludeFromReply": "جواب سے خارج کریں",
         "useImap": "ای میلز لائیں",
         "useSmtp": "ایس ایم ٹی پی کا استعمال کریں",
         "smtpHost": "ایس ایم ٹی پی میزبان",
         "smtpPort": "ایس ایم ٹی پی پورٹ",
+        "smtpAuth": "SMTP توثیق",
         "smtpSecurity": "ایس ایم ٹی پی سیکیورٹی",
         "smtpAuthMechanism": "SMTP AUTH میکانزم",
         "smtpUsername": "ایس ایم ٹی پی صارف نام",
         "smtpPassword": "ایس ایم ٹی پی پاس ورڈ",
-        "fromName": "نام سے",
+        "fromName": "بھیجنے والے کا نام",
         "smtpIsShared": "ایس ایم ٹی پی مشترکہ ہے",
         "smtpIsForMassEmail": "ایس ایم ٹی پی بڑے پیمانے پر ای میل کے لئے ہے",
         "groupEmailFolder": "گروپ ای میل فولڈر",
@@ -69,7 +70,7 @@
     },
     "options": {
         "status": {
-            "Active": "متحرک",
+            "Active": "فعال",
             "Inactive": "غیر فعال"
         },
         "caseDistribution": {
@@ -80,7 +81,8 @@
         },
         "smtpAuthMechanism": {
             "plain": "سادہ",
-            "login": "لاگ ان"
+            "login": "لاگ ان",
+            "crammd5": "CRAM-MD5"
         },
         "smtpSecurity": {
             "SSL": "ایس ایس ایل/ٹی ایل ایس",
@@ -99,6 +101,6 @@
     },
     "messages": {
         "couldNotConnectToImap": "IMAP سرور سے رابطہ قائم نہیں کرسکا",
-        "imapNotConnected": "گروپ [IMAP اکاؤنٹ] (#ان باؤنڈ میل/ویو/{ID}) سے رابطہ قائم نہیں کرسکا۔"
+        "imapNotConnected": "گروپ کے [IMAP اکاؤنٹ](#InboundEmail/view/{id}) سے رابطہ نہیں ہو سکا۔"
     }
 }

@@ -1,0 +1,43 @@
+{
+    "labels": {
+        "Create OAuthClient": "OAuth کلائنٹ رجسٹر کریں"
+    },
+    "fields": {
+        "status": "حیثیت",
+        "clientType": "کلائنٹ کی قسم",
+        "identifier": "کلائنٹ آئی ڈی",
+        "redirectUris": "ری ڈائریکٹ URIs",
+        "scopes": "رسائی کے دائرے"
+    },
+    "links": {
+        "secrets": "کلائنٹ سیکرٹس"
+    },
+    "options": {
+        "clientType": {
+            "Confidential": "خفیہ",
+            "Public": "عوامی"
+        },
+        "status": {
+            "Active": "فعال",
+            "Inactive": "غیر فعال"
+        }
+    },
+    "strings": {
+        "allow": "رسائی کی اجازت دیں",
+        "authorizationCodes": "اجازت کے کوڈ",
+        "accessTokens": "رسائی ٹوکنز",
+        "refreshTokens": "ریفریش ٹوکنز",
+        "revoke": "منسوخ کریں"
+    },
+    "scopeDescriptions": {
+        "Global": "ہر چیز تک رسائی۔",
+        "GlobalAdmin": "انتظامی اختیارات کے علاوہ ہر چیز تک رسائی۔",
+        "Admin": "انتظامی اختیارات تک رسائی۔"
+    },
+    "tooltips": {
+        "scopes": "رسائی کے خصوصی دائرے\n\n- `Global` – ایڈمن کے علاوہ رسائی کے تمام دائرے فراہم کرتا ہے۔\n- `Admin` – انتظامی اختیارات۔ صرف منتظمین پر لاگو ہوتا ہے۔ یہ اجازت نہ ہونے پر منتظم کے انتظامی اختیارات ختم ہو جائیں گے۔"
+    },
+    "messages": {
+        "allowAccessInfo": "**{clientName}** بطور *{username}*، **{applicationName}** تک رسائی چاہتا ہے۔ اجازت دینے سے {clientName} کو ذیل میں درج دائروں تک رسائی مل جائے گی۔"
+    }
+}

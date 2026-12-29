@@ -2,18 +2,18 @@
     "fields": {
         "name": "نام",
         "status": "حیثیت",
-        "storeSentEmails": "اسٹور بھیجے ہوئے ای میلز",
-        "startAt": "تاریخ شروع",
-        "fromAddress": "ایڈریس سے",
-        "fromName": "نام سے",
-        "replyToAddress": "جواب دیں",
-        "replyToName": "جواب دیں نام",
+        "storeSentEmails": "بھیجی گئی ای میلز محفوظ کریں",
+        "startAt": "آغاز کی تاریخ",
+        "fromAddress": "بھیجنے والے کا پتہ",
+        "fromName": "بھیجنے والے کا نام",
+        "replyToAddress": "جواب کا پتہ",
+        "replyToName": "جواب کے لیے نام",
         "campaign": "مہم",
         "emailTemplate": "ای میل ٹیمپلیٹ",
         "inboundEmail": "ای میل اکاؤنٹ",
         "targetLists": "ہدف کی فہرستیں",
         "excludingTargetLists": "ہدف کی فہرستوں کو چھوڑ کر",
-        "optOutEntirely": "مکمل طور پر آپٹ آؤٹ",
+        "optOutEntirely": "تمام اجتماعی ای میلز کی رکنیت منسوخ کریں",
         "smtpAccount": "ایس ایم ٹی پی اکاؤنٹ"
     },
     "links": {
@@ -35,7 +35,7 @@
         }
     },
     "labels": {
-        "Create MassEmail": "بڑے پیمانے پر ای میل بنائیں",
+        "Create MassEmail": "اجتماعی ای میل بنائیں",
         "Send Test": "ٹیسٹ بھیجیں",
         "System SMTP": "سسٹم ایس ایم ٹی پی",
         "system": "نظام",
@@ -43,16 +43,16 @@
     },
     "messages": {
         "selectAtLeastOneTarget": "کم از کم ایک ہدف منتخب کریں۔",
-        "testSent": "ٹیسٹ ای میل (زبانیں) بھیجے جائیں گے"
+        "testSent": "آزمائشی ای میلز بھیجنے کی درخواست کر دی گئی ہے۔"
     },
     "tooltips": {
-        "optOutEntirely": "وصول کنندگان کے ای میل پتے جن کو ان سبسکرائب کیا گیا ہے اس کو منتخب کیا جائے گا اور انہیں اب کوئی بڑے پیمانے پر ای میل موصول نہیں ہوں گے۔",
-        "targetLists": "اہداف جو پیغامات وصول کرنا چاہ .۔",
-        "excludingTargetLists": "اہداف جو پیغامات وصول نہیں کرنا چاہئے۔",
+        "optOutEntirely": "رکنیت منسوخ کرنے والوں کے ای میل پتوں پر مزید کوئی اجتماعی ای میل نہیں بھیجی جائے گی۔",
+        "targetLists": "وہ افراد جنہیں پیغامات بھیجنے ہیں۔",
+        "excludingTargetLists": "وہ افراد جنہیں پیغامات نہیں بھیجنے ہیں۔",
         "storeSentEmails": "ای میلز کو CRM میں محفوظ کیا جائے گا۔"
     },
     "presetFilters": {
-        "actual": "متحرک",
+        "actual": "فعال",
         "complete": "مکمل"
     }
 }

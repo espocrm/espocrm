@@ -15,9 +15,10 @@
         "runError": "غلطی",
         "checkSyntaxSuccess": "نحو درست ہے۔",
         "checkSyntaxError": "نحو کی خرابی۔",
-        "emptyScript": "اسکرپٹ خالی ہے۔"
+        "emptyScript": "اسکرپٹ خالی ہے۔",
+        "checkSyntaxErrorPosition": "سطر: `{line}`\nکالم: `{column}`"
     },
     "tooltips": {
-        "output": "فنکشن `آؤٹ پٹ \\ پرنٹ لائن` کے ساتھ پرنٹ ویلیوز۔"
+        "output": "قدریں پرنٹ کرنے کے لیے `output\\printLine` فنکشن استعمال کریں۔"
     }
 }

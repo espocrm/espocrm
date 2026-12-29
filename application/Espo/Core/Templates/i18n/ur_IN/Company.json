@@ -10,6 +10,6 @@
         "tasks": "کام"
     },
     "labels": {
-        "Create {entityType}": "{entityTypetranslated} بنائیں"
+        "Create {entityType}": "{entityTypeTranslated} بنائیں"
     }
 }

@@ -16,14 +16,15 @@
         "publishDate": "تاریخ شائع کریں",
         "expirationDate": "میعاد ختم ہونے کی تاریخ",
         "description": "تفصیل",
-        "body": "جسم",
+        "body": "متن",
         "categories": "زمرے",
         "language": "زبان",
         "portals": "پورٹلز",
-        "bodyPlain": "جسم کا سادہ"
+        "bodyPlain": "جسم کا سادہ",
+        "isHtml": "HTML"
     },
     "links": {
-        "cases": "معاملات",
+        "cases": "کیسز",
         "opportunities": "مواقع",
         "categories": "زمرے",
         "portals": "پورٹلز"

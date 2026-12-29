@@ -1,1 +1,22 @@
-{}
+{
+    "labels": {
+        "Create Pipeline": "پائپ لائن بنائیں"
+    },
+    "fields": {
+        "order": "ترتیب",
+        "status": "حیثیت",
+        "entityType": "اینٹٹی کی قسم",
+        "field": "فیلڈ",
+        "isAvailableForAll": "سب کے لیے دستیاب",
+        "color": "رنگ"
+    },
+    "links": {
+        "stages": "مراحل"
+    },
+    "options": {
+        "status": {
+            "Active": "فعال",
+            "Inactive": "غیر فعال"
+        }
+    }
+}

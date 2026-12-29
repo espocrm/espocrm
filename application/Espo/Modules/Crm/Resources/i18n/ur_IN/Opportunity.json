@@ -2,17 +2,17 @@
     "fields": {
         "name": "نام",
         "account": "اکاؤنٹ",
-        "stage": "شاہی",
+        "stage": "مرحلہ",
         "amount": "رقم",
         "probability": "امکان ، ٪",
         "leadSource": "لیڈ ماخذ",
         "doNotCall": "کال نہ کریں",
-        "closeDate": "تاریخ بند کریں",
+        "closeDate": "اختتامی تاریخ",
         "contacts": "رابطے",
         "contact": "رابطہ (پرائمری)",
         "description": "تفصیل",
         "amountConverted": "رقم (تبدیل)",
-        "amountWeightedConverted": "مقدار وزن",
+        "amountWeightedConverted": "امکان کے لحاظ سے رقم",
         "campaign": "مہم",
         "originalLead": "اصل لیڈ",
         "amountCurrency": "رقم کی کرنسی",
@@ -28,22 +28,22 @@
     },
     "options": {
         "stage": {
-            "Prospecting": "توقع",
-            "Qualification": "قابلیت",
+            "Prospecting": "ممکنہ گاہکوں کی تلاش",
+            "Qualification": "اہلیت کی جانچ",
             "Proposal": "تجویز",
             "Negotiation": "مذاکرات",
-            "Needs Analysis": "تجزیہ کی ضرورت ہے",
-            "Value Proposition": "قدر کی تجویز",
-            "Id. Decision Makers": "ID فیصلہ ساز",
-            "Perception Analysis": "تاثر تجزیہ",
-            "Proposal/Price Quote": "تجویز/قیمت کا حوالہ",
-            "Negotiation/Review": "مذاکرات/جائزہ",
-            "Closed Won": "بند جیت",
-            "Closed Lost": "بند گم"
+            "Needs Analysis": "ضروریات کا تجزیہ",
+            "Value Proposition": "مجوزہ فوائد",
+            "Id. Decision Makers": "فیصلہ سازوں کی شناخت",
+            "Perception Analysis": "تاثر کا تجزیہ",
+            "Proposal/Price Quote": "تجویز یا قیمت کی پیشکش",
+            "Negotiation/Review": "مذاکرات یا جائزہ",
+            "Closed Won": "معاملہ طے ہو گیا",
+            "Closed Lost": "معاملہ طے نہیں ہوا"
         }
     },
     "labels": {
-        "Create Opportunity": "موقع پیدا کریں"
+        "Create Opportunity": "موقع بنائیں"
     },
     "presetFilters": {
         "open": "کھلا",

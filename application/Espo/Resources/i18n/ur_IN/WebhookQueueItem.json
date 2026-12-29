@@ -15,7 +15,7 @@
     "options": {
         "status": {
             "Pending": "باقی",
-            "Success": "مکمل",
+            "Success": "کامیاب",
             "Failed": "ناکام"
         }
     }

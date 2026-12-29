@@ -1,26 +1,26 @@
 {
     "fields": {
         "name": "نام",
-        "parent": "والدین",
+        "parent": "مرکزی ریکارڈ",
         "status": "حیثیت",
-        "dateStart": "تاریخ شروع",
-        "dateEnd": "تاریخ دو",
-        "dateStartDate": "تاریخ شروع (سارا دن)",
-        "dateEndDate": "تاریخ اختتام (سارا دن)",
+        "dateStart": "آغاز کی تاریخ",
+        "dateEnd": "مقررہ تاریخ",
+        "dateStartDate": "آغاز کی تاریخ (پورا دن)",
+        "dateEndDate": "اختتامی تاریخ (پورا دن)",
         "priority": "ترجیح",
         "description": "تفصیل",
-        "isOverdue": "واجب الادا ہے",
+        "isOverdue": "مقررہ تاریخ گزر گئی ہے",
         "account": "اکاؤنٹ",
-        "dateCompleted": "تاریخ مکمل",
+        "dateCompleted": "تکمیل کی تاریخ",
         "attachments": "منسلکات",
-        "reminders": "یاد دہانی",
-        "contact": "رابطہ کریں",
+        "reminders": "یاد دہانیاں",
+        "contact": "رابطہ",
         "originalEmail": "اصل ای میل"
     },
     "links": {
         "attachments": "منسلکات",
         "account": "اکاؤنٹ",
-        "contact": "رابطہ کریں",
+        "contact": "رابطہ",
         "email": "ای میل"
     },
     "options": {
@@ -41,14 +41,14 @@
     "labels": {
         "Create Task": "کام بنائیں",
         "Complete": "مکمل",
-        "overdue": "واجب الادا"
+        "overdue": "مقررہ تاریخ گزر چکی ہے"
     },
     "presetFilters": {
         "actual": "کھلا",
         "completed": "مکمل",
         "deferred": "موخر",
-        "todays": "آج کی بات ہے",
-        "overdue": "واجب الادا"
+        "todays": "آج کے",
+        "overdue": "مقررہ تاریخ گزر چکی ہے"
     },
     "nameOptions": {
         "replyToEmail": "ای میل کو جواب دیں"

@@ -6,8 +6,8 @@
         "startedAt": "شروع ہوا",
         "attempts": "کوششیں باقی ہیں",
         "failedAttempts": "ناکام کوششیں",
-        "scheduledJob": "شیڈول جاب",
-        "scheduledJobJob": "شیڈول ملازمت کا نام",
+        "scheduledJob": "طے شدہ کام",
+        "scheduledJobJob": "طے شدہ کام کا نام",
         "data": "ڈیٹا",
         "targetType": "ہدف کی قسم",
         "targetId": "ہدف ID",
@@ -16,12 +16,13 @@
         "group": "گروپ",
         "className": "کلاس کا نام",
         "targetGroup": "ٹارگٹ گروپ",
-        "job": "نوکری"
+        "job": "جاب",
+        "pid": "PID"
     },
     "options": {
         "status": {
             "Pending": "باقی",
-            "Success": "مکمل",
+            "Success": "کامیاب",
             "Running": "چل رہا ہے",
             "Failed": "ناکام"
         }

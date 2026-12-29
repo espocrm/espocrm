@@ -1,39 +1,39 @@
 {
     "fields": {
-        "parent": "والدین",
-        "dateStart": "تاریخ شروع",
-        "dateEnd": "تاریخ اختتام",
+        "parent": "مرکزی ریکارڈ",
+        "dateStart": "آغاز کی تاریخ",
+        "dateEnd": "اختتامی تاریخ",
         "duration": "دورانیہ",
         "status": "حیثیت",
-        "reminders": "یاد دہانی",
-        "dateStartDate": "تاریخ شروع (سارا دن)",
-        "dateEndDate": "تاریخ اختتام (سارا دن)",
+        "reminders": "یاد دہانیاں",
+        "dateStartDate": "آغاز کی تاریخ (پورا دن)",
+        "dateEndDate": "اختتامی تاریخ (پورا دن)",
         "isAllDay": "سارا دن ہے"
     },
     "links": {
-        "parent": "والدین"
+        "parent": "مرکزی ریکارڈ"
     },
     "options": {
         "status": {
             "Planned": "منصوبہ بند",
-            "Held": "منعقد",
-            "Not Held": "نہیں رکھا گیا"
+            "Held": "منعقد ہوا",
+            "Not Held": "منعقد نہیں ہوا"
         }
     },
     "labels": {
-        "Create {entityType}": "{entityTypetranslated} بنائیں",
-        "Schedule {entityType}": "شیڈول {entityTepetranslated}",
-        "Log {entityType}": "لاگ {entityTyPetranslated}",
-        "Set Held": "سیٹ کیا گیا",
-        "Set Not Held": "سیٹ نہیں ہوا"
+        "Create {entityType}": "{entityTypeTranslated} بنائیں",
+        "Schedule {entityType}": "{entityTypeTranslated} کا وقت مقرر کریں",
+        "Log {entityType}": "{entityTypeTranslated} درج کریں",
+        "Set Held": "«منعقد ہوا» نشان زد کریں",
+        "Set Not Held": "«منعقد نہیں ہوا» نشان زد کریں"
     },
     "massActions": {
-        "setHeld": "سیٹ کیا گیا",
-        "setNotHeld": "سیٹ نہیں ہوا"
+        "setHeld": "«منعقد ہوا» نشان زد کریں",
+        "setNotHeld": "«منعقد نہیں ہوا» نشان زد کریں"
     },
     "presetFilters": {
         "planned": "منصوبہ بند",
-        "held": "منعقد",
-        "todays": "آج کی بات ہے"
+        "held": "منعقد ہوا",
+        "todays": "آج کے"
     }
 }

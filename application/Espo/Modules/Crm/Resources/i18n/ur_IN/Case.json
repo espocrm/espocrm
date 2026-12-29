@@ -4,7 +4,7 @@
         "number": "نمبر",
         "status": "حیثیت",
         "account": "اکاؤنٹ",
-        "contact": "رابطہ کریں",
+        "contact": "رابطہ",
         "contacts": "رابطے",
         "priority": "ترجیح",
         "type": "قسم",
@@ -24,7 +24,7 @@
         "calls": "کالز",
         "tasks": "کام",
         "emails": "ای میلز",
-        "articles": "علم کے بنیادی مضامین",
+        "articles": "نالج بیس کے مضامین",
         "lead": "لیڈ",
         "attachments": "منسلکات"
     },

@@ -23,7 +23,7 @@
     },
     "options": {
         "status": {
-            "Active": "متحرک",
+            "Active": "فعال",
             "Draft": "مسودہ",
             "Expired": "میعاد ختم",
             "Canceled": "منسوخ"
@@ -36,7 +36,7 @@
         }
     },
     "presetFilters": {
-        "active": "متحرک",
+        "active": "فعال",
         "draft": "مسودہ"
     }
 }

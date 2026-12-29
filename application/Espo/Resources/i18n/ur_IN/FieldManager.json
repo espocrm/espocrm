@@ -46,6 +46,7 @@
             "javascript: return this.dateTime.getDateShiftedFromToday(8, 'days');": "+8 دن",
             "javascript: return this.dateTime.getDateShiftedFromToday(9, 'days');": "+9 دن",
             "javascript: return this.dateTime.getDateShiftedFromToday(10, 'days');": "+10 دن",
+            "javascript: return this.dateTime.getDateShiftedFromToday(30, 'days');": "+30 دن",
             "javascript: return this.dateTime.getDateShiftedFromToday(1, 'weeks');": "+1 ہفتہ",
             "javascript: return this.dateTime.getDateShiftedFromToday(2, 'weeks');": "+2 ہفتوں",
             "javascript: return this.dateTime.getDateShiftedFromToday(3, 'weeks');": "+3 ہفتوں",
@@ -63,6 +64,7 @@
             "javascript: return this.dateTime.getDateShiftedFromToday(1, 'year');": "+1 سال"
         },
         "barcodeType": {
+            "EAN13": "EAN-13",
             "EAN8": "Ean-8",
             "EAN5": "Ean-5",
             "EAN2": "Ean-2",
@@ -80,6 +82,8 @@
         }
     },
     "tooltips": {
+        "notLockable": "فعال ہونے پر ریکارڈ لاک ہونے کے باوجود اس فیلڈ میں ترمیم کی جا سکے گی۔",
+        "imageCapture": "تصویر لینے کے لیے استعمال ہونے والے کیمرے کا تعین کرتا ہے۔",
         "optionsReference": "کسی دوسرے فیلڈ سے اختیارات کا دوبارہ استعمال کریں۔",
         "currencyDecimal": "اعشاریہ DB قسم کا استعمال کریں۔ ایپ میں ، اقدار کو ڈور کے طور پر پیش کیا جائے گا۔ اگر صحت سے متعلق ضروری ہو تو اس پیرامیٹر کو چیک کریں۔",
         "cutHeight": "ایک متن اعلی پھر ایک مخصوص قیمت کو 'شو مزید' کے بٹن کے ساتھ کاٹا جائے گا۔",
@@ -166,12 +170,12 @@
         "linkMultiple": "ریکارڈوں کا ایک مجموعہ جس سے متعلق بہت زیادہ (بہت سے یا ایک سے زیادہ سے زیادہ) تعلقات سے متعلق ہے۔ تمام تعلقات میں ان کے لنک ملٹیپل فیلڈز نہیں ہیں۔ صرف وہی کرتے ہیں ، جہاں لنک ملٹیپل پیرامیٹر (زبانیں) فعال ہیں۔"
     },
     "messages": {
-        "fieldCreatedAddToLayouts": "فیلڈ تشکیل دیا گیا ہے۔ اب ، آپ اسے [لے آؤٹ] ({لنک}) میں شامل کرسکتے ہیں",
-        "confirmRemove": "کیا آپ واقعی * {فیلڈ} * فیلڈ کو ہٹانا چاہتے ہیں؟\n\nفیلڈ ہٹانا ڈیٹا بیس سے ڈیٹا کو نہیں ہٹاتا ہے۔ اگر آپ سخت تعمیر نو چلاتے ہیں تو ڈیٹا بیس سے ڈیٹا کو ہٹا دیا جائے گا۔",
-        "fieldNameIsNotAllowed": "فیلڈ کا نام '{فیلڈ}' کی اجازت نہیں ہے۔",
-        "fieldAlreadyExists": "فیلڈ '{فیلڈ}' پہلے ہی '{entityType}' میں موجود ہے۔",
-        "linkWithSameNameAlreadyExists": "'{فیلڈ}' کے نام کے ساتھ لنک پہلے ہی '{{entityType}' میں موجود ہے۔",
-        "namingFieldLinkConflict": "نام '{فیلڈ}' لنک کے ساتھ تنازعات۔"
+        "fieldCreatedAddToLayouts": "فیلڈ بن گئی ہے۔ اب آپ اسے [لے آؤٹس]({link}) میں شامل کر سکتے ہیں۔",
+        "confirmRemove": "کیا آپ واقعی *{field}* فیلڈ ہٹانا چاہتے ہیں؟\n\nفیلڈ ہٹانے سے ڈیٹا بیس میں موجود ڈیٹا حذف نہیں ہوتا۔ ہارڈ ری بلڈ چلانے پر یہ ڈیٹا حذف ہو جائے گا۔",
+        "fieldNameIsNotAllowed": "فیلڈ کا نام «{field}» رکھنے کی اجازت نہیں ہے۔",
+        "fieldAlreadyExists": "«{entityType}» میں «{field}» فیلڈ پہلے ہی موجود ہے۔",
+        "linkWithSameNameAlreadyExists": "«{entityType}» میں «{field}» نام کا لنک پہلے ہی موجود ہے۔",
+        "namingFieldLinkConflict": "نام «{field}» ایک لنک کے نام سے متصادم ہے۔"
     },
     "otherFields": {
         "attributes": "اوصاف"

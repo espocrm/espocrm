@@ -5,22 +5,27 @@
     "fields": {
         "timeZone": "ٹائم زون",
         "timeRanges": "ورک ڈے شیڈول",
-        "weekday0": "سورج",
+        "weekday0": "اتوار",
         "weekday1": "پیر",
         "weekday2": "منگل",
         "weekday3": "بدھ",
-        "weekday4": "thu",
+        "weekday4": "جمعرات",
         "weekday5": "جمعہ",
-        "weekday6": "بیٹھا",
-        "weekday0TimeRanges": "سورج کا شیڈول",
+        "weekday6": "ہفتہ",
+        "weekday0TimeRanges": "اتوار کا شیڈول",
         "weekday1TimeRanges": "پیر کا شیڈول",
         "weekday2TimeRanges": "منگل کا شیڈول",
         "weekday3TimeRanges": "بدھ کا شیڈول",
-        "weekday4TimeRanges": "Thu شیڈول",
+        "weekday4TimeRanges": "جمعرات کا شیڈول",
         "weekday5TimeRanges": "جمعہ کا شیڈول",
-        "weekday6TimeRanges": "SAT شیڈول"
+        "weekday6TimeRanges": "ہفتہ کا شیڈول",
+        "isDefault": "طے شدہ ہے"
     },
     "links": {
+        "users": "صارفین",
         "ranges": "مستثنیات"
+    },
+    "tooltips": {
+        "isDefault": "بتاتا ہے کہ آیا یہ سسٹم کا طے شدہ کیلنڈر ہے۔ کام کے اوقات کا طے شدہ کیلنڈر یہاں منتخب کریں: انتظامیہ > ترتیبات > کام کے اوقات کا کیلنڈر۔"
     }
 }
