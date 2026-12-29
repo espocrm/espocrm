@@ -50,12 +50,14 @@ class PackageRequire implements Command
 
         $noInstall = $params->hasFlag('noInstall');
         $noUpdate = $params->hasFlag('noUpdate');
+        $reinstall = $params->hasFlag('reinstall');
         $dryRun = $params->hasFlag('dryRun');
 
         $requireParams = new RequireParams(
             items: $items,
             noInstall: $noInstall,
             noUpdate: $noUpdate,
+            reinstall: $reinstall,
             dryRun: $dryRun,
         );
 

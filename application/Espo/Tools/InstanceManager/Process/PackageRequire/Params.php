@@ -38,6 +38,7 @@ readonly class Params
         public array $items,
         public bool $noInstall = false,
         public bool $noUpdate = false,
+        public bool $reinstall = false,
         public bool $dryRun = false,
     ) {}
 }

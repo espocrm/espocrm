@@ -108,6 +108,7 @@ class RequireProcessor
             provider: fn ($release) => $this->manager->downloadRelease($release)->filePath,
             dryRun: $params->dryRun,
             io: $io,
+            skipInstalled: !$params->reinstall,
         );
 
         foreach ($toInstall as $release) {

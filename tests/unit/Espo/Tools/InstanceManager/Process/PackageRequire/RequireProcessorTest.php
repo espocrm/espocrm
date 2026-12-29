@@ -41,6 +41,7 @@ class RequireProcessorTest extends ProcessorTestCase
         string $item,
         bool $noInstall = false,
         bool $noUpdate = false,
+        bool $reinstall = false,
         bool $dryRun = false,
     ): void {
 
@@ -67,6 +68,7 @@ class RequireProcessorTest extends ProcessorTestCase
             items: [$item],
             noInstall: $noInstall,
             noUpdate: $noUpdate,
+            reinstall: $reinstall,
             dryRun: $dryRun,
         );
 
@@ -180,6 +182,26 @@ class RequireProcessorTest extends ProcessorTestCase
         $this->process('ext-a:^1.0', noInstall: true);
 
         $this->assertSame(['ext-a' => '1.5.0'], $this->getLockedVersions());
+    }
+
+    public function testInstalledSkippedByDefault(): void
+    {
+        $this->requireAndLock('ext-a', '^1.0', lockedVersion: '1.0.0');
+
+        $this->process('ext-a');
+
+        $this->assertTrue($this->prepareSkipInstalled);
+    }
+
+    public function testReinstall(): void
+    {
+        $this->requireAndLock('ext-a', '^1.0', lockedVersion: '1.0.0');
+
+        $this->process('ext-a', reinstall: true);
+
+        $this->assertFalse($this->prepareSkipInstalled);
+        $this->assertSame(['ext-a' => '1.0.0'], $this->getLockedVersions());
+        $this->assertSame(['ext-a 1.0.0'], $this->installed);
     }
 
     public function testDryRun(): void
