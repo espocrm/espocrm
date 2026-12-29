@@ -45,7 +45,7 @@ use Espo\Tools\InstanceManager\Commands\Update;
 
 class CommandRegistry
 {
-    private const string DESC_FLAG_DRY_RUN = 'Shows what would be done without making any changes.';
+    private const string DESC_FLAG_DRY_RUN = "Shows what would be done without making any changes.";
 
     /** @var array<string, CommandDefinition> */
     private array $map;
@@ -86,12 +86,12 @@ class CommandRegistry
             new CommandDefinition(
                 name: 'help',
                 className: Help::class,
-                description: 'Shows the list of available commands or help for a specific command.',
+                description: "Shows the list of available commands or help for a specific command.",
                 arguments: [
-                    '[<command>]' => 'A command to show help for.',
+                    '[<command>]' => "A command to show help for.",
                 ],
                 flags: [
-                    'help' => 'Shows the list of available commands.',
+                    'help' => "Shows the list of available commands.",
                 ],
             ),
             new CommandDefinition(
@@ -103,14 +103,14 @@ class CommandRegistry
             new CommandDefinition(
                 name: 'require',
                 className: PackageRequire::class,
-                description: 'Adds extensions to the requirements, updates the lock file and installs them.',
+                description: "Adds extensions to the requirements, updates the lock file and installs them.",
                 arguments: [
                     '<name>[:<constraint>]...' =>
                         "One or more extension names with optional version constraints, e.g. 'my-extension:^1.2'. " .
                         "If no constraint is specified, it is determined from the latest stable release.",
                 ],
                 flags: [
-                    'noInstall' => 'Updates the requirements and the lock file without installing.',
+                    'noInstall' => "Updates the requirements and the lock file without installing.",
                     'noUpdate' => "Only updates the requirements, without updating the lock file and installing. " .
                         "The lock file can be synced afterwards with 'update'.",
                     'reinstall' => "Re-installs the specified extensions if they are already installed.",
@@ -129,12 +129,12 @@ class CommandRegistry
             new CommandDefinition(
                 name: 'remove',
                 className: Remove::class,
-                description: 'Removes extensions from the requirements and the lock file and uninstalls them.',
+                description: "Removes extensions from the requirements and the lock file and uninstalls them.",
                 arguments: [
-                    '<name>...' => 'One or more extension names.',
+                    '<name>...' => "One or more extension names.",
                 ],
                 flags: [
-                    'noInstall' => 'Updates the requirements and the lock file without uninstalling.',
+                    'noInstall' => "Updates the requirements and the lock file without uninstalling.",
                     'dryRun' => self::DESC_FLAG_DRY_RUN,
                 ],
             ),
@@ -147,16 +147,16 @@ class CommandRegistry
                     '[<name>...]' => 'Extension names to update. If omitted, all extensions are updated.',
                 ],
                 flags: [
-                    'noInstall' => 'Updates the lock file without installing or uninstalling.',
+                    'noInstall' => "Updates the lock file without installing or uninstalling.",
                     'dryRun' => self::DESC_FLAG_DRY_RUN,
                 ],
             ),
             new CommandDefinition(
                 name: 'reinstall',
                 className: Reinstall::class,
-                description: 'Re-installs extensions from the lock file.',
+                description: "Re-installs extensions from the lock file.",
                 arguments: [
-                    '[<name>...]' => 'Extension names to reinstall. If omitted, all locked extensions are reinstalled.',
+                    '[<name>...]' => "Extension names to reinstall. If omitted, all locked extensions are reinstalled.",
                 ],
                 flags: [
                     'dryRun' => self::DESC_FLAG_DRY_RUN,
@@ -192,7 +192,7 @@ class CommandRegistry
                     '<name>' => 'A repository name.',
                 ],
                 options: [
-                    'url' => 'A new repository URL.',
+                    'url' => "A new repository URL.",
                     'type' => "A new repository type: 'espo', 'drop-in-directory' or 'github'.",
                     'owns' => "A new comma-separated list of extensions that will be fetched only from this " .
                         "repository. An empty value removes the restriction.",
@@ -203,23 +203,23 @@ class CommandRegistry
                 className: RepositoryRemove::class,
                 description: 'Removes a repository and its stored token.',
                 arguments: [
-                    '<name>' => 'A repository name.',
+                    '<name>' => "A repository name.",
                 ],
             ),
             new CommandDefinition(
                 name: 'repository:list',
                 className: RepositoryList::class,
-                description: 'Lists repositories.',
+                description: "Lists repositories.",
             ),
             new CommandDefinition(
                 name: 'repository:set-token',
                 className: RepositorySetToken::class,
-                description: 'Stores an access token for a repository.',
+                description: "Stores an access token for a repository.",
                 arguments: [
-                    '<name>' => 'A repository name.',
+                    '<name>' => "A repository name.",
                 ],
                 options: [
-                    'token' => 'An access token. If omitted, it will be prompted for.',
+                    'token' => "An access token. If omitted, it will be prompted for.",
                 ],
             ),
         ];
