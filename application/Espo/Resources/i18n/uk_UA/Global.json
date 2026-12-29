@@ -516,7 +516,7 @@
         "unlock": "Розблокувати"
     },
     "fields": {
-        "name": "Ім'я",
+        "name": "Назва",
         "firstName": "Ім'я",
         "lastName": "Прізвище",
         "middleName": "По батькові",
