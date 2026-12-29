@@ -40,10 +40,13 @@ use Espo\Core\AclManager;
 use Espo\Core\Currency\PrecisionProvider;
 use Espo\Core\Exceptions\BadRequest;
 use Espo\Core\Exceptions\Forbidden;
+use Espo\Core\Name\Field;
 use Espo\Core\ORM\Entity as CoreEntity;
 use Espo\Core\ORM\Type\FieldType;
 use Espo\Core\Select\SelectBuilderFactory;
 use Espo\Entities\Attachment;
+use Espo\Entities\EmailAddress;
+use Espo\Entities\PhoneNumber;
 use Espo\Entities\User;
 use Espo\ORM\Name\Attribute;
 use Espo\ORM\Query\Part\Order;
@@ -163,7 +166,14 @@ class Htmlizer
 
         $skipAttributeList = [];
 
-        $this->applyCollections($data, $skipAttributeList, $skipLinks, $level);
+        $this->applyCollections(
+            entity: $entity,
+            data: $data,
+            skipAttributeList: $skipAttributeList,
+            skipLinks: $skipLinks,
+            level: $level,
+            additionalData: $additionalData,
+        );
 
         $this->applyValues($entity, $data, $skipAttributeList, $additionalData);
 
@@ -207,13 +217,16 @@ class Htmlizer
             ->getEntity($entity->getEntityType());
 
         if (
-            $entity instanceof CoreEntity &&
-            $entity->hasLinkMultipleField($relation) &&
+            $this->hasLinkMultiple($entity, $relation) &&
             $entityDefs->hasField($relation) &&
-            !$entityDefs->getField($relation)->getParam('noLoad')
+            !$entityDefs->getField($relation)->getParam('noLoad') &&
+            // Falling back to the further logic if no access.
+            (
+                !$this->acl ||
+                $this->acl->checkField($entity->getEntityType(), $relation)
+            )
         ) {
             return $this->entityManager
-                ->getRDBRepository($entity->getEntityType())
                 ->getRelation($entity, $relation)
                 ->limit(0, $limit)
                 ->order($orderData)
@@ -875,8 +888,20 @@ class Htmlizer
     {
         $forbiddenLinkList = $this->getRestrictedLinks($entity);
 
+        $entityDefs = $this->entityManager
+            ->getDefs()
+            ->getEntity($entity->getEntityType());
+
         foreach ($entity->getRelationList() as $relation) {
             if (in_array($relation, $forbiddenLinkList)) {
+                continue;
+            }
+
+            if (
+                $this->acl &&
+                $entityDefs->hasField($relation) &&
+                !$this->acl->checkField($entity->getEntityType(), $relation)
+            ) {
                 continue;
             }
 
@@ -1057,9 +1082,17 @@ class Htmlizer
     /**
      * @param array<string, mixed> $data
      * @param string[] $skipAttributeList
+     * @param ?array<string, mixed> $additionalData
      */
-    private function applyCollections(array &$data, array &$skipAttributeList, bool $skipLinks, int $level): void
-    {
+    private function applyCollections(
+        Entity $entity,
+        array &$data,
+        array &$skipAttributeList,
+        bool $skipLinks,
+        int $level,
+        ?array $additionalData,
+    ): void {
+
         foreach ($data as $key => $value) {
             if (!$value instanceof Collection) {
                 continue;
@@ -1067,13 +1100,22 @@ class Htmlizer
 
             $skipAttributeList[] = $key;
 
-            /** @var iterable<Entity> $collection */
+            $isAdditional = array_key_exists($key, $additionalData ?? []);
+
+            $isLinkMultiple = !$isAdditional && $this->hasLinkMultiple($entity, $key);
+
             $collection = $value;
 
             $list = [];
 
-            foreach ($collection as $item) {
-                $list[] = $this->getDataFromEntity($item, $skipLinks, $level + 1);
+            foreach ($collection as $itemEntity) {
+                $itemData = $this->getDataFromEntity($itemEntity, $skipLinks, $level + 1);
+
+                if ($isLinkMultiple && !$this->hasAccessToAllFields($itemEntity)) {
+                    $itemData = $this->filterLinkMultipleItemData($entity, $key, $itemData);
+                }
+
+                $list[] = $itemData;
             }
 
             $data[$key] = $list;
@@ -1180,5 +1222,60 @@ class Htmlizer
         }
 
         return $html;
+    }
+
+    /**
+     * @param array<string, mixed> $itemData
+     * @return array<string, mixed>
+     */
+    private function filterLinkMultipleItemData(Entity $entity, string $field, array $itemData): array
+    {
+        $columns = $this->entityManager
+            ->getDefs()
+            ->getEntity($entity->getEntityType())
+            ->tryGetField($field)
+            ?->getParam('columns') ?? [];
+
+        $allowed = array_merge(
+            [
+                Attribute::ID,
+                Field::NAME,
+            ],
+            array_values($columns),
+        );
+
+        $output = [];
+
+        foreach ($allowed as $attribute) {
+            $output[$attribute] = $itemData[$attribute] ?? null;
+            $output[$attribute . '_RAW'] = $itemData[$attribute . '_RAW'] ?? null;
+        }
+
+        return $output;
+    }
+
+    private function hasAccessToAllFields(Entity $item): bool
+    {
+        if (!$this->acl) {
+            return true;
+        }
+
+        $ignoreList = [
+            Attachment::ENTITY_TYPE,
+            EmailAddress::ENTITY_TYPE,
+            PhoneNumber::ENTITY_TYPE,
+        ];
+
+        if (in_array($item->getEntityType(), $ignoreList)) {
+            return true;
+        }
+
+        return $this->acl->tryCheck($item, Acl\Table::ACTION_READ);
+    }
+
+    private function hasLinkMultiple(Entity $entity, string $relation): bool
+    {
+        return $entity instanceof CoreEntity &&
+            $entity->hasLinkMultipleField($relation);
     }
 }
