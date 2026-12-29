@@ -9,7 +9,7 @@
         "Parameters": "Параметри"
     },
     "fields": {
-        "name": "Ім'я",
+        "name": "Назва",
         "type": "Тип",
         "labelSingular": "Мітка в однині",
         "labelPlural": "Мітка в множині",
