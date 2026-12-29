@@ -1,0 +1,90 @@
+{
+    "fields": {
+        "name": "Nimi",
+        "description": "Kirjeldus",
+        "status": "Olek",
+        "type": "Tüüp",
+        "startDate": "Alguskuupäev",
+        "endDate": "Lõppkuupäev",
+        "targetLists": "Sihtrühmad",
+        "excludingTargetLists": "Välistatud sihtrühmad",
+        "sentCount": "Saadetud",
+        "openedCount": "Avatud",
+        "clickedCount": "Klõpsatud",
+        "optedOutCount": "Tellimusest loobunud",
+        "bouncedCount": "Tagasi tulnud",
+        "optedInCount": "Nõusoleku andnud",
+        "hardBouncedCount": "Püsiva veaga tagasi tulnud",
+        "softBouncedCount": "Ajutise veaga tagasi tulnud",
+        "leadCreatedCount": "Loodud müügivihjed",
+        "revenue": "Tulu",
+        "revenueConverted": "Tulu (teisendatud)",
+        "budget": "Eelarve",
+        "budgetConverted": "Eelarve (teisendatud)",
+        "budgetCurrency": "Eelarve valuuta",
+        "contactsTemplate": "Kontaktide mall",
+        "leadsTemplate": "Müügivihjete mall",
+        "accountsTemplate": "Ettevõtete mall",
+        "usersTemplate": "Kasutajate mall",
+        "mailMergeOnlyWithAddress": "Jäta aadressita kirjed vahele"
+    },
+    "links": {
+        "targetLists": "Sihtrühmad",
+        "excludingTargetLists": "Välistatud sihtrühmad",
+        "accounts": "Ettevõtted",
+        "contacts": "Kontaktid",
+        "leads": "Müügivihjed",
+        "opportunities": "Müügivõimalused",
+        "campaignLogRecords": "Logi",
+        "massEmails": "Masspostitused",
+        "trackingUrls": "Jälgimislingid",
+        "contactsTemplate": "Kontaktide mall",
+        "leadsTemplate": "Müügivihjete mall",
+        "accountsTemplate": "Ettevõtete mall",
+        "usersTemplate": "Kasutajate mall"
+    },
+    "options": {
+        "type": {
+            "Email": "E-post",
+            "Informational Email": "Teavituskiri",
+            "Web": "Veeb",
+            "Television": "Televisioon",
+            "Radio": "Raadio",
+            "Newsletter": "Uudiskiri",
+            "Mail": "Tavapost"
+        },
+        "status": {
+            "Planning": "Planeerimisel",
+            "Active": "Aktiivne",
+            "Inactive": "Mitteaktiivne",
+            "Complete": "Lõpetatud"
+        }
+    },
+    "labels": {
+        "Create Campaign": "Loo kampaania",
+        "Target Lists": "Sihtrühmad",
+        "Statistics": "Statistika",
+        "hard": "püsiv",
+        "soft": "ajutine",
+        "Unsubscribe": "Loobu tellimusest",
+        "Mass Emails": "Masspostitused",
+        "Email Templates": "E-kirjamallid",
+        "Unsubscribe again": "Loobu uuesti tellimusest",
+        "Subscribe again": "Telli uuesti",
+        "Create Target List": "Loo sihtrühm",
+        "Mail Merge": "Kirjakooste",
+        "Generate Mail Merge PDF": "Loo kirjakooste PDF"
+    },
+    "presetFilters": {
+        "active": "Aktiivne"
+    },
+    "messages": {
+        "cannotChangeType": "Tüüpi ei saa muuta.",
+        "unsubscribed": "Oled meie meililisti tellimusest loobunud.",
+        "subscribedAgain": "Oled taas tellija."
+    },
+    "tooltips": {
+        "targetLists": "Sihtrühmad, kes peaksid sõnumeid saama.",
+        "excludingTargetLists": "Sihtrühmad, kes ei peaks sõnumeid saama."
+    }
+}

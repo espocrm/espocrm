@@ -1,0 +1,25 @@
+{
+    "fields": {
+        "hash": "Räsi",
+        "status": "Olek",
+        "client": "Klient",
+        "user": "Kasutaja",
+        "expiresAt": "Aegumisaeg",
+        "redirectUri": "Ümbersuunamise URI",
+        "scopes": "Pääsuõigused"
+    },
+    "links": {
+        "client": "Klient",
+        "user": "Kasutaja"
+    },
+    "options": {
+        "status": {
+            "Active": "Aktiivne",
+            "Revoked": "Tühistatud",
+            "Expired": "Aegunud"
+        }
+    },
+    "massActions": {
+        "revoke": "Tühista"
+    }
+}

@@ -1,0 +1,29 @@
+{
+    "fields": {
+        "role": "Roll",
+        "related": "Seotud",
+        "file": "Fail",
+        "type": "Tüüp",
+        "field": "Väli",
+        "sourceId": "Allika ID",
+        "storage": "Salvestuskoht",
+        "size": "Suurus (baitides)",
+        "isBeingUploaded": "Üleslaadimisel"
+    },
+    "options": {
+        "role": {
+            "Attachment": "Manus",
+            "Inline Attachment": "Tekstisisene manus",
+            "Import File": "Impordifail",
+            "Export File": "Ekspordifail",
+            "Mail Merge": "Kirjakooste",
+            "Mass Pdf": "PDF-ide hulgiloomine"
+        }
+    },
+    "insertFromSourceLabels": {
+        "Document": "Lisa dokument"
+    },
+    "presetFilters": {
+        "orphan": "Seoseta"
+    }
+}

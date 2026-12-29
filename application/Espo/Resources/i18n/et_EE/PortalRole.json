@@ -1,0 +1,20 @@
+{
+    "fields": {
+        "exportPermission": "Eksportimise õigus",
+        "massUpdatePermission": "Hulgimuutmise õigus",
+        "data": "Andmed",
+        "fieldData": "Väljade andmed"
+    },
+    "links": {
+        "users": "Kasutajad"
+    },
+    "labels": {
+        "Access": "Juurdepääs",
+        "Create PortalRole": "Loo portaaliroll",
+        "Scope Level": "Olemitasand",
+        "Field Level": "Väljatasand"
+    },
+    "messages": {
+        "cannotRemoveWithUsers": "Rolli ei saa eemaldada, sest sellega on seotud kasutajaid."
+    }
+}

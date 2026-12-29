@@ -1,0 +1,41 @@
+{
+    "fields": {
+        "name": "Nimi",
+        "status": "Olek",
+        "job": "Töö",
+        "scheduling": "Ajastus"
+    },
+    "links": {
+        "log": "Logi"
+    },
+    "labels": {
+        "As often as possible": "Nii sageli kui võimalik",
+        "Create ScheduledJob": "Loo ajastatud töö"
+    },
+    "options": {
+        "job": {
+            "Cleanup": "Puhastamine",
+            "CheckInboundEmails": "Kontrolli ühiseid e-posti kontosid",
+            "CheckEmailAccounts": "Kontrolli isiklikke e-posti kontosid",
+            "SendEmailReminders": "Saada meeldetuletused e-postiga",
+            "AuthTokenControl": "Autentimislubade kontroll",
+            "SendEmailNotifications": "Saada teavitused e-postiga",
+            "CheckNewVersion": "Kontrolli uue versiooni olemasolu",
+            "ProcessWebhookQueue": "Töötle veebihaakide järjekorda",
+            "SendScheduledEmails": "Saada ajastatud e-kirjad"
+        },
+        "cronSetup": {
+            "linux": "Espo ajastatud tööde käivitamiseks lisa crontab-faili järgmine rida:",
+            "mac": "Espo ajastatud tööde käivitamiseks lisa crontab-faili järgmine rida:",
+            "windows": "Espo ajastatud tööde käivitamiseks Windowsi toiminguajasti kaudu loo järgmiste käskudega pakkfail:",
+            "default": "Lisa croni tööle (ajastatud toimingule) järgmine käsk:"
+        },
+        "status": {
+            "Active": "Aktiivne",
+            "Inactive": "Mitteaktiivne"
+        }
+    },
+    "tooltips": {
+        "scheduling": "Crontabi süntaks. Määrab töö käivitamise sageduse.\n\n`*/5 * * * *` – iga 5 minuti järel\n\n`0 */2 * * *` – iga 2 tunni järel\n\n`30 1 * * *` – kord päevas kell 01:30\n\n`0 0 1 * *` – kuu esimesel päeval"
+    }
+}

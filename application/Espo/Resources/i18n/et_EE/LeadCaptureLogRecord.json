@@ -1,0 +1,14 @@
+{
+    "fields": {
+        "number": "Number",
+        "data": "Andmed",
+        "target": "Sihtobjekt",
+        "leadCapture": "Müügivihjete kogumine",
+        "createdAt": "Sisestamise aeg",
+        "isCreated": "Müügivihje loodud"
+    },
+    "links": {
+        "leadCapture": "Müügivihjete kogumine",
+        "target": "Sihtobjekt"
+    }
+}

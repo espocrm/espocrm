@@ -1,0 +1,13 @@
+{
+    "fields": {
+        "event": "Sündmus",
+        "target": "Sihtobjekt",
+        "data": "Andmed",
+        "isProcessed": "Töödeldud",
+        "user": "Kasutaja"
+    },
+    "links": {
+        "target": "Sihtobjekt",
+        "user": "Kasutaja"
+    }
+}

@@ -1,0 +1,31 @@
+{
+    "fields": {
+        "name": "Nimi",
+        "roles": "Rollid",
+        "layoutSet": "Paigutuste komplekt",
+        "workingTimeCalendar": "Tööajakalender",
+        "positionList": "Ametikohtade loend",
+        "userRole": "Kasutaja roll"
+    },
+    "links": {
+        "users": "Kasutajad",
+        "notes": "Märkused",
+        "roles": "Rollid",
+        "layoutSet": "Paigutuste komplekt",
+        "workingTimeCalendar": "Tööajakalender",
+        "inboundEmails": "Ühised e-posti kontod",
+        "groupEmailFolders": "Ühised e-posti kaustad"
+    },
+    "tooltips": {
+        "workingTimeCalendar": "Kalendrit kasutatakse nende kasutajate puhul, kelle vaikemeeskond on see meeskond.",
+        "layoutSet": "Võimaldab kasutada tavapärasest erinevaid paigutusi. Paigutuste komplekti kasutatakse nende kasutajate puhul, kelle vaikemeeskond on see meeskond.",
+        "roles": "Pääsuõigusi määravad rollid. Meeskonna kasutajad pärivad valitud rollide pääsuõigused.",
+        "positionList": "Selle meeskonna ametikohad, näiteks müügiesindaja ja juht."
+    },
+    "labels": {
+        "Create Team": "Loo meeskond"
+    },
+    "messages": {
+        "cannotRemoveWithUsers": "Meeskonda ei saa eemaldada, sest sellesse kuulub kasutajaid."
+    }
+}

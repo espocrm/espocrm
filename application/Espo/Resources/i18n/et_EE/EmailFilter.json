@@ -1,0 +1,40 @@
+{
+    "fields": {
+        "from": "Saatja",
+        "to": "Saaja",
+        "subject": "Teema",
+        "bodyContains": "Sisu sisaldab",
+        "bodyContainsAll": "Sisu sisaldab kõiki",
+        "action": "Toiming",
+        "isGlobal": "Üldine",
+        "emailFolder": "Kaust",
+        "groupEmailFolder": "Ühine e-posti kaust",
+        "markAsRead": "Märgi loetuks",
+        "skipNotification": "Ära teavita"
+    },
+    "links": {
+        "emailFolder": "Kaust",
+        "groupEmailFolder": "Ühine e-posti kaust"
+    },
+    "labels": {
+        "Create EmailFilter": "Loo e-posti filter",
+        "Emails": "E-kirjad"
+    },
+    "options": {
+        "action": {
+            "None": "Puudub",
+            "Skip": "Eira",
+            "Move to Folder": "Paiguta kausta",
+            "Move to Group Folder": "Paiguta ühiskausta"
+        }
+    },
+    "tooltips": {
+        "name": "Anna filtrile kirjeldav nimi.",
+        "subject": "Kasuta metamärki (`*`) järgmiselt.\n\n * `text*` – algab antud tekstiga\n * `*text*` – sisaldab antud teksti\n * `*text` – lõpeb antud tekstiga",
+        "bodyContains": "E-kirja sisu sisaldab vähemalt üht määratud sõna või fraasi.",
+        "bodyContainsAll": "E-kirja sisu sisaldab kõiki määratud sõnu või fraase.",
+        "from": "Filtreeritakse määratud aadressilt saadetud e-kirju. Kui filtrit pole vaja, jäta väli tühjaks. Võid kasutada metamärki (`*`).",
+        "to": "Filtreeritakse määratud aadressile saadetud e-kirju. Kui filtrit pole vaja, jäta väli tühjaks. Võid kasutada metamärki (`*`).",
+        "isGlobal": "Rakenda filtrit kõigile süsteemi saabuvatele e-kirjadele."
+    }
+}

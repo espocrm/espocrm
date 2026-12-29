@@ -1,0 +1,16 @@
+{
+    "messages": {
+        "infoMention": "Kasutaja mainimiseks postituses kirjuta **@username**.",
+        "infoSyntax": "Saadaolev Markdowni süntaks",
+        "couldNotAddFollowerUserHasNoAccessToStream": "Kasutajat „{userName}” ei saanud jälgijate hulka lisada. Tal puudub juurdepääs kirje voole."
+    },
+    "syntaxItems": {
+        "code": "kood",
+        "multilineCode": "mitmerealine kood",
+        "strongText": "paks tekst",
+        "emphasizedText": "rõhutatud tekst",
+        "deletedText": "läbikriipsutatud tekst",
+        "blockquote": "plokktsitaat",
+        "link": "lingi tekst"
+    }
+}

@@ -1,0 +1,16 @@
+{
+    "labels": {
+        "Create OAuthAccount": "Loo OAuthi konto",
+        "Connection": "Ühendus"
+    },
+    "fields": {
+        "provider": "Teenusepakkuja",
+        "hasAccessToken": "Pääsuluba on olemas",
+        "user": "Kasutaja",
+        "providerIsActive": "Teenusepakkuja on aktiivne",
+        "data": "Andmed"
+    },
+    "links": {
+        "provider": "Teenusepakkuja"
+    }
+}

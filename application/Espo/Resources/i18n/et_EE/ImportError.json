@@ -1,0 +1,24 @@
+{
+    "fields": {
+        "type": "Tüüp",
+        "validationFailures": "Kontrollivead",
+        "import": "Import",
+        "rowIndex": "Rea indeks",
+        "exportRowIndex": "Rea indeks ekspordifailis",
+        "lineNumber": "Rea number",
+        "exportLineNumber": "Rea number ekspordifailis",
+        "row": "Rida",
+        "entityType": "Olemitüüp"
+    },
+    "options": {
+        "type": {
+            "Validation": "Kontroll",
+            "Access": "Juurdepääs",
+            "Not-Found": "Ei leitud"
+        }
+    },
+    "tooltips": {
+        "lineNumber": "Rea number algses CSV-failis.",
+        "exportLineNumber": "Rea number eksporditud CSV-failis."
+    }
+}

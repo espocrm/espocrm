@@ -1,0 +1,84 @@
+{
+    "fields": {
+        "dateFormat": "Kuupäevavorming",
+        "timeFormat": "Kellaajavorming",
+        "timeZone": "Ajavöönd",
+        "weekStart": "Nädala esimene päev",
+        "thousandSeparator": "Tuhandete eraldaja",
+        "decimalMark": "Kümnendkoha eraldaja",
+        "defaultCurrency": "Vaikevaluuta",
+        "currencyList": "Valuutade loend",
+        "language": "Keel",
+        "exportDelimiter": "Ekspordi eraldusmärk",
+        "receiveAssignmentEmailNotifications": "Saada e-kiri, kui mind määratakse vastutajaks",
+        "receiveMentionEmailNotifications": "E-posti teavitused mainimiste kohta postitustes",
+        "receiveStreamEmailNotifications": "E-posti teavitused postituste ja olekumuudatuste kohta",
+        "assignmentNotificationsIgnoreEntityTypeList": "Rakendusesisesed teavitused vastutajaks määramisel",
+        "assignmentEmailNotificationsIgnoreEntityTypeList": "E-posti teavitused vastutajaks määramisel",
+        "reactionNotifications": "Rakendusesisesed teavitused reaktsioonide kohta",
+        "reactionNotificationsNotFollowed": "Teavitused reaktsioonide kohta kirjetes, mida ma ei jälgi",
+        "notificationGrouping": "Rühmita teavitused",
+        "notificationSound": "Teavitusheli",
+        "autoFollowEntityTypeList": "Üldine automaatne jälgimine",
+        "signature": "E-posti allkiri",
+        "dashboardTabList": "Vahekaartide loend",
+        "tabList": "Vahekaartide loend",
+        "defaultReminders": "Vaikemeeldetuletused",
+        "defaultRemindersTask": "Ülesannete vaikemeeldetuletused",
+        "theme": "Kujundus",
+        "pageContentWidth": "Sisu laius",
+        "recordContentWidth": "Kirje sisu laius",
+        "useCustomTabList": "Kohandatud vahekaartide loend",
+        "addCustomTabs": "Lisa kohandatud vahekaardid",
+        "emailReplyToAllByDefault": "Vasta vaikimisi kõigile",
+        "dashboardLayout": "Töölaua paigutus",
+        "dashboardLocked": "Lukusta töölaud",
+        "emailReplyForceHtml": "Vasta e-kirjadele HTML-vormingus",
+        "doNotFillAssignedUserIfNotRequired": "Ära eeltäida kirje loomisel vastutaja välja",
+        "followEntityOnStreamPost": "Jälgi kirjet pärast voogu postitamist automaatselt",
+        "followCreatedEntities": "Jälgi loodud kirjeid automaatselt",
+        "followCreatedEntityTypeList": "Jälgi automaatselt kindlat tüüpi loodud kirjeid",
+        "followAsCollaborator": "Alusta jälgimist automaatselt, kui mind lisatakse kaastöötajaks",
+        "emailUseExternalClient": "Kasuta välist meiliklienti",
+        "textSearchStoringDisabled": "Keela tekstifiltri salvestamine",
+        "calendarSlotDuration": "Kalendri ajasammu pikkus",
+        "calendarScrollHour": "Kellaaeg, milleni kalender keritakse"
+    },
+    "options": {
+        "weekStart": {
+            "0": "Pühapäev",
+            "1": "Esmaspäev"
+        },
+        "pageContentWidth": {
+            "": "Tavaline",
+            "Wide": "Lai",
+            "Full": "Täislaius"
+        },
+        "recordContentWidth": {
+            "": "Tavaline",
+            "Wide": "Lai",
+            "Full": "Täislaius"
+        }
+    },
+    "labels": {
+        "Notifications": "Teavitused",
+        "User Interface": "Kasutajaliides",
+        "Misc": "Muu",
+        "Locale": "Piirkonnasätted",
+        "Reset Dashboard to Default": "Taasta vaiketöölaud"
+    },
+    "tooltips": {
+        "pageContentWidth": "Sisuala suurim laius. Tavavaates on sisu lihtsam haarata, laias vaates saab loendites kuvada rohkem veerge.",
+        "recordContentWidth": "Kirje detailvaate suurim laius. Täislaiuse korral kasutatakse kogu lehe sisuala.",
+        "addCustomTabs": "Kui ruut on märgitud, lisatakse kohandatud vahekaardid vaikevahekaartide lõppu. Muidu asendavad need vaikevahekaardid.",
+        "autoFollowEntityTypeList": "Jälgi automaatselt KÕIKI valitud olemitüüpide uusi kirjeid olenemata loojast. Nii näed voos teavet ja saad teavitusi kõigi süsteemi kirjete kohta.",
+        "doNotFillAssignedUserIfNotRequired": "Uue kirje loomisel ei määrata sind automaatselt vastutajaks. Kui vastutaja väli on kohustuslik, pole sellel sättel mõju.",
+        "followCreatedEntities": "Loodud kirjeid jälgitakse automaatselt olenemata sellest, kes on vastutaja.",
+        "followCreatedEntityTypeList": "Valitud olemitüüpide kirjeid jälgitakse automaatselt olenemata vastutajast. Kasuta seda sätet ainult kindlate olemitüüpide jälgimiseks."
+    },
+    "tabFields": {
+        "label": "Silt",
+        "iconClass": "Ikoon",
+        "color": "Värv"
+    }
+}

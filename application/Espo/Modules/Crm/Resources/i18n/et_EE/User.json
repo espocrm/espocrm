@@ -1,0 +1,10 @@
+{
+    "fields": {
+        "acceptanceStatus": "Osalemise olek",
+        "acceptanceStatusMeetings": "Osalemise olek (kohtumised)",
+        "acceptanceStatusCalls": "Osalemise olek (kõned)"
+    },
+    "links": {
+        "targetLists": "Sihtrühmad"
+    }
+}

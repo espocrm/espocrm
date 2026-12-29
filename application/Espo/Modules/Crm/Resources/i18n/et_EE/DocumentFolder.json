@@ -1,0 +1,10 @@
+{
+    "labels": {
+        "Create DocumentFolder": "Loo dokumendikaust",
+        "Manage Categories": "Halda kaustu",
+        "Documents": "Dokumendid"
+    },
+    "links": {
+        "documents": "Dokumendid"
+    }
+}

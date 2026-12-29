@@ -1,0 +1,13 @@
+{
+    "labels": {
+        "Create Lead": "Loo müügivihje",
+        "Create Contact": "Loo kontakt",
+        "Add to Contact": "Lisa kontaktile",
+        "Add to Lead": "Lisa müügivihjele",
+        "Create Task": "Loo ülesanne",
+        "Create Case": "Loo pöördumine"
+    },
+    "fields": {
+        "tasks": "Ülesanded"
+    }
+}

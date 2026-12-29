@@ -1,0 +1,15 @@
+{
+    "labels": {
+        "Primary": "Peamine",
+        "Opted Out": "Tellimusest loobunud",
+        "Invalid": "Kehtetu"
+    },
+    "fields": {
+        "optOut": "Tellimusest loobunud",
+        "invalid": "Kehtetu",
+        "lower": "Nimi väiketähtedega"
+    },
+    "presetFilters": {
+        "orphan": "Seoseta"
+    }
+}

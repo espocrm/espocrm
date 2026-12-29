@@ -1,0 +1,106 @@
+{
+    "fields": {
+        "name": "Nimi",
+        "emailAddress": "E-posti aadress",
+        "team": "Sihtmeeskond",
+        "status": "Olek",
+        "assignToUser": "Määra kasutajale",
+        "host": "Host",
+        "username": "Kasutajanimi",
+        "password": "Parool",
+        "port": "Port",
+        "monitoredFolders": "Jälgitavad kaustad",
+        "trashFolder": "Prügikast",
+        "security": "Turvalisus",
+        "createCase": "Loo pöördumine",
+        "reply": "Automaatvastus",
+        "caseDistribution": "Pöördumiste jaotamine",
+        "replyEmailTemplate": "Vastuskirja mall",
+        "replyFromAddress": "Vastuse saatja aadress",
+        "replyToAddress": "Vastuse saaja aadress",
+        "replyFromName": "Vastuse saatja nimi",
+        "targetUserPosition": "Sihtkasutaja ametikoht",
+        "fetchSince": "Too kirjad alates",
+        "addAllTeamUsers": "Kõigile meeskonna kasutajatele",
+        "teams": "Meeskonnad",
+        "sentFolder": "Saadetud kirjade kaust",
+        "storeSentEmails": "Salvesta saadetud kirjad",
+        "keepFetchedEmailsUnread": "Jäta hangitud kirjad serveris lugemata olekusse",
+        "connectedAt": "Ühenduse loomise aeg",
+        "excludeFromReply": "Jäta vastusest välja",
+        "useImap": "Too e-kirjad",
+        "useSmtp": "Kasuta SMTP-d",
+        "smtpHost": "SMTP host",
+        "smtpPort": "SMTP port",
+        "smtpAuth": "SMTP autentimine",
+        "smtpSecurity": "SMTP turvalisus",
+        "smtpAuthMechanism": "SMTP autentimisviis",
+        "smtpUsername": "SMTP kasutajanimi",
+        "smtpPassword": "SMTP parool",
+        "fromName": "Saatja nimi",
+        "smtpIsShared": "Ühiskasutatav SMTP",
+        "smtpIsForMassEmail": "SMTP masspostituseks",
+        "groupEmailFolder": "Ühine e-posti kaust",
+        "isSystem": "Süsteemi e-posti konto"
+    },
+    "tooltips": {
+        "isSystem": "See on süsteemi e-posti konto.",
+        "useSmtp": "Võimalus saata e-kirju.",
+        "reply": "Teavita saatjaid nende e-kirjade kättesaamisest.\n\nKorduvate automaatvastuste vältimiseks saadetakse samale adressaadile kindla ajavahemiku jooksul ainult üks kiri.",
+        "createCase": "Loo sissetulevatest e-kirjadest automaatselt pöördumised.",
+        "replyToAddress": "Vastuste suunamiseks sellele e-posti kontole sisesta konto e-posti aadress.",
+        "caseDistribution": "Pöördumised saab määrata otse kasutajale või jaotada meeskonnaliikmete vahel.",
+        "assignToUser": "Kasutaja, kellele pöördumised määratakse.",
+        "team": "Meeskond, kellele pöördumised määratakse.",
+        "teams": "Meeskonnad, kellele e-kirjad määratakse.",
+        "targetUserPosition": "Pöördumised jaotatakse määratud ametikohal töötavate kasutajate vahel.",
+        "addAllTeamUsers": "E-kirjad ilmuvad määratud meeskondade kõigi kasutajate postkasti.",
+        "monitoredFolders": "Eralda kaustad komaga.",
+        "smtpIsShared": "Kui ruut on märgitud, saavad kasutajad selle SMTP kaudu kirju saata. Juurdepääsu määrab rolli juures ühise e-posti konto õigus.",
+        "smtpIsForMassEmail": "Kui ruut on märgitud, saab seda SMTP-d kasutada masspostituseks.",
+        "storeSentEmails": "Saadetud kirjad salvestatakse IMAP-serverisse.",
+        "groupEmailFolder": "Paiguta saabuvad kirjad ühiskausta.",
+        "excludeFromReply": "Selle konto aadressile saadetud kirjadele vastamisel ei lisata konto aadressi koopia saajate hulka.\n\nKui see säte on lubatud, on konto e-posti aadress nähtav kõigile kasutajatele, kellel on õigus e-kirju saata."
+    },
+    "links": {
+        "filters": "Filtrid",
+        "emails": "E-kirjad",
+        "assignToUser": "Määra kasutajale",
+        "groupEmailFolder": "Ühine e-posti kaust"
+    },
+    "options": {
+        "status": {
+            "Active": "Aktiivne",
+            "Inactive": "Mitteaktiivne"
+        },
+        "caseDistribution": {
+            "": "Puudub",
+            "Direct-Assignment": "Otse kasutajale",
+            "Round-Robin": "Kordamööda",
+            "Least-Busy": "Väikseima koormusega kasutajale"
+        },
+        "smtpAuthMechanism": {
+            "plain": "PLAIN",
+            "login": "LOGIN",
+            "crammd5": "CRAM-MD5"
+        },
+        "smtpSecurity": {
+            "SSL": "SSL/TLS",
+            "TLS": "STARTTLS"
+        },
+        "security": {
+            "SSL": "SSL/TLS",
+            "TLS": "STARTTLS"
+        }
+    },
+    "labels": {
+        "Create InboundEmail": "Loo e-posti konto",
+        "IMAP": "IMAP",
+        "Actions": "Toimingud",
+        "Main": "Üldine"
+    },
+    "messages": {
+        "couldNotConnectToImap": "IMAP-serveriga ei saanud ühendust",
+        "imapNotConnected": "Ühise [IMAP-i kontoga](#InboundEmail/view/{id}) ei saanud ühendust."
+    }
+}

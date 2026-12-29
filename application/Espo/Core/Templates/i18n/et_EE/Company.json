@@ -1,0 +1,15 @@
+{
+    "fields": {
+        "billingAddress": "Arveldusaadress",
+        "shippingAddress": "Tarneaadress",
+        "website": "Veebisait"
+    },
+    "links": {
+        "meetings": "Kohtumised",
+        "calls": "Kõned",
+        "tasks": "Ülesanded"
+    },
+    "labels": {
+        "Create {entityType}": "Loo {entityTypeTranslated}"
+    }
+}

@@ -1,0 +1,51 @@
+{
+    "fields": {
+        "name": "Nimi",
+        "parent": "Ülemkirje",
+        "status": "Olek",
+        "dateStart": "Algus",
+        "dateEnd": "Lõpp",
+        "direction": "Suund",
+        "duration": "Kestus",
+        "description": "Kirjeldus",
+        "users": "Kasutajad",
+        "contacts": "Kontaktid",
+        "leads": "Müügivihjed",
+        "reminders": "Meeldetuletused",
+        "account": "Ettevõte",
+        "acceptanceStatus": "Osalemise olek",
+        "uid": "UID"
+    },
+    "options": {
+        "status": {
+            "Planned": "Plaanitud",
+            "Held": "Toimus",
+            "Not Held": "Ei toimunud"
+        },
+        "direction": {
+            "Outbound": "Väljaminev",
+            "Inbound": "Sissetulev"
+        },
+        "acceptanceStatus": {
+            "None": "Vastamata",
+            "Accepted": "Osaleb",
+            "Declined": "Ei osale",
+            "Tentative": "Võib-olla osaleb"
+        }
+    },
+    "massActions": {
+        "setHeld": "Märgi toimunuks",
+        "setNotHeld": "Märgi mittetoimunuks"
+    },
+    "labels": {
+        "Create Call": "Loo kõne",
+        "Set Held": "Märgi toimunuks",
+        "Set Not Held": "Märgi mittetoimunuks",
+        "Send Invitations": "Saada kutsed"
+    },
+    "presetFilters": {
+        "planned": "Plaanitud",
+        "held": "Toimunud",
+        "todays": "Tänased"
+    }
+}

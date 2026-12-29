@@ -1,0 +1,44 @@
+{
+    "fields": {
+        "name": "Nimi",
+        "description": "Kirjeldus",
+        "entryCount": "Kirjete arv",
+        "optedOutCount": "Loobunute arv",
+        "campaigns": "Kampaaniad",
+        "endDate": "Lõppkuupäev",
+        "targetLists": "Sihtrühmad",
+        "includingActionList": "Kaasa",
+        "excludingActionList": "Välista",
+        "targetStatus": "Saaja olek",
+        "isOptedOut": "Tellimusest loobunud",
+        "sourceCampaign": "Lähtekampaania",
+        "category": "Kategooria"
+    },
+    "links": {
+        "accounts": "Ettevõtted",
+        "contacts": "Kontaktid",
+        "leads": "Müügivihjed",
+        "campaigns": "Kampaaniad",
+        "massEmails": "Masspostitused",
+        "category": "Kategooria"
+    },
+    "options": {
+        "type": {
+            "Email": "E-post",
+            "Web": "Veeb",
+            "Television": "Televisioon",
+            "Radio": "Raadio",
+            "Newsletter": "Uudiskiri"
+        },
+        "targetStatus": {
+            "Opted Out": "Tellimusest loobunud",
+            "Listed": "Loendis"
+        }
+    },
+    "labels": {
+        "Create TargetList": "Loo sihtrühm",
+        "Opted Out": "Tellimusest loobunud",
+        "Cancel Opt-Out": "Tühista loobumine",
+        "Opt-Out": "Loobu tellimusest"
+    }
+}

@@ -1,0 +1,23 @@
+{
+    "fields": {
+        "user": "Kasutaja",
+        "ipAddress": "IP-aadress",
+        "lastAccess": "Viimase kasutuse kuupäev",
+        "createdAt": "Sisselogimise kuupäev",
+        "isActive": "Aktiivne",
+        "portal": "Portaal"
+    },
+    "links": {
+        "actionHistoryRecords": "Toimingute ajalugu"
+    },
+    "presetFilters": {
+        "active": "Aktiivne",
+        "inactive": "Mitteaktiivne"
+    },
+    "labels": {
+        "Set Inactive": "Muuda mitteaktiivseks"
+    },
+    "massActions": {
+        "setInactive": "Muuda mitteaktiivseks"
+    }
+}

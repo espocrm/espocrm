@@ -1,0 +1,10 @@
+{
+    "fields": {
+        "skipNotifications": "Ära saada teavitusi"
+    },
+    "labels": {
+        "Create EmailFolder": "Loo kaust",
+        "Manage Folders": "Halda kaustu",
+        "Emails": "E-kirjad"
+    }
+}

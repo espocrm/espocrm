@@ -1,0 +1,31 @@
+{
+    "labels": {
+        "Create WorkingTimeCalendar": "Loo kalender"
+    },
+    "fields": {
+        "timeZone": "Ajavöönd",
+        "timeRanges": "Tööpäeva ajakava",
+        "weekday0": "P",
+        "weekday1": "E",
+        "weekday2": "T",
+        "weekday3": "K",
+        "weekday4": "N",
+        "weekday5": "R",
+        "weekday6": "L",
+        "weekday0TimeRanges": "Pühapäeva ajakava",
+        "weekday1TimeRanges": "Esmaspäeva ajakava",
+        "weekday2TimeRanges": "Teisipäeva ajakava",
+        "weekday3TimeRanges": "Kolmapäeva ajakava",
+        "weekday4TimeRanges": "Neljapäeva ajakava",
+        "weekday5TimeRanges": "Reede ajakava",
+        "weekday6TimeRanges": "Laupäeva ajakava",
+        "isDefault": "Vaikekalender"
+    },
+    "links": {
+        "users": "Kasutajad",
+        "ranges": "Erandid"
+    },
+    "tooltips": {
+        "isDefault": "Näitab, kas see on süsteemi vaikekalender. Vaikimisi kasutatava tööajakalendri saab määrata menüüs Haldus > Seaded > Tööajakalender."
+    }
+}

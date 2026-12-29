@@ -1,0 +1,25 @@
+{
+    "labels": {
+        "Create OAuthProvider": "Lisa OAuthi teenusepakkuja"
+    },
+    "fields": {
+        "isActive": "Aktiivne",
+        "clientId": "Kliendi ID",
+        "clientSecret": "Kliendi saladus",
+        "authorizationEndpoint": "Autoriseerimise lõpp-punkt",
+        "tokenEndpoint": "Lubade väljastamise lõpp-punkt",
+        "authorizationRedirectUri": "Autoriseerimise ümbersuunamise URI",
+        "scopes": "Pääsuõigused",
+        "scopeSeparator": "Pääsuõiguste eraldaja",
+        "hasAccessToken": "Pääsuluba on olemas",
+        "authorizationPrompt": "Autoriseerimisviip",
+        "authorizationParams": "Autoriseerimise parameetrid",
+        "authorizationPkce": "Kasuta PKCE-d"
+    },
+    "links": {
+        "accounts": "Kontod"
+    },
+    "tooltips": {
+        "authorizationParams": "Autoriseerimise lõpp-punkti saadetavad täiendavad päringuparameetrid. Määra need JSON-vormingus."
+    }
+}

@@ -1,0 +1,11 @@
+{
+    "fields": {
+        "type": "Tüüp",
+        "optOut": "Tellimusest loobunud",
+        "invalid": "Kehtetu",
+        "numeric": "Arvväärtus"
+    },
+    "presetFilters": {
+        "orphan": "Seoseta"
+    }
+}

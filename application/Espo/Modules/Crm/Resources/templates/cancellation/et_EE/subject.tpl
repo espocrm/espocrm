@@ -1,0 +1,1 @@
+Tühistatud: {{entityTypeLowerFirst}} „{{name}}”

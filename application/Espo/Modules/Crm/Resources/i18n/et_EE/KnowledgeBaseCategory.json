@@ -1,0 +1,10 @@
+{
+    "labels": {
+        "Create KnowledgeBaseCategory": "Loo kategooria",
+        "Manage Categories": "Halda kategooriaid",
+        "Articles": "Artiklid"
+    },
+    "links": {
+        "articles": "Artiklid"
+    }
+}

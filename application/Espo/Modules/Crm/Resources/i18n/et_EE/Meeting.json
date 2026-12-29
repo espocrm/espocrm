@@ -1,0 +1,64 @@
+{
+    "fields": {
+        "name": "Nimi",
+        "parent": "Ülemkirje",
+        "status": "Olek",
+        "dateStart": "Algus",
+        "dateEnd": "Lõpp",
+        "duration": "Kestus",
+        "description": "Kirjeldus",
+        "users": "Kasutajad",
+        "contacts": "Kontaktid",
+        "leads": "Müügivihjed",
+        "reminders": "Meeldetuletused",
+        "account": "Ettevõte",
+        "acceptanceStatus": "Osalemise olek",
+        "dateStartDate": "Alguskuupäev (kogu päev)",
+        "dateEndDate": "Lõppkuupäev (kogu päev)",
+        "isAllDay": "Kogu päev",
+        "sourceEmail": "Algne e-kiri",
+        "uid": "UID",
+        "joinUrl": "Liitumislink",
+        "externalService": "Veebikohtumise koht"
+    },
+    "options": {
+        "status": {
+            "Planned": "Plaanitud",
+            "Held": "Toimus",
+            "Not Held": "Ei toimunud"
+        },
+        "acceptanceStatus": {
+            "None": "Vastamata",
+            "Accepted": "Osaleb",
+            "Declined": "Ei osale",
+            "Tentative": "Võib-olla osaleb"
+        }
+    },
+    "massActions": {
+        "setHeld": "Märgi toimunuks",
+        "setNotHeld": "Märgi mittetoimunuks"
+    },
+    "labels": {
+        "Create Meeting": "Loo kohtumine",
+        "Set Held": "Märgi toimunuks",
+        "Set Not Held": "Märgi mittetoimunuks",
+        "Send Invitations": "Saada kutsed",
+        "Send Cancellation": "Saada tühistamisteade",
+        "on time": "algusajal",
+        "before": "enne",
+        "All-Day": "Kogu päev",
+        "Acceptance": "Osalemise kinnitus"
+    },
+    "presetFilters": {
+        "planned": "Plaanitud",
+        "held": "Toimunud",
+        "todays": "Tänased"
+    },
+    "messages": {
+        "sendInvitationsToSelectedAttendees": "Valitud osalejatele saadetakse kutsed e-postiga.",
+        "sendCancellationsToSelectedAttendees": "Valitud osalejatele saadetakse tühistamisteated e-postiga.",
+        "selectAcceptanceStatus": "Määra oma osalemise olek.",
+        "nothingHasBeenSent": "Midagi ei saadetud",
+        "invitationsSentTo": "Kutsed saadeti järgmistele adressaatidele: {recipients}.\n\nSaatmine nurjus järgmistel aadressidel: {failedRecipients}."
+    }
+}

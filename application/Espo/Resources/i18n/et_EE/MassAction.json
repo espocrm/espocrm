@@ -1,0 +1,17 @@
+{
+    "fields": {
+        "status": "Olek",
+        "processedCount": "Töödeldud kirjete arv"
+    },
+    "options": {
+        "status": {
+            "Pending": "Ootel",
+            "Running": "Töös",
+            "Success": "Õnnestus",
+            "Failed": "Nurjunud"
+        }
+    },
+    "messages": {
+        "infoText": "Cron töötleb hulgitoimingut taustal. See võib veidi aega võtta. Dialoogiakna sulgemine ei katkesta töötlemist."
+    }
+}

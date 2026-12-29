@@ -1,0 +1,1 @@
+Meeldetuletus: {{{entityTypeLowerFirst}}} „{{{name}}}”

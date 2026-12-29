@@ -1,0 +1,17 @@
+{
+    "fields": {
+        "name": "Nimi",
+        "version": "Versioon",
+        "description": "Kirjeldus",
+        "isInstalled": "Installitud",
+        "checkVersionUrl": "Uute versioonide kontrollimise URL"
+    },
+    "labels": {
+        "Uninstall": "Eemalda",
+        "Install": "Installi"
+    },
+    "messages": {
+        "uninstalled": "Laiendus {name} on eemaldatud",
+        "fileExceedsMaxUploadSize": "Fail ületab üleslaadimise mahupiirangut {maxSize}. Kaalu parameetri `post_max_size` väärtuse suurendamist või installi laiendus käsurealt."
+    }
+}

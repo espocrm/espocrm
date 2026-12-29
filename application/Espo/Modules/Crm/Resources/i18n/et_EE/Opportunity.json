@@ -1,0 +1,53 @@
+{
+    "fields": {
+        "name": "Nimi",
+        "account": "Ettevõte",
+        "stage": "Etapp",
+        "amount": "Summa",
+        "probability": "Tõenäosus, %",
+        "leadSource": "Müügivihje allikas",
+        "doNotCall": "Ära helista",
+        "closeDate": "Sulgemiskuupäev",
+        "contacts": "Kontaktid",
+        "contact": "Kontakt (peamine)",
+        "description": "Kirjeldus",
+        "amountConverted": "Summa (teisendatud)",
+        "amountWeightedConverted": "Kaalutud summa",
+        "campaign": "Kampaania",
+        "originalLead": "Algne müügivihje",
+        "amountCurrency": "Summa valuuta",
+        "contactRole": "Kontakti roll",
+        "lastStage": "Viimane etapp"
+    },
+    "links": {
+        "contacts": "Kontaktid",
+        "contact": "Kontakt (peamine)",
+        "documents": "Dokumendid",
+        "campaign": "Kampaania",
+        "originalLead": "Algne müügivihje"
+    },
+    "options": {
+        "stage": {
+            "Prospecting": "Potentsiaalsete klientide otsing",
+            "Qualification": "Sobivuse hindamine",
+            "Proposal": "Pakkumine",
+            "Negotiation": "Läbirääkimised",
+            "Needs Analysis": "Vajaduste analüüs",
+            "Value Proposition": "Väärtuspakkumine",
+            "Id. Decision Makers": "Otsustajate väljaselgitamine",
+            "Perception Analysis": "Kliendi hinnangu analüüs",
+            "Proposal/Price Quote": "Pakkumine/hinnapakkumine",
+            "Negotiation/Review": "Läbirääkimised/ülevaatus",
+            "Closed Won": "Lõpetatud võiduga",
+            "Closed Lost": "Lõpetatud kaotusega"
+        }
+    },
+    "labels": {
+        "Create Opportunity": "Loo müügivõimalus"
+    },
+    "presetFilters": {
+        "open": "Avatud",
+        "won": "Võidetud",
+        "lost": "Kaotatud"
+    }
+}

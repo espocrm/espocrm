@@ -1,0 +1,42 @@
+{
+    "labels": {
+        "Create Document": "Loo dokument",
+        "Details": "Üksikasjad"
+    },
+    "fields": {
+        "name": "Nimi",
+        "status": "Olek",
+        "file": "Fail",
+        "type": "Tüüp",
+        "publishDate": "Avaldamiskuupäev",
+        "expirationDate": "Aegumiskuupäev",
+        "description": "Kirjeldus",
+        "accounts": "Ettevõtted",
+        "folder": "Kaust"
+    },
+    "links": {
+        "accounts": "Ettevõtted",
+        "opportunities": "Müügivõimalused",
+        "folder": "Kaust",
+        "leads": "Müügivihjed",
+        "contacts": "Kontaktid"
+    },
+    "options": {
+        "status": {
+            "Active": "Aktiivne",
+            "Draft": "Mustand",
+            "Expired": "Aegunud",
+            "Canceled": "Tühistatud"
+        },
+        "type": {
+            "Contract": "Leping",
+            "NDA": "Konfidentsiaalsusleping (NDA)",
+            "EULA": "Lõppkasutaja litsentsileping (EULA)",
+            "License Agreement": "Litsentsileping"
+        }
+    },
+    "presetFilters": {
+        "active": "Aktiivne",
+        "draft": "Mustand"
+    }
+}

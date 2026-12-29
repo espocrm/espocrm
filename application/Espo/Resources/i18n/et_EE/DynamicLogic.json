@@ -1,0 +1,36 @@
+{
+    "labels": {
+        "Field": "Väli"
+    },
+    "options": {
+        "operators": {
+            "equals": "Võrdub",
+            "notEquals": "Ei võrdu",
+            "greaterThan": "Suurem kui",
+            "lessThan": "Väiksem kui",
+            "greaterThanOrEquals": "Suurem või võrdne",
+            "lessThanOrEquals": "Väiksem või võrdne",
+            "in": "Kuulub hulka",
+            "notIn": "Ei kuulu hulka",
+            "inPast": "On minevikus",
+            "inFuture": "On tulevikus",
+            "isToday": "On täna",
+            "isTrue": "On tõene",
+            "isFalse": "On väär",
+            "isEmpty": "On tühi",
+            "isNotEmpty": "Ei ole tühi",
+            "contains": "Sisaldab",
+            "has": "Sisaldab",
+            "notContains": "Ei sisalda",
+            "notHas": "Ei sisalda",
+            "startsWith": "Algab väärtusega",
+            "endsWith": "Lõpeb väärtusega",
+            "matches": "Vastab regulaaravaldisele"
+        }
+    },
+    "fields": {
+        "localField": "Kohalik väli",
+        "foreignField": "Seotud olemi väli",
+        "matchRequired": "Vaste on kohustuslik"
+    }
+}

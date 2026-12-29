@@ -1,0 +1,15 @@
+{
+    "labels": {
+        "Create CurrencyRecordRate": "Lisa vahetuskurss"
+    },
+    "fields": {
+        "record": "Valuuta",
+        "baseCode": "Baasvaluuta",
+        "date": "Kuupäev",
+        "rate": "Vahetuskurss",
+        "number": "Number"
+    },
+    "links": {
+        "record": "Valuuta"
+    }
+}

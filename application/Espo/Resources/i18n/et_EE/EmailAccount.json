@@ -1,0 +1,76 @@
+{
+    "fields": {
+        "name": "Nimi",
+        "status": "Olek",
+        "host": "Host",
+        "username": "Kasutajanimi",
+        "password": "Parool",
+        "port": "Port",
+        "monitoredFolders": "Jälgitavad kaustad",
+        "security": "Turvalisus",
+        "fetchSince": "Too kirjad alates",
+        "emailAddress": "E-posti aadress",
+        "sentFolder": "Saadetud kirjade kaust",
+        "storeSentEmails": "Salvesta saadetud kirjad",
+        "keepFetchedEmailsUnread": "Jäta hangitud kirjad serveris lugemata olekusse",
+        "emailFolder": "Paiguta kausta",
+        "connectedAt": "Ühenduse loomise aeg",
+        "useImap": "Too e-kirjad",
+        "useSmtp": "Kasuta SMTP-d",
+        "smtpHost": "SMTP host",
+        "smtpPort": "SMTP port",
+        "smtpAuth": "SMTP autentimine",
+        "smtpSecurity": "SMTP turvalisus",
+        "smtpAuthMechanism": "SMTP autentimisviis",
+        "smtpUsername": "SMTP kasutajanimi",
+        "smtpPassword": "SMTP parool",
+        "folderMap": "Kaustade vastendus"
+    },
+    "links": {
+        "filters": "Filtrid",
+        "emails": "E-kirjad"
+    },
+    "options": {
+        "status": {
+            "Active": "Aktiivne",
+            "Inactive": "Mitteaktiivne"
+        },
+        "smtpAuthMechanism": {
+            "plain": "PLAIN",
+            "login": "LOGIN",
+            "crammd5": "CRAM-MD5"
+        },
+        "smtpSecurity": {
+            "SSL": "SSL/TLS",
+            "TLS": "STARTTLS"
+        },
+        "security": {
+            "SSL": "SSL/TLS",
+            "TLS": "STARTTLS"
+        }
+    },
+    "labels": {
+        "Create EmailAccount": "Loo e-posti konto",
+        "IMAP": "IMAP",
+        "Main": "Üldine",
+        "Test Connection": "Testi ühendust",
+        "Send Test Email": "Saada testkiri",
+        "SMTP": "SMTP"
+    },
+    "presetFilters": {
+        "active": "Aktiivne"
+    },
+    "messages": {
+        "resetFetchData": "E-kirjad tuuakse uuesti alates määratud kuupäevast. Olemasolevatest kirjadest ei looda koopiaid.",
+        "noFolder": "Vastendatud kausta pole olemas.",
+        "couldNotConnectToImap": "IMAP-serveriga ei saanud ühendust",
+        "connectionIsOk": "Ühendus toimib",
+        "imapNotConnected": "[IMAP-i kontoga](#EmailAccount/view/{id}) ei saanud ühendust."
+    },
+    "tooltips": {
+        "useSmtp": "Võimalus saata e-kirju.",
+        "emailAddress": "Sellelt kontolt kirjade saatmiseks peab vastutava kasutaja kirjes olema sama e-posti aadress.",
+        "monitoredFolders": "Vali imporditavad IMAP-i kaustad. Soovi korral vastenda need Espo kaustadega.\n\nVälisest meilikliendist saadetud kirjade sünkroonimiseks võid lisada saadetud kirjade kausta.",
+        "storeSentEmails": "Saadetud kirjad salvestatakse IMAP-serverisse. E-posti aadressi väli peab sisaldama aadressi, millelt kirjad saadetakse."
+    }
+}

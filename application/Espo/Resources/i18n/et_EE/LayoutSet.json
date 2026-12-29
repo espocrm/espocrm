@@ -1,0 +1,9 @@
+{
+    "fields": {
+        "layoutList": "Paigutused"
+    },
+    "labels": {
+        "Create LayoutSet": "Loo paigutuste komplekt",
+        "Edit Layouts": "Muuda paigutusi"
+    }
+}
