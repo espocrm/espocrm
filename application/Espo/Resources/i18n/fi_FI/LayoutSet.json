@@ -1,0 +1,9 @@
+{
+    "fields": {
+        "layoutList": "Asettelut"
+    },
+    "labels": {
+        "Create LayoutSet": "Luo asettelukokoelma",
+        "Edit Layouts": "Muokkaa asetteluja"
+    }
+}

@@ -1,0 +1,31 @@
+{
+    "fields": {
+        "exportAllFields": "Vie kaikki kentät",
+        "fieldList": "Kenttäluettelo",
+        "format": "Muoto",
+        "status": "Tila",
+        "xlsxLite": "Kevyt",
+        "xlsxRecordLinks": "Tietuelinkit",
+        "xlsxTitle": "Otsikko"
+    },
+    "options": {
+        "format": {
+            "csv": "CSV",
+            "xlsx": "XLSX · Laskentataulukko"
+        },
+        "status": {
+            "Pending": "Odottaa",
+            "Running": "Käynnissä",
+            "Success": "Onnistui",
+            "Failed": "Epäonnistui"
+        }
+    },
+    "tooltips": {
+        "xlsxLite": "Käyttää huomattavasti vähemmän muistia. Suositellaan, kun vietäviä tietueita on paljon.",
+        "xlsxTitle": "Tulosta otsikko ja kuluva päivämäärä ylätunnisteeseen."
+    },
+    "messages": {
+        "exportProcessed": "Vienti on valmis. Lataa [tiedosto]({url}).",
+        "infoText": "Cron käsittelee vientiä taustalla. Tämä voi kestää jonkin aikaa. Voit sulkea tämän ikkunan keskeyttämättä vientiä."
+    }
+}

@@ -1,0 +1,14 @@
+{
+    "fields": {
+        "number": "Numero",
+        "data": "Tiedot",
+        "target": "Kohde",
+        "leadCapture": "Liidien keruu",
+        "createdAt": "Saapumisaika",
+        "isCreated": "Liidi luotu"
+    },
+    "links": {
+        "leadCapture": "Liidien keruu",
+        "target": "Kohde"
+    }
+}

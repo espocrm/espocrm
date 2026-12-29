@@ -1,0 +1,1 @@
+Peruutus: {{entityTypeLowerFirst}} ”{{name}}”

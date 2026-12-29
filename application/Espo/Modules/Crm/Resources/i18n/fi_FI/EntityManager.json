@@ -1,0 +1,14 @@
+{
+    "fields": {
+        "activityStatusList": "Aktiviteettien tilat",
+        "historyStatusList": "Historiassa näkyvät tilat",
+        "completedStatusList": "Valmiiksi merkityn aktiviteetin tilat",
+        "canceledStatusList": "Peruutetun aktiviteetin tilat"
+    },
+    "tooltips": {
+        "activityStatusList": "Tilat, joissa aktiviteetti katsotaan ajankohtaiseksi ja näytetään Aktiviteetit-paneelissa.",
+        "historyStatusList": "Tilat, joissa aktiviteetti näytetään Historia-paneelissa.",
+        "completedStatusList": "Tilat, joissa aktiviteetti katsotaan valmiiksi.",
+        "canceledStatusList": "Tilat, joissa aktiviteetti katsotaan peruutetuksi eikä sitä huomioida varaustilanteessa."
+    }
+}

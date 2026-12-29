@@ -1,0 +1,10 @@
+{
+    "fields": {
+        "acceptanceStatus": "Osallistumistila",
+        "acceptanceStatusMeetings": "Osallistumistila (tapaamiset)",
+        "acceptanceStatusCalls": "Osallistumistila (puhelut)"
+    },
+    "links": {
+        "targetLists": "Kohdeluettelot"
+    }
+}

@@ -1,0 +1,76 @@
+{
+    "fields": {
+        "name": "Nimi",
+        "roles": "Roolit",
+        "assignmentPermission": "Oikeus nimetä vastuuhenkilö",
+        "userPermission": "Oikeus tarkastella muiden käyttäjien tietoja",
+        "messagePermission": "Viestien lähetysoikeus",
+        "portalPermission": "Portaalin käyttöoikeus",
+        "groupEmailAccountPermission": "Ryhmän sähköpostitilin käyttöoikeus",
+        "exportPermission": "Vientioikeus",
+        "massUpdatePermission": "Joukkopäivitysoikeus",
+        "followerManagementPermission": "Seuraajien hallintaoikeus",
+        "dataPrivacyPermission": "Oikeus tarkastella ja poistaa henkilötietoja",
+        "auditPermission": "Muutoslokin katseluoikeus",
+        "mentionPermission": "Oikeus mainita käyttäjiä",
+        "userCalendarPermission": "Käyttäjän kalenterin katseluoikeus",
+        "lockPermission": "Lukitusoikeus",
+        "data": "Tiedot",
+        "fieldData": "Kenttätiedot"
+    },
+    "links": {
+        "users": "Käyttäjät",
+        "teams": "Tiimit"
+    },
+    "tooltips": {
+        "lockPermission": "Sallii tietueiden lukitsemisen ja lukituksen avaamisen.",
+        "messagePermission": "Sallii viestien lähettämisen muille käyttäjille.\n\n* kaikki – voi lähettää kaikille\n* tiimi – voi lähettää vain oman tiimin jäsenille\n* ei – ei voi lähettää",
+        "assignmentPermission": "Sallii muiden käyttäjien nimeämisen tietueiden vastuuhenkilöiksi.\n\n* kaikki – ei rajoituksia\n* tiimi – vastuuhenkilöksi voi nimetä vain oman tiimin jäsenen\n* ei – vastuuhenkilöksi voi nimetä vain itsensä",
+        "userPermission": "Sallii muiden käyttäjien tapahtumavirtojen katselun ja sen tarkistamisen, millaiset käyttöoikeudet muilla käyttäjillä on tiettyihin tietueisiin.",
+        "userCalendarPermission": "Sallii muiden käyttäjien kalenterien katselun.",
+        "portalPermission": "Sallii portaalin tietojen katselun ja viestien julkaisemisen portaalin käyttäjille.",
+        "groupEmailAccountPermission": "Sallii ryhmien sähköpostitilien käytön ja viestien lähettämisen ryhmän SMTP-palvelimen kautta.",
+        "exportPermission": "Sallii tietueiden viennin.",
+        "massUpdatePermission": "Sallii tietueiden joukkopäivityksen.",
+        "followerManagementPermission": "Sallii tiettyjen tietueiden seuraajien hallinnan.",
+        "dataPrivacyPermission": "Sallii henkilötietojen katselun ja pysyvän poistamisen.",
+        "auditPermission": "Sallii muutoslokin katselun.",
+        "mentionPermission": "Sallii muiden käyttäjien mainitsemisen tapahtumavirrassa.\n\n* kaikki – voi mainita kaikki käyttäjät\n* tiimi – voi mainita vain oman tiimin jäseniä\n* ei – ei voi mainita muita"
+    },
+    "labels": {
+        "Access": "Käyttöoikeus",
+        "Create Role": "Luo rooli",
+        "Scope Level": "Kohdetaso",
+        "Field Level": "Kenttätaso",
+        "Baseline": "Perusrooli"
+    },
+    "options": {
+        "accessList": {
+            "not-set": "ei määritetty",
+            "enabled": "käytössä",
+            "disabled": "ei käytössä"
+        },
+        "levelList": {
+            "all": "kaikki",
+            "team": "tiimi",
+            "account": "asiakkuus",
+            "contact": "yhteyshenkilö",
+            "own": "oma",
+            "no": "ei",
+            "yes": "kyllä",
+            "not-set": "ei määritetty"
+        }
+    },
+    "actions": {
+        "read": "Luku",
+        "edit": "Muokkaus",
+        "delete": "Poisto",
+        "stream": "Tapahtumavirta",
+        "create": "Luonti"
+    },
+    "messages": {
+        "changesAfterClearCache": "Kaikki käyttöoikeuksien muutokset tulevat voimaan välimuistin tyhjentämisen jälkeen.",
+        "cannotRemoveWithUsers": "Roolia ei voi poistaa, koska sillä on käyttäjiä.",
+        "cannotRemoveWithTeams": "Roolia ei voi poistaa, koska se on määritetty yhdelle tai useammalle tiimille."
+    }
+}

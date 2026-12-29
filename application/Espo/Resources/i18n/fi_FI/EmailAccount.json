@@ -1,0 +1,76 @@
+{
+    "fields": {
+        "name": "Nimi",
+        "status": "Tila",
+        "host": "Palvelin",
+        "username": "Käyttäjänimi",
+        "password": "Salasana",
+        "port": "Portti",
+        "monitoredFolders": "Seurattavat kansiot",
+        "security": "Suojaus",
+        "fetchSince": "Hae alkaen",
+        "emailAddress": "Sähköpostiosoite",
+        "sentFolder": "Lähetettyjen kansio",
+        "storeSentEmails": "Tallenna lähetetyt sähköpostit",
+        "keepFetchedEmailsUnread": "Säilytä haetut sähköpostit lukemattomina",
+        "emailFolder": "Siirrä kansioon",
+        "connectedAt": "Yhteys muodostettu",
+        "useImap": "Hae sähköpostit",
+        "useSmtp": "Käytä SMTP:tä",
+        "smtpHost": "SMTP-palvelin",
+        "smtpPort": "SMTP-portti",
+        "smtpAuth": "SMTP-todennus",
+        "smtpSecurity": "SMTP-suojaus",
+        "smtpAuthMechanism": "SMTP-todennusmenetelmä",
+        "smtpUsername": "SMTP-käyttäjänimi",
+        "smtpPassword": "SMTP-salasana",
+        "folderMap": "Kansioiden vastaavuudet"
+    },
+    "links": {
+        "filters": "Suodattimet",
+        "emails": "Sähköpostit"
+    },
+    "options": {
+        "status": {
+            "Active": "Aktiivinen",
+            "Inactive": "Ei aktiivinen"
+        },
+        "smtpAuthMechanism": {
+            "plain": "PLAIN",
+            "login": "LOGIN",
+            "crammd5": "CRAM-MD5"
+        },
+        "smtpSecurity": {
+            "SSL": "SSL/TLS",
+            "TLS": "STARTTLS"
+        },
+        "security": {
+            "SSL": "SSL/TLS",
+            "TLS": "STARTTLS"
+        }
+    },
+    "labels": {
+        "Create EmailAccount": "Luo sähköpostitili",
+        "IMAP": "IMAP",
+        "Main": "Perustiedot",
+        "Test Connection": "Testaa yhteys",
+        "Send Test Email": "Lähetä testiviesti",
+        "SMTP": "SMTP"
+    },
+    "presetFilters": {
+        "active": "Aktiiviset"
+    },
+    "messages": {
+        "resetFetchData": "Sähköpostit haetaan uudelleen määritetystä päivästä alkaen. Nykyisistä viesteistä ei luoda kaksoiskappaleita.",
+        "noFolder": "Määritettyä kohdekansiota ei ole.",
+        "couldNotConnectToImap": "Yhteyden muodostaminen IMAP-palvelimeen epäonnistui",
+        "connectionIsOk": "Yhteys toimii",
+        "imapNotConnected": "Yhteyden muodostaminen [IMAP-tiliin](#EmailAccount/view/{id}) epäonnistui."
+    },
+    "tooltips": {
+        "useSmtp": "Mahdollistaa sähköpostien lähettämisen.",
+        "emailAddress": "Jotta vastuuhenkilö voi lähettää viestejä tältä tililtä, hänen käyttäjätiedoissaan on oltava tilin sähköpostiosoite.",
+        "monitoredFolders": "Valitse tuotavat IMAP-kansiot. Voit halutessasi määrittää niitä vastaavat EspoCRM-kansiot.\n\nVoit synkronoida ulkoisesta sähköpostiohjelmasta lähetetyt viestit lisäämällä Lähetetyt-kansion.",
+        "storeSentEmails": "Lähetetyt sähköpostit tallennetaan IMAP-palvelimelle. Anna Sähköpostiosoite-kenttään osoite, josta viestit lähetetään."
+    }
+}

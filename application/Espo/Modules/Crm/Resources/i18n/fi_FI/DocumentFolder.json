@@ -1,0 +1,10 @@
+{
+    "labels": {
+        "Create DocumentFolder": "Luo asiakirjakansio",
+        "Manage Categories": "Hallitse kansioita",
+        "Documents": "Asiakirjat"
+    },
+    "links": {
+        "documents": "Asiakirjat"
+    }
+}

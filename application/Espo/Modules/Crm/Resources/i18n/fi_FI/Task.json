@@ -1,0 +1,56 @@
+{
+    "fields": {
+        "name": "Nimi",
+        "parent": "Ylätietue",
+        "status": "Tila",
+        "dateStart": "Alkamisaika",
+        "dateEnd": "Määräpäivä",
+        "dateStartDate": "Alkamispäivä (koko päivä)",
+        "dateEndDate": "Päättymispäivä (koko päivä)",
+        "priority": "Kiireellisyys",
+        "description": "Kuvaus",
+        "isOverdue": "Myöhässä",
+        "account": "Asiakkuus",
+        "dateCompleted": "Valmistumispäivä",
+        "attachments": "Liitteet",
+        "reminders": "Muistutukset",
+        "contact": "Yhteyshenkilö",
+        "originalEmail": "Alkuperäinen sähköposti"
+    },
+    "links": {
+        "attachments": "Liitteet",
+        "account": "Asiakkuus",
+        "contact": "Yhteyshenkilö",
+        "email": "Sähköposti"
+    },
+    "options": {
+        "status": {
+            "Not Started": "Ei aloitettu",
+            "Started": "Aloitettu",
+            "Completed": "Valmis",
+            "Canceled": "Peruutettu",
+            "Deferred": "Lykätty"
+        },
+        "priority": {
+            "Low": "Matala",
+            "Normal": "Normaali",
+            "High": "Korkea",
+            "Urgent": "Kiireellinen"
+        }
+    },
+    "labels": {
+        "Create Task": "Luo tehtävä",
+        "Complete": "Merkitse valmiiksi",
+        "overdue": "myöhässä"
+    },
+    "presetFilters": {
+        "actual": "Avoimet",
+        "completed": "Valmiit",
+        "deferred": "Lykätyt",
+        "todays": "Tämän päivän",
+        "overdue": "Myöhässä olevat"
+    },
+    "nameOptions": {
+        "replyToEmail": "Vastaa sähköpostiin"
+    }
+}

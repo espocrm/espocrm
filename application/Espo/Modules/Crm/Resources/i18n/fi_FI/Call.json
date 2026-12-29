@@ -1,0 +1,51 @@
+{
+    "fields": {
+        "name": "Nimi",
+        "parent": "Ylätietue",
+        "status": "Tila",
+        "dateStart": "Alkamisaika",
+        "dateEnd": "Päättymisaika",
+        "direction": "Suunta",
+        "duration": "Kesto",
+        "description": "Kuvaus",
+        "users": "Käyttäjät",
+        "contacts": "Yhteyshenkilöt",
+        "leads": "Liidit",
+        "reminders": "Muistutukset",
+        "account": "Asiakkuus",
+        "acceptanceStatus": "Osallistumistila",
+        "uid": "UID"
+    },
+    "options": {
+        "status": {
+            "Planned": "Suunniteltu",
+            "Held": "Toteutunut",
+            "Not Held": "Ei toteutunut"
+        },
+        "direction": {
+            "Outbound": "Lähtevä",
+            "Inbound": "Saapuva"
+        },
+        "acceptanceStatus": {
+            "None": "Ei vastausta",
+            "Accepted": "Hyväksytty",
+            "Declined": "Hylätty",
+            "Tentative": "Alustava"
+        }
+    },
+    "massActions": {
+        "setHeld": "Merkitse toteutuneeksi",
+        "setNotHeld": "Merkitse toteutumattomaksi"
+    },
+    "labels": {
+        "Create Call": "Luo puhelu",
+        "Set Held": "Merkitse toteutuneeksi",
+        "Set Not Held": "Merkitse toteutumattomaksi",
+        "Send Invitations": "Lähetä kutsut"
+    },
+    "presetFilters": {
+        "planned": "Suunnitellut",
+        "held": "Toteutuneet",
+        "todays": "Tämän päivän"
+    }
+}

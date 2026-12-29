@@ -1,0 +1,1 @@
+<p>Voit vaihtaa salasanasi avaamalla linkin <a href="{{link}}">{{link}}</a>. Tämä henkilökohtainen linkki vanhenee pian.</p>

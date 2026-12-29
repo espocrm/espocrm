@@ -1,0 +1,11 @@
+{
+    "fields": {
+        "layout": "Asettelu",
+        "append": "Lisää välilehdet nykyisten perään"
+    },
+    "labels": {
+        "Create DashboardTemplate": "Luo malli",
+        "Deploy to Users": "Ota malli käyttöön käyttäjille",
+        "Deploy to Team": "Ota malli käyttöön tiimille"
+    }
+}

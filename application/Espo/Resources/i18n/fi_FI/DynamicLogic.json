@@ -1,0 +1,36 @@
+{
+    "labels": {
+        "Field": "Kenttä"
+    },
+    "options": {
+        "operators": {
+            "equals": "On sama kuin",
+            "notEquals": "On eri kuin",
+            "greaterThan": "Suurempi kuin",
+            "lessThan": "Pienempi kuin",
+            "greaterThanOrEquals": "Suurempi tai yhtä suuri kuin",
+            "lessThanOrEquals": "Pienempi tai yhtä suuri kuin",
+            "in": "Kuuluu joukkoon",
+            "notIn": "Ei kuulu joukkoon",
+            "inPast": "Menneisyydessä",
+            "inFuture": "Tulevaisuudessa",
+            "isToday": "Tänään",
+            "isTrue": "Tosi",
+            "isFalse": "Epätosi",
+            "isEmpty": "Tyhjä",
+            "isNotEmpty": "Ei tyhjä",
+            "contains": "Sisältää",
+            "has": "Sisältää",
+            "notContains": "Ei sisällä",
+            "notHas": "Ei sisällä",
+            "startsWith": "Alkaa merkkijonolla",
+            "endsWith": "Päättyy merkkijonoon",
+            "matches": "Vastaa säännöllistä lauseketta"
+        }
+    },
+    "fields": {
+        "localField": "Paikallinen kenttä",
+        "foreignField": "Liittyvän entiteetin kenttä",
+        "matchRequired": "Vastaavuus pakollinen"
+    }
+}

@@ -1,0 +1,31 @@
+{
+    "labels": {
+        "Create WorkingTimeCalendar": "Luo kalenteri"
+    },
+    "fields": {
+        "timeZone": "Aikavyöhyke",
+        "timeRanges": "Työpäivän aikataulu",
+        "weekday0": "Su",
+        "weekday1": "Ma",
+        "weekday2": "Ti",
+        "weekday3": "Ke",
+        "weekday4": "To",
+        "weekday5": "Pe",
+        "weekday6": "La",
+        "weekday0TimeRanges": "Sunnuntain aikataulu",
+        "weekday1TimeRanges": "Maanantain aikataulu",
+        "weekday2TimeRanges": "Tiistain aikataulu",
+        "weekday3TimeRanges": "Keskiviikon aikataulu",
+        "weekday4TimeRanges": "Torstain aikataulu",
+        "weekday5TimeRanges": "Perjantain aikataulu",
+        "weekday6TimeRanges": "Lauantain aikataulu",
+        "isDefault": "Oletuksena"
+    },
+    "links": {
+        "users": "Käyttäjät",
+        "ranges": "Poikkeukset"
+    },
+    "tooltips": {
+        "isDefault": "Ilmaisee, onko tämä järjestelmän oletuskalenteri. Oletustyöaikakalenterin voi määrittää kohdassa Ylläpito > Asetukset > Työaikakalenteri."
+    }
+}

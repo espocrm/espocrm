@@ -1,0 +1,15 @@
+{
+    "labels": {
+        "Create CurrencyRecordRate": "Luo vaihtokurssi"
+    },
+    "fields": {
+        "record": "Valuutta",
+        "baseCode": "Perusvaluutta",
+        "date": "Päivämäärä",
+        "rate": "Vaihtokurssi",
+        "number": "Numero"
+    },
+    "links": {
+        "record": "Valuutta"
+    }
+}

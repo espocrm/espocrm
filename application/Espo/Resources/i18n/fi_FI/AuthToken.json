@@ -1,0 +1,23 @@
+{
+    "fields": {
+        "user": "Käyttäjä",
+        "ipAddress": "IP-osoite",
+        "lastAccess": "Viimeksi käytetty",
+        "createdAt": "Kirjautumispäivä",
+        "isActive": "Aktiivinen",
+        "portal": "Portaali"
+    },
+    "links": {
+        "actionHistoryRecords": "Toimintohistoria"
+    },
+    "presetFilters": {
+        "active": "Aktiiviset",
+        "inactive": "Ei-aktiiviset"
+    },
+    "labels": {
+        "Set Inactive": "Poista käytöstä"
+    },
+    "massActions": {
+        "setInactive": "Poista käytöstä"
+    }
+}

@@ -1,0 +1,24 @@
+{
+    "fields": {
+        "type": "Tyyppi",
+        "validationFailures": "Tarkistusvirheet",
+        "import": "Tuonti",
+        "rowIndex": "Rivin indeksi",
+        "exportRowIndex": "Rivin indeksi vientitiedostossa",
+        "lineNumber": "Rivinumero",
+        "exportLineNumber": "Rivinumero vientitiedostossa",
+        "row": "Rivi",
+        "entityType": "Entiteettityyppi"
+    },
+    "options": {
+        "type": {
+            "Validation": "Tietojen tarkistus",
+            "Access": "Käyttöoikeus",
+            "Not-Found": "Ei löytynyt"
+        }
+    },
+    "tooltips": {
+        "lineNumber": "Rivinumero alkuperäisessä CSV-tiedostossa.",
+        "exportLineNumber": "Rivinumero viedyssä CSV-tiedostossa."
+    }
+}

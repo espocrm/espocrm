@@ -1,0 +1,20 @@
+{
+    "fields": {
+        "code": "Koodi",
+        "status": "Tila",
+        "label": "Nimike",
+        "symbol": "Symboli",
+        "isBase": "Perusvaluutta",
+        "rate": "Vaihtokurssi",
+        "rateDate": "Kurssipäivä"
+    },
+    "links": {
+        "rates": "Vaihtokurssit"
+    },
+    "options": {
+        "status": {
+            "Active": "Aktiivinen",
+            "Inactive": "Ei aktiivinen"
+        }
+    }
+}

@@ -1,0 +1,13 @@
+{
+    "fields": {
+        "address": "Osoite"
+    },
+    "links": {
+        "meetings": "Tapaamiset",
+        "calls": "Puhelut",
+        "tasks": "Tehtävät"
+    },
+    "labels": {
+        "Create {entityType}": "Luo {entityTypeTranslated}"
+    }
+}

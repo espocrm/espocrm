@@ -1,0 +1,45 @@
+{
+    "fields": {
+        "name": "Nimi",
+        "logo": "Logo",
+        "companyLogo": "Logo",
+        "url": "URL-osoite",
+        "portalRoles": "Roolit",
+        "isActive": "Aktiivinen",
+        "isDefault": "Oletuksena",
+        "tabList": "Välilehtiluettelo",
+        "applicationName": "Sovelluksen nimi",
+        "quickCreateList": "Pikaluontiluettelo",
+        "theme": "Teema",
+        "language": "Kieli",
+        "dashboardLayout": "Koontinäytön asettelu",
+        "dateFormat": "Päivämäärän muoto",
+        "timeFormat": "Kellonajan muoto",
+        "timeZone": "Aikavyöhyke",
+        "weekStart": "Viikon ensimmäinen päivä",
+        "defaultCurrency": "Oletusvaluutta",
+        "layoutSet": "Asettelukokoelma",
+        "authenticationProvider": "Todennuspalvelu",
+        "customUrl": "Mukautettu URL-osoite",
+        "customId": "Mukautettu tunnus",
+        "authTokenLifetime": "Todennustunnisteen voimassaoloaika (tuntia)",
+        "authTokenMaxIdleTime": "Todennustunnisteen vanheneminen ilman käyttöä (tuntia)"
+    },
+    "links": {
+        "users": "Käyttäjät",
+        "portalRoles": "Roolit",
+        "layoutSet": "Asettelukokoelma",
+        "authenticationProvider": "Todennuspalvelu",
+        "notes": "Muistiinpanot"
+    },
+    "tooltips": {
+        "layoutSet": "Mahdollistaa oletusasetteluista poikkeavien asettelujen käytön.",
+        "portalRoles": "Määritetyt portaaliroolit koskevat kaikkia tämän portaalin käyttäjiä."
+    },
+    "labels": {
+        "Create Portal": "Luo portaali",
+        "User Interface": "Käyttöliittymä",
+        "General": "Yleiset",
+        "Settings": "Asetukset"
+    }
+}

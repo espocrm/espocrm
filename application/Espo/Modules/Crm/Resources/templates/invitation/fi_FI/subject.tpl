@@ -1,0 +1,1 @@
+Kutsu: {{entityTypeLowerFirst}} ”{{name}}”

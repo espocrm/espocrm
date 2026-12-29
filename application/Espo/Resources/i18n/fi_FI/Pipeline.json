@@ -1,0 +1,22 @@
+{
+    "labels": {
+        "Create Pipeline": "Luo myyntiputki"
+    },
+    "fields": {
+        "order": "Järjestys",
+        "status": "Tila",
+        "entityType": "Entiteettityyppi",
+        "field": "Kenttä",
+        "isAvailableForAll": "Kaikkien käytettävissä",
+        "color": "Väri"
+    },
+    "links": {
+        "stages": "Vaiheet"
+    },
+    "options": {
+        "status": {
+            "Active": "Aktiivinen",
+            "Inactive": "Ei aktiivinen"
+        }
+    }
+}

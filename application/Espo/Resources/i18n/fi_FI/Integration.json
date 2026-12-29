@@ -1,0 +1,26 @@
+{
+    "fields": {
+        "enabled": "Käytössä",
+        "clientId": "Asiakastunnus",
+        "clientSecret": "Asiakassalaisuus",
+        "redirectUri": "Uudelleenohjauksen URI",
+        "apiKey": "API-avain",
+        "siteKey": "Sivustoavain",
+        "secretKey": "Salainen avain",
+        "scoreThreshold": "Pisteiden raja-arvo",
+        "mapId": "Kartan tunnus"
+    },
+    "titles": {
+        "GoogleMaps": "Google Maps",
+        "GoogleReCaptcha": "Google reCAPTCHA"
+    },
+    "messages": {
+        "selectIntegration": "Valitse integraatio valikosta.",
+        "noIntegrations": "Integraatioita ei ole saatavilla."
+    },
+    "help": {
+        "GoogleReCaptcha": "Hanki sivustoavain ja salainen avain [Googlelta](https://www.google.com/recaptcha/).",
+        "Google": "**Hanki OAuth 2.0 -tunnukset Google Developers Consolesta.**\n\nAvaa [Google Developers Console](https://console.developers.google.com/project) ja hanki Googlen ja EspoCRM:n yhteisesti käyttämät OAuth 2.0 -tunnukset, kuten asiakastunnus ja asiakassalaisuus.",
+        "GoogleMaps": "Hanki API-avain [täältä](https://developers.google.com/maps/documentation/javascript/get-api-key)."
+    }
+}

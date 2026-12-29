@@ -1,0 +1,8 @@
+{
+    "options": {
+        "job": {
+            "ProcessMassEmail": "Lähetä joukkosähköpostit",
+            "ControlKnowledgeBaseArticleStatus": "Arkistoi tietämyskannan vanhentuneet artikkelit"
+        }
+    }
+}

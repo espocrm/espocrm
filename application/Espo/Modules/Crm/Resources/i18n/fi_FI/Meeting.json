@@ -1,0 +1,64 @@
+{
+    "fields": {
+        "name": "Nimi",
+        "parent": "Ylätietue",
+        "status": "Tila",
+        "dateStart": "Alkamisaika",
+        "dateEnd": "Päättymisaika",
+        "duration": "Kesto",
+        "description": "Kuvaus",
+        "users": "Käyttäjät",
+        "contacts": "Yhteyshenkilöt",
+        "leads": "Liidit",
+        "reminders": "Muistutukset",
+        "account": "Asiakkuus",
+        "acceptanceStatus": "Osallistumistila",
+        "dateStartDate": "Alkamispäivä (koko päivä)",
+        "dateEndDate": "Päättymispäivä (koko päivä)",
+        "isAllDay": "Koko päivän tapahtuma",
+        "sourceEmail": "Alkuperäinen sähköposti",
+        "uid": "UID",
+        "joinUrl": "Liittymisosoite",
+        "externalService": "Verkkotapaamisen sijainti"
+    },
+    "options": {
+        "status": {
+            "Planned": "Suunniteltu",
+            "Held": "Pidetty",
+            "Not Held": "Ei pidetty"
+        },
+        "acceptanceStatus": {
+            "None": "Ei vastausta",
+            "Accepted": "Hyväksytty",
+            "Declined": "Hylätty",
+            "Tentative": "Alustava"
+        }
+    },
+    "massActions": {
+        "setHeld": "Merkitse pidetyksi",
+        "setNotHeld": "Merkitse pitämättömäksi"
+    },
+    "labels": {
+        "Create Meeting": "Luo tapaaminen",
+        "Set Held": "Merkitse pidetyksi",
+        "Set Not Held": "Merkitse pitämättömäksi",
+        "Send Invitations": "Lähetä kutsut",
+        "Send Cancellation": "Lähetä peruutus",
+        "on time": "alkamishetkellä",
+        "before": "ennen",
+        "All-Day": "Koko päivä",
+        "Acceptance": "Osallistuminen"
+    },
+    "presetFilters": {
+        "planned": "Suunnitellut",
+        "held": "Pidetyt",
+        "todays": "Tämän päivän"
+    },
+    "messages": {
+        "sendInvitationsToSelectedAttendees": "Kutsuviestit lähetetään valituille osallistujille.",
+        "sendCancellationsToSelectedAttendees": "Peruutusviestit lähetetään valituille osallistujille.",
+        "selectAcceptanceStatus": "Ilmoita osallistumisestasi.",
+        "nothingHasBeenSent": "Mitään ei lähetetty",
+        "invitationsSentTo": "Kutsut lähetettiin seuraaville vastaanottajille: {recipients}.\n\nKutsua ei voitu lähettää seuraaville vastaanottajille: {failedRecipients}."
+    }
+}

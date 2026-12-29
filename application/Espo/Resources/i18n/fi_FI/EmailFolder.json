@@ -1,0 +1,10 @@
+{
+    "fields": {
+        "skipNotifications": "Ohita ilmoitukset"
+    },
+    "labels": {
+        "Create EmailFolder": "Luo kansio",
+        "Manage Folders": "Hallitse kansioita",
+        "Emails": "Sähköpostit"
+    }
+}

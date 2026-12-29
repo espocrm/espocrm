@@ -1,0 +1,49 @@
+{
+    "labels": {
+        "Create KnowledgeBaseArticle": "Luo artikkeli",
+        "Any": "Mikä tahansa",
+        "Send in Email": "Lähetä sähköpostitse",
+        "Move Up": "Siirrä ylös",
+        "Move Down": "Siirrä alas",
+        "Move to Top": "Siirrä ylimmäksi",
+        "Move to Bottom": "Siirrä alimmaksi"
+    },
+    "fields": {
+        "name": "Nimi",
+        "status": "Tila",
+        "type": "Tyyppi",
+        "attachments": "Liitteet",
+        "publishDate": "Julkaisupäivä",
+        "expirationDate": "Vanhenemispäivä",
+        "description": "Kuvaus",
+        "body": "Sisältö",
+        "categories": "Luokat",
+        "language": "Kieli",
+        "portals": "Portaalit",
+        "bodyPlain": "Sisältö tekstimuodossa",
+        "isHtml": "HTML"
+    },
+    "links": {
+        "cases": "Tukipyynnöt",
+        "opportunities": "Myyntimahdollisuudet",
+        "categories": "Luokat",
+        "portals": "Portaalit"
+    },
+    "options": {
+        "status": {
+            "In Review": "Tarkistettavana",
+            "Draft": "Luonnos",
+            "Archived": "Arkistoitu",
+            "Published": "Julkaistu"
+        },
+        "type": {
+            "Article": "Artikkeli"
+        }
+    },
+    "tooltips": {
+        "portals": "Artikkeli on käytettävissä vain määritetyissä portaaleissa."
+    },
+    "presetFilters": {
+        "published": "Julkaistut"
+    }
+}

@@ -1,0 +1,22 @@
+{
+    "labels": {
+        "Create Webhook": "Luo webhook"
+    },
+    "fields": {
+        "event": "Tapahtuma",
+        "url": "URL-osoite",
+        "isActive": "Aktiivinen",
+        "user": "API-käyttäjä",
+        "entityType": "Entiteettityyppi",
+        "field": "Kenttä",
+        "secretKey": "Salainen avain",
+        "skipOwn": "Ohita omat"
+    },
+    "links": {
+        "user": "Käyttäjä",
+        "queueItems": "Jonon kohteet"
+    },
+    "tooltips": {
+        "skipOwn": "Älä lähetä ilmoitusta, jos tapahtuman käynnisti webhookin omistava käyttäjä."
+    }
+}

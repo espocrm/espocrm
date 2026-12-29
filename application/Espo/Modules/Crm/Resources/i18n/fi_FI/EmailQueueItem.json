@@ -1,0 +1,29 @@
+{
+    "fields": {
+        "name": "Nimi",
+        "status": "Tila",
+        "target": "Kohde",
+        "sentAt": "Lähetyspäivä",
+        "attemptCount": "Yritykset",
+        "emailAddress": "Sähköpostiosoite",
+        "massEmail": "Joukkosähköposti",
+        "isTest": "Testi"
+    },
+    "links": {
+        "target": "Kohde",
+        "massEmail": "Joukkosähköposti"
+    },
+    "options": {
+        "status": {
+            "Pending": "Odottaa",
+            "Sent": "Lähetetty",
+            "Failed": "Epäonnistui",
+            "Sending": "Lähetetään"
+        }
+    },
+    "presetFilters": {
+        "pending": "Odottavat",
+        "sent": "Lähetetty",
+        "failed": "Epäonnistuneet"
+    }
+}

@@ -1,0 +1,7 @@
+{
+    "fields": {
+        "status": "Tila",
+        "executionTime": "Suoritusaika",
+        "target": "Kohde"
+    }
+}

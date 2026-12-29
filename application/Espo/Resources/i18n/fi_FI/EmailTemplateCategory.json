@@ -1,0 +1,14 @@
+{
+    "labels": {
+        "Create EmailTemplateCategory": "Luo luokka",
+        "Manage Categories": "Hallitse luokkia",
+        "EmailTemplates": "Sähköpostimallit"
+    },
+    "fields": {
+        "order": "Järjestys",
+        "childList": "Alatietueet"
+    },
+    "links": {
+        "emailTemplates": "Sähköpostimallit"
+    }
+}

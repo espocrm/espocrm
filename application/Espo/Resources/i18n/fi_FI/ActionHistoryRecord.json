@@ -1,0 +1,30 @@
+{
+    "fields": {
+        "user": "Käyttäjä",
+        "action": "Toiminto",
+        "createdAt": "Päivämäärä",
+        "userType": "Käyttäjätyyppi",
+        "target": "Kohde",
+        "targetType": "Kohteen tyyppi",
+        "authToken": "Todennustunniste",
+        "ipAddress": "IP-osoite",
+        "authLogRecord": "Todennuslokin merkintä"
+    },
+    "links": {
+        "authToken": "Todennustunniste",
+        "authLogRecord": "Todennuslokin merkintä",
+        "user": "Käyttäjä",
+        "target": "Kohde"
+    },
+    "presetFilters": {
+        "onlyMy": "Vain omat"
+    },
+    "options": {
+        "action": {
+            "read": "Luku",
+            "update": "Päivitys",
+            "delete": "Poisto",
+            "create": "Luonti"
+        }
+    }
+}

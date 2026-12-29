@@ -1,0 +1,15 @@
+{
+    "fields": {
+        "billingAddress": "Laskutusosoite",
+        "shippingAddress": "Toimitusosoite",
+        "website": "Verkkosivusto"
+    },
+    "links": {
+        "meetings": "Tapaamiset",
+        "calls": "Puhelut",
+        "tasks": "Tehtävät"
+    },
+    "labels": {
+        "Create {entityType}": "Luo {entityTypeTranslated}"
+    }
+}

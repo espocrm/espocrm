@@ -1,0 +1,17 @@
+{
+    "fields": {
+        "name": "Nimi",
+        "version": "Versio",
+        "description": "Kuvaus",
+        "isInstalled": "Asennettu",
+        "checkVersionUrl": "URL-osoite uusien versioiden tarkistamiseen"
+    },
+    "labels": {
+        "Uninstall": "Poista asennus",
+        "Install": "Asenna"
+    },
+    "messages": {
+        "uninstalled": "Laajennus {name} on poistettu",
+        "fileExceedsMaxUploadSize": "Tiedoston koko ylittää sallitun enimmäiskoon {maxSize}. Suurenna asetuksen `post_max_size` arvoa tai asenna laajennus komentoriviltä."
+    }
+}

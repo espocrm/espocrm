@@ -1,0 +1,30 @@
+{
+    "fields": {
+        "status": "Tila",
+        "executeTime": "Suoritusajankohta",
+        "executedAt": "Suoritettu",
+        "startedAt": "Aloitusaika",
+        "attempts": "Yrityksiä jäljellä",
+        "failedAttempts": "Epäonnistuneet yritykset",
+        "scheduledJob": "Ajastettu työ",
+        "scheduledJobJob": "Ajastetun työn nimi",
+        "data": "Tiedot",
+        "targetType": "Kohteen tyyppi",
+        "targetId": "Kohteen tunnus",
+        "number": "Numero",
+        "queue": "Jono",
+        "group": "Ryhmä",
+        "className": "Luokan nimi",
+        "targetGroup": "Kohderyhmä",
+        "job": "Työ",
+        "pid": "PID"
+    },
+    "options": {
+        "status": {
+            "Pending": "Odottaa",
+            "Success": "Onnistui",
+            "Running": "Käynnissä",
+            "Failed": "Epäonnistui"
+        }
+    }
+}

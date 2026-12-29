@@ -1,0 +1,22 @@
+{
+    "fields": {
+        "event": "Tapahtuma",
+        "webhook": "Webhook",
+        "target": "Kohde",
+        "data": "Tiedot",
+        "status": "Tila",
+        "processedAt": "Käsittelyaika",
+        "attempts": "Yritykset",
+        "processAt": "Ajastettu käsittelyaika"
+    },
+    "links": {
+        "webhook": "Webhook"
+    },
+    "options": {
+        "status": {
+            "Pending": "Odottaa",
+            "Success": "Onnistui",
+            "Failed": "Epäonnistui"
+        }
+    }
+}

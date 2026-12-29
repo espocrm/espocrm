@@ -1,0 +1,65 @@
+{
+    "fields": {
+        "name": "Nimi",
+        "campaign": "Kampanja",
+        "isActive": "Aktiivinen",
+        "subscribeToTargetList": "Lisää kohdeluetteloon",
+        "subscribeContactToTargetList": "Lisää olemassa oleva yhteyshenkilö luetteloon",
+        "targetList": "Kohdeluettelo",
+        "fieldList": "Pyynnön tietokentät",
+        "optInConfirmation": "Kaksivaiheinen suostumus",
+        "optInConfirmationEmailTemplate": "Suostumuksen vahvistusviestin malli",
+        "optInConfirmationLifetime": "Suostumuksen vahvistuslinkin voimassaoloaika (tuntia)",
+        "optInConfirmationSuccessMessage": "Suostumuksen vahvistamisen jälkeen näytettävä teksti",
+        "leadSource": "Liidin lähde",
+        "apiKey": "API-avain",
+        "targetTeam": "Kohdetiimi",
+        "exampleRequestMethod": "Menetelmä",
+        "exampleRequestUrl": "URL-osoite",
+        "exampleRequestPayload": "Pyynnön sisältö",
+        "exampleRequestHeaders": "Otsakkeet",
+        "createLeadBeforeOptInConfirmation": "Luo liidi ennen vahvistusta",
+        "skipOptInConfirmationIfSubscribed": "Ohita vahvistus, jos liidi on jo kohdeluettelossa",
+        "smtpAccount": "SMTP-tili",
+        "inboundEmail": "Ryhmän sähköpostitili",
+        "duplicateCheck": "Kaksoiskappaleiden tarkistus",
+        "phoneNumberCountry": "Puhelinnumeron maatunnus",
+        "fieldParams": "Kentän parametrit",
+        "formId": "Lomakkeen tunnus",
+        "formEnabled": "Verkkolomake",
+        "formUrl": "Lomakkeen URL-osoite",
+        "formTitle": "Lomakkeen otsikko",
+        "formTheme": "Lomakkeen teema",
+        "formSuccessText": "Lomakkeen lähetyksen jälkeen näytettävä teksti",
+        "formText": "Lomakkeella näytettävä teksti",
+        "formSuccessRedirectUrl": "Uudelleenohjausosoite lomakkeen lähetyksen jälkeen",
+        "formLanguage": "Lomakkeen kieli",
+        "formFrameAncestors": "Palvelimet, joille lomakkeen saa upottaa",
+        "formCaptcha": "Käytä CAPTCHA-tarkistusta"
+    },
+    "links": {
+        "targetList": "Kohdeluettelo",
+        "campaign": "Kampanja",
+        "optInConfirmationEmailTemplate": "Suostumuksen vahvistusviestin malli",
+        "targetTeam": "Kohdetiimi",
+        "inboundEmail": "Ryhmän sähköpostitili",
+        "logRecords": "Loki"
+    },
+    "labels": {
+        "Create LeadCapture": "Luo keruupiste",
+        "Generate New API Key": "Luo uusi API-avain",
+        "Request": "Pyyntö",
+        "Confirm Opt-In": "Vahvista suostumus",
+        "Generate New Form ID": "Luo uusi lomaketunnus",
+        "Web Form": "Verkkolomake"
+    },
+    "messages": {
+        "generateApiKey": "Luo uusi API-avain",
+        "optInConfirmationExpired": "Suostumuksen vahvistuslinkki on vanhentunut.",
+        "optInIsConfirmed": "Suostumus on vahvistettu."
+    },
+    "tooltips": {
+        "formCaptcha": "Määritä CAPTCHA-tarkistus kohdassa **Ylläpito** > **Integraatiot**, jotta voit käyttää sitä.",
+        "optInConfirmationSuccessMessage": "Markdown-muotoilua tuetaan."
+    }
+}

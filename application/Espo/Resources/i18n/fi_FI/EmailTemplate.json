@@ -1,0 +1,40 @@
+{
+    "fields": {
+        "name": "Nimi",
+        "status": "Tila",
+        "isHtml": "HTML",
+        "body": "Viestin sisältö",
+        "subject": "Aihe",
+        "attachments": "Liitteet",
+        "oneOff": "Kertakäyttöinen",
+        "category": "Luokka",
+        "insertField": "Paikkamerkit"
+    },
+    "labels": {
+        "Create EmailTemplate": "Luo sähköpostimalli",
+        "Info": "Tiedot",
+        "Available placeholders": "Käytettävissä olevat paikkamerkit"
+    },
+    "options": {
+        "status": {
+            "Active": "Aktiivinen",
+            "Inactive": "Ei aktiivinen"
+        }
+    },
+    "messages": {
+        "infoText": "Käytettävissä olevat paikkamerkit:\n\n{optOutUrl} &#8211; peruutuslinkin URL-osoite\n\n{optOutLink} &#8211; peruutuslinkki."
+    },
+    "tooltips": {
+        "oneOff": "Valitse tämä, jos aiot käyttää mallia vain kerran esimerkiksi joukkosähköpostiin."
+    },
+    "presetFilters": {
+        "actual": "Aktiiviset"
+    },
+    "placeholderTexts": {
+        "today": "Tämän päivän päivämäärä",
+        "now": "Nykyinen päivämäärä ja kellonaika",
+        "currentYear": "Kuluva vuosi",
+        "optOutUrl": "Peruutuslinkin URL-osoite",
+        "optOutLink": "peruutuslinkki"
+    }
+}

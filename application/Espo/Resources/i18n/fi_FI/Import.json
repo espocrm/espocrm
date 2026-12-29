@@ -1,0 +1,112 @@
+{
+    "labels": {
+        "New import with same params": "Uusi tuonti samoilla asetuksilla",
+        "Revert Import": "Kumoa tuonti",
+        "Return to Import": "Palaa tuontiin",
+        "Run Import": "Aloita tuonti",
+        "Back": "Takaisin",
+        "Field Mapping": "Kenttien vastaavuudet",
+        "Default Values": "Oletusarvot",
+        "Add Field": "Lisää kenttä",
+        "Created": "Luotu",
+        "Updated": "Päivitetty",
+        "Result": "Tulos",
+        "Show records": "Näytä tietueet",
+        "Remove Duplicates": "Poista kaksoiskappaleet",
+        "importedCount": "Tuotu (määrä)",
+        "duplicateCount": "Kaksoiskappaleet (määrä)",
+        "updatedCount": "Päivitetty (määrä)",
+        "Create Only": "Vain luonti",
+        "Create and Update": "Luonti ja päivitys",
+        "Update Only": "Vain päivitys",
+        "Update by": "Päivityksessä käytettävät hakukentät",
+        "Set as Not Duplicate": "Merkitse erilliseksi tietueeksi",
+        "File (CSV)": "Tiedosto (CSV)",
+        "First Row Value": "Ensimmäisen rivin arvo",
+        "Skip": "Ohita",
+        "Header Row Value": "Otsikkorivin arvo",
+        "Field": "Kenttä",
+        "What to Import?": "Mitä tuodaan?",
+        "Entity Type": "Entiteettityyppi",
+        "What to do?": "Mitä tehdään?",
+        "Parameters": "Parametrit",
+        "Header Row": "Otsikkorivi",
+        "Person Name Format": "Henkilön nimen muoto",
+        "John Smith": "Matti Virtanen",
+        "Smith John": "Virtanen Matti",
+        "Smith, John": "Virtanen, Matti",
+        "Field Delimiter": "Kenttäerotin",
+        "Date Format": "Päivämäärän muoto",
+        "Decimal Mark": "Desimaalierotin",
+        "Text Qualifier": "Tekstin rajausmerkki",
+        "Time Format": "Kellonajan muoto",
+        "Currency": "Valuutta",
+        "Preview": "Esikatselu",
+        "Next": "Seuraava",
+        "Step 1": "Vaihe 1",
+        "Step 2": "Vaihe 2",
+        "Double Quote": "Lainausmerkki",
+        "Single Quote": "Heittomerkki",
+        "Imported": "Tuotu",
+        "Duplicates": "Kaksoiskappaleet",
+        "Skip searching for duplicates": "Ohita kaksoiskappaleiden haku",
+        "Timezone": "Aikavyöhyke",
+        "Remove Import Log": "Poista tuontiloki",
+        "New Import": "Uusi tuonti",
+        "Import Results": "Tuonnin tulokset",
+        "Run Manually": "Suorita manuaalisesti",
+        "Silent Mode": "Hiljainen tila",
+        "Export": "Vie"
+    },
+    "messages": {
+        "importRunning": "Tuonti käynnissä...",
+        "noErrors": "Ei virheitä",
+        "utf8": "Tiedoston merkistökoodauksen on oltava UTF-8",
+        "duplicatesRemoved": "Kaksoiskappaleet poistettu",
+        "inIdle": "Suorita taustalla cronin avulla (suurille tietomäärille)",
+        "revert": "Tämä poistaa kaikki tuodut tietueet pysyvästi.",
+        "removeDuplicates": "Tämä poistaa pysyvästi kaikki kaksoiskappaleiksi tunnistetut tuodut tietueet.",
+        "confirmRevert": "Tämä poistaa kaikki tuodut tietueet pysyvästi. Haluatko jatkaa?",
+        "confirmRemoveDuplicates": "Tämä poistaa pysyvästi kaikki kaksoiskappaleiksi tunnistetut tuodut tietueet. Haluatko jatkaa?",
+        "confirmRemoveImportLog": "Tuontiloki poistetaan ja kaikki tuodut tietueet säilytetään. Et voi enää kumota tuontia. Haluatko jatkaa?",
+        "removeImportLog": "Tuontiloki poistetaan ja kaikki tuodut tietueet säilytetään. Käytä tätä toimintoa, kun olet varma, että tuonti onnistui."
+    },
+    "params": {
+        "phoneNumberCountry": "Puhelinnumeron maatunnus"
+    },
+    "fields": {
+        "file": "Tiedosto",
+        "entityType": "Entiteettityyppi",
+        "imported": "Tuodut tietueet",
+        "duplicates": "Tietueiden kaksoiskappaleet",
+        "updated": "Päivitetyt tietueet",
+        "status": "Tila"
+    },
+    "links": {
+        "errors": "Virheet"
+    },
+    "options": {
+        "status": {
+            "Failed": "Epäonnistui",
+            "Standby": "Valmiustilassa",
+            "Pending": "Odottaa",
+            "In Process": "Käsitellään",
+            "Complete": "Valmis"
+        },
+        "personNameFormat": {
+            "f l": "Etunimi Sukunimi",
+            "l f": "Sukunimi Etunimi",
+            "f m l": "Etunimi Muut etunimet Sukunimi",
+            "l f m": "Sukunimi Etunimi Muut etunimet",
+            "l, f": "Sukunimi, Etunimi"
+        }
+    },
+    "strings": {
+        "commandToRun": "Komentorivillä suoritettava komento",
+        "saveAsDefault": "Tallenna oletukseksi"
+    },
+    "tooltips": {
+        "manualMode": "Jos valitset tämän, tuonti on käynnistettävä manuaalisesti komentoriviltä. Komento näytetään tuonnin määrityksen jälkeen.",
+        "silentMode": "Tuonti nopeutuu, koska useimmat tallennuksen jälkeiset skriptit ohitetaan eikä tapahtumavirtaan luoda merkintöjä."
+    }
+}

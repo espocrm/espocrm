@@ -1,0 +1,12 @@
+{
+    "layouts": {
+        "detailConvert": "Muunna liidi",
+        "listForAccount": "Luettelo (asiakkuus)",
+        "listForContact": "Luettelo (yhteyshenkilö)"
+    },
+    "templates": {
+        "invitation": "Kutsu",
+        "cancellation": "Peruutus",
+        "reminder": "Muistutus"
+    }
+}

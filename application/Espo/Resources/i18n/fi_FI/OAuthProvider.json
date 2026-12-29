@@ -1,0 +1,25 @@
+{
+    "labels": {
+        "Create OAuthProvider": "Luo OAuth-palvelu"
+    },
+    "fields": {
+        "isActive": "Aktiivinen",
+        "clientId": "Asiakastunnus",
+        "clientSecret": "Asiakassalaisuus",
+        "authorizationEndpoint": "Valtuutuksen päätepiste",
+        "tokenEndpoint": "Tunnisteen päätepiste",
+        "authorizationRedirectUri": "Valtuutuksen uudelleenohjauksen URI",
+        "scopes": "Käyttöoikeusalueet",
+        "scopeSeparator": "Käyttöoikeusalueiden erotin",
+        "hasAccessToken": "Käyttötunniste on olemassa",
+        "authorizationPrompt": "Valtuutuskehote",
+        "authorizationParams": "Valtuutuksen parametrit",
+        "authorizationPkce": "Käytä PKCE:tä"
+    },
+    "links": {
+        "accounts": "Tilit"
+    },
+    "tooltips": {
+        "authorizationParams": "Valtuutuksen päätepisteeseen lähetettävät kyselyn lisäparametrit. Määritetään JSON-muodossa."
+    }
+}

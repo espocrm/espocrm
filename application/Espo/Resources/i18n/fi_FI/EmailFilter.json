@@ -1,0 +1,40 @@
+{
+    "fields": {
+        "from": "Lähettäjä",
+        "to": "Vastaanottaja",
+        "subject": "Aihe",
+        "bodyContains": "Viesti sisältää",
+        "bodyContainsAll": "Viesti sisältää kaikki",
+        "action": "Toiminto",
+        "isGlobal": "Yleinen",
+        "emailFolder": "Kansio",
+        "groupEmailFolder": "Ryhmän sähköpostikansio",
+        "markAsRead": "Merkitse luetuksi",
+        "skipNotification": "Ohita ilmoitus"
+    },
+    "links": {
+        "emailFolder": "Kansio",
+        "groupEmailFolder": "Ryhmän sähköpostikansio"
+    },
+    "labels": {
+        "Create EmailFilter": "Luo sähköpostisuodatin",
+        "Emails": "Sähköpostit"
+    },
+    "options": {
+        "action": {
+            "None": "Ei mitään",
+            "Skip": "Ohita",
+            "Move to Folder": "Siirrä kansioon",
+            "Move to Group Folder": "Siirrä ryhmäkansioon"
+        }
+    },
+    "tooltips": {
+        "name": "Anna suodattimelle kuvaava nimi.",
+        "subject": "Käytä jokerimerkkiä (`*`):\n\n * `teksti*` – alkaa sanalla teksti\n * `*teksti*` – sisältää sanan teksti\n * `*teksti` – päättyy sanaan teksti",
+        "bodyContains": "Viesti sisältää jonkin määritetyistä sanoista tai ilmauksista.",
+        "bodyContainsAll": "Viesti sisältää kaikki määritetyt sanat tai ilmaukset.",
+        "from": "Määritetystä osoitteesta lähetetyt viestit suodatetaan. Jätä tyhjäksi, jos suodatusta ei tarvita. Voit käyttää jokerimerkkiä (`*`).",
+        "to": "Määritettyyn osoitteeseen lähetetyt viestit suodatetaan. Jätä tyhjäksi, jos suodatusta ei tarvita. Voit käyttää jokerimerkkiä (`*`).",
+        "isGlobal": "Käytä tätä suodatinta kaikkiin järjestelmään saapuviin sähköposteihin."
+    }
+}

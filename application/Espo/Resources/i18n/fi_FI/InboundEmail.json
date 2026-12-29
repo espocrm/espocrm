@@ -1,0 +1,106 @@
+{
+    "fields": {
+        "name": "Nimi",
+        "emailAddress": "Sähköpostiosoite",
+        "team": "Kohdetiimi",
+        "status": "Tila",
+        "assignToUser": "Määritä käyttäjälle",
+        "host": "Palvelin",
+        "username": "Käyttäjänimi",
+        "password": "Salasana",
+        "port": "Portti",
+        "monitoredFolders": "Seurattavat kansiot",
+        "trashFolder": "Roskakorikansio",
+        "security": "Suojaus",
+        "createCase": "Luo tukipyyntö",
+        "reply": "Automaattinen vastaus",
+        "caseDistribution": "Tukipyyntöjen jako",
+        "replyEmailTemplate": "Vastausviestin malli",
+        "replyFromAddress": "Vastauksen lähettäjän osoite",
+        "replyToAddress": "Vastausosoite",
+        "replyFromName": "Vastauksen lähettäjän nimi",
+        "targetUserPosition": "Kohdekäyttäjän asema tiimissä",
+        "fetchSince": "Hae alkaen",
+        "addAllTeamUsers": "Kaikille tiimin käyttäjille",
+        "teams": "Tiimit",
+        "sentFolder": "Lähetettyjen kansio",
+        "storeSentEmails": "Tallenna lähetetyt sähköpostit",
+        "keepFetchedEmailsUnread": "Säilytä haetut sähköpostit lukemattomina",
+        "connectedAt": "Yhteys muodostettu",
+        "excludeFromReply": "Jätä pois vastauksesta",
+        "useImap": "Hae sähköpostit",
+        "useSmtp": "Käytä SMTP:tä",
+        "smtpHost": "SMTP-palvelin",
+        "smtpPort": "SMTP-portti",
+        "smtpAuth": "SMTP-todennus",
+        "smtpSecurity": "SMTP-suojaus",
+        "smtpAuthMechanism": "SMTP-todennusmenetelmä",
+        "smtpUsername": "SMTP-käyttäjänimi",
+        "smtpPassword": "SMTP-salasana",
+        "fromName": "Lähettäjän nimi",
+        "smtpIsShared": "Jaettu SMTP-yhteys",
+        "smtpIsForMassEmail": "SMTP joukkosähköpostille",
+        "groupEmailFolder": "Ryhmän sähköpostikansio",
+        "isSystem": "Järjestelmän sähköpostitili"
+    },
+    "tooltips": {
+        "isSystem": "Tämä on järjestelmän sähköpostitili.",
+        "useSmtp": "Mahdollistaa sähköpostien lähettämisen.",
+        "reply": "Ilmoita lähettäjille, että heidän sähköpostinsa on vastaanotettu.\n\nVastauskierteen estämiseksi samalle vastaanottajalle lähetetään vain yksi viesti tietyn ajan kuluessa.",
+        "createCase": "Luo tukipyyntöjä automaattisesti saapuvista sähköposteista.",
+        "replyToAddress": "Jos haluat ohjata vastaukset tälle sähköpostitilille, anna tilin sähköpostiosoite.",
+        "caseDistribution": "Määritä, ohjataanko tukipyynnöt suoraan käyttäjälle vai jaetaanko ne tiimin kesken.",
+        "assignToUser": "Käyttäjä, jolle tukipyynnöt osoitetaan.",
+        "team": "Tiimi, jolle tukipyynnöt osoitetaan.",
+        "teams": "Tiimit, joille sähköpostit osoitetaan.",
+        "targetUserPosition": "Tukipyynnöt jaetaan käyttäjille, joilla on määritetty asema tiimissä.",
+        "addAllTeamUsers": "Viestit näkyvät kaikkien määritettyjen tiimien käyttäjien Saapuneet-kansioissa.",
+        "monitoredFolders": "Erota kansiot toisistaan pilkulla.",
+        "smtpIsShared": "Kun asetus on käytössä, käyttäjät voivat lähettää viestejä tämän SMTP-palvelimen kautta. Voit rajata lähetysoikeuden rooliasetuksella Ryhmän sähköpostitilin käyttöoikeus.",
+        "smtpIsForMassEmail": "Jos valitset tämän, SMTP-yhteyttä voi käyttää joukkosähköpostin lähettämiseen.",
+        "storeSentEmails": "Lähetetyt sähköpostit tallennetaan IMAP-palvelimelle.",
+        "groupEmailFolder": "Siirrä saapuvat sähköpostit ryhmäkansioon.",
+        "excludeFromReply": "Kun vastaat tämän tilin osoitteeseen lähetettyyn viestiin, tilin osoitetta ei lisätä kopion saajiin.\n\nKun asetus on käytössä, tilin sähköpostiosoite näkyy kaikille käyttäjille, joilla on oikeus lähettää sähköpostia."
+    },
+    "links": {
+        "filters": "Suodattimet",
+        "emails": "Sähköpostit",
+        "assignToUser": "Määritä käyttäjälle",
+        "groupEmailFolder": "Ryhmän sähköpostikansio"
+    },
+    "options": {
+        "status": {
+            "Active": "Aktiivinen",
+            "Inactive": "Ei aktiivinen"
+        },
+        "caseDistribution": {
+            "": "Ei mitään",
+            "Direct-Assignment": "Suoraan käyttäjälle",
+            "Round-Robin": "Vuorotellen",
+            "Least-Busy": "Vähiten kuormitetulle"
+        },
+        "smtpAuthMechanism": {
+            "plain": "PLAIN",
+            "login": "LOGIN",
+            "crammd5": "CRAM-MD5"
+        },
+        "smtpSecurity": {
+            "SSL": "SSL/TLS",
+            "TLS": "STARTTLS"
+        },
+        "security": {
+            "SSL": "SSL/TLS",
+            "TLS": "STARTTLS"
+        }
+    },
+    "labels": {
+        "Create InboundEmail": "Luo sähköpostitili",
+        "IMAP": "IMAP",
+        "Actions": "Toiminnot",
+        "Main": "Perustiedot"
+    },
+    "messages": {
+        "couldNotConnectToImap": "Yhteyden muodostaminen IMAP-palvelimeen epäonnistui",
+        "imapNotConnected": "Yhteyden muodostaminen ryhmän [IMAP-tiliin](#InboundEmail/view/{id}) epäonnistui."
+    }
+}
