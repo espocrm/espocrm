@@ -4,10 +4,10 @@
         "Run": "Paleisti"
     },
     "fields": {
-        "target": "Tikslinė",
-        "targetType": "Tikslinis tipas",
+        "target": "Tikslinis objektas",
+        "targetType": "Tikslinio objekto tipas",
         "script": "Skriptas",
-        "output": "Išėjimas",
+        "output": "Išvestis",
         "error": "Klaida"
     },
     "messages": {
@@ -15,7 +15,8 @@
         "runError": "Klaida.",
         "checkSyntaxSuccess": "Sintaksė teisinga.",
         "checkSyntaxError": "Sintaksės klaida.",
-        "emptyScript": "Scenarijus yra tuščias."
+        "emptyScript": "Scenarijus yra tuščias.",
+        "checkSyntaxErrorPosition": "Eilutė: `{line}`\nStulpelis: `{column}`"
     },
     "tooltips": {
         "output": "Spausdinkite reikšmes naudodami funkciją `output\\printLine`."

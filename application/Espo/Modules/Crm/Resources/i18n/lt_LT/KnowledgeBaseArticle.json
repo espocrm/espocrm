@@ -3,24 +3,24 @@
         "Create KnowledgeBaseArticle": "Sukurti straipsnį",
         "Any": "Bet koks",
         "Send in Email": "Siųsti el. laišku",
-        "Move Up": "Judėti aukštyn",
-        "Move Down": "Judėti žemyn",
-        "Move to Top": "Judėti į viršų",
-        "Move to Bottom": "Judėti į apačią"
+        "Move Up": "Perkelti aukštyn",
+        "Move Down": "Perkelti žemyn",
+        "Move to Top": "Perkelti į viršų",
+        "Move to Bottom": "Perkelti į apačią"
     },
     "fields": {
-        "name": "Vardas",
+        "name": "Pavadinimas",
         "status": "Statusas",
         "type": "Tipas",
         "attachments": "Prisegtukai",
         "publishDate": "Paskelbimo data",
         "expirationDate": "Galiojimo pabaigos data",
         "description": "Aprašymas",
-        "body": "Laiško tekstas",
+        "body": "Turinys",
         "categories": "Kategorijos",
         "language": "Kalba",
         "portals": "Portalai",
-        "bodyPlain": "Kūnas Paprastas"
+        "bodyPlain": "Turinys (paprastas tekstas)"
     },
     "links": {
         "cases": "Atvejai",

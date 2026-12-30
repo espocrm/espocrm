@@ -1,6 +1,6 @@
 {
     "fields": {
-        "name": "Vardas",
+        "name": "Pavadinimas",
         "number": "Numeris",
         "status": "Statusas",
         "account": "Įmonė",
@@ -9,21 +9,21 @@
         "priority": "Prioritetas",
         "type": "Tipas",
         "description": "Aprašymas",
-        "inboundEmail": "Grupės el. Pašto sąskaita",
+        "inboundEmail": "Grupės el. pašto paskyra",
         "lead": "Potencialus klientas",
         "attachments": "Prisegtukai",
-        "originalEmail": "Originalus el. paštas",
+        "originalEmail": "Originalus el. laiškas",
         "isInternal": "Paslėpta nuo portalo"
     },
     "links": {
-        "inboundEmail": "Grupės el. Pašto sąskaita",
+        "inboundEmail": "Grupės el. pašto paskyra",
         "account": "Įmonė",
         "contact": "Kontaktas (pirminis)",
         "Contacts": "Kontaktai",
         "meetings": "Susitikimai",
         "calls": "Skambučiai",
         "tasks": "Užduotys",
-        "emails": "El. laiška",
+        "emails": "El. laiškai",
         "articles": "Žinių bazės straipsniai",
         "lead": "Potencialus klientas",
         "attachments": "Prisegtukai"
@@ -32,7 +32,7 @@
         "status": {
             "New": "Naujas",
             "Assigned": "Priskirta",
-            "Pending": "Vykdoma",
+            "Pending": "Laukiama",
             "Closed": "Uždaryta",
             "Rejected": "Atmesta",
             "Duplicate": "Dublikatas"
@@ -57,7 +57,7 @@
         "Rejected": "Atmesta"
     },
     "presetFilters": {
-        "open": "Atidaryti",
+        "open": "Atviri",
         "closed": "Uždaryta"
     }
 }

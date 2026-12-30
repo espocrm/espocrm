@@ -1,13 +1,13 @@
 {
     "labels": {
-        "Create PipelineStage": "Sukurti sceną"
+        "Create PipelineStage": "Sukurti etapą"
     },
     "fields": {
-        "order": "Užsakymas",
-        "pipeline": "Dujotiekis",
-        "mappedStatus": "Atvaizduotas statusas"
+        "order": "Eilė",
+        "pipeline": "Procesų srautas",
+        "mappedStatus": "Susieta būsena"
     },
     "links": {
-        "pipeline": "Dujotiekis"
+        "pipeline": "Procesų srautas"
     }
 }

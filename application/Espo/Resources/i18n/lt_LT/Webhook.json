@@ -1,18 +1,18 @@
 {
     "labels": {
-        "Create Webhook": "Sukurti Webhook"
+        "Create Webhook": "Sukurti „Webhook“"
     },
     "fields": {
-        "event": "Renginys",
+        "event": "Įvykis",
         "isActive": "Yra aktyvus",
         "user": "API naudotojas",
-        "entityType": "Subjekto tipas",
+        "entityType": "Objekto tipas",
         "field": "Laukas",
         "secretKey": "Slaptasis raktas",
         "skipOwn": "Praleisti savo"
     },
     "links": {
-        "user": "Vartotojas",
+        "user": "Naudotojas",
         "queueItems": "Eilės elementai"
     },
     "tooltips": {

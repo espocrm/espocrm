@@ -1,14 +1,14 @@
 {
     "fields": {
-        "name": "Vardas",
+        "name": "Pavadinimas",
         "logo": "Logotipas",
         "companyLogo": "Logotipas",
         "portalRoles": "Rolės",
         "isActive": "Aktyvus",
         "isDefault": "Numatytasis",
-        "tabList": "Tabų sąrašas",
+        "tabList": "Skirtukų sąrašas",
         "applicationName": "Programos pavadinimas",
-        "quickCreateList": "Greitai sukurti sąrašą",
+        "quickCreateList": "Greito kūrimo sąrašas",
         "theme": "Tema",
         "language": "Kalba",
         "dashboardLayout": "Prietaisų skydelio išdėstymas",
@@ -16,16 +16,16 @@
         "timeFormat": "Laiko formatas",
         "timeZone": "Laiko zona",
         "weekStart": "Pirma savaitės diena",
-        "defaultCurrency": "Pagrindinė valiuta",
+        "defaultCurrency": "Numatytoji valiuta",
         "layoutSet": "Maketų rinkinys",
         "authenticationProvider": "Autentifikavimo teikėjas",
         "customUrl": "Pritaikytas URL",
         "customId": "Pritaikytas ID",
-        "authTokenLifetime": "Auth žetono veikimo laikas (valandos)",
-        "authTokenMaxIdleTime": "Auth žetonas Maksimalus neveikimo laikas (valandos)"
+        "authTokenLifetime": "Autentifikavimo žetono galiojimo laikas (valandomis)",
+        "authTokenMaxIdleTime": "Maksimalus autentifikavimo žetono neaktyvumo laikas (valandomis)"
     },
     "links": {
-        "users": "Vartotojai",
+        "users": "Naudotojai",
         "portalRoles": "Rolės",
         "layoutSet": "Maketų rinkinys",
         "authenticationProvider": "Autentifikavimo teikėjas",
@@ -37,7 +37,7 @@
     },
     "labels": {
         "Create Portal": "Sukurti portalą",
-        "User Interface": "Vartotojo sąsaja",
+        "User Interface": "Naudotojo sąsaja",
         "General": "Pagrindinis",
         "Settings": "Nustatymai"
     }

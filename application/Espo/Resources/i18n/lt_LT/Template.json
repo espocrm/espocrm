@@ -1,8 +1,8 @@
 {
     "fields": {
-        "name": "Vardas",
-        "body": "Laiško tekstas",
-        "entityType": "Vedinio tipas",
+        "name": "Pavadinimas",
+        "body": "Turinys",
+        "entityType": "Objekto tipas",
         "header": "Antraštė",
         "footer": "Poraštė",
         "leftMargin": "Kairė paraštė",
@@ -13,7 +13,7 @@
         "printHeader": "Spausdinti antraštę",
         "footerPosition": "Poraštės pozicija",
         "headerPosition": "Antraštės padėtis",
-        "variables": "Galimi sandoriai",
+        "variables": "Galimi užpildai",
         "pageOrientation": "Lapo padėtis",
         "pageFormat": "Lapo formatas",
         "pageWidth": "Puslapio plotis (mm)",
@@ -40,15 +40,15 @@
             "Custom": "Pasirinktinis"
         },
         "placeholders": {
-            "pagebreak": "Puslapio pertrauka",
+            "pagebreak": "Puslapio lūžis",
             "today": "Šiandien (data)",
             "now": "Dabar (data-laikas)"
         }
     },
     "tooltips": {
         "body": "Žiūrėkite [dokumentaciją](https://docs.espocrm.com/user-guide/printing-to-pdf/#templates).\n\nTiksliam žymių redagavimui naudokite kodo peržiūros režimą.\n\nPapildomi žymių atributai:\n- `x-if`\n- `iterate`",
-        "filename": "Neprivalomas failo vardas. Subjekto atributai gali būti naudojami kaip žymekliai.\n\nPapildomas vietos žymuo:\n- `{{dienos}}``\n\nPavyzdys:\n`Document_{{today}}_{{name}}`",
-        "footer": "Naudokite {page Number}, jei norite spausdinti puslapio numerį.",
-        "variables": "Kopijavimui reikia įterpti žymeklį į antraštę, kūną arba poraštę."
+        "filename": "Neprivalomas failo vardas. Objekto atributai gali būti naudojami kaip užpildai.\n\nPapildomas užpildas:\n- `{{today}}`\n\nPavyzdys:\n`Document_{{today}}_{{name}}`",
+        "footer": "Naudokite {pageNumber}, jei norite spausdinti puslapio numerį.",
+        "variables": "Nukopijuokite reikiamą užpildą ir įklijuokite į antraštę, turinį arba poraštę."
     }
 }

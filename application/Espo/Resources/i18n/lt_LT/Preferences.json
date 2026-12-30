@@ -6,12 +6,12 @@
         "weekStart": "Pirma savaitės diena",
         "thousandSeparator": "Tūkstančių atskyriklis",
         "decimalMark": "Dešimtainis ženklas",
-        "defaultCurrency": "Pagrindinė valiuta",
+        "defaultCurrency": "Numatytoji valiuta",
         "currencyList": "Valiutų sąrašas",
         "language": "Kalba",
-        "exportDelimiter": "Eksporto delimiteris",
-        "receiveAssignmentEmailNotifications": "El. Laiškų siuntimas perduodant",
-        "receiveMentionEmailNotifications": "El. Pašto pranešimai apie paminimus pranešimuose",
+        "exportDelimiter": "Eksporto skyriklis",
+        "receiveAssignmentEmailNotifications": "El. pašto pranešimai apie priskyrimą",
+        "receiveMentionEmailNotifications": "El. pašto pranešimai apie paminėjimus pranešimuose",
         "receiveStreamEmailNotifications": "Pranešimai el. paštu apie įrašus ir būsenos pasikeitimus",
         "assignmentNotificationsIgnoreEntityTypeList": "Pranešimai apie paskyrimą programėlėje",
         "assignmentEmailNotificationsIgnoreEntityTypeList": "Pranešimai apie paskyrimą el. paštu",
@@ -21,27 +21,28 @@
         "notificationSound": "Pranešimo garsas",
         "autoFollowEntityTypeList": "Globalus auto-sekimas",
         "signature": "El. pašto parašas",
-        "dashboardTabList": "Tabų sąrašas",
-        "tabList": "Tabų sąrašas",
-        "defaultReminders": "Numatyti priminimai",
-        "defaultRemindersTask": "Numatytuosius užduočių priminimus",
+        "dashboardTabList": "Skirtukų sąrašas",
+        "tabList": "Skirtukų sąrašas",
+        "defaultReminders": "Numatytieji priminimai",
+        "defaultRemindersTask": "Numatytieji užduočių priminimai",
         "theme": "Tema",
         "pageContentWidth": "Turinio plotis",
-        "useCustomTabList": "Pritaikytas lentelių sąrašas",
+        "recordContentWidth": "Įrašo turinio plotis",
+        "useCustomTabList": "Pasirinktinis skirtukų sąrašas",
         "addCustomTabs": "Pridėti pasirinktinius skirtukus",
         "emailReplyToAllByDefault": "Atsakyti visiems pagal numatytus nustatymus",
         "dashboardLayout": "Prietaisų skydelio išdėstymas",
         "dashboardLocked": "Užrakinti prietaisų skydelį",
         "emailReplyForceHtml": "Siųsti atsakymą HTML formatu",
-        "doNotFillAssignedUserIfNotRequired": "Neužpildykite priskirto vartotojo įrašų kūrimo metu",
-        "followEntityOnStreamPost": "Automatiškai sekti  įrašus, paskelbus \"Sraute\"",
+        "doNotFillAssignedUserIfNotRequired": "Iš anksto neužpildyti priskirto naudotojo kuriant įrašą",
+        "followEntityOnStreamPost": "Automatiškai sekti įrašus, paskelbus sraute",
         "followCreatedEntities": "Automatiškai sekti sukurtus įrašus",
-        "followCreatedEntityTypeList": "Automatiškai sekti specialių vedinių tipų sukurtus įrašus",
+        "followCreatedEntityTypeList": "Automatiškai sekti konkrečių objektų tipų sukurtus įrašus",
         "followAsCollaborator": "Automatinis sekimas, kai pridedamas kaip bendradarbis",
-        "emailUseExternalClient": "Naudokite išorinį el. Pašto klientą",
+        "emailUseExternalClient": "Naudoti išorinį el. pašto klientą",
         "textSearchStoringDisabled": "Išjungti teksto filtro saugojimą",
-        "calendarSlotDuration": "Kalendoriaus laiko tarpsnis Trukmė",
-        "calendarScrollHour": "Kalendoriaus slinkimas į valandą"
+        "calendarSlotDuration": "Kalendoriaus laiko tarpsnio trukmė",
+        "calendarScrollHour": "Kalendoriaus slinkimas iki valandos"
     },
     "options": {
         "weekStart": {
@@ -50,21 +51,30 @@
         },
         "pageContentWidth": {
             "": "Normalus",
-            "Wide": "Platus"
+            "Wide": "Platus",
+            "Full": "Visas"
+        },
+        "recordContentWidth": {
+            "": "Normalus",
+            "Wide": "Platus",
+            "Full": "Visas"
         }
     },
     "labels": {
         "Notifications": "Pranešimai",
-        "User Interface": "Vartotojo sąsaja",
+        "User Interface": "Naudotojo sąsaja",
         "Misc": "Įvairūs",
+        "Locale": "Lokalė",
         "Reset Dashboard to Default": "Iš naujo nustatyti informacijos suvestinę pagal nutylėjimą"
     },
     "tooltips": {
+        "pageContentWidth": "Maksimalus turinio srities plotis. Pasirinkus „Normalus“ turinį lengviau peržvelgti, o „Platus“ leidžia sąrašuose rodyti daugiau stulpelių.",
+        "recordContentWidth": "Maksimalus išsamios įrašo peržiūros srities plotis. Pasirinkus „Visas“ užimama visa puslapio turinio sritis.",
         "addCustomTabs": "Jei pažymėta, pasirinktiniai skirtukai bus pridėti prie numatytųjų skirtukų. Priešingu atveju vietoj numatytųjų skirtukų bus naudojami pasirinktiniai skirtukai.",
-        "autoFollowEntityTypeList": "Automatiškai sekti visus naujus sukurtus įrašus (sukurtus bet kurio vartotojo) pasirinktų vedinių tipų, kad galėtumėte matyti sraute esančią informaciją ir gauti pranešimus apie visus sistemos įrašus.",
-        "doNotFillAssignedUserIfNotRequired": "Kurdamas įrašą priskirtas vartotojas nebus užpildytas, nebent laukelis yra privalomas.",
-        "followCreatedEntities": "Kuriant naujus įrašus jie bus automatiškai stebimi, net jei jie bus priskirti kitam vartotojui.",
-        "followCreatedEntityTypeList": "Kai kuriate naujus pasirinktų subjektų tipų įrašus, jie bus automatiškai stebimi, net jei jie bus priskirti kitam vartotojui."
+        "autoFollowEntityTypeList": "Automatiškai sekti VISUS naujus pasirinktų objektų tipų įrašus (sukurtus bet kurio naudotojo), kad galėtumėte matyti sraute esančią informaciją ir gauti pranešimus apie visus sistemos įrašus.",
+        "doNotFillAssignedUserIfNotRequired": "Kuriant naują įrašą, priskirto naudotojo laukas nebus iš anksto užpildytas jumis. Jei priskirto naudotojo laukas yra privalomas, šis parametras neturi poveikio.",
+        "followCreatedEntities": "Kuriant naujus įrašus jie bus automatiškai stebimi, net jei jie bus priskirti kitam naudotojui.",
+        "followCreatedEntityTypeList": "Kai kuriate naujus pasirinktų objektų tipų įrašus, jie bus automatiškai stebimi, net jei jie bus priskirti kitam naudotojui."
     },
     "tabFields": {
         "label": "Etiketė",

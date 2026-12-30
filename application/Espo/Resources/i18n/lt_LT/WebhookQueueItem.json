@@ -1,12 +1,12 @@
 {
     "fields": {
-        "event": "Renginys",
-        "target": "Tikslinė",
+        "event": "Įvykis",
+        "target": "Tikslinis objektas",
         "data": "Duomenys",
         "status": "Statusas",
-        "processedAt": "Perdirbta",
+        "processedAt": "Apdorota",
         "attempts": "Bandymai",
-        "processAt": "Procesas ne"
+        "processAt": "Apdorojimo laikas"
     },
     "options": {
         "status": {

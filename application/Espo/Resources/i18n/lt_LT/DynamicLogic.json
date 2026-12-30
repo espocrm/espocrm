@@ -10,10 +10,10 @@
             "lessThan": "Mažiau nei",
             "greaterThanOrEquals": "Daugiau nei arba lygu",
             "lessThanOrEquals": "Mažiau nei arba lygu",
-            "in": "yra",
-            "notIn": "Nėra",
+            "in": "Yra tarp",
+            "notIn": "Nėra tarp",
             "inPast": "Praeityje",
-            "inFuture": "Ateitis",
+            "inFuture": "Ateityje",
             "isToday": "Šiandien",
             "isTrue": "Yra teisinga",
             "isFalse": "Yra klaidinga",
@@ -25,12 +25,12 @@
             "notHas": "Neturi",
             "startsWith": "Prasideda nuo",
             "endsWith": "Baigiasi su",
-            "matches": "Rungtynės (reg exp)"
+            "matches": "Atitinka (reg. išraiška)"
         }
     },
     "fields": {
         "localField": "Vietinis laukas",
-        "foreignField": "Užsienio sritis",
+        "foreignField": "Išorinis laukas",
         "matchRequired": "Reikalingas atitikimas"
     }
 }

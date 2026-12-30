@@ -1,7 +1,7 @@
 {
     "fields": {
         "action": "Veiksmas",
-        "urlToUse": "Įterpti kodą vietoj URL",
+        "urlToUse": "Kodas, įterpiamas vietoj URL",
         "message": "Žinutė",
         "campaign": "Kampanija"
     },
@@ -9,7 +9,7 @@
         "campaign": "Kampanija"
     },
     "labels": {
-        "Create CampaignTrackingUrl": "Sukurkite stebėjimo URL"
+        "Create CampaignTrackingUrl": "Sukurti stebėjimo URL"
     },
     "options": {
         "action": {

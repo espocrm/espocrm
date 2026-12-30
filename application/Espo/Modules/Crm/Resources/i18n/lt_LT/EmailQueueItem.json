@@ -1,6 +1,6 @@
 {
     "fields": {
-        "name": "Vardas",
+        "name": "Pavadinimas",
         "status": "Statusas",
         "target": "Adresatas",
         "sentAt": "Išsiuntimo data",
@@ -15,14 +15,14 @@
     },
     "options": {
         "status": {
-            "Pending": "Vykdoma",
+            "Pending": "Laukiama",
             "Sent": "Išsiųsta",
             "Failed": "Nepavyko",
             "Sending": "Siunčiama"
         }
     },
     "presetFilters": {
-        "pending": "Vykdoma",
+        "pending": "Laukiama",
         "sent": "Išsiųsta",
         "failed": "Nepavyko"
     }

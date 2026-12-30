@@ -1,33 +1,33 @@
 {
     "fields": {
-        "name": "Vardas",
+        "name": "Pavadinimas",
         "status": "Statusas",
         "storeSentEmails": "Saugoti išsiųstus el. laiškus",
         "startAt": "Pradžios data",
-        "fromAddress": "Nuo adreso",
-        "fromName": "Nuo vardo",
-        "replyToAddress": "Atsakyti adresu",
-        "replyToName": "Atsakyti vardui",
+        "fromAddress": "Siuntėjo adresas",
+        "fromName": "Siuntėjo vardas",
+        "replyToAddress": "Atsakymo adresas",
+        "replyToName": "Atsakymo gavėjo vardas",
         "campaign": "Kampanija",
-        "emailTemplate": "el. pašto laiško šablonas",
+        "emailTemplate": "El. laiško šablonas",
         "inboundEmail": "El. pašto paskyra",
-        "targetLists": "Adresatų sarašai",
-        "excludingTargetLists": "Neįtraukiami sdresatų sarašai",
+        "targetLists": "Adresatų sąrašai",
+        "excludingTargetLists": "Neįtraukiami adresatų sąrašai",
         "optOutEntirely": "Atsisakyti visam laikui",
         "smtpAccount": "SMTP paskyra"
     },
     "links": {
-        "targetLists": "Adresatų sarašai",
-        "excludingTargetLists": "Neįtraukiami sdresatų sarašai",
+        "targetLists": "Adresatų sąrašai",
+        "excludingTargetLists": "Neįtraukiami adresatų sąrašai",
         "queueItems": "Eilės elementai",
         "campaign": "Kampanija",
-        "emailTemplate": "El. pašto laiško šablonas",
+        "emailTemplate": "El. laiško šablonas",
         "inboundEmail": "El. pašto paskyra"
     },
     "options": {
         "status": {
             "Draft": "Juodraštis",
-            "Pending": "Vykdoma",
+            "Pending": "Laukiama",
             "In Process": "Vyksta",
             "Complete": "Įvykdyta",
             "Canceled": "Atšaukta",
@@ -36,19 +36,19 @@
     },
     "labels": {
         "Create MassEmail": "Sukurti masinį laišką",
-        "Send Test": "Siųsti bandomajį laišką",
-        "System SMTP": "Sistema SMTP",
+        "Send Test": "Siųsti bandomąjį laišką",
+        "System SMTP": "Sistemos SMTP",
         "system": "sistema",
         "group": "grupė"
     },
     "messages": {
-        "selectAtLeastOneTarget": "Pasirinkiite bent vieną adresatą",
+        "selectAtLeastOneTarget": "Pasirinkite bent vieną adresatą.",
         "testSent": "Bandomasis laiškas turėtų būti išsiųstas"
     },
     "tooltips": {
-        "optOutEntirely": "Atsisakiusių prenumeratos gavėjų el, pašto adresai bus pažymėti kaip nebenorintys gauti laiškų, kad ateityje nebegautų masinių pranešimų.",
+        "optOutEntirely": "Atsisakiusių prenumeratos gavėjų el. pašto adresai bus pažymėti kaip nebenorintys gauti laiškų, kad ateityje nebegautų masinių pranešimų.",
         "targetLists": "Adresatai, kuriems turėtų būti siunčiami laiškai.",
-        "excludingTargetLists": "Adresatai, kuriems turėtų būti siunčiami laiškai.",
+        "excludingTargetLists": "Adresatai, kurie neturėtų gauti laiškų.",
         "storeSentEmails": "El. laiškai bus saugomi CRM."
     },
     "presetFilters": {

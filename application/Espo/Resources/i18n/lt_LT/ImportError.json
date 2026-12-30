@@ -1,18 +1,18 @@
 {
     "fields": {
         "type": "Tipas",
-        "validationFailures": "Patvirtinimo nesėkmės",
+        "validationFailures": "Patikros klaidos",
         "import": "Importas",
         "rowIndex": "Eilutės indeksas",
         "exportRowIndex": "Eksporto eilučių indeksas",
-        "lineNumber": "Linijos numeris",
+        "lineNumber": "Eilutės numeris",
         "exportLineNumber": "Eksporto eilutės numeris",
         "row": "Eilutė",
-        "entityType": "Subjekto tipas"
+        "entityType": "Objekto tipas"
     },
     "options": {
         "type": {
-            "Validation": "Patvirtinimas",
+            "Validation": "Patikra",
             "Access": "Prieiga",
             "Not-Found": "Nerastas"
         }

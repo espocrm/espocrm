@@ -1,0 +1,25 @@
+{
+    "fields": {
+        "hash": "Maiša",
+        "status": "Statusas",
+        "client": "Klientas",
+        "user": "Naudotojas",
+        "expiresAt": "Galioja iki",
+        "redirectUri": "Nukreipimo URI",
+        "scopes": "Sritys"
+    },
+    "links": {
+        "client": "Klientas",
+        "user": "Naudotojas"
+    },
+    "options": {
+        "status": {
+            "Active": "Aktyvus",
+            "Revoked": "Atšauktas",
+            "Expired": "Nebegalioja"
+        }
+    },
+    "massActions": {
+        "revoke": "Atšaukti galiojimą"
+    }
+}

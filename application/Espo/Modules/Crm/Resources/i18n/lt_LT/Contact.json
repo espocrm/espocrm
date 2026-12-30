@@ -2,7 +2,7 @@
     "fields": {
         "name": "Vardas",
         "emailAddress": "El. paštas",
-        "title": "Sąskaitos pavadinimas",
+        "title": "Pareigos įmonėje",
         "account": "Įmonė",
         "accounts": "Įmonės",
         "phoneNumber": "Telefonas",
@@ -10,32 +10,32 @@
         "doNotCall": "Neskambinti",
         "address": "Adresas",
         "opportunityRole": "Galimybės rolė",
-        "accountRole": "Pavadinimas",
+        "accountRole": "Pareigos",
         "description": "Aprašymas",
         "campaign": "Kampanija",
-        "targetLists": "Adresatų sarašai",
-        "targetList": "Adresatų sarašas",
-        "portalUser": "Portalo vartotojas",
+        "targetLists": "Adresatų sąrašai",
+        "targetList": "Adresatų sąrašas",
+        "portalUser": "Portalo naudotojas",
         "hasPortalUser": "Turi portalo naudotoją",
         "originalLead": "Originalus potencialus klientas",
         "acceptanceStatus": "Priėmimo statusas",
         "accountIsInactive": "Įmonė neaktyvi",
-        "acceptanceStatusMeetings": "Priėmimo statusas (susirinkimai)",
+        "acceptanceStatusMeetings": "Priėmimo statusas (susitikimai)",
         "acceptanceStatusCalls": "Priėmimo statusas (skambučiai)",
-        "originalEmail": "Originalus el. paštas"
+        "originalEmail": "Originalus el. laiškas"
     },
     "links": {
         "opportunities": "Galimybės",
         "cases": "Atvejai",
-        "targetLists": "Adresatų sarašai",
+        "targetLists": "Adresatų sąrašai",
         "campaignLogRecords": "Kampanijos žurnalas",
         "campaign": "Kampanija",
-        "account": "Kontaktas (pirminis)",
+        "account": "Įmonė (pirminė)",
         "accounts": "Įmonės",
         "casesPrimary": "Atvejai (pirminiai)",
         "tasksPrimary": "Užduotys (išplėstos)",
         "opportunitiesPrimary": "Galimybės (pirminės)",
-        "portalUser": "Portalo vartotojas",
+        "portalUser": "Portalo naudotojas",
         "originalLead": "Originalus potencialus klientas",
         "documents": "Dokumentai"
     },
@@ -50,8 +50,8 @@
         }
     },
     "presetFilters": {
-        "portalUsers": "Portalo vartotojai",
-        "notPortalUsers": "Ne portalo vartotojas",
+        "portalUsers": "Portalo naudotojai",
+        "notPortalUsers": "Ne portalo naudotojai",
         "accountActive": "Aktyvus ryšys"
     }
 }

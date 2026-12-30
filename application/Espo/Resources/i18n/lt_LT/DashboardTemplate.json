@@ -1,11 +1,11 @@
 {
     "fields": {
-        "layout": "Maketavimas",
-        "append": "Pridėti (nepašalinkite naudotojo skirtukų)"
+        "layout": "Išdėstymas",
+        "append": "Pridėti (nepašalinant naudotojo skirtukų)"
     },
     "labels": {
         "Create DashboardTemplate": "Sukurti šabloną",
-        "Deploy to Users": "Diegimas naudotojams",
-        "Deploy to Team": "Diegimas į komandą"
+        "Deploy to Users": "Diegti naudotojams",
+        "Deploy to Team": "Diegti komandai"
     }
 }

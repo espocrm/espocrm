@@ -6,9 +6,9 @@
         "duration": "Trukmė",
         "status": "Statusas",
         "reminders": "Priminimai",
-        "dateStartDate": "Data Pradžia (visą dieną)",
-        "dateEndDate": "Data Pabaiga (visą dieną)",
-        "isAllDay": "Ar visą dieną"
+        "dateStartDate": "Pradžios data (visą dieną)",
+        "dateEndDate": "Pabaigos data (visą dieną)",
+        "isAllDay": "Visą dieną"
     },
     "links": {
         "parent": "Pagrindinis"
@@ -21,9 +21,9 @@
         }
     },
     "labels": {
-        "Create {entityType}": "Sukurti {entityTypeTranslated} ",
+        "Create {entityType}": "Sukurti {entityTypeTranslated}",
         "Schedule {entityType}": "Suplanuoti {entityTypeTranslated}",
-        "Log {entityType}": "Žurnalas {entityTypeTranslated}",
+        "Log {entityType}": "Registruoti {entityTypeTranslated}",
         "Set Held": "Pažymėti kaip įvykdytą",
         "Set Not Held": "Pažymėti kaip neįvykdytą"
     },

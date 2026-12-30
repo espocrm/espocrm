@@ -1,9 +1,9 @@
 {
     "fields": {
-        "name": "Vardas",
+        "name": "Pavadinimas",
         "status": "Statusas",
         "host": "Priegloba",
-        "username": "Vartotojo vardas",
+        "username": "Naudotojo vardas",
         "password": "Slaptažodis",
         "port": "Prievadas",
         "monitoredFolders": "Stebimi aplankai",
@@ -14,15 +14,15 @@
         "storeSentEmails": "Saugoti išsiųstus laiškus",
         "keepFetchedEmailsUnread": "Laikyti surinktus el. laiškus kaip neskaitytus",
         "emailFolder": "Įkelti į aplanką",
-        "connectedAt": "Prijungtas prie",
+        "connectedAt": "Prisijungimo laikas",
         "useImap": "Tikrinti paštą",
         "useSmtp": "Naudoti SMTP",
         "smtpHost": "SMTP priegloba",
         "smtpPort": "SMTP prievadas",
-        "smtpAuth": "SMTP autentikavimas",
+        "smtpAuth": "SMTP autentifikavimas",
         "smtpSecurity": "SMTP apsauga",
         "smtpAuthMechanism": "SMTP autentifikavimo mechanizmas",
-        "smtpUsername": "SMTP vartotojo vardas",
+        "smtpUsername": "SMTP naudotojo vardas",
         "smtpPassword": "SMTP slaptažodis",
         "folderMap": "Aplankų atvaizdavimas"
     },
@@ -34,23 +34,20 @@
         "status": {
             "Active": "Aktyvus",
             "Inactive": "Neaktyvus"
-        },
-        "smtpAuthMechanism": {
-            "login": "PRISIJUNGIMAS"
         }
     },
     "labels": {
         "Create EmailAccount": "Sukurti el. pašto paskyrą",
         "Main": "Pagrindinis",
         "Test Connection": "Patikrinti ryšį",
-        "Send Test Email": "Siųsti bandomąjį el. paštą"
+        "Send Test Email": "Siųsti bandomąjį el. laišką"
     },
     "presetFilters": {
         "active": "Aktyvus"
     },
     "messages": {
         "resetFetchData": "El. laiškai bus iš naujo atsisiųsti nuo nurodytos datos. Esami el. laiškai nebus dubliuojami.",
-        "noFolder": "Prisegtas aplankas neegzistuoja.",
+        "noFolder": "Susietas aplankas neegzistuoja.",
         "couldNotConnectToImap": "Nepavyko prisijungti prie IMAP serverio",
         "connectionIsOk": "Geras ryšys",
         "imapNotConnected": "Nepavyko prisijungti prie [IMAP paskyros](#EmailAccount/view/{id})."
@@ -58,7 +55,7 @@
     "tooltips": {
         "useSmtp": "Galimybė siųsti el. laiškus.",
         "emailAddress": "Naudotojo įrašas (priskirtas naudotojas) turi turėti tą patį el. pašto adresą, kad būtų galima naudoti šią el. pašto paskyrą siuntimui.",
-        "monitoredFolders": "Keli aplankai turėtų būti atskirti kableliais.\n\nGalite pridėti \"Išsiųsti\" aplanką, kad sinchronizuotumėte el. laiškus, siunčiamus iš išorinio el. pašto kliento.",
-        "storeSentEmails": "Siunčiami el. aiškai bus saugomi IMAP serveryje. El pašto adreso laukelis turi atitikti el pašto adresą, iš kurio bus siunčiamas laiškas"
+        "monitoredFolders": "Pasirinkite importuotinus IMAP aplankus. Jei reikia, susiekite juos su „Espo“ aplankais.\n\nGalite pridėti išsiųstų laiškų aplanką, kad sinchronizuotumėte el. laiškus, siunčiamus iš išorinio el. pašto kliento.",
+        "storeSentEmails": "Siunčiami el. laiškai bus saugomi IMAP serveryje. El. pašto adreso laukelis turi atitikti el. pašto adresą, iš kurio bus siunčiami laiškai."
     }
 }

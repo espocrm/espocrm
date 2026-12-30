@@ -1,30 +1,30 @@
 {
     "fields": {
-        "name": "Vardas",
+        "name": "Pavadinimas",
         "roles": "Rolės",
         "assignmentPermission": "Priskyrimo leidimas",
-        "userPermission": "Vartotojo leidimas",
+        "userPermission": "Naudotojo leidimas",
         "messagePermission": "Pranešimo leidimas",
         "portalPermission": "Portalo leidimas",
         "groupEmailAccountPermission": "Grupės el. pašto paskyros leidimas",
-        "exportPermission": "Eksportuoti leidimą",
+        "exportPermission": "Eksportavimo leidimas",
         "massUpdatePermission": "Masinio atnaujinimo teisė",
         "followerManagementPermission": "Sekėjų valdymo leidimas",
         "dataPrivacyPermission": "Duomenų privatumo leidimas",
         "auditPermission": "Audito leidimas",
-        "mentionPermission": "Paminėti leidimą",
+        "mentionPermission": "Paminėjimo leidimas",
         "userCalendarPermission": "Naudotojo kalendoriaus leidimas",
-        "lockPermission": "Užrakinti leidimą",
+        "lockPermission": "Užrakinimo leidimas",
         "data": "Duomenys",
         "fieldData": "Lauko duomenys"
     },
     "links": {
-        "users": "Vartotojai",
+        "users": "Naudotojai",
         "teams": "Komandos"
     },
     "tooltips": {
         "lockPermission": "Leidžia užrakinti ir atrakinti įrašus.",
-        "messagePermission": "Leidžia siųsti pranešimus kitiems naudotojams.\n\n* all - gali siųsti visiems\n* komanda - gali siųsti tik komandos draugams\n* ne - negalima siųsti",
+        "messagePermission": "Leidžia siųsti pranešimus kitiems naudotojams.\n\n* visi – gali siųsti visiems\n* komanda – gali siųsti tik komandos nariams\n* ne – negali siųsti",
         "assignmentPermission": "Leidžia priskirti įrašus kitiems naudotojams.\n\n* visi - be apribojimų\n* komanda - galima priskirti tik komandos nariams\n* ne - galima priskirti tik sau",
         "userPermission": "Leidžia peržiūrėti kitų naudotojų srautą. Leidžia naudotojams peržiūrėti kitų naudotojų prieigos lygius prie konkrečių įrašų.",
         "userCalendarPermission": "Leidžia peržiūrėti kitų naudotojų kalendorius.",
@@ -40,15 +40,15 @@
     "labels": {
         "Access": "Prieiga",
         "Create Role": "Sukurti rolę",
-        "Scope Level": "Taikymo lygis",
+        "Scope Level": "Srities lygis",
         "Field Level": "Laukelių lygis",
         "Baseline": "Bazinis"
     },
     "options": {
         "accessList": {
-            "not-set": "Nenustatyta",
+            "not-set": "nenustatyta",
             "enabled": "įjungta",
-            "disabled": "išjumgta"
+            "disabled": "išjungta"
         },
         "levelList": {
             "all": "visi",
@@ -58,7 +58,7 @@
             "own": "mano",
             "no": "ne",
             "yes": "taip",
-            "not-set": "Nenustatyta"
+            "not-set": "nenustatyta"
         }
     },
     "actions": {
@@ -69,6 +69,8 @@
         "create": "Sukurti"
     },
     "messages": {
-        "changesAfterClearCache": "Visi prieigos kontrolės pakeitimai bus taikomi, kai išvaloma talpyklos atmintinė."
+        "changesAfterClearCache": "Visi prieigos kontrolės pakeitimai bus taikomi, kai išvaloma talpyklos atmintinė.",
+        "cannotRemoveWithUsers": "Negalima pašalinti rolės, nes ji turi naudotojų.",
+        "cannotRemoveWithTeams": "Negalima pašalinti rolės, nes ji turi komandų."
     }
 }

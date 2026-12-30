@@ -8,18 +8,18 @@
         "isDoubleHeight": "Aukštis 2x",
         "mode": "Režimas",
         "enabledScopeList": "Ką rodyti",
-        "users": "Vartotojai",
-        "entityType": "Vedinio tipas",
+        "users": "Naudotojai",
+        "entityType": "Objekto tipas",
         "primaryFilter": "Pirminis filtras",
         "boolFilterList": "Papildomi filtrai",
-        "sortBy": "Užsakyti pagal",
-        "sortDirection": "Užsakymo kryptis",
+        "sortBy": "Rikiuoti pagal",
+        "sortDirection": "Rikiavimo kryptis",
         "expandedLayout": "Išdėstymas",
         "skipOwn": "Nerodyti savo įrašų",
         "dateFilter": "Datos filtras",
         "text": "Tekstas",
         "folder": "Aplankas",
-        "includeShared": "Įtraukite bendrus"
+        "includeShared": "Įtraukti bendrus"
     },
     "options": {
         "mode": {
@@ -27,16 +27,16 @@
             "basicWeek": "Savaitė",
             "month": "Mėnuo",
             "basicDay": "Diena",
-            "agendaDay": "Diena (darbotvarkė) ",
+            "agendaDay": "Diena (darbotvarkė)",
             "timeline": "Chronologija"
         },
         "sortDirection": {
-            "asc": "Kylantis",
-            "desc": "Nusileidžiantis"
+            "asc": "Didėjančia tvarka",
+            "desc": "Mažėjančia tvarka"
         }
     },
     "messages": {
-        "selectEntityType": "Pasirinkite vedinio tipą  iš skydelio variantų"
+        "selectEntityType": "Pasirinkite objekto tipą panelės parinktyse."
     },
     "tooltips": {
         "skipOwn": "Jūsų naudotojo paskyros veiksmai nebus rodomi."

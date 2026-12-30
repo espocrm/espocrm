@@ -1,7 +1,7 @@
 {
     "labels": {
         "Dynamic Logic": "Dinaminė logika",
-        "Name": "Vardas",
+        "Name": "Pavadinimas",
         "Label": "Etiketė",
         "Type": "Tipas",
         "View Details": "Peržiūrėti informaciją"
@@ -71,32 +71,33 @@
             "forbidden": "Draudžiama",
             "internal": "Vidinis",
             "onlyAdmin": "Tik administratoriui",
-            "readOnly": "Tik nuskaityti",
-            "nonAdminReadOnly": "Ne administratoriaus skaitymo teisė"
+            "readOnly": "Tik skaitymui",
+            "nonAdminReadOnly": "Tik skaitymui ne administratoriams"
         }
     },
     "tooltips": {
+        "notLockable": "Jei įjungta, šį lauką galima redaguoti net ir užrakinus įrašą.",
         "imageCapture": "Nurodo, kuri kamera turi būti naudojama vaizdo duomenims užfiksuoti.",
-        "optionsReference": "Pakartotinai naudokite kitos srities parinktis.",
-        "currencyDecimal": "Naudokite dešimtainės trupmenos DB tipą. Programoje reikšmės bus pateikiamos kaip eilutės. Pažymėkite šį parametrą, jei reikalingas tikslumas.",
-        "cutHeight": "Tekstas, viršijantis nurodytą ilgį, bus nukirptas ir bus perkeltas į \"Rodyti daugiau\".",
+        "optionsReference": "Pakartotinai naudoti kito lauko parinktis.",
+        "currencyDecimal": "Naudoti duomenų bazės tipą „Decimal“. Programoje reikšmės bus pateikiamos kaip eilutės. Pažymėkite šį parametrą, jei reikalingas tikslumas.",
+        "cutHeight": "Tekstas, kurio aukštis viršija nurodytą vertę, bus sutrumpintas ir bus rodomas mygtukas „Rodyti daugiau“.",
         "urlStrip": "Pašalinkite protokolą ir galinį pasvirąjį brūkšnį.",
         "audited": "Atnaujinimai bus įrašomi sraute.",
         "required": "Laukas bus privalomas. Negalima palikti tuščio.",
         "default": "Vertė nustatoma pagal numatytuosius nustatymus.",
         "min": "Minimali priimtina vertė.",
         "max": "Maksimali priimtina vertė.",
-        "seeMoreDisabled": "Jeigu nepažymėta, ilgi tekstai bus sutrumpinti",
-        "lengthOfCut": "Kokio ilgio gali būti tekstas, prieš apkerpant",
+        "seeMoreDisabled": "Jei nepažymėta, ilgi tekstai bus sutrumpinti.",
+        "lengthOfCut": "Kokio ilgio gali būti tekstas, kol bus sutrumpintas.",
         "maxLength": "Maksimalus priimtinas teksto ilgis.",
-        "before": "Duomenų vertė turėtų būti prieš duomenų vertės nurodytą laukelį",
-        "after": "Duomenų vertė turėtų būti poduomenų vertės nurodyto laukelio",
-        "readOnly": "artotojas negali nurodyti laukelio vertės. Bet gali būti apskaičiuojamas pagal formulę.",
+        "before": "Datos reikšmė turi būti ankstesnė už nurodyto lauko datos reikšmę.",
+        "after": "Datos reikšmė turi būti vėlesnė už nurodyto lauko datos reikšmę.",
+        "readOnly": "Naudotojas negali nurodyti lauko reikšmės. Tačiau ją galima apskaičiuoti pagal formulę.",
         "readOnlyAfterCreate": "Lauko reikšmę galima nurodyti kuriant naują įrašą. Vėliau laukas tampa tik skaitymui skirtu lauku. Jį vis dar galima apskaičiuoti pagal formulę.",
         "preview": "Rodyti peržiūros mygtuką. Taikoma, jei įjungta funkcija Markdown.",
         "fileAccept": "Kokius failų tipus priimti. Galima pridėti pasirinktinių elementų.",
         "barcodeLastChar": "EAN-13 tipo.",
-        "maxFileSize": "Jei tuščia arba 0, tai nelimituojama",
+        "maxFileSize": "Jei tuščia arba 0, limito nėra.",
         "conversionDisabled": "Šiam laukui valiutos konvertavimo veiksmas nebus taikomas.",
         "pattern": "Reguliarioji išraiška, pagal kurią tikrinama lauko reikšmė. Nustatykite išraišką arba pasirinkite iš anksto nustatytą išraišką.",
         "options": "Galimų reikšmių ir jų etikečių sąrašas.",
@@ -106,7 +107,7 @@
         "displayAsList": "Kiekvienas elementas įrašomas į naują eilutę.",
         "optionsVarchar": "Automatinio užbaigimo reikšmių sąrašas.",
         "linkReadOnly": "Naudotojas negali nurodyti lauko reikšmės. Tačiau ją galima apskaičiuoti pagal formulę.\n\nTaip pat bus išjungta galimybė sukurti susijusį įrašą iš ryšių skydelių.",
-        "relateOnImport": "Importuojant su šiuo lauku, įrašas automatiškai susiejamas su atitinkamu užsienio įrašu. Šią funkciją naudokite tik tuo atveju, jei užsienio laukas laikomas unikaliu."
+        "relateOnImport": "Importuojant su šiuo lauku, įrašas automatiškai susiejamas su atitinkamu išoriniu įrašu. Šią funkciją naudokite tik tuo atveju, jei išorinis laukas laikomas unikaliu."
     },
     "fieldParts": {
         "address": {
@@ -118,10 +119,10 @@
             "map": "Žemėlapis"
         },
         "personName": {
-            "salutation": "Sveikinimas",
-            "first": "Pirmas",
-            "middle": "Vidurio",
-            "last": "Paskutinis"
+            "salutation": "Kreipinys",
+            "first": "Vardas",
+            "middle": "Vidurinis vardas",
+            "last": "Pavardė"
         },
         "currency": {
             "converted": "(Konvertuota)",
@@ -135,16 +136,16 @@
         "varchar": "Vienos eilutės tekstas.",
         "decimal": "Dešimtainis skaičius fiksuoto kablelio tikslumu.",
         "enum": "Pasirinkimo laukelyje galima pasirinkti tik vieną reikšmę.",
-        "text": "Daugiajuostis tekstas su žymėjimo palaikymu.",
+        "text": "Kelių eilučių tekstas su „Markdown“ palaikymu.",
         "date": "Data be laiko.",
         "datetime": "Data ir laikas",
-        "currency": "Valiutos vertė. Plaukiojantis skaičius su valiutos kodu.",
+        "currency": "Valiutos vertė. Slankiojo kablelio skaičius su valiutos kodu.",
         "int": "Visas skaičius.",
         "float": "Skaičius su dešimtaine dalimi.",
         "bool": "Žymimasis langelis. Dvi galimos reikšmės: true ir false.",
         "multiEnum": "Reikšmių sąrašas, galima pasirinkti kelias reikšmes. Sąrašas yra sutvarkytas.",
         "checklist": "Žymimųjų langelių sąrašas.",
-        "array": "Reikšmių sąrašas, panašus į \"Multi-Enum\" lauką.",
+        "array": "Reikšmių sąrašas, panašus į lauką „Enum (keli pasirinkimai)“.",
         "address": "Adresas su gatve, miestu, valstija, pašto kodu ir šalimi.",
         "url": "Nuorodoms saugoti.",
         "urlMultiple": "Kelios nuorodos.",
@@ -155,19 +156,19 @@
         "number": "Automatiškai didėjantis eilutės tipo skaičius su galimu priešdėliu ir tam tikru ilgiu.",
         "autoincrement": "Sukurtas tik skaitymui skirtas automatiškai didėjantis sveikasis skaičius.",
         "barcode": "Brūkšninis kodas. Galima spausdinti PDF formatu.",
-        "email": "El. pašto adresų rinkinys su jų parametrais: Atmesti, Negaliojantys, Pirminiai.",
+        "email": "El. pašto adresų rinkinys su jų parametrais: Atsisakyta, Negaliojantis, Pirminis.",
         "phone": "Telefono numerių ir jų parametrų rinkinys: Tipas, Atsisakyta, Negaliojantis, Pirminis.",
-        "foreign": "Susijusio įrašo laukas. Tik nuskaitymui.",
-        "link": "Įrašas, susijęs per ryšį \"Priklauso-tam\" (daug-prieš-vieną arba vienas-prieš-vieną).",
-        "linkParent": "Įrašas, susijęs per \"priklauso tėvams\" ryšį. Gali būti skirtingų tipų.",
-        "linkMultiple": "Įrašų rinkinys, susijęs Has-Many (daugelio su daugeliu arba vieno su daugeliu) ryšiu. Ne visi ryšiai turi savo nuorodų daugybinius laukus. Juos turi tik tie, kuriuose įjungtas (-i) parametras (-ai) Link-Multiple."
+        "foreign": "Susijusio įrašo laukas. Tik skaitymui.",
+        "link": "Įrašas, susijęs „Belongs-To“ (daugelis-vienam arba vienas-vienam) ryšiu.",
+        "linkParent": "Įrašas, susijęs „Belongs-To-Parent“ ryšiu. Gali būti skirtingų objektų tipų.",
+        "linkMultiple": "Įrašų rinkinys, susijęs „Has-Many“ (daugelis-daugeliui arba vienas-daugeliui) ryšiu. Ne visi ryšiai turi kelių nuorodų laukus. Juos turi tik tie, kuriuose įjungtas (-i) kelių nuorodų parametras (-ai)."
     },
     "messages": {
-        "fieldCreatedAddToLayouts": "Sukurtas laukas. Dabar galite jį pridėti prie [layouts]({link})",
-        "confirmRemove": "Ar tikrai norite pašalinti lauką *{field}*?\n\nLauko pašalinimas nepašalina duomenų iš duomenų bazės. Duomenys iš duomenų bazės bus pašalinti, jei paleisite kietąjį atstatymą.",
+        "fieldCreatedAddToLayouts": "Laukas sukurtas. Dabar galite jį pridėti prie [išdėstymų]({link})",
+        "confirmRemove": "Ar tikrai norite pašalinti lauką *{field}*?\n\nLauko pašalinimas nepašalina duomenų iš duomenų bazės. Duomenys iš duomenų bazės bus pašalinti, jei paleisite visišką atstatymą (hard rebuild).",
         "fieldNameIsNotAllowed": "Lauko pavadinimas \"{field}\" neleidžiamas.",
-        "fieldAlreadyExists": "Laukas \"{field}\" jau egzistuoja laukelyje \"{entityType}\".",
-        "linkWithSameNameAlreadyExists": "Nuoroda su pavadinimu \"{field}\" jau egzistuoja \"{entityType}\".",
+        "fieldAlreadyExists": "Laukas „{field}“ jau egzistuoja objekte „{entityType}“.",
+        "linkWithSameNameAlreadyExists": "Nuoroda pavadinimu „{field}“ jau egzistuoja objekte „{entityType}“.",
         "namingFieldLinkConflict": "Pavadinimas \"{field}\" prieštarauja nuorodai."
     },
     "otherFields": {

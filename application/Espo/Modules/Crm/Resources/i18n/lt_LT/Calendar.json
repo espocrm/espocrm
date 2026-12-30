@@ -11,13 +11,13 @@
         "Today": "Šiandien",
         "Create": "Sukurti",
         "Shared": "Pasidalinta",
-        "Add User": "Pridėti vartotoją",
+        "Add User": "Pridėti naudotoją",
         "current": "esamas",
         "time": "laikas",
-        "User List": "Vartotojų sąrašas",
+        "User List": "Naudotojų sąrašas",
         "View Calendar": "Peržiūrėti kalendorių",
-        "Create Shared View": "Sukurkite bendrąjį rodinį",
-        "Edit Shared View": "Redaguoti bendrą vaizdą",
+        "Create Shared View": "Sukurti bendrą rodinį",
+        "Edit Shared View": "Redaguoti bendrą rodinį",
         "Shared Mode Options": "Bendrojo režimo parinktys"
     }
 }

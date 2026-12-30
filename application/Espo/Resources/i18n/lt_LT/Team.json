@@ -1,6 +1,6 @@
 {
     "fields": {
-        "name": "Vardas",
+        "name": "Pavadinimas",
         "roles": "Rolės",
         "layoutSet": "Maketų rinkinys",
         "workingTimeCalendar": "Darbo laiko kalendorius",
@@ -8,7 +8,7 @@
         "userRole": "Naudotojo vaidmuo"
     },
     "links": {
-        "users": "Vartotojai",
+        "users": "Naudotojai",
         "notes": "Pastabos",
         "roles": "Rolės",
         "layoutSet": "Maketų rinkinys",
@@ -19,10 +19,13 @@
     "tooltips": {
         "workingTimeCalendar": "Kalendorius bus taikomas naudotojams, kuriems ši komanda nustatyta kaip numatytoji komanda.",
         "layoutSet": "Suteikiama galimybė kurti kitokius nei standartiniai maketus. Maketų rinkinys bus taikomas naudotojams, kuriems ši komanda nustatyta kaip numatytoji komanda.",
-        "roles": "Prieigos rolės. Šios komandos vartotojai gauna prieigos kontrolės lygį iš pasirinktų rolių.",
-        "positionList": "Galimos pozicijos šioje komandoje. Pavyzdžiui pardavėjas, vadybininkas.\n"
+        "roles": "Prieigos rolės. Šios komandos naudotojai gauna prieigos kontrolės lygį iš pasirinktų rolių.",
+        "positionList": "Galimos pozicijos šioje komandoje. Pavyzdžiui, pardavėjas, vadybininkas."
     },
     "labels": {
         "Create Team": "Sukurti komandą"
+    },
+    "messages": {
+        "cannotRemoveWithUsers": "Negalima pašalinti komandos, nes ji turi naudotojų."
     }
 }

@@ -4,9 +4,9 @@
         "to": "Kam",
         "subject": "Tema",
         "bodyContains": "Tekste yra",
-        "bodyContainsAll": "Kūnas apima viską",
+        "bodyContainsAll": "Tekste yra visi",
         "action": "Veiksmas",
-        "isGlobal": "yra globalus",
+        "isGlobal": "Globalus",
         "emailFolder": "Aplankas",
         "groupEmailFolder": "Grupės el. pašto aplankas",
         "markAsRead": "Pažymėti kaip perskaitytą",
@@ -17,24 +17,24 @@
         "groupEmailFolder": "Grupės el. pašto aplankas"
     },
     "labels": {
-        "Create EmailFilter": "Sukurti el.pašto filtrą",
-        "Emails": "El. laiška"
+        "Create EmailFilter": "Sukurti el. pašto filtrą",
+        "Emails": "El. laiškai"
     },
     "options": {
         "action": {
             "None": "Nėra",
             "Skip": "Ignoruoti",
             "Move to Folder": "Įkelti į aplanką",
-            "Move to Group Folder": "Įdėkite į grupės aplanką"
+            "Move to Group Folder": "Įkelti į grupės aplanką"
         }
     },
     "tooltips": {
-        "name": "Pavadinkite filtrą apibūdinančiu pavadinimu",
-        "subject": "Naudokite pakaitinį simbolį *:\n\n * `tekstas*` - prasideda nuo teksto,\n * `*text*` - jame yra tekstas,\n * `*text` - baigiasi tekstu.",
+        "name": "Suteikite filtrui apibūdinantį pavadinimą.",
+        "subject": "Naudokite pakaitos simbolį (`*`): \n\n * `text*` – prasideda nurodytu tekstu\n * `*text*` – turi nurodytą tekstą\n * `*text` – baigiasi nurodytu tekstu",
         "bodyContains": "El. laiške yra bet kuris iš nurodytų žodžių ar frazių.",
         "bodyContainsAll": "Į el. laiško turinį įtraukiami visi nurodyti žodžiai arba frazės.",
-        "from": "El. Laiškai siunčiami iš nurodyto adreso. Palikite tuščią, jei nereikia. Galite naudoti pakaitos simbolį *.",
-        "to": "El. Laiškai siunčiami į nurodytą adresą. Palikite tuščią, jei nereikia. Galite naudoti pakaitos simbolį *.",
+        "from": "Bus filtruojami el. laiškai, išsiųsti iš nurodyto adreso. Palikite tuščią, jei nereikia. Galite naudoti pakaitos simbolį (`*`).",
+        "to": "Bus filtruojami el. laiškai, išsiųsti nurodytu adresu. Palikite tuščią, jei nereikia. Galite naudoti pakaitos simbolį (`*`).",
         "isGlobal": "Šis filtras taikomas visiems sistemoje gaunamiems el. laiškams."
     }
 }

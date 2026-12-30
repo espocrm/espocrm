@@ -6,17 +6,17 @@
         "align": "Lygiuoti",
         "panelName": "Panelės pavadinimas",
         "style": "Stilius",
-        "sticked": "Lipkite į viršų",
+        "sticked": "Priklijuoti prie viršaus",
         "isMuted": "Prislopinta spalva",
         "isLarge": "Didelis šrifto dydis",
         "hidden": "Paslėptas",
         "noLabel": "Be etiketės",
         "dynamicLogicVisible": "Sąlygos, dėl kurių skydas matomas",
-        "dynamicLogicStyled": "Taikomas sąlygų sudarymo stilius",
+        "dynamicLogicStyled": "Sąlygos, dėl kurių taikomas stilius",
         "tabLabel": "Skirtuko etiketė",
-        "tabBreak": "Skirtukų pertraukiklis",
-        "noteText": "Pastaba Tekstas",
-        "noteStyle": "Pastaba Stilius"
+        "tabBreak": "Skirtuko lūžis",
+        "noteText": "Pastabos tekstas",
+        "noteStyle": "Pastabos stilius"
     },
     "options": {
         "align": {
@@ -25,7 +25,7 @@
         },
         "style": {
             "default": "Numatytas",
-            "success": "Sėminga",
+            "success": "Sėkmė",
             "danger": "Pavojus",
             "info": "Informacija",
             "warning": "Įspėjimas",
@@ -34,25 +34,25 @@
     },
     "labels": {
         "New panel": "Nauja panelė",
-        "Layout": "Išdėtymas"
+        "Layout": "Išdėstymas"
     },
     "messages": {
-        "alreadyExists": "Layout `{name}` jau egzistuoja.",
-        "createInfo": "Pasirinktinius sąrašų išdėstymus galima naudoti santykių skydeliuose.",
+        "alreadyExists": "Išdėstymas `{name}` jau egzistuoja.",
+        "createInfo": "Pasirinktinius sąrašų išdėstymus galima naudoti sąsajų skydeliuose.",
         "cantBeEmpty": "Maketas negali būti tuščias.",
         "fieldsIncompatible": "Laukai negali būti išdėstyti kartu: {fields}."
     },
     "tooltips": {
         "noteText": "Tekstas, kuris bus rodomas skydelyje. Palaikomas Markdown.",
         "tabBreak": "Atskiras skirtukas skydeliui ir visiems tolesniems skydeliams iki kito skirtuko lūžio.",
-        "noLabel": "Nerodykite stulpelio etiketės antraštėje.",
+        "noLabel": "Nerodyti stulpelio etiketės antraštėje.",
         "notSortable": "Išjungiama galimybė rūšiuoti pagal stulpelį.",
-        "width": "Stulpelio plotis. Rekomenduojama turėti vieną stulpelį, kurio plotis nenurodytas, paprastai tai turėtų būti *Vardas* laukas.",
-        "sticked": "Plokštė bus priklijuota prie aukščiau esančios plokštės. Tarp plokščių nėra tarpo.",
+        "width": "Stulpelio plotis. Rekomenduojama turėti vieną stulpelį, kurio plotis nenurodytas, paprastai tai turėtų būti *Pavadinimas* laukas.",
+        "sticked": "Skydelis bus priglaustas prie aukščiau esančio skydelio. Tarp skydelių nebus tarpo.",
         "hiddenPanel": "Norint pamatyti skydelį, reikia spustelėti \"Rodyti daugiau\".",
         "panelStyle": "Skydelio spalva.",
         "dynamicLogicVisible": "Jei nustatyta, skydelis bus paslėptas, nebent bus įvykdyta sąlyga.",
-        "dynamicLogicStyled": "Spalva bus taikoma, jei bus įvykdyta tam tikra sąlyga . Spalva apibrėžiama parametru *Style*.",
-        "link": "Jei pažymėta, lauko reikšmė bus rodoma kaip nuoroda, nukreipianti į išsamią įrašo peržiūrą. Paprastai tai naudojama *Vardas* laukams."
+        "dynamicLogicStyled": "Spalva bus taikoma, jei bus įvykdyta tam tikra sąlyga. Spalva apibrėžiama parametru *Stilius*.",
+        "link": "Jei pažymėta, lauko reikšmė bus rodoma kaip nuoroda, nukreipianti į išsamią įrašo peržiūrą. Paprastai tai naudojama *Pavadinimas* laukams."
     }
 }

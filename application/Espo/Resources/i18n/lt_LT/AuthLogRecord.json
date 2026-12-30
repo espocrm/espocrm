@@ -3,18 +3,19 @@
         "username": "Naudotojo vardas",
         "ipAddress": "IP adresas",
         "requestTime": "Užklausos laikas",
-        "createdAt": "Prašoma at",
+        "createdAt": "Užklausta",
         "isDenied": "Yra atmesta",
+        "denialReason": "Atmetimo priežastis",
         "portal": "Portalas",
-        "user": "Vartotojas",
-        "authToken": "Sukurtas \"Auth Token\"",
-        "requestUrl": "Prašyti URL",
-        "requestMethod": "Prašymo metodas",
-        "authTokenIsActive": "Auth Token yra aktyvus",
+        "user": "Naudotojas",
+        "authToken": "Sukurtas autentifikavimo žetonas",
+        "requestUrl": "Užklausos URL",
+        "requestMethod": "Užklausos metodas",
+        "authTokenIsActive": "Autentifikavimo žetonas aktyvus",
         "authenticationMethod": "Autentifikavimo metodas"
     },
     "links": {
-        "authToken": "Sukurtas \"Auth Token\"",
+        "authToken": "Sukurtas autentifikavimo žetonas",
         "user": "Naudotojas",
         "portal": "Portalas",
         "actionHistoryRecords": "Veiksmų istorija"
@@ -25,13 +26,13 @@
     },
     "options": {
         "denialReason": {
-            "CREDENTIALS": "Netinkami įgaliojimai",
+            "CREDENTIALS": "Neteisingi prisijungimo duomenys",
             "WRONG_CODE": "Neteisingas kodas",
-            "INACTIVE_USER": "Pakviesti naudotoją",
+            "INACTIVE_USER": "Neaktyvus naudotojas",
             "IS_PORTAL_USER": "Portalo naudotojas",
             "IS_NOT_PORTAL_USER": "Ne portalo naudotojas",
-            "USER_IS_NOT_IN_PORTAL": "Vartotojas nėra susijęs su portalu",
-            "IS_SYSTEM_USER": "Ar sistemos naudotojas",
+            "USER_IS_NOT_IN_PORTAL": "Naudotojas nėra susijęs su portalu",
+            "IS_SYSTEM_USER": "Sistemos naudotojas",
             "FORBIDDEN": "Draudžiama"
         }
     }

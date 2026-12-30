@@ -2,20 +2,20 @@
     "fields": {
         "name": "Pavadinimas",
         "emailAddress": "El. paštas",
-        "website": "Internetinė Svetainė",
+        "website": "Interneto svetainė",
         "phoneNumber": "Telefonas",
         "billingAddress": "Mokėtojo adresas",
         "shippingAddress": "Siuntimo adresas",
         "description": "Aprašymas",
-        "sicCode": "Sic kodas",
+        "sicCode": "SIC kodas",
         "industry": "Pramonės šaka",
         "type": "Tipas",
-        "contactRole": "Pavadinimas",
+        "contactRole": "Pareigos",
         "contactIsInactive": "Neaktyvus",
         "campaign": "Kampanija",
-        "targetLists": "Adresatų sarašai",
-        "targetList": "Adresatų sarašas",
-        "originalLead": "Pirminis Potencialus klientas"
+        "targetLists": "Adresatų sąrašai",
+        "targetList": "Adresatų sąrašas",
+        "originalLead": "Pirminis potencialus klientas"
     },
     "links": {
         "contacts": "Kontaktai",
@@ -27,11 +27,11 @@
         "callsPrimary": "Skambučiai (išplėsta)",
         "tasksPrimary": "Užduotys (išplėsta)",
         "emailsPrimary": "El. laiškai (išplėsta)",
-        "targetLists": "Adresatų sarašai ",
+        "targetLists": "Adresatų sąrašai",
         "campaignLogRecords": "Kampanijos žurnalas",
         "campaign": "Kampanija",
-        "portalUsers": "Portalo vartotojai",
-        "originalLead": "Pirminis Potencialus klientas"
+        "portalUsers": "Portalo naudotojai",
+        "originalLead": "Pirminis potencialus klientas"
     },
     "options": {
         "type": {
@@ -41,7 +41,7 @@
             "Reseller": "Perpardavinėtojas"
         },
         "industry": {
-            "Aerospace": "Aerokosmosas",
+            "Aerospace": "Aviacija ir kosmosas",
             "Agriculture": "Žemdirbystė",
             "Advertising": "Reklama",
             "Apparel & Accessories": "Drabužiai ir aksesuarai",
@@ -53,19 +53,19 @@
             "Chemical": "Chemijos pramonė",
             "Construction": "Statyba",
             "Computer": "Kompiuterija",
-            "Defense": "Ginyba",
+            "Defense": "Gynyba",
             "Creative": "Kūryba",
             "Culture": "Kultūra",
             "Consulting": "Konsultavimas",
-            "Education": "Mokslas",
+            "Education": "Švietimas",
             "Electronics": "Elektronika",
             "Electric Power": "Elektros energija",
             "Energy": "Energetika",
             "Entertainment & Leisure": "Pramogos ir laisvalaikis",
             "Finance": "Finansai",
-            "Food & Beverage": "Maistas ir gėrimai\n",
+            "Food & Beverage": "Maistas ir gėrimai",
             "Grocery": "Maisto prekių parduotuvė",
-            "Hospitality": "Svetingumas",
+            "Hospitality": "Svetingumo paslaugos",
             "Healthcare": "Sveikatos apsauga",
             "Insurance": "Draudimas",
             "Legal": "Teisė",
@@ -75,10 +75,10 @@
             "Music": "Muzika",
             "Marketing": "Marketingas",
             "Publishing": "Leidyba",
-            "Petroleum": "Degalinės",
+            "Petroleum": "Naftos pramonė",
             "Real Estate": "Nekilnojamas turtas",
             "Retail": "Mažmeninė prekyba",
-            "Shipping": "Siuntimas",
+            "Shipping": "Krovinių gabenimas",
             "Service": "Paslaugos",
             "Support": "Palaikymas",
             "Sports": "Sportas",
@@ -95,9 +95,9 @@
         }
     },
     "labels": {
-        "Create Account": "Sukurti paskyrą",
-        "Copy Billing": "Kopijuoti pristatymo adresą",
-        "Set Primary": "Nutatyti pirminiu"
+        "Create Account": "Sukurti įmonę",
+        "Copy Billing": "Kopijuoti mokėtojo adresą",
+        "Set Primary": "Nustatyti pirminiu"
     },
     "presetFilters": {
         "customers": "Klientai",
@@ -105,7 +105,7 @@
         "recentlyCreated": "Neseniai sukurta"
     },
     "tabs": {
-        "Account": "Sąskaita",
-        "Support": "Parama"
+        "Account": "Įmonė",
+        "Support": "Palaikymas"
     }
 }

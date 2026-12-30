@@ -1,11 +1,11 @@
 {
     "labels": {
-        "Create AddressCountry": "Sukurti adresą Šalis",
-        "Populate": "Užpildykite"
+        "Create AddressCountry": "Sukurti adreso šalį",
+        "Populate": "Užpildyti"
     },
     "fields": {
         "code": "Kodas",
-        "isPreferred": "Ar pageidautina"
+        "isPreferred": "Pageidaujama"
     },
     "tooltips": {
         "code": "ISO 3166-1 alfa-2 kodas.",
@@ -15,6 +15,6 @@
         "confirmPopulateDefaults": "Visos esamos šalys bus ištrintos, bus sukurtas numatytasis šalių sąrašas. Operacijos atšaukti nebus galima.\n\nAr esate tikri?"
     },
     "strings": {
-        "populateDefaults": "Užpildykite numatytuoju šalių sąrašu"
+        "populateDefaults": "Užpildyti numatytuoju šalių sąrašu"
     }
 }
