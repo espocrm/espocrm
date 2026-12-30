@@ -76,6 +76,10 @@ class DefaultTransportPreparator implements TransportPreparator
             throw new RuntimeException();
         }
 
+        if ($smtpParams->getSecurity() === SmtpParams::SECURITY_START_TLS) {
+            $transport->setRequireTls(true);
+        }
+
         $transport->setLocalDomain($localHostName);
 
         $authMechanism = null;
