@@ -58,8 +58,7 @@ class Valid implements Validator
         $list = $this->configDataProvider->getCurrencyList();
 
         if ($entity instanceof Settings) {
-            // Not available in the entity.
-            $list = $data->get('currencyList') ?? $list;
+            $list = $entity->get('currencyList') ?? $list;
         }
 
         if (in_array($value, $list)) {
