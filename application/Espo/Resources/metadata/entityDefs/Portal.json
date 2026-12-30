@@ -87,6 +87,9 @@
         },
         "defaultCurrency": {
             "type": "enum",
+            "validatorClassNameList": [
+                "Espo\\Classes\\FieldValidators\\Settings\\DefaultCurrency\\Valid"
+            ],
             "view": "views/preferences/fields/default-currency"
         },
         "dashboardLayout": {

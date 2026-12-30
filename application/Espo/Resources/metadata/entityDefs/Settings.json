@@ -176,19 +176,28 @@
             "default": ["USD", "EUR"],
             "required": true,
             "view": "views/settings/fields/currency-list",
-            "tooltip": true
+            "tooltip": true,
+            "validatorClassNameList": [
+                "Espo\\Classes\\FieldValidators\\Settings\\CurrencyList\\Valid"
+            ]
         },
         "defaultCurrency": {
             "type": "enum",
             "default": "USD",
             "required": true,
+            "validatorClassNameList": [
+                "Espo\\Classes\\FieldValidators\\Settings\\DefaultCurrency\\Valid"
+            ],
             "view": "views/settings/fields/default-currency"
         },
         "baseCurrency": {
             "type": "enum",
             "default": "USD",
             "required": true,
-            "view": "views/settings/fields/default-currency"
+            "view": "views/settings/fields/default-currency",
+            "validatorClassNameList": [
+                "Espo\\Classes\\FieldValidators\\Settings\\DefaultCurrency\\Valid"
+            ]
         },
         "currencyRates": {
             "type": "base"
