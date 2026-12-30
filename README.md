@@ -8,7 +8,6 @@ support cases, and more – all business information in a simple and intuitive i
 
 ![Screenshot](https://github.com/user-attachments/assets/d0806394-3691-43a1-83a5-16ad2e7314e2)
 
-
 ### Architecture
 
 EspoCRM is a web application with a frontend designed as a single-page application and a REST API
@@ -68,15 +67,23 @@ Create a [GitHub issue](https://github.com/espocrm/espocrm/issues/new/choose) or
 
 See the [developer documentation](https://docs.espocrm.com/development/).
 
-We highly recommend using an IDE for development. The backend codebase adheres to SOLID principles, utilizes interfaces, static typing and generics. We recommend to start learning EspoCRM from the Dependency Injection article in the documentation.
+The backend codebase follows SOLID principles and makes use of interfaces, static typing, and generics.
+We recommend starting with the Dependency Injection article in the documentation when learning about EspoCRM's architecture.
 
-Metadata plays an integral role in the EspoCRM application. All possible parameters are described with a JSON Schema, meaning you will have autocompletion in the IDE. You can also find the full metadata reference in the documentation.
+Metadata plays an integral role in the EspoCRM application.
+All supported parameters are defined in a JSON Schema, enabling autocompletion in IDEs and
+making them easier for AI agents to work with. You can also find the full metadata reference in the documentation.
 
-The frontend is an SPA built on a custom framework. It utilizes nested views and service DI, with the core partially written in TypeScript. Developers primarily work with existing form and field view implementations.
+The frontend is an SPA built on a custom framework.
+It utilizes nested views and service DI, with the core partially written in TypeScript.
+Developers primarily work with existing form and field view implementations.
 
 ### Community & Support
 
-If you have a question regarding some features, need help or customizations, want to get in touch with other EspoCRM users, or add a feature request, please use our [community forum](https://forum.espocrm.com/). We believe that using the forum to ask for help and share experience allows everyone in the community to contribute and use this knowledge later.
+If you have a question regarding some features, need help or customizations, want to get in touch with other EspoCRM users,
+or add a feature request, please use our [community forum](https://forum.espocrm.com/).
+We believe that using the forum to ask for help and share experience allows everyone in the community
+to contribute and use this knowledge later.
 
 ### License
 
@@ -88,7 +95,6 @@ Before we can merge your pull request, you need to accept our CLA [here](https:/
 
 Branches:
 
-* *fix* – upcoming maintenance release; minor fixes should be pushed to this branch;
-* *master* – develop branch; new features should be pushed to this branch;
-* *stable* – last stable release.
-
+- *fix* – upcoming maintenance release; minor fixes should be pushed to this branch;
+- *master* – develop branch; new features should be pushed to this branch;
+- *stable* – last stable release.
