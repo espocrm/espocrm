@@ -129,11 +129,17 @@
         "dateFormat": {
             "type": "enum",
             "default": "DD.MM.YYYY",
+            "validatorClassNameList": [
+                "Espo\\Classes\\FieldValidators\\Settings\\DateFormat\\Valid"
+            ],
             "view": "views/settings/fields/date-format"
         },
         "timeFormat": {
             "type": "enum",
             "default": "HH:mm",
+            "validatorClassNameList": [
+                "Espo\\Classes\\FieldValidators\\Settings\\TimeFormat\\Valid"
+            ],
             "view": "views/settings/fields/time-format"
         },
         "weekStart": {

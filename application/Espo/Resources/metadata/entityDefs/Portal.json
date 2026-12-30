@@ -65,18 +65,30 @@
         },
         "language": {
             "type": "enum",
+            "validatorClassNameList": [
+                "Espo\\Classes\\FieldValidators\\Preferences\\Language\\Valid"
+            ],
             "view": "views/preferences/fields/language"
         },
         "timeZone": {
             "type": "enum",
+            "validatorClassNameList": [
+                "Espo\\Classes\\FieldValidators\\Preferences\\TimeZone\\Valid"
+            ],
             "view": "views/preferences/fields/time-zone"
         },
         "dateFormat": {
             "type": "enum",
+            "validatorClassNameList": [
+                "Espo\\Classes\\FieldValidators\\Settings\\DateFormat\\Valid"
+            ],
             "view": "views/preferences/fields/date-format"
         },
         "timeFormat": {
             "type": "enum",
+            "validatorClassNameList": [
+                "Espo\\Classes\\FieldValidators\\Settings\\TimeFormat\\Valid"
+            ],
             "view": "views/preferences/fields/time-format"
         },
         "weekStart": {
