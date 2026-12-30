@@ -32,6 +32,7 @@ namespace Espo\Classes\FieldValidators\Settings\DashboardLayout;
 use Espo\Core\FieldValidation\Validator;
 use Espo\Core\FieldValidation\Validator\Data;
 use Espo\Core\FieldValidation\Validator\Failure;
+use Espo\Entities\DashboardTemplate;
 use Espo\Entities\Portal;
 use Espo\Entities\Preferences;
 use Espo\Entities\Settings;
@@ -39,7 +40,7 @@ use Espo\ORM\Entity;
 use stdClass;
 
 /**
- * @implements Validator<Settings|Preferences|Portal>
+ * @implements Validator<Settings|Preferences|Portal|DashboardTemplate>
  */
 class Valid implements Validator
 {
