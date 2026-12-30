@@ -4,7 +4,8 @@
     "notSortable": true,
     "filter": false,
     "validationList": [
-        "array"
+        "array",
+        "required"
     ],
     "mandatoryValidationList": [
         "array"
