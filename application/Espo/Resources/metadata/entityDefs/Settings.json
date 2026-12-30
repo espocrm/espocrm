@@ -312,6 +312,10 @@
         "authenticationMethod": {
             "type": "enum",
             "default": "Espo",
+            "required": true,
+            "validatorClassNameList": [
+                "Espo\\Classes\\FieldValidators\\Settings\\AuthenticationMethod\\Valid"
+            ],
             "view": "views/settings/fields/authentication-method"
         },
         "auth2FA": {
