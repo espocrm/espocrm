@@ -4,8 +4,8 @@
         "action": "Darbība",
         "createdAt": "Datums",
         "userType": "Lietotāja tips",
-        "target": "Mērķa adresāti",
-        "targetType": "Mērķa adresātu tips",
+        "target": "Mērķis",
+        "targetType": "Mērķa tips",
         "authToken": "Autentifikācijas tokens",
         "ipAddress": "IP adrese",
         "authLogRecord": "Autentifikācijas reģistra ieraksts"
@@ -14,7 +14,7 @@
         "authToken": "Autentifikācijas tokens",
         "authLogRecord": "Autentifikācijas reģistra ieraksts",
         "user": "Lietotājs",
-        "target": "Mērķa adresāti"
+        "target": "Mērķis"
     },
     "presetFilters": {
         "onlyMy": "Tikai mani"

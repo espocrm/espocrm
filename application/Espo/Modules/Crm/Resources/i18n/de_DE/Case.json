@@ -35,7 +35,7 @@
             "Pending": "Schwebend",
             "Closed": "Abgeschlossen",
             "Rejected": "Abgelehnt",
-            "Duplicate": "Duplizieren"
+            "Duplicate": "Duplikat"
         },
         "priority": {
             "Low": "Niedrig",

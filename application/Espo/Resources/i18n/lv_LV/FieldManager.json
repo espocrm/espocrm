@@ -1,7 +1,7 @@
 {
     "labels": {
         "Dynamic Logic": "Dinamiskā loģika",
-        "Name": "Vārds/nosaukums",
+        "Name": "Nosaukums",
         "Label": "Etiķete",
         "Type": "Tips",
         "View Details": "Skatīt informāciju"
@@ -64,7 +64,6 @@
             "javascript: return this.dateTime.getDateShiftedFromToday(1, 'year');": "+1 gads"
         },
         "barcodeType": {
-            "pharmacode": "Farmakodekss",
             "QRcode": "QR kods"
         },
         "globalRestrictions": {
@@ -72,25 +71,26 @@
             "internal": "Iekšējais",
             "onlyAdmin": "Tikai administratoram",
             "readOnly": "Tikai lasīšanai",
-            "nonAdminReadOnly": "Tikai lasīšanai, kas nav administrators"
+            "nonAdminReadOnly": "Tikai lasīšanai lietotājiem, kas nav administratori"
         }
     },
     "tooltips": {
+        "notLockable": "Ja iespējots, šis lauks paliek rediģējams arī tad, kad ieraksts ir bloķēts.",
         "imageCapture": "Nosaka, kuru kameru izmantot attēla datu uzņemšanai.",
-        "optionsReference": "Atkārtoti izmantojiet citas jomas opcijas.",
+        "optionsReference": "Atkārtoti izmantot cita lauka opcijas.",
         "currencyDecimal": "Izmantojiet decimāldaļskaitļa DB tipu. Lietotnē vērtības tiks attēlotas kā virknes. Ja ir nepieciešama precizitāte, atzīmējiet šo parametru.",
-        "cutHeight": "Teksts, kas ir lielāks par norādīto vērtību, tiks izgriezts, un tiks parādīta poga \"parādīt vairāk\".",
-        "urlStrip": "Noņemiet protokolu un slīpsvītru.",
-        "audited": "Atjauninājumi tiks reģistrēti straumēšanā.",
+        "cutHeight": "Teksts, kura augstums pārsniegs norādīto vērtību, tiks saīsināts, un tiks parādīta poga 'Rādīt vairāk'.",
+        "urlStrip": "Noņemt protokolu un beigu slīpsvītru.",
+        "audited": "Atjauninājumi tiks reģistrēti straumē.",
         "required": "Lauks būs obligāts, to nedrīkst atstāt tukšu.",
-        "default": "Pēc izveidošanas vērtība tiks iestatīta pēc noklusējuma.",
+        "default": "Izveidojot ierakstu, vērtība tiks iestatīta pēc noklusējuma.",
         "min": "Min. pieņemamā vērtība.",
         "max": "Maks. pieņemamā vērtība.",
         "seeMoreDisabled": "Neatzīmējot šo izvēli, gari teksti tiks īsināti.",
-        "lengthOfCut": "Cik garš drīkst būt teksts pirms izgriešanas.",
+        "lengthOfCut": "Cik garš drīkst būt teksts, pirms tas tiek saīsināts.",
         "maxLength": "Maks. pieņemamais teksta garums.",
         "before": "Datuma vērtībai jābūt pirms norādītā lauka datuma vērtības.",
-        "after": "Datums vērtībai jābūt pēc norādītā lauka datuma vērtības.",
+        "after": "Datuma vērtībai jābūt pēc norādītā lauka datuma vērtības.",
         "readOnly": "Lietotājs nevar norādīt lauka vērtību. Taču to iespējams aprēķināt pēc formulas.",
         "readOnlyAfterCreate": "Lauka vērtību var norādīt, veidojot jaunu ierakstu. Pēc tam lauks kļūst tikai lasāms. To joprojām var aprēķināt pēc formulas.",
         "preview": "Rādīt priekšskatījuma pogu. Piemērojams, ja ir iespējota funkcija Markdown.",
@@ -101,11 +101,11 @@
         "pattern": "Regulārā izteiksme, pēc kuras pārbaudīt lauka vērtību. Definējiet izteiksmi vai izvēlieties iepriekš definētu.",
         "options": "Iespējamo vērtību un to marķējumu saraksts.",
         "itemsEditable": "Vienumus var rediģēt. Piemērojams tikai tad, ja nav norādītas opcijas.",
-        "optionsArray": "Iespējamo vērtību un to apzīmējumu saraksts. Ja lauks ir tukšs, tajā var ievadīt pielāgotas vērtības.",
+        "optionsArray": "Iespējamo vērtību un to apzīmējumu saraksts. Ja saraksts ir tukšs, laukā varēs ievadīt pielāgotas vērtības.",
         "maxCount": "Maksimālais atļautais atlasāmo elementu skaits.",
         "displayAsList": "Katrs vienums jaunā rindā.",
         "optionsVarchar": "Automātiski papildināmo vērtību saraksts.",
-        "linkReadOnly": "Lauka vērtību lietotājs nevar norādīt. Bet to var aprēķināt pēc formulas.\n\nTas arī atslēgs iespēju izveidot saistītu ierakstu no attiecību paneļiem.",
+        "linkReadOnly": "Lauka vērtību lietotājs nevar norādīt. Bet to var aprēķināt pēc formulas.\n\nTas arī atslēgs iespēju izveidot saistītu ierakstu no relāciju paneļiem.",
         "relateOnImport": "Importējot ar šo lauku, ieraksts automātiski tiks saistīts ar atbilstošu ārējo ierakstu. Šo funkcionalitāti izmantojiet tikai tad, ja ārējais lauks tiek uzskatīts par unikālu."
     },
     "fieldParts": {
@@ -119,8 +119,9 @@
         },
         "personName": {
             "salutation": "Uzruna",
-            "first": "Pirmais",
-            "last": "Pēdējais"
+            "first": "Vārds",
+            "middle": "Otrais vārds",
+            "last": "Uzvārds"
         },
         "currency": {
             "converted": "(Konvertēts)",
@@ -134,18 +135,18 @@
         "varchar": "Vienas rindas teksts.",
         "decimal": "Decimālskaitlis ar fiksētu komata precizitāti.",
         "enum": "Atlases lodziņā var atlasīt tikai vienu vērtību.",
-        "text": "Daudzrindu teksts ar marķēšanas atbalstu.",
+        "text": "Daudzrindu teksts ar Markdown atbalstu.",
         "date": "Datums bez laika.",
         "datetime": "Datums un laiks",
-        "currency": "Valūtas vērtība. Mainīgs skaitlis ar valūtas kodu.",
+        "currency": "Valūtas vērtība. Peldošā komata skaitlis ar valūtas kodu.",
         "int": "Vesels skaitlis.",
         "float": "Skaitlis ar decimāldaļu.",
-        "bool": "izvēles rūtiņa. Divas iespējamās vērtības: true un false.",
+        "bool": "Izvēles rūtiņa. Divas iespējamās vērtības: true un false.",
         "multiEnum": "Vērtību saraksts, var atlasīt vairākas vērtības. Saraksts ir sakārtots.",
-        "checklist": "izvēles rūtiņu saraksts.",
-        "array": "Vērtību saraksts, līdzīgi kā Multi-Enum laukā.",
-        "address": "Adrese, kurā norādīta iela, pilsēta, štats, pasta indekss un valsts.",
-        "url": "Saites glabāšanai.",
+        "checklist": "Izvēles rūtiņu saraksts.",
+        "array": "Vērtību saraksts, līdzīgi kā uzskaitījumu kopas laukā.",
+        "address": "Adrese, kurā norādīta iela, pilsēta, novads, pasta indekss un valsts.",
+        "url": "Saišu glabāšanai.",
         "urlMultiple": "Vairākas saites.",
         "wysiwyg": "Teksts ar HTML atbalstu.",
         "file": "Failu augšupielādei.",
@@ -154,19 +155,19 @@
         "number": "Automātiski pieaugošs virknes tipa skaitlis ar iespējamu prefiksu un noteiktu garumu.",
         "autoincrement": "Ģenerēts tikai lasāms automātiski pieaugošs vesels skaitlis.",
         "barcode": "Svītrkods. Var izdrukāt PDF formātā.",
-        "email": "E-pasta adrešu kopums ar to parametriem: Atteiktas, Nederīgas, Primārās.",
-        "phone": "Tālruņu numuru kopums ar to parametriem: Tips, Atteikts, Nederīgs, Primārais.",
+        "email": "E-pasta adrešu kopums ar to parametriem: Atteicies, Nederīgs, Primārais.",
+        "phone": "Tālruņu numuru kopums ar to parametriem: Tips, Atteicies, Nederīgs, Primārais.",
         "foreign": "Saistītā ieraksta lauks. Tikai nolasāms.",
-        "link": "Ieraksts, kas saistīts ar pieder vienam vai vienam ar otru (daudzi ar vienu vai viens ar vienu).",
-        "linkParent": "Ieraksts, kas saistīts ar pieder vecākiem. Var būt dažādu tipu vienības.",
-        "linkMultiple": "Ierakstu kopa, kas saistīta ar Has-Many (daudz-daudz vai viens-daudz) attiecībām. Ne visām attiecībām ir saite-daudzveidība lauki. Tie ir tikai tie, kuros ir iespējots(-i) parametrs(-i) Link-Multiple."
+        "link": "Ieraksts, kas saistīts ar Belongs-To relāciju (daudzi pret vienu vai viens pret vienu).",
+        "linkParent": "Ieraksts, kas saistīts ar Belongs-To-Parent relāciju. Var būt dažādu vienību tipu.",
+        "linkMultiple": "Ierakstu kopa, kas saistīta ar Has-Many relāciju (daudzi pret daudziem vai viens pret daudziem). Ne visām relācijām ir saišu kopas lauki. Tie ir tikai tām relācijām, kurām ir iespējots(-i) saišu kopas parametrs(-i)."
     },
     "messages": {
         "fieldCreatedAddToLayouts": "Ir izveidots lauks. Tagad to var pievienot [izkārtojumiem]({link})",
-        "confirmRemove": "Vai esat pārliecināts, ka vēlaties noņemt *{lauks}* lauku?\n\nLauka dzēšana neizdzēš datus no datubāzes. Dati no datubāzes tiks noņemti, ja tiks veikta cieta pārbūve.",
+        "confirmRemove": "Vai tiešām vēlaties noņemt lauku *{field}*?\n\nLauka noņemšana neizdzēš datus no datubāzes. Dati no datubāzes tiks izdzēsti, ja tiks veikta cietā pārbūve.",
         "fieldNameIsNotAllowed": "Lauka nosaukums '{field}' nav atļauts.",
-        "fieldAlreadyExists": "Lauks '{field}' jau pastāv laukā '{entityType}'.",
-        "linkWithSameNameAlreadyExists": "Saite ar nosaukumu '{field}' jau pastāv sadaļā '{entityType}'.",
+        "fieldAlreadyExists": "Lauks '{field}' jau pastāv vienībā '{entityType}'.",
+        "linkWithSameNameAlreadyExists": "Saite ar nosaukumu '{field}' jau pastāv vienībā '{entityType}'.",
         "namingFieldLinkConflict": "Nosaukums '{field}' konfliktē ar saiti."
     },
     "otherFields": {

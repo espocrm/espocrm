@@ -123,14 +123,14 @@
         }
     },
     "notificationMessages": {
-        "eventAttendee": "{user} hat dich zu {entityType} {entity} hinzugefügt"
+        "eventAttendee": "{user} hat Sie zu {entityType} {entity} hinzugefügt"
     },
     "streamMessages": {
         "eventConfirmationAccepted": "{invitee} hat die Einladung zu {entityType} {entity} akzeptiert",
         "eventConfirmationDeclined": "{invitee} hat die Einladung zu {entityType} {entity} abgelehnt",
-        "eventConfirmationTentative": "{invitee} ist vorläufig an der Teilnahme an {entityType} {entity} interessiert",
+        "eventConfirmationTentative": "{invitee} hat die Teilnahme an {entityType} {entity} mit Vorbehalt zugesagt",
         "eventConfirmationAcceptedThis": "{invitee} hat zugesagt",
         "eventConfirmationDeclinedThis": "{invitee} hat abgesagt",
-        "eventConfirmationTentativeThis": "{invitee} stimmt der Teilnahme vorläufig zu"
+        "eventConfirmationTentativeThis": "{invitee} hat mit Vorbehalt zugesagt"
     }
 }

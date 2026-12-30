@@ -2,7 +2,12 @@
     "labels": {
         "Customization": "Customisation"
     },
+    "fieldTypes": {
+        "colorpicker": "Colour Picker"
+    },
     "descriptions": {
-        "layoutManager": "Customise layouts (list, detail, edit, search, mass update)."
+        "layoutManager": "Customise layouts (list, detail, edit, search, mass update).",
+        "labelManager": "Customise application labels.",
+        "templateManager": "Customise message templates."
     }
 }

@@ -55,7 +55,7 @@
         "icsEventDateStart": "ICS Event Startdatum",
         "isHtml": "HTML",
         "groupFolder": "Gruppenordner",
-        "isUsersSent": "Ist Benutzer gesendet",
+        "isUsersSent": "Vom Benutzer gesendet",
         "inArchive": "Im Archiv",
         "groupStatusFolder": "Gruppenstatus-Ordner",
         "sendAt": "Senden geplant",
@@ -77,7 +77,7 @@
         "createdEvent": "Erstelltes Event",
         "toEmailAddresses": "An E-Mail-Adressen",
         "ccEmailAddresses": "CC-E-Mail-Adressen",
-        "bccEmailAddresses": "BCC-E-Mail-Addressen",
+        "bccEmailAddresses": "BCC-E-Mail-Adressen",
         "replyToEmailAddresses": "E-Mail-Antwort-Adressen"
     },
     "options": {
@@ -112,7 +112,7 @@
         "Mark Read": "Als gelesen markieren",
         "Sending...": "Wird gesendet...",
         "Save Draft": "Entwurf speichern",
-        "Mark all as read": "Als gelesen markieren",
+        "Mark all as read": "Alle als gelesen markieren",
         "Show Plain Text": "Als Text zeigen",
         "Mark as Important": "Als wichtig markieren",
         "Unmark Importance": "Wichtig Markierung entfernen",
@@ -137,7 +137,7 @@
     "messages": {
         "testEmailSent": "Eine Test E-Mail wurde gesendet",
         "emailSent": "E-Mail wurde gesendet",
-        "savedAsDraft": "Als Entwurf gepeichert",
+        "savedAsDraft": "Als Entwurf gespeichert",
         "confirmInsertTemplate": "Der E-Mail Text wird gelöscht. Möchten Sie die Vorlage wirklich einfügen?",
         "noSmtpSetup": "SMTP ist nicht konfiguriert: {link}",
         "confirmSend": "Die E-Mail senden?",
@@ -147,8 +147,8 @@
         "invalidCredentials": "Ungültige Zugangsdaten.",
         "unknownError": "Unbekannter Fehler.",
         "recipientAddressRejected": "Empfängeradresse wurde abgelehnt.",
-        "alreadyImported": "Die [email]({link}) existiert bereits im System.",
-        "couldNotSentScheduledEmail": "Geplante [email]({link}) konnte nicht gesendet werden",
+        "alreadyImported": "Die [E-Mail]({link}) existiert bereits im System.",
+        "couldNotSentScheduledEmail": "Geplante [E-Mail]({link}) konnte nicht gesendet werden",
         "notEditAccess": "Kein Bearbeitungszugriff auf E-Mails.",
         "groupFolderNoAccess": "Kein Zugriff auf Gruppenordner.",
         "groupMoveOutNoEditAccess": "Kann nicht aus dem Gruppenordner verschoben werden. Kein Bearbeitungszugriff auf E-Mails.",
@@ -173,14 +173,14 @@
         "moveToTrash": "In den Papierkorb verschieben",
         "moveToFolder": "In Ordner verschieben",
         "retrieveFromTrash": "Aus dem Papierkorb holen",
-        "moveToArchive": "Archiv"
+        "moveToArchive": "Archivieren"
     },
     "strings": {
         "sendingFailed": "E-Mail-Versand fehlgeschlagen",
         "group": "Gruppe"
     },
     "actions": {
-        "moveToArchive": "Archiv"
+        "moveToArchive": "Archivieren"
     },
     "otherFields": {
         "file": "Datei"

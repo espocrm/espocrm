@@ -1,17 +1,17 @@
 {
     "fields": {
-        "name": "Vardas",
+        "name": "Pavadinimas",
         "description": "Aprašymas",
         "entryCount": "Įrašų skaičius",
-        "optedOutCount": "Pasirinkta suma",
+        "optedOutCount": "Atsisakiusiųjų skaičius",
         "campaigns": "Kampanijos",
         "endDate": "Pabaigos data",
-        "targetLists": "Adresatų sarašai",
+        "targetLists": "Adresatų sąrašai",
         "includingActionList": "Įskaitant",
         "excludingActionList": "Išskyrus",
-        "targetStatus": "Tikslo būsena",
-        "isOptedOut": "Yra atmesta",
-        "sourceCampaign": "Šaltinis Kampanija",
+        "targetStatus": "Adresato būsena",
+        "isOptedOut": "Atsisakyta",
+        "sourceCampaign": "Šaltinio kampanija",
         "category": "Kategorija"
     },
     "links": {
@@ -31,13 +31,13 @@
             "Newsletter": "Naujienlaiškis"
         },
         "targetStatus": {
-            "Opted Out": "Pasirinkta",
+            "Opted Out": "Atsisakyta",
             "Listed": "Sąraše"
         }
     },
     "labels": {
         "Create TargetList": "Sukurti adresatų sąrašą",
-        "Opted Out": "Pasirinkta",
+        "Opted Out": "Atsisakyta",
         "Cancel Opt-Out": "Atšaukti atsisakymą",
         "Opt-Out": "Atsisakyti"
     }

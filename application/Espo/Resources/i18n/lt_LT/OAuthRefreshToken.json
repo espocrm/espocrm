@@ -1,0 +1,25 @@
+{
+    "fields": {
+        "hash": "Maiša",
+        "status": "Statusas",
+        "client": "Klientas",
+        "user": "Naudotojas",
+        "accessToken": "Prieigos žetonas",
+        "expiresAt": "Galioja iki"
+    },
+    "links": {
+        "accessToken": "Prieigos žetonas",
+        "client": "Klientas",
+        "user": "Naudotojas"
+    },
+    "options": {
+        "status": {
+            "Active": "Aktyvus",
+            "Revoked": "Atšauktas",
+            "Expired": "Nebegalioja"
+        }
+    },
+    "massActions": {
+        "revoke": "Atšaukti galiojimą"
+    }
+}

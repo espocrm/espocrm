@@ -27,7 +27,7 @@
         "targetList": "Kontaktliste",
         "industry": "Branche",
         "acceptanceStatus": "Akzeptanzstatus",
-        "opportunityAmountCurrency": "Währungsbetrag der Verkaufschance",
+        "opportunityAmountCurrency": "Währung des Verkaufschancenvolumens",
         "acceptanceStatusMeetings": "Akzeptanzstatus (Meetings)",
         "acceptanceStatusCalls": "Akzeptanzstatus (Anrufe)",
         "convertedAt": "Konvertiert am",
@@ -52,7 +52,7 @@
             "In Process": "In Arbeit",
             "Converted": "Umgewandelt",
             "Recycled": "Wiedereröffnet",
-            "Dead": "'Gestorben'"
+            "Dead": "Verloren"
         },
         "source": {
             "Call": "Anruf",

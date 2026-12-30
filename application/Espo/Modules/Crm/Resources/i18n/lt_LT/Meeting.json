@@ -1,23 +1,23 @@
 {
     "fields": {
-        "name": "Vardas",
+        "name": "Pavadinimas",
         "parent": "Pagrindinis",
         "status": "Statusas",
         "dateStart": "Pradžios data",
         "dateEnd": "Pabaigos data",
         "duration": "Trukmė",
         "description": "Aprašymas",
-        "users": "Vartotojai",
+        "users": "Naudotojai",
         "contacts": "Kontaktai",
         "leads": "Potencialūs klientai",
         "reminders": "Priminimai",
         "account": "Įmonė",
         "acceptanceStatus": "Priėmimo statusas",
-        "dateStartDate": "Data Pradžia (visą dieną)",
-        "dateEndDate": "Data Pabaiga (visą dieną)",
-        "isAllDay": "Ar visą dieną",
-        "sourceEmail": "Šaltinis El. paštas",
-        "joinUrl": "Prisijungti prie URL",
+        "dateStartDate": "Pradžios data (visą dieną)",
+        "dateEndDate": "Pabaigos data (visą dieną)",
+        "isAllDay": "Visą dieną",
+        "sourceEmail": "Šaltinio el. laiškas",
+        "joinUrl": "Prisijungimo URL",
         "externalService": "Vieta internete"
     },
     "options": {
@@ -29,7 +29,7 @@
         "acceptanceStatus": {
             "None": "Joks",
             "Accepted": "Priimta",
-            "Declined": "Atšaukta",
+            "Declined": "Atmesta",
             "Tentative": "Preliminarus"
         }
     },
@@ -54,9 +54,10 @@
         "todays": "Šiandienos"
     },
     "messages": {
-        "sendInvitationsToSelectedAttendees": "Atrinktiems dalyviams bus išsiųsti kvietimai el. paštu.",
-        "sendCancellationsToSelectedAttendees": "Atrinktiems dalyviams bus išsiųsti atšaukimo laiškai.",
+        "sendInvitationsToSelectedAttendees": "Pasirinktiems dalyviams bus išsiųsti kvietimai el. paštu.",
+        "sendCancellationsToSelectedAttendees": "Pasirinktiems dalyviams bus išsiųsti atšaukimo laiškai.",
         "selectAcceptanceStatus": "Nustatykite priėmimo būseną.",
-        "nothingHasBeenSent": "Nieko nebuvo išsiųsta"
+        "nothingHasBeenSent": "Nieko nebuvo išsiųsta",
+        "invitationsSentTo": "Pakvietimai el. paštu išsiųsti: {recipients}.\n\nNepavyko išsiųsti: {failedRecipients}."
     }
 }

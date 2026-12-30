@@ -1,12 +1,12 @@
 {
     "labels": {
         "Create EmailTemplateCategory": "Sukurti kategoriją",
-        "Manage Categories": "Maldyti kategorijas",
-        "EmailTemplates": "Laiško šablonas"
+        "Manage Categories": "Tvarkyti kategorijas",
+        "EmailTemplates": "El. laiškų šablonai"
     },
     "fields": {
-        "order": "Užsakyti",
-        "childList": "Vaikų sąrašas"
+        "order": "Eilė",
+        "childList": "Antrinių įrašų sąrašas"
     },
     "links": {
         "emailTemplates": "Laiškų šablonai"

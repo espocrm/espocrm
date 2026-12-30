@@ -1,15 +1,16 @@
 {
     "messages": {
         "infoMention": "Įveskite **@username**, kad pranešime paminėtumėte naudotoją.",
-        "infoSyntax": "Turima žymėjimo sintaksė",
-        "couldNotAddFollowerUserHasNoAccessToStream": "Nepavyko pridėti naudotojo '{userName}' prie sekėjų. Vartotojas neturi \"stream\" prieigos prie įrašo."
+        "infoSyntax": "Galima „Markdown“ sintaksė",
+        "couldNotAddFollowerUserHasNoAccessToStream": "Nepavyko pridėti naudotojo „{userName}“ prie sekėjų. Naudotojas neturi srauto prieigos prie įrašo."
     },
     "syntaxItems": {
         "code": "kodas",
         "multilineCode": "kelių eilučių kodas",
-        "strongText": "stiprus tekstas",
-        "emphasizedText": "paryškintas tekstas",
-        "deletedText": "ištrintas tekstas",
+        "strongText": "paryškintas tekstas",
+        "emphasizedText": "pasvirasis tekstas",
+        "deletedText": "perbrauktas tekstas",
+        "blockquote": "citata",
         "link": "nuorodos tekstas"
     }
 }

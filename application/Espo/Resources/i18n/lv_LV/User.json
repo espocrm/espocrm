@@ -2,7 +2,7 @@
     "fields": {
         "name": "Vārds",
         "userName": "Lietotājvārds",
-        "title": "Nosaukums",
+        "title": "Amats",
         "type": "Tips",
         "isAdmin": "Ir administrators",
         "defaultTeam": "Noklusējuma grupa",
@@ -34,7 +34,8 @@
         "isSuperAdmin": "Ir galvenais administrators",
         "lastAccess": "Pēdējā piekļuve",
         "apiKey": "API atslēga",
-        "dashboardTemplate": "Informācijas paneļa veidne",
+        "secretKey": "Slepenā atslēga",
+        "dashboardTemplate": "Infopaneļa veidne",
         "workingTimeCalendar": "Darba laika kalendārs",
         "authMethod": "Autentifikācijas metode",
         "auth2FAEnable": "Iespējot 2 faktoru autentifikāciju",
@@ -43,7 +44,7 @@
         "layoutSet": "Izkārtojuma komplekts"
     },
     "links": {
-        "defaultTeam": "Noklusējuma komanda",
+        "defaultTeam": "Noklusējuma grupa",
         "teams": "Grupas",
         "roles": "Lomas",
         "notes": "Piezīmes",
@@ -54,7 +55,7 @@
         "account": "Konts (primārais)",
         "tasks": "Uzdevumi",
         "userData": "Lietotāja dati",
-        "dashboardTemplate": "Informācijas paneļa veidne",
+        "dashboardTemplate": "Infopaneļa veidne",
         "workingTimeCalendar": "Darba laika kalendārs",
         "workingTimeRanges": "Darba laika izņēmumi",
         "layoutSet": "Izkārtojuma komplekts"
@@ -83,14 +84,15 @@
         "Code": "Kods",
         "Secret": "Noslēpums",
         "Send Code": "Nosūtīt kodu",
-        "Login Link": "Pieslēgšanās saite"
+        "Login Link": "Pieslēgšanās saite",
+        "Connected Apps": "Savienotās lietotnes"
     },
     "tooltips": {
-        "defaultTeam": "Visus šī lietotāja izveidotie ieraksti pēc noklusējuma tiks sasaistīti ar šo grupu.",
-        "userName": "Ir atļauti burti a-z, cipari 0-9, punkti, defises, @-zīmes un pasvītras.",
+        "defaultTeam": "Visi šī lietotāja izveidotie ieraksti pēc noklusējuma tiks sasaistīti ar šo grupu.",
+        "userName": "Atļautās rakstzīmes: `a-z`, `0-9`, `-_@.`.",
         "isAdmin": "Administratori var piekļūt visam.",
         "isActive": "Ja nebūs atzīmēta šī izvēle, lietotājs nevarēs pieslēgties.",
-        "teams": "Grupas, kurām lietotājs pieder. Piekļuves kontrole līmenis ir pārmantots no grupas lomas.",
+        "teams": "Grupas, kurām lietotājs pieder. Piekļuves kontroles līmenis ir pārmantots no grupas lomām.",
         "roles": "Papildu piekļuves lomas. Izmantojiet šo izvēli, ja lietotājs nepieder nevienai grupai vai nepieciešams paaugstināt piekļuves kontroles līmeni vienīgi šim lietotājam.",
         "portalRoles": "Papildu lomas portālos. Izmantojiet šo izvēli, lai paplašinātu piekļuves kontroles līmeni vienīgi šim lietotājam.",
         "portals": "Portāli, kuriem šis lietotājs var piekļūt.",
@@ -101,10 +103,10 @@
         "loginAs": "Atveriet pieteikšanās saiti inkognito logā, lai saglabātu pašreizējo sesiju. Lai pieteiktos, izmantojiet savus administratora akreditācijas datus.",
         "sendPasswordChangeLinkConfirmation": "Lietotājam tiks nosūtīts e-pasts ar unikālu saiti, kas ļaus mainīt paroli. Saites derīguma termiņš beigsies pēc noteikta laika.",
         "passwordRecoverySentIfMatched": "Pieņemot, ka ievadītie dati atbilst kādam lietotāja kontam.",
-        "passwordStrengthLength": "Jābūt vismaz {garumam} rakstzīmju garumā.",
-        "passwordStrengthLetterCount": "Jāietver vismaz {skaitlis} burtu(-u).",
-        "passwordStrengthNumberCount": "Jāietver vismaz {skaitlis} ciparu(-u).",
-        "passwordStrengthSpecialCharacterCount": "Jāietver vismaz {count} speciālo(-o) rakstzīmju(-u).",
+        "passwordStrengthLength": "Jābūt vismaz {length} rakstzīmes garai.",
+        "passwordStrengthLetterCount": "Jāietver vismaz {count} burts(-i).",
+        "passwordStrengthNumberCount": "Jāietver vismaz {count} cipars(-i).",
+        "passwordStrengthSpecialCharacterCount": "Jāietver vismaz {count} speciālā(-ās) rakstzīme(-es).",
         "passwordStrengthBothCases": "Tajā jābūt gan lielajiem, gan mazajiem burtiem.",
         "passwordWillBeSent": "Parole tiks nosūtīta uz lietotāja e-pasta adresi.",
         "passwordChanged": "Parole ir nomainīta",
@@ -118,10 +120,10 @@
         "passwordChangedByRequest": "Parole nomainīta.",
         "setupSmtpBefore": "Lai sistēma spētu nosūtīt paroli pa e-pastu, ir jāiestata [SMTP iestatījumi]({url}).",
         "userNameExists": "Šāds lietotājvārds jau pastāv",
-        "loginError": "Kļūda radusies",
+        "loginError": "Radās kļūda",
         "wrongCode": "Nepareizs kods",
         "codeIsRequired": "Nepieciešams kods",
-        "yourAuthenticationCode": "Jūsu autentifikācijas kods: {kods}.",
+        "yourAuthenticationCode": "Jūsu autentifikācijas kods: {code}.",
         "choose2FaSmsPhoneNumber": "Izvēlieties tālruņa numuru, kas tiks izmantots 2FA.",
         "choose2FaEmailAddress": "Izvēlieties e-pasta adresi, kas tiks izmantota 2FA. Ieteicams izmantot ne primāro e-pasta adresi.",
         "enterCodeSentInEmail": "Ievadiet kodu, kas nosūtīts uz jūsu e-pasta adresi.",
@@ -134,7 +136,7 @@
         "auth2FARequired": "Jums ir jāiestata 2 faktoru autentifikācija. Izmantojiet autentifikatora programmu savā mobilajā tālrunī (piemēram, Google Authenticator).",
         "ldapUserInEspoNotFound": "Lietotājs nav atrodams EspoCRM. Sazinieties ar administratoru, lai izveidotu lietotāju.",
         "passwordChangeRequestNotFound": "Paroles maiņas pieprasījums nav atrasts. Iespējams, tā derīguma termiņš ir beidzies. Mēģiniet uzsākt jaunas paroles atjaunošanu no [pieteikšanās lapas]({url}).",
-        "defaultTeamIsNotUsers": "Noklusējuma komandai jābūt vienai no lietotāja komandām."
+        "defaultTeamIsNotUsers": "Noklusējuma grupai jābūt vienai no lietotāja grupām"
     },
     "options": {
         "gender": {
@@ -144,23 +146,29 @@
             "Neutral": "Neitrāls"
         },
         "type": {
-            "regular": "Regulāra",
+            "regular": "Parasts",
             "admin": "Administrators",
             "portal": "Portāls",
-            "system": "Sistēma"
+            "system": "Sistēma",
+            "super-admin": "Galvenais administrators"
         },
         "authMethod": {
             "ApiKey": "API atslēga"
         }
     },
     "boolFilters": {
-        "onlyMyTeam": "Tikai manai grupai"
+        "onlyMyTeam": "Tikai manai grupai",
+        "onlyMe": "Tikai es"
     },
     "presetFilters": {
         "active": "Aktīvs",
-        "activePortal": "Portāls ir aktīvs"
+        "activePortal": "Aktīvie portāla lietotāji",
+        "activeApi": "Aktīvie API lietotāji"
     },
     "actions": {
-        "changePosition": "Mainīt pozīciju"
+        "changePosition": "Mainīt amatu"
+    },
+    "strings": {
+        "revokeAllAuthenticationTokens": "Atsaukt visus autentifikācijas tokenus"
     }
 }

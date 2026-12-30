@@ -5,7 +5,7 @@
         "level": "Lygis",
         "exceptionClass": "Išimčių klasė",
         "file": "Failas",
-        "line": "Linija",
+        "line": "Eilutė",
         "requestMethod": "Užklausos metodas",
         "requestResourcePath": "Užklausos išteklių kelias"
     },

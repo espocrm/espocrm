@@ -1,9 +1,9 @@
 {
     "fields": {
-        "event": "Pasākums",
+        "event": "Notikums",
         "target": "Mērķis",
         "data": "Dati",
-        "isProcessed": "Vai tiek apstrādāts",
+        "isProcessed": "Ir apstrādāts",
         "user": "Lietotājs"
     },
     "links": {

@@ -1,13 +1,13 @@
 {
     "fields": {
-        "event": "Renginys",
-        "target": "Tikslinė",
+        "event": "Įvykis",
+        "target": "Tikslinis objektas",
         "data": "Duomenys",
         "isProcessed": "Yra apdorotas",
-        "user": "Vartotojas"
+        "user": "Naudotojas"
     },
     "links": {
-        "target": "Tikslinė",
-        "user": "Vartotojas"
+        "target": "Tikslinis objektas",
+        "user": "Naudotojas"
     }
 }

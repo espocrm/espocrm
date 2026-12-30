@@ -4,6 +4,7 @@
         "fieldList": "Laukelių sąrašas",
         "format": "Formatas",
         "status": "Statusas",
+        "xlsxLite": "Supaprastintas",
         "xlsxRecordLinks": "Įrašų nuorodos",
         "xlsxTitle": "Pavadinimas"
     },
@@ -13,17 +14,17 @@
         },
         "status": {
             "Pending": "Laukiama",
-            "Running": "Bėgimas",
+            "Running": "Vykdoma",
             "Success": "Sėkmė",
             "Failed": "Nepavyko"
         }
     },
     "tooltips": {
         "xlsxLite": "Sunaudojama daug mažiau atminties. Rekomenduojama, jei eksportuojama daug įrašų.",
-        "xlsxTitle": "Spausdinti antraštę ir einamąją datą antraštėje."
+        "xlsxTitle": "Spausdinti pavadinimą ir dabartinę datą antraštėje."
     },
     "messages": {
         "exportProcessed": "Eksportas apdorotas. Atsisiųskite [failą]({url}).",
-        "infoText": "Eksportas apdorojamas neveikiant cron. Tai gali užtrukti šiek tiek laiko. Šio modalinio dialogo uždarymas neturės įtakos vykdymo procesui."
+        "infoText": "Eksportą fone apdoroja „cron“. Tai gali šiek tiek užtrukti. Šio modalinio lango uždarymas neturės įtakos vykdymo procesui."
     }
 }

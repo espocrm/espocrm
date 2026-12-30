@@ -1,6 +1,6 @@
 {
     "fields": {
-        "name": "Vardas",
+        "name": "Pavadinimas",
         "account": "Įmonė",
         "stage": "Stadija",
         "amount": "Suma",
@@ -14,8 +14,8 @@
         "amountConverted": "Suma (konvertuota)",
         "amountWeightedConverted": "Pasverta suma",
         "campaign": "Kampanija",
-        "originalLead": "Pirminis Potencialus klientas",
-        "amountCurrency": "Valiutos suma",
+        "originalLead": "Pirminis potencialus klientas",
+        "amountCurrency": "Sumos valiuta",
         "contactRole": "Kontakto vaidmuo",
         "lastStage": "Paskutinis etapas"
     },
@@ -24,7 +24,7 @@
         "contact": "Kontaktinis asmuo (pagrindinis)",
         "documents": "Dokumentai",
         "campaign": "Kampanija",
-        "originalLead": "Pirminis Potencialus klientas"
+        "originalLead": "Pirminis potencialus klientas"
     },
     "options": {
         "stage": {
@@ -32,9 +32,9 @@
             "Qualification": "Kvalifikacija",
             "Proposal": "Pasiūlymas",
             "Negotiation": "Derybos",
-            "Needs Analysis": "Reikalinga analizė",
-            "Value Proposition": "Pasiūlymo vertė",
-            "Id. Decision Makers": "Id. Sprendimus priimantys žmonės",
+            "Needs Analysis": "Poreikių analizė",
+            "Value Proposition": "Vertės pasiūlymas",
+            "Id. Decision Makers": "Sprendimų priėmėjų nustatymas",
             "Perception Analysis": "Suvokimo analizė",
             "Proposal/Price Quote": "Pasiūlymas/Kainoraštis",
             "Negotiation/Review": "Derybos/Apžvalga",
@@ -46,7 +46,7 @@
         "Create Opportunity": "Sukurti pardavimo galimybę"
     },
     "presetFilters": {
-        "open": "Atidaryti",
+        "open": "Atviros",
         "won": "Laimėta",
         "lost": "Pralaimėta"
     }

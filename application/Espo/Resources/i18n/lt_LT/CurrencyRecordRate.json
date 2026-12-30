@@ -4,10 +4,10 @@
     },
     "fields": {
         "record": "Valiuta",
-        "baseCode": "Pagrindas",
+        "baseCode": "Bazinė",
         "date": "Data",
-        "rate": "Įvertinti",
-        "number": "Skaičius"
+        "rate": "Kursas",
+        "number": "Numeris"
     },
     "links": {
         "record": "Valiuta"

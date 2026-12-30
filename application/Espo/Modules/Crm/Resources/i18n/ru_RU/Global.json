@@ -131,6 +131,6 @@
         "eventConfirmationTentative": "{invitee} предварительно намерен принять участие в {entityType} {entity}",
         "eventConfirmationAcceptedThis": "{invitee} принял участие",
         "eventConfirmationDeclinedThis": "{invitee} отказался от участия",
-        "eventConfirmationTentativeThis": "{инвитируемый} проявляет осторожность в отношении участия"
+        "eventConfirmationTentativeThis": "{invitee} проявляет осторожность в отношении участия"
     }
 }

@@ -1,1 +1,10 @@
-{}
+{
+    "fieldParts": {
+        "address": {
+            "state": "County"
+        }
+    },
+    "fieldInfo": {
+        "address": "An address with street, city, county, postal code and country."
+    }
+}

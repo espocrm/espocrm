@@ -4,6 +4,7 @@
         "fieldList": "Lauku saraksts",
         "format": "Formāts",
         "status": "Statuss",
+        "xlsxLite": "Vieglais režīms",
         "xlsxRecordLinks": "Ierakstu saites",
         "xlsxTitle": "Nosaukums"
     },
@@ -13,16 +14,17 @@
         },
         "status": {
             "Pending": "Gaida",
-            "Success": "Panākumi",
+            "Running": "Tiek izpildīts",
+            "Success": "Veiksmīgi",
             "Failed": "Neveiksmīgs"
         }
     },
     "tooltips": {
         "xlsxLite": "Patērē daudz mazāk atmiņas. Ieteicams, ja tiek eksportēts liels ierakstu skaits.",
-        "xlsxTitle": "Ierakstiet virsrakstā virsrakstu un pašreizējo datumu."
+        "xlsxTitle": "Drukāt galvenē nosaukumu un pašreizējo datumu."
     },
     "messages": {
         "exportProcessed": "Eksports ir apstrādāts. Lejupielādēt [failu]({url}).",
-        "infoText": "Eksports tiek apstrādāts dīkstāves režīmā cron. Tas var aizņemt kādu laiku. Šī modālā dialoglodziņa aizvēršana neietekmēs izpildes procesu."
+        "infoText": "Eksports tiek apstrādāts dīkstāves režīmā, izmantojot cron. Tas var aizņemt kādu laiku. Šī modālā dialoglodziņa aizvēršana neietekmēs izpildes procesu."
     }
 }

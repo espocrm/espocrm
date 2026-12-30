@@ -3,7 +3,7 @@
         "name": "Name",
         "campaign": "Kampagne",
         "isActive": "Ist aktiv",
-        "subscribeToTargetList": "Zielliste abonnieren",
+        "subscribeToTargetList": "Kontaktliste abonnieren",
         "subscribeContactToTargetList": "Kontakt abonnieren, falls vorhanden",
         "targetList": "Kontaktliste",
         "fieldList": "Nutzlastfelder",
@@ -19,7 +19,7 @@
         "exampleRequestPayload": "Nutzlast",
         "createLeadBeforeOptInConfirmation": "Lead vor Bestätigung erstellen",
         "duplicateCheck": "Dublettenprüfung",
-        "skipOptInConfirmationIfSubscribed": "Bestätigung überspringen, wenn Lead bereits in der Zielliste ist",
+        "skipOptInConfirmationIfSubscribed": "Bestätigung überspringen, wenn Lead bereits in der Kontaktliste ist",
         "smtpAccount": "SMTP-Konto",
         "inboundEmail": "Gruppen-E-Mail-Konto",
         "exampleRequestHeaders": "Kopfzeilen",
@@ -56,7 +56,7 @@
     "messages": {
         "generateApiKey": "Einen neuen API-Schlüssel erstellen",
         "optInConfirmationExpired": "Opt-in-Bestätigungslink ist abgelaufen.",
-        "optInIsConfirmed": "Die Bestätigung ist bestätigt."
+        "optInIsConfirmed": "Das Opt-in wurde bestätigt."
     },
     "tooltips": {
         "optInConfirmationSuccessMessage": "Markdown ist unterstützt.",

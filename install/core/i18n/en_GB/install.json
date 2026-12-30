@@ -1,1 +1,10 @@
-{}
+{
+    "labels": {
+        "Start page title": "Licence Agreement",
+        "Step1 page title": "Licence Agreement",
+        "License Agreement": "Licence Agreement"
+    },
+    "messages": {
+        "You must agree to the license agreement": "You must agree to the licence agreement"
+    }
+}

@@ -1,17 +1,17 @@
 {
     "fields": {
-        "post": "Paskelbti",
+        "post": "Pranešimas",
         "attachments": "Prisegtukai",
         "targetType": "Adresatas",
         "teams": "Komandos",
-        "users": "Vartotojai",
+        "users": "Naudotojai",
         "portals": "Portalai",
         "type": "Tipas",
-        "isGlobal": "Yra pasaulis",
-        "isInternal": "Yra vidinis (vidiniams vartotojams)",
+        "isGlobal": "Globalus",
+        "isInternal": "Yra vidinis (vidiniams naudotojams)",
         "isPinned": "Yra prisegtas",
         "related": "Susijęs",
-        "createdByGender": "Sukurta pagal lytį",
+        "createdByGender": "Kūrėjo lytis",
         "data": "Duomenys",
         "number": "Numeris"
     },
@@ -23,45 +23,45 @@
     },
     "options": {
         "targetType": {
-            "self": "Savarankiškai",
-            "users": "Vartotojai",
+            "self": "Sau",
+            "users": "Naudotojai",
             "teams": "Komandos",
             "all": "Visi vidaus naudotojai",
             "portals": "Portalo naudotojai"
         },
         "type": {
-            "Post": "Paštas",
+            "Post": "Pranešimas",
             "Create": "Sukurti",
-            "CreateRelated": "Sukurti Susiję",
+            "CreateRelated": "Sukurti susijusį",
             "Update": "Atnaujinti",
             "Status": "Statusas",
             "Assign": "Priskirti",
-            "Relate": "Susiję",
-            "Unrelate": "Nesusijęs",
-            "EmailReceived": "Gautas el. paštas",
-            "EmailSent": "Išsiųstas el. paštas"
+            "Relate": "Susieti",
+            "Unrelate": "Atsieti",
+            "EmailReceived": "Gautas el. laiškas",
+            "EmailSent": "Išsiųstas el. laiškas"
         }
     },
     "labels": {
         "View Posts": "Peržiūrėti pranešimus",
         "View Attachments": "Peržiūrėti priedus",
         "View Activity": "Peržiūrėti veiklą",
-        "Pin": "Kaištis",
-        "Unpin": "Atjunkite",
+        "Pin": "Prisegti",
+        "Unpin": "Atsegti",
         "Pinned": "Prisegtas",
-        "Quote Reply": "Citata Atsakyti"
+        "Quote Reply": "Atsakyti cituojant"
     },
     "messages": {
         "writeMessage": "Žinutę rašykite čia",
-        "pinnedMaxCountExceeded": "Negalima prisegti daugiau pastabų. Didžiausias leistinas skaičius yra {skaičius}."
+        "pinnedMaxCountExceeded": "Negalima prisegti daugiau pastabų. Didžiausias leistinas skaičius yra {count}."
     },
     "links": {
         "portals": "Portalai",
         "attachments": "Priedai",
-        "superParent": "Super tėvų",
+        "superParent": "Aukštesnysis pagrindinis",
         "related": "Susijęs"
     },
     "otherFields": {
-        "to": "Į"
+        "to": "Kam"
     }
 }

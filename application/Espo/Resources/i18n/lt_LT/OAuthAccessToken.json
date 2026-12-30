@@ -1,0 +1,27 @@
+{
+    "fields": {
+        "identifier": "Identifikatorius",
+        "status": "Statusas",
+        "client": "Klientas",
+        "user": "Naudotojas",
+        "expiresAt": "Galioja iki",
+        "scopes": "Sritys"
+    },
+    "links": {
+        "client": "Klientas",
+        "user": "Naudotojas"
+    },
+    "options": {
+        "status": {
+            "Active": "Aktyvus",
+            "Revoked": "Atšauktas",
+            "Expired": "Nebegalioja"
+        }
+    },
+    "massActions": {
+        "revoke": "Atšaukti galiojimą"
+    },
+    "messages": {
+        "massRevokeDone": "{count} atšaukta"
+    }
+}

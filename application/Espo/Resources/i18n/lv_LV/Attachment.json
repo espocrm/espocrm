@@ -14,9 +14,9 @@
         "role": {
             "Attachment": "Pielikums",
             "Inline Attachment": "Iekļautais pielikums",
-            "Import File": "Importēt failu",
-            "Export File": "Eksportēt failu",
-            "Mail Merge": "E-pasta sapludināšana",
+            "Import File": "Importa fails",
+            "Export File": "Eksporta fails",
+            "Mail Merge": "Pasta sapludināšana",
             "Mass Pdf": "Masveida PDF"
         }
     },
@@ -24,6 +24,6 @@
         "Document": "Ievietot dokumentu"
     },
     "presetFilters": {
-        "orphan": "Bārenis"
+        "orphan": "Bez piesaistes"
     }
 }

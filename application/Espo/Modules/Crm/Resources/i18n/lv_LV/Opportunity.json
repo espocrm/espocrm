@@ -1,6 +1,6 @@
 {
     "fields": {
-        "name": "Vārds",
+        "name": "Nosaukums",
         "account": "Konts",
         "stage": "Posms",
         "amount": "Summa",
@@ -12,7 +12,7 @@
         "contact": "Kontaktpersona (primārā)",
         "description": "Apraksts",
         "amountConverted": "Summa (konvertēta)",
-        "amountWeightedConverted": "Summas īpatsvars",
+        "amountWeightedConverted": "Svērtā summa",
         "campaign": "Kampaņa",
         "originalLead": "Potenciālā klienta oriģinālais ieraksts",
         "amountCurrency": "Summas valūta",
@@ -28,22 +28,22 @@
     },
     "options": {
         "stage": {
-            "Prospecting": "Paredzēšana",
+            "Prospecting": "Potenciālo klientu meklēšana",
             "Qualification": "Iespēju novērtēšana",
             "Proposal": "Piedāvājums",
             "Negotiation": "Saskaņošana",
-            "Needs Analysis": "Nepieciešama analīze",
+            "Needs Analysis": "Vajadzību analīze",
             "Value Proposition": "Vērtības piedāvājums",
             "Id. Decision Makers": "Id. Lēmumu pieņēmēji",
-            "Perception Analysis": "Novērtējuma analīze",
+            "Perception Analysis": "Uztveres analīze",
             "Proposal/Price Quote": "Piedāvājums/Cenas piedāvājums",
-            "Negotiation/Review": "Sarunas/Pārskatīšanā",
-            "Closed Won": "Aizvērti iegūtie",
-            "Closed Lost": "Aizvērti zaudētie"
+            "Negotiation/Review": "Sarunas/pārskatīšana",
+            "Closed Won": "Aizvērta – iegūta",
+            "Closed Lost": "Aizvērta – zaudēta"
         }
     },
     "labels": {
-        "Create Opportunity": "Izveidot Iespēju"
+        "Create Opportunity": "Izveidot iespēju"
     },
     "presetFilters": {
         "open": "Atvērt",

@@ -4,12 +4,12 @@
         "status": "Būklė",
         "label": "Etiketė",
         "symbol": "Simbolis",
-        "isBase": "Ar „Base“",
-        "rate": "Įvertinti",
-        "rateDate": "Palūkanų norma Data"
+        "isBase": "Yra bazinė",
+        "rate": "Kursas",
+        "rateDate": "Kurso data"
     },
     "links": {
-        "rates": "Kainos"
+        "rates": "Kursai"
     },
     "options": {
         "status": {

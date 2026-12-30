@@ -1,6 +1,6 @@
 <h3>Jūsų prisijungimo informacija</h3>
 
-<p>Vartotojo vardas: {{userName}}</p>
+<p>Naudotojo vardas: {{userName}}</p>
 <p>Slaptažodis: {{password}}</p>
 
 {{#each siteUrlList}}

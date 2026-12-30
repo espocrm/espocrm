@@ -11,26 +11,24 @@
         "Step4 page title": "Sistēmas iestatījumi",
         "Step5 page title": "SMTP iestatījumi izejošajiem e-pastiem",
         "Errors page title": "Kļūdas",
-        "Finish page title": "instalēšana pabeigta",
+        "Finish page title": "Instalēšana pabeigta",
         "Congratulation! Welcome to EspoCRM": "Apsveicam! \"EspoCRM\" ir sekmīgi instalēta.",
         "More Information": "Vairāk informācijas atradīsiet šeit: {BLOG}. Sekojiet mums arī \"Twitter\" lapā: {TWITTER}.<br><br>Ierosinājumiem vai jautājumiem lūdzam izmantot forumu {FORUM}.",
         "share": "Ja jums patīk \"EspoCRM\", padalieties ar saviem draugiem. Pastāstiet tiem par šo produktu.",
-        "blog": "emuāri",
-        "twitter": "\"Twitter\"",
+        "blog": "emuārs",
         "forum": "forums",
         "Installation Guide": "Instalēšanas rokasgrāmata",
         "admin": "administrators",
-        "localhost": "Lokālais resursdators",
         "Locale": "Lokalizācija",
         "Outbound Email Configuration": "Izejošā e-pasta konfigurācija",
-        "Start": "Sākums",
+        "Start": "Sākt",
         "Back": "Atpakaļ",
         "Next": "Nākamais",
         "Go to EspoCRM": "Doties uz \"EspoCRM\"",
         "Re-check": "Pārbaudīt atkārtoti",
         "Version": "Versija",
-        "Test settings": "Testa savienojums",
-        "Database Settings Description": "Ievadiet MySQL datu bāzes savienojuma informāciju (resursdatora nosaukums, lietotājvārds un parole). Kā resursdatora nosaukumu varat norādīt servera portu, piem., localhost:3306.",
+        "Test settings": "Pārbaudīt savienojumu",
+        "Database Settings Description": "Ievadiet datubāzes savienojuma informāciju. Resursdatora nosaukumam varat norādīt servera portu, piemēram, `localhost:3306`.",
         "Install": "Instalēt",
         "SetupConfirmation page title": "Sistēmas prasības",
         "PHP Configuration": "PHP iestatījumi",
@@ -45,10 +43,10 @@
         "dbName": "Datubāzes nosaukums",
         "dbUserName": "Datubāzes lietotājvārds",
         "OK": "Labi",
-        "Success": "Panākumi",
-        "Fail": "Neveiksme",
+        "Success": "Veiksmīgi",
+        "Fail": "Neizdevās",
         "is recommended": "ir ieteicams",
-        "extension is missing": "trūkst pagarinājuma",
+        "extension is missing": "trūkst paplašinājuma",
         "Crontab setup instructions": "Ja netiks palaisti plānotie darbi, ienākošie e-pasti, paziņojumi un atgādinājumi nedarbosies. Šeit varat izlasīt {SETUP_INSTRUCTIONS}.",
         "Setup instructions": "iestatīšanas instrukcijas"
     },
@@ -66,8 +64,8 @@
         "Password": "Parole",
         "smtpPassword": "Parole",
         "Confirm Password": "Apstiprināt paroli",
-        "From Address": "No adreses",
-        "From Name": "Kā vārdā",
+        "From Address": "Sūtītāja adrese",
+        "From Name": "Sūtītāja vārds",
         "Is Shared": "Ir kopīgots",
         "Date Format": "Datuma formāts",
         "Time Format": "Laika formāts",
@@ -88,7 +86,7 @@
         "1045": "Piekļuve liegta lietotājam",
         "1049": "Nezināma datubāze",
         "2005": "Nezināms MySQL servera resursdators",
-        "Bad init Permission": "Atļauja liegta direktorijai \"{*}\". Lūdzu, iestatiet \"{*}\" 775 vai vienkārši izpildiet šo komandu terminālī <pre><b>{C}</b></pre> Operācija nav atļauta? Izmēģiniet šo: {CSU}",
+        "Bad init Permission": "Atļauja liegta direktorijai \"{*}\". Lūdzu, iestatiet \"{*}\" atļaujas 775 vai vienkārši izpildiet terminālī šo komandu: <pre>{C}</pre> Darbība nav atļauta? Izmēģiniet šo: <pre>{CSU}</pre>",
         "Some errors occurred!": "Ir radušās kļūdas!",
         "phpVersion": "\"EspoCRM\" neatbalsta jūsu PHP versiju, lūdzu atjauniniet. Izmantojiet vismaz PHP {minVersion}",
         "requiredMysqlVersion": "\"EspoCRM\" neatbalsta jūsu MySQL versiju, lūdzu atjauniniet. Izmantojiet vismaz MySQL {minVersion}",
@@ -99,7 +97,7 @@
         "PHP version": "PHP versija",
         "You must agree to the license agreement": "Jums jāpiekrīt licences līguma nosacījumiem",
         "Passwords do not match": "Paroles nesakrīt",
-        "Enable mod_rewrite in Apache server": "Atļaujiet režīma pārrakstīšanu \"Apache\" serverī",
+        "Enable mod_rewrite in Apache server": "Iespējojiet mod_rewrite Apache serverī",
         "checkWritable error": "Ierakstāmības pārbaudes kļūda",
         "applySett error": "Iestatījumu lietošanas kļūda",
         "buildDatabase error": "Datubāzes izveides kļūda",
@@ -116,22 +114,22 @@
         "Thousand Separator and Decimal Mark equal": "Tūkstošu atdalītājs un decimālzīme nedrīkst būt vienādi",
         "extension": "{0} paplašinājums iztrūkst",
         "option": "Ieteicamā vērtība ir {0}",
-        "mysqlSettingError": "\"EspoCRM\" pieprasa, lai MySQL iestatījuma \"{name}\" vērtība būtu {vērtība}"
+        "mysqlSettingError": "EspoCRM pieprasa, lai MySQL iestatījuma \"{NAME}\" vērtība būtu {VALUE}"
     },
     "options": {
         "modRewriteTitle": {
-            "apache": "<h3>API kļūda: </h3><br>Dariet tikai nepieciešamos soļus. Pēc katra soļa pārbaudiet, vai problēma ir atrisināta.",
-            "nginx": "<h3>API kļūda: EspoCRM API nav pieejams </h3>.",
-            "microsoft-iis": "<h3>API kļūda: </h3><br> Iespējamā problēma: atspējots \"URL Rewrite\". Lūdzu, pārbaudiet un iespējojiet \"URL Rewrite\" moduli IIS serverī.",
-            "default": "<h3>API kļūda: </h3><br> Iespējamās problēmas: atspējots Pārrakstīšanas modulis. Lūdzu, pārbaudiet un iespējojiet Rewrite moduli savā serverī (piemēram, mod_rewrite Apache) un .htaccess atbalstu."
+            "apache": "<h3>API kļūda: EspoCRM API nav pieejams.</h3><br>Veiciet tikai nepieciešamās darbības. Pēc katras darbības pārbaudiet, vai problēma ir atrisināta.",
+            "nginx": "<h3>API kļūda: EspoCRM API nav pieejams.</h3>",
+            "microsoft-iis": "<h3>API kļūda: EspoCRM API nav pieejams.</h3><br> Iespējamā problēma: atspējots \"URL Rewrite\". Lūdzu, pārbaudiet un iespējojiet \"URL Rewrite\" moduli IIS serverī.",
+            "default": "<h3>API kļūda: EspoCRM API nav pieejams.</h3><br> Iespējamās problēmas: atspējots Pārrakstīšanas modulis. Lūdzu, pārbaudiet un iespējojiet Rewrite moduli savā serverī (piemēram, mod_rewrite Apache) un .htaccess atbalstu."
         },
         "modRewriteInstruction": {
             "apache": {
-                "linux": "<br><br><h4>1. Ieslēdziet \"mod_rewrite\".</h4> Lai iespējotu <i>mod_rewrite</i>, terminālī izpildiet šīs komandas:<br><br><pre>{APACHE1}</pre><hr><h4>2. Ja iepriekšējais solis nepalīdzēja, mēģiniet iespējot .htaccess atbalstu.</h4> Pievienojiet/rediģējiet servera konfigurācijas iestatījumus <code>{{APACHE2_PATH1}</code> vai <code>{APACHE2_PATH2}</code> (vai <code>{APACHE2_PATH3}</code>):<br><br><pre>{APACHE2}</pre>\n Pēc tam izpildiet šo komandu terminālī:<br><br><pre>{{APACHE3}</pre><hr><h4>3. Ja iepriekšējais solis nav palīdzējis, mēģiniet pievienot RewriteBase ceļu.</h4>Atveriet failu <code>{{API_PATH}.htaccess</code> un nomainiet šādu rindu:<br><br><pre>{{APACHE4}</pre>Uz<br><pre>{APACHE5}</pre><hr>Lai iegūtu vairāk informācijas, lūdzu, apmeklējiet vadlīnijas <a href=\"{APACHE_LINK}\" target=\"_blank\">Apache servera konfigurācija EspoCRM</a>.<br><br>",
+                "linux": "<br><br><h4>1. Ieslēdziet \"mod_rewrite\".</h4> Lai iespējotu <i>mod_rewrite</i>, terminālī izpildiet šīs komandas:<br><br><pre>{APACHE1}</pre><hr><h4>2. Ja iepriekšējais solis nepalīdzēja, mēģiniet iespējot .htaccess atbalstu.</h4> Pievienojiet/rediģējiet servera konfigurācijas iestatījumus <code>{APACHE2_PATH1}</code> vai <code>{APACHE2_PATH2}</code> (vai <code>{APACHE2_PATH3}</code>):<br><br><pre>{APACHE2}</pre>\n Pēc tam izpildiet šo komandu terminālī:<br><br><pre>{APACHE3}</pre><hr><h4>3. Ja iepriekšējais solis nav palīdzējis, mēģiniet pievienot RewriteBase ceļu.</h4>Atveriet failu <code>{API_PATH}.htaccess</code> un nomainiet šādu rindu:<br><br><pre>{APACHE4}</pre>uz<br><br><pre>{APACHE5}</pre><hr>Lai iegūtu vairāk informācijas, lūdzu, apmeklējiet vadlīnijas <a href=\"{APACHE_LINK}\" target=\"_blank\">Apache servera konfigurācija EspoCRM</a>.<br><br>",
                 "windows": "<br><br> <h4>1. Atrodiet httpd.conf failu.</h4>Parasti to var atrast mapē ar nosaukumu \"conf\", \"config\" vai līdzīgi.<br><br><h4>2. Rediģējiet httpd.conf failu.</h4> httpd.conf faila iekšpusē atkomentējiet rindu <code>{WINDOWS_APACHE1}</code> (noņemiet zīmi '#' rindas priekšā).<br><br><h4>3. Pārbaudiet citus parametrus </h4>Pārbaudiet arī, vai ir atkomentēta rinda <code>ClearModuleList</code>, un pārliecinieties, vai nav komentēta rinda <code>AddModule mod_rewrite.c</code>.\n"
             },
             "nginx": {
-                "linux": "<br> Pievienojiet šo kodu savam Nginx servera konfigurācijas failam <code>{NGINX_PATH}</code> sadaļā \"serveris\":<br><br><pre>{NGINX}</pre> <br> Lai iegūtu vairāk informācijas, lūdzu, apmeklējiet norādījumus <a href=\"{NGINX_LINK}\" target=\"_blank\">Nginx servera konfigurācija EspoCRM</a>.<br><br>."
+                "linux": "<br> Pievienojiet šo kodu savam Nginx servera konfigurācijas failam <code>{NGINX_PATH}</code> sadaļā \"server\":<br><br><pre>{NGINX}</pre> <br> Lai iegūtu vairāk informācijas, lūdzu, apmeklējiet norādījumus <a href=\"{NGINX_LINK}\" target=\"_blank\">Nginx servera konfigurācija EspoCRM</a>.<br><br>"
             }
         }
     },
@@ -139,10 +137,10 @@
         "requiredPhpVersion": "PHP versija",
         "requiredMysqlVersion": "MySQL versija",
         "requiredMariadbVersion": "MariaDB versija",
-        "host": "Saimniekdatora nosaukums",
+        "host": "Resursdatora nosaukums",
         "dbname": "Datubāzes nosaukums",
         "user": "Lietotāja vārds",
-        "writable": "Rakstiski",
-        "readable": "Lasāmi"
+        "writable": "Rakstāms",
+        "readable": "Lasāms"
     }
 }

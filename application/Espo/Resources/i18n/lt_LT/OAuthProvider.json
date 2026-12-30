@@ -9,14 +9,15 @@
         "authorizationEndpoint": "Autorizavimo galinis taškas",
         "tokenEndpoint": "Žetono galinis taškas",
         "authorizationRedirectUri": "Autorizavimo nukreipimo URI",
-        "scopes": "Apimtys",
-        "scopeSeparator": "Apimties separatorius",
+        "scopes": "Sritys",
+        "scopeSeparator": "Sričių skirtukas",
         "hasAccessToken": "Turi prieigos žetoną",
         "authorizationPrompt": "Autorizavimo užklausa",
-        "authorizationParams": "Autorizavimo parametrai"
+        "authorizationParams": "Autorizavimo parametrai",
+        "authorizationPkce": "Naudoti PKCE"
     },
     "links": {
-        "accounts": "Sąskaitos"
+        "accounts": "Paskyros"
     },
     "tooltips": {
         "authorizationParams": "Papildomi užklausos parametrai, siunčiami į autorizavimo galinį tašką. Nurodoma JSON formatu."

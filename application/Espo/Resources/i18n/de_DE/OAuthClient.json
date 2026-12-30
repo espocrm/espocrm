@@ -30,7 +30,7 @@
         "revoke": "Widerrufen"
     },
     "scopeDescriptions": {
-        "Global": "Zugang auf alles.",
+        "Global": "Zugriff auf alles.",
         "GlobalAdmin": "Zugriff auf alles (mit Ausnahme von Administratorrechten).",
         "Admin": "Zugriff auf die Administratorrechte."
     },

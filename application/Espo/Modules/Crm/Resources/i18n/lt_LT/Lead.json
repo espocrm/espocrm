@@ -8,8 +8,8 @@
     "fields": {
         "name": "Vardas",
         "emailAddress": "El. paštas",
-        "title": "Pavadinimas",
-        "website": "Internetinė Svetainė",
+        "title": "Pareigos",
+        "website": "Interneto svetainė",
         "phoneNumber": "Telefonas",
         "accountName": "Įmonės pavadinimas",
         "doNotCall": "Neskambinti",
@@ -22,20 +22,20 @@
         "createdAccount": "Įmonė",
         "createdContact": "Kontaktas",
         "createdOpportunity": "Galimybė",
-        "convertedAt": "Konvertuota į",
+        "convertedAt": "Konvertavimo laikas",
         "campaign": "Kampanija",
-        "targetLists": "Adresatų sarašai",
-        "targetList": "Adresatų sarašas",
+        "targetLists": "Adresatų sąrašai",
+        "targetList": "Adresatų sąrašas",
         "industry": "Pramonės šaka",
         "acceptanceStatus": "Priėmimo statusas",
-        "opportunityAmountCurrency": "Galimybių suma Valiuta",
+        "opportunityAmountCurrency": "Galimybės sumos valiuta",
         "acceptanceStatusMeetings": "Priėmimo statusas (susitikimai)",
         "acceptanceStatusCalls": "Priėmimo statusas (skambučiai)",
-        "originalEmail": "Originalus el. paštas",
-        "pipeline": "Dujotiekis"
+        "originalEmail": "Originalus el. laiškas",
+        "pipeline": "Procesų srautas"
     },
     "links": {
-        "targetLists": "Adresatų sarašai",
+        "targetLists": "Adresatų sąrašai",
         "campaignLogRecords": "Kampanijos žurnalas",
         "campaign": "Kampanija",
         "createdAccount": "Įmonė",
@@ -43,7 +43,7 @@
         "createdOpportunity": "Galimybė",
         "cases": "Atvejai",
         "documents": "Dokumentai",
-        "pipeline": "Dujotiekis"
+        "pipeline": "Procesų srautas"
     },
     "options": {
         "status": {
@@ -51,8 +51,8 @@
             "Assigned": "Priskirta",
             "In Process": "Vyksta",
             "Converted": "Konvertuota",
-            "Recycled": "Ištrinta",
-            "Dead": "Numarintas"
+            "Recycled": "Pakartotinis",
+            "Dead": "Prarastas"
         },
         "source": {
             "Call": "Skambutis",

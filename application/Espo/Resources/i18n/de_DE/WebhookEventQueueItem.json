@@ -3,7 +3,7 @@
         "event": "Ereignis",
         "target": "Ziel",
         "data": "Daten",
-        "isProcessed": "Wird verarbeitet",
+        "isProcessed": "Verarbeitet",
         "user": "Benutzer"
     },
     "links": {

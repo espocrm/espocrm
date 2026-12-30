@@ -1,6 +1,6 @@
 {
     "fields": {
-        "name": "Vardas",
+        "name": "Pavadinimas",
         "parent": "Pagrindinis",
         "status": "Statusas",
         "dateStart": "Pradžios data",
@@ -14,14 +14,14 @@
         "dateCompleted": "Įvykdymo data",
         "attachments": "Prisegtukai",
         "reminders": "Priminimai",
-        "contact": "kontaktas",
-        "originalEmail": "Originalus el. paštas"
+        "contact": "Kontaktas",
+        "originalEmail": "Originalus el. laiškas"
     },
     "links": {
         "attachments": "Prisegtukai",
-        "account": "Paskyra",
-        "contact": "Kontaktai",
-        "email": "El. paštas"
+        "account": "Įmonė",
+        "contact": "Kontaktas",
+        "email": "El. laiškas"
     },
     "options": {
         "status": {
@@ -40,11 +40,11 @@
     },
     "labels": {
         "Create Task": "Sukurti užduotį",
-        "Complete": "Įvykdyta",
-        "overdue": "pradelstas"
+        "Complete": "Užbaigti",
+        "overdue": "vėluoja"
     },
     "presetFilters": {
-        "actual": "Atviras",
+        "actual": "Atviros",
         "completed": "Užbaigtos",
         "deferred": "Atidėta",
         "todays": "Šiandienos",

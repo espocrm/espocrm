@@ -43,7 +43,7 @@
         "Set Held": "Auf abgehalten setzen",
         "Set Not Held": "Auf nicht abgehalten setzen",
         "Send Invitations": "Einladungen versenden",
-        "on time": "Genaue Uhrzeit",
+        "on time": "Zum Startzeitpunkt",
         "before": "vorher",
         "All-Day": "Ganztägig",
         "Send Cancellation": "Sende Annullierung",
@@ -55,7 +55,7 @@
         "todays": "Heutige"
     },
     "messages": {
-        "nothingHasBeenSent": "Es wurde nicht gesendet",
+        "nothingHasBeenSent": "Es wurde nichts gesendet",
         "selectAcceptanceStatus": "Setzen Sie Ihren Annahmestatus.",
         "sendInvitationsToSelectedAttendees": "Die ausgewählten Teilnehmer erhalten eine Einladungs-E-Mail.",
         "sendCancellationsToSelectedAttendees": "Die ausgewählten Teilnehmer erhalten eine Stornierungs-E-Mail.",

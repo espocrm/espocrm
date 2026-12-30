@@ -12,7 +12,7 @@
         "scopes": "Zugriffsbereiche",
         "scopeSeparator": "Zugriffsbereichunterteiler",
         "hasAccessToken": "Hat Zugriffstoken",
-        "authorizationPrompt": "Autorisierungspromt",
+        "authorizationPrompt": "Autorisierungsprompt",
         "authorizationParams": "Autorisierungsparameter",
         "authorizationPkce": "PKCE verwenden"
     },

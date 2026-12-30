@@ -1,6 +1,6 @@
 {
     "fields": {
-        "name": "Vārds, uzvārds",
+        "name": "Nosaukums",
         "emailAddress": "E-pasta adrese",
         "team": "Mērķa adresātu grupa",
         "status": "Statuss",
@@ -26,7 +26,7 @@
         "sentFolder": "Nosūtīto ziņojumu mape",
         "storeSentEmails": "Uzglabāt nosūtītos e-pastus",
         "keepFetchedEmailsUnread": "Saņemto e-pasta ziņojumu saglabāšana kā nelasītu",
-        "connectedAt": "Savienots ar",
+        "connectedAt": "Savienojuma laiks",
         "excludeFromReply": "Izslēgt no atbildes",
         "useImap": "Ienest e-pastus",
         "useSmtp": "Lietot SMTP",
@@ -37,27 +37,27 @@
         "smtpAuthMechanism": "SMTP autentificēšanas mehānisms",
         "smtpUsername": "SMTP lietotājvārds",
         "smtpPassword": "SMTP parole",
-        "fromName": "Kā vārdā",
+        "fromName": "Sūtītāja vārds",
         "smtpIsShared": "SMTP ir kopīgots",
         "smtpIsForMassEmail": "SMTP ir paredzēts masveida e-pastam",
         "groupEmailFolder": "Grupas e-pasta mape",
-        "isSystem": "Vai sistēma"
+        "isSystem": "Ir sistēmas"
     },
     "tooltips": {
-        "isSystem": "ir sistēmas e-pasta konts.",
+        "isSystem": "Ir sistēmas e-pasta konts.",
         "useSmtp": "Iespēja sūtīt e-pasta ziņojumus.",
         "reply": "Paziņot e-pasta nosūtītājiem, ka e-pasts ir saņemts.\n\nLai novērstu ieciklošanos, noteiktam lietotājam zināmā periodā iespējams nosūtīt tikai vienu e-pastu.",
         "createCase": "Automātiski izveidot lietu no ienākošajiem e-pastiem.",
         "replyToAddress": "Noteikt šīs pastkastes e-pasta adresi, lai atbildes ienāktu šeit.",
         "caseDistribution": "Norāda, kā lieta tiks piešķirta. Piešķirt tieši lietotājam vai piešķirt grupas ietvaros.",
-        "assignToUser": "Kam tiks piešķirtas lietotāja lietas.",
-        "team": "Kam tiks piešķirtas grupas lietas.",
-        "teams": "Kam tiks piešķirti grupas e-pasti.",
-        "targetUserPosition": "Lietotāji ar norādīto amatu tiks sadalīti ar lietām.",
+        "assignToUser": "Lietotājs, kuram tiks piešķirtas lietas.",
+        "team": "Grupa, kurai tiks piešķirtas lietas.",
+        "teams": "Grupas, kurām tiks piešķirti e-pasti.",
+        "targetUserPosition": "Lietas tiks sadalītas starp lietotājiem ar norādīto amatu.",
         "addAllTeamUsers": "E-pasti būs redzami visu norādīto grupu lietotāju iesūtnēs.",
         "monitoredFolders": "Vairākas mapes cita no citas jāatdala ar komatu.",
         "smtpIsShared": "Ja būs atzīmēta šī izvēle, lietotāji varēs nosūtīt e-pastus, izmantojot šo SMTP. Pieejamību kontrolēs lomas ar grupas e-pasta konta atļaujas starpniecību.",
-        "smtpIsForMassEmail": "Ja būs atzīmēta šī izvēle, masveida e-pastiem būs pieejams SMTP",
+        "smtpIsForMassEmail": "Ja būs atzīmēta šī izvēle, masveida e-pastiem būs pieejams SMTP.",
         "storeSentEmails": "Nosūtītie e-pasti tiks uzglabāti IMAP serverī.",
         "groupEmailFolder": "Ienākošos e-pasta ziņojumus ievietojiet grupas mapē.",
         "excludeFromReply": "Atbildot uz e-pasta ziņojumiem, kas nosūtīti uz šī konta e-pasta adresi, tā e-pasta adrese netiks pievienota CC.\n\nŅemiet vērā, ka, iespējojot šo parametru, šī konta e-pasta adrese būs pieejama lietotājiem, kuriem ir piekļuve e-pasta vēstuļu sūtīšanai."
@@ -87,6 +87,6 @@
     },
     "messages": {
         "couldNotConnectToImap": "Nav savienojuma ar IMAP serveri",
-        "imapNotConnected": "Nevar izveidot savienojumu ar grupu [IMAP konts](#InboundEmail/view/{id})."
+        "imapNotConnected": "Nevar izveidot savienojumu ar grupas [IMAP kontu](#InboundEmail/view/{id})."
     }
 }

@@ -1,1 +1,1 @@
-EspoCRM vartotojo prieigos informacija
+EspoCRM naudotojo prieigos informacija

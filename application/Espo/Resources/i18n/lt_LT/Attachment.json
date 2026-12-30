@@ -3,19 +3,20 @@
         "role": "Vaidmuo",
         "related": "Susijęs",
         "file": "Failas",
-        "type": "Įveskite",
+        "type": "Tipas",
         "field": "Laukas",
         "sourceId": "Šaltinio ID",
-        "storage": "Sandėliavimas",
+        "storage": "Saugykla",
         "size": "Dydis (baitai)",
         "isBeingUploaded": "Įkeliama"
     },
     "options": {
         "role": {
             "Attachment": "Priedas",
-            "Import File": "Importuoti failą",
+            "Inline Attachment": "Įterptasis priedas",
+            "Import File": "Importo failas",
             "Export File": "Eksporto failas",
-            "Mail Merge": "Pašto suliejimo",
+            "Mail Merge": "Pašto suliejimas",
             "Mass Pdf": "Masinis pdf"
         }
     },
@@ -23,6 +24,6 @@
         "Document": "Įterpti dokumentą"
     },
     "presetFilters": {
-        "orphan": "Našlaitis"
+        "orphan": "Nesusieti"
     }
 }

@@ -1,7 +1,7 @@
 {
     "fields": {
-        "user": "Vartotojas",
-        "ipAddress": "IP Adresss",
+        "user": "Naudotojas",
+        "ipAddress": "IP adresas",
         "lastAccess": "Paskutinio prisijungimo data",
         "createdAt": "Prisijungimo data",
         "isActive": "Yra Aktyvus",

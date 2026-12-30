@@ -1,18 +1,18 @@
 {
     "fields": {
-        "name": "Vārds",
+        "name": "Nosaukums",
         "body": "Pamatteksts",
         "entityType": "Vienību tips",
-        "header": "Virsraksts",
+        "header": "Galvene",
         "footer": "Kājene",
         "leftMargin": "Kreisā piemale",
         "topMargin": "Augšējā piemale",
         "rightMargin": "Labā piemale",
         "bottomMargin": "Apakšējā piemale",
-        "printFooter": "Drukāt kājenes tekstu",
+        "printFooter": "Drukāt kājeni",
         "printHeader": "Drukāt galveni",
         "footerPosition": "Kājenes novietojums",
-        "headerPosition": "Virsraksta pozīcija",
+        "headerPosition": "Galvenes novietojums",
         "variables": "Pieejamie vietturi",
         "pageOrientation": "Lappuses orientācija",
         "pageFormat": "Papīra formāts",
@@ -33,8 +33,8 @@
             "Inactive": "Neaktīvs"
         },
         "pageOrientation": {
-            "Portrait": "Portrets",
-            "Landscape": "Ainava"
+            "Portrait": "Portretorientācija",
+            "Landscape": "Ainavorientācija"
         },
         "pageFormat": {
             "Custom": "Pielāgots"
@@ -47,8 +47,8 @@
     },
     "tooltips": {
         "body": "Skatīt [dokumentāciju](https://docs.espocrm.com/user-guide/printing-to-pdf/#templates).\n\nPrecīzai atzīmējumu rediģēšanai izmantojiet koda skatu.\n\nPapildu tagu atribūti:\n- `x-if`\n- `iterate`",
-        "filename": "Fakultatīvs faila nosaukums. Entitāšu atribūtus var izmantot kā vietzīmes.\n\nPapildu vietas turētājs:\n- `{{{todienas}}`\n\nPiemērs:\n`Document_{{today}}_{{name}}`",
+        "filename": "Neobligāts faila nosaukums. Vienību atribūtus var izmantot kā vietturus.\n\nPapildu vietturis:\n- `{{today}}`\n\nPiemērs:\n`Document_{{today}}_{{name}}`",
         "footer": "Drukājot lappuses numuru, izmantot {pageNumber}.",
-        "variables": "Kopēt un ielīmēt nepieciešamo vietturi virsrakstā, pamattekstā vai kājenē."
+        "variables": "Kopēt un ielīmēt nepieciešamo vietturi galvenē, pamattekstā vai kājenē."
     }
 }

@@ -16,7 +16,7 @@
         "Available placeholders": "Verfügbare Platzhalter"
     },
     "tooltips": {
-        "oneOff": "Überprüfen Sie, ob Sie die Vorlage nur einmal benutzen wollen. Z.B. für eine Massenaussendung."
+        "oneOff": "Aktivieren Sie diese Option, wenn Sie die Vorlage nur einmal verwenden möchten, z.B. für eine Massenaussendung."
     },
     "placeholderTexts": {
         "optOutLink": "ein Abmeldelink",

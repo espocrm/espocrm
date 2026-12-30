@@ -1,10 +1,10 @@
 {
     "fields": {
-        "name": "Vārds",
+        "name": "Nosaukums",
         "parent": "Primārais elements",
-        "status": "statuss",
-        "dateStart": "Datums no",
-        "dateEnd": "Datums līdz",
+        "status": "Statuss",
+        "dateStart": "Sākuma datums",
+        "dateEnd": "Beigu datums",
         "duration": "Ilgums",
         "description": "Apraksts",
         "users": "Lietotāji",
@@ -13,11 +13,11 @@
         "reminders": "Atgādinājumi",
         "account": "Konts",
         "acceptanceStatus": "Akcepta statuss",
-        "dateStartDate": "Datums Sākums (visu dienu)",
-        "dateEndDate": "Beigu datums (visu dienu)",
+        "dateStartDate": "Sākuma datums (visa diena)",
+        "dateEndDate": "Beigu datums (visa diena)",
         "isAllDay": "Vai ir visas dienas",
-        "sourceEmail": "Avots E-pasts",
-        "joinUrl": "Pievienoties URL",
+        "sourceEmail": "Avota e-pasts",
+        "joinUrl": "Pievienošanās URL",
         "externalService": "Atrašanās vieta internetā"
     },
     "options": {
@@ -38,7 +38,7 @@
         "setNotHeld": "Iestatīt kā nenotikušu"
     },
     "labels": {
-        "Create Meeting": "Izveidot visus",
+        "Create Meeting": "Izveidot tikšanos",
         "Set Held": "Iestatīt kā notikušu",
         "Set Not Held": "Iestatīt kā nenotikušu",
         "Send Invitations": "Nosūtīt uzaicinājumus",
@@ -57,6 +57,7 @@
         "sendInvitationsToSelectedAttendees": "Izvēlētajiem dalībniekiem tiks nosūtīti uzaicinājuma e-pasti.",
         "sendCancellationsToSelectedAttendees": "Izvēlētajiem dalībniekiem tiks nosūtīti atcelšanas e-pasta ziņojumi.",
         "selectAcceptanceStatus": "Iestatiet pieņemšanas statusu.",
-        "nothingHasBeenSent": "Nekas netika nosūtīts"
+        "nothingHasBeenSent": "Nekas netika nosūtīts",
+        "invitationsSentTo": "Uzaicinājuma e-pasti ir nosūtīti: {recipients}.\n\nNeizdevās nosūtīt: {failedRecipients}."
     }
 }

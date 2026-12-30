@@ -1,1 +1,6 @@
-{}
+{
+    "messages": {
+        "removeDuplicates": "This will permanently remove all imported records that were recognised as duplicates.",
+        "confirmRemoveDuplicates": "This will permanently remove all imported records that were recognised as duplicates. Are you sure?"
+    }
+}

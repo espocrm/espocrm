@@ -4,8 +4,8 @@
         "data": "Duomenys",
         "target": "Tikslinis objektas",
         "leadCapture": "Potencialių klientų rinkimas",
-        "createdAt": "Pakliuvo per",
-        "isCreated": "Ar potencialus klientas sukurtas"
+        "createdAt": "Įvesta",
+        "isCreated": "Potencialus klientas sukurtas"
     },
     "links": {
         "leadCapture": "Potencialių klientų rinkimas",

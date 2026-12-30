@@ -3,11 +3,11 @@
         "Create Webhook": "Izveidot Webhook"
     },
     "fields": {
-        "event": "Pasākums",
+        "event": "Notikums",
         "isActive": "Vai ir aktīvs",
         "user": "API lietotājs",
-        "entityType": "Vienības veids",
-        "field": "Laukums",
+        "entityType": "Vienības tips",
+        "field": "Lauks",
         "secretKey": "Slepenā atslēga",
         "skipOwn": "Izlaist savu"
     },
@@ -16,6 +16,6 @@
         "queueItems": "Rindas elementi"
     },
     "tooltips": {
-        "skipOwn": "Nesūtīt, ja notikumu ir iniciējis lietotājs, kuram pieder tīmekļa āķis."
+        "skipOwn": "Nesūtīt, ja notikumu ir iniciējis lietotājs, kuram pieder webhook."
     }
 }

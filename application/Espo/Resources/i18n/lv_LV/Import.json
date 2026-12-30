@@ -1,25 +1,25 @@
 {
     "labels": {
         "New import with same params": "Jauns imports ar tiem pašiem parametriem",
-        "Revert Import": "Atcel importēto",
-        "Return to Import": "Atgriezties pie importētā",
+        "Revert Import": "Atsaukt importēšanu",
+        "Return to Import": "Atgriezties pie importēšanas",
         "Run Import": "Izpildīt importēšanu",
         "Back": "Atpakaļ",
         "Field Mapping": "Lauka kartējums",
         "Default Values": "Noklusējuma vērtības",
-        "Add Field": "Pievienot lauks",
+        "Add Field": "Pievienot lauku",
         "Created": "Izveidots",
         "Updated": "Atjaunināts",
         "Result": "Rezultāts",
         "Show records": "Parādīt ierakstus",
-        "Remove Duplicates": "Dzēst dublikātu",
+        "Remove Duplicates": "Dzēst dublikātus",
         "importedCount": "Importēti (skaits)",
         "duplicateCount": "Dublēti (skaits)",
         "updatedCount": "Atjaunināti (skaits)",
         "Create Only": "Tikai izveidot",
         "Create and Update": "Izveidot un atjaunināt",
         "Update Only": "Tikai atjaunināt",
-        "Update by": "Atjaunināšanu veica",
+        "Update by": "Atjaunināt pēc",
         "Set as Not Duplicate": "Iestatīt kā nedublēto",
         "File (CSV)": "Fails (CSV)",
         "First Row Value": "Pirmās rindas vērtība",
@@ -48,28 +48,28 @@
         "Double Quote": "Dubultpēdiņas",
         "Single Quote": "Vienpēdiņas",
         "Imported": "Importēts",
-        "Duplicates": "Dublikāts",
+        "Duplicates": "Dublikāti",
         "Skip searching for duplicates": "Izlaist dublikātu meklēšanu",
         "Timezone": "Laika zona",
-        "Remove Import Log": "Dzēst importēto ierakstu reģistru",
+        "Remove Import Log": "Dzēst importēšanas reģistru",
         "New Import": "Jauna importēšana",
-        "Import Results": "Importēt rezultātus",
+        "Import Results": "Importēšanas rezultāti",
         "Run Manually": "Palaist manuāli",
         "Silent Mode": "Klusais režīms",
         "Export": "Eksportēt"
     },
     "messages": {
-        "importRunning": "Importēt darbojas...",
+        "importRunning": "Notiek importēšana...",
         "noErrors": "Kļūdu nav",
         "utf8": "Jābūt UTF-8 kodējumā",
-        "duplicatesRemoved": "Dublikāts dzēsts",
+        "duplicatesRemoved": "Dublikāti dzēsti",
         "inIdle": "Izpildīt dīkstāves laikā (lielajiem datiem; ar uzdevumu plānotāja starpniecību)",
         "revert": "Šī izvēle neatgriezeniski dzēsīs visus importētos ierakstus.",
         "removeDuplicates": "Šī izvēle neatgriezeniski dzēsīs visus importētos ierakstus, kas atpazīti kā dublikāti.",
         "confirmRevert": "Šī izvēle neatgriezeniski dzēsīs visus importētos ierakstus. Vai tiešām vēlaties turpināt?",
         "confirmRemoveDuplicates": "Šī izvēle neatgriezeniski dzēsīs visus importētos ierakstus, kas būs atpazīti kā dublikāti. Vai tiešām vēlaties turpināt?",
-        "confirmRemoveImportLog": "Tādējādi tiks dzēsts importa žurnāls. Visi importētie ieraksti tiks saglabāti. Jūs nevarēsiet atgriezt importa rezultātus. Vai esat pārliecināts?",
-        "removeImportLog": "Šī izvēle dzēsīs importēto ierakstu reģistru. Visi importētie ieraksti tiks saglabāti. Izmantojiet šo izvēli, ja vēlaties pieļaut importēšanu."
+        "confirmRemoveImportLog": "Šī izvēle dzēsīs importēšanas reģistru. Visi importētie ieraksti tiks saglabāti. Importēšanas rezultātus vairs nevarēsiet atsaukt. Vai tiešām vēlaties turpināt?",
+        "removeImportLog": "Šī izvēle dzēsīs importēšanas reģistru. Visi importētie ieraksti tiks saglabāti. Izmantojiet to, ja esat pārliecināts, ka importēšana ir veikta pareizi."
     },
     "params": {
         "phoneNumberCountry": "Tālruņa valsts kods"
@@ -94,11 +94,11 @@
             "Complete": "Pabeigts"
         },
         "personNameFormat": {
-            "f l": "Pirmais Pēdējais",
-            "l f": "Pēdējais Pirmais",
-            "f m l": "Pirmais vidējais uzvārds",
-            "l f m": "Uzvārds Pirmais Vidējais",
-            "l, f": "Pēdējais, Pirmais"
+            "f l": "Vārds Uzvārds",
+            "l f": "Uzvārds Vārds",
+            "f m l": "Vārds Otrais vārds Uzvārds",
+            "l f m": "Uzvārds Vārds Otrais vārds",
+            "l, f": "Uzvārds, Vārds"
         }
     },
     "strings": {
@@ -107,6 +107,6 @@
     },
     "tooltips": {
         "manualMode": "Ja ir atzīmēts, jums būs nepieciešams palaist importu manuāli no CLI. Komanda tiks parādīta pēc importa iestatīšanas.",
-        "silentMode": "Lielākā daļa pēc saglabāšanas skriptu tiks izlaisti, plūsmas piezīmes netiks izveidotas. Imports darbosies ātrāk."
+        "silentMode": "Lielākā daļa pēc saglabāšanas skriptu tiks izlaisti, straumes piezīmes netiks izveidotas. Imports darbosies ātrāk."
     }
 }

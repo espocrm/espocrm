@@ -1,7 +1,7 @@
 {
     "fields": {
         "team": "Komanda",
-        "futureDays": "Kitas X dienas",
-        "useLastStage": "Grupė pagal paskutinį pasiektą etapą"
+        "futureDays": "Kitos X dienos",
+        "useLastStage": "Grupuoti pagal paskutinį pasiektą etapą"
     }
 }

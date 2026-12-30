@@ -3,7 +3,7 @@
         "name": "Nosaukums",
         "status": "Statuss",
         "target": "Mērķa adresāts",
-        "sentAt": "Datums nosūtīts",
+        "sentAt": "Nosūtīšanas datums",
         "attemptCount": "Mēģinājumi",
         "emailAddress": "E-pasta adrese",
         "massEmail": "Masveida e-pasts",

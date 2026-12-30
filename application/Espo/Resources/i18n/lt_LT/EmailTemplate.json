@@ -1,6 +1,6 @@
 {
     "fields": {
-        "name": "Vardas",
+        "name": "Pavadinimas",
         "status": "Statusas",
         "body": "Laiško tekstas",
         "subject": "Tema",
@@ -34,6 +34,6 @@
         "now": "Dabartinė data ir laikas",
         "currentYear": "Einamieji metai",
         "optOutUrl": "Atsisakymo nuo prenumeratos nuorodos URL",
-        "optOutLink": "atsisakyti prenumeratos nuorodą"
+        "optOutLink": "prenumeratos atsisakymo nuoroda"
     }
 }

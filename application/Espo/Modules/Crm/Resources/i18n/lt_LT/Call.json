@@ -1,6 +1,6 @@
 {
     "fields": {
-        "name": "Vardas",
+        "name": "Pavadinimas",
         "parent": "Pagrindinis",
         "status": "Statusas",
         "dateStart": "Pradžios data",
@@ -8,7 +8,7 @@
         "direction": "Kryptis",
         "duration": "Trukmė",
         "description": "Aprašymas",
-        "users": "Vartotojai",
+        "users": "Naudotojai",
         "contacts": "Kontaktai",
         "leads": "Potencialūs klientai",
         "reminders": "Priminimai",

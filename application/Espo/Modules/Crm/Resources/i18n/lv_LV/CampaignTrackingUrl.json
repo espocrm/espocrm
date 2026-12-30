@@ -20,6 +20,6 @@
     },
     "tooltips": {
         "url": "Pēc tam, kad saņēmējs sekos saitei, viņš tiks novirzīts uz šo vietu.",
-        "message": "Saņēmējam ziņojums tiks parādīts pēc tam, kad viņš sekos saitei. Tiek atbalstīta izcelšana."
+        "message": "Saņēmējam ziņojums tiks parādīts pēc tam, kad viņš sekos saitei. Tiek atbalstīts Markdown."
     }
 }

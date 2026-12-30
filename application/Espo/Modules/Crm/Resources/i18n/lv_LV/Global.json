@@ -14,24 +14,24 @@
         "account": "Konts",
         "opportunity": "Iespēja",
         "contact": "Kontakts",
-        "meetingsChildren": "Sanāksmes Bērni",
-        "callsChildren": "Zvana bērniem"
+        "meetingsChildren": "Sekundārās tikšanās",
+        "callsChildren": "Sekundārie zvani"
     },
     "scopeNames": {
         "Account": "Konts",
         "Contact": "Kontakts",
         "Lead": "Potenciālais klients",
-        "Target": "Mērķis",
+        "Target": "Mērķa adresāts",
         "Opportunity": "Iespēja",
         "Meeting": "Tikšanās",
         "Calendar": "Kalendārs",
-        "Call": "Zvanīt",
+        "Call": "Zvans",
         "Task": "Uzdevums",
         "Case": "Lieta",
         "Document": "Dokuments",
         "DocumentFolder": "Dokumentu mape",
         "Campaign": "Kampaņa",
-        "TargetList": "Mērķa saraksts",
+        "TargetList": "Mērķa adresātu saraksts",
         "MassEmail": "Masveida e-pasts",
         "EmailQueueItem": "E-pasta rindas pozīcija",
         "CampaignTrackingUrl": "Sekojamais vietrādis URL",
@@ -39,13 +39,13 @@
         "KnowledgeBaseArticle": "Zināšanu bāzes raksts",
         "KnowledgeBaseCategory": "Zināšanu bāzes kategorija",
         "CampaignLogRecord": "Kampaņas reģistra ieraksts",
-        "TargetListCategory": "Mērķsaraksta kategorija"
+        "TargetListCategory": "Mērķa adresātu sarakstu kategorija"
     },
     "scopeNamesPlural": {
         "Account": "Konti",
         "Contact": "Kontakti",
-        "Lead": "Potenciālais klients",
-        "Target": "Mērķis",
+        "Lead": "Potenciālie klienti",
+        "Target": "Mērķa adresāti",
         "Opportunity": "Iespējas",
         "Meeting": "Tikšanās",
         "Calendar": "Kalendārs",
@@ -55,18 +55,18 @@
         "Document": "Dokumenti",
         "DocumentFolder": "Dokumentu mapes",
         "Campaign": "Kampaņas",
-        "TargetList": "Mērķa saraksts",
+        "TargetList": "Mērķa adresātu saraksti",
         "MassEmail": "Masveida e-pasti",
         "EmailQueueItem": "E-pasta rindas pozīcijas",
         "CampaignTrackingUrl": "Sekojamie vietrāži URL",
         "Activities": "Aktivitātes",
         "KnowledgeBaseArticle": "Zināšanu bāze",
         "KnowledgeBaseCategory": "Zināšanu bāzes kategorijas",
-        "CampaignLogRecord": "Kampaņas reģistra ieraksts",
-        "TargetListCategory": "Mērķa saraksta kategorijas"
+        "CampaignLogRecord": "Kampaņas reģistra ieraksti",
+        "TargetListCategory": "Mērķa adresātu sarakstu kategorijas"
     },
     "dashlets": {
-        "Leads": "Mans potenciālais klients",
+        "Leads": "Mani potenciālie klienti",
         "Opportunities": "Manas iespējas",
         "Tasks": "Mani uzdevumi",
         "Cases": "Manas lietas",
@@ -76,11 +76,12 @@
         "OpportunitiesByStage": "Iespējas pēc posmiem",
         "OpportunitiesByLeadSource": "Iespējas pēc potenciālā klienta avota",
         "SalesByMonth": "Pārdošanas apjomi pa mēnešiem",
-        "SalesPipeline": "Pārdošanas ceļš",
+        "SalesPipeline": "Pārdošanas konveijers",
         "Activities": "Manas aktivitātes"
     },
     "labels": {
         "Schedule": "Grafiks",
+        "Log": "Reģistrs",
         "Scheduler": "Plānotājs",
         "Create InboundEmail": "Izveidot ienākošo e-pastu",
         "Activities": "Aktivitātes",
@@ -108,7 +109,7 @@
         "addressStreet": "Iela, mājas un dzīvokļa numurs",
         "billingAddressMap": "Karte",
         "addressMap": "Karte",
-        "shippingAddressCity": "Pilsēta (piegādes)",
+        "shippingAddressCity": "Pilsēta (piegādei)",
         "shippingAddressStreet": "Iela, mājas un dzīvokļa numurs (piegādei)",
         "shippingAddressCountry": "Valsts (piegādei)",
         "shippingAddressState": "Novads (piegādei)",
@@ -122,14 +123,14 @@
         }
     },
     "notificationMessages": {
-        "eventAttendee": "{lietotājs} jūs pievienojis {entityType} {entitāte}"
+        "eventAttendee": "{user} pievienoja jūs pie {entityType} {entity}"
     },
     "streamMessages": {
-        "eventConfirmationAccepted": "{aicinājuma ņēmējs} piekrita dalībai {entityType} {entitāte}",
-        "eventConfirmationDeclined": "{ieinteresētā persona} atteicās no dalības {entityType} {entitāte}",
-        "eventConfirmationTentative": "{ieinteresētā persona} nav pārliecināta par dalību {entityType} {entitāte}",
-        "eventConfirmationAcceptedThis": "{ieaicinātais} piekrita dalībai",
-        "eventConfirmationDeclinedThis": "{ieteicējs} atteicās no dalības",
-        "eventConfirmationTentativeThis": "{aicinājuma ņēmējs} ir nedrošs par dalību"
+        "eventConfirmationAccepted": "{invitee} piekrita dalībai: {entityType} {entity}",
+        "eventConfirmationDeclined": "{invitee} atteicās no dalības: {entityType} {entity}",
+        "eventConfirmationTentative": "{invitee}, iespējams, piedalīsies: {entityType} {entity}",
+        "eventConfirmationAcceptedThis": "{invitee} piekrita dalībai",
+        "eventConfirmationDeclinedThis": "{invitee} atteicās no dalības",
+        "eventConfirmationTentativeThis": "{invitee}, iespējams, piedalīsies"
     }
 }

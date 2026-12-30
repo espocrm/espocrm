@@ -15,18 +15,18 @@
     "links": {
         "queueItem": "Eilės elementas",
         "parent": "Pagrindinis",
-        "object": "Ojektas",
+        "object": "Objektas",
         "campaign": "Kampanija"
     },
     "options": {
         "action": {
             "Sent": "Išsiųsta",
             "Opened": "Atverta",
-            "Opted Out": "Pasirinkta",
+            "Opted Out": "Atsisakyta",
             "Bounced": "Atmesta",
             "Clicked": "Paspausta",
             "Lead Created": "Sukurtas potencialus klientas",
-            "Opted In": "Pasirinkta"
+            "Opted In": "Duotas sutikimas"
         }
     },
     "labels": {
@@ -35,8 +35,8 @@
     "presetFilters": {
         "sent": "Išsiųsta",
         "opened": "Atverta",
-        "optedOut": "Pasirinkta",
-        "optedIn": "Pasirinkta",
+        "optedOut": "Atsisakyta",
+        "optedIn": "Duotas sutikimas",
         "bounced": "Atmesta",
         "clicked": "Paspausta",
         "leadCreated": "Sukurtas potencialus klientas"

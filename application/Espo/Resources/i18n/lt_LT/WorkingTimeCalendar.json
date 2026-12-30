@@ -19,10 +19,10 @@
         "weekday4TimeRanges": "Ketvirtadienio tvarkaraštis",
         "weekday5TimeRanges": "Penktadienio tvarkaraštis",
         "weekday6TimeRanges": "Šeštadienio tvarkaraštis",
-        "isDefault": "Ar tai numatytasis nustatymas"
+        "isDefault": "Numatytasis"
     },
     "links": {
-        "users": "Vartotojai",
+        "users": "Naudotojai",
         "ranges": "Išimtys"
     },
     "tooltips": {

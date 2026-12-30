@@ -1,10 +1,10 @@
 {
     "fields": {
         "acceptanceStatus": "Priėmimo statusas",
-        "acceptanceStatusMeetings": "Priėmimo statusas (susirinkimai)",
+        "acceptanceStatusMeetings": "Priėmimo statusas (susitikimai)",
         "acceptanceStatusCalls": "Priėmimo statusas (skambučiai)"
     },
     "links": {
-        "targetLists": "Adresatų sarašai"
+        "targetLists": "Adresatų sąrašai"
     }
 }

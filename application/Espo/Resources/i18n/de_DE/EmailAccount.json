@@ -23,7 +23,7 @@
         "useImap": "E-Mails abholen",
         "smtpAuthMechanism": "SMTP-Auth-Mechanismus",
         "security": "Sicherheit",
-        "connectedAt": "Verbunden mit",
+        "connectedAt": "Verbunden am",
         "folderMap": "Ordnerzuordnung"
     },
     "links": {
@@ -60,7 +60,7 @@
     "messages": {
         "couldNotConnectToImap": "Kann keine Verbindung zum IMAP-Server herstellen",
         "connectionIsOk": "Verbindung ist in Ordnung",
-        "imapNotConnected": "Konnte keine Verbindung zu [IMAP account](#EmailAccount/view/{id}) herstellen.",
+        "imapNotConnected": "Konnte keine Verbindung zum [IMAP-Konto](#EmailAccount/view/{id}) herstellen.",
         "noFolder": "Der zugeordnete Ordner existiert nicht.",
         "resetFetchData": "E-Mails werden ab dem angegebenen Datum erneut abgerufen. Bereits vorhandene E-Mails werden nicht doppelt erfasst."
     },

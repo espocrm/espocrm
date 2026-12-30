@@ -3,7 +3,7 @@
         "username": "Lietotājvārds",
         "ipAddress": "IP adrese",
         "requestTime": "Pieprasījuma laiks",
-        "createdAt": "Pieprasīts ",
+        "createdAt": "Pieprasīts",
         "isDenied": "Noraidīts",
         "denialReason": "Noraidījuma iemesls",
         "portal": "Portāls",

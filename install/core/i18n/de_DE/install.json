@@ -116,7 +116,7 @@
     "requiredMariadbVersion": "Ihre MariaDB-Version wird von EspoCRM nicht unterstützt, bitte aktualisieren Sie mindestens auf MariaDB {minVersion}",
     "Ajax failed": "Es ist ein unerwarteter Fehler aufgetreten",
     "permissionInstruction": "<br>Führen Sie diesen Befehl im Terminal aus:<pre><b>\"{C}\"</b></pre>",
-    "operationNotPermitted": "Operation ist nicht erlaubt? Versuchen Sie diese: <br><<br>{CSU}",
+    "operationNotPermitted": "Operation ist nicht erlaubt? Versuchen Sie diese: <br><br>{CSU}",
     "Bad init Permission": "Zugriff auf das Verzeichnis „{*}“ verweigert. Bitte setzen Sie die Berechtigung für „{*}“ auf 775 oder führen Sie einfach diesen Befehl im Terminal aus: <pre>{C}</pre> Der Vorgang ist nicht zulässig? Versuchen Sie es mit diesem Befehl: <pre>{CSU}</pre>"
   },
   "options": {
@@ -132,11 +132,11 @@
     },
     "modRewriteInstruction": {
       "apache": {
-        "linux": "<br><br><h4>1. Aktivieren Sie \"mod_rewrite\".</h4>Um <i>mod_rewrite</i>zu aktivieren, führen Sie diese Befehle in einem Terminal aus: <br><br><pre>{APACHE1}</pre><hr><h4>2. Wenn der vorherige Schritt nicht geholfen hat, versuchen Sie, die .htaccess-Unterstützung zu aktivieren.</h4> Fügen Sie die Serverkonfigurationseinstellungen <code>{APACHE2_PATH1}</code> oder <code>{APACHE2_PATH2}</code> (oder <code>{APACHE2_PATH3}</code>):<br><br><pre>{APACHE2} hinzu oder ändern Sie sie.</pre>\n Führen Sie anschließend diesen Befehl in einem Terminal aus:<br><br><pre>{APACHE3}</pre><hr><h4>3. Wenn der vorherige Schritt nicht geholfen hat, versuchen Sie, den RewriteBase-Pfad hinzuzufügen.</h4>Öffnen Sie eine Datei <code>{API_PATH}.htaccess</code> und ersetzen Sie die folgende Zeile:<br><br><pre>{APACHE4}</pre>zu<br><br><pre>{APACHE5}</pre><hr>Weitere Informationen finden Sie im Leitfaden <a href=\"{APACHE_LINK}\" target=\"_blank\">Apache server configuration for EspoCRM</a>.<br><br>",
-        "windows": "<br><br> <h4>1. Suchen Sie die Datei httpd.conf.</h4>Normalerweise befindet sie sich in einem Ordner namens \"conf\", \"config\" oder so ähnlich.<br><br><h4>2. Bearbeiten Sie die Datei httpd.conf.</h4> In der Datei httpd.conf kommentieren Sie die Zeile <code>{WINDOWS_APACHE1}</code> aus (entfernen Sie das Zeichen '#' vor der Zeile).<br><br><h4>3. Überprüfen Sie andere Parameter.</h4>Prüfen Sie auch, ob die Zeile <code>ClearModuleList</code> unkommentiert ist und stellen Sie sicher, dass die Zeile <code>AddModule mod_rewrite.c</code> nicht auskommentiert ist."
+        "linux": "<br><br><h4>1. Aktivieren Sie \"mod_rewrite\".</h4>Um <i>mod_rewrite</i> zu aktivieren, führen Sie diese Befehle in einem Terminal aus: <br><br><pre>{APACHE1}</pre><hr><h4>2. Wenn der vorherige Schritt nicht geholfen hat, versuchen Sie, die .htaccess-Unterstützung zu aktivieren.</h4> Fügen Sie die folgenden Serverkonfigurationseinstellungen in <code>{APACHE2_PATH1}</code> oder <code>{APACHE2_PATH2}</code> (oder <code>{APACHE2_PATH3}</code>) hinzu oder ändern Sie sie:<br><br><pre>{APACHE2}</pre>\n Führen Sie anschließend diesen Befehl in einem Terminal aus:<br><br><pre>{APACHE3}</pre><hr><h4>3. Wenn der vorherige Schritt nicht geholfen hat, versuchen Sie, den RewriteBase-Pfad hinzuzufügen.</h4>Öffnen Sie eine Datei <code>{API_PATH}.htaccess</code> und ersetzen Sie die folgende Zeile:<br><br><pre>{APACHE4}</pre>zu<br><br><pre>{APACHE5}</pre><hr>Weitere Informationen finden Sie im Leitfaden <a href=\"{APACHE_LINK}\" target=\"_blank\">Apache server configuration for EspoCRM</a>.<br><br>",
+        "windows": "<br><br> <h4>1. Suchen Sie die Datei httpd.conf.</h4>Normalerweise befindet sie sich in einem Ordner namens \"conf\", \"config\" oder so ähnlich.<br><br><h4>2. Bearbeiten Sie die Datei httpd.conf.</h4> Aktivieren Sie in der Datei httpd.conf die Zeile <code>{WINDOWS_APACHE1}</code> (entfernen Sie das Zeichen '#' vor der Zeile).<br><br><h4>3. Überprüfen Sie andere Parameter.</h4>Prüfen Sie auch, ob die Zeile <code>ClearModuleList</code> aktiv ist und stellen Sie sicher, dass die Zeile <code>AddModule mod_rewrite.c</code> nicht auskommentiert ist."
       },
       "nginx": {
-        "linux": "<br> Fügen Sie diesen Code <code>{NGINX_PATH}</code> in Ihre Nginx-Serverkonfigurationsdatei im Abschnitt \"server\" ein:<br><br><pre>{NGINX}</pre> <br> Für weitere Informationen besuchen Sie bitte den Leitfaden <a href=\"{NGINX_LINK}\" target=\"_blank\">Nginx server configuration for EspoCRM</a>.<br><br>"
+        "linux": "<br> Fügen Sie diesen Code in Ihre Nginx-Serverkonfigurationsdatei <code>{NGINX_PATH}</code> im Abschnitt \"server\" ein:<br><br><pre>{NGINX}</pre> <br> Für weitere Informationen besuchen Sie bitte den Leitfaden <a href=\"{NGINX_LINK}\" target=\"_blank\">Nginx server configuration for EspoCRM</a>.<br><br>"
       }
     }
   },
@@ -144,9 +144,9 @@
     "requiredPhpVersion": "PHP Version",
     "requiredMysqlVersion": "MySQL Version",
     "host": "Hostname",
-    "dbname": "Datenbankname ",
+    "dbname": "Datenbankname",
     "user": "Benutzername",
-    "writable": "Überschreibbar",
+    "writable": "Beschreibbar",
     "readable": "Lesbar",
     "requiredMariadbVersion": "MariaDB Version"
   }

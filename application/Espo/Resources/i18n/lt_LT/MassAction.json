@@ -6,12 +6,12 @@
     "options": {
         "status": {
             "Pending": "Laukiama",
-            "Running": "Bėgimas",
+            "Running": "Vykdoma",
             "Success": "Sėkmė",
             "Failed": "Nepavyko"
         }
     },
     "messages": {
-        "infoText": "Masinis veiksmas apdorojamas cron neveikimo režimu. Tai gali užtrukti šiek tiek laiko. Šio modalinio dialogo uždarymas neturės įtakos vykdymo procesui."
+        "infoText": "Masinį veiksmą fone apdoroja „cron“. Tai gali šiek tiek užtrukti. Šio modalinio lango uždarymas neturės įtakos vykdymo procesui."
     }
 }

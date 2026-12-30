@@ -1,17 +1,17 @@
 {
     "fields": {
-        "event": "Pasākums",
+        "event": "Notikums",
         "target": "Mērķis",
         "data": "Dati",
         "status": "Statuss",
-        "processedAt": "Apstrādāts vietnē",
+        "processedAt": "Apstrādāts",
         "attempts": "Mēģinājumi",
-        "processAt": "Process pie"
+        "processAt": "Apstrādes laiks"
     },
     "options": {
         "status": {
             "Pending": "Gaida",
-            "Success": "Panākumi",
+            "Success": "Veiksmīgi",
             "Failed": "Neveiksmīgs"
         }
     }

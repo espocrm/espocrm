@@ -1,0 +1,43 @@
+{
+    "labels": {
+        "Create OAuthClient": "Registruoti „OAuth“ klientą"
+    },
+    "fields": {
+        "status": "Statusas",
+        "clientType": "Kliento tipas",
+        "identifier": "Kliento ID",
+        "redirectUris": "Nukreipimo URI",
+        "scopes": "Sritys"
+    },
+    "links": {
+        "secrets": "Kliento paslaptys"
+    },
+    "options": {
+        "clientType": {
+            "Confidential": "Konfidencialus",
+            "Public": "Viešas"
+        },
+        "status": {
+            "Active": "Aktyvus",
+            "Inactive": "Neaktyvus"
+        }
+    },
+    "strings": {
+        "allow": "Leisti prieigą",
+        "authorizationCodes": "Autorizavimo kodai",
+        "accessTokens": "Prieigos žetonai",
+        "refreshTokens": "Atnaujinimo žetonai",
+        "revoke": "Atšaukti galiojimą"
+    },
+    "scopeDescriptions": {
+        "Global": "Prieiga prie visko.",
+        "GlobalAdmin": "Prieiga prie visko (išskyrus administravimo galimybes).",
+        "Admin": "Prieiga prie administravimo galimybių."
+    },
+    "tooltips": {
+        "scopes": "Specialios sritys:\n\n- `Global` – suteikia visas galimas sritis, išskyrus „Admin“.\n- `Admin` – administravimo galimybės. Taikoma tik administratoriams. Jei administratorius neturi šios srities, jo administravimo galimybės bus pašalintos."
+    },
+    "messages": {
+        "allowAccessInfo": "**{clientName}** nori gauti prieigą prie **{applicationName}** kaip *{username}*. Suteikdami prieigą leisite {clientName} pasiekti toliau išvardytas sritis."
+    }
+}

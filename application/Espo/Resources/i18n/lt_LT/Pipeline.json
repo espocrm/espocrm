@@ -1,9 +1,9 @@
 {
     "labels": {
-        "Create Pipeline": "Sukurti procesą"
+        "Create Pipeline": "Sukurti procesų srautą"
     },
     "fields": {
-        "order": "Užsakymas",
+        "order": "Eilė",
         "status": "Būklė",
         "entityType": "Objekto tipas",
         "field": "Laukas",

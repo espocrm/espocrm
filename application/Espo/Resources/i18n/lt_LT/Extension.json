@@ -1,13 +1,13 @@
 {
     "fields": {
-        "name": "Vardas",
+        "name": "Pavadinimas",
         "version": "Versija",
         "description": "Aprašymas",
         "isInstalled": "Įdiegta",
         "checkVersionUrl": "Naujų versijų tikrinimo URL"
     },
     "labels": {
-        "Uninstall": "Išdiegta",
+        "Uninstall": "Išdiegti",
         "Install": "Įdiegti"
     },
     "messages": {

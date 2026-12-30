@@ -9,7 +9,7 @@
         "Move to Bottom": "Pārvietot uz beigām"
     },
     "fields": {
-        "name": "Vārds",
+        "name": "Nosaukums",
         "status": "Statuss",
         "type": "Tips",
         "attachments": "Pielikumi",
@@ -20,7 +20,7 @@
         "categories": "Kategorijas",
         "language": "Valoda",
         "portals": "Portāli",
-        "bodyPlain": "Ķermeņa virsma Plain"
+        "bodyPlain": "Pamatteksts (vienkāršs)"
     },
     "links": {
         "cases": "Lietas",

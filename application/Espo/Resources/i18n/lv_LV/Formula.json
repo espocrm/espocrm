@@ -1,13 +1,13 @@
 {
     "labels": {
-        "Check Syntax": "Sintakses pārbaude",
+        "Check Syntax": "Pārbaudīt sintaksi",
         "Run": "Palaist"
     },
     "fields": {
         "target": "Mērķis",
         "targetType": "Mērķa tips",
         "script": "Skripts",
-        "output": "Izvades",
+        "output": "Izvade",
         "error": "Kļūda"
     },
     "messages": {
@@ -15,7 +15,8 @@
         "runError": "Kļūda.",
         "checkSyntaxSuccess": "Sintakse ir pareiza.",
         "checkSyntaxError": "Sintakses kļūda.",
-        "emptyScript": "Skripts ir tukšs."
+        "emptyScript": "Skripts ir tukšs.",
+        "checkSyntaxErrorPosition": "Rinda: `{line}`\nKolonna: `{column}`"
     },
     "tooltips": {
         "output": "Vērtību drukāšana ar funkciju `output\\printLine`."

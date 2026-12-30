@@ -1,7 +1,7 @@
 {
     "labels": {
         "Connect": "Prisijungti",
-        "Disconnect": "Atjunkite",
+        "Disconnect": "Atjungti",
         "Disconnected": "Atjungtas",
         "Connected": "Prisijungta"
     },

@@ -1,8 +1,8 @@
 {
     "layouts": {
-        "detailConvert": "Konvertuoti potencialų klienta",
-        "listForAccount": "Sąrašas (paskyrai)",
-        "listForContact": "Sąrašas (kontaktams)"
+        "detailConvert": "Konvertuoti potencialų klientą",
+        "listForAccount": "Sąrašas (įmonei)",
+        "listForContact": "Sąrašas (kontaktui)"
     },
     "templates": {
         "invitation": "Pakvietimas",

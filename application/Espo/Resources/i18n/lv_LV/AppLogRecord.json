@@ -4,10 +4,10 @@
         "code": "Kods",
         "level": "Līmenis",
         "exceptionClass": "Izņēmuma klase",
-        "file": "Faili",
-        "line": "Līnija",
+        "file": "Fails",
+        "line": "Rinda",
         "requestMethod": "Pieprasījuma metode",
-        "requestResourcePath": "Pieprasījuma resursu ceļš"
+        "requestResourcePath": "Pieprasījuma resursa ceļš"
     },
     "presetFilters": {
         "errors": "Kļūdas"

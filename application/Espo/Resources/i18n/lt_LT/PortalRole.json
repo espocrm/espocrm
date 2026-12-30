@@ -1,17 +1,20 @@
 {
     "fields": {
-        "exportPermission": "Eksportuoti leidimą",
+        "exportPermission": "Eksportavimo leidimas",
         "massUpdatePermission": "Masinio atnaujinimo teisės",
         "data": "Duomenys",
         "fieldData": "Lauko duomenys"
     },
     "links": {
-        "users": "Vartotojai"
+        "users": "Naudotojai"
     },
     "labels": {
         "Access": "Prieiga",
         "Create PortalRole": "Sukurti portalo rolę",
-        "Scope Level": "Taikymo lygis",
+        "Scope Level": "Srities lygis",
         "Field Level": "Laukelio lygis"
+    },
+    "messages": {
+        "cannotRemoveWithUsers": "Negalima pašalinti rolės, nes ji turi naudotojų."
     }
 }

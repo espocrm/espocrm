@@ -1,18 +1,18 @@
 {
     "fields": {
-        "name": "Vārds/nosaukums",
+        "name": "Nosaukums",
         "roles": "Lomas",
         "assignmentPermission": "Piešķiršanas atļauja",
         "userPermission": "Lietotāja atļauja",
         "messagePermission": "Ziņojuma atļauja",
         "portalPermission": "Portāla atļauja",
         "groupEmailAccountPermission": "Grupas e-pasta konta atļauja",
-        "exportPermission": "Eksportēt atļauju",
-        "massUpdatePermission": "Masu atjaunināšanas atļauja",
+        "exportPermission": "Eksportēšanas atļauja",
+        "massUpdatePermission": "Masveida atjaunināšanas atļauja",
         "followerManagementPermission": "Sekotāju pārvaldības atļauja",
         "dataPrivacyPermission": "Datu privātuma atļauja",
         "auditPermission": "Audita atļauja",
-        "mentionPermission": "Pieminēt atļauju",
+        "mentionPermission": "Pieminēšanas atļauja",
         "userCalendarPermission": "Lietotāja kalendāra atļauja",
         "lockPermission": "Bloķēšanas atļauja",
         "data": "Dati",
@@ -24,9 +24,9 @@
     },
     "tooltips": {
         "lockPermission": "Ļauj bloķēt un atbloķēt ierakstus.",
-        "messagePermission": "Ļauj sūtīt ziņojumus citiem lietotājiem.\n\n* visiem - var sūtīt visiem\n* komanda - var sūtīt tikai komandas biedriem\n* nē - nevar sūtīt",
-        "assignmentPermission": "Ļauj piešķirt ierakstus citiem lietotājiem.\n\n* visi - bez ierobežojuma\n* komanda - var piešķirt tikai komandas biedriem\n* nē - var piešķirt tikai sev",
-        "userPermission": "Ļauj apskatīt citu lietotāju plūsmu. Ļauj lietotājiem apskatīt citiem lietotājiem pieejas līmeņus konkrētiem ierakstiem.",
+        "messagePermission": "Ļauj sūtīt ziņojumus citiem lietotājiem.\n\n* visi – var sūtīt visiem\n* grupa – var sūtīt tikai grupas biedriem\n* nē – nevar sūtīt",
+        "assignmentPermission": "Ļauj piešķirt ierakstus citiem lietotājiem.\n\n* visi – bez ierobežojuma\n* grupa – var piešķirt tikai grupas biedriem\n* nē – var piešķirt tikai sev",
+        "userPermission": "Ļauj skatīt citu lietotāju straumi. Ļauj lietotājiem skatīt, kāds piekļuves līmenis konkrētiem ierakstiem ir citiem lietotājiem.",
         "userCalendarPermission": "Ļauj apskatīt citu lietotāju kalendārus.",
         "portalPermission": "Piekļuve portāla informācijai, iespēja publicēt ziņojumus portāla lietotājiem.",
         "groupEmailAccountPermission": "Piekļuve grupas e-pasta kontiem, iespēja sūtīt e-pastus no grupas SMTP.",
@@ -35,7 +35,7 @@
         "followerManagementPermission": "Ļauj pārvaldīt konkrētu ierakstu sekotājus.",
         "dataPrivacyPermission": "Ļauj skatīt un dzēst personas datus.",
         "auditPermission": "Ļauj apskatīt revīzijas žurnālu.",
-        "mentionPermission": "Ļauj straumē minēt citus lietotājus.\n\n* visi - var pieminēt visus\n* komanda - var minēt tikai komandas biedrus\n* nē - nevar pieminēt"
+        "mentionPermission": "Ļauj straumē pieminēt citus lietotājus.\n\n* visi – var pieminēt visus\n* grupa – var pieminēt tikai grupas biedrus\n* nē – nevar pieminēt"
     },
     "labels": {
         "Access": "Piekļuve",
@@ -65,10 +65,12 @@
         "read": "Izlasīt",
         "edit": "Rediģēt",
         "delete": "Izdzēst",
-        "stream": "Straumēt",
+        "stream": "Straume",
         "create": "Izveidot"
     },
     "messages": {
-        "changesAfterClearCache": "Visas piekļuves vadības izmaiņas stāsies spēkā pēc kešatmiņas notīrīšanas."
+        "changesAfterClearCache": "Visas piekļuves vadības izmaiņas stāsies spēkā pēc kešatmiņas notīrīšanas.",
+        "cannotRemoveWithUsers": "Lomu nevar dzēst, jo tai ir lietotāji.",
+        "cannotRemoveWithTeams": "Lomu nevar dzēst, jo tai ir grupas."
     }
 }

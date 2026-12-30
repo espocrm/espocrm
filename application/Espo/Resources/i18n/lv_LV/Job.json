@@ -1,7 +1,7 @@
 {
     "fields": {
-        "status": "statuss",
-        "executeTime": "Izpildīt",
+        "status": "Statuss",
+        "executeTime": "Izpildes laiks",
         "executedAt": "Izpildīts",
         "startedAt": "Sākās",
         "attempts": "Palikušie mēģinājumi",

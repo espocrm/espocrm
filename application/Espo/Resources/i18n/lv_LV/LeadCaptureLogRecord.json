@@ -1,14 +1,14 @@
 {
     "fields": {
-        "number": "Skaits",
+        "number": "Numurs",
         "data": "Dati",
-        "target": "Mērķa adresāti",
-        "leadCapture": "Potenciālā klienta tvērums",
+        "target": "Mērķis",
+        "leadCapture": "Potenciālo klientu piesaiste",
         "createdAt": "Ievadīšanas laiks",
-        "isCreated": "Ir potenciālā klienta ieraksts, kas izveidots"
+        "isCreated": "Potenciālais klients ir izveidots"
     },
     "links": {
-        "leadCapture": "Potenciālā klienta tvērums",
-        "target": "Mērķa adresāti"
+        "leadCapture": "Potenciālo klientu piesaiste",
+        "target": "Mērķis"
     }
 }

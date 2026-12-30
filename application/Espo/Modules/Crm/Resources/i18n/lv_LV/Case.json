@@ -1,6 +1,6 @@
 {
     "fields": {
-        "name": "Vārds/nosaukums",
+        "name": "Nosaukums",
         "number": "Numurs",
         "status": "Statuss",
         "account": "Konts",
@@ -12,7 +12,7 @@
         "inboundEmail": "Grupas e-pasta konts",
         "lead": "Potenciālais klients",
         "attachments": "Pielikumi",
-        "originalEmail": "Sākotnējais e-pasta vēstule",
+        "originalEmail": "Sākotnējais e-pasts",
         "isInternal": "Slēpts no portāla"
     },
     "links": {
@@ -25,23 +25,23 @@
         "tasks": "Uzdevumi",
         "emails": "E-pasti",
         "articles": "Zināšanu bāzes raksti",
-        "lead": "Potenciālie klienti",
+        "lead": "Potenciālais klients",
         "attachments": "Pielikumi"
     },
     "options": {
         "status": {
-            "New": "Jaunie",
-            "Assigned": "Piešķirtie",
+            "New": "Jauna",
+            "Assigned": "Piešķirta",
             "Pending": "Gaidīšanā",
-            "Closed": "Aizvērtie",
-            "Rejected": "Noraidītie",
-            "Duplicate": "Dublēt"
+            "Closed": "Aizvērta",
+            "Rejected": "Noraidīta",
+            "Duplicate": "Dublikāts"
         },
         "priority": {
             "Low": "Zema",
             "Normal": "Normāla",
             "High": "Augsta",
-            "Urgent": "Steidzams"
+            "Urgent": "Steidzama"
         },
         "type": {
             "Question": "Jautājums",
@@ -53,8 +53,8 @@
         "Create Case": "Izveidot lietu",
         "Close": "Aizvērt",
         "Reject": "Noraidīt",
-        "Closed": "Aizvērtie",
-        "Rejected": "Noraidītie"
+        "Closed": "Aizvērta",
+        "Rejected": "Noraidīta"
     },
     "presetFilters": {
         "open": "Atvērt",
