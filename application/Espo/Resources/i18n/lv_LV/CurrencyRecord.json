@@ -4,12 +4,12 @@
         "status": "Stāvoklis",
         "label": "Etiķete",
         "symbol": "Simbols",
-        "isBase": "Vai „Base“",
-        "rate": "Vērtējums",
-        "rateDate": "Likme Datums"
+        "isBase": "Ir pamatvalūta",
+        "rate": "Kurss",
+        "rateDate": "Kursa datums"
     },
     "links": {
-        "rates": "Cenas"
+        "rates": "Kursi"
     },
     "options": {
         "status": {

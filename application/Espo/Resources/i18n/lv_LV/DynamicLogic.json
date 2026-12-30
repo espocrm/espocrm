@@ -9,11 +9,11 @@
             "greaterThan": "Lielāks nekā",
             "lessThan": "Mazāks nekā",
             "greaterThanOrEquals": "Lielāks vai vienāds ar",
-            "lessThanOrEquals": "Mazāks vai Vienāds ar",
+            "lessThanOrEquals": "Mazāks vai vienāds ar",
             "in": "Ietilpst",
-            "notIn": "Nav",
+            "notIn": "Neietilpst",
             "inPast": "Pagātnē",
-            "inFuture": "Ir nākotne",
+            "inFuture": "Nākotnē",
             "isToday": "Ir šodiena",
             "isTrue": "Ir patiess",
             "isFalse": "Ir aplams",
@@ -25,12 +25,12 @@
             "notHas": "Nesatur",
             "startsWith": "Sākas ar",
             "endsWith": "Beidzas ar",
-            "matches": "Sērkociņi (reg exp)"
+            "matches": "Atbilst (regulārā izteiksme)"
         }
     },
     "fields": {
         "localField": "Vietējais lauks",
-        "foreignField": "Ārvalstu lauks",
+        "foreignField": "Ārējais lauks",
         "matchRequired": "Nepieciešama atbilsme"
     }
 }

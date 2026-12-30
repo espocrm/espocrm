@@ -5,7 +5,7 @@
     },
     "fields": {
         "provider": "Nodrošinātājs",
-        "hasAccessToken": "Ir piekļuves žetons",
+        "hasAccessToken": "Ir piekļuves tokens",
         "user": "Lietotājs",
         "providerIsActive": "Nodrošinātājs ir aktīvs",
         "data": "Dati"

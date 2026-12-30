@@ -6,16 +6,16 @@
         "type": "Tips",
         "startDate": "Sākuma datums",
         "endDate": "Beigu datums",
-        "targetLists": "Mērķa saraksts",
-        "excludingTargetLists": "Neiekļaujamo lietotāju mērķa saraksts",
+        "targetLists": "Mērķa adresātu saraksti",
+        "excludingTargetLists": "Neiekļaujamie mērķa adresātu saraksti",
         "sentCount": "Nosūtīts",
         "openedCount": "Atvērts",
         "clickedCount": "Noklikšķināts",
-        "optedOutCount": "Neizvēlēts",
+        "optedOutCount": "Atteicies",
         "bouncedCount": "Nepiegādāts",
-        "optedInCount": "Izvēlēts",
+        "optedInCount": "Piekritis",
         "hardBouncedCount": "Nepiegādāts, jo adrese nepastāv",
-        "softBouncedCount": "Nepiegādāts, bet adrese pastāv ",
+        "softBouncedCount": "Nepiegādāts, bet adrese pastāv",
         "leadCreatedCount": "Potenciālie klienti izveidoti",
         "revenue": "Ieņēmumi",
         "revenueConverted": "Ieņēmumi (konvertēti)",
@@ -29,11 +29,11 @@
         "mailMergeOnlyWithAddress": "Izlaist ierakstus bez aizpildītas adreses"
     },
     "links": {
-        "targetLists": "Mērķa saraksts",
-        "excludingTargetLists": "Neiekļaujamo mērķa adresātu saraksts",
+        "targetLists": "Mērķa adresātu saraksti",
+        "excludingTargetLists": "Neiekļaujamie mērķa adresātu saraksti",
         "accounts": "Konti",
         "contacts": "Kontakti",
-        "leads": "Potenciālais klients",
+        "leads": "Potenciālie klienti",
         "opportunities": "Iespējas",
         "campaignLogRecords": "Reģistrs",
         "massEmails": "Masveida e-pasti",
@@ -61,7 +61,7 @@
     },
     "labels": {
         "Create Campaign": "Izveidot kampaņu",
-        "Target Lists": "Mērķa saraksts",
+        "Target Lists": "Mērķa adresātu saraksti",
         "Statistics": "Statistika",
         "hard": "stingrā",
         "soft": "nestingrā",
@@ -71,8 +71,8 @@
         "Unsubscribe again": "Atcelt abonēšanu vēlreiz",
         "Subscribe again": "Abonēt vēlreiz",
         "Create Target List": "Izveidot mērķa adresātu sarakstu",
-        "Mail Merge": "E-pasta sapludināšana",
-        "Generate Mail Merge PDF": "Izveidot e-pasta sapludināšanu PDF failā"
+        "Mail Merge": "Pasta sapludināšana",
+        "Generate Mail Merge PDF": "Izveidot pasta sapludināšanas PDF"
     },
     "presetFilters": {
         "active": "Aktīvs"
@@ -80,10 +80,10 @@
     "messages": {
         "cannotChangeType": "Veidu mainīt nevar.",
         "unsubscribed": "Jūsu e-pasts tika izņemts no sūtījumu adresātu saraksta.",
-        "subscribedAgain": "Abonēšana veikta no jauna"
+        "subscribedAgain": "Abonēšana veikta no jauna."
     },
     "tooltips": {
-        "targetLists": "Mērķa adresāti, kuriem nav jāsaņem ziņojumi.",
+        "targetLists": "Mērķa adresāti, kuriem jāsaņem ziņojumi.",
         "excludingTargetLists": "Mērķa adresāti, kuriem nav jāsaņem ziņojumi."
     }
 }

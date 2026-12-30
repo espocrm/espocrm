@@ -5,7 +5,7 @@
     },
     "labels": {
         "Create DashboardTemplate": "Izveidot veidni",
-        "Deploy to Users": "Izvietošana lietotājiem",
-        "Deploy to Team": "Izvietošana komandā"
+        "Deploy to Users": "Izvietot lietotājiem",
+        "Deploy to Team": "Izvietot grupai"
     }
 }

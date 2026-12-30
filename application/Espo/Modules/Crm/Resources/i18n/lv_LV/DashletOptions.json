@@ -1,7 +1,7 @@
 {
     "fields": {
-        "team": "Komanda",
+        "team": "Grupa",
         "futureDays": "Nākamās X dienas",
-        "useLastStage": "Grupas pēc jaunākā sasniegtā posma"
+        "useLastStage": "Grupēt pēc pēdējā sasniegtā posma"
     }
 }

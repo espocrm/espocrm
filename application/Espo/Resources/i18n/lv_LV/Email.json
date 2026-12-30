@@ -5,18 +5,18 @@
         "status": "Statuss",
         "dateSent": "Nosūtīšanas datums",
         "from": "No",
-        "to": "Līdz",
+        "to": "Kam",
         "cc": "Kopija (CC)",
         "bcc": "Diskrētā kopija (BCC)",
         "replyTo": "Atbildēt",
         "replyToString": "Atbildēt uz (virkni)",
-        "personStringData": "Peronas teksta dati",
+        "personStringData": "Personas teksta dati",
         "body": "Pamatteksts",
         "bodyPlain": "Pamatteksts (vienkāršs)",
         "subject": "Tēma",
         "attachments": "Pielikumi",
         "selectTemplate": "Atlasīt veidni",
-        "fromEmailAddress": "No adreses (saite)",
+        "fromEmailAddress": "Sūtītāja adrese (saite)",
         "emailAddress": "E-pasta adrese",
         "deliveryDate": "Piegādes datums",
         "account": "Konts",
@@ -46,21 +46,21 @@
         "messageId": "Ziņojuma ID",
         "messageIdInternal": "Ziņojuma ID (iekšējais)",
         "folderId": "Mapes ID",
-        "fromName": "Kā vārdā",
-        "fromString": "No virknes",
-        "fromAddress": "No adreses",
-        "replyToName": "Vārds Atbildēt",
+        "fromName": "Sūtītāja vārds",
+        "fromString": "Sūtītājs (virkne)",
+        "fromAddress": "Sūtītāja adrese",
+        "replyToName": "Atbildes vārds",
         "replyToAddress": "Atbildes adrese",
-        "isSystem": "Ir sistēma",
+        "isSystem": "Ir sistēmas",
         "icsContents": "ICS saturs",
         "icsEventData": "ICS notikumu dati",
         "icsEventUid": "ICS notikuma UID",
         "createdEvent": "Izveidotais notikums",
-        "event": "Pasākums",
-        "icsEventDateStart": "ICS Pasākuma datums Sākums",
+        "event": "Notikums",
+        "icsEventDateStart": "ICS notikuma sākuma datums",
         "groupFolder": "Grupas mape",
         "groupStatusFolder": "Grupas statusa mape",
-        "sendAt": "Sūtīt pie",
+        "sendAt": "Nosūtīšanas laiks",
         "isAutoReply": "Vai automātiskā atbilde"
     },
     "links": {
@@ -71,7 +71,7 @@
         "assignedUsers": "Piešķirtie lietotāji",
         "sentBy": "Kas nosūtīja",
         "attachments": "Pielikumi",
-        "fromEmailAddress": "No e-pasta adreses",
+        "fromEmailAddress": "Sūtītāja e-pasta adrese",
         "toEmailAddresses": "Uz e-pasta adresēm",
         "ccEmailAddresses": "CC e-pasta adreses",
         "bccEmailAddresses": "BCC e-pasta adreses",
@@ -90,7 +90,7 @@
         },
         "groupStatusFolder": {
             "Archive": "Arhīvs",
-            "Trash": "Atkritumi"
+            "Trash": "Atkritne"
         }
     },
     "labels": {
@@ -103,7 +103,7 @@
         "Forward": "Pārsūtīt",
         "Insert Field": "Ievietot lauku",
         "Original message": "Oriģinālais ziņojums",
-        "Forwarded message": "Pārsūtītie ziņojumi",
+        "Forwarded message": "Pārsūtītais ziņojums",
         "Email Accounts": "Personiskie e-pasta konti",
         "Inbound Emails": "Grupu e-pasta konti",
         "Email Templates": "E-pasta veidnes",
@@ -118,7 +118,7 @@
         "Mark as Important": "Atzīmēt kā svarīgu",
         "Unmark Importance": "Noņemt svarīguma atzīmi",
         "Move to Trash": "Pārvietot uz atkritni",
-        "Retrieve from Trash": "Izgūt no atkritni",
+        "Retrieve from Trash": "Izgūt no atkritnes",
         "Move to Folder": "Pārvietot uz mapi",
         "Moved to Archive": "Pārvietots uz arhīvu",
         "No Records Moved": "Nav pārvietotu ierakstu",
@@ -127,11 +127,11 @@
         "Group Folders": "Grupu mapes",
         "No Subject": "Nav tēmas",
         "View Users": "Skatīt lietotājus",
-        "Event": "Pasākums",
+        "Event": "Notikums",
         "View Attachments": "Skatīt pielikumus",
-        "Moved to Trash": "Pārvietots uz atkritumiem",
-        "Retrieved from Trash": "Izņemts no kategorijas Atkritumi",
-        "Schedule Send": "Nosūtīt grafiku"
+        "Moved to Trash": "Pārvietots uz atkritni",
+        "Retrieved from Trash": "Izgūts no atkritnes",
+        "Schedule Send": "Ieplānot sūtīšanu"
     },
     "strings": {
         "sendingFailed": "E-pasta nosūtīšana neizdevās",
@@ -140,12 +140,12 @@
     "messages": {
         "confirmSend": "Nosūtīt e-pastu?",
         "sendConfirm": "Nosūtīt e-pastu?",
-        "couldNotSentScheduledEmail": "Nevar nosūtīt plānoto [email]({link})",
+        "couldNotSentScheduledEmail": "Nevar nosūtīt plānoto [e-pastu]({link})",
         "notEditAccess": "Nav piekļuves e-pasta rediģēšanai.",
         "groupFolderNoAccess": "Nav piekļuves grupas mapei.",
         "groupMoveOutNoEditAccess": "Nevar pārvietot no grupas mapes. Nav piekļuves e-pasta rediģēšanai.",
         "groupMoveToNoEditAccess": "Nevar pārvietot uz grupas mapi. Nav piekļuves e-pasta rediģēšanai.",
-        "groupMoveToTrashNoEditAccess": "Nevar pārvietot e-pastu no grupas mapes uz atkritumiem. Nav piekļuves e-pasta rediģēšanai.",
+        "groupMoveToTrashNoEditAccess": "Nevar pārvietot e-pastu no grupas mapes uz atkritni. Nav piekļuves e-pasta rediģēšanai.",
         "groupMoveToArchiveNoEditAccess": "Nevar pārvietot no grupas mapes uz arhīvu. Nav piekļuves e-pasta rediģēšanai.",
         "alreadyImported": "[E-pasts]({link}) sistēmā jau pastāv.",
         "invalidCredentials": "Nederīgi akreditācijas dati.",
@@ -163,7 +163,7 @@
         "sent": "Nosūtīts",
         "archived": "Importēts",
         "inbox": "Iesūtne",
-        "drafts": "Melnraksts",
+        "drafts": "Melnraksti",
         "trash": "Atkritne",
         "archive": "Arhīvs",
         "important": "Svarīgi"
@@ -182,6 +182,6 @@
         "retrieveFromTrash": "Izgūt no atkritnes"
     },
     "otherFields": {
-        "file": "Faili"
+        "file": "Fails"
     }
 }

@@ -3,11 +3,11 @@
         "Create PipelineStage": "Izveidot posmu"
     },
     "fields": {
-        "order": "Pasūtījums",
-        "pipeline": "Caurule",
-        "mappedStatus": "Kartē atspoguļotais statuss"
+        "order": "Secība",
+        "pipeline": "Konveijers",
+        "mappedStatus": "Kartētais statuss"
     },
     "links": {
-        "pipeline": "Caurule"
+        "pipeline": "Konveijers"
     }
 }

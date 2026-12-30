@@ -3,36 +3,36 @@
         "Converted To": "Konvertēts uz",
         "Create Lead": "Izveidot potenciālo klientu",
         "Convert": "Konvertēt",
-        "convert": "Konvertēt"
+        "convert": "konvertēt"
     },
     "fields": {
-        "name": "Vārds",
+        "name": "Vārds, uzvārds",
         "emailAddress": "E-pasts",
-        "title": "Nosaukums",
+        "title": "Amats",
         "website": "Vietne",
         "phoneNumber": "Tālrunis",
         "accountName": "Konta nosaukums",
         "doNotCall": "Nezvanīt",
         "address": "Adrese",
-        "status": "statuss",
+        "status": "Statuss",
         "source": "Avots",
-        "opportunityAmount": "Iespēju summa",
-        "opportunityAmountConverted": "Iespēju summa (konvertēts)",
+        "opportunityAmount": "Iespējas summa",
+        "opportunityAmountConverted": "Iespējas summa (konvertēta)",
         "description": "Apraksts",
         "createdAccount": "Konts",
         "createdContact": "Kontakts",
         "createdOpportunity": "Iespēja",
-        "convertedAt": "Pārveidots pie",
+        "convertedAt": "Konvertēšanas laiks",
         "campaign": "Kampaņa",
         "targetLists": "Mērķa adresātu saraksti",
         "targetList": "Mērķa adresātu saraksts",
         "industry": "Nozare",
         "acceptanceStatus": "Akcepta statuss",
-        "opportunityAmountCurrency": "Iespēju summas valūta",
+        "opportunityAmountCurrency": "Iespējas summas valūta",
         "acceptanceStatusMeetings": "Akcepta statuss (tikšanās)",
         "acceptanceStatusCalls": "Akcepta statuss (zvani)",
-        "originalEmail": "Sākotnējais e-pasta vēstule",
-        "pipeline": "Caurule"
+        "originalEmail": "Sākotnējais e-pasts",
+        "pipeline": "Konveijers"
     },
     "links": {
         "targetLists": "Mērķa adresātu saraksti",
@@ -43,19 +43,19 @@
         "createdOpportunity": "Iespēja",
         "cases": "Lietas",
         "documents": "Dokumenti",
-        "pipeline": "Caurule"
+        "pipeline": "Konveijers"
     },
     "options": {
         "status": {
-            "New": "Jaunie",
-            "Assigned": "Piešķirtie",
+            "New": "Jauns",
+            "Assigned": "Piešķirts",
             "In Process": "Procesā",
             "Converted": "Konvertēts",
-            "Recycled": "Nosūtīts uz atkritni",
+            "Recycled": "Atgriezts apritē",
             "Dead": "Norakstīts"
         },
         "source": {
-            "Call": "Zvanīt",
+            "Call": "Zvans",
             "Email": "E-pasts",
             "Existing Customer": "Esošs klients",
             "Partner": "Partneris",

@@ -14,17 +14,17 @@
         "storeSentEmails": "Uzkrāt nosūtītos e-pastus",
         "keepFetchedEmailsUnread": "Ienestos e-pastus norādīt kā neizlasītos",
         "emailFolder": "Ielikt mapē",
-        "connectedAt": "Savienots ar",
+        "connectedAt": "Savienojuma laiks",
         "useImap": "Ienest e-pastus",
         "useSmtp": "Lietot SMTP",
         "smtpHost": "SMTP resursdators",
-        "smtpPort": "SMTP port",
+        "smtpPort": "SMTP ports",
         "smtpAuth": "SMTP autentifikācija",
         "smtpSecurity": "SMTP drošība",
         "smtpAuthMechanism": "SMTP autentificēšanas mehānisms",
         "smtpUsername": "SMTP lietotājvārds",
         "smtpPassword": "SMTP parole",
-        "folderMap": "Mapes kartēšana"
+        "folderMap": "Mapju kartēšana"
     },
     "links": {
         "filters": "Filtri",
@@ -39,7 +39,7 @@
     "labels": {
         "Create EmailAccount": "Izveidot e-pasta kontu",
         "Main": "Galvenais",
-        "Test Connection": "Testa savienojums",
+        "Test Connection": "Pārbaudīt savienojumu",
         "Send Test Email": "Nosūtīt testa e-pastu"
     },
     "presetFilters": {
@@ -54,8 +54,8 @@
     },
     "tooltips": {
         "useSmtp": "Iespēja sūtīt e-pasta ziņojumus.",
-        "emailAddress": "Lietotāja ierakstam (piešķirtajam lietotājam) jābūt vienādai e-pasta adresei, lai varētu izmantot šo e-pasta kontu sūtīšanai.",
-        "monitoredFolders": "Vairākas mapes cita no citas jāatdala ar komatu.\n\nJūs varat pievienot \"nosūtīto ziņojumu\" mapi, lai sinhronizētu e-pastus, kas nosūtīti no ārējā e-pasta klienta.",
+        "emailAddress": "Lietotāja ierakstam (piešķirtajam lietotājam) jābūt tādai pašai e-pasta adresei, lai varētu izmantot šo e-pasta kontu sūtīšanai.",
+        "monitoredFolders": "Atlasiet importējamās IMAP mapes. Ja nepieciešams, kartējiet tās ar Espo mapēm.\n\nVarat pievienot mapi 'Sent', lai sinhronizētu e-pastus, kas nosūtīti no ārēja e-pasta klienta.",
         "storeSentEmails": "Nosūtītie e-pasti tiks uzglabāti IMAP serverī. E-pasta adreses laukam jāatbilst adresei, no kurienes e-pasti tiks nosūtīti."
     }
 }

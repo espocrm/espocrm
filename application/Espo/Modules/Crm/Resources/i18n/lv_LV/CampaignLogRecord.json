@@ -4,16 +4,16 @@
         "actionDate": "Datums",
         "data": "Dati",
         "campaign": "Kampaņa",
-        "parent": "Mērķa adresāti",
+        "parent": "Mērķa adresāts",
         "object": "Objekts",
-        "application": "Lietotnes",
-        "queueItem": "Ielikt pozīciju rindā",
+        "application": "Lietotne",
+        "queueItem": "Rindas pozīcija",
         "stringData": "Virknes dati",
         "stringAdditionalData": "Virknes papildu dati",
         "isTest": "Ir tests"
     },
     "links": {
-        "queueItem": "Ielikt pozīciju rindā",
+        "queueItem": "Rindas pozīcija",
         "parent": "Primārais elements",
         "object": "Objekts",
         "campaign": "Kampaņa"
@@ -22,11 +22,11 @@
         "action": {
             "Sent": "Nosūtīts",
             "Opened": "Atvērts",
-            "Opted Out": "Neizvēlētais",
+            "Opted Out": "Atteicies",
             "Bounced": "Nepiegādāts",
             "Clicked": "Noklikšķināts",
             "Lead Created": "Potenciālais klients izveidots",
-            "Opted In": "Izvēlēts"
+            "Opted In": "Piekritis"
         }
     },
     "labels": {
@@ -35,8 +35,8 @@
     "presetFilters": {
         "sent": "Nosūtītie",
         "opened": "Atvērtie",
-        "optedOut": "Neizvēlētie",
-        "optedIn": "Izvēlēts",
+        "optedOut": "Atteikušies",
+        "optedIn": "Piekritušie",
         "bounced": "Nepiegādātie",
         "clicked": "Noklikšķinātie",
         "leadCreated": "Potenciālais klients izveidots"

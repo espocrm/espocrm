@@ -1,6 +1,6 @@
 {
     "fields": {
-        "name": "Vārds",
+        "name": "Nosaukums",
         "parent": "Primārais elements",
         "status": "Statuss",
         "dateStart": "Sākuma datums",
@@ -15,7 +15,7 @@
         "attachments": "Pielikumi",
         "reminders": "Atgādinājumi",
         "contact": "Kontakts",
-        "originalEmail": "Sākotnējais e-pasta vēstule"
+        "originalEmail": "Sākotnējais e-pasts"
     },
     "links": {
         "attachments": "Pielikumi",
@@ -35,7 +35,7 @@
             "Low": "Zema",
             "Normal": "Normāla",
             "High": "Augsta",
-            "Urgent": "Steidzams"
+            "Urgent": "Steidzama"
         }
     },
     "labels": {

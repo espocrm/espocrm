@@ -15,7 +15,7 @@
         "inactive": "Neaktīvs"
     },
     "labels": {
-        "Set Inactive": "Iestatīt kā aktīvu"
+        "Set Inactive": "Iestatīt kā neaktīvu"
     },
     "massActions": {
         "setInactive": "Iestatīt kā neaktīvu"

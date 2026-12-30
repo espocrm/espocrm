@@ -6,17 +6,17 @@
         "align": "Līdzināt",
         "panelName": "Paneļa nosaukums",
         "style": "Stils",
-        "sticked": "Pietuvoties pie augšas",
-        "isMuted": "Izkliedēta krāsa",
-        "isLarge": "Liels šrifta izmērs",
-        "hidden": "Slēptais",
+        "sticked": "Piestiprināt augšpusē",
+        "isMuted": "Klusināta krāsa",
+        "isLarge": "Liels fonta izmērs",
+        "hidden": "Slēpts",
         "noLabel": "Nav etiķetes",
         "dynamicLogicVisible": "Nosacījumi, lai panelis kļūtu redzams",
         "dynamicLogicStyled": "Nosacījumi, kas nosaka piemērojamo stilu",
         "tabLabel": "Cilnes etiķete",
-        "tabBreak": "Tabulatora pārrāvums",
-        "noteText": "Piezīme Teksts",
-        "noteStyle": "Piezīme Stils"
+        "tabBreak": "Cilnes pārtraukums",
+        "noteText": "Piezīmes teksts",
+        "noteStyle": "Piezīmes stils"
     },
     "options": {
         "align": {
@@ -37,22 +37,22 @@
         "Layout": "Izkārtojums"
     },
     "messages": {
-        "alreadyExists": "Izkārtojums `{nosaukums}` jau pastāv.",
-        "createInfo": "Attiecību paneļos var izmantot pielāgotus sarakstu izkārtojumus.",
+        "alreadyExists": "Izkārtojums `{name}` jau pastāv.",
+        "createInfo": "Relāciju paneļos var izmantot pielāgotus sarakstu izkārtojumus.",
         "cantBeEmpty": "Izkārtojums nevar būt tukšs.",
-        "fieldsIncompatible": "Lauki nevar būt kopā izkārtojumā: {lauki}."
+        "fieldsIncompatible": "Šie lauki nevar vienlaikus būt izkārtojumā: {fields}."
     },
     "tooltips": {
         "noteText": "Teksts, kas tiks parādīts panelī. Tiek atbalstīts Markdown.",
-        "tabBreak": "Atsevišķa cilne panelim un visiem nākamajiem paneļiem līdz nākamajam cilnes pārrāvumam.",
+        "tabBreak": "Atsevišķa cilne panelim un visiem nākamajiem paneļiem līdz nākamajam cilnes pārtraukumam.",
         "noLabel": "Kolonnas etiķete nav redzama galvenē.",
-        "notSortable": "Izslēdz iespēju šķirot pēc kolonnas.",
+        "notSortable": "Izslēdz iespēju kārtot pēc kolonnas.",
         "width": "Kolonnas platums. Ieteicams izveidot vienu kolonnu bez norādīta platuma, parasti tas ir *Nosaukuma* lauks.",
         "sticked": "Panelis tiks piestiprināts pie paneļa virs tā. Starp paneļiem nav atstarpes.",
-        "hiddenPanel": "Lai redzētu paneli, ir jānoklikšķina uz \"parādīt vairāk\".",
+        "hiddenPanel": "Lai redzētu paneli, ir jānoklikšķina uz 'Rādīt vairāk'.",
         "panelStyle": "Paneļa krāsa.",
         "dynamicLogicVisible": "Ja tas ir iestatīts, panelis tiks paslēpts, ja vien nosacījums nebūs izpildīts.",
-        "dynamicLogicStyled": "Krāsa tiks piemērota, ja tiks izpildīts konkrēts nosacījums . Krāsu nosaka parametrs *Style*.",
+        "dynamicLogicStyled": "Krāsa tiks piemērota, ja tiks izpildīts konkrēts nosacījums. Krāsu nosaka parametrs *Stils*.",
         "link": "Ja ir atzīmēts, lauka vērtība tiks parādīta kā saite, kas norāda uz ieraksta detalizētu pārskatu. Parasti to izmanto *Nosaukums* laukiem."
     }
 }

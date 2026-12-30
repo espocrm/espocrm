@@ -6,11 +6,12 @@
     "options": {
         "status": {
             "Pending": "Gaida",
-            "Success": "Panākumi",
+            "Running": "Tiek izpildīts",
+            "Success": "Veiksmīgi",
             "Failed": "Neveiksmīgs"
         }
     },
     "messages": {
-        "infoText": "Masu darbība tiek apstrādāta dīkstāves režīmā, izmantojot cron. Tās pabeigšana var aizņemt kādu laiku. Šī modālā dialoglodziņa aizvēršana neietekmēs izpildes procesu."
+        "infoText": "Masveida darbība tiek apstrādāta dīkstāves režīmā, izmantojot cron. Tās pabeigšana var aizņemt kādu laiku. Šī modālā dialoglodziņa aizvēršana neietekmēs izpildes procesu."
     }
 }

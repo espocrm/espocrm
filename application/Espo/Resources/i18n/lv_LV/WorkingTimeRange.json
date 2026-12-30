@@ -1,12 +1,12 @@
 {
     "labels": {
-        "Create WorkingTimeRange": "Izņēmuma izveide",
+        "Create WorkingTimeRange": "Izveidot izņēmumu",
         "Calendars": "Kalendāri"
     },
     "fields": {
         "timeRanges": "Grafiks",
-        "dateStart": "Datums Sākums",
-        "dateEnd": "Datums Beigu datums",
+        "dateStart": "Sākuma datums",
+        "dateEnd": "Beigu datums",
         "type": "Tips",
         "calendars": "Kalendāri",
         "users": "Lietotāji"
@@ -17,12 +17,12 @@
     },
     "options": {
         "type": {
-            "Non-working": "Nestrādājošs",
-            "Working": "Darbs"
+            "Non-working": "Brīvs laiks",
+            "Working": "Darba laiks"
         }
     },
     "presetFilters": {
-        "actual": "Faktiskais"
+        "actual": "Aktuālie"
     },
     "tooltips": {
         "calendars": "Kalendāri, kuriem piemērot izņēmumu. Izņēmums tiks piemērots visiem atlasīto kalendāru lietotājiem.\n\nAtstājiet šo lauku tukšu, ja izņēmumu vēlaties piemērot tikai konkrētiem lietotājiem.",

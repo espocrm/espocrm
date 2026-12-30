@@ -1,6 +1,6 @@
 {
     "fields": {
-        "name": "Vārds",
+        "name": "Nosaukums",
         "logo": "Logotips",
         "companyLogo": "Logotips",
         "url": "Vietrādis URL",
@@ -8,7 +8,7 @@
         "isActive": "Ir aktīvs",
         "isDefault": "Ir pēc noklusējuma",
         "tabList": "Ciļņu saraksts",
-        "applicationName": "Pieteikuma nosaukums",
+        "applicationName": "Lietotnes nosaukums",
         "quickCreateList": "Ātrās izveides saraksts",
         "theme": "Tēma",
         "language": "Valoda",
@@ -22,8 +22,8 @@
         "authenticationProvider": "Autentifikācijas nodrošinātājs",
         "customUrl": "Pielāgotais vietrādis URL",
         "customId": "Pielāgots ID",
-        "authTokenLifetime": "Autentificēšanas žetona darbības laiks (stundas)",
-        "authTokenMaxIdleTime": "Auth žetons Maksimālais dīkstāves laiks (stundas)"
+        "authTokenLifetime": "Autentifikācijas tokena darbības laiks (stundās)",
+        "authTokenMaxIdleTime": "Autentifikācijas tokena maksimālais dīkstāves laiks (stundās)"
     },
     "links": {
         "users": "Lietotāji",
@@ -34,7 +34,7 @@
     },
     "tooltips": {
         "layoutSet": "Nodrošina iespēju izmantot izkārtojumus, kas atšķiras no standarta izkārtojumiem.",
-        "portalRoles": "Norādītais portāls tiks attiecināts uz visiem šī portāla lietotājiem."
+        "portalRoles": "Norādītās portāla lomas tiks piemērotas visiem šī portāla lietotājiem."
     },
     "labels": {
         "Create Portal": "Izveidot portālu",

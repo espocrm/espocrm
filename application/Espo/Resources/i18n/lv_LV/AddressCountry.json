@@ -1,7 +1,7 @@
 {
     "labels": {
-        "Create AddressCountry": "Izveidot adresi Valsts",
-        "Populate": "Ievietojiet"
+        "Create AddressCountry": "Izveidot adreses valsti",
+        "Populate": "Aizpildīt"
     },
     "fields": {
         "code": "Kods",

@@ -13,10 +13,10 @@
         "receiveAssignmentEmailNotifications": "E-pasta paziņojumi pēc piešķiršanas",
         "receiveMentionEmailNotifications": "E-pasta paziņojumi par pieminējumiem publicējumos",
         "receiveStreamEmailNotifications": "E-pasta paziņojumi par publicējumiem un statusa atjauninājumiem",
-        "assignmentNotificationsIgnoreEntityTypeList": "Aplikācijā pieejamie uzdevuma paziņojumi",
-        "assignmentEmailNotificationsIgnoreEntityTypeList": "Paziņojumi par uzdevumiem pa e-pastu",
-        "reactionNotifications": "Aplikācijā pieejamie paziņojumi par reakcijām",
-        "reactionNotificationsNotFollowed": "Paziņojumi par reakcijām attiecībā uz nesekojošiem ierakstiem",
+        "assignmentNotificationsIgnoreEntityTypeList": "Lietotnes paziņojumi par piešķiršanu",
+        "assignmentEmailNotificationsIgnoreEntityTypeList": "E-pasta paziņojumi par piešķiršanu",
+        "reactionNotifications": "Lietotnes paziņojumi par reakcijām",
+        "reactionNotificationsNotFollowed": "Paziņojumi par reakcijām uz ierakstiem, kuriem nesekojat",
         "notificationGrouping": "Grupu paziņojumi",
         "notificationSound": "Paziņojuma skaņa",
         "autoFollowEntityTypeList": "Globāla automātiskā sekošana",
@@ -27,14 +27,15 @@
         "defaultRemindersTask": "Uzdevumu noklusējuma atgādinājumi",
         "theme": "Tēma",
         "pageContentWidth": "Satura platums",
+        "recordContentWidth": "Ieraksta satura platums",
         "useCustomTabList": "Pielāgots ciļņu saraksts",
         "addCustomTabs": "Pievienot pielāgotas cilnes",
         "emailReplyToAllByDefault": "E-pasta funkcija \"atbildēt visiem\" pēc noklusējuma",
         "dashboardLayout": "Infopaneļa izkārtojums",
-        "dashboardLocked": "Bloķēt paneli",
+        "dashboardLocked": "Bloķēt infopaneli",
         "emailReplyForceHtml": "E-pasta atbildes HTML formātā",
-        "doNotFillAssignedUserIfNotRequired": "Izveidojot ierakstu, neveiciet iepriekšējo aizpildīšanu ziņām par piešķirto lietotāju",
-        "followEntityOnStreamPost": "Pēc publicēšanas straumēšanā automātiski sekot ierakstam",
+        "doNotFillAssignedUserIfNotRequired": "Izveidojot ierakstu, iepriekš neaizpildīt piešķirto lietotāju",
+        "followEntityOnStreamPost": "Pēc publicēšanas straumē automātiski sekot ierakstam",
         "followCreatedEntities": "Automātiski sekot izveidotajiem ierakstiem",
         "followCreatedEntityTypeList": "Automātiski sekot izveidotajiem ierakstiem par noteiktiem vienību tipiem",
         "followAsCollaborator": "Automātiska sekošana, kad esat pievienots kā sadarbības partneris",
@@ -50,7 +51,13 @@
         },
         "pageContentWidth": {
             "": "Parasts",
-            "Wide": "Plašs"
+            "Wide": "Plats",
+            "Full": "Pilns"
+        },
+        "recordContentWidth": {
+            "": "Parasts",
+            "Wide": "Plats",
+            "Full": "Pilns"
         }
     },
     "labels": {
@@ -61,9 +68,11 @@
         "Reset Dashboard to Default": "Atjaunot infopaneļa noklusējuma iestatījumus"
     },
     "tooltips": {
+        "pageContentWidth": "Satura apgabala maksimālais platums. Parasts nodrošina labāku pārskatāmību, savukārt Plats ļauj sarakstos rādīt vairāk kolonnu.",
+        "recordContentWidth": "Ieraksta detalizētā skata apgabala maksimālais platums. Pilns aizņem visu lapas satura apgabalu.",
         "addCustomTabs": "Ja ir atzīmēts, noklusējuma cilnēm tiks pievienotas pielāgotās cilnes. Pretējā gadījumā noklusējuma cilnes vietā tiks izmantotas pielāgotās cilnes.",
-        "autoFollowEntityTypeList": "Automātiski sekot VISIEM jaunajiem (jebkura lietotāja izveidotajiem) ierakstiem par noteiktiem atlasīto vienību tipiem. Šādi varēsiet skatīt informāciju straumēšanā un saņemt paziņojumus par visiem ierakstiem sistēmā.",
-        "doNotFillAssignedUserIfNotRequired": "Izveidojot ierakstu, kā piešķirtie lietotāji netiks norādīti pašu lietotāji, izņemot gadījumus, kad šis lauks būs obligāti aizpildāms.",
+        "autoFollowEntityTypeList": "Automātiski sekot VISIEM jaunajiem (jebkura lietotāja izveidotajiem) ierakstiem par noteiktiem atlasīto vienību tipiem. Šādi varēsiet skatīt informāciju straumē un saņemt paziņojumus par visiem ierakstiem sistēmā.",
+        "doNotFillAssignedUserIfNotRequired": "Izveidojot jaunu ierakstu, piešķirtā lietotāja laukā netiks iepriekš ievadīts pats lietotājs. Ja piešķirtā lietotāja lauks ir obligāts, šim parametram nav ietekmes.",
         "followCreatedEntities": "Izveidojot jaunus ierakstus, tiem tiks automātiski sekots, pat ja tie būs piešķirti citam lietotājam.",
         "followCreatedEntityTypeList": "Izveidojot jaunus ierakstus no atlasītajiem vienību tipiem, tiem tiks automātiski sekots, pat ja tie būs piešķirti citam lietotājam."
     },

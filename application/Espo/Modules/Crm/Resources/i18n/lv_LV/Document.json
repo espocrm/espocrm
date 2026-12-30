@@ -4,7 +4,7 @@
         "Details": "Detalizējums"
     },
     "fields": {
-        "name": "Vārds",
+        "name": "Nosaukums",
         "status": "Statuss",
         "file": "Fails",
         "type": "Tips",
@@ -18,7 +18,7 @@
         "accounts": "Konti",
         "opportunities": "Iespējas",
         "folder": "Mape",
-        "leads": "Potenciālais klients",
+        "leads": "Potenciālie klienti",
         "contacts": "Kontakti"
     },
     "options": {

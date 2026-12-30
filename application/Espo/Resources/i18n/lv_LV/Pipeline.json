@@ -1,12 +1,12 @@
 {
     "labels": {
-        "Create Pipeline": "Izveidot cauruļvadu"
+        "Create Pipeline": "Izveidot konveijeru"
     },
     "fields": {
-        "order": "Pasūtījums",
+        "order": "Secība",
         "status": "Stāvoklis",
-        "entityType": "Objekta tips",
-        "field": "Lauciņš",
+        "entityType": "Vienību tips",
+        "field": "Lauks",
         "isAvailableForAll": "Pieejams visiem",
         "color": "Krāsa"
     },

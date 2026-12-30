@@ -6,8 +6,8 @@
         "duration": "Ilgums",
         "status": "Statuss",
         "reminders": "Atgādinājumi",
-        "dateStartDate": "Datums Sākums (visu dienu)",
-        "dateEndDate": "Beigu datums (visu dienu)",
+        "dateStartDate": "Sākuma datums (visa diena)",
+        "dateEndDate": "Beigu datums (visa diena)",
         "isAllDay": "Vai ir visas dienas"
     },
     "links": {

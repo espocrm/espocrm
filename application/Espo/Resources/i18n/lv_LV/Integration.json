@@ -10,9 +10,6 @@
         "scoreThreshold": "Rezultātu slieksnis",
         "mapId": "Kartes ID"
     },
-    "titles": {
-        "GoogleMaps": "\"Google Maps\""
-    },
     "messages": {
         "selectIntegration": "Atlasīt integrāciju no izvēlnes.",
         "noIntegrations": "Neviena integrācija nav pieejama."

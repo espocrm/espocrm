@@ -1,13 +1,13 @@
 {
     "fields": {
-        "name": "Vārds/nosaukums",
+        "name": "Nosaukums",
         "status": "Statuss",
         "body": "Pamatteksts",
         "subject": "Tēma",
         "attachments": "Pielikumi",
-        "oneOff": "Pa vienam",
+        "oneOff": "Vienreizēja",
         "category": "Kategorija",
-        "insertField": "Vietrāži"
+        "insertField": "Vietturi"
     },
     "labels": {
         "Create EmailTemplate": "Izveidot e-pasta veidni",
@@ -21,7 +21,7 @@
         }
     },
     "messages": {
-        "infoText": "Pieejamās vietzīmes:\n\nTālrunis URL norakstīšanās saitei;\n\n{optOutLink} &#8211; norakstīšanās saite."
+        "infoText": "Pieejamie vietturi:\n\n{optOutUrl} &#8211; abonēšanas atteikuma saites URL;\n\n{optOutLink} &#8211; abonēšanas atteikuma saite."
     },
     "tooltips": {
         "oneOff": "Atzīmējiet, ja šo veidni izmantosiet tikai vienu reizi. Piem., masveida e-pastam."
@@ -33,7 +33,7 @@
         "today": "Šodienas datums",
         "now": "Pašreizējais laiks un datums",
         "currentYear": "Esošais gads",
-        "optOutUrl": "Saites URL, kas paredzēta atteikšanās saitei",
-        "optOutLink": "atrakstīšanās saite"
+        "optOutUrl": "Abonēšanas atteikuma saites URL",
+        "optOutLink": "abonēšanas atteikuma saite"
     }
 }

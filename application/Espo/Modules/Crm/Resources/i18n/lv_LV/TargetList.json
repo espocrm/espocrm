@@ -1,16 +1,16 @@
 {
     "fields": {
-        "name": "Vārds",
+        "name": "Nosaukums",
         "description": "Apraksts",
         "entryCount": "Ierakstu skaits",
-        "optedOutCount": "Neizvēlētais adrešu skaits",
+        "optedOutCount": "Atteikušos skaits",
         "campaigns": "Kampaņas",
         "endDate": "Beigu datums",
-        "targetLists": "Mērķa adresātu saraksts",
+        "targetLists": "Mērķa adresātu saraksti",
         "includingActionList": "Ieskaitot",
         "excludingActionList": "Neieskaitot",
         "targetStatus": "Mērķa adresāta statuss",
-        "isOptedOut": "Nav izvēlēts",
+        "isOptedOut": "Ir atteicies",
         "sourceCampaign": "Avota kampaņa",
         "category": "Kategorija"
     },
@@ -30,14 +30,14 @@
             "Newsletter": "Biļetens"
         },
         "targetStatus": {
-            "Opted Out": "Neizvēlēts ",
+            "Opted Out": "Atteicies",
             "Listed": "Iekļauts sarakstā"
         }
     },
     "labels": {
         "Create TargetList": "Izveidot mērķa adresātu sarakstu",
-        "Opted Out": "Nav izvēlēts",
-        "Cancel Opt-Out": "Atcelt neizvēlētos",
-        "Opt-Out": "Neizvēlēties"
+        "Opted Out": "Atteicies",
+        "Cancel Opt-Out": "Atcelt atteikumu",
+        "Opt-Out": "Atteikties"
     }
 }

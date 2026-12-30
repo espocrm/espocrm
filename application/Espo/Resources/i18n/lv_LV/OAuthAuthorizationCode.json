@@ -1,0 +1,25 @@
+{
+    "fields": {
+        "hash": "Jaucējkods",
+        "status": "Statuss",
+        "client": "Klients",
+        "user": "Lietotājs",
+        "expiresAt": "Derīgs līdz",
+        "redirectUri": "Novirzīšanas URI",
+        "scopes": "Darbības jomas"
+    },
+    "links": {
+        "client": "Klients",
+        "user": "Lietotājs"
+    },
+    "options": {
+        "status": {
+            "Active": "Aktīvs",
+            "Revoked": "Atsaukts",
+            "Expired": "Derīgums beidzies"
+        }
+    },
+    "massActions": {
+        "revoke": "Atsaukt"
+    }
+}

@@ -2,23 +2,23 @@
     "fields": {
         "type": "Tips",
         "validationFailures": "Validācijas neveiksmes",
-        "import": "Importēt",
-        "rowIndex": "Rindu indekss",
-        "exportRowIndex": "Eksporta rindu indekss",
-        "lineNumber": "Līnijas numurs",
-        "exportLineNumber": "Eksporta līnijas numurs",
+        "import": "Importēšana",
+        "rowIndex": "Rindas indekss",
+        "exportRowIndex": "Eksporta rindas indekss",
+        "lineNumber": "Rindas numurs",
+        "exportLineNumber": "Eksporta rindas numurs",
         "row": "Rinda",
-        "entityType": "Vienības veids"
+        "entityType": "Vienības tips"
     },
     "options": {
         "type": {
-            "Validation": "Apstiprināšana",
+            "Validation": "Validācija",
             "Access": "Piekļuve",
             "Not-Found": "Nav atrasts"
         }
     },
     "tooltips": {
-        "lineNumber": "rindas numurs sākotnējā CSV.",
-        "exportLineNumber": "rindas numurs CSV eksportētajā formātā."
+        "lineNumber": "Rindas numurs sākotnējā CSV failā.",
+        "exportLineNumber": "Rindas numurs eksportētajā CSV failā."
     }
 }

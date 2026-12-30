@@ -1,9 +1,9 @@
 {
     "fields": {
-        "name": "Nosaukums/vārds",
+        "name": "Nosaukums",
         "version": "Versija",
         "description": "Apraksts",
-        "isInstalled": "Instalētie",
+        "isInstalled": "Instalēts",
         "checkVersionUrl": "Vietrādis URL jauno versiju esamības pārbaudei"
     },
     "labels": {
@@ -11,7 +11,7 @@
         "Install": "Instalēt"
     },
     "messages": {
-        "uninstalled": "Paplašinājums {name} jau ir atinstalēts",
+        "uninstalled": "Paplašinājums {name} ir atinstalēts",
         "fileExceedsMaxUploadSize": "Faila lielums pārsniedz maksimālo augšupielādes lielumu {maxSize}. Apsveriet iespēju palielināt `post_max_size` vai instalēt paplašinājumu, izmantojot CLI."
     }
 }

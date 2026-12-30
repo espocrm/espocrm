@@ -7,13 +7,14 @@
         "clientId": "Klienta ID",
         "clientSecret": "Klienta noslēpums",
         "authorizationEndpoint": "Autorizācijas galapunkts",
-        "tokenEndpoint": "Žetons Galapunkts",
+        "tokenEndpoint": "Tokena galapunkts",
         "authorizationRedirectUri": "Autorizācijas novirzīšanas URI",
-        "scopes": "Darbības joma",
-        "scopeSeparator": "Darbības jomas atdalītājs",
-        "hasAccessToken": "Ir piekļuves žetons",
+        "scopes": "Darbības jomas",
+        "scopeSeparator": "Darbības jomu atdalītājs",
+        "hasAccessToken": "Ir piekļuves tokens",
         "authorizationPrompt": "Autorizācijas uzvednis",
-        "authorizationParams": "Autorizācijas params"
+        "authorizationParams": "Autorizācijas parametri",
+        "authorizationPkce": "Izmantot PKCE"
     },
     "links": {
         "accounts": "Konti"

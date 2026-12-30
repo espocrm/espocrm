@@ -1,9 +1,9 @@
 {
     "fields": {
-        "title": "Amats",
+        "title": "Virsraksts",
         "dateFrom": "Datums no",
         "dateTo": "Datums līdz",
-        "autorefreshInterval": "Atjaunināšanas intervāls\n",
+        "autorefreshInterval": "Automātiskās atsvaidzināšanas intervāls",
         "displayRecords": "Rādīt ierakstus",
         "isDoubleHeight": "Augstums 2x",
         "mode": "Režīms",
@@ -12,14 +12,14 @@
         "entityType": "Vienību tips",
         "primaryFilter": "Primārais filtrs",
         "boolFilterList": "Papildu filtri",
-        "sortBy": "Pasūtīt pēc",
-        "sortDirection": "Pasūtījuma virziens",
+        "sortBy": "Kārtot pēc",
+        "sortDirection": "Kārtošanas virziens",
         "expandedLayout": "Izkārtojums",
         "skipOwn": "Neparādiet savus ierakstus",
         "dateFilter": "Datumu filtrs",
         "text": "Teksts",
-        "folder": "Mapes",
-        "includeShared": "Iekļaut koplietošanas"
+        "folder": "Mape",
+        "includeShared": "Iekļaut kopīgotos"
     },
     "options": {
         "mode": {

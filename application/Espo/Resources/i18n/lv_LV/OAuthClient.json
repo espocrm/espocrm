@@ -1,0 +1,43 @@
+{
+    "labels": {
+        "Create OAuthClient": "Reģistrēt OAuth klientu"
+    },
+    "fields": {
+        "status": "Statuss",
+        "clientType": "Klienta tips",
+        "identifier": "Klienta ID",
+        "redirectUris": "Novirzīšanas URI",
+        "scopes": "Darbības jomas"
+    },
+    "links": {
+        "secrets": "Klienta noslēpumi"
+    },
+    "options": {
+        "clientType": {
+            "Confidential": "Konfidenciāls",
+            "Public": "Publisks"
+        },
+        "status": {
+            "Active": "Aktīvs",
+            "Inactive": "Neaktīvs"
+        }
+    },
+    "strings": {
+        "allow": "Atļaut piekļuvi",
+        "authorizationCodes": "Autorizācijas kodi",
+        "accessTokens": "Piekļuves tokeni",
+        "refreshTokens": "Atsvaidzināšanas tokeni",
+        "revoke": "Atsaukt"
+    },
+    "scopeDescriptions": {
+        "Global": "Piekļuve visam.",
+        "GlobalAdmin": "Piekļuve visam (izņemot administratīvās iespējas).",
+        "Admin": "Piekļuve administratīvajām iespējām."
+    },
+    "tooltips": {
+        "scopes": "Īpašās darbības jomas:\n\n- `Global` – piešķir visas iespējamās darbības jomas, izņemot Admin.\n- `Admin` – administratīvās iespējas. Attiecas tikai uz administratoriem. Ja administratoram nav šīs darbības jomas, tā administratora iespējas tiks noņemtas."
+    },
+    "messages": {
+        "allowAccessInfo": "**{clientName}** vēlas piekļūt lietotnei **{applicationName}** kā *{username}*. Piešķirot piekļuvi, jūs atļausiet {clientName} piekļūt tālāk norādītajām darbības jomām."
+    }
+}

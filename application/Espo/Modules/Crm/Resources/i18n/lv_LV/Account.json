@@ -1,6 +1,6 @@
 {
     "fields": {
-        "name": "Nosaukums/vārds",
+        "name": "Nosaukums",
         "emailAddress": "E-pasts",
         "website": "Vietne",
         "phoneNumber": "Tālrunis",
@@ -10,7 +10,7 @@
         "sicCode": "SIC kods",
         "industry": "Nozare",
         "type": "Tips",
-        "contactRole": "Nosaukums/amats",
+        "contactRole": "Amats",
         "contactIsInactive": "Neaktīvs",
         "campaign": "Kampaņa",
         "targetLists": "Mērķa adresātu saraksti",
@@ -28,7 +28,7 @@
         "tasksPrimary": "Uzdevumi (izvērsts)",
         "emailsPrimary": "E-pasti (izvērsts)",
         "targetLists": "Mērķa adresātu saraksti",
-        "campaignLogRecords": "Kampaņu reģistri",
+        "campaignLogRecords": "Kampaņas reģistrs",
         "campaign": "Kampaņa",
         "portalUsers": "Portāla lietotāji",
         "originalLead": "Oriģinālais potenciālā klienta ieraksts"
@@ -95,7 +95,7 @@
     },
     "labels": {
         "Create Account": "Izveidot kontu",
-        "Copy Billing": "Kopēt norēķinus",
+        "Copy Billing": "Kopēt norēķinu adresi",
         "Set Primary": "Iestatīt kā primāro"
     },
     "presetFilters": {

@@ -1,10 +1,10 @@
 {
     "fields": {
         "from": "No",
-        "to": "Līdz",
+        "to": "Kam",
         "subject": "Tēma",
         "bodyContains": "Pamatteksts satur",
-        "bodyContainsAll": "Ķermenis satur visu",
+        "bodyContainsAll": "Pamatteksts satur visu",
         "action": "Darbība",
         "isGlobal": "Ir globāls",
         "emailFolder": "Mape",
@@ -13,7 +13,7 @@
         "skipNotification": "Izlaist paziņojumu"
     },
     "links": {
-        "emailFolder": "Mapes",
+        "emailFolder": "Mape",
         "groupEmailFolder": "Grupas e-pasta mape"
     },
     "labels": {
@@ -29,12 +29,12 @@
         }
     },
     "tooltips": {
-        "name": "Dot filtriem aprakstošo nosaukumu.",
-        "subject": "Izmantojiet aizstājējzīmi *:\n\n * `teksts*` - sākas ar tekstu,\n * `*text*` - satur tekstu,\n * `*text` - beidzas ar tekstu.",
-        "bodyContains": "E-pasta pamatteksts satur jebkuru no norādītajiem vārdiem vai frāzēm",
-        "bodyContainsAll": "E-pasta ķermenī ir iekļauti visi norādītie vārdi vai frāzes.",
-        "from": "E-pasti tiek sūtīti no norādītās adreses. Ja nav nepieciešams, atstājiet neaizpildītu. Varat izmantot aizstājējzīmi *.",
-        "to": "E-pasti tiek sūtīti uz norādīto adresi. Ja nav nepieciešams, atstājiet neaizpildītu. Varat izmantot aizstājējzīmi *.",
+        "name": "Piešķiriet filtram aprakstošu nosaukumu.",
+        "subject": "Izmantojiet aizstājējzīmi (`*`):\n\n * `text*` – sākas ar tekstu\n * `*text*` – satur tekstu\n * `*text` – beidzas ar tekstu",
+        "bodyContains": "E-pasta pamatteksts satur jebkuru no norādītajiem vārdiem vai frāzēm.",
+        "bodyContainsAll": "E-pasta pamatteksts satur visus norādītos vārdus vai frāzes.",
+        "from": "Tiks filtrēti e-pasti, kas nosūtīti no norādītās adreses. Ja nav nepieciešams, atstājiet neaizpildītu. Varat izmantot aizstājējzīmi (`*`).",
+        "to": "Tiks filtrēti e-pasti, kas nosūtīti uz norādīto adresi. Ja nav nepieciešams, atstājiet neaizpildītu. Varat izmantot aizstājējzīmi (`*`).",
         "isGlobal": "Attiecina šo filtru uz visiem sistēmā ienākošajiem e-pastiem."
     }
 }

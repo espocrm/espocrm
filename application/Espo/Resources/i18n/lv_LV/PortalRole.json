@@ -1,7 +1,7 @@
 {
     "fields": {
-        "exportPermission": "Eksportēt atļauju",
-        "massUpdatePermission": "Masu atjaunināšanas atļauja",
+        "exportPermission": "Eksportēšanas atļauja",
+        "massUpdatePermission": "Masveida atjaunināšanas atļauja",
         "data": "Dati",
         "fieldData": "Lauka dati"
     },
@@ -13,5 +13,8 @@
         "Create PortalRole": "Izveidot lomu portālā",
         "Scope Level": "Tvēruma līmenis",
         "Field Level": "Lauka līmenis"
+    },
+    "messages": {
+        "cannotRemoveWithUsers": "Lomu nevar dzēst, jo tai ir lietotāji."
     }
 }

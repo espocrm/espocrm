@@ -1,25 +1,25 @@
 {
     "fields": {
-        "name": "Vārds",
+        "name": "Nosaukums",
         "status": "Statuss",
         "storeSentEmails": "Uzglabāt nosūtītos e-pastus",
-        "startAt": "Datums no",
-        "fromAddress": "No adreses",
+        "startAt": "Sākuma datums",
+        "fromAddress": "Sūtītāja adrese",
         "fromName": "Sūtītāja vārds",
         "replyToAddress": "Atbildēt uz adresi",
-        "replyToName": "Atbildēt vārdam",
+        "replyToName": "Atbildes vārds",
         "campaign": "Kampaņa",
         "emailTemplate": "E-pasta veidne",
         "inboundEmail": "E-pasta konts",
-        "targetLists": "Mērķa adresātu saraksts",
-        "excludingTargetLists": "Neiekļaujamo mērķa adresātu saraksts",
-        "optOutEntirely": "Neizvēlēties nevienu",
+        "targetLists": "Mērķa adresātu saraksti",
+        "excludingTargetLists": "Neiekļaujamie mērķa adresātu saraksti",
+        "optOutEntirely": "Pilnībā atteikties no saņemšanas",
         "smtpAccount": "SMTP konts"
     },
     "links": {
-        "targetLists": "Mērķa adresātu saraksts",
-        "excludingTargetLists": "Neiekļaujamo mērķa adresātu saraksts",
-        "queueItems": "Likt pozīciju rindā",
+        "targetLists": "Mērķa adresātu saraksti",
+        "excludingTargetLists": "Neiekļaujamie mērķa adresātu saraksti",
+        "queueItems": "Rindas pozīcijas",
         "campaign": "Kampaņa",
         "emailTemplate": "E-pasta veidne",
         "inboundEmail": "E-pasta konts"
@@ -43,10 +43,10 @@
     },
     "messages": {
         "selectAtLeastOneTarget": "Atlasīt vismaz vienu mērķa adresātu.",
-        "testSent": "Testa e-pastu(s) paredzēts nosūtīt"
+        "testSent": "Testa e-pastam(-iem) vajadzētu būt nosūtītam(-iem)"
     },
     "tooltips": {
-        "optOutEntirely": "Atrakstījušos saņēmēju e-pasta adreses tiks atzīmētas kā neizvēlētās un uz tām masveida e-pasti vairs netiks sūtīti.",
+        "optOutEntirely": "Atrakstījušos saņēmēju e-pasta adreses tiks atzīmētas kā atteikušās un uz tām masveida e-pasti vairs netiks sūtīti.",
         "targetLists": "Mērķa adresāti, kam jāsaņem ziņojumi.",
         "excludingTargetLists": "Mērķa adresāti, kam nav jāsaņem ziņojumi.",
         "storeSentEmails": "E-pasti tiks uzglabāti CRM sistēmā."

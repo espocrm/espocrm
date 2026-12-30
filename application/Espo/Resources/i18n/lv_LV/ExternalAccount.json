@@ -1,7 +1,7 @@
 {
     "labels": {
         "Connect": "Savienot",
-        "Disconnect": "Atvienojiet",
+        "Disconnect": "Atvienot",
         "Disconnected": "Atvienots",
         "Connected": "Savienots"
     },

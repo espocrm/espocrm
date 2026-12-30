@@ -2,7 +2,7 @@
     "fields": {
         "post": "Publicējums",
         "attachments": "Pielikumi",
-        "targetType": "Mērķa",
+        "targetType": "Mērķis",
         "teams": "Grupas",
         "users": "Lietotāji",
         "portals": "Portāli",
@@ -23,31 +23,33 @@
     },
     "options": {
         "targetType": {
+            "self": "Sev",
             "users": "Lietotāji",
-            "teams": "Komandas",
+            "teams": "Grupas",
             "all": "Visi iekšējie lietotāji",
             "portals": "Portāla lietotāji"
         },
         "type": {
             "Post": "Publicējums",
             "Create": "Izveidot",
-            "CreateRelated": "Izveidot",
+            "CreateRelated": "Izveidot saistīto",
             "Update": "Atjaunināt",
             "Status": "Statuss",
             "Assign": "Piešķirt",
             "Relate": "Saistīt",
-            "Unrelate": "Atcelt",
-            "EmailReceived": "Saņemtais e-pasts",
-            "EmailSent": "Nosūtītais e-pasta vēstule"
+            "Unrelate": "Atsaistīt",
+            "EmailReceived": "Saņemts e-pasts",
+            "EmailSent": "Nosūtīts e-pasts"
         }
     },
     "labels": {
-        "View Posts": "Pārskatīt ziņas",
+        "View Posts": "Skatīt publicējumus",
         "View Attachments": "Skatīt pielikumus",
         "View Activity": "Apskatīt darbību",
-        "Unpin": "Atvienojiet",
+        "Pin": "Piespraust",
+        "Unpin": "Atspraust",
         "Pinned": "Piesprausts",
-        "Quote Reply": "Atbildēt uz citātu"
+        "Quote Reply": "Atbildēt ar citātu"
     },
     "messages": {
         "writeMessage": "Šeit ierakstiet ziņojumu",
@@ -60,6 +62,6 @@
         "related": "Saistīts"
     },
     "otherFields": {
-        "to": "Uz"
+        "to": "Kam"
     }
 }

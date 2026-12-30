@@ -6,7 +6,7 @@
         "record": "Valūta",
         "baseCode": "Bāze",
         "date": "Datums",
-        "rate": "Vērtējums",
+        "rate": "Kurss",
         "number": "Skaitlis"
     },
     "links": {
