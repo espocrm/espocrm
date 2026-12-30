@@ -24,5 +24,8 @@
         "layoutSet": "Bietet die Möglichkeit, von den Standard-Layouts abweichende Layouts zu haben. Der Layout-Satz wird auf Benutzer angewendet, die dieses Team als Standardteam festgelegt haben.",
         "roles": "Zugriffsrollen. Benutzer dieses Teams erhalten die Zugriffskontrollrechte aus den angegebenen Rollen.",
         "positionList": "Verfügbare Positionen in diesem Team. Zum Beispiel Verkäufer, Manager usw."
+    },
+    "messages": {
+        "cannotRemoveWithUsers": "Das Team kann nicht entfernt werden, da ihm Benutzer zugeordnet sind."
     }
 }

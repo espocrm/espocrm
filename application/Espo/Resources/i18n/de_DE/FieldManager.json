@@ -36,7 +36,7 @@
         "dateDefault": {
             "": "keine",
             "javascript: return this.dateTime.getToday();": "Heute",
-            "javascript: return this.dateTime.getDateShiftedFromToday(1, 'days');": "+1 Tage",
+            "javascript: return this.dateTime.getDateShiftedFromToday(1, 'days');": "+1 Tag",
             "javascript: return this.dateTime.getDateShiftedFromToday(2, 'days');": "+2 Tage",
             "javascript: return this.dateTime.getDateShiftedFromToday(3, 'days');": "+3 Tage",
             "javascript: return this.dateTime.getDateShiftedFromToday(4, 'days');": "+4 Tage",
@@ -104,7 +104,7 @@
         "maxCount": "Maximale Anzahl an auswählbaren Werten.",
         "displayAsList": "Jeder Wert in eine neue Zeile.",
         "optionsVarchar": "Eine Liste mit Werten zur Autovervollständigung.",
-        "currencyDecimal": "Verwenden Sie den DB-Typ Dezimal. In der Anwendung werden die Werte als Strings dargestellt. Überprüfen Sie diesen Parameter, wenn Präzision erforderlich ist.",
+        "currencyDecimal": "Verwenden Sie den DB-Typ Dezimal. In der Anwendung werden die Werte als Strings dargestellt. Aktivieren Sie diesen Parameter, wenn Präzision erforderlich ist.",
         "optionsReference": "Wiederverwendung von Optionen aus einem anderen Feld.",
         "readOnlyAfterCreate": "Der Feldwert kann beim Anlegen eines neuen Datensatzes angegeben werden. Danach wird das Feld schreibgeschützt. Es kann weiterhin durch Formeln berechnet werden.",
         "linkReadOnly": "Der Feldwert kann nicht vom Benutzer angegeben werden. Er kann aber durch eine Formel berechnet werden.\n\nAußerdem wird die Möglichkeit, einen Bezugsdatensatz aus Beziehungspaneelen zu erstellen, deaktiviert.",
@@ -165,7 +165,7 @@
         "foreign": "Ein Feld eines Bezugsdatensatzes. Schreibgeschützt.",
         "link": "Ein Datensatz, der durch eine Belongs-To-Beziehung (Viele-zu-Eins- oder Eins-zu-Eins-Beziehung) verknüpft ist.",
         "linkParent": "Ein Datensatz, der über eine „Belongs-To-Parent”-Beziehung verknüpft ist. Kann von verschiedenen Entitätstypen sein.",
-        "linkMultiple": "Eine Gruppe von Datensätzen, die durch Mehrfachbeziehungen (n:n oder 1:n) verknüpft sind. Nicht alle Beziehungen haben ihre Mehrfachlinks-Felder. Nur diejenigen, bei denen die Option \"Mehrere Felder verknüpfen\" aktiviert ist.",
+        "linkMultiple": "Eine Gruppe von Datensätzen, die durch Mehrfachbeziehungen (n:n oder 1:n) verknüpft sind. Nicht alle Beziehungen haben ihre Mehrfachlinks-Felder. Nur diejenigen, bei denen die Option \"Mehrfachlinks-Feld\" aktiviert ist.",
         "urlMultiple": "Mehrere Weblinks.",
         "decimal": "Eine Dezimalzahl mit Festkomma-Genauigkeit."
     },
@@ -174,7 +174,7 @@
         "fieldAlreadyExists": "Das Feld '{field}' existiert bereits in '{entityType}'.",
         "linkWithSameNameAlreadyExists": "Verknüpfung mit dem Namen '{field}' existiert bereits in '{entityType}'.",
         "confirmRemove": "Sind Sie sicher, dass Sie das Feld *{field}* entfernen wollen?\n\nDurch das Entfernen von Feldern werden keine Daten aus der Datenbank entfernt. Die Daten werden aus der Datenbank entfernt, wenn Sie einen Hard Rebuild durchführen.",
-        "fieldCreatedAddToLayouts": "Feld wurde erstellt. Jetzt können Sie es zu [layouts]({link}) hinzufügen",
+        "fieldCreatedAddToLayouts": "Feld wurde erstellt. Jetzt können Sie es zu [Layouts]({link}) hinzufügen",
         "namingFieldLinkConflict": "Der Name '{field}' steht im Konflikt mit dem Link."
     },
     "otherFields": {

@@ -22,7 +22,7 @@
         "budgetConverted": "Budget (umgerechnet)",
         "contactsTemplate": "Kontaktvorlage",
         "leadsTemplate": "Interessentenvorlage",
-        "accountsTemplate": "Kontenvorlage",
+        "accountsTemplate": "Firmenvorlage",
         "usersTemplate": "Benutzervorlage",
         "mailMergeOnlyWithAddress": "Datensätze ohne gefüllte Adresse überspringen",
         "optedInCount": "Opt-In gesetzt",
@@ -40,7 +40,7 @@
         "trackingUrls": "Tracking URLs",
         "contactsTemplate": "Kontaktvorlage",
         "leadsTemplate": "Interessentenvorlage",
-        "accountsTemplate": "Kontenvorlage",
+        "accountsTemplate": "Firmenvorlage",
         "usersTemplate": "Benutzervorlage"
     },
     "options": {
@@ -71,7 +71,7 @@
         "Email Templates": "E-Mail Vorlagen",
         "Unsubscribe again": "Abmelden",
         "Subscribe again": "Anmelden",
-        "Create Target List": "Interessentenliste erstellen",
+        "Create Target List": "Kontaktliste erstellen",
         "Mail Merge": "Serienbrief",
         "Generate Mail Merge PDF": "Serienbrief-PDF generieren"
     },

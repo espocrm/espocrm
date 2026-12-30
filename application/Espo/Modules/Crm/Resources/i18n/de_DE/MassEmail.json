@@ -37,7 +37,7 @@
     "labels": {
         "Create MassEmail": "Massen E-Mail erstellen",
         "Send Test": "Test senden",
-        "System SMTP": "SMTP-System",
+        "System SMTP": "System-SMTP",
         "system": "System",
         "group": "Gruppe"
     },

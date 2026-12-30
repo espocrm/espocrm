@@ -54,7 +54,9 @@
         "create": "Erstellen"
     },
     "messages": {
-        "changesAfterClearCache": "Alle Änderungen werden erst nach Leeren des Caches wirksam."
+        "changesAfterClearCache": "Alle Änderungen werden erst nach Leeren des Caches wirksam.",
+        "cannotRemoveWithUsers": "Die Rolle kann nicht entfernt werden, da ihr Benutzer zugeordnet sind.",
+        "cannotRemoveWithTeams": "Die Rolle kann nicht entfernt werden, da ihr Teams zugeordnet sind."
     },
     "tooltips": {
         "dataPrivacyPermission": "Ermöglicht die Anzeige und Löschung von personenbezogenen Daten.",

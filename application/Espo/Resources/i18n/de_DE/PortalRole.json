@@ -13,5 +13,8 @@
         "massUpdatePermission": "Berechtigung: Massenänderungen",
         "data": "Daten",
         "fieldData": "Felddaten"
+    },
+    "messages": {
+        "cannotRemoveWithUsers": "Die Rolle kann nicht entfernt werden, da ihr Benutzer zugeordnet sind."
     }
 }

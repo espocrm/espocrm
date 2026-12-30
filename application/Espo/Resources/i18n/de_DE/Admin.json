@@ -41,7 +41,7 @@
         "Upgraded successfully": "Erfolgreich aktualisiert",
         "Installed successfully": "Erfolgreich installiert",
         "Ready for upgrade": "Bereit für Aktualisierung",
-        "Run Upgrade": "Aktualisierung duchführen",
+        "Run Upgrade": "Aktualisierung durchführen",
         "Install": "Installieren",
         "Ready for installation": "Bereit für Installation",
         "Uninstalling...": "Deinstalliere...",
@@ -190,7 +190,7 @@
         "typeList": "Typenliste",
         "lengthOfCut": "Angezeigte Textlänge",
         "sourceList": "Quellenliste",
-        "tooltipText": "Tooltip Text",
+        "tooltipText": "Tooltip-Text",
         "prefix": "Prefix",
         "nextNumber": "Nächste Nummer",
         "padLength": "Länge auffüllen",
@@ -232,7 +232,7 @@
         "copyToClipboard": "\"In Zwischenablage kopieren\"-Schaltfläche",
         "rows": "Maximale Anzahl an Reihen",
         "readOnlyAfterCreate": "Schreibgeschützt nach Erstellung",
-        "createButton": "Schaltfläche erstellen",
+        "createButton": "Schaltfläche \"Erstellen\" anzeigen",
         "autocompleteOnEmpty": "Autovervollständigung bei leerer Eingabe",
         "relateOnImport": "Beim Import verknüpfen",
         "aclScope": "ACL Geltungsbereich",
@@ -258,7 +258,7 @@
         "selectExtensionPackage": "Erweiterungspaket auswählen",
         "extensionInstalled": "Erweiterung {name} {version} wurde installiert.",
         "installExtension": "Erweiterung {name} {version} ist bereit für die Installation",
-        "upgradeBackup": "Wie empfehlen VOR einer Aktualisierung die EspoCRM Dateien sowie die Datenbank zu sichern.",
+        "upgradeBackup": "Wir empfehlen, VOR einer Aktualisierung die EspoCRM Dateien sowie die Datenbank zu sichern.",
         "thousandSeparatorEqualsDecimalMark": "Das Tausendertrennzeichen und das Dezimaltrennzeichen können nicht gleich sein.",
         "userHasNoEmailAddress": "Der Benutzer hat keine E-Mail Adresse.",
         "uninstallConfirmation": "Möchten Sie die Erweiterung wirklich deinstallieren?",
@@ -270,7 +270,7 @@
         "upgradeInfo": "Lesen Sie in der [Dokumentation]({url}) nach, wie Sie Ihre EspoCRM-Instanz aktualisieren können.",
         "upgradeRecommendation": "Diese Art der Aktualisierung wird nicht empfohlen. Es ist besser, ein Upgrade per CLI durchzuführen.",
         "newVersionIsAvailable": "Es ist eine neue EspoCRM-Version {latestVersion} verfügbar. Bitte folgen Sie den [Instruktionen](https://www.espocrm.com/documentation/administration/upgrading/), um Ihre Instanz zu aktualisieren.",
-        "formulaFunctions": "Weitere Funktionen finden Sie in [documentation]({documentationUrl}).",
+        "formulaFunctions": "Weitere Funktionen finden Sie in der [Dokumentation]({documentationUrl}).",
         "rebuildRequired": "Sie müssen Rebuild aus CLI ausführen.",
         "cronIsDisabled": "Cron ist deaktiviert, die Anwendung ist nicht voll funktionsfähig. Aktivieren Sie Cron in den [Einstellungen](#Admin/settings).",
         "cacheIsDisabled": "Wenn der Cache deaktiviert ist, wird die Anwendung langsam laufen. Aktivieren Sie den Cache in den [Einstellungen](#Admin/settings).",
@@ -342,7 +342,7 @@
         },
         "labelType": {
             "state": "Zustand",
-            "regular": "Normalerweise"
+            "regular": "Normal"
         },
         "capture": {
             "user": "Benutzer",
@@ -360,7 +360,7 @@
         "host": "Hostname",
         "dbname": "Datenbankname",
         "user": "Benutzername",
-        "writable": "Überschreibbar",
+        "writable": "Beschreibbar",
         "readable": "Lesbar",
         "requiredMariadbVersion": "MariaDB Version",
         "requiredPostgresqlVersion": "PostgreSQL Version"

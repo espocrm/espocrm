@@ -39,16 +39,16 @@
         "smtpAuthMechanism": "SMTP-Auth-Mechanismus",
         "security": "Sicherheit",
         "groupEmailFolder": "E-Mail Gruppenordner",
-        "connectedAt": "Verbunden mit",
+        "connectedAt": "Verbunden am",
         "excludeFromReply": "Von Antwort ausschließen",
         "isSystem": "Ist System"
     },
     "tooltips": {
         "reply": "Benachrichtigt die Absender von E-Mails, dass ihre Nachrichten empfangen wurden.\n\n Nur eine E-Mail pro Empfänger wird in einem bestimmten Zeitraum versendet, um eine Endlosschleife zu verhindern.",
         "caseDistribution": "Wie Fälle zugewiesen werden. Entweder direkt dem Benutzer oder im Team.",
-        "assignToUser": "Benutzerfälle werden zugewiesen.",
-        "team": "Teamfälle werden zugewiesen.",
-        "teams": "E-Mails des Teams werden zugewiesen.",
+        "assignToUser": "Benutzer, dem Fälle zugewiesen werden.",
+        "team": "Team, dem Fälle zugewiesen werden.",
+        "teams": "Teams, denen E-Mails zugewiesen werden.",
         "addAllTeamUsers": "E-Mails werden im Posteingang aller Benutzer bestimmter Teams angezeigt.",
         "targetUserPosition": "Bestimmen Sie die Position der Benutzer, die Fälle zugewiesen bekommen.",
         "monitoredFolders": "Mehrere Ordner sollten durch ein Komma getrennt sein.",
@@ -101,6 +101,6 @@
     },
     "messages": {
         "couldNotConnectToImap": "Kann keine Verbindung zum IMAP Server herstellen",
-        "imapNotConnected": "Konnte keine Verbindung zum Gruppen-[IMAP account](#InboundEmail/view/{id}) herstellen."
+        "imapNotConnected": "Konnte keine Verbindung zum Gruppen-[IMAP-Konto](#InboundEmail/view/{id}) herstellen."
     }
 }

@@ -22,6 +22,6 @@
         "revoke": "Widerrufen"
     },
     "messages": {
-        "massRevokeDone": "{count} wiederufen"
+        "massRevokeDone": "{count} widerrufen"
     }
 }

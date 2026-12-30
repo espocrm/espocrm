@@ -2,7 +2,7 @@
     "fields": {
         "name": "Name",
         "description": "Beschreibung",
-        "entryCount": "Eingabezähler",
+        "entryCount": "Anzahl der Einträge",
         "campaigns": "Kampagnen",
         "endDate": "Enddatum",
         "targetLists": "Kontaktlisten",
@@ -11,7 +11,7 @@
         "optedOutCount": "gesetzte Opt-Out Anzahl",
         "targetStatus": "Zielstatus",
         "isOptedOut": "Ist Opt-Out gesetzt",
-        "sourceCampaign": "Kampagnenquelle",
+        "sourceCampaign": "Quellkampagne",
         "category": "Kategorie"
     },
     "links": {

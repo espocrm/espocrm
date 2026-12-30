@@ -4,9 +4,9 @@
         "validationFailures": "Validierungsfehler",
         "import": "Import",
         "rowIndex": "Zeilenindex",
-        "exportRowIndex": "Exportiere Zeilenindex",
+        "exportRowIndex": "Zeilenindex im Export",
         "lineNumber": "Zeilennummer",
-        "exportLineNumber": "Exportiere Zeilennummer",
+        "exportLineNumber": "Zeilennummer im Export",
         "row": "Zeile",
         "entityType": "Entitätstyp"
     },
