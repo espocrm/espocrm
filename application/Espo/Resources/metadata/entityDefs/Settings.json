@@ -878,6 +878,9 @@
         },
         "smsProvider": {
             "type": "enum",
+            "validatorClassNameList": [
+                "Espo\\Classes\\FieldValidators\\Settings\\SmsProvider\\Valid"
+            ],
             "view": "views/settings/fields/sms-provider"
         },
         "workingTimeCalendar": {
@@ -989,6 +992,9 @@
         },
         "pdfEngine": {
             "type": "enum",
+            "validatorClassNameList": [
+                "Espo\\Classes\\FieldValidators\\Settings\\PdfEngine\\Valid"
+            ],
             "view": "views/settings/fields/pdf-engine"
         },
         "quickSearchFullTextAppendWildcard": {
