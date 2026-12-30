@@ -92,7 +92,7 @@
         "2005": "Неизвестный MySQL сервер",
         "Bad init Permission": "В доступе к каталогу \"{*}\" отказано. Пожалуйста, установите 775 для \"{*}\" или просто выполните эту команду в терминале <pre><b>{C}</b></pre> Операция запрещена? Попробуйте это: {CSU}",
         "Some errors occurred!": "Произошло несколько ошибок!",
-        "phpVersion": "Установленная версия PHP не поддерживается EspoCRM, обновите РНР по крайней мере до версии {MinVersion}",
+        "phpVersion": "Установленная версия PHP не поддерживается EspoCRM, обновите РНР по крайней мере до версии {minVersion}",
         "requiredMysqlVersion": "Установленная версия MySQL не поддерживается EspoCRM, обновите MySQL по крайней мере до версии {minVersion}",
         "requiredMariadbVersion": "Ваша версия MariaDB не поддерживается EspoCRM, пожалуйста, обновите MariaDB хотя бы к {minVersion}",
         "The PHP extension was not found...": "Ошибка PHP: расширение <b>{extName}</b> не найдено.",

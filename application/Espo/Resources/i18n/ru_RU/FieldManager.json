@@ -169,12 +169,12 @@
         "linkMultiple": "Набор записей, связанных через отношения Has-Many (много-ко-многим или один-ко-многим). Не все отношения имеют поля с типом Link-Multiple. Только те, в которых включен параметр(ы) Link-Multiple."
     },
     "messages": {
-        "fieldCreatedAddToLayouts": "Поле создано. Теперь вы можете добавить его в [layouts]({ссылка})",
+        "fieldCreatedAddToLayouts": "Поле создано. Теперь вы можете добавить его в [layouts]({link})",
         "confirmRemove": "Вы уверены, что хотите удалить поле *{field}*?\n\nУдаление поля не приводит к удалению данных из базы данных. Данные из базы данных будут удалены, если вы выполните жесткую перестройку.",
         "fieldNameIsNotAllowed": "Имя поля '{field}' недопустимо.",
         "fieldAlreadyExists": "Поле '{field}' уже существует в '{entityType}'.",
         "linkWithSameNameAlreadyExists": "Ссылка с именем '{field}' уже существует в '{entityType}'.",
-        "namingFieldLinkConflict": "Имя '{поле}' конфликтует со ссылкой."
+        "namingFieldLinkConflict": "Имя '{field}' конфликтует со ссылкой."
     },
     "otherFields": {
         "attributes": "Атрибуты"
