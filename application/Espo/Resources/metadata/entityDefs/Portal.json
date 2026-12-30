@@ -34,6 +34,9 @@
         },
         "tabList": {
             "type": "array",
+            "validatorClassNameList": [
+                "Espo\\Classes\\FieldValidators\\Settings\\TabList\\Valid"
+            ],
             "view": "views/portal/fields/tab-list",
             "validationList": [
                 "array",
@@ -109,6 +112,9 @@
         },
         "dashboardLayout": {
             "type": "jsonArray",
+            "validatorClassNameList": [
+                "Espo\\Classes\\FieldValidators\\Settings\\DashboardLayout\\Valid"
+            ],
             "view": "views/settings/fields/dashboard-layout"
         },
         "dashletsOptions": {
