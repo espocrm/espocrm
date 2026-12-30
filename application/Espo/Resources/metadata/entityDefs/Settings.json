@@ -129,11 +129,17 @@
         "dateFormat": {
             "type": "enum",
             "default": "DD.MM.YYYY",
+            "validatorClassNameList": [
+                "Espo\\Classes\\FieldValidators\\Settings\\DateFormat\\Valid"
+            ],
             "view": "views/settings/fields/date-format"
         },
         "timeFormat": {
             "type": "enum",
             "default": "HH:mm",
+            "validatorClassNameList": [
+                "Espo\\Classes\\FieldValidators\\Settings\\TimeFormat\\Valid"
+            ],
             "view": "views/settings/fields/time-format"
         },
         "weekStart": {
@@ -163,6 +169,12 @@
         },
         "decimalMark": {
             "type": "varchar",
+            "validatorClassNameList": [
+                "Espo\\Classes\\FieldValidators\\Settings\\DecimalMark\\Valid"
+            ],
+            "validationDependsOnFieldList": [
+                "thousandSeparator"
+            ],
             "default": ".",
             "required": true,
             "maxLength": 1,
@@ -176,19 +188,28 @@
             "default": ["USD", "EUR"],
             "required": true,
             "view": "views/settings/fields/currency-list",
-            "tooltip": true
+            "tooltip": true,
+            "validatorClassNameList": [
+                "Espo\\Classes\\FieldValidators\\Settings\\CurrencyList\\Valid"
+            ]
         },
         "defaultCurrency": {
             "type": "enum",
             "default": "USD",
             "required": true,
+            "validatorClassNameList": [
+                "Espo\\Classes\\FieldValidators\\Settings\\DefaultCurrency\\Valid"
+            ],
             "view": "views/settings/fields/default-currency"
         },
         "baseCurrency": {
             "type": "enum",
             "default": "USD",
             "required": true,
-            "view": "views/settings/fields/default-currency"
+            "view": "views/settings/fields/default-currency",
+            "validatorClassNameList": [
+                "Espo\\Classes\\FieldValidators\\Settings\\DefaultCurrency\\Valid"
+            ]
         },
         "currencyRates": {
             "type": "base"
@@ -204,6 +225,9 @@
         },
         "outboundEmailFromAddress": {
             "type": "varchar",
+            "validatorClassNameList": [
+                "Espo\\Classes\\FieldValidators\\Settings\\OutboundEmailFromAddress\\Valid"
+            ],
             "default": "crm@example.com",
             "tooltip": true,
             "view": "views/settings/fields/outbound-email-from-address"
@@ -211,11 +235,17 @@
         "emailAddressLookupEntityTypeList": {
             "type": "multiEnum",
             "tooltip": true,
+            "validatorClassNameList": [
+                "Espo\\Classes\\FieldValidators\\Settings\\EntityTypeList\\Valid"
+            ],
             "view": "views/settings/fields/email-address-lookup-entity-type-list"
         },
         "emailAddressSelectEntityTypeList": {
             "type": "multiEnum",
             "tooltip": true,
+            "validatorClassNameList": [
+                "Espo\\Classes\\FieldValidators\\Settings\\EntityTypeList\\Valid"
+            ],
             "view": "views/settings/fields/email-address-lookup-entity-type-list"
         },
         "smtpServer": {
@@ -244,6 +274,9 @@
         },
         "tabList": {
             "type": "array",
+            "validatorClassNameList": [
+                "Espo\\Classes\\FieldValidators\\Settings\\TabList\\Valid"
+            ],
             "view": "views/settings/fields/tab-list",
             "validationList": [
                 "array",
@@ -256,6 +289,9 @@
         "quickCreateList": {
             "type": "array",
             "translation": "Global.scopeNames",
+            "validatorClassNameList": [
+                "Espo\\Classes\\FieldValidators\\Settings\\EntityTypeList\\Valid"
+            ],
             "view": "views/settings/fields/quick-create-list"
         },
         "language": {
@@ -270,14 +306,20 @@
         "globalSearchEntityList": {
             "type": "multiEnum",
             "translation": "Global.scopeNames",
+            "validatorClassNameList": [
+                "Espo\\Classes\\FieldValidators\\Settings\\EntityTypeList\\Valid"
+            ],
             "view": "views/settings/fields/global-search-entity-list",
             "tooltip": true
         },
         "exportDelimiter": {
             "type": "varchar",
+            "validatorClassNameList": [
+                "Espo\\Classes\\FieldValidators\\Settings\\ExportDelimiter\\Valid"
+            ],
             "default": ",",
             "required": true,
-            "maxLength": 1
+            "maxLength": 2
         },
         "companyLogo": {
             "type": "image"
@@ -285,6 +327,10 @@
         "authenticationMethod": {
             "type": "enum",
             "default": "Espo",
+            "required": true,
+            "validatorClassNameList": [
+                "Espo\\Classes\\FieldValidators\\Settings\\AuthenticationMethod\\Valid"
+            ],
             "view": "views/settings/fields/authentication-method"
         },
         "auth2FA": {
@@ -478,11 +524,17 @@
         "assignmentEmailNotificationsEntityList": {
             "type": "multiEnum",
             "translation": "Global.scopeNamesPlural",
+            "validatorClassNameList": [
+                "Espo\\Classes\\FieldValidators\\Settings\\EntityTypeList\\Valid"
+            ],
             "view": "views/settings/fields/assignment-email-notifications-entity-list"
         },
         "assignmentNotificationsEntityList": {
             "type": "multiEnum",
             "translation": "Global.scopeNamesPlural",
+            "validatorClassNameList": [
+                "Espo\\Classes\\FieldValidators\\Settings\\EntityTypeList\\Valid"
+            ],
             "view": "views/settings/fields/assignment-notifications-entity-list"
         },
         "postEmailNotifications": {
@@ -508,6 +560,9 @@
         "streamEmailNotificationsEntityList": {
             "type": "multiEnum",
             "translation": "Global.scopeNamesPlural",
+            "validatorClassNameList": [
+                "Espo\\Classes\\FieldValidators\\Settings\\EntityTypeList\\Valid"
+            ],
             "view": "views/settings/fields/stream-email-notifications-entity-list",
             "tooltip": true
         },
@@ -517,6 +572,9 @@
         },
         "streamEmailWithContentEntityTypeList": {
             "type": "multiEnum",
+            "validatorClassNameList": [
+                "Espo\\Classes\\FieldValidators\\Settings\\EntityTypeList\\Valid"
+            ],
             "view": "views/settings/fields/stream-email-with-content-entity-type-list"
         },
         "newNotificationCountInTitle": {
@@ -617,6 +675,9 @@
         },
         "dashboardLayout": {
             "type": "jsonArray",
+            "validatorClassNameList": [
+                "Espo\\Classes\\FieldValidators\\Settings\\DashboardLayout\\Valid"
+            ],
             "view": "views/settings/fields/dashboard-layout"
         },
         "dashletsOptions": {
@@ -665,22 +726,34 @@
         },
         "calendarEntityList": {
             "type": "multiEnum",
+            "validatorClassNameList": [
+                "Espo\\Classes\\FieldValidators\\Settings\\EntityTypeList\\Valid"
+            ],
             "view": "views/settings/fields/calendar-entity-list",
             "tooltip": true
         },
         "activitiesEntityList": {
             "type": "multiEnum",
+            "validatorClassNameList": [
+                "Espo\\Classes\\FieldValidators\\Settings\\EntityTypeList\\Valid"
+            ],
             "view": "views/settings/fields/activities-entity-list",
             "tooltip": true
         },
         "historyEntityList": {
             "type": "multiEnum",
+            "validatorClassNameList": [
+                "Espo\\Classes\\FieldValidators\\Settings\\EntityTypeList\\Valid"
+            ],
             "view": "views/settings/fields/history-entity-list",
             "tooltip": true
         },
         "busyRangesEntityList": {
             "type": "multiEnum",
             "tooltip": true,
+            "validatorClassNameList": [
+                "Espo\\Classes\\FieldValidators\\Settings\\EntityTypeList\\Valid"
+            ],
             "view": "views/settings/fields/busy-ranges-entity-list"
         },
         "googleMapsApiKey": {
@@ -812,6 +885,9 @@
         },
         "smsProvider": {
             "type": "enum",
+            "validatorClassNameList": [
+                "Espo\\Classes\\FieldValidators\\Settings\\SmsProvider\\Valid"
+            ],
             "view": "views/settings/fields/sms-provider"
         },
         "workingTimeCalendar": {
@@ -923,6 +999,9 @@
         },
         "pdfEngine": {
             "type": "enum",
+            "validatorClassNameList": [
+                "Espo\\Classes\\FieldValidators\\Settings\\PdfEngine\\Valid"
+            ],
             "view": "views/settings/fields/pdf-engine"
         },
         "quickSearchFullTextAppendWildcard": {

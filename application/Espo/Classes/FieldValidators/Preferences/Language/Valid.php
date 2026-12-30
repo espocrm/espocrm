@@ -33,11 +33,12 @@ use Espo\Core\FieldValidation\Validator;
 use Espo\Core\FieldValidation\Validator\Data;
 use Espo\Core\FieldValidation\Validator\Failure;
 use Espo\Core\Utils\Metadata;
+use Espo\Entities\Portal;
 use Espo\Entities\Preferences;
 use Espo\ORM\Entity;
 
 /**
- * @implements Validator<Preferences>
+ * @implements Validator<Preferences|Portal>
  */
 class Valid implements Validator
 {
@@ -47,7 +48,7 @@ class Valid implements Validator
 
     public function validate(Entity $entity, string $field, Data $data): ?Failure
     {
-        $value = $entity->getLanguage();
+        $value = $entity->get($field);
 
         if ($value === null) {
             return null;

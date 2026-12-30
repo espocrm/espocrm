@@ -2,14 +2,23 @@
     "fields": {
         "timeZone": {
             "type": "enum",
+            "validatorClassNameList": [
+                "Espo\\Classes\\FieldValidators\\Preferences\\TimeZone\\Valid"
+            ],
             "view": "views/preferences/fields/time-zone"
         },
         "dateFormat": {
             "type": "enum",
+            "validatorClassNameList": [
+                "Espo\\Classes\\FieldValidators\\Settings\\DateFormat\\Valid"
+            ],
             "view": "views/preferences/fields/date-format"
         },
         "timeFormat": {
             "type": "enum",
+            "validatorClassNameList": [
+                "Espo\\Classes\\FieldValidators\\Settings\\TimeFormat\\Valid"
+            ],
             "view": "views/preferences/fields/time-format"
         },
         "weekStart": {
@@ -20,6 +29,9 @@
         },
         "defaultCurrency": {
             "type": "enum",
+            "validatorClassNameList": [
+                "Espo\\Classes\\FieldValidators\\Settings\\DefaultCurrency\\Valid"
+            ],
             "view": "views/preferences/fields/default-currency"
         },
         "thousandSeparator": {
@@ -38,6 +50,12 @@
         },
         "decimalMark": {
             "type": "varchar",
+            "validatorClassNameList": [
+                "Espo\\Classes\\FieldValidators\\Settings\\DecimalMark\\Valid"
+            ],
+            "validationDependsOnFieldList": [
+                "thousandSeparator"
+            ],
             "default": ".",
             "required": true,
             "maxLength": 1,
@@ -48,6 +66,9 @@
         },
         "dashboardLayout": {
             "type": "jsonArray",
+            "validatorClassNameList": [
+                "Espo\\Classes\\FieldValidators\\Settings\\DashboardLayout\\Valid"
+            ],
             "view": "views/settings/fields/dashboard-layout"
         },
         "dashletsOptions": {
@@ -77,9 +98,12 @@
         },
         "exportDelimiter": {
             "type": "varchar",
+            "validatorClassNameList": [
+                "Espo\\Classes\\FieldValidators\\Settings\\ExportDelimiter\\Valid"
+            ],
             "default": ",",
             "required": true,
-            "maxLength": 1,
+            "maxLength": 2,
             "options": [
                 ",",
                 ";",
@@ -102,12 +126,18 @@
         "assignmentNotificationsIgnoreEntityTypeList": {
             "type": "checklist",
             "translation": "Global.scopeNamesPlural",
+            "validatorClassNameList": [
+                "Espo\\Classes\\FieldValidators\\Settings\\EntityTypeList\\Valid"
+            ],
             "view": "views/preferences/fields/assignment-notifications-ignore-entity-type-list",
             "default": []
         },
         "assignmentEmailNotificationsIgnoreEntityTypeList": {
             "type": "checklist",
             "translation": "Global.scopeNamesPlural",
+            "validatorClassNameList": [
+                "Espo\\Classes\\FieldValidators\\Settings\\EntityTypeList\\Valid"
+            ],
             "view": "views/preferences/fields/assignment-email-notifications-ignore-entity-type-list"
         },
         "reactionNotifications": {
@@ -128,6 +158,9 @@
         },
         "autoFollowEntityTypeList": {
             "type": "multiEnum",
+            "validatorClassNameList": [
+                "Espo\\Classes\\FieldValidators\\Settings\\EntityTypeList\\Valid"
+            ],
             "view": "views/preferences/fields/auto-follow-entity-type-list",
             "translation": "Global.scopeNamesPlural",
             "notStorable": true,
@@ -195,6 +228,9 @@
         },
         "tabList": {
             "type": "array",
+            "validatorClassNameList": [
+                "Espo\\Classes\\FieldValidators\\Settings\\TabList\\Valid"
+            ],
             "view": "views/preferences/fields/tab-list",
             "validationList": [
                 "array",
@@ -231,6 +267,9 @@
         },
         "followCreatedEntityTypeList": {
             "type": "multiEnum",
+            "validatorClassNameList": [
+                "Espo\\Classes\\FieldValidators\\Settings\\EntityTypeList\\Valid"
+            ],
             "view": "views/preferences/fields/auto-follow-entity-type-list",
             "translation": "Global.scopeNamesPlural",
             "default": [],

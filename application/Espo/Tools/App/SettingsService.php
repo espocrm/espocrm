@@ -236,10 +236,8 @@ class SettingsService
             unset($data->$item);
         }
 
-        $entity = $this->entityManager->getNewEntity(Settings::ENTITY_TYPE);
-
+        $entity = $this->getEntity();
         $entity->set($data);
-        $entity->setAsNotNew();
 
         $this->processValidation($entity, $data);
 
@@ -412,6 +410,24 @@ class SettingsService
     private function isRestrictedMode(): bool
     {
         return (bool) $this->config->get('restrictedMode');
+    }
+
+    /**
+     * Get an entity with current config values.
+     */
+    private function getEntity(): Entity
+    {
+        $entity = $this->entityManager->getNewEntity(Settings::ENTITY_TYPE);
+
+        foreach ($entity->getAttributeList() as $attribute) {
+            if ($this->config->has($attribute)) {
+                $entity->set($attribute, $this->config->get($attribute));
+            }
+        }
+
+        $entity->setAsFetched();
+
+        return $entity;
     }
 
     /**

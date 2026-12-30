@@ -7,6 +7,9 @@
         },
         "layout": {
             "type": "jsonArray",
+            "validatorClassNameList": [
+                "Espo\\Classes\\FieldValidators\\Settings\\DashboardLayout\\Valid"
+            ],
             "view": "views/settings/fields/dashboard-layout",
             "inlineEditDisabled": true,
             "required": true,
