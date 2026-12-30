@@ -225,6 +225,9 @@
         },
         "outboundEmailFromAddress": {
             "type": "varchar",
+            "validatorClassNameList": [
+                "Espo\\Classes\\FieldValidators\\Settings\\OutboundEmailFromAddress\\Valid"
+            ],
             "default": "crm@example.com",
             "tooltip": true,
             "view": "views/settings/fields/outbound-email-from-address"
