@@ -4,7 +4,7 @@
         "emailAddress": "Email",
         "website": "Ιστοσελίδα",
         "phoneNumber": "Τηλέφωνο",
-        "billingAddress": "Διεύθυνση χρεώσης",
+        "billingAddress": "Διεύθυνση χρέωσης",
         "shippingAddress": "Διεύθυνση αποστολής",
         "description": "Περιγραφή",
         "sicCode": "Κωδικός SIC",

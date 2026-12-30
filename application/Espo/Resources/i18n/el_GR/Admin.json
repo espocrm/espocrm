@@ -123,7 +123,7 @@
         "duration": "Διάρκεια",
         "password": "Κωδικός",
         "personName": "Όνομα ατόμου",
-        "autoincrement": "Αυτόματη Προσάυξηση",
+        "autoincrement": "Αυτόματη Προσαύξηση",
         "bool": "Λογικό πεδίο (Boolean)",
         "decimal": "Δεκαδικός (Decimal)",
         "currency": "Νόμισμα",
