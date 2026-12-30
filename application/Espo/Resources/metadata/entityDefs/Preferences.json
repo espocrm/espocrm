@@ -114,12 +114,18 @@
         "assignmentNotificationsIgnoreEntityTypeList": {
             "type": "checklist",
             "translation": "Global.scopeNamesPlural",
+            "validatorClassNameList": [
+                "Espo\\Classes\\FieldValidators\\Settings\\EntityTypeList\\Valid"
+            ],
             "view": "views/preferences/fields/assignment-notifications-ignore-entity-type-list",
             "default": []
         },
         "assignmentEmailNotificationsIgnoreEntityTypeList": {
             "type": "checklist",
             "translation": "Global.scopeNamesPlural",
+            "validatorClassNameList": [
+                "Espo\\Classes\\FieldValidators\\Settings\\EntityTypeList\\Valid"
+            ],
             "view": "views/preferences/fields/assignment-email-notifications-ignore-entity-type-list"
         },
         "reactionNotifications": {
@@ -140,6 +146,9 @@
         },
         "autoFollowEntityTypeList": {
             "type": "multiEnum",
+            "validatorClassNameList": [
+                "Espo\\Classes\\FieldValidators\\Settings\\EntityTypeList\\Valid"
+            ],
             "view": "views/preferences/fields/auto-follow-entity-type-list",
             "translation": "Global.scopeNamesPlural",
             "notStorable": true,
@@ -243,6 +252,9 @@
         },
         "followCreatedEntityTypeList": {
             "type": "multiEnum",
+            "validatorClassNameList": [
+                "Espo\\Classes\\FieldValidators\\Settings\\EntityTypeList\\Valid"
+            ],
             "view": "views/preferences/fields/auto-follow-entity-type-list",
             "translation": "Global.scopeNamesPlural",
             "default": [],

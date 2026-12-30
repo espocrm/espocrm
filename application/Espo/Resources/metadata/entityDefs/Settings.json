@@ -226,11 +226,17 @@
         "emailAddressLookupEntityTypeList": {
             "type": "multiEnum",
             "tooltip": true,
+            "validatorClassNameList": [
+                "Espo\\Classes\\FieldValidators\\Settings\\EntityTypeList\\Valid"
+            ],
             "view": "views/settings/fields/email-address-lookup-entity-type-list"
         },
         "emailAddressSelectEntityTypeList": {
             "type": "multiEnum",
             "tooltip": true,
+            "validatorClassNameList": [
+                "Espo\\Classes\\FieldValidators\\Settings\\EntityTypeList\\Valid"
+            ],
             "view": "views/settings/fields/email-address-lookup-entity-type-list"
         },
         "smtpServer": {
@@ -271,6 +277,9 @@
         "quickCreateList": {
             "type": "array",
             "translation": "Global.scopeNames",
+            "validatorClassNameList": [
+                "Espo\\Classes\\FieldValidators\\Settings\\EntityTypeList\\Valid"
+            ],
             "view": "views/settings/fields/quick-create-list"
         },
         "language": {
@@ -285,6 +294,9 @@
         "globalSearchEntityList": {
             "type": "multiEnum",
             "translation": "Global.scopeNames",
+            "validatorClassNameList": [
+                "Espo\\Classes\\FieldValidators\\Settings\\EntityTypeList\\Valid"
+            ],
             "view": "views/settings/fields/global-search-entity-list",
             "tooltip": true
         },
@@ -493,11 +505,17 @@
         "assignmentEmailNotificationsEntityList": {
             "type": "multiEnum",
             "translation": "Global.scopeNamesPlural",
+            "validatorClassNameList": [
+                "Espo\\Classes\\FieldValidators\\Settings\\EntityTypeList\\Valid"
+            ],
             "view": "views/settings/fields/assignment-email-notifications-entity-list"
         },
         "assignmentNotificationsEntityList": {
             "type": "multiEnum",
             "translation": "Global.scopeNamesPlural",
+            "validatorClassNameList": [
+                "Espo\\Classes\\FieldValidators\\Settings\\EntityTypeList\\Valid"
+            ],
             "view": "views/settings/fields/assignment-notifications-entity-list"
         },
         "postEmailNotifications": {
@@ -523,6 +541,9 @@
         "streamEmailNotificationsEntityList": {
             "type": "multiEnum",
             "translation": "Global.scopeNamesPlural",
+            "validatorClassNameList": [
+                "Espo\\Classes\\FieldValidators\\Settings\\EntityTypeList\\Valid"
+            ],
             "view": "views/settings/fields/stream-email-notifications-entity-list",
             "tooltip": true
         },
@@ -532,6 +553,9 @@
         },
         "streamEmailWithContentEntityTypeList": {
             "type": "multiEnum",
+            "validatorClassNameList": [
+                "Espo\\Classes\\FieldValidators\\Settings\\EntityTypeList\\Valid"
+            ],
             "view": "views/settings/fields/stream-email-with-content-entity-type-list"
         },
         "newNotificationCountInTitle": {
@@ -680,22 +704,34 @@
         },
         "calendarEntityList": {
             "type": "multiEnum",
+            "validatorClassNameList": [
+                "Espo\\Classes\\FieldValidators\\Settings\\EntityTypeList\\Valid"
+            ],
             "view": "views/settings/fields/calendar-entity-list",
             "tooltip": true
         },
         "activitiesEntityList": {
             "type": "multiEnum",
+            "validatorClassNameList": [
+                "Espo\\Classes\\FieldValidators\\Settings\\EntityTypeList\\Valid"
+            ],
             "view": "views/settings/fields/activities-entity-list",
             "tooltip": true
         },
         "historyEntityList": {
             "type": "multiEnum",
+            "validatorClassNameList": [
+                "Espo\\Classes\\FieldValidators\\Settings\\EntityTypeList\\Valid"
+            ],
             "view": "views/settings/fields/history-entity-list",
             "tooltip": true
         },
         "busyRangesEntityList": {
             "type": "multiEnum",
             "tooltip": true,
+            "validatorClassNameList": [
+                "Espo\\Classes\\FieldValidators\\Settings\\EntityTypeList\\Valid"
+            ],
             "view": "views/settings/fields/busy-ranges-entity-list"
         },
         "googleMapsApiKey": {

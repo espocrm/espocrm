@@ -47,6 +47,9 @@
         "quickCreateList": {
             "type": "array",
             "translation": "Global.scopeNames",
+            "validatorClassNameList": [
+                "Espo\\Classes\\FieldValidators\\Settings\\EntityTypeList\\Valid"
+            ],
             "view": "views/portal/fields/quick-create-list"
         },
         "applicationName": {
