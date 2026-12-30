@@ -169,6 +169,12 @@
         },
         "decimalMark": {
             "type": "varchar",
+            "validatorClassNameList": [
+                "Espo\\Classes\\FieldValidators\\Settings\\DecimalMark\\Valid"
+            ],
+            "validationDependsOnFieldList": [
+                "thousandSeparator"
+            ],
             "default": ".",
             "required": true,
             "maxLength": 1,
@@ -305,9 +311,12 @@
         },
         "exportDelimiter": {
             "type": "varchar",
+            "validatorClassNameList": [
+                "Espo\\Classes\\FieldValidators\\Settings\\ExportDelimiter\\Valid"
+            ],
             "default": ",",
             "required": true,
-            "maxLength": 1
+            "maxLength": 2
         },
         "companyLogo": {
             "type": "image"
