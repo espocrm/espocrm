@@ -237,7 +237,7 @@ class SettingsService
         }
 
         $entity = $this->getEntity();
-        $entity->set($data);
+        $entity->setMultiple($data);
 
         $this->processValidation($entity, $data);
 
