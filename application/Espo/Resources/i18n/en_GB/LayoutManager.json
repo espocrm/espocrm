@@ -1,1 +1,9 @@
-{}
+{
+    "fields": {
+        "isMuted": "Muted colour"
+    },
+    "tooltips": {
+        "panelStyle": "A colour of the panel.",
+        "dynamicLogicStyled": "A colour will be applied if a specific condition is met. The colour is defined by the *Style* parameter."
+    }
+}

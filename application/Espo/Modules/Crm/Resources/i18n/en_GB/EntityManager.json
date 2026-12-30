@@ -1,0 +1,8 @@
+{
+    "fields": {
+        "canceledStatusList": "Cancelled Statuses"
+    },
+    "tooltips": {
+        "canceledStatusList": "Status values determining that an activity is cancelled and won't be taken into account in free/busy ranges."
+    }
+}

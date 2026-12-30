@@ -1,5 +1,32 @@
 {
     "labels": {
         "State": "County"
+    },
+    "messages": {
+        "extensionLicenseInvalid": "Invalid '{name}' extension licence.",
+        "extensionLicenseExpired": "The '{name}' extension licence subscription has expired.",
+        "extensionLicenseSoftExpired": "The '{name}' extension licence subscription has expired."
+    },
+    "sets": {
+        "summernote": {
+            "paragraph": {
+                "center": "Align centre"
+            },
+            "color": {
+                "recent": "Recent Colour",
+                "more": "More Colour",
+                "background": "Back Colour",
+                "foreground": "Font Colour"
+            }
+        }
+    },
+    "wysiwygLabels": {
+        "borderColor": "Border Colour",
+        "backgroundColor": "Background Colour"
+    },
+    "wysiwygOptions": {
+        "align": {
+            "center": "Centre"
+        }
     }
 }

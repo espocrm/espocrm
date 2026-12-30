@@ -1,5 +1,10 @@
 {
     "fields": {
-        "followCreatedEntities": "Follow Created Entities"
+        "scopeColorsDisabled": "Disable scope colours",
+        "tabColorsDisabled": "Disable tab colours",
+        "addressStateList": "Address County Autocomplete List"
+    },
+    "tooltips": {
+        "addressStateList": "County suggestions for address fields."
     }
 }
