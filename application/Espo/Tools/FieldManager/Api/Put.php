@@ -39,6 +39,7 @@ use Espo\Core\Exceptions\BadRequest;
 use Espo\Core\Exceptions\Forbidden;
 use Espo\Entities\User;
 use Espo\Tools\FieldManager\FieldManager;
+use Espo\Tools\FieldManager\RequestParamsFetcher;
 
 /**
  * Updates a field.
@@ -51,6 +52,7 @@ class Put implements Action
         private User $user,
         private FieldManager $fieldManager,
         private DataManager $dataManager,
+        private RequestParamsFetcher $paramsFetcher,
     ) {}
 
     public function process(Request $request): Response
@@ -62,9 +64,9 @@ class Put implements Action
         $entityType = $request->getRouteParam('entityType') ?? throw new BadRequest("No entityType.");
         $field = $request->getRouteParam('field') ?? throw new BadRequest("No field.");
 
-        $data = $request->getParsedBody();
+        $params = $this->paramsFetcher->fetch($request);
 
-        $this->fieldManager->update($entityType, $field, get_object_vars($data));
+        $this->fieldManager->update($entityType, $field, $params);
 
         if ($this->fieldManager->isChanged()) {
             $this->dataManager->rebuild([$entityType]);

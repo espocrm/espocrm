@@ -32,6 +32,7 @@ namespace tests\integration\Espo\Tools\FieldManager\FieldTypes;
 use Espo\Core\Utils\Metadata;
 use Espo\ORM\EntityManager;
 use Espo\Tools\FieldManager\FieldManager;
+use Espo\Tools\FieldManager\FieldParams;
 use tests\integration\Core\BaseTestCase;
 
 class VarcharTypeTest extends BaseTestCase
@@ -69,7 +70,9 @@ class VarcharTypeTest extends BaseTestCase
 
         $fieldDefs = get_object_vars(json_decode($this->jsonFieldDefs));
 
-        $fieldManager->create('Account', 'testVarchar', $fieldDefs);
+        $params = FieldParams::create()->withMultiple($fieldDefs);
+
+        $fieldManager->create('Account', 'testVarchar', $params);
         $this->getContainer()->get('dataManager')->rebuild(['Account']);
 
         $app = $this->createApplication();
@@ -109,7 +112,9 @@ class VarcharTypeTest extends BaseTestCase
         $fieldDefs['required'] = false;
         $fieldDefs['default'] = 'default-value';
 
-        $fieldManager->update('Account', 'cTestVarchar', $fieldDefs);
+        $params = FieldParams::create()->withMultiple($fieldDefs);
+
+        $fieldManager->update('Account', 'cTestVarchar', $params);
         $this->getContainer()->get('dataManager')->rebuild(['Account']);
 
         $app = $this->createApplication();

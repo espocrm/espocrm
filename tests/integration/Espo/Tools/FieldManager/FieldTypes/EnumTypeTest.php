@@ -32,6 +32,7 @@ namespace tests\integration\Espo\Tools\FieldManager\FieldTypes;
 use Espo\Core\Utils\Metadata;
 use Espo\ORM\EntityManager;
 use Espo\Tools\FieldManager\FieldManager;
+use Espo\Tools\FieldManager\FieldParams;
 use tests\integration\Core\BaseTestCase;
 
 class EnumTypeTest extends BaseTestCase
@@ -71,7 +72,9 @@ class EnumTypeTest extends BaseTestCase
 
         $fieldDefs = get_object_vars(json_decode($this->jsonFieldDefs));
 
-        $fieldManager->create('Account', 'testEnum', $fieldDefs);
+        $params = FieldParams::create()->withMultiple($fieldDefs);
+
+        $fieldManager->create('Account', 'testEnum', $params);
         $this->getDataManager()->rebuild(['Account']);
 
         $app = $this->createApplication();
@@ -112,7 +115,9 @@ class EnumTypeTest extends BaseTestCase
         $fieldDefs['default'] = 'option3';
         $fieldDefs['readOnly'] = true;
 
-        $fieldManager->update('Account', 'cTestEnum', $fieldDefs);
+        $params = FieldParams::create()->withMultiple($fieldDefs);
+
+        $fieldManager->update('Account', 'cTestEnum', $params);
         $this->getDataManager()->rebuild(['Account']);
 
         $app = $this->createApplication();

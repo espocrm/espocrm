@@ -35,7 +35,9 @@ use Espo\Core\Exceptions\Conflict;
 use Espo\Core\ORM\Type\FieldType;
 use Espo\Core\Utils\Language;
 use Espo\Modules\Crm\Entities\Account;
+use Espo\ORM\Defs\Params\FieldParam;
 use Espo\Tools\FieldManager\FieldManager;
+use Espo\Tools\FieldManager\FieldParams;
 use tests\integration\Core\BaseTestCase;
 
 class FieldManagerTest extends BaseTestCase
@@ -52,19 +54,21 @@ class FieldManagerTest extends BaseTestCase
     {
         $fieldManager = $this->createFieldManager();
 
-        $name = $fieldManager->create(Account::ENTITY_TYPE, 'testVarchar', [
-            'type' => FieldType::VARCHAR,
-            'maxLength' => 50,
-        ]);
+        $params = FieldParams::create()
+            ->withType(FieldType::VARCHAR)
+            ->with(FieldParam::MAX_LENGTH, 50);
+
+        $name = $fieldManager->create(Account::ENTITY_TYPE, 'testVarchar', $params);
 
         $this->assertEquals('cTestVarchar', $name);
 
         $this->expectException(Conflict::class);
 
-        $fieldManager->create(Account::ENTITY_TYPE, 'testVarchar', [
-            'type' => FieldType::VARCHAR,
-            'maxLength' => 50,
-        ]);
+        $params = FieldParams::create()
+            ->withType(FieldType::VARCHAR)
+            ->with(FieldParam::MAX_LENGTH, 50);
+
+        $fieldManager->create(Account::ENTITY_TYPE, 'testVarchar', $params);
     }
 
     /**
@@ -77,34 +81,39 @@ class FieldManagerTest extends BaseTestCase
         $invalidDefault = 'test';
 
         try {
-            $fieldManager->create(Account::ENTITY_TYPE, 'testIntInvalid', [
-                'type' => FieldType::INT,
-                'default' => $invalidDefault,
-            ]);
+            $params = FieldParams::create()
+                ->withType(FieldType::INT)
+                ->with(FieldParam::DEFAULT, $invalidDefault);
+
+            $fieldManager->create(Account::ENTITY_TYPE, 'testIntInvalid', $params);
 
             $this->fail('No BadRequest on create.');
         } catch (BadRequest) {}
 
         $this->assertNull($this->getMetadata()->get('entityDefs.Account.fields.cTestIntInvalid'));
 
-        $nameInt = $fieldManager->create(Account::ENTITY_TYPE, 'testInt', [
-            'type' => FieldType::INT,
-            'default' => 5,
-        ]);
+        $params = FieldParams::create()
+            ->withType(FieldType::INT)
+            ->with(FieldParam::DEFAULT, 5);
 
-        $nameString = $fieldManager->create(Account::ENTITY_TYPE, 'testIntString', [
-            'type' => FieldType::INT,
-            'default' => '5',
-        ]);
+        $nameInt = $fieldManager->create(Account::ENTITY_TYPE, 'testInt', $params);
 
-        $fieldManager->update(Account::ENTITY_TYPE, $nameInt, [
-            'default' => null,
-        ]);
+        $params = FieldParams::create()
+            ->withType(FieldType::INT)
+            ->with(FieldParam::DEFAULT, '5');
+
+        $nameString = $fieldManager->create(Account::ENTITY_TYPE, 'testIntString', $params);
+
+        $params = FieldParams::create()
+            ->with(FieldParam::DEFAULT, null);
+
+        $fieldManager->update(Account::ENTITY_TYPE, $nameInt, $params);
 
         try {
-            $fieldManager->update(Account::ENTITY_TYPE, $nameString, [
-                'default' => $invalidDefault,
-            ]);
+            $params = FieldParams::create()
+                ->with(FieldParam::DEFAULT, $invalidDefault);
+
+            $fieldManager->update(Account::ENTITY_TYPE, $nameString, $params);
 
             $this->fail('No BadRequest on update.');
         } catch (BadRequest) {}
@@ -124,11 +133,12 @@ class FieldManagerTest extends BaseTestCase
     {
         $fieldManager = $this->createFieldManager();
 
-        $fieldManager->update(Account::ENTITY_TYPE, 'name', [
-            'type' => FieldType::VARCHAR,
-            'maxLength' => 100,
-            'label' => 'Modified Name',
-        ]);
+        $params = FieldParams::create()
+            ->withType(FieldType::VARCHAR)
+            ->with(FieldParam::MAX_LENGTH, 100)
+            ->withLabel('Modified Name');
+
+        $fieldManager->update(Account::ENTITY_TYPE, 'name', $params);
 
         $this->assertTrue($fieldManager->isChanged());
 
@@ -166,13 +176,16 @@ class FieldManagerTest extends BaseTestCase
 
         $this->assertNotNull($maxLength);
 
-        $fieldManager->update(Account::ENTITY_TYPE, 'name', [
-            'type' => FieldType::VARCHAR,
-            'maxLength' => $maxLength,
-            'required' => true,
-            'readOnly' => false,
-            'label' => 'Name',
-        ]);
+        $params = FieldParams::create()
+            ->withType(FieldType::VARCHAR)
+            ->withMultiple([
+                FieldParam::MAX_LENGTH => $maxLength,
+                FieldParam::REQUIRED => true,
+                FieldParam::READ_ONLY => false,
+            ])
+            ->withLabel('Name');
+
+        $fieldManager->update(Account::ENTITY_TYPE, 'name', $params);
 
         $this->assertFalse($fieldManager->isChanged());
 
@@ -193,20 +206,24 @@ class FieldManagerTest extends BaseTestCase
     {
         $fieldManager = $this->createFieldManager();
 
-        $name = $fieldManager->create(Account::ENTITY_TYPE, 'testVarchar', [
-            'type' => FieldType::VARCHAR,
-            'maxLength' => 50,
-            'label' => 'Test Varchar',
-        ]);
+        $params = FieldParams::create()
+            ->withType(FieldType::VARCHAR)
+            ->with(FieldParam::MAX_LENGTH, 50)
+            ->withLabel('Test Varchar');
+
+        $name = $fieldManager->create(Account::ENTITY_TYPE, 'testVarchar', $params);
 
         $fieldManager = $this->createFieldManager();
 
-        $fieldManager->update(Account::ENTITY_TYPE, $name, [
-            'type' => FieldType::VARCHAR,
-            'maxLength' => 150,
-            'required' => true,
-            'isCustom' => false,
-        ]);
+        $params = FieldParams::create()
+            ->withType(FieldType::VARCHAR)
+            ->withMultiple([
+                FieldParam::MAX_LENGTH => 150,
+                FieldParam::REQUIRED => true,
+                'isCustom' => false,
+            ]);
+
+        $fieldManager->update(Account::ENTITY_TYPE, $name, $params);
 
         $this->assertTrue($fieldManager->isChanged());
 
@@ -230,11 +247,12 @@ class FieldManagerTest extends BaseTestCase
     {
         $fieldManager = $this->createFieldManager();
 
-        $name = $fieldManager->create(Account::ENTITY_TYPE, 'testVarchar', [
-            'type' => FieldType::VARCHAR,
-            'maxLength' => 50,
-            'label' => 'Var Name',
-        ]);
+        $params = FieldParams::create()
+            ->withType(FieldType::VARCHAR)
+            ->with(FieldParam::MAX_LENGTH, 50)
+            ->withLabel('Var Name');
+
+        $name = $fieldManager->create(Account::ENTITY_TYPE, 'testVarchar', $params);
 
         $this->reCreateApplication(reuse: true);
 
@@ -294,25 +312,28 @@ class FieldManagerTest extends BaseTestCase
         $fieldManager = $this->createFieldManager();
 
         // Mimics the payload from the front-end.
-        $fieldManager->update(Account::ENTITY_TYPE, 'testEnum', [
-            'type' => FieldType::ENUM,
-            'options' => ['A', 'B', 'C'],
-            'required' => true,
-            'readOnly' => true,
-            'testAdditional' => ['B', 'C'],
-            'testAdditionalBool' => true,
-            'fieldManagerParamList' => ['required', 'testAdditional', 'testAdditionalBool'],
-            'fieldManagerAdditionalParamList' => [
-                (object) [
-                    'name' => 'testAdditional',
-                    'view' => 'views/admin/field-manager/fields/not-actual-options',
+        $params = FieldParams::create()
+            ->withType(FieldType::ENUM)
+            ->withMultiple([
+                'options' => ['A', 'B', 'C'],
+                FieldParam::REQUIRED => true,
+                FieldParam::READ_ONLY => true,
+                'testAdditional' => ['B', 'C'],
+                'testAdditionalBool' => true,
+                'fieldManagerParamList' => ['required', 'testAdditional', 'testAdditionalBool'],
+                'fieldManagerAdditionalParamList' => [
+                    (object) [
+                        'name' => 'testAdditional',
+                        'view' => 'views/admin/field-manager/fields/not-actual-options',
+                    ],
+                    (object) [
+                        'name' => 'testAdditionalBool',
+                        'type' => FieldType::BOOL,
+                    ],
                 ],
-                (object) [
-                    'name' => 'testAdditionalBool',
-                    'type' => FieldType::BOOL,
-                ],
-            ],
-        ]);
+            ]);
+
+        $fieldManager->update(Account::ENTITY_TYPE, 'testEnum', $params);
 
         $this->assertTrue($fieldManager->isChanged());
 
@@ -335,10 +356,13 @@ class FieldManagerTest extends BaseTestCase
         // Update again with a changed value.
         $fieldManager = $this->getInjectableFactory()->create(FieldManager::class);
 
-        $fieldManager->update(Account::ENTITY_TYPE, 'testEnum', [
-            'testAdditional' => ['C'],
-            'testAdditionalBool' => false,
-        ]);
+        $params = FieldParams::create()
+            ->withMultiple([
+                'testAdditional' => ['C'],
+                'testAdditionalBool' => false,
+            ]);
+
+        $fieldManager->update(Account::ENTITY_TYPE, 'testEnum', $params);
 
         $this->reCreateApplication(reuse: true);
 
@@ -376,10 +400,13 @@ class FieldManagerTest extends BaseTestCase
 
         $fieldManager = $this->createFieldManager();
 
-        $fieldManager->update(Account::ENTITY_TYPE, 'testEnum', [
-            'testAdditional' => ['A'],
-            'testNotAllowed' => 'test',
-        ]);
+        $params = FieldParams::create()
+            ->withMultiple([
+                'testAdditional' => ['A'],
+                'testNotAllowed' => 'test',
+            ]);
+
+        $fieldManager->update(Account::ENTITY_TYPE, 'testEnum', $params);
 
         $this->reCreateApplication(reuse: true);
 
@@ -422,12 +449,15 @@ class FieldManagerTest extends BaseTestCase
 
         $fieldManager = $this->createFieldManager();
 
-        $fieldManager->update(Account::ENTITY_TYPE, 'testEnum2', [
-            'testAdditional' => ['A'],
-            'fieldManagerAdditionalParamList' => [
-                (object) ['name' => 'testAdditional'],
-            ],
-        ]);
+        $params = FieldParams::create()
+            ->withMultiple([
+                'testAdditional' => ['A'],
+                'fieldManagerAdditionalParamList' => [
+                    (object) ['name' => 'testAdditional'],
+                ],
+            ]);
+
+        $fieldManager->update(Account::ENTITY_TYPE, 'testEnum2', $params);
 
         $this->reCreateApplication(reuse: true);
 
@@ -468,19 +498,23 @@ class FieldManagerTest extends BaseTestCase
 
         $metadata->save();
 
-        $fieldManager->update(Account::ENTITY_TYPE, 'testVarchar', [
-            'required' => true,
-            'readOnly' => true,
-        ]);
+        $params = FieldParams::create()
+            ->withMultiple([
+                FieldParam::REQUIRED => true,
+                FieldParam::READ_ONLY => true,
+            ]);
+
+        $fieldManager->update(Account::ENTITY_TYPE, 'testVarchar', $params);
 
         $this->assertTrue($metadata->get("entityDefs.Account.fields.testVarchar.required"));
         $this->assertNull($metadata->get("entityDefs.Account.fields.testVarchar.readOnly"));
 
-        $fieldManager->update(Account::ENTITY_TYPE, 'testLink', [
-            'defaultAttributes' => (object) [
+        $params = FieldParams::create()
+            ->with('defaultAttributes', (object) [
                 'testLinkId' => 'test-id',
-            ],
-        ]);
+            ]);
+
+        $fieldManager->update(Account::ENTITY_TYPE, 'testLink', $params);
 
         $this->assertEquals(
             'test-id',

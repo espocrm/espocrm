@@ -96,7 +96,7 @@ class FieldManager
     private array $paramMapping = [
         'default' => ['defaultAttributes'],
         'options' => [
-            'translatedOptions',
+            FieldParams::TRANSLATED_OPTIONS,
             'style',
         ],
     ];
@@ -105,14 +105,14 @@ class FieldManager
      * @var string[]
      */
     private array $filterIgnoreParamList = [
-        'label',
-        'tooltipText',
-        'dynamicLogicVisible',
-        'dynamicLogicReadOnly',
-        'dynamicLogicRequired',
-        'dynamicLogicInvalid',
-        'dynamicLogicReadOnlySaved',
-        'dynamicLogicCascading',
+        FieldParams::LABEL,
+        FieldParams::TOOLTIP_TEXT,
+        FieldParams::DYNAMIC_LOGIC_VISIBLE,
+        FieldParams::DYNAMIC_LOGIC_READ_ONLY,
+        FieldParams::DYNAMIC_LOGIC_REQUIRED,
+        FieldParams::DYNAMIC_LOGIC_INVALID,
+        FieldParams::DYNAMIC_LOGIC_READ_ONLY_SAVED,
+        FieldParams::DYNAMIC_LOGIC_CASCADING,
     ];
 
     public function __construct(
@@ -137,7 +137,7 @@ class FieldManager
             throw new Error("Can't read field defs $scope.$name.");
         }
 
-        $fieldDefs['label'] = $this->language->translate($name, 'fields', $scope);
+        $fieldDefs[FieldParams::LABEL] = $this->language->translate($name, 'fields', $scope);
 
         $type = $this->metadata->get(['entityDefs', $scope, 'fields', $name, 'type']);
 
@@ -153,13 +153,12 @@ class FieldManager
     }
 
     /**
-     * @param array<string, mixed> $fieldDefs
      * @return string An actual name.
      * @throws BadRequest
      * @throws Conflict
      * @throws Error
      */
-    public function create(string $scope, string $name, array $fieldDefs): string
+    public function create(string $scope, string $name, FieldParams $params): string
     {
         if (strlen($name) === 0) {
             throw new BadRequest("Empty field name.");
@@ -245,33 +244,53 @@ class FieldManager
             throw new Error("Field name should contain only letters and numbers.");
         }
 
-        $type = $fieldDefs[FieldParam::TYPE] ?? null;
+        $type = $params->get(FieldParam::TYPE);
 
         if (!$type) {
             throw new BadRequest("No type.");
         }
 
         foreach (($this->defaultParams[$type] ?? []) as $param => $value) {
-            if (!array_key_exists($param, $fieldDefs)) {
-                $fieldDefs[$param] = $value;
+            if (!$params->has($param)) {
+                $params = $params->with($param, $value);
             }
         }
 
-        $this->write($scope, $name, $fieldDefs, true);
+        $this->write(
+            scope: $scope,
+            name: $name,
+            fieldDefs: $params->toAssoc(),
+            isNew: true,
+        );
 
         return $name;
     }
 
     /**
-     * @param array<string, mixed> $fieldDefs
      * @throws BadRequest
      * @throws Error
      */
-    public function update(string $scope, string $name, array $fieldDefs): void
+    public function update(string $scope, string $name, FieldParams $params): void
     {
-        unset($fieldDefs[FieldParam::TYPE]);
+        $this->assertTypeNotChanged($scope, $name, $params);
 
-        $this->write($scope, $name, $fieldDefs);
+        $this->write($scope, $name, $params->toAssoc());
+    }
+
+    /**
+     * @throws BadRequest
+     */
+    private function assertTypeNotChanged(string $scope, string $name, FieldParams $params): void
+    {
+        if (!$params->has(FieldParam::TYPE)) {
+            return;
+        }
+
+        $type = $this->metadata->get("entityDefs.$scope.fields.$name.type");
+
+        if ($params->get(FieldParam::TYPE) !== $type) {
+            throw new BadRequest("Field type cannot be changed.");
+        }
     }
 
     /**
@@ -309,14 +328,20 @@ class FieldManager
 
         $isLabelChanged = false;
 
-        if (isset($fieldDefs['label'])) {
-            $this->setLabel($scope, $name, $fieldDefs['label'], $isNew, $isCustom);
+        if (isset($fieldDefs[FieldParams::LABEL])) {
+            $this->setLabel(
+                scope: $scope,
+                name: $name,
+                value: $fieldDefs[FieldParams::LABEL],
+                isNew: $isNew,
+                isCustom: $isCustom,
+            );
 
             $isLabelChanged = true;
         }
 
-        if (isset($fieldDefs['tooltipText'])) {
-            $this->setTooltipText($scope, $name, $fieldDefs['tooltipText']);
+        if (isset($fieldDefs[FieldParams::TOOLTIP_TEXT])) {
+            $this->setTooltipText($scope, $name, $fieldDefs[FieldParams::TOOLTIP_TEXT]);
 
             $isLabelChanged = true;
         }
@@ -336,9 +361,9 @@ class FieldManager
 
         if (
             $this->metadata->get(['fields', $type, 'translatedOptions']) &&
-            isset($fieldDefs['translatedOptions'])
+            isset($fieldDefs[FieldParams::TRANSLATED_OPTIONS])
         ) {
-            $translatedOptions = json_decode(Json::encode($fieldDefs['translatedOptions']), true);
+            $translatedOptions = json_decode(Json::encode($fieldDefs[FieldParams::TRANSLATED_OPTIONS]), true);
 
             if (isset($translatedOptions['_empty_'])) {
                 $translatedOptions[''] = $translatedOptions['_empty_'];
@@ -361,10 +386,10 @@ class FieldManager
                     if ($partLabel) {
                         if ($this->metadata->get(['fields', $type, 'fields', 'naming']) === 'prefix') {
                             $subFieldName = $partField . ucfirst($name);
-                            $subFieldLabel = $partLabel . ' ' . $fieldDefs['label'];
+                            $subFieldLabel = $partLabel . ' ' . $fieldDefs[FieldParams::LABEL];
                         } else {
                             $subFieldName = $name . ucfirst($partField);
-                            $subFieldLabel = $fieldDefs['label'] . ' ' . $partLabel;
+                            $subFieldLabel = $fieldDefs[FieldParams::LABEL] . ' ' . $partLabel;
                         }
 
                         $this->setLabel($scope, $subFieldName, $subFieldLabel, $isNew, $isCustom);
@@ -388,11 +413,11 @@ class FieldManager
 
         $logicDefs = [];
 
-        if (array_key_exists('dynamicLogicVisible', $fieldDefs)) {
-            if (!is_null($fieldDefs['dynamicLogicVisible'])) {
+        if (array_key_exists(FieldParams::DYNAMIC_LOGIC_VISIBLE, $fieldDefs)) {
+            if (!is_null($fieldDefs[FieldParams::DYNAMIC_LOGIC_VISIBLE])) {
                 $this->prepareLogicDefsFields($logicDefs, $name);
 
-                $logicDefs['fields'][$name]['visible'] = $fieldDefs['dynamicLogicVisible'];
+                $logicDefs['fields'][$name]['visible'] = $fieldDefs[FieldParams::DYNAMIC_LOGIC_VISIBLE];
 
                 $logicDefsToBeSet = true;
             } else if ($this->metadata->get(['logicDefs', $scope, 'fields', $name, 'visible'])) {
@@ -403,11 +428,11 @@ class FieldManager
             }
         }
 
-        if (array_key_exists('dynamicLogicReadOnly', $fieldDefs)) {
-            if (!is_null($fieldDefs['dynamicLogicReadOnly'])) {
+        if (array_key_exists(FieldParams::DYNAMIC_LOGIC_READ_ONLY, $fieldDefs)) {
+            if (!is_null($fieldDefs[FieldParams::DYNAMIC_LOGIC_READ_ONLY])) {
                 $this->prepareLogicDefsFields($logicDefs, $name);
 
-                $logicDefs['fields'][$name]['readOnly'] = $fieldDefs['dynamicLogicReadOnly'];
+                $logicDefs['fields'][$name]['readOnly'] = $fieldDefs[FieldParams::DYNAMIC_LOGIC_READ_ONLY];
                 $logicDefsToBeSet = true;
             } else if ($this->metadata->get(['logicDefs', $scope, 'fields', $name, 'readOnly'])) {
                 $this->prepareLogicDefsFields($logicDefs, $name);
@@ -418,11 +443,11 @@ class FieldManager
             }
         }
 
-        if (array_key_exists('dynamicLogicRequired', $fieldDefs)) {
-            if (!is_null($fieldDefs['dynamicLogicRequired'])) {
+        if (array_key_exists(FieldParams::DYNAMIC_LOGIC_REQUIRED, $fieldDefs)) {
+            if (!is_null($fieldDefs[FieldParams::DYNAMIC_LOGIC_REQUIRED])) {
                 $this->prepareLogicDefsFields($logicDefs, $name);
 
-                $logicDefs['fields'][$name]['required'] = $fieldDefs['dynamicLogicRequired'];
+                $logicDefs['fields'][$name]['required'] = $fieldDefs[FieldParams::DYNAMIC_LOGIC_REQUIRED];
                 $logicDefsToBeSet = true;
             } else if ($this->metadata->get(['logicDefs', $scope, 'fields', $name, 'required'])) {
                 $this->prepareLogicDefsFields($logicDefs, $name);
@@ -433,11 +458,11 @@ class FieldManager
             }
         }
 
-        if (array_key_exists('dynamicLogicOptions', $fieldDefs)) {
-            if (!is_null($fieldDefs['dynamicLogicOptions'])) {
+        if (array_key_exists(FieldParams::DYNAMIC_LOGIC_OPTIONS, $fieldDefs)) {
+            if (!is_null($fieldDefs[FieldParams::DYNAMIC_LOGIC_OPTIONS])) {
                 $this->prepareLogicDefsOptions($logicDefs, $name);
 
-                $logicDefs['options'][$name] = $fieldDefs['dynamicLogicOptions'];
+                $logicDefs['options'][$name] = $fieldDefs[FieldParams::DYNAMIC_LOGIC_OPTIONS];
 
                 $logicDefsToBeSet = true;
             } else if ($this->metadata->get(['logicDefs', $scope, 'options', $name])) {
@@ -449,11 +474,11 @@ class FieldManager
             }
         }
 
-        if (array_key_exists('dynamicLogicInvalid', $fieldDefs)) {
-            if (!is_null($fieldDefs['dynamicLogicInvalid'])) {
+        if (array_key_exists(FieldParams::DYNAMIC_LOGIC_INVALID, $fieldDefs)) {
+            if (!is_null($fieldDefs[FieldParams::DYNAMIC_LOGIC_INVALID])) {
                 $this->prepareLogicDefsFields($logicDefs, $name);
 
-                $logicDefs['fields'][$name]['invalid'] = $fieldDefs['dynamicLogicInvalid'];
+                $logicDefs['fields'][$name]['invalid'] = $fieldDefs[FieldParams::DYNAMIC_LOGIC_INVALID];
 
                 $logicDefsToBeSet = true;
             } else if ($this->metadata->get(['logicDefs', $scope, 'fields', $name, 'invalid'])) {
@@ -465,11 +490,11 @@ class FieldManager
             }
         }
 
-        if (array_key_exists('dynamicLogicReadOnlySaved', $fieldDefs)) {
-            if (!is_null($fieldDefs['dynamicLogicReadOnlySaved'])) {
+        if (array_key_exists(FieldParams::DYNAMIC_LOGIC_READ_ONLY_SAVED, $fieldDefs)) {
+            if (!is_null($fieldDefs[FieldParams::DYNAMIC_LOGIC_READ_ONLY_SAVED])) {
                 $this->prepareLogicDefsFields($logicDefs, $name);
 
-                $logicDefs['fields'][$name]['readOnlySaved'] = $fieldDefs['dynamicLogicReadOnlySaved'];
+                $logicDefs['fields'][$name]['readOnlySaved'] = $fieldDefs[FieldParams::DYNAMIC_LOGIC_READ_ONLY_SAVED];
 
                 $logicDefsToBeSet = true;
             } else if ($this->metadata->get(['logicDefs', $scope, 'fields', $name, 'readOnlySaved'])) {
@@ -481,10 +506,10 @@ class FieldManager
             }
         }
 
-        if (array_key_exists('dynamicLogicCascading', $fieldDefs)) {
-            if (!is_null($fieldDefs['dynamicLogicCascading'])) {
+        if (array_key_exists(FieldParams::DYNAMIC_LOGIC_CASCADING, $fieldDefs)) {
+            if (!is_null($fieldDefs[FieldParams::DYNAMIC_LOGIC_CASCADING])) {
                 $logicDefs['cascadingFields'] ??= [];
-                $logicDefs['cascadingFields'][$name] = $fieldDefs['dynamicLogicCascading'];
+                $logicDefs['cascadingFields'][$name] = $fieldDefs[FieldParams::DYNAMIC_LOGIC_CASCADING];
 
                 $logicDefsToBeSet = true;
             } else if ($this->metadata->get(['logicDefs', $scope, 'cascadingFields', $name])) {

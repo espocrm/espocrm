@@ -40,6 +40,7 @@ use Espo\Core\Exceptions\Error;
 use Espo\Core\Exceptions\Forbidden;
 use Espo\Entities\User;
 use Espo\Tools\FieldManager\FieldManager;
+use Espo\Tools\FieldManager\RequestParamsFetcher;
 
 /**
  * Creates a field.
@@ -52,6 +53,7 @@ class Post implements Action
         private User $user,
         private FieldManager $fieldManager,
         private DataManager $dataManager,
+        private RequestParamsFetcher $paramsFetcher,
     ) {}
 
     public function process(Request $request): Response
@@ -70,7 +72,9 @@ class Post implements Action
             throw new BadRequest("No name.");
         }
 
-        $name = $this->fieldManager->create($entityType, $name, get_object_vars($data));
+        $params = $this->paramsFetcher->fetch($request);
+
+        $name = $this->fieldManager->create($entityType, $name, $params);
 
         try {
             $this->dataManager->rebuild([$entityType]);

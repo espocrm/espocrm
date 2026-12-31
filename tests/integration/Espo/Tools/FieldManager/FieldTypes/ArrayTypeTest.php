@@ -32,6 +32,7 @@ namespace tests\integration\Espo\Tools\FieldManager\FieldTypes;
 use Espo\Core\Utils\Metadata;
 use Espo\ORM\EntityManager;
 use Espo\Tools\FieldManager\FieldManager;
+use Espo\Tools\FieldManager\FieldParams;
 use tests\integration\Core\BaseTestCase;
 
 class ArrayTypeTest extends BaseTestCase
@@ -71,7 +72,9 @@ class ArrayTypeTest extends BaseTestCase
 
         $fieldDefs = get_object_vars(json_decode($this->jsonFieldDefs));
 
-        $fieldManager->create('Account', 'testArray', $fieldDefs);
+        $params = FieldParams::create()->withMultiple($fieldDefs);
+
+        $fieldManager->create('Account', 'testArray', $params);
 
         $this->getDataManager()->rebuild(['Account']);
 
@@ -112,7 +115,9 @@ class ArrayTypeTest extends BaseTestCase
         $fieldDefs = get_object_vars(json_decode($this->jsonFieldDefs));
         $fieldDefs['required'] = true;
 
-        $fieldManager->update('Account', 'cTestArray', $fieldDefs);
+        $params = FieldParams::create()->withMultiple($fieldDefs);
+
+        $fieldManager->update('Account', 'cTestArray', $params);
 
         $this->getDataManager()->rebuild(['Account']);
 

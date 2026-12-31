@@ -40,6 +40,7 @@ use Espo\ORM\Defs\Params\FieldParam;
 use Espo\ORM\Entity;
 use Espo\Tools\EntityManager\EntityTypeManager as EntityTypeManager;
 use Espo\Tools\FieldManager\FieldManager;
+use Espo\Tools\FieldManager\FieldParams;
 use integration\Core\NoTransaction;
 use tests\integration\Core\BaseTestCase;
 
@@ -71,9 +72,10 @@ class RebuildTest extends BaseTestCase
 
         $column = 'test';
 
-        $fm->create('C' . self::ENTITY_TYPE_TEST, 'test', [
-            'type' => FieldType::VARCHAR,
-        ]);
+        $params = FieldParams::create()
+            ->withType(FieldType::VARCHAR);
+
+        $fm->create('C' . self::ENTITY_TYPE_TEST, 'test', $params);
 
         //
 
@@ -90,9 +92,10 @@ class RebuildTest extends BaseTestCase
 
         // Increase column length on soft rebuild.
 
-        $fm->update('C' . self::ENTITY_TYPE_TEST, 'test', [
-            FieldParam::MAX_LENGTH => 300,
-        ]);
+        $params = FieldParams::create()
+            ->with(FieldParam::MAX_LENGTH, 300);
+
+        $fm->update('C' . self::ENTITY_TYPE_TEST, 'test', $params);
 
         $this->reCreateApplication();
         $this->getDataManager()->rebuildDatabase();
@@ -101,9 +104,10 @@ class RebuildTest extends BaseTestCase
 
         // Do not decrease column length on soft rebuild.
 
-        $fm->update('C' . self::ENTITY_TYPE_TEST, 'test', [
-            FieldParam::MAX_LENGTH => 100,
-        ]);
+        $params = FieldParams::create()
+            ->with(FieldParam::MAX_LENGTH, 100);
+
+        $fm->update('C' . self::ENTITY_TYPE_TEST, 'test', $params);
 
         $this->reCreateApplication();
         $this->getDataManager()->rebuildDatabase();
@@ -112,9 +116,10 @@ class RebuildTest extends BaseTestCase
 
         // Decrease column length on hard rebuild.
 
-        $fm->update('C' . self::ENTITY_TYPE_TEST, 'test', [
-            FieldParam::MAX_LENGTH => 100,
-        ]);
+        $params = FieldParams::create()
+            ->with(FieldParam::MAX_LENGTH, 100);
+
+        $fm->update('C' . self::ENTITY_TYPE_TEST, 'test', $params);
 
         $this->reCreateApplication();
         $this->getDataManager()->rebuildDatabase(mode: RebuildMode::HARD);
@@ -143,9 +148,10 @@ class RebuildTest extends BaseTestCase
 
         $fm = $this->getInjectableFactory()->create(FieldManager::class);
 
-        $fm->create('C' . self::ENTITY_TYPE_TEST, 'testSecond', [
-            'type' => FieldType::AUTOINCREMENT,
-        ]);
+        $params = FieldParams::create()
+            ->withType(FieldType::AUTOINCREMENT);
+
+        $fm->create('C' . self::ENTITY_TYPE_TEST, 'testSecond', $params);
 
         $this->reCreateApplication();
         $this->getDataManager()->rebuildDatabase();

@@ -32,7 +32,9 @@ namespace integration\Espo\Tools\FieldManager\FieldTypes;
 use Espo\Core\Binding\BindingContainerBuilder;
 use Espo\Core\ORM\Type\FieldType;
 use Espo\Modules\Crm\Entities\Opportunity;
+use Espo\ORM\Defs\Params\FieldParam;
 use Espo\Tools\FieldManager\FieldManager;
+use Espo\Tools\FieldManager\FieldParams;
 use tests\integration\Core\BaseTestCase;
 
 class ForeignTypeTest extends BaseTestCase
@@ -45,11 +47,14 @@ class ForeignTypeTest extends BaseTestCase
                 ->build()
         );
 
-        $fieldManager->create(Opportunity::ENTITY_TYPE, 'accountType', [
-            'type' => FieldType::FOREIGN,
-            'link' => 'account',
-            'field' => 'type',
-        ]);
+        $params = FieldParams::create()
+            ->withType(FieldType::FOREIGN)
+            ->withMultiple([
+                FieldParam::LINK => 'account',
+                FieldParam::FIELD => 'type',
+            ]);
+
+        $fieldManager->create(Opportunity::ENTITY_TYPE, 'accountType', $params);
 
         $metadata = $this->getMetadata();
 
@@ -60,9 +65,10 @@ class ForeignTypeTest extends BaseTestCase
 
         //
 
-        $fieldManager->update(Opportunity::ENTITY_TYPE, 'cAccountType', [
-            'label' => 'Test',
-        ]);
+        $params = FieldParams::create()
+            ->withLabel('Test');
+
+        $fieldManager->update(Opportunity::ENTITY_TYPE, 'cAccountType', $params);
 
         $this->assertEquals(
             'views/fields/foreign-enum',

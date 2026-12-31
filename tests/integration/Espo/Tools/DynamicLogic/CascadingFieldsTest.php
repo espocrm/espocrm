@@ -36,6 +36,7 @@ use Espo\Modules\Crm\Entities\Account;
 use Espo\Modules\Crm\Entities\Contact;
 use Espo\Tools\EntityManager\EntityTypeManager;
 use Espo\Tools\FieldManager\FieldManager;
+use Espo\Tools\FieldManager\FieldParams;
 use Espo\Tools\LinkManager\LinkManager;
 use tests\integration\Core\BaseTestCase;
 
@@ -78,17 +79,18 @@ class CascadingFieldsTest extends BaseTestCase
             'linkMultipleFieldForeign' => true,
         ]);
 
-        $fmTool->update('CMyTest', 'contacts', [
-            'dynamicLogicCascading' => [
+        $params = FieldParams::create()
+            ->withDynamicLogicCascading((object) [
                 'items' => [
-                    [
+                    (object) [
                         'localField' => 'accounts',
                         'foreignField' => 'accounts',
                         'matchRequired' => true,
                     ]
                 ]
-            ]
-        ]);
+            ]);
+
+        $fmTool->update('CMyTest', 'contacts', $params);
 
         $this->reCreateApplication();
 
@@ -177,17 +179,18 @@ class CascadingFieldsTest extends BaseTestCase
             'linkMultipleFieldForeign' => true,
         ]);
 
-        $fmTool->update('CMyTest', 'contact', [
-            'dynamicLogicCascading' => [
+        $params = FieldParams::create()
+            ->withDynamicLogicCascading((object) [
                 'items' => [
-                    [
+                    (object) [
                         'localField' => 'account',
                         'foreignField' => 'accounts',
                         'matchRequired' => true,
                     ]
                 ]
-            ]
-        ]);
+            ]);
+
+        $fmTool->update('CMyTest', 'contact', $params);
 
         $this->reCreateApplication();
 

@@ -29,6 +29,7 @@
 
 namespace tests\integration\Espo\Record;
 
+use Espo\Core\ORM\Type\FieldType;
 use Espo\Core\Record\CreateParams;
 use Espo\Core\Record\ServiceContainer;
 use Espo\Core\Utils\Config\ConfigWriter;
@@ -39,6 +40,7 @@ use Espo\Modules\Crm\Entities\Meeting;
 use Espo\Modules\Crm\Entities\Opportunity;
 use Espo\Modules\Crm\Entities\Task;
 use Espo\Tools\FieldManager\FieldManager;
+use Espo\Tools\FieldManager\FieldParams;
 use tests\integration\Core\BaseTestCase;
 
 class SanitizeTest extends BaseTestCase
@@ -47,10 +49,12 @@ class SanitizeTest extends BaseTestCase
     {
         // phone
 
+        $params = FieldParams::create()->withType(FieldType::ARRAY);
+
         /** @noinspection PhpUnhandledExceptionInspection */
         $this->getInjectableFactory()
             ->create(FieldManager::class)
-            ->create(Account::ENTITY_TYPE, 'array', ['type' => 'array']);
+            ->create(Account::ENTITY_TYPE, 'array', $params);
 
         /** @noinspection PhpUnhandledExceptionInspection */
         $this->getDataManager()->rebuild();
