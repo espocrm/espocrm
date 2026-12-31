@@ -787,7 +787,7 @@ class FieldManager
     {
         $type = $fieldDefs[FieldParam::TYPE] ?? throw new RuntimeException("No type.");
 
-        $params = $this->prepareFieldParams($scope, $name, $type, $fieldDefs);
+        $params = $this->prepareFieldParams($scope, $name, $type);
 
         $currentCustomFieldDefs = $this->getCustomFieldDefs($scope, $name) ?? [];
         $currentFieldDefs = $this->getFieldDefs($scope, $name) ?? [];
@@ -1030,10 +1030,9 @@ class FieldManager
     }
 
     /**
-     * @param array<string, mixed> $fieldDefs
      * @return array<string, array<string, mixed>>
      */
-    private function prepareFieldParams(string $scope, string $field, string $type, array $fieldDefs): array
+    private function prepareFieldParams(string $scope, string $field, string $type): array
     {
         $additionalParamDefsList =
             $this->metadata->get("entityDefs.$scope.fields.$field.fieldManagerAdditionalParamList") ?? [];
