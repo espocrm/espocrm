@@ -141,7 +141,13 @@ class FieldManager
 
         $type = $this->metadata->get(['entityDefs', $scope, 'fields', $name, 'type']);
 
-        $this->processHook('onRead', $type, $scope, $name, $fieldDefs);
+        $this->processHook(
+            methodName: 'onRead',
+            type: $type,
+            scope: $scope,
+            name: $name,
+            defs: $fieldDefs,
+        );
 
         return $fieldDefs;
     }
@@ -319,7 +325,14 @@ class FieldManager
 
         $fieldDefs[FieldParam::TYPE] ??= $type;
 
-        $this->processHook('beforeSave', $type, $scope, $name, $fieldDefs, ['isNew' => $isNew]);
+        $this->processHook(
+            methodName: 'beforeSave',
+            type: $type,
+            scope: $scope,
+            name: $name,
+            defs: $fieldDefs,
+            options: ['isNew' => $isNew],
+        );
 
         if (
             $this->metadata->get(['fields', $type, 'translatedOptions']) &&
@@ -504,7 +517,14 @@ class FieldManager
         }
 
         if ($this->isChanged) {
-            $this->processHook('afterSave', $type, $scope, $name, $fieldDefs, ['isNew' => $isNew]);
+            $this->processHook(
+                methodName: 'afterSave',
+                type: $type,
+                scope: $scope,
+                name: $name,
+                defs: $fieldDefs,
+                options: ['isNew' => $isNew],
+            );
         }
     }
 
@@ -552,7 +572,12 @@ class FieldManager
             throw new Error("Field type $type cannot be removed.");
         }
 
-        $this->processHook('beforeRemove', $type, $scope, $name);
+        $this->processHook(
+            methodName: 'beforeRemove',
+            type: $type,
+            scope: $scope,
+            name: $name,
+        );
 
         $unsets = [
             "fields.$name",
@@ -605,7 +630,12 @@ class FieldManager
             $this->baseLanguage->save();
         }
 
-        $this->processHook('afterRemove', $type, $scope, $name);
+        $this->processHook(
+            methodName: 'afterRemove',
+            type: $type,
+            scope: $scope,
+            name: $name,
+        );
     }
 
     /**
@@ -892,7 +922,7 @@ class FieldManager
         string $scope,
         string $name,
         &$defs = [],
-        $options = []
+        $options = [],
     ): void {
 
         if (!$type) {
