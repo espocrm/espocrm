@@ -30,6 +30,7 @@
 namespace Espo\Tools\FieldManager;
 
 use Espo\Core\FieldValidation\Exceptions\ValidationError;
+use Espo\Core\FieldValidation\Failure;
 use Espo\Core\FieldValidation\MetadataProvider;
 use Espo\Core\Name\Field;
 use Espo\Core\ORM\Type\FieldType;
@@ -37,7 +38,10 @@ use Espo\Core\Utils\Metadata;
 use Espo\Core\Utils\Util;
 use Espo\ORM\Defs\Params\FieldParam;
 use Espo\ORM\Type\AttributeType;
+use Espo\Tools\DynamicLogic\Exceptions\BadCondition;
+use Espo\Tools\DynamicLogic\Item;
 use Espo\Tools\EntityManager\ParamsValidator;
+use stdClass;
 
 /**
  * @internal
@@ -45,6 +49,17 @@ use Espo\Tools\EntityManager\ParamsValidator;
 class FieldParamsValidator
 {
     private const string STUB_ENTITY_TYPE = 'FieldManagerParams';
+
+    private const string TYPE_VALID = 'valid';
+
+    /** @var string[] */
+    private const array LOGIC_PARAM_LIST = [
+        FieldParams::DYNAMIC_LOGIC_VISIBLE,
+        FieldParams::DYNAMIC_LOGIC_READ_ONLY,
+        FieldParams::DYNAMIC_LOGIC_REQUIRED,
+        FieldParams::DYNAMIC_LOGIC_INVALID,
+        FieldParams::DYNAMIC_LOGIC_READ_ONLY_SAVED,
+    ];
 
     public function __construct(
         private ParamsValidator $paramsValidator,
@@ -66,6 +81,8 @@ class FieldParamsValidator
         array $values,
     ): void {
 
+        $this->assertLogicValid($entityType, $values);
+
         $paramDefsMap = array_filter($paramDefsMap, fn ($defs) => $this->isTypeSupported($defs[FieldParam::TYPE]));
         $values = array_intersect_key($values, $paramDefsMap);
 
@@ -84,6 +101,69 @@ class FieldParamsValidator
             values: $this->normalizeValues($paramDefsMap, $values),
             extraAttributeTypes: [Field::NAME => AttributeType::VARCHAR],
         );
+    }
+
+    /**
+     * @param array<string, mixed> $values
+     * @throws ValidationError
+     */
+    private function assertLogicValid(string $entityType, array $values): void
+    {
+        foreach (self::LOGIC_PARAM_LIST as $param) {
+            $logic = $values[$param] ?? null;
+
+            if ($logic !== null && !$this->isLogicValid($logic)) {
+                $this->throwLogicNotValid($entityType, $param);
+            }
+        }
+
+        /** @var array<int, mixed> $options */
+        $options = $values[FieldParams::DYNAMIC_LOGIC_OPTIONS] ?? [];
+
+        if (!array_all($options, fn ($item) => $this->isLogicOptionsItemValid($item))) {
+            $this->throwLogicNotValid($entityType, FieldParams::DYNAMIC_LOGIC_OPTIONS);
+        }
+    }
+
+    private function isLogicOptionsItemValid(mixed $item): bool
+    {
+        // Conditions are not set. The UI allows it.
+        if ($item instanceof stdClass && !isset($item->conditionGroup)) {
+            return true;
+        }
+
+        return $this->isLogicValid($item);
+    }
+
+    private function isLogicValid(mixed $logic): bool
+    {
+        if (!$logic instanceof stdClass) {
+            return false;
+        }
+
+        $group = $logic->conditionGroup ?? null;
+
+        if (!is_array($group)) {
+            return false;
+        }
+
+        try {
+            Item::fromGroupDefinition($group);
+        } catch (BadCondition) {
+            return false;
+        }
+
+        return true;
+    }
+
+    /**
+     * @throws ValidationError
+     */
+    private function throwLogicNotValid(string $entityType, string $param): never
+    {
+        $failure = new Failure($entityType, $param, self::TYPE_VALID);
+
+        throw ValidationError::create($failure);
     }
 
     /**

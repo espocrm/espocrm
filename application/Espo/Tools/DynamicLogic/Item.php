@@ -41,11 +41,15 @@ readonly class Item
     ) {}
 
     /**
-     * @param stdClass[] $rawItems
+     * @param array<int, mixed> $rawItems
      * @throws BadCondition
      */
     public static function fromGroupDefinition(array $rawItems): Item
     {
+        if (array_any($rawItems, fn ($it) => !$it instanceof stdClass)) {
+            throw new BadCondition("Bad group item value.");
+        }
+
         return new Item(
             type: Type::And,
             value: array_map(fn ($it) => self::fromItemDefinition($it), $rawItems),

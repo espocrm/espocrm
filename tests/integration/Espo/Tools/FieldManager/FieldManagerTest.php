@@ -306,6 +306,71 @@ class FieldManagerTest extends BaseTestCase
         $this->assertFailure($failure, 'defaultAttributes', 'valid');
     }
 
+    /**
+     * @noinspection PhpUnhandledExceptionInspection
+     */
+    public function testDynamicLogicValidation(): void
+    {
+        $badLogic = (object) [
+            'conditionGroup' => [
+                (object) ['type' => 'bad', 'attribute' => 'name'],
+            ],
+        ];
+
+        $params = FieldParams::create()->withDynamicLogicRequired($badLogic);
+        $this->assertDynamicLogicNotValid($params, FieldParams::DYNAMIC_LOGIC_REQUIRED);
+
+        $params = FieldParams::create()->withDynamicLogicOptions([$badLogic]);
+        $this->assertDynamicLogicNotValid($params, FieldParams::DYNAMIC_LOGIC_OPTIONS);
+
+        $logic = (object) [
+            'conditionGroup' => [
+                (object) ['type' => 'isNotEmpty', 'attribute' => 'name'],
+            ],
+        ];
+
+        // The frontend sends null if conditions are not set.
+        $optionsItem = (object) [
+            'optionList' => ['Customer'],
+            'conditionGroup' => null,
+        ];
+
+        $params = FieldParams::create()
+            ->withDynamicLogicRequired($logic)
+            ->withDynamicLogicOptions([$optionsItem]);
+
+        $this->createFieldManager()->update(Account::ENTITY_TYPE, 'type', $params);
+
+        $this->reCreateApplication(reuse: true);
+
+        $metadata = $this->getMetadata();
+
+        $this->assertEquals(
+            'isNotEmpty',
+            $metadata->get('logicDefs.Account.fields.type.required.conditionGroup.0.type')
+        );
+        $this->assertEquals(
+            ['Customer'],
+            $metadata->get('logicDefs.Account.options.type.0.optionList')
+        );
+    }
+
+    /**
+     * @noinspection PhpUnhandledExceptionInspection
+     */
+    private function assertDynamicLogicNotValid(FieldParams $params, string $param): void
+    {
+        $failure = null;
+
+        try {
+            $this->createFieldManager()->update(Account::ENTITY_TYPE, 'type', $params);
+        } catch (ValidationError $e) {
+            $failure = $e->getFailure();
+        }
+
+        $this->assertFailure($failure, $param, 'valid');
+    }
+
     private function assertFailure(?Failure $failure, string $param, string $type): void
     {
         $this->assertNotNull($failure);

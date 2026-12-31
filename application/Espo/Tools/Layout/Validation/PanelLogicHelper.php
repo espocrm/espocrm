@@ -71,10 +71,6 @@ class PanelLogicHelper
             return false;
         }
 
-        if (array_any($group, fn ($item) => !$item instanceof stdClass)) {
-            return false;
-        }
-
         try {
             Item::fromGroupDefinition($group);
         } catch (BadCondition) {
