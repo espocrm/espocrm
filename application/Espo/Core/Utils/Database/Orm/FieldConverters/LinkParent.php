@@ -90,7 +90,7 @@ class LinkParent implements FieldConverter
         }
 
         if (array_key_exists($typeName, $defaults)) {
-            $typeDefs = $idDefs->withDefault($defaults[$typeName]);
+            $typeDefs = $typeDefs->withDefault($defaults[$typeName]);
         }
 
         return EntityDefs::create()
