@@ -32,6 +32,7 @@ namespace Espo\Tools\Layout;
 use Espo\Core\Acl;
 use Espo\Core\Acl\Exceptions\NotImplemented;
 use Espo\Core\DataManager;
+use Espo\Core\Exceptions\BadRequest;
 use Espo\Core\Exceptions\Error;
 use Espo\Core\Exceptions\Forbidden;
 use Espo\Core\Exceptions\NotFound;
@@ -45,6 +46,7 @@ use Espo\Entities\User;
 use Espo\Entities\LayoutRecord;
 use Espo\ORM\Defs\Params\RelationParam;
 use Espo\ORM\Name\Attribute;
+use Espo\Tools\Layout\Validation\LayoutValidator;
 use Espo\Tools\LayoutManager\LayoutManager;
 
 use stdClass;
@@ -58,7 +60,8 @@ class Service
         private EntityManager $entityManager,
         private Metadata $metadata,
         private DataManager $dataManager,
-        private User $user
+        private User $user,
+        private LayoutValidator $layoutValidator,
     ) {}
 
     /**
@@ -211,12 +214,15 @@ class Service
      * @throws NotFound
      * @throws Error
      * @throws Forbidden
+     * @throws BadRequest
      */
     public function update(string $scope, string $name, ?string $setId, mixed $data): mixed
     {
         if (!$this->isCustomizable($scope)) {
             throw new Forbidden("$scope is not customizable.");
         }
+
+        $this->layoutValidator->assertValid($scope, $name, $data);
 
         if ($setId) {
             $layout = $this->getRecordFromSet($scope, $name, $setId);
@@ -247,7 +253,9 @@ class Service
 
         $this->dataManager->updateCacheTimestamp();
 
-        return $layoutManager->get($scope, $name);
+        $dataString = $layoutManager->get($scope, $name) ?? 'null';
+
+        return Json::decode($dataString);
     }
 
     /**

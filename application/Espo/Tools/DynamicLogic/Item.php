@@ -101,8 +101,14 @@ readonly class Item
             throw new BadCondition("No attribute.");
         }
 
+        $itemType = Type::tryFrom($type);
+
+        if (!$itemType) {
+            throw new BadCondition("Unknown type '$type'.");
+        }
+
         return new Item(
-            type: Type::from($type),
+            type: $itemType,
             value: $value,
             attribute: $attribute,
         );

@@ -55,6 +55,7 @@
                 "accountActive"
             ],
             "layout": "listForAccount",
+            "recordListView": "modules/crm/views/contact/record/list-for-account",
             "orderBy": "name",
             "createAttributeMap": {
                 "billingAddressCity": "addressCity",

@@ -64,10 +64,6 @@ class Put implements Action
         // A layout can be a JSON array, so the raw body is decoded rather than parsed as an object.
         $data = json_decode($request->getBodyContents() ?? 'null');
 
-        if (is_object($data)) {
-            $data = get_object_vars($data);
-        }
-
         return ResponseComposer::json($this->service->update($entityType, $name, $setId, $data));
     }
 }

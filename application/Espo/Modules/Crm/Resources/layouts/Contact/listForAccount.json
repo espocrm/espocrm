@@ -1,8 +1,7 @@
 [
     {
         "name": "name",
-        "link": true,
-        "view": "crm:views/contact/fields/name-for-account"
+        "link": true
     },
     {
         "name": "accountRole",

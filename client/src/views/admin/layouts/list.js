@@ -39,7 +39,6 @@ class LayoutListView extends LayoutRowsView {
         'notSortable',
         'noLabel',
         'align',
-        'view',
         'customLabel',
         'label',
         'hidden',
@@ -76,10 +75,6 @@ class LayoutListView extends LayoutRowsView {
         align: {
             type: 'enum',
             options: ['left', 'right'],
-        },
-        view: {
-            type: 'varchar',
-            readOnly: true,
         },
         noLabel: {
             type: 'bool',

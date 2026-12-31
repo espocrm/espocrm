@@ -30,13 +30,9 @@ import LayoutRowsView from 'views/admin/layouts/rows';
 
 class LayoutDefaultSidePanel extends LayoutRowsView {
 
-    dataAttributeList = ['name', 'view', 'customLabel']
+    dataAttributeList = ['name', 'customLabel']
 
     dataAttributesDefs = {
-        view: {
-            type: 'varchar',
-            readOnly: true
-        },
         customLabel: {
             type: 'varchar',
             readOnly: true

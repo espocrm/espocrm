@@ -34,7 +34,6 @@ class LayoutKanbanView extends LayoutListView {
         'name',
         'link',
         'align',
-        'view',
         'isLarge',
         'isMuted',
         'hidden',
@@ -48,10 +47,6 @@ class LayoutKanbanView extends LayoutListView {
         align: {
             type: 'enum',
             options: ['left', 'right'],
-        },
-        view: {
-            type: 'varchar',
-            readOnly: true,
         },
         name: {
             type: 'varchar',
