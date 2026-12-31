@@ -34,12 +34,10 @@ use Espo\ORM\Defs;
 use Espo\ORM\Entity;
 use Espo\Core\FieldValidation\Exceptions\ValidationError;
 use Espo\Core\FieldValidation\Validator\Data;
-use Espo\Core\Utils\Metadata;
 use Espo\Core\Utils\FieldUtil;
 use Espo\Tools\DynamicLogic\ConditionCheckerFactory;
 use Espo\Tools\DynamicLogic\Exceptions\BadCondition;
 use Espo\Tools\DynamicLogic\Item as LogicItem;
-
 use LogicException;
 use stdClass;
 use ReflectionClass;
@@ -57,7 +55,6 @@ class FieldValidationManager
     private CheckerFactory $checkerFactory;
 
     public function __construct(
-        private Metadata $metadata,
         private FieldUtil $fieldUtil,
         CheckerFactory $factory,
         private ValidatorFactory $validatorFactory,
@@ -108,7 +105,7 @@ class FieldValidationManager
         Entity $entity,
         ?stdClass $data,
         ?FieldValidationParams $params,
-        bool $throw
+        bool $throw,
     ): array {
 
         $dataIsSet = $data !== null;
@@ -131,7 +128,7 @@ class FieldValidationManager
                 !$fieldDefs?->getParam('forceValidation') &&
                 !$this->isFieldSetInData($entityType, $field, $data, $fieldDefs)
             ) {
-                if (!$this->hasRequiredLogic($entityType, $field)) {
+                if (!$this->metadataProvider->hasFieldRequiredLogic($entityType, $field)) {
                     continue;
                 }
 
@@ -158,7 +155,7 @@ class FieldValidationManager
      */
     private function getMandatoryValidationList(string $entityType, string $field): array
     {
-        $list = $this->metadata->get("entityDefs.$entityType.fields.$field.mandatoryValidationList");
+        $list = $this->metadataProvider->getFieldMandatoryValidationList($entityType, $field);
 
         if ($list !== null) {
             return $list;
@@ -179,7 +176,7 @@ class FieldValidationManager
      */
     private function getValidationList(string $entityType, string $field): array
     {
-        $list = $this->metadata->get("entityDefs.$entityType.fields.$field.validationList");
+        $list = $this->metadataProvider->getFieldValidationList($entityType, $field);
 
         if ($list !== null) {
             return $list;
@@ -209,7 +206,7 @@ class FieldValidationManager
         string $field,
         string $type,
         ?stdClass $data = null,
-        mixed $value = null
+        mixed $value = null,
     ): bool {
 
         $data ??= (object) [];
@@ -354,8 +351,7 @@ class FieldValidationManager
             $this->getMandatoryValidationList($entityType, $field)
         ));
 
-        /** @var string[] $suppressList */
-        $suppressList = $this->metadata->get("entityDefs.$entityType.fields.$field.suppressValidationList") ?? [];
+        $suppressList = $this->metadataProvider->getFieldSuppressValidationList($entityType, $field);
 
         $validationList = array_filter(
             $validationList,
@@ -495,10 +491,9 @@ class FieldValidationManager
     {
         $entityType = $entity->getEntityType();
 
-        /** @var stdClass[] $group */
-        $group = $this->metadata->getObjects("logicDefs.$entityType.fields.$field.required.conditionGroup");
+        $group = $this->metadataProvider->getFieldRequiredConditionGroup($entityType, $field);
 
-        if (!is_array($group)) {
+        if ($group === null) {
             return false;
         }
 
@@ -524,10 +519,5 @@ class FieldValidationManager
             $this->fieldUtil->getEntityTypeFieldList($entityType),
             fn($field) => !in_array($field, $params->getSkipFieldList())
         );
-    }
-
-    private function hasRequiredLogic(string $entityType, string $field): bool
-    {
-        return (bool) $this->metadata->get("logicDefs.$entityType.fields.$field.required");
     }
 }

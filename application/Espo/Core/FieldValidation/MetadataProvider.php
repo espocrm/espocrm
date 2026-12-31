@@ -31,6 +31,7 @@ namespace Espo\Core\FieldValidation;
 
 use Espo\Core\Utils\Metadata;
 use Espo\ORM\Entity;
+use stdClass;
 
 /**
  * @internal
@@ -107,5 +108,48 @@ class MetadataProvider
     public function getFieldValidatorClassNameList(string $entityType, string $field): array
     {
         return $this->metadata->get("entityDefs.$entityType.fields.$field.validatorClassNameList") ?? [];
+    }
+
+    /**
+     * @return ?string[]
+     */
+    public function getFieldValidationList(string $entityType, string $field): ?array
+    {
+        return $this->metadata->get("entityDefs.$entityType.fields.$field.validationList");
+    }
+
+    /**
+     * @return ?string[]
+     */
+    public function getFieldMandatoryValidationList(string $entityType, string $field): ?array
+    {
+        return $this->metadata->get("entityDefs.$entityType.fields.$field.mandatoryValidationList");
+    }
+
+    /**
+     * @return string[]
+     */
+    public function getFieldSuppressValidationList(string $entityType, string $field): array
+    {
+        return $this->metadata->get("entityDefs.$entityType.fields.$field.suppressValidationList") ?? [];
+    }
+
+    public function hasFieldRequiredLogic(string $entityType, string $field): bool
+    {
+        return (bool) $this->metadata->get("logicDefs.$entityType.fields.$field.required");
+    }
+
+    /**
+     * @return ?stdClass[]
+     */
+    public function getFieldRequiredConditionGroup(string $entityType, string $field): ?array
+    {
+        $group = $this->metadata->getObjects("logicDefs.$entityType.fields.$field.required.conditionGroup");
+
+        if (!is_array($group)) {
+            return null;
+        }
+
+        return $group;
     }
 }
