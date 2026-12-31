@@ -1,0 +1,3 @@
+{
+    "accessCheckerClassName": "Espo\\Classes\\Acl\\EmailAccount\\AccessChecker"
+}
