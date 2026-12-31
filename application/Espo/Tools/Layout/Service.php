@@ -222,15 +222,16 @@ class Service
             $layout = $this->getRecordFromSet($scope, $name, $setId);
 
             if (!$layout) {
-                $layout = $this->entityManager->getNewEntity(LayoutRecord::ENTITY_TYPE);
+                $layout = $this->entityManager->getRDBRepositoryByClass(LayoutRecord::class)->getNew();
 
-                $layout->set([
-                    'layoutSetId' => $setId,
-                    'name' => $scope . '.' . $name,
-                ]);
+                $layout
+                    ->setLayoutSetId($setId)
+                    ->setName($scope . '.' . $name);
             }
 
-            $layout->set('data', Json::encode($data));
+            $encodedData = Json::encode($data);
+
+            $layout->setData($encodedData);
 
             $this->entityManager->saveEntity($layout);
 

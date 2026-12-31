@@ -29,14 +29,41 @@
 
 namespace Espo\Entities;
 
+use Espo\Core\Name\Field;
 use Espo\Core\ORM\Entity;
 
 class LayoutRecord extends Entity
 {
-    public const ENTITY_TYPE = 'LayoutRecord';
+    public const string ENTITY_TYPE = 'LayoutRecord';
 
     public function getData(): mixed
     {
         return $this->get('data');
+    }
+
+    /**
+     * @param string $name
+     * @since 11.0.0
+     */
+    public function setName(string $name): self
+    {
+        return $this->set(Field::NAME, $name);
+    }
+
+    /**
+     * @since 11.0.0
+     */
+    public function setLayoutSetId(string $layoutSetId): self
+    {
+        return $this->set('layoutSetId', $layoutSetId);
+    }
+
+    /**
+     * @param string $data JSON-encoded layout data.
+     * @since 11.0.0
+     */
+    public function setData(string $data): self
+    {
+        return $this->set('data', $data);
     }
 }
