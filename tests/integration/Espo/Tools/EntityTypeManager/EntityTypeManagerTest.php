@@ -31,6 +31,7 @@ namespace tests\integration\Espo\Tools\EntityTypeManager;
 
 use Espo\Core\Templates\Entities\BasePlus;
 use Espo\Tools\EntityManager\EntityTypeManager;
+use Espo\Tools\EntityManager\EntityTypeParams;
 use integration\Core\NoTransaction;
 use tests\integration\Core\BaseTestCase;
 
@@ -48,9 +49,9 @@ class EntityTypeManagerTest extends BaseTestCase
 
         $tool = $this->getInjectableFactory()->create(EntityTypeManager::class);
 
-        $tool->create($name, BasePlus::TEMPLATE_TYPE, [
-            'stream' => true,
-        ]);
+        $tool->create($name, BasePlus::TEMPLATE_TYPE, new EntityTypeParams(
+            stream: true,
+        ));
 
         //
 

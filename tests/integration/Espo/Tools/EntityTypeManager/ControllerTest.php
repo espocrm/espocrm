@@ -49,7 +49,7 @@ class ControllerTest extends BaseTestCase
     {
         $tool = $this->getInjectableFactory()->create(EntityTypeManager::class);
 
-        $tool->create('TestTemplated', Base::TEMPLATE_TYPE, []);
+        $tool->create('TestTemplated', Base::TEMPLATE_TYPE);
 
         $this->assertFileDoesNotExist('custom/Espo/Custom/Controllers/CTestTemplated.php');
 
@@ -74,7 +74,7 @@ class ControllerTest extends BaseTestCase
     {
         $tool = $this->getInjectableFactory()->create(EntityTypeManager::class);
 
-        $tool->create('TestTemplated', Base::TEMPLATE_TYPE, []);
+        $tool->create('TestTemplated', Base::TEMPLATE_TYPE);
         $tool->update('CTestTemplated', ['categories' => true]);
 
         $this->reCreateApplication();

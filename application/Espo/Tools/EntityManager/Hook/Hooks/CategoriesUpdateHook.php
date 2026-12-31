@@ -49,6 +49,7 @@ use Espo\ORM\Type\RelationType;
 use Espo\Tools\EntityManager\CreateParams;
 use Espo\Tools\EntityManager\DeleteParams;
 use Espo\Tools\EntityManager\EntityTypeManager;
+use Espo\Tools\EntityManager\EntityTypeParams;
 use Espo\Tools\EntityManager\Hook\UpdateHook;
 use Espo\Tools\EntityManager\Params;
 use Espo\Tools\LayoutManager\LayoutCustomizer;
@@ -118,15 +119,19 @@ class CategoriesUpdateHook implements UpdateHook
             addTab: false,
         );
 
+        $labelSingular = $this->defaultLanguage->translateLabel($name, 'scopeNames') . ' ' .
+            $this->defaultLanguage->translateLabel('Category', 'entityNameParts', 'EntityManager');
+
+        $labelPlural = $this->defaultLanguage->translateLabel($name, 'scopeNames') . ' ' .
+            $this->defaultLanguage->translateLabel('Category', 'entityNamePartsPlural', 'EntityManager');
+
         $this->getEntityManagerTool()->create(
             name: $entityType,
             type: CategoryTree::TEMPLATE_TYPE,
-            params: [
-                'labelSingular' => $this->defaultLanguage->translateLabel($name, 'scopeNames') . ' ' .
-                    $this->defaultLanguage->translateLabel('Category', 'entityNameParts', 'EntityManager'),
-                'labelPlural' => $this->defaultLanguage->translateLabel($name, 'scopeNames') . ' ' .
-                    $this->defaultLanguage->translateLabel('Category', 'entityNamePartsPlural', 'EntityManager')
-            ],
+            params: new EntityTypeParams(
+                labelSingular: $labelSingular,
+                labelPlural: $labelPlural,
+            ),
             createParams: $createParams,
         );
 

@@ -38,6 +38,8 @@ use Espo\Core\Exceptions\BadRequest;
 use Espo\Core\Exceptions\Forbidden;
 use Espo\Entities\User;
 use Espo\Tools\EntityManager\EntityTypeManager;
+use Espo\Tools\EntityManager\EntityTypeParams;
+use TypeError;
 
 /**
  * Creates an entity type.
@@ -70,64 +72,33 @@ class Post implements Action
             throw new BadRequest();
         }
 
-        $params = [];
-
-        if (!empty($data['labelSingular'])) {
-            $params['labelSingular'] = $data['labelSingular'];
-        }
-
-        if (!empty($data['labelPlural'])) {
-            $params['labelPlural'] = $data['labelPlural'];
-        }
-
-        if (!empty($data['stream'])) {
-            $params['stream'] = $data['stream'];
-        }
-
-        if (!empty($data['disabled'])) {
-            $params['disabled'] = $data['disabled'];
-        }
-
-        if (!empty($data['sortBy'])) {
-            $params['sortBy'] = $data['sortBy'];
-        }
-
-        if (!empty($data['sortDirection'])) {
-            $params['asc'] = $data['sortDirection'] === 'asc';
-        }
-
-        if (isset($data['textFilterFields']) && is_array($data['textFilterFields'])) {
-            $params['textFilterFields'] = $data['textFilterFields'];
-        }
-
-        if (!empty($data['color'])) {
-            $params['color'] = $data['color'];
-        }
-
-        if (!empty($data['iconClass'])) {
-            $params['iconClass'] = $data['iconClass'];
-        }
-
-        if (isset($data['fullTextSearch'])) {
-            $params['fullTextSearch'] = $data['fullTextSearch'];
-        }
-
-        if (isset($data['countDisabled'])) {
-            $params['countDisabled'] = $data['countDisabled'];
-        }
-
-        if (isset($data['optimisticConcurrencyControl'])) {
-            $params['optimisticConcurrencyControl'] = $data['optimisticConcurrencyControl'];
-        }
-
-        $params['kanbanViewMode'] = !empty($data['kanbanViewMode']);
-
-        if (!empty($data['kanbanStatusIgnoreList'])) {
-            $params['kanbanStatusIgnoreList'] = $data['kanbanStatusIgnoreList'];
-        }
+        $params = $this->fetchParams($request);
 
         $name = $this->entityManager->create($name, $type, $params);
 
         return ResponseComposer::json(['name' => $name]);
+    }
+
+    /**
+     * @throws BadRequest
+     */
+    private function fetchParams(Request $request): EntityTypeParams
+    {
+        $data = get_object_vars($request->getParsedBody());
+
+        try {
+            $params = new EntityTypeParams(
+                disabled: !empty($data['disabled']),
+                stream: !empty($data['stream']),
+                labelSingular: $data['labelSingular'] ?? null,
+                labelPlural: $data['labelPlural'] ?? null,
+                color: $data['color'] ?? null,
+                iconClass: $data['iconClass'] ?? null,
+            );
+        } catch (TypeError $e) {
+            throw new BadRequest(previous: $e);
+        }
+
+        return $params;
     }
 }

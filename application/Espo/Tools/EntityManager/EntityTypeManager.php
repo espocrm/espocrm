@@ -94,16 +94,6 @@ class EntityTypeManager
     ) {}
 
     /**
-     * @param array{
-     *     stream?: bool,
-     *     disabled?: bool,
-     *     labelSingular?: ?string,
-     *     labelPlural?: ?string,
-     *     kanbanStatusIgnoreList?: string[],
-     *     color?: ?string,
-     *     iconClass?: ?string,
-     *     kanbanViewMode?: bool,
-     * } $params
      * @return string An actual name.
      * @throws BadRequest
      * @throws Error
@@ -112,10 +102,11 @@ class EntityTypeManager
     public function create(
         string $name,
         string $type,
-        array $params = [],
+        ?EntityTypeParams $params = null,
         ?CreateParams $createParams = null,
     ): string {
 
+        $params ??= new EntityTypeParams();
         $createParams ??= new CreateParams();
 
         $name = ucfirst($name);
@@ -153,29 +144,10 @@ class EntityTypeManager
             $templatePath = "custom/Espo/Modules/$normalizedTemplateModuleName/Core/Templates";
         }
 
-        $stream = false;
-
-        if (!empty($params['stream'])) {
-            $stream = $params['stream'];
-        }
-
-        $disabled = false;
-
-        if (!empty($params['disabled'])) {
-            $disabled = $params['disabled'];
-        }
-
-        $labelSingular = $name;
-
-        if (!empty($params['labelSingular'])) {
-            $labelSingular = $params['labelSingular'];
-        }
-
-        $labelPlural = $name;
-
-        if (!empty($params['labelPlural'])) {
-            $labelPlural = $params['labelPlural'];
-        }
+        $stream = $params->stream;
+        $disabled = $params->disabled;
+        $labelSingular = $params->labelSingular ?? $name;
+        $labelPlural = $params->labelPlural ?? $name;
 
         $languageList = $this->getLanguageListSafe();
 
@@ -213,10 +185,6 @@ class EntityTypeManager
             $scopesData['isNotRemovable'] = true;
         }
 
-        if (!empty($params['kanbanStatusIgnoreList'])) {
-            $scopesData['kanbanStatusIgnoreList'] = $params['kanbanStatusIgnoreList'];
-        }
-
         $this->metadata->set('scopes', $name, $scopesData);
 
         $filePath = "$templatePath/Metadata/$type/entityDefs.json";
@@ -235,16 +203,12 @@ class EntityTypeManager
 
         $clientDefsData = Json::decode($clientDefsContents, true);
 
-        if (array_key_exists('color', $params)) {
-            $clientDefsData['color'] = $params['color'];
+        if ($params->color !== null) {
+            $clientDefsData['color'] = $params->color;
         }
 
-        if (array_key_exists('iconClass', $params)) {
-            $clientDefsData['iconClass'] = $params['iconClass'];
-        }
-
-        if (!empty($params['kanbanViewMode'])) {
-            $clientDefsData['kanbanViewMode'] = true;
+        if ($params->iconClass !== null) {
+            $clientDefsData['iconClass'] = $params->iconClass;
         }
 
         $this->metadata->set('clientDefs', $name, $clientDefsData);
@@ -265,7 +229,11 @@ class EntityTypeManager
             $this->fileManager->copy($layoutsPath, "custom/Espo/Custom/Resources/layouts/$name");
         }
 
-        $entityTypeParams = new Params($name, $type, $params);
+        $entityTypeParams = new Params(
+            name: $name,
+            type: $type,
+            params: $params->toAssoc(),
+        );
 
         $this->processCreateHook($entityTypeParams);
 
