@@ -31,14 +31,14 @@ namespace Espo\Tools\LinkManager;
 
 class ParamsBuilder
 {
-    private string $type;
+    private RelationshipType $type;
     private string $entityType;
     private string $link;
     private string $foreignLink;
     private ?string $foreignEntityType = null;
     private ?string $name = null;
 
-    public function setType(string $type): self
+    public function setType(RelationshipType $type): self
     {
         $this->type = $type;
 
@@ -83,12 +83,12 @@ class ParamsBuilder
     public function build(): Params
     {
         return new Params(
-            $this->type,
-            $this->entityType,
-            $this->link,
-            $this->foreignEntityType,
-            $this->foreignLink,
-            $this->name
+            type: $this->type,
+            entityType: $this->entityType,
+            link: $this->link,
+            foreignEntityType: $this->foreignEntityType,
+            foreignLink: $this->foreignLink,
+            name: $this->name,
         );
     }
 }

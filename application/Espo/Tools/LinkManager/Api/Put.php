@@ -34,10 +34,10 @@ use Espo\Core\Api\Action;
 use Espo\Core\Api\Request;
 use Espo\Core\Api\Response;
 use Espo\Core\Api\ResponseComposer;
-use Espo\Core\Exceptions\BadRequest;
 use Espo\Core\Exceptions\Forbidden;
 use Espo\Entities\User;
 use Espo\Tools\LinkManager\LinkManager;
+use Espo\Tools\LinkManager\RequestParamsFetcher;
 
 /**
  * Updates a link.
@@ -46,23 +46,10 @@ use Espo\Tools\LinkManager\LinkManager;
  */
 class Put implements Action
 {
-    /** @var string[] */
-    private const array OPTIONAL_PARAM_LIST = [
-        'linkMultipleField',
-        'linkMultipleFieldForeign',
-        'audited',
-        'auditedForeign',
-        'parentEntityTypeList',
-        'foreignLinkEntityTypeList',
-        'layout',
-        'layoutForeign',
-        'selectFilter',
-        'selectFilterForeign',
-    ];
-
     public function __construct(
         private User $user,
         private LinkManager $linkManager,
+        private RequestParamsFetcher $paramsFetcher,
     ) {}
 
     public function process(Request $request): Response
@@ -71,48 +58,7 @@ class Put implements Action
             throw new Forbidden();
         }
 
-        $entityType = $request->getRouteParam('entityType') ?? throw new BadRequest("No entityType.");
-        $link = $request->getRouteParam('link') ?? throw new BadRequest("No link.");
-
-        $data = get_object_vars($request->getParsedBody());
-
-        $params = [
-            'entity' => htmlspecialchars($entityType),
-            'link' => htmlspecialchars($link),
-        ];
-
-        foreach (['entityForeign', 'linkForeign', 'label', 'labelForeign'] as $item) {
-            if (array_key_exists($item, $data)) {
-                $params[$item] = htmlspecialchars($data[$item]);
-            }
-        }
-
-        foreach (self::OPTIONAL_PARAM_LIST as $item) {
-            if (array_key_exists($item, $data)) {
-                $params[$item] = $data[$item];
-            }
-        }
-
-        /**
-         * @var array{
-         *     entity: string,
-         *     link: string,
-         *     entityForeign?: ?string,
-         *     linkForeign?: ?string,
-         *     label?: string,
-         *     labelForeign?: string,
-         *     linkMultipleField?: bool,
-         *     linkMultipleFieldForeign?: bool,
-         *     audited?: bool,
-         *     auditedForeign?: bool,
-         *     parentEntityTypeList?: string[],
-         *     foreignLinkEntityTypeList?: string[],
-         *     layout?: string,
-         *     layoutForeign?: string,
-         *     selectFilter?: string,
-         *     selectFilterForeign?: string,
-         * } $params
-         */
+        $params = $this->paramsFetcher->fetchUpdate($request);
 
         $this->linkManager->update($params);
 

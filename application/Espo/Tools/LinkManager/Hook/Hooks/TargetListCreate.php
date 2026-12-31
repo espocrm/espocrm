@@ -37,7 +37,7 @@ use Espo\ORM\Defs\Params\RelationParam;
 use Espo\ORM\Type\AttributeType;
 use Espo\Tools\LinkManager\Hook\CreateHook;
 use Espo\Tools\LinkManager\Params;
-use Espo\Tools\LinkManager\Type;
+use Espo\Tools\LinkManager\RelationshipType;
 use Espo\Modules\Crm\Entities\TargetList;
 use Espo\Core\Utils\Metadata;
 
@@ -53,7 +53,7 @@ class TargetListCreate implements CreateHook
                 $params->getEntityType() === TargetList::ENTITY_TYPE ||
                 $params->getForeignEntityType() === TargetList::ENTITY_TYPE
             ) &&
-            $params->getType() === Type::MANY_TO_MANY;
+            $params->getType() === RelationshipType::manyToMany;
 
         if (!$toProcess) {
             return;

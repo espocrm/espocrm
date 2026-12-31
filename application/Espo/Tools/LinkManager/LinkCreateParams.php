@@ -29,12 +29,36 @@
 
 namespace Espo\Tools\LinkManager;
 
-class Type
+/**
+ * @since 11.0.0
+ */
+readonly class LinkCreateParams
 {
-    public const MANY_TO_MANY = 'manyToMany';
-    public const MANY_TO_ONE = 'manyToOne';
-    public const ONE_TO_MANY = 'oneToMany';
-    public const ONE_TO_ONE_LEFT = 'oneToOneLeft';
-    public const ONE_TO_ONE_RIGHT = 'oneToOneRight';
-    public const CHILDREN_TO_PARENT = 'childrenToParent';
+    /**
+     * @param string $foreignLink
+     * @param ?string $foreignEntityType Null only for children-to-parent.
+     * @param ?string $relationName Only for many-to-many. If not specified, it's generated from entity type names.
+     * @param ?string[] $parentEntityTypeList Only for children-to-parent.
+     * @param ?string[] $foreignLinkEntityTypeList Only for children-to-parent.
+     */
+    public function __construct(
+        public RelationshipType $type,
+        public string $entityType,
+        public string $link,
+        public string $foreignLink,
+        public string $label,
+        public string $foreignLabel,
+        public ?string $foreignEntityType = null,
+        public ?string $relationName = null,
+        public bool $linkMultipleField = false,
+        public bool $foreignLinkMultipleField = false,
+        public bool $audited = false,
+        public bool $foreignAudited = false,
+        public ?string $layout = null,
+        public ?string $foreignLayout = null,
+        public ?string $selectFilter = null,
+        public ?string $foreignSelectFilter = null,
+        public ?array $parentEntityTypeList = null,
+        public ?array $foreignLinkEntityTypeList = null,
+    ) {}
 }

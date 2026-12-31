@@ -35,7 +35,7 @@ namespace Espo\Tools\LinkManager;
 class Params
 {
     public function __construct(
-        private string $type,
+        private RelationshipType $type,
         private string $entityType,
         private string $link,
         private ?string $foreignEntityType,
@@ -48,7 +48,7 @@ class Params
         return new ParamsBuilder();
     }
 
-    public function getType(): string
+    public function getType(): RelationshipType
     {
         return $this->type;
     }

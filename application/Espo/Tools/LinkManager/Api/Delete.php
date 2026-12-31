@@ -60,10 +60,10 @@ class Delete implements Action
         $entityType = $request->getRouteParam('entityType') ?? throw new BadRequest("No entityType.");
         $link = $request->getRouteParam('link') ?? throw new BadRequest("No link.");
 
-        $this->linkManager->delete([
-            'entity' => htmlspecialchars($entityType),
-            'link' => htmlspecialchars($link),
-        ]);
+        $entityType = htmlspecialchars($entityType);
+        $link = htmlspecialchars($link);
+
+        $this->linkManager->delete($entityType, $link);
 
         return ResponseComposer::json(true);
     }

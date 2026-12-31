@@ -547,7 +547,7 @@ class EntityTypeManager
 
         foreach ($this->metadata->get(['entityDefs', $name, 'links'], []) as $link => $item) {
             try {
-                $this->linkManager->delete(['entity' => $name, 'link' => $link]);
+                $this->linkManager->delete($name, $link);
             } catch (Exception) {}
         }
 

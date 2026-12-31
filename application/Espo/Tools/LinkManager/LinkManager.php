@@ -50,7 +50,6 @@ use Espo\ORM\Repository\Util as RepositoryUtil;
 use Espo\ORM\Type\RelationType;
 use Espo\Tools\LinkManager\Hook\HookProcessor as LinkHookProcessor;
 use Espo\Tools\LinkManager\Params as LinkParams;
-use Espo\Tools\LinkManager\Type as LinkType;
 use Espo\Tools\EntityManager\NameUtil;
 use RuntimeException;
 
@@ -59,13 +58,6 @@ use RuntimeException;
  */
 class LinkManager
 {
-    private const string MANY_TO_MANY = 'manyToMany';
-    private const string MANY_TO_ONE = 'manyToOne';
-    private const string ONE_TO_MANY = 'oneToMany';
-    private const string CHILDREN_TO_PARENT = 'childrenToParent';
-    private const string ONE_TO_ONE_LEFT = 'oneToOneLeft';
-    private const string ONE_TO_ONE_RIGHT = 'oneToOneRight';
-
     // 64 - 3
     private const int MAX_LINK_NAME_LENGTH = 61;
 
@@ -81,55 +73,31 @@ class LinkManager
     ) {}
 
     /**
-     * @param array{
-     *     linkType: string,
-     *     entity: string,
-     *     link: string,
-     *     entityForeign: ?string,
-     *     linkForeign: string,
-     *     label: string,
-     *     labelForeign: string,
-     *     relationName?: ?string,
-     *     linkMultipleField?: bool,
-     *     linkMultipleFieldForeign?: bool,
-     *     audited?: bool,
-     *     auditedForeign?: bool,
-     *     layout?: string,
-     *     layoutForeign?: string,
-     *     selectFilter?: string,
-     *     selectFilterForeign?: string,
-     *     parentEntityTypeList?: string[],
-     *     foreignLinkEntityTypeList?: string[],
-     * } $params
      * @throws BadRequest
      * @throws Error
      * @throws Conflict
      */
-    public function create(array $params): void
+    public function create(LinkCreateParams $params): void
     {
-        $linkType = $params['linkType'];
+        $linkType = $params->type;
 
-        $entity = $params['entity'];
-        $link = $params['link'];
+        $entity = $params->entityType;
+        $link = $params->link;
 
-        $entityForeign = $params['entityForeign'];
-        $linkForeign = $params['linkForeign'];
+        $entityForeign = $params->foreignEntityType;
+        $linkForeign = $params->foreignLink;
 
-        $label = $params['label'];
-        $labelForeign = $params['labelForeign'];
+        $label = $params->label;
+        $labelForeign = $params->foreignLabel;
 
         $relationName = null;
         $dataRight = null;
 
-        if (empty($linkType)) {
-            throw new BadRequest("No link type.");
-        }
-
-        if (empty($entity)) {
+        if (!$entity) {
             throw new BadRequest("No entity.");
         }
 
-        if (empty($link) || empty($linkForeign)) {
+        if (!$link || !$linkForeign) {
             throw new BadRequest("No link or link-foreign.");
         }
 
@@ -137,19 +105,15 @@ class LinkManager
             throw new BadRequest("Not trimmed value.");
         }
 
-        if ($linkType === self::MANY_TO_MANY) {
+        if ($linkType === RelationshipType::manyToMany) {
             if (!$entityForeign) {
                 throw new Error("No entityForeign.");
             }
 
-            $relationName = !empty($params['relationName']) ?
-                $params['relationName'] :
-                lcfirst($entity) . $entityForeign;
+            $relationName = $params->relationName ?: lcfirst($entity) . $entityForeign;
 
             if ($relationName[0] !== 'c' || !preg_match('/[A-Z]/', $relationName[1])) {
                 $relationName = $this->nameUtil->addCustomPrefix($relationName);
-
-                $params['relationName'] = $relationName;
             }
 
             if ($this->isNameTooLong($relationName)) {
@@ -174,14 +138,10 @@ class LinkManager
 
         if (!$this->isScopeCustom($entity)) {
             $link = $this->nameUtil->addCustomPrefix($link);
-
-            $params['link'] = $link;
         }
 
         if (!$entityForeign || !$this->isScopeCustom($entityForeign)) {
             $linkForeign = $this->nameUtil->addCustomPrefix($linkForeign);
-
-            $params['linkForeign'] = $linkForeign;
         }
 
         $linkParams = LinkParams::createBuilder()
@@ -249,31 +209,13 @@ class LinkManager
             }
         }
 
-        $linkMultipleField = false;
+        $linkMultipleField = $params->linkMultipleField;
+        $linkMultipleFieldForeign = $params->foreignLinkMultipleField;
 
-        if (!empty($params['linkMultipleField'])) {
-            $linkMultipleField = true;
-        }
+        $audited = $params->audited;
+        $auditedForeign = $params->foreignAudited;
 
-        $linkMultipleFieldForeign = false;
-
-        if (!empty($params['linkMultipleFieldForeign'])) {
-            $linkMultipleFieldForeign = true;
-        }
-
-        $audited = false;
-
-        if (!empty($params['audited'])) {
-            $audited = true;
-        }
-
-        $auditedForeign = false;
-
-        if (!empty($params['auditedForeign'])) {
-            $auditedForeign = true;
-        }
-
-        if ($linkType !== self::CHILDREN_TO_PARENT) {
+        if ($linkType !== RelationshipType::childrenToParent) {
             if (empty($entityForeign)) {
                 throw new Error();
             }
@@ -317,8 +259,8 @@ class LinkManager
         }
 
         switch ($linkType) {
-            case self::ONE_TO_ONE_RIGHT:
-            case self::ONE_TO_ONE_LEFT:
+            case RelationshipType::oneToOneRight:
+            case RelationshipType::oneToOneLeft:
 
                 if (
                     $this->metadata->get('entityDefs.' . $entityForeign . '.fields.' . $linkForeign) ||
@@ -336,7 +278,7 @@ class LinkManager
                     throw new Conflict("Field $entity::$link already exists.");
                 }
 
-                if ($linkType === self::ONE_TO_ONE_LEFT) {
+                if ($linkType === RelationshipType::oneToOneLeft) {
                     $dataLeft = [
                         'fields' => [
                             $link => [
@@ -406,7 +348,7 @@ class LinkManager
 
                 break;
 
-            case self::ONE_TO_MANY:
+            case RelationshipType::oneToMany:
 
                 if (
                     $this->metadata->get('entityDefs.' . $entityForeign . '.fields.' . $linkForeign) ||
@@ -455,7 +397,7 @@ class LinkManager
 
                 break;
 
-            case self::MANY_TO_ONE:
+            case RelationshipType::manyToOne:
 
                 if (
                     $this->metadata->get('entityDefs.' . $entity . '.fields.' . $link) ||
@@ -504,7 +446,7 @@ class LinkManager
 
                 break;
 
-            case self::MANY_TO_MANY:
+            case RelationshipType::manyToMany:
                 $dataLeft = [
                     'links' => [
                         $link => [
@@ -554,12 +496,12 @@ class LinkManager
 
                 break;
 
-            case self::CHILDREN_TO_PARENT:
+            case RelationshipType::childrenToParent:
                 $dataLeft = [
                     EntityParam::FIELDS => [
                         $link => [
                             FieldParam::TYPE => FieldType::LINK_PARENT,
-                            'entityList' => $params['parentEntityTypeList'] ?? null,
+                            'entityList' => $params->parentEntityTypeList,
                         ],
                     ],
                     'links' => [
@@ -572,9 +514,6 @@ class LinkManager
                 ];
 
                 break;
-
-            default:
-                throw new BadRequest();
         }
 
         $this->metadata->set('entityDefs', $entity, $dataLeft);
@@ -583,10 +522,22 @@ class LinkManager
             $this->metadata->set('entityDefs', $entityForeign, $dataRight);
         }
 
-        $this->setLayouts($params);
+        $this->setLayouts(
+            entityType: $entity,
+            link: $link,
+            foreignEntityType: $entityForeign,
+            foreignLink: $linkForeign,
+            params: $params,
+        );
 
-        if ($linkType !== self::CHILDREN_TO_PARENT) {
-            $this->setSelectFilters($params);
+        if ($linkType !== RelationshipType::childrenToParent) {
+            $this->setSelectFilters(
+                entityType: $entity,
+                link: $link,
+                foreignEntityType: $entityForeign,
+                foreignLink: $linkForeign,
+                params: $params,
+            );
         }
 
         $this->metadata->save();
@@ -613,10 +564,10 @@ class LinkManager
             $this->baseLanguage->save();
         }
 
-        if ($linkType === self::CHILDREN_TO_PARENT) {
-            $foreignLinkEntityTypeList = $params['foreignLinkEntityTypeList'] ?? null;
+        if ($linkType === RelationshipType::childrenToParent) {
+            $foreignLinkEntityTypeList = $params->foreignLinkEntityTypeList;
 
-            if (is_array($foreignLinkEntityTypeList)) {
+            if ($foreignLinkEntityTypeList !== null) {
                 $this->updateParentForeignLinks($entity, $link, $linkForeign, $foreignLinkEntityTypeList);
             }
         }
@@ -627,34 +578,16 @@ class LinkManager
     }
 
     /**
-     * @param array{
-     *     entity: string,
-     *     link: string,
-     *     entityForeign?: ?string,
-     *     linkForeign?: ?string,
-     *     label?: string,
-     *     labelForeign?: string,
-     *     linkMultipleField?: bool,
-     *     linkMultipleFieldForeign?: bool,
-     *     audited?: bool,
-     *     auditedForeign?: bool,
-     *     parentEntityTypeList?: string[],
-     *     foreignLinkEntityTypeList?: string[],
-     *     layout?: string,
-     *     layoutForeign?: string,
-     *     selectFilter?: string,
-     *     selectFilterForeign?: string,
-     * } $params
      * @throws BadRequest
      * @throws Error
      * @throws Forbidden
      */
-    public function update(array $params): void
+    public function update(LinkUpdateParams $params): void
     {
-        $entity = $params['entity'];
-        $link = $params['link'];
-        $entityForeign = $params['entityForeign'] ?? null;
-        $linkForeign = $params['linkForeign'] ?? null;
+        $entity = $params->entityType;
+        $link = $params->link;
+        $entityForeign = $params->foreignEntityType;
+        $linkForeign = $params->foreignLink;
 
         if (!$link || !$entity) {
             throw new BadRequest();
@@ -684,9 +617,11 @@ class LinkManager
         if (
             $linkType === Entity::HAS_MANY &&
             $isCustom &&
-            array_key_exists('linkMultipleField', $params)
+            $params->has(LinkUpdateParams::LINK_MULTIPLE_FIELD)
         ) {
-            $this->updateLinkMultiple($params['linkMultipleField'], $entity, $link);
+            $linkMultipleField = $params->get(LinkUpdateParams::LINK_MULTIPLE_FIELD);
+
+            $this->updateLinkMultiple($linkMultipleField, $entity, $link);
         }
 
         $linkTypeForeign = null;
@@ -702,16 +637,18 @@ class LinkManager
             $linkForeign &&
             $linkTypeForeign === Entity::HAS_MANY &&
             $isCustomForeign &&
-            array_key_exists('linkMultipleFieldForeign', $params)
+            $params->has(LinkUpdateParams::FOREIGN_LINK_MULTIPLE_FIELD)
         ) {
-            $this->updateLinkMultiple($params['linkMultipleFieldForeign'], $entityForeign, $linkForeign);
+            $linkMultipleFieldForeign = $params->get(LinkUpdateParams::FOREIGN_LINK_MULTIPLE_FIELD);
+
+            $this->updateLinkMultiple($linkMultipleFieldForeign, $entityForeign, $linkForeign);
         }
 
         if (
             in_array($linkType, [Entity::HAS_MANY, Entity::HAS_CHILDREN]) &&
-            array_key_exists('audited', $params)
+            $params->has(LinkUpdateParams::AUDITED)
         ) {
-            $audited = $params['audited'];
+            $audited = $params->get(LinkUpdateParams::AUDITED);
 
             $this->metadata->set('entityDefs', $entity, [
                 'links' => [
@@ -728,9 +665,9 @@ class LinkManager
             $entityForeign &&
             $linkForeign &&
             in_array($linkTypeForeign, [Entity::HAS_MANY, Entity::HAS_CHILDREN]) &&
-            array_key_exists('auditedForeign', $params)
+            $params->has(LinkUpdateParams::FOREIGN_AUDITED)
         ) {
-            $auditedForeign = $params['auditedForeign'];
+            $auditedForeign = $params->get(LinkUpdateParams::FOREIGN_AUDITED);
 
             $this->metadata->set('entityDefs', $entityForeign, [
                 'links' => [
@@ -744,13 +681,11 @@ class LinkManager
         }
 
         if ($linkType === Entity::BELONGS_TO_PARENT) {
-            $parentEntityTypeList = $params['parentEntityTypeList'] ?? null;
-
-            if (is_array($parentEntityTypeList)) {
+            if ($params->has(LinkUpdateParams::PARENT_ENTITY_TYPE_LIST)) {
                 $this->metadata->set('entityDefs', $entity, [
                     'fields' => [
                         $link => [
-                            'entityList' => $parentEntityTypeList,
+                            'entityList' => $params->get(LinkUpdateParams::PARENT_ENTITY_TYPE_LIST),
                         ],
                     ],
                 ]);
@@ -758,26 +693,19 @@ class LinkManager
                 $this->metadata->save();
             }
 
-            $foreignLinkEntityTypeList = $params['foreignLinkEntityTypeList'] ?? null;
+            if ($linkForeign && $params->has(LinkUpdateParams::FOREIGN_LINK_ENTITY_TYPE_LIST)) {
+                $foreignLinkEntityTypeList = $params->get(LinkUpdateParams::FOREIGN_LINK_ENTITY_TYPE_LIST);
 
-            if ($linkForeign && is_array($foreignLinkEntityTypeList)) {
                 $this->updateParentForeignLinks($entity, $link, $linkForeign, $foreignLinkEntityTypeList);
             }
         }
 
-        $this->setLayouts($params);
-
-        if ($linkType !== self::CHILDREN_TO_PARENT) {
-            $this->setSelectFilters($params);
-        }
+        $this->updateLayouts($params);
+        $this->updateSelectFilters($params);
 
         $this->metadata->save();
 
-        $label = null;
-
-        if (isset($params['label'])) {
-            $label = $params['label'];
-        }
+        $label = $params->get(LinkUpdateParams::LABEL);
 
         if ($label) {
             $this->language->set($entity, 'fields', $link, $label);
@@ -790,9 +718,7 @@ class LinkManager
             /** @var string $linkForeign */
             /** @var string $entityForeign */
 
-            if (isset($params['labelForeign'])) {
-                $labelForeign = $params['labelForeign'];
-            }
+            $labelForeign = $params->get(LinkUpdateParams::FOREIGN_LABEL);
 
             if ($labelForeign) {
                 $this->language->set($entityForeign, 'fields', $linkForeign, $labelForeign);
@@ -823,63 +749,52 @@ class LinkManager
     }
 
     /**
-     * @param array{
-     *   entity?: string,
-     *   link?: string,
-     * } $params
      * @throws Error
      * @throws BadRequest
      * @throws Forbidden
      */
-    public function delete(array $params): void
+    public function delete(string $entityType, string $link): void
     {
-        $entity = $params['entity'] ?? null;
-        $link = $params['link'] ?? null;
-
-        if (!$entity || !$link) {
-            throw new BadRequest();
+        if (!$this->isScopeCustomizable($entityType)) {
+            throw new Forbidden("Entity type '$entityType' is not customizable.");
         }
 
-        if (!$this->isScopeCustomizable($entity)) {
-            throw new Forbidden("Entity type '$entity' is not customizable.");
+        if (!$this->metadata->get("entityDefs.$entityType.links.$link.isCustom")) {
+            throw new Error("Could not delete link $entityType.$link. Not isCustom.");
         }
 
-        if (!$this->metadata->get("entityDefs.$entity.links.$link.isCustom")) {
-            throw new Error("Could not delete link $entity.$link. Not isCustom.");
-        }
-
-        $entityForeign = $this->metadata->get("entityDefs.$entity.links.$link.entity");
-        $linkForeign = $this->metadata->get("entityDefs.$entity.links.$link.foreign");
-        $linkType = $this->metadata->get("entityDefs.$entity.links.$link.type");
+        $entityForeign = $this->metadata->get("entityDefs.$entityType.links.$link.entity");
+        $linkForeign = $this->metadata->get("entityDefs.$entityType.links.$link.foreign");
+        $linkType = $this->metadata->get("entityDefs.$entityType.links.$link.type");
 
         if ($entityForeign && !$this->isScopeCustomizable($entityForeign)) {
             throw new Forbidden("Entity type '$entityForeign' is not customizable.");
         }
 
-        if (!$this->metadata->get(['entityDefs', $entity, 'links', $link, 'isCustom'])) {
+        if (!$this->metadata->get(['entityDefs', $entityType, 'links', $link, 'isCustom'])) {
             throw new Error("Can't remove not custom link.");
         }
 
         if ($linkType === Entity::HAS_CHILDREN) {
-            $this->metadata->delete('entityDefs', $entity, [
+            $this->metadata->delete('entityDefs', $entityType, [
                 "links.$link",
             ]);
 
             $this->metadata->save();
 
-            $this->deleteFromLanguage($entity, 'links', $link);
+            $this->deleteFromLanguage($entityType, 'links', $link);
             $this->saveLanguage();
 
             return;
         }
 
         if ($linkType === Entity::BELONGS_TO_PARENT) {
-            $this->metadata->delete('entityDefs', $entity, [
+            $this->metadata->delete('entityDefs', $entityType, [
                 "fields.$link",
                 "links.$link",
             ]);
 
-            $this->metadata->delete('logicDefs', $entity, [
+            $this->metadata->delete('logicDefs', $entityType, [
                 "fields.$link",
                 "cascadingFields.$link",
             ]);
@@ -887,11 +802,11 @@ class LinkManager
             $this->metadata->save();
 
             if ($linkForeign) {
-                $this->updateParentForeignLinks($entity, $link, $linkForeign, []);
+                $this->updateParentForeignLinks($entityType, $link, $linkForeign, []);
             }
 
-            $this->deleteFromLanguage($entity, 'fields', $link);
-            $this->deleteFromLanguage($entity, 'links', $link);
+            $this->deleteFromLanguage($entityType, 'fields', $link);
+            $this->deleteFromLanguage($entityType, 'links', $link);
 
             $this->saveLanguage();
 
@@ -907,18 +822,18 @@ class LinkManager
         $type = null;
 
         if ($linkType === Entity::HAS_MANY && $foreignLinkType === Entity::HAS_MANY) {
-            $type = LinkType::MANY_TO_MANY;
+            $type = RelationshipType::manyToMany;
         } else if ($linkType === Entity::HAS_MANY && $foreignLinkType === Entity::BELONGS_TO) {
-            $type = LinkType::ONE_TO_MANY;
+            $type = RelationshipType::oneToMany;
         } else if ($linkType === Entity::BELONGS_TO && $foreignLinkType === Entity::HAS_MANY) {
-            $type = LinkType::MANY_TO_ONE;
+            $type = RelationshipType::manyToOne;
         } else if ($linkType === Entity::HAS_ONE && $foreignLinkType === Entity::BELONGS_TO) {
-            $type = LinkType::ONE_TO_ONE_LEFT;
+            $type = RelationshipType::oneToOneLeft;
         } else if ($linkType === Entity::BELONGS_TO && $foreignLinkType === Entity::HAS_ONE) {
-            $type = LinkType::ONE_TO_ONE_RIGHT;
+            $type = RelationshipType::oneToOneRight;
         }
 
-        $name = $this->metadata->get(['entityDefs', $entity, 'links', $link, RelationParam::RELATION_NAME]) ??
+        $name = $this->metadata->get(['entityDefs', $entityType, 'links', $link, RelationParam::RELATION_NAME]) ??
             $this->metadata->get(['entityDefs', $entityForeign, 'links', $linkForeign, RelationParam::RELATION_NAME]);
 
         $linkParams = null;
@@ -927,14 +842,14 @@ class LinkManager
             $linkParams = LinkParams::createBuilder()
                 ->setType($type)
                 ->setName($name)
-                ->setEntityType($entity)
+                ->setEntityType($entityType)
                 ->setForeignEntityType($entityForeign)
                 ->setLink($link)
                 ->setForeignLink($linkForeign)
                 ->build();
         }
 
-        $this->metadata->delete('logicDefs', $entity, [
+        $this->metadata->delete('logicDefs', $entityType, [
             "fields.$link",
             "cascadingFields.$link",
         ]);
@@ -944,7 +859,7 @@ class LinkManager
             "cascadingFields.$linkForeign",
         ]);
 
-        $this->metadata->delete('entityDefs', $entity, [
+        $this->metadata->delete('entityDefs', $entityType, [
             "fields.$link",
             "links.$link",
         ]);
@@ -954,7 +869,7 @@ class LinkManager
             "links.$linkForeign",
         ]);
 
-        $this->metadata->delete('clientDefs', $entity, ["relationshipPanels.$link"]);
+        $this->metadata->delete('clientDefs', $entityType, ["relationshipPanels.$link"]);
         $this->metadata->delete('clientDefs', $entityForeign, ["relationshipPanels.$linkForeign"]);
 
         $this->metadata->save();
@@ -963,8 +878,8 @@ class LinkManager
             $this->linkHookProcessor->processDelete($linkParams);
         }
 
-        $this->deleteFromLanguage($entity, 'fields', $link);
-        $this->deleteFromLanguage($entity, 'links', $link);
+        $this->deleteFromLanguage($entityType, 'fields', $link);
+        $this->deleteFromLanguage($entityType, 'links', $link);
 
         $this->deleteFromLanguage($entityForeign, 'fields', $linkForeign);
         $this->deleteFromLanguage($entityForeign, 'links', $linkForeign);
@@ -974,22 +889,37 @@ class LinkManager
         $this->dataManager->clearCache();
     }
 
-    /**
-     * @param array{
-     *   entity: string,
-     *   link: string,
-     *   entityForeign?: ?string,
-     *   linkForeign?: ?string,
-     *   layout?: string,
-     *   layoutForeign?: string,
-     * } $params
-     */
-    private function setLayouts(array $params): void
-    {
-        $this->setLayout($params['entity'], $params['link'], $params['layout'] ?? null);
+    private function setLayouts(
+        string $entityType,
+        string $link,
+        ?string $foreignEntityType,
+        ?string $foreignLink,
+        LinkCreateParams $params,
+    ): void {
 
-        if (isset($params['entityForeign']) && isset($params['linkForeign'])) {
-            $this->setLayout($params['entityForeign'], $params['linkForeign'], $params['layoutForeign'] ?? null);
+        $this->setLayout($entityType, $link, $params->layout);
+
+        if ($foreignEntityType && $foreignLink) {
+            $this->setLayout($foreignEntityType, $foreignLink, $params->foreignLayout);
+        }
+    }
+
+    private function updateLayouts(LinkUpdateParams $params): void
+    {
+        if ($params->has(LinkUpdateParams::LAYOUT)) {
+            $layout = $params->get(LinkUpdateParams::LAYOUT);
+
+            $this->setLayout($params->entityType, $params->link, $layout);
+        }
+
+        if (
+            $params->foreignEntityType &&
+            $params->foreignLink &&
+            $params->has(LinkUpdateParams::FOREIGN_LAYOUT)
+        ) {
+            $foreignLayout = $params->get(LinkUpdateParams::FOREIGN_LAYOUT);
+
+            $this->setLayout($params->foreignEntityType, $params->foreignLink, $foreignLayout);
         }
     }
 
@@ -1004,26 +934,38 @@ class LinkManager
         ]);
     }
 
-    /**
-     * @param array{
-     *   entity: string,
-     *   link: string,
-     *   entityForeign?: ?string,
-     *   linkForeign?: ?string,
-     *   selectFilter?: string,
-     *   selectFilterForeign?: string,
-     * } $params
-     */
-    private function setSelectFilters(array $params): void
-    {
-        $this->setSelectFilter($params['entity'], $params['link'], $params['selectFilter'] ?? null);
+    private function setSelectFilters(
+        string $entityType,
+        string $link,
+        ?string $foreignEntityType,
+        ?string $foreignLink,
+        LinkCreateParams $params,
+    ): void {
 
-        if (!isset($params['entityForeign']) || !isset($params['linkForeign'])) {
-            return;
+        $this->setSelectFilter($entityType, $link, $params->selectFilter);
+
+        if ($foreignEntityType && $foreignLink) {
+            $this->setSelectFilter($foreignEntityType, $foreignLink, $params->foreignSelectFilter);
+        }
+    }
+
+    private function updateSelectFilters(LinkUpdateParams $params): void
+    {
+        if ($params->has(LinkUpdateParams::SELECT_FILTER)) {
+            $selectFilter = $params->get(LinkUpdateParams::SELECT_FILTER);
+
+            $this->setSelectFilter($params->entityType, $params->link, $selectFilter);
         }
 
-        $this->setSelectFilter(
-            $params['entityForeign'], $params['linkForeign'], $params['selectFilterForeign'] ?? null);
+        if (
+            $params->foreignEntityType &&
+            $params->foreignLink &&
+            $params->has(LinkUpdateParams::FOREIGN_SELECT_FILTER)
+        ) {
+            $foreignSelectFilter = $params->get(LinkUpdateParams::FOREIGN_SELECT_FILTER);
+
+            $this->setSelectFilter($params->foreignEntityType, $params->foreignLink, $foreignSelectFilter);
+        }
     }
 
     private function setSelectFilter(string $entityType, string $link, ?string $selectFilter): void
@@ -1179,7 +1121,7 @@ class LinkManager
      * @throws Error
      * @throws Forbidden
      */
-    public function updateParams(string $entityType, string $link, LinkUpdateParams $params): void
+    public function updateParams(string $entityType, string $link, RelationUpdateParams $params): void
     {
         if (!$this->isLinkCustomizable($entityType, $link)) {
             throw new Forbidden("Link '$link' is not customizable.");

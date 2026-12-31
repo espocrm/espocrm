@@ -33,7 +33,7 @@ use Espo\Core\Templates\Entities\Company;
 use Espo\Core\Templates\Entities\Person;
 use Espo\Tools\LinkManager\Hook\DeleteHook;
 use Espo\Tools\LinkManager\Params;
-use Espo\Tools\LinkManager\Type;
+use Espo\Tools\LinkManager\RelationshipType;
 use Espo\Modules\Crm\Entities\TargetList;
 
 use Espo\Core\Utils\Metadata;
@@ -50,7 +50,7 @@ class TargetListDelete implements DeleteHook
                 $params->getEntityType() === TargetList::ENTITY_TYPE ||
                 $params->getForeignEntityType() === TargetList::ENTITY_TYPE
             ) &&
-            $params->getType() === Type::MANY_TO_MANY;
+            $params->getType() === RelationshipType::manyToMany;
 
         if (!$toProcess) {
             return;

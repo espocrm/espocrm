@@ -37,7 +37,9 @@ use Espo\Modules\Crm\Entities\Contact;
 use Espo\Tools\EntityManager\EntityTypeManager;
 use Espo\Tools\FieldManager\FieldManager;
 use Espo\Tools\FieldManager\FieldParams;
+use Espo\Tools\LinkManager\LinkCreateParams;
 use Espo\Tools\LinkManager\LinkManager;
+use Espo\Tools\LinkManager\RelationshipType;
 use tests\integration\Core\BaseTestCase;
 
 class CascadingFieldsTest extends BaseTestCase
@@ -53,31 +55,35 @@ class CascadingFieldsTest extends BaseTestCase
 
         $emTool->create('MyTest', 'Base');
 
-        $lmTool->create([
-            'link' => 'accounts',
-            'linkForeign' => 'tests',
-            'linkType' => 'manyToMany',
-            'entity' => 'CMyTest',
-            'entityForeign' => Account::ENTITY_TYPE,
-            'label' => 'Account',
-            'labelForeign' => 'Test',
-            'relationName' => 'testAccount',
-            'linkMultipleField' => true,
-            'linkMultipleFieldForeign' => true,
-        ]);
+        $params = new LinkCreateParams(
+            link: 'accounts',
+            foreignLink: 'tests',
+            type: RelationshipType::manyToMany,
+            entityType: 'CMyTest',
+            foreignEntityType: Account::ENTITY_TYPE,
+            label: 'Account',
+            foreignLabel: 'Test',
+            relationName: 'testAccount',
+            linkMultipleField: true,
+            foreignLinkMultipleField: true,
+        );
 
-        $lmTool->create([
-            'link' => 'contacts',
-            'linkForeign' => 'tests',
-            'linkType' => 'manyToMany',
-            'entity' => 'CMyTest',
-            'entityForeign' => Contact::ENTITY_TYPE,
-            'label' => 'Contact',
-            'labelForeign' => 'Test',
-            'relationName' => 'testContact',
-            'linkMultipleField' => true,
-            'linkMultipleFieldForeign' => true,
-        ]);
+        $lmTool->create($params);
+
+        $params = new LinkCreateParams(
+            link: 'contacts',
+            foreignLink: 'tests',
+            type: RelationshipType::manyToMany,
+            entityType: 'CMyTest',
+            foreignEntityType: Contact::ENTITY_TYPE,
+            label: 'Contact',
+            foreignLabel: 'Test',
+            relationName: 'testContact',
+            linkMultipleField: true,
+            foreignLinkMultipleField: true,
+        );
+
+        $lmTool->create($params);
 
         $params = FieldParams::create()
             ->withDynamicLogicCascading((object) [
@@ -155,29 +161,33 @@ class CascadingFieldsTest extends BaseTestCase
 
         $emTool->create('MyTest', 'Base');
 
-        $lmTool->create([
-            'link' => 'account',
-            'linkForeign' => 'tests',
-            'linkType' => 'manyToOne',
-            'entity' => 'CMyTest',
-            'entityForeign' => Account::ENTITY_TYPE,
-            'label' => 'Account',
-            'labelForeign' => 'Test',
-            'linkMultipleField' => true,
-            'linkMultipleFieldForeign' => true,
-        ]);
+        $params = new LinkCreateParams(
+            link: 'account',
+            foreignLink: 'tests',
+            type: RelationshipType::manyToOne,
+            entityType: 'CMyTest',
+            foreignEntityType: Account::ENTITY_TYPE,
+            label: 'Account',
+            foreignLabel: 'Test',
+            linkMultipleField: true,
+            foreignLinkMultipleField: true,
+        );
 
-        $lmTool->create([
-            'link' => 'contact',
-            'linkForeign' => 'tests',
-            'linkType' => 'manyToOne',
-            'entity' => 'CMyTest',
-            'entityForeign' => Contact::ENTITY_TYPE,
-            'label' => 'Contact',
-            'labelForeign' => 'Test',
-            'linkMultipleField' => true,
-            'linkMultipleFieldForeign' => true,
-        ]);
+        $lmTool->create($params);
+
+        $params = new LinkCreateParams(
+            link: 'contact',
+            foreignLink: 'tests',
+            type: RelationshipType::manyToOne,
+            entityType: 'CMyTest',
+            foreignEntityType: Contact::ENTITY_TYPE,
+            label: 'Contact',
+            foreignLabel: 'Test',
+            linkMultipleField: true,
+            foreignLinkMultipleField: true,
+        );
+
+        $lmTool->create($params);
 
         $params = FieldParams::create()
             ->withDynamicLogicCascading((object) [

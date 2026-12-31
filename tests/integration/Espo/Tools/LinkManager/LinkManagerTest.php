@@ -29,9 +29,12 @@
 
 namespace tests\integration\Espo\Tools\LinkManager;
 
+use Espo\Core\Utils\Language;
 use Espo\Modules\Crm\Entities\Account;
+use Espo\Modules\Crm\Entities\Contact;
 use Espo\Tools\LinkManager\LinkManager;
 use Espo\Tools\LinkManager\LinkUpdateParams;
+use Espo\Tools\LinkManager\RelationUpdateParams;
 use tests\integration\Core\BaseTestCase;
 
 class LinkManagerTest extends BaseTestCase
@@ -39,11 +42,63 @@ class LinkManagerTest extends BaseTestCase
     /**
      * @noinspection PhpUnhandledExceptionInspection
      */
+    public function testUpdate(): void
+    {
+        $linkManager = $this->getInjectableFactory()->create(LinkManager::class);
+
+        $emptyParams = LinkUpdateParams::create(
+            entityType: Account::ENTITY_TYPE,
+            link: 'contacts',
+            foreignEntityType: Contact::ENTITY_TYPE,
+            foreignLink: 'accounts',
+        );
+
+        $params = $emptyParams
+            ->withLabel('Test Contacts')
+            ->withAudited(true)
+            ->withForeignAudited(true)
+            ->withLayout('testLayout')
+            ->withForeignLayout('testForeignLayout')
+            ->withSelectFilter('testFilter')
+            ->withForeignSelectFilter('testForeignFilter');
+
+        $linkManager->update($params);
+
+        // Null resets. Not set parameters are left unchanged.
+        $params = $emptyParams
+            ->withLayout(null)
+            ->withForeignSelectFilter(null);
+
+        $linkManager->update($params);
+
+        $this->reCreateApplication(reuse: true);
+
+        $metadata = $this->getMetadata();
+        $language = $this->getContainer()->getByClass(Language::class);
+
+        $this->assertEquals('Test Contacts', $language->get('Account.links.contacts'));
+
+        $this->assertTrue($metadata->get('entityDefs.Account.links.contacts.audited'));
+        $this->assertTrue($metadata->get('entityDefs.Contact.links.accounts.audited'));
+
+        $panel = $metadata->get('clientDefs.Account.relationshipPanels.contacts');
+        $foreignPanel = $metadata->get('clientDefs.Contact.relationshipPanels.accounts');
+
+        $this->assertNull($panel['layout']);
+        $this->assertEquals('testFilter', $panel['selectPrimaryFilterName']);
+
+        $this->assertEquals('testForeignLayout', $foreignPanel['layout']);
+        $this->assertNull($foreignPanel['selectPrimaryFilterName']);
+    }
+
+    /**
+     * @noinspection PhpUnhandledExceptionInspection
+     */
     public function testUpdateParams(): void
     {
         $linkManager = $this->getInjectableFactory()->create(LinkManager::class);
 
-        $params = new LinkUpdateParams(
+        $params = new RelationUpdateParams(
             readOnly: true,
             cascadeRemoval: true,
         );
@@ -58,11 +113,11 @@ class LinkManagerTest extends BaseTestCase
         $linkManager->updateParams(Account::ENTITY_TYPE, 'originalLead', $params);
 
         // Not passed parameters are left unchanged.
-        $params = new LinkUpdateParams(readOnly: false);
+        $params = new RelationUpdateParams(readOnly: false);
 
         $linkManager->updateParams(Account::ENTITY_TYPE, 'opportunities', $params);
 
-        $params = new LinkUpdateParams(cascadeRemoval: false);
+        $params = new RelationUpdateParams(cascadeRemoval: false);
 
         $linkManager->updateParams(Account::ENTITY_TYPE, 'contacts', $params);
 

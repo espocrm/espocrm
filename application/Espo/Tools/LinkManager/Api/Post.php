@@ -34,10 +34,10 @@ use Espo\Core\Api\Action;
 use Espo\Core\Api\Request;
 use Espo\Core\Api\Response;
 use Espo\Core\Api\ResponseComposer;
-use Espo\Core\Exceptions\BadRequest;
 use Espo\Core\Exceptions\Forbidden;
 use Espo\Entities\User;
 use Espo\Tools\LinkManager\LinkManager;
+use Espo\Tools\LinkManager\RequestParamsFetcher;
 
 /**
  * Creates a link.
@@ -46,23 +46,10 @@ use Espo\Tools\LinkManager\LinkManager;
  */
 class Post implements Action
 {
-    /** @var string[] */
-    private const array OPTIONAL_PARAM_LIST = [
-        'linkMultipleField',
-        'linkMultipleFieldForeign',
-        'audited',
-        'auditedForeign',
-        'parentEntityTypeList',
-        'foreignLinkEntityTypeList',
-        'layout',
-        'layoutForeign',
-        'selectFilter',
-        'selectFilterForeign',
-    ];
-
     public function __construct(
         private User $user,
         private LinkManager $linkManager,
+        private RequestParamsFetcher $paramsFetcher,
     ) {}
 
     public function process(Request $request): Response
@@ -71,57 +58,7 @@ class Post implements Action
             throw new Forbidden();
         }
 
-        $entityType = $request->getRouteParam('entityType') ?? throw new BadRequest("No entityType.");
-
-        $data = get_object_vars($request->getParsedBody());
-
-        $params = [
-            'entity' => htmlspecialchars($entityType),
-        ];
-
-        foreach (['link', 'linkForeign', 'label', 'linkType'] as $item) {
-            if (empty($data[$item])) {
-                throw new BadRequest("No $item.");
-            }
-
-            $params[$item] = htmlspecialchars($data[$item]);
-        }
-
-        foreach (['entityForeign', 'relationName', 'labelForeign'] as $item) {
-            $params[$item] = $data[$item] ?? null;
-
-            if (is_string($params[$item])) {
-                $params[$item] = htmlspecialchars($params[$item]);
-            }
-        }
-
-        $params['labelForeign'] = $params['labelForeign'] ?? $params['linkForeign'];
-
-        foreach (self::OPTIONAL_PARAM_LIST as $item) {
-            if (array_key_exists($item, $data)) {
-                $params[$item] = $data[$item];
-            }
-        }
-
-        /** @var array{
-         *     linkType: string,
-         *     entity: string,
-         *     link: string,
-         *     entityForeign: string,
-         *     linkForeign: string,
-         *     label: string,
-         *     labelForeign: string,
-         *     relationName?: ?string,
-         *     linkMultipleField?: bool,
-         *     linkMultipleFieldForeign?: bool,
-         *     audited?: bool,
-         *     auditedForeign?: bool,
-         *     layout?: string,
-         *     layoutForeign?: string,
-         *     selectFilter?: string,
-         *     selectFilterForeign?: string,
-         * } $params
-         */
+        $params = $this->paramsFetcher->fetchCreate($request);
 
         $this->linkManager->create($params);
 
