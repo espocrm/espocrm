@@ -38,6 +38,8 @@ use Espo\Core\Exceptions\BadRequest;
 use Espo\Core\Exceptions\Forbidden;
 use Espo\Entities\User;
 use Espo\Tools\EntityManager\EntityTypeManager;
+use Espo\Tools\EntityManager\EntityTypeUpdateParams;
+use TypeError;
 
 /**
  * Updates an entity type.
@@ -59,10 +61,44 @@ class Put implements Action
 
         $entityType = $request->getRouteParam('entityType') ?? throw new BadRequest("No entityType.");
 
-        $data = get_object_vars($request->getParsedBody());
+        $params = $this->fetchParams($request);
 
-        $this->entityManager->update($entityType, $data);
+        $this->entityManager->update($entityType, $params);
 
         return ResponseComposer::json(true);
+    }
+
+    /**
+     * @throws BadRequest
+     */
+    private function fetchParams(Request $request): EntityTypeUpdateParams
+    {
+        $data = get_object_vars($request->getParsedBody());
+
+        $params = EntityTypeUpdateParams::create();
+
+        try {
+            foreach ($data as $name => $value) {
+                $params = $this->applyParam($params, $name, $value);
+            }
+        } catch (TypeError $e) {
+            throw new BadRequest(previous: $e);
+        }
+
+        return $params;
+    }
+
+    private function applyParam(EntityTypeUpdateParams $params, string $name, mixed $value): EntityTypeUpdateParams
+    {
+        $isSortParam =
+            $name === EntityTypeUpdateParams::SORT_BY ||
+            $name === EntityTypeUpdateParams::SORT_DIRECTION;
+
+        // The form sends null if an entity type has no default order.
+        if ($isSortParam && $value === null) {
+            return $params;
+        }
+
+        return $params->with($name, $value);
     }
 }

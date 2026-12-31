@@ -45,6 +45,7 @@ use Espo\Entities\Role;
 use Espo\Entities\Team;
 use Espo\Modules\Crm\Entities\Opportunity;
 use Espo\Tools\EntityManager\EntityTypeManager;
+use Espo\Tools\EntityManager\EntityTypeUpdateParams;
 use integration\Core\NoTransaction;
 use tests\integration\Core\BaseTestCase;
 
@@ -223,15 +224,12 @@ class PipelineTest extends BaseTestCase
 
     /**
      * @noinspection PhpUnhandledExceptionInspection
-     * @noinspection PhpArrayKeyDoesNotMatchArrayShapeInspection
      * @noinspection PhpSameParameterValueInspection
      */
     private function initPipeline(string $entityType): void
     {
         $entityManager = $this->getInjectableFactory()->create(EntityTypeManager::class);
 
-        $entityManager->update($entityType, [
-            'pipelines' => true
-        ]);
+        $entityManager->update($entityType, EntityTypeUpdateParams::create()->with('pipelines', true));
     }
 }

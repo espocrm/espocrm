@@ -31,6 +31,7 @@ namespace Espo\Tools\EntityManager\Hook\Hooks;
 
 use Espo\Core\DataManager;
 use Espo\Core\Exceptions\Error;
+use Espo\Tools\EntityManager\EntityTypeUpdateParams;
 use Espo\Tools\EntityManager\Hook\UpdateHook;
 use Espo\Tools\EntityManager\Params;
 
@@ -39,7 +40,7 @@ use Espo\Tools\EntityManager\Params;
  */
 class StreamUpdateHook implements UpdateHook
 {
-    private const PARAM = 'stream';
+    private const PARAM = EntityTypeUpdateParams::STREAM;
 
     public function __construct(
         private DataManager $dataManager,

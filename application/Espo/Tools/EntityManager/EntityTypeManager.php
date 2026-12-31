@@ -318,29 +318,10 @@ class EntityTypeManager
     }
 
     /**
-     * @param array{
-     *     stream?: bool,
-     *     disabled?: bool,
-     *     statusField?: ?string,
-     *     labelSingular?: ?string,
-     *     labelPlural?: ?string,
-     *     sortBy?: ?string,
-     *     sortDirection?: ?string,
-     *     textFilterFields?: ?string[],
-     *     fullTextSearch?: bool,
-     *     countDisabled?: bool,
-     *     kanbanStatusIgnoreList?: ?string[],
-     *     kanbanViewMode?: bool,
-     *     color?: ?string,
-     *     iconClass?: ?string,
-     *     optimisticConcurrencyControl?: bool,
-     *     progressBar?: bool,
-     *     ...<string, mixed>,
-     * } $params
      * @throws Error
      * @throws Conflict
      */
-    public function update(string $name, array $params): void
+    public function update(string $name, EntityTypeUpdateParams $params): void
     {
         if (!$this->metadata->get("scopes.$name")) {
             throw new Error("Entity `$name` does not exist.");
@@ -354,118 +335,30 @@ class EntityTypeManager
         $type = $this->getScopeType($name);
 
         if ($this->getScopeMetadataParam($name, 'statusFieldLocked')) {
-            unset($params['statusField']);
+            $params = $params->without(EntityTypeUpdateParams::STATUS_FIELD);
         }
 
         $initialData = [
-            'optimisticConcurrencyControl' =>
+            EntityTypeUpdateParams::OPTIMISTIC_CONCURRENCY_CONTROL =>
                 $this->metadata->get(['entityDefs', $name, 'optimisticConcurrencyControl']) ?? false,
-            'fullTextSearch' =>
+            EntityTypeUpdateParams::FULL_TEXT_SEARCH =>
                 $this->metadata->get(['entityDefs', $name, 'collection', 'fullTextSearch']) ?? false,
         ];
 
-        $entityTypeParams = new Params($name, $type, array_merge($this->getCurrentParams($name), $params));
-        $previousEntityTypeParams = new Params($name, $type, $this->getCurrentParams($name));
+        $currentParams = $this->getCurrentParams($name);
+
+        $entityTypeParams = new Params($name, $type, array_merge($currentParams, $params->toAssoc()));
+        $previousEntityTypeParams = new Params($name, $type, $currentParams);
 
         $this->processBeforeUpdateHook($entityTypeParams, $previousEntityTypeParams);
 
-        if (array_key_exists('stream', $params)) {
-            $this->metadata->set('scopes', $name, ['stream' => (bool) $params['stream']]);
-        }
+        $params = $this->resetStatusDependentParams($name, $params);
 
-        if (array_key_exists('disabled', $params)) {
-            $this->metadata->set('scopes', $name, ['disabled' => (bool) $params['disabled']]);
-        }
-
-        if (array_key_exists('statusField', $params)) {
-            $this->metadata->set('scopes', $name, ['statusField' => $params['statusField']]);
-
-            if (!$params['statusField'] && $this->metadata->get("clientDefs.$name.kanbanViewMode")) {
-                $params['kanbanViewMode'] = false;
-                $params['kanbanStatusIgnoreList'] = null;
-            }
-
-            if (!$params['statusField'] && $this->metadata->get("clientDefs.$name.progressBar")) {
-                $params['progressBar'] = false;
-                $params['kanbanStatusIgnoreList'] = null;
-            }
-        }
-
-        if (isset($params['sortBy'])) {
-            $this->metadata->set('entityDefs', $name, [
-                'collection' => ['orderBy' => $params['sortBy']],
-            ]);
-
-            if (isset($params['sortDirection'])) {
-                $this->metadata->set('entityDefs', $name, [
-                    'collection' => ['order' => $params['sortDirection']],
-                ]);
-            }
-        }
-
-        if (isset($params['textFilterFields'])) {
-            $this->metadata->set('entityDefs', $name, [
-                'collection' => ['textFilterFields' => $params['textFilterFields']]
-            ]);
-        }
-
-        if (isset($params['fullTextSearch'])) {
-            $this->metadata->set('entityDefs', $name, [
-                'collection' => ['fullTextSearch' => (bool) $params['fullTextSearch']],
-            ]);
-        }
-
-        if (isset($params['countDisabled'])) {
-            $this->metadata->set('entityDefs', $name, [
-                'collection' => ['countDisabled' => (bool) $params['countDisabled']],
-            ]);
-        }
-
-        if (array_key_exists('kanbanStatusIgnoreList', $params)) {
-            $itemValue = $params['kanbanStatusIgnoreList'] ?: null;
-
-            $this->metadata->set('scopes', $name, ['kanbanStatusIgnoreList' => $itemValue]);
-        }
-
-        if (array_key_exists('kanbanViewMode', $params)) {
-            $this->metadata->set('clientDefs', $name, ['kanbanViewMode' => $params['kanbanViewMode']]);
-        }
-
-        if (array_key_exists('progressBar', $params)) {
-            $this->metadata->set('clientDefs', $name, ['progressBar' => $params['progressBar']]);
-        }
-
-        if (array_key_exists('color', $params)) {
-            $this->metadata->set('clientDefs', $name, ['color' => $params['color']]);
-        }
-
-        if (array_key_exists('iconClass', $params)) {
-            $this->metadata->set('clientDefs', $name, ['iconClass' => $params['iconClass']]);
-        }
-
+        $this->updateScopes($name, $params);
+        $this->updateCollectionDefs($name, $params);
+        $this->updateClientDefs($name, $params);
         $this->setAdditionalParamsInMetadata($name, $params);
-
-        if (!empty($params['labelSingular'])) {
-            $labelSingular = $params['labelSingular'];
-            $labelCreate = $this->language->translateLabel('Create') . ' ' . $labelSingular;
-
-            $this->language->set('Global', 'scopeNames', $name, $labelSingular);
-            $this->language->set($name, 'labels', 'Create ' . $name, $labelCreate);
-
-            if ($isCustom) {
-                $this->baseLanguage->set('Global', 'scopeNames', $name, $labelSingular);
-                $this->baseLanguage->set($name, 'labels', 'Create ' . $name, $labelCreate);
-            }
-        }
-
-        if (!empty($params['labelPlural'])) {
-            $labelPlural = $params['labelPlural'];
-            $this->language->set('Global', 'scopeNamesPlural', $name, $labelPlural);
-
-            if ($isCustom) {
-                $this->baseLanguage->set('Global', 'scopeNamesPlural', $name, $labelPlural);
-            }
-        }
+        $this->updateLabels($name, $params, $isCustom);
 
         $this->metadata->save();
         $this->language->save();
@@ -479,11 +372,132 @@ class EntityTypeManager
         $this->dataManager->clearCache();
 
         if (
-            !$initialData['optimisticConcurrencyControl'] &&
-            !empty($params['optimisticConcurrencyControl']) &&
-            (empty($params['fullTextSearch']) || $initialData['fullTextSearch'])
+            !$initialData[EntityTypeUpdateParams::OPTIMISTIC_CONCURRENCY_CONTROL] &&
+            $params->get(EntityTypeUpdateParams::OPTIMISTIC_CONCURRENCY_CONTROL) &&
+            (
+                !$params->get(EntityTypeUpdateParams::FULL_TEXT_SEARCH) ||
+                $initialData[EntityTypeUpdateParams::FULL_TEXT_SEARCH]
+            )
         ) {
             $this->dataManager->rebuild();
+        }
+    }
+
+    private function resetStatusDependentParams(string $name, EntityTypeUpdateParams $params): EntityTypeUpdateParams
+    {
+        if (!$params->has(EntityTypeUpdateParams::STATUS_FIELD) || $params->get(EntityTypeUpdateParams::STATUS_FIELD)) {
+            return $params;
+        }
+
+        if ($this->getClientDefsMetadataParam($name, 'kanbanViewMode')) {
+            $params = $params
+                ->withKanbanViewMode(false)
+                ->withKanbanStatusIgnoreList(null);
+        }
+
+        if ($this->getClientDefsMetadataParam($name, 'progressBar')) {
+            $params = $params
+                ->withProgressBar(false)
+                ->withKanbanStatusIgnoreList(null);
+        }
+
+        return $params;
+    }
+
+    private function updateScopes(string $name, EntityTypeUpdateParams $params): void
+    {
+        $list = [
+            EntityTypeUpdateParams::STREAM,
+            EntityTypeUpdateParams::DISABLED,
+            EntityTypeUpdateParams::STATUS_FIELD,
+        ];
+
+        foreach ($list as $param) {
+            if ($params->has($param)) {
+                $this->metadata->set('scopes', $name, [$param => $params->get($param)]);
+            }
+        }
+
+        if ($params->has(EntityTypeUpdateParams::KANBAN_STATUS_IGNORE_LIST)) {
+            $ignoreList = $params->get(EntityTypeUpdateParams::KANBAN_STATUS_IGNORE_LIST) ?: null;
+
+            $this->metadata->set('scopes', $name, ['kanbanStatusIgnoreList' => $ignoreList]);
+        }
+    }
+
+    private function updateCollectionDefs(string $name, EntityTypeUpdateParams $params): void
+    {
+        $data = [];
+
+        if ($params->has(EntityTypeUpdateParams::SORT_BY)) {
+            $data['orderBy'] = $params->get(EntityTypeUpdateParams::SORT_BY);
+        }
+
+        if (
+            $params->has(EntityTypeUpdateParams::SORT_BY) &&
+            $params->has(EntityTypeUpdateParams::SORT_DIRECTION)
+        ) {
+            $data['order'] = $params->get(EntityTypeUpdateParams::SORT_DIRECTION);
+        }
+
+        $list = [
+            EntityTypeUpdateParams::TEXT_FILTER_FIELDS,
+            EntityTypeUpdateParams::FULL_TEXT_SEARCH,
+            EntityTypeUpdateParams::COUNT_DISABLED,
+        ];
+
+        foreach ($list as $param) {
+            if ($params->has($param)) {
+                $data[$param] = $params->get($param);
+            }
+        }
+
+        if ($data === []) {
+            return;
+        }
+
+        $this->metadata->set('entityDefs', $name, ['collection' => $data]);
+    }
+
+    private function updateClientDefs(string $name, EntityTypeUpdateParams $params): void
+    {
+        $list = [
+            EntityTypeUpdateParams::KANBAN_VIEW_MODE,
+            EntityTypeUpdateParams::PROGRESS_BAR,
+            EntityTypeUpdateParams::COLOR,
+            EntityTypeUpdateParams::ICON_CLASS,
+        ];
+
+        foreach ($list as $param) {
+            if ($params->has($param)) {
+                $this->metadata->set('clientDefs', $name, [$param => $params->get($param)]);
+            }
+        }
+    }
+
+    private function updateLabels(string $name, EntityTypeUpdateParams $params, bool $isCustom): void
+    {
+        $labelSingular = $params->get(EntityTypeUpdateParams::LABEL_SINGULAR);
+        $labelPlural = $params->get(EntityTypeUpdateParams::LABEL_PLURAL);
+
+        if ($labelSingular) {
+            $labelCreate = $this->language->translateLabel('Create') . ' ' . $labelSingular;
+
+            $this->language->set('Global', 'scopeNames', $name, $labelSingular);
+            $this->language->set($name, 'labels', 'Create ' . $name, $labelCreate);
+
+            if ($isCustom) {
+                $this->baseLanguage->set('Global', 'scopeNames', $name, $labelSingular);
+                $this->baseLanguage->set($name, 'labels', 'Create ' . $name, $labelCreate);
+            }
+        }
+
+        if ($labelPlural) {
+            $this->language->set('Global', 'scopeNamesPlural', $name, $labelPlural);
+
+            if ($isCustom) {
+                $this->baseLanguage->set('Global', 'scopeNamesPlural', $name, $labelPlural);
+            }
         }
     }
 
@@ -733,26 +747,23 @@ class EntityTypeManager
         $this->dataManager->clearCache();
 
         if (
-            !$previousEntityTypeParams->get('optimisticConcurrencyControl') &&
-            $entityTypeParams->get('optimisticConcurrencyControl')
+            !$previousEntityTypeParams->get(EntityTypeUpdateParams::OPTIMISTIC_CONCURRENCY_CONTROL) &&
+            $entityTypeParams->get(EntityTypeUpdateParams::OPTIMISTIC_CONCURRENCY_CONTROL)
         ) {
             $this->dataManager->rebuild();
         }
     }
 
-    /**
-     * @param array<string, mixed> $data
-     */
-    private function setAdditionalParamsInMetadata(string $entityType, array $data): void
+    private function setAdditionalParamsInMetadata(string $entityType, EntityTypeUpdateParams $params): void
     {
         foreach ($this->getAdditionalParamLocationMap($entityType) as $param => $it) {
             ['location' => $location, 'param' => $actualParam] = $it;
 
-            if (!array_key_exists($param, $data)) {
+            if (!$params->has($param)) {
                 continue;
             }
 
-            $value = $data[$param];
+            $value = $params->get($param);
 
             $this->metadata->setParam($location, $entityType, $actualParam, $value);
         }
@@ -771,10 +782,11 @@ class EntityTypeManager
             $data[$param] = $this->metadata->get([$location, $scope, $actualParam]);
         }
 
-        $data['statusField'] = $this->getScopeMetadataParam($scope, 'statusField');
-        $data['kanbanViewMode'] = $this->getClientDefsMetadataParam($scope, 'kanbanViewMode');
-        $data['progressBar'] = $this->getClientDefsMetadataParam($scope, 'progressBar');
-        $data['disabled'] = $this->getScopeMetadataParam($scope, 'disabled');
+        $data[EntityTypeUpdateParams::STATUS_FIELD] = $this->getScopeMetadataParam($scope, 'statusField');
+        $data[EntityTypeUpdateParams::KANBAN_VIEW_MODE] = $this->getClientDefsMetadataParam($scope, 'kanbanViewMode');
+        $data[EntityTypeUpdateParams::PROGRESS_BAR] = $this->getClientDefsMetadataParam($scope, 'progressBar');
+        $data[EntityTypeUpdateParams::DISABLED] = $this->getScopeMetadataParam($scope, 'disabled');
+        $data[EntityTypeUpdateParams::STREAM] = $this->getScopeMetadataParam($scope, 'stream');
 
         return $data;
     }

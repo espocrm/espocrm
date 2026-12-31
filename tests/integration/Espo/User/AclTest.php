@@ -58,6 +58,7 @@ use Espo\Modules\Crm\Entities\Meeting;
 use Espo\Modules\Crm\Entities\Opportunity;
 use Espo\Modules\Crm\Entities\Task;
 use Espo\Tools\EntityManager\EntityTypeManager;
+use Espo\Tools\EntityManager\EntityTypeUpdateParams;
 use Exception;
 use tests\integration\Core\BaseTestCase;
 
@@ -720,8 +721,7 @@ class AclTest extends BaseTestCase
         $entityManagerTool = $this->getInjectableFactory()->create(EntityTypeManager::class);
         $dataManager = $this->getContainer()->getByClass(DataManager::class);
 
-        /** @noinspection PhpArrayKeyDoesNotMatchArrayShapeInspection */
-        $entityManagerTool->update(Task::ENTITY_TYPE, ['collaborators' => true]);
+        $entityManagerTool->update(Task::ENTITY_TYPE, EntityTypeUpdateParams::create()->with('collaborators', true));
         $dataManager->rebuild();
 
         $user1 = $this->createUser('test-1', [

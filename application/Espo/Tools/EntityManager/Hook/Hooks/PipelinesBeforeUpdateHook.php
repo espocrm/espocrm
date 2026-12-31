@@ -31,6 +31,7 @@ namespace Espo\Tools\EntityManager\Hook\Hooks;
 
 use Espo\Core\Exceptions\Conflict;
 use Espo\Core\Exceptions\Error\Body;
+use Espo\Tools\EntityManager\EntityTypeUpdateParams;
 use Espo\Tools\EntityManager\Hook\UpdateHook;
 use Espo\Tools\EntityManager\Params;
 
@@ -43,7 +44,7 @@ class PipelinesBeforeUpdateHook implements UpdateHook
 
     public function process(Params $params, Params $previousParams): void
     {
-        if ($params->get(self::PARAM) && !$params->get('statusField')) {
+        if ($params->get(self::PARAM) && !$params->get(EntityTypeUpdateParams::STATUS_FIELD)) {
             throw Conflict::createWithBody(
                 'cannotEnablePipelinesWithNoStatusField',
                 Body::create()->withMessageTranslation('cannotEnablePipelinesWithNoStatusField', 'EntityManager')

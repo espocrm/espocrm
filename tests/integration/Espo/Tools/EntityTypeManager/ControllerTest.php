@@ -35,6 +35,7 @@ use Espo\Core\Exceptions\NotFound;
 use Espo\Core\Templates\Entities\Base;
 use Espo\Core\Utils\Json;
 use Espo\Tools\EntityManager\EntityTypeManager;
+use Espo\Tools\EntityManager\EntityTypeUpdateParams;
 use integration\Core\NoTransaction;
 use stdClass;
 use tests\integration\Core\BaseTestCase;
@@ -75,7 +76,7 @@ class ControllerTest extends BaseTestCase
         $tool = $this->getInjectableFactory()->create(EntityTypeManager::class);
 
         $tool->create('TestTemplated', Base::TEMPLATE_TYPE);
-        $tool->update('CTestTemplated', ['categories' => true]);
+        $tool->update('CTestTemplated', EntityTypeUpdateParams::create()->with('categories', true));
 
         $this->reCreateApplication();
         $this->authenticateAdmin();

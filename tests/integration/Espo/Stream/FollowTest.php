@@ -36,6 +36,7 @@ use Espo\Modules\Crm\Entities\Account;
 use Espo\Modules\Crm\Entities\Contact;
 use Espo\Modules\Crm\Entities\Meeting;
 use Espo\Tools\EntityManager\EntityTypeManager;
+use Espo\Tools\EntityManager\EntityTypeUpdateParams;
 use Espo\Tools\Stream\Service;
 use tests\integration\Core\BaseTestCase;
 
@@ -78,8 +79,7 @@ class FollowTest extends BaseTestCase
 
         $tool = $this->getInjectableFactory()->create(EntityTypeManager::class);
 
-        /** @noinspection PhpArrayKeyDoesNotMatchArrayShapeInspection */
-        $tool->update(Contact::ENTITY_TYPE, ['assignedUsers' => true]);
+        $tool->update(Contact::ENTITY_TYPE, EntityTypeUpdateParams::create()->with('assignedUsers', true));
 
         $this->getDataManager()->rebuildMetadata();
 

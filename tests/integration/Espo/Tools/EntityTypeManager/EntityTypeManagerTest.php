@@ -32,6 +32,7 @@ namespace tests\integration\Espo\Tools\EntityTypeManager;
 use Espo\Core\Templates\Entities\BasePlus;
 use Espo\Tools\EntityManager\EntityTypeManager;
 use Espo\Tools\EntityManager\EntityTypeParams;
+use Espo\Tools\EntityManager\EntityTypeUpdateParams;
 use integration\Core\NoTransaction;
 use tests\integration\Core\BaseTestCase;
 
@@ -55,10 +56,11 @@ class EntityTypeManagerTest extends BaseTestCase
 
         //
 
-        $tool->update('C' . $name, [
-            'stream' => false,
-            self::PARAM_CATEGORIES => true,
-        ]);
+        $updateParams = EntityTypeUpdateParams::create()
+            ->withStream(false)
+            ->with(self::PARAM_CATEGORIES, true);
+
+        $tool->update('C' . $name, $updateParams);
 
         $this->reCreateApplication();
 
