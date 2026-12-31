@@ -107,7 +107,7 @@ class Service
             }
         } catch (NotImplemented) {}
 
-        $data = null;
+        $dataString = null;
 
         $layoutSetId = $this->getUserLayoutSetId();
 
@@ -123,14 +123,14 @@ class Service
 
             $layout = $this->getRecordFromSet($scope, $nameReal, $layoutSetId, true);
 
-            $data = $layout?->getData();
+            $dataString = $layout?->getData();
         }
 
-        if (!$data) {
+        if (!$dataString) {
             $dataString = $this->layoutProvider->get($scope, $name) ?? 'null';
-
-            $data = Json::decode($dataString);
         }
+
+        $data = Json::decode($dataString);
 
         if (is_null($data)) {
             throw new NotFound("Layout $scope:$name is not found.");
