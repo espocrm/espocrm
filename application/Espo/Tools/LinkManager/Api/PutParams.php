@@ -39,6 +39,7 @@ use Espo\Core\Exceptions\Forbidden;
 use Espo\Entities\User;
 use Espo\ORM\Defs\Params\RelationParam;
 use Espo\Tools\LinkManager\LinkManager;
+use Espo\Tools\LinkManager\LinkUpdateParams;
 
 /**
  * Updates link parameters.
@@ -63,16 +64,21 @@ class PutParams implements Action
 
         $rawParams = $request->getParsedBody();
 
-        /** @var array{readOnly?: bool, cascadeRemoval?: bool} $params */
-        $params = [];
+        $readOnly = null;
+        $cascadeRemoval = null;
 
         if (property_exists($rawParams, RelationParam::READ_ONLY)) {
-            $params[RelationParam::READ_ONLY] = (bool) $rawParams->{RelationParam::READ_ONLY};
+            $readOnly = (bool) $rawParams->{RelationParam::READ_ONLY};
         }
 
         if (property_exists($rawParams, RelationParam::CASCADE_REMOVAL)) {
-            $params[RelationParam::CASCADE_REMOVAL] = (bool) $rawParams->{RelationParam::CASCADE_REMOVAL};
+            $cascadeRemoval = (bool) $rawParams->{RelationParam::CASCADE_REMOVAL};
         }
+
+        $params = new LinkUpdateParams(
+            readOnly: $readOnly,
+            cascadeRemoval: $cascadeRemoval,
+        );
 
         $this->linkManager->updateParams($entityType, $link, $params);
 

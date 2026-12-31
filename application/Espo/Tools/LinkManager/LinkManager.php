@@ -1176,11 +1176,10 @@ class LinkManager
     }
 
     /**
-     * @param array{readOnly?: bool, cascadeRemoval?: bool} $params
      * @throws Error
      * @throws Forbidden
      */
-    public function updateParams(string $entityType, string $link, array $params): void
+    public function updateParams(string $entityType, string $link, LinkUpdateParams $params): void
     {
         if (!$this->isLinkCustomizable($entityType, $link)) {
             throw new Forbidden("Link '$link' is not customizable.");
@@ -1221,21 +1220,21 @@ class LinkManager
 
         if (
             in_array($type, [RelationType::HAS_MANY, RelationType::HAS_CHILDREN]) &&
-            array_key_exists(RelationParam::READ_ONLY, $params)
+            $params->readOnly !== null
         ) {
-            $defs[RelationParam::READ_ONLY] = $params[RelationParam::READ_ONLY];
+            $defs[RelationParam::READ_ONLY] = $params->readOnly;
         }
 
         if (
             $foreignEntityType &&
             $foreignType &&
             RepositoryUtil::isRelationshipEligibleForCascadeRemoval($type, $foreignType) &&
-            array_key_exists(RelationParam::CASCADE_REMOVAL, $params) &&
+            $params->cascadeRemoval !== null &&
             $isObject &&
             !$isSystem
         ) {
             // @todo Check non-system and object.
-            $defs[RelationParam::CASCADE_REMOVAL] = $params[RelationParam::CASCADE_REMOVAL];
+            $defs[RelationParam::CASCADE_REMOVAL] = $params->cascadeRemoval;
         }
 
         $this->metadata->set('entityDefs', $entityType, [
