@@ -2,7 +2,8 @@
 
 ## Reporting a vulnerability
 
-If you believe you have discovered a vulnerability in EspoCRM, please contact us via [this](https://www.espocrm.com/contacts/) or [this](https://www.espocrm.com/support/) forms. Or create a private vulnerability report on GitHub.
+If you believe you have discovered a vulnerability in EspoCRM, please contact us via [this](https://www.espocrm.com/contacts/) or [this](https://www.espocrm.com/support/) forms.
+Or create a private vulnerability report on GitHub.
 
 What reports we do not accept:
 
@@ -13,12 +14,18 @@ What reports we do not accept:
 - Certain destructive or confidentiality-impacting capabilities available to regular users through documented privileged access scopes (e.g. Import).
 - SSRF in IMAP/SMTP with TOCTOU.
 
-Submitting multiple unverified reports without a proper proof of concept
-(for example, by simply copy-pasting LLM-generated output) may be considered abuse of the reporting process
-and may result in the reporting account being blocked.
+Submitting multiple unverified reports without a proper proof of concept may be considered
+abuse of the reporting process.
+
+### Appreciated
+
+We appreciate it if you prefer sending reports on working days rather than on weekends or holidays.
+Unless it is really critical.
+
+We appreciate it if the score is not deliberately inflated.
+
+### No precedent
 
 Previously published advisories or CVEs do not necessarily establish precedents for handling similar reports in the future.
 The fact that a particular issue was previously published as a vulnerability does not mean that a similar issue
 will necessarily be addressed or published in the future.
-
-We appreciate if you prefer sending reports on working days rather than on weekends or holidays.
