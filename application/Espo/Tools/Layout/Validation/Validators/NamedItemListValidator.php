@@ -30,8 +30,9 @@
 namespace Espo\Tools\Layout\Validation\Validators;
 
 use Espo\Core\Exceptions\BadRequest;
-use Espo\Tools\Layout\Validation\ForbiddenParamHelper;
 use Espo\Tools\Layout\Validation\LayoutTypeValidator;
+use Espo\Tools\Layout\Validation\ParamHelper;
+use Espo\Tools\Layout\Validation\ParamType;
 use stdClass;
 
 /**
@@ -39,11 +40,10 @@ use stdClass;
  */
 class NamedItemListValidator implements LayoutTypeValidator
 {
-    /** @var string[] */
-    private array $forbiddenParamList = [
-        'view',
-        'options',
-        'params',
+    /** @var array<string, ParamType> */
+    private array $paramMap = [
+        'name' => ParamType::string,
+        'customLabel' => ParamType::string,
     ];
 
     public function assertValid(mixed $data): void
@@ -64,7 +64,7 @@ class NamedItemListValidator implements LayoutTypeValidator
             }
 
             if ($item instanceof stdClass) {
-                ForbiddenParamHelper::assertNotSet($item, $this->forbiddenParamList, "Item $number");
+                ParamHelper::assertValid($item, $this->paramMap, "Item $number");
             }
         }
     }

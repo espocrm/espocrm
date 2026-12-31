@@ -29,24 +29,15 @@
 
 namespace Espo\Tools\Layout\Validation;
 
-use Espo\Core\Exceptions\BadRequest;
-use stdClass;
-
 /**
  * @internal
  */
-class ForbiddenParamHelper
+enum ParamType
 {
-    /**
-     * @param string[] $paramList
-     * @throws BadRequest
-     */
-    public static function assertNotSet(stdClass $item, array $paramList, string $label): void
-    {
-        foreach ($paramList as $param) {
-            if (isset($item->$param)) {
-                throw new BadRequest("$label: $param is not allowed.");
-            }
-        }
-    }
+    case boolean;
+    case string;
+    case number;
+    case align;
+    case style;
+    case separatelyValidated;
 }

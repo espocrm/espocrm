@@ -30,8 +30,9 @@
 namespace Espo\Tools\Layout\Validation\Validators;
 
 use Espo\Core\Exceptions\BadRequest;
-use Espo\Tools\Layout\Validation\ForbiddenParamHelper;
 use Espo\Tools\Layout\Validation\LayoutTypeValidator;
+use Espo\Tools\Layout\Validation\ParamHelper;
+use Espo\Tools\Layout\Validation\ParamType;
 use stdClass;
 
 /**
@@ -39,12 +40,20 @@ use stdClass;
  */
 class ListValidator implements LayoutTypeValidator
 {
-    /** @var string[] */
-    private array $forbiddenParamList = [
-        'view',
-        'type',
-        'options',
-        'params',
+    /** @var array<string, ParamType> */
+    private array $paramMap = [
+        'name' => ParamType::string,
+        'width' => ParamType::number,
+        'widthPx' => ParamType::number,
+        'link' => ParamType::boolean,
+        'align' => ParamType::align,
+        'notSortable' => ParamType::boolean,
+        'noLabel' => ParamType::boolean,
+        'label' => ParamType::string,
+        'customLabel' => ParamType::string,
+        'hidden' => ParamType::boolean,
+        'isLarge' => ParamType::boolean,
+        'isMuted' => ParamType::boolean,
     ];
 
     public function assertValid(mixed $data): void
@@ -64,7 +73,7 @@ class ListValidator implements LayoutTypeValidator
                 throw new BadRequest("Column $number: name must be a string.");
             }
 
-            ForbiddenParamHelper::assertNotSet($column, $this->forbiddenParamList, "Column $number");
+            ParamHelper::assertValid($column, $this->paramMap, "Column $number");
         }
     }
 }

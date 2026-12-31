@@ -32,7 +32,7 @@ namespace Espo\Tools\Layout\Validation\Validators;
 use Espo\Core\Exceptions\BadRequest;
 use Espo\Tools\Layout\Validation\LayoutTypeValidator;
 use Espo\Tools\Layout\Validation\PanelLogicHelper;
-use Espo\Tools\Layout\Validation\PanelParamHelper;
+use Espo\Tools\Layout\Validation\ParamHelper;
 use stdClass;
 
 /**
@@ -60,7 +60,7 @@ class PanelMapValidator implements LayoutTypeValidator
                 throw new BadRequest("Panel $number: must be an object.");
             }
 
-            PanelParamHelper::assertAllowed($panel, "Panel $number");
+            ParamHelper::assertValid($panel, ParamHelper::PANEL_PARAM_MAP, "Panel $number");
             PanelLogicHelper::assertValid($panel, "Panel $number");
         }
     }

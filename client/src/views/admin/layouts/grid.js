@@ -605,7 +605,7 @@ class LayoutGridView extends LayoutBaseView {
 
             o.style = o.style || 'default';
 
-            const name = $(el).find('header').data('name');
+            const name = $(el).find('header').attr('data-name');
 
             if (name) {
                 o.name = name;
@@ -614,7 +614,7 @@ class LayoutGridView extends LayoutBaseView {
             if ($label.attr('data-is-custom')) {
                 o.customLabel = $label.text();
             } else {
-                o.label = $label.data('label');
+                o.label = $label.attr('data-label');
             }
 
             $(el).find('ul.rows > li').each((i, li) => {

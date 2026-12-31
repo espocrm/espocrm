@@ -206,7 +206,12 @@ class LayoutRowsView extends LayoutBaseView {
                     return;
                 }
 
-                const value = attributes[attribute] || null;
+                let value = attributes[attribute] || null;
+
+                // Layouts saved before may have it as a string.
+                if (defs.type === 'bool' && value === 'true') {
+                    value = true;
+                }
 
                 if (value) {
                     o[attribute] = value;

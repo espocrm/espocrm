@@ -30,9 +30,10 @@
 namespace Espo\Tools\Layout\Validation\Validators;
 
 use Espo\Core\Exceptions\BadRequest;
-use Espo\Tools\Layout\Validation\ForbiddenParamHelper;
 use Espo\Tools\Layout\Validation\LayoutTypeValidator;
 use Espo\Tools\Layout\Validation\PanelLogicHelper;
+use Espo\Tools\Layout\Validation\ParamHelper;
+use Espo\Tools\Layout\Validation\ParamType;
 use stdClass;
 
 /**
@@ -40,12 +41,32 @@ use stdClass;
  */
 class DetailValidator implements LayoutTypeValidator
 {
-    /** @var string[] */
-    private array $forbiddenParamList = [
-        'view',
-        'type',
-        'options',
-        'params',
+    /** @var array<string, ParamType> */
+    private array $panelParamMap = [
+        'name' => ParamType::string,
+        'label' => ParamType::string,
+        'customLabel' => ParamType::string,
+        'rows' => ParamType::separatelyValidated,
+        'columns' => ParamType::separatelyValidated,
+        'style' => ParamType::style,
+        'hidden' => ParamType::boolean,
+        'tabBreak' => ParamType::boolean,
+        'tabLabel' => ParamType::string,
+        'dynamicLogicVisible' => ParamType::separatelyValidated,
+        'dynamicLogicStyled' => ParamType::separatelyValidated,
+        'noteText' => ParamType::string,
+        'noteStyle' => ParamType::style,
+    ];
+
+    /** @var array<string, ParamType> */
+    private array $cellParamMap = [
+        'name' => ParamType::string,
+        'label' => ParamType::string,
+        'customLabel' => ParamType::string,
+        'noLabel' => ParamType::boolean,
+        'fullWidth' => ParamType::boolean,
+        'readOnly' => ParamType::boolean,
+        'inlineEditDisabled' => ParamType::boolean,
     ];
 
     public function assertValid(mixed $data): void
@@ -68,13 +89,13 @@ class DetailValidator implements LayoutTypeValidator
             throw new BadRequest("Panel $number: must be an object.");
         }
 
-        $noteText = $panel->noteText ?? null;
-
-        if ($noteText !== null && !is_string($noteText)) {
-            throw new BadRequest("Panel $number: noteText must be a string.");
-        }
+        ParamHelper::assertValid($panel, $this->panelParamMap, "Panel $number");
 
         PanelLogicHelper::assertValid($panel, "Panel $number");
+
+        if (isset($panel->rows) && isset($panel->columns)) {
+            throw new BadRequest("Panel $number: rows and columns cannot be used together.");
+        }
 
         $param = isset($panel->columns) ? 'columns' : 'rows';
 
@@ -105,7 +126,7 @@ class DetailValidator implements LayoutTypeValidator
             }
 
             if ($cell instanceof stdClass) {
-                ForbiddenParamHelper::assertNotSet($cell, $this->forbiddenParamList, "Panel $panelNumber, cell");
+                ParamHelper::assertValid($cell, $this->cellParamMap, "Panel $panelNumber, cell");
             }
         }
     }

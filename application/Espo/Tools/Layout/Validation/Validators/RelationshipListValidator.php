@@ -32,7 +32,7 @@ namespace Espo\Tools\Layout\Validation\Validators;
 use Espo\Core\Exceptions\BadRequest;
 use Espo\Tools\Layout\Validation\LayoutTypeValidator;
 use Espo\Tools\Layout\Validation\PanelLogicHelper;
-use Espo\Tools\Layout\Validation\PanelParamHelper;
+use Espo\Tools\Layout\Validation\ParamHelper;
 use stdClass;
 
 /**
@@ -57,7 +57,7 @@ class RelationshipListValidator implements LayoutTypeValidator
                 throw new BadRequest("Item $number: must be a string or an object with a string name.");
             }
 
-            PanelParamHelper::assertAllowed($item, "Item $number");
+            ParamHelper::assertValid($item, ParamHelper::PANEL_PARAM_MAP, "Item $number");
             PanelLogicHelper::assertValid($item, "Item $number");
         }
     }

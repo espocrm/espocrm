@@ -1,5 +1,5 @@
 [
-    {"name":"name", "link":"true"},
+    {"name":"name", "link":true},
     {"name":"status", "width": 25},
     {"name":"dateStart", "width": 25}
 ]

@@ -110,9 +110,9 @@ class LayoutValidatorTest extends TestCase
     public static function validProvider(): array
     {
         return [
-            'detail, null and unknown params' => [
+            'detail, null note and empty cell' => [
                 'detail',
-                '[{"rows": [[{"name": "a", "custom": 1}, false]], "noteText": null, "custom": []}]',
+                '[{"rows": [[{"name": "a", "fullWidth": true}, false]], "noteText": null}]',
             ],
             'detail, columns' => ['detail', '[{"columns": [[{"name": "a"}]]}]'],
             'panels, empty' => ['sidePanelsDetail', '{}'],
@@ -129,7 +129,6 @@ class LayoutValidatorTest extends TestCase
                 ']}, "dynamicLogicStyled": null}}',
             ],
             'panels, not customized' => ['bottomPanelsDetail', 'false'],
-            'list, null view' => ['list', '[{"name": "a", "view": null}]'],
             'unknown type' => ['unknown', '"a"'],
         ];
     }
@@ -153,9 +152,16 @@ class LayoutValidatorTest extends TestCase
             'detail, null panel' => ['detail', '[null]', 'Panel 1: must be an object'],
             'detail, no rows' => ['detail', '[{"rows": []}, {}]', 'Panel 2: rows must be a list'],
             'detail, bad columns' => ['detail', '[{"columns": {}}]', 'Panel 1: columns must be a list'],
+            'detail, rows and columns' => ['detail', '[{"rows": [], "columns": []}]', 'cannot be used together'],
             'detail, bad row' => ['detail', '[{"rows": [{}]}]', 'must contain only lists'],
             'detail, null cell' => ['detail', '[{"rows": [[null]]}]', 'a cell must be'],
             'detail, bad cell name' => ['detail', '[{"rows": [[{"name": {}}]]}]', 'a cell must be'],
+            'detail, bad style' => ['detail', '[{"rows": [], "style": "x"}]', 'Panel 1: style must be one of'],
+            'detail, bad bool' => [
+                'detail',
+                '[{"rows": [[{"name": "a", "noLabel": 1}]]}]',
+                'Panel 1, cell: noLabel must be a boolean',
+            ],
             'detail, bad note' => ['detail', '[{"rows": [], "noteText": 1}]', 'noteText'],
             'list, object' => ['list', '{}', 'must be a list'],
             'list, null column' => ['list', '[null]', 'Column 1: must be an object'],
@@ -164,12 +170,12 @@ class LayoutValidatorTest extends TestCase
             'filters, object item' => ['filters', '["a", {"name": "b"}]', 'Item 2: must be a string'],
             'relationships, no name' => ['relationships', '["a", {"name": "b"}, {}]', 'Item 3: must be'],
             'panels, list' => ['sidePanelsDetail', '[{}]', 'must be an object'],
+            'detail, unknown panel param' => ['detail', '[{"rows": [], "custom": 1}]', 'Panel 1: custom'],
             'detail, view' => ['detail', '[{"rows": [[false, {"name": "a", "view": "x"}]]}]', 'Panel 1, cell: view'],
-            'detail, type' => ['detail', '[{"rows": [[{"name": "a", "type": "x"}]]}]', 'Panel 1, cell: type'],
-            'detail, options' => ['detail', '[{"rows": [[{"name": "a", "options": {}}]]}]', 'Panel 1, cell: options'],
+            'list, bad bool' => ['list', '[{"name": "a", "link": "true"}]', 'Column 1: link must be a boolean'],
+            'list, bad width' => ['list', '[{"name": "a", "width": "10"}]', 'Column 1: width must be a number'],
+            'list, bad align' => ['list', '[{"name": "a", "align": "x"}]', 'Column 1: align must be one of'],
             'list, view' => ['list', '[{"name": "a"}, {"name": "b", "view": {}}]', 'Column 2: view'],
-            'list, type' => ['list', '[{"name": "a", "type": "x"}]', 'Column 1: type'],
-            'list, params' => ['list', '[{"name": "a", "params": {}}]', 'Column 1: params'],
             'side fields, view' => ['defaultSidePanel', '["a", {"name": "b", "view": "x"}]', 'Item 2: view'],
             'panels, view' => ['sidePanelsDetail', '{"a": {"view": "x"}}', 'Panel 1: view'],
             'panels, unknown param' => ['bottomPanelsDetail', '{"a": {"custom": null}}', 'Panel 1: custom'],
