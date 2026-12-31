@@ -38,10 +38,12 @@ use Espo\Core\Utils\Json;
 use Espo\Core\Exceptions\BadRequest;
 use Espo\Core\Exceptions\Conflict;
 use Espo\Core\Exceptions\Error;
+use Espo\Core\FieldValidation\Exceptions\ValidationError;
 use Espo\Core\Utils\Metadata\Helper as MetadataHelper;
 use Espo\Core\Utils\Util;
 use Espo\ORM\Defs\Params\FieldParam;
 use Espo\Tools\EntityManager\NameUtil;
+use Espo\Tools\FieldManager\ParamValidators\DefaultAttributesValid;
 use RuntimeException;
 use stdClass;
 
@@ -87,6 +89,13 @@ class FieldManager
         ],
         'defaultAttributes' => [
             FieldParam::TYPE => FieldType::JSON_OBJECT,
+            'mandatoryValidationList' => [
+                'object',
+                'valid',
+            ],
+            'validatorClassNameMap' => [
+                'valid' => DefaultAttributesValid::class,
+            ],
         ],
     ];
 
@@ -123,6 +132,7 @@ class FieldManager
         private Language $baseLanguage,
         private MetadataHelper $metadataHelper,
         private NameUtil $nameUtil,
+        private FieldParamsValidator $paramsValidator,
     ) {}
 
     /**
@@ -326,6 +336,17 @@ class FieldManager
             throw new Error("Field '$name' is not customizable.");
         }
 
+        $type = $fieldDefs[FieldParam::TYPE] ?? $this->metadata->get("entityDefs.$scope.fields.$name.type");
+
+        $fieldDefs[FieldParam::TYPE] ??= $type;
+
+        $this->assertParamsValid(
+            scope: $scope,
+            name: $name,
+            fieldDefs: $fieldDefs,
+            isNew: $isNew,
+        );
+
         $isLabelChanged = false;
 
         if (isset($fieldDefs[FieldParams::LABEL])) {
@@ -345,10 +366,6 @@ class FieldManager
 
             $isLabelChanged = true;
         }
-
-        $type = $fieldDefs[FieldParam::TYPE] ?? $this->metadata->get("entityDefs.$scope.fields.$name.type");
-
-        $fieldDefs[FieldParam::TYPE] ??= $type;
 
         $this->processHook(
             methodName: 'beforeSave',
@@ -806,7 +823,6 @@ class FieldManager
     /**
      * @param array<string, mixed> $fieldDefs
      * @return array<string, mixed>
-     * @throws BadRequest
      */
     private function prepareFieldDefs(string $scope, string $name, array $fieldDefs): array
     {
@@ -832,10 +848,6 @@ class FieldManager
 
             if ($paramType === FieldType::BOOL) {
                 $defaultParamValue = false;
-            }
-
-            if ($paramType !== null) {
-                $this->validateParamValue($param, $paramType, $paramValue);
             }
 
             $actualValue = array_key_exists($param, $currentFieldDefs) ?
@@ -875,7 +887,6 @@ class FieldManager
 
     /**
      * @param array<string, mixed> $fieldDefs
-     * @throws BadRequest
      */
     private function normalizeDefs(string $scope, string $fieldName, array $fieldDefs): stdClass
     {
@@ -1140,16 +1151,41 @@ class FieldManager
     }
 
     /**
-     * @throws BadRequest
+     * @param array<string, mixed> $fieldDefs
+     * @throws ValidationError
      */
-    private function validateParamValue(string $param, string $type, mixed $value): void
+    private function assertParamsValid(string $scope, string $name, array $fieldDefs, bool $isNew): void
     {
-        if ($value === null) {
-            return;
+        $type = $fieldDefs[FieldParam::TYPE] ?? throw new RuntimeException("No type.");
+
+        $currentValues = $isNew ? null : $this->getFieldDefs($scope, $name);
+
+        $this->paramsValidator->assertValid(
+            entityType: $scope,
+            field: $name,
+            paramDefsMap: $this->getTypedParamDefs($scope, $name, $type),
+            currentValues: $currentValues,
+            values: $fieldDefs,
+        );
+    }
+
+    /**
+     * @return array<string, array{type: string, ...<string, mixed>}>
+     */
+    private function getTypedParamDefs(string $scope, string $name, string $type): array
+    {
+        $params = $this->prepareFieldParams($scope, $name, $type);
+
+        /** @var array{name: string, type?: string}[] $additionalList */
+        $additionalList = $this->metadata->get("entityDefs.$scope.fields.$name.fieldManagerAdditionalParamList") ?? [];
+
+        foreach ($additionalList as $item) {
+            if (!isset($item['type'])) {
+                unset($params[$item['name']]);
+            }
         }
 
-        if ($type === FieldType::INT && filter_var($value, FILTER_VALIDATE_INT) === false) {
-            throw new BadRequest("Parameter '$param' must be an integer.");
-        }
+        /** @var array<string, array{type: string, ...<string, mixed>}> */
+        return array_filter($params, fn ($defs) => isset($defs[FieldParam::TYPE]));
     }
 }

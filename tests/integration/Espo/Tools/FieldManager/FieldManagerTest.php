@@ -30,14 +30,20 @@
 namespace tests\integration\Espo\Tools\FieldManager;
 
 use Espo\Core\Binding\BindingContainerBuilder;
+use Espo\Core\DataManager;
 use Espo\Core\Exceptions\BadRequest;
 use Espo\Core\Exceptions\Conflict;
+use Espo\Core\FieldValidation\Exceptions\ValidationError;
+use Espo\Core\FieldValidation\Failure;
 use Espo\Core\ORM\Type\FieldType;
+use Espo\Core\Utils\Json;
 use Espo\Core\Utils\Language;
 use Espo\Modules\Crm\Entities\Account;
 use Espo\ORM\Defs\Params\FieldParam;
+use Espo\Tools\FieldManager\Api\Put;
 use Espo\Tools\FieldManager\FieldManager;
 use Espo\Tools\FieldManager\FieldParams;
+use stdClass;
 use tests\integration\Core\BaseTestCase;
 
 class FieldManagerTest extends BaseTestCase
@@ -124,6 +130,188 @@ class FieldManagerTest extends BaseTestCase
 
         $this->assertNull($metadata->get("entityDefs.Account.fields.$nameInt.default"));
         $this->assertEquals(5, $metadata->get("entityDefs.Account.fields.$nameString.default"));
+    }
+
+    /**
+     * @noinspection PhpUnhandledExceptionInspection
+     */
+    public function testParamValidation(): void
+    {
+        $fieldManager = $this->createFieldManager();
+
+        $params = FieldParams::create()
+            ->withType(FieldType::VARCHAR)
+            ->withLabel('Test Invalid')
+            ->with(FieldParam::MAX_LENGTH, 0);
+
+        $failure = null;
+
+        try {
+            $fieldManager->create(Account::ENTITY_TYPE, 'testInvalid', $params);
+        } catch (ValidationError $e) {
+            $failure = $e->getFailure();
+        }
+
+        $this->assertFailure($failure, FieldParam::MAX_LENGTH, 'min');
+
+        // Bad value type.
+        $params = FieldParams::create()->with(FieldParam::REQUIRED, 'false');
+
+        $failure = null;
+
+        try {
+            $fieldManager->update(Account::ENTITY_TYPE, 'name', $params);
+        } catch (ValidationError $e) {
+            $failure = $e->getFailure();
+        }
+
+        $this->assertFailure($failure, FieldParam::REQUIRED, 'valid');
+
+        $this->reCreateApplication(reuse: true);
+
+        $language = $this->getContainer()->getByClass(Language::class);
+
+        // Nothing is saved if validation fails.
+        $this->assertNull($language->get('Account.fields.cTestInvalid'));
+        $this->assertNull($this->getMetadata()->get('entityDefs.Account.fields.cTestInvalid'));
+        $this->assertTrue($this->getMetadata()->get('entityDefs.Account.fields.name.required'));
+    }
+
+    /**
+     * @noinspection PhpUnhandledExceptionInspection
+     */
+    public function testChangeType(): void
+    {
+        $params = FieldParams::create()->withType(FieldType::TEXT);
+
+        $this->expectException(BadRequest::class);
+
+        $this->createFieldManager()->update(Account::ENTITY_TYPE, 'name', $params);
+    }
+
+    /**
+     * Mimics saving from the front-end. All parameters are sent, including an invalid one set before.
+     *
+     * @noinspection PhpUnhandledExceptionInspection
+     */
+    public function testPutWithUnchangedInvalidParam(): void
+    {
+        $metadata = $this->getMetadata();
+
+        $metadata->set('entityDefs', Account::ENTITY_TYPE, [
+            'fields' => [
+                'testVarchar' => [
+                    'type' => FieldType::VARCHAR,
+                    'maxLength' => 0,
+                    'isCustom' => true,
+                ],
+            ],
+        ]);
+
+        $metadata->save();
+
+        $body = [
+            'name' => 'testVarchar',
+            'type' => FieldType::VARCHAR,
+            'maxLength' => 0,
+            'required' => true,
+            'isCustom' => true,
+            'tooltipText' => null,
+            'dynamicLogicVisible' => null,
+        ];
+
+        $request = $this->createRequest(
+            method: 'PUT',
+            headers: ['Content-Type' => 'application/json'],
+            body: Json::encode($body),
+            routeParams: [
+                'entityType' => Account::ENTITY_TYPE,
+                'field' => 'testVarchar',
+            ],
+        );
+
+        // Prevents rebuild, which would break the transaction.
+        $dataManager = $this->createStub(DataManager::class);
+
+        $this->getInjectableFactory()
+            ->createWith(Put::class, ['dataManager' => $dataManager])
+            ->process($request);
+
+        $this->reCreateApplication(reuse: true);
+
+        $this->assertTrue($this->getMetadata()->get('entityDefs.Account.fields.testVarchar.required'));
+    }
+
+    /**
+     * @noinspection PhpUnhandledExceptionInspection
+     */
+    public function testDefaultAttributesValidation(): void
+    {
+        $metadata = $this->getMetadata();
+
+        $metadata->set('entityDefs', Account::ENTITY_TYPE, [
+            'fields' => [
+                'testLink' => [
+                    'type' => FieldType::LINK,
+                ],
+                'testLinks' => [
+                    'type' => FieldType::LINK_MULTIPLE,
+                ],
+            ],
+        ]);
+
+        $metadata->save();
+
+        // Not an attribute of the field.
+        $this->assertDefaultAttributesNotValid('testLink', (object) ['assignedUserId' => 'test-id']);
+
+        // Bad value types.
+        $this->assertDefaultAttributesNotValid('testLink', (object) ['testLinkId' => ['test-id']]);
+        $this->assertDefaultAttributesNotValid('testLinks', (object) ['testLinksIds' => 'test-id']);
+
+        $params = FieldParams::create()
+            ->with('defaultAttributes', (object) [
+                'testLinksIds' => ['test-id'],
+                'testLinksNames' => (object) ['test-id' => 'Test'],
+            ]);
+
+        $this->createFieldManager()->update(Account::ENTITY_TYPE, 'testLinks', $params);
+
+        $this->reCreateApplication(reuse: true);
+
+        $metadata = $this->getMetadata();
+
+        $this->assertNull($metadata->get('entityDefs.Account.fields.testLink.defaultAttributes'));
+        $this->assertEquals(
+            ['test-id'],
+            $metadata->get('entityDefs.Account.fields.testLinks.defaultAttributes.testLinksIds')
+        );
+    }
+
+    /**
+     * @noinspection PhpUnhandledExceptionInspection
+     */
+    private function assertDefaultAttributesNotValid(string $field, stdClass $value): void
+    {
+        $params = FieldParams::create()->with('defaultAttributes', $value);
+
+        $failure = null;
+
+        try {
+            $this->createFieldManager()->update(Account::ENTITY_TYPE, $field, $params);
+        } catch (ValidationError $e) {
+            $failure = $e->getFailure();
+        }
+
+        $this->assertFailure($failure, 'defaultAttributes', 'valid');
+    }
+
+    private function assertFailure(?Failure $failure, string $param, string $type): void
+    {
+        $this->assertNotNull($failure);
+        $this->assertEquals(Account::ENTITY_TYPE, $failure->getEntityType());
+        $this->assertEquals($param, $failure->getField());
+        $this->assertEquals($type, $failure->getType());
     }
 
     /**

@@ -1,5 +1,12 @@
 {
     "notCreatable": true,
     "notMergeable": true,
-    "filter": false
+    "filter": false,
+    "validationList": [
+        "object",
+        "required"
+    ],
+    "mandatoryValidationList": [
+        "object"
+    ]
 }
