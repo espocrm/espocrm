@@ -53,6 +53,7 @@ readonly class EntityTypeUpdateParams
     public const string PROGRESS_BAR = 'progressBar';
     public const string COLOR = 'color';
     public const string ICON_CLASS = 'iconClass';
+
     public const string OPTIMISTIC_CONCURRENCY_CONTROL = 'optimisticConcurrencyControl';
 
     /**
@@ -217,5 +218,28 @@ readonly class EntityTypeUpdateParams
         $data[$name] = $value;
 
         return new self($data);
+    }
+
+    public static function isBuiltInParam(string $name): bool
+    {
+        $list = [
+            self::STREAM,
+            self::DISABLED,
+            self::LABEL_SINGULAR,
+            self::LABEL_PLURAL,
+            self::STATUS_FIELD,
+            self::SORT_BY,
+            self::SORT_DIRECTION,
+            self::TEXT_FILTER_FIELDS,
+            self::FULL_TEXT_SEARCH,
+            self::COUNT_DISABLED,
+            self::KANBAN_VIEW_MODE,
+            self::KANBAN_STATUS_IGNORE_LIST,
+            self::PROGRESS_BAR,
+            self::COLOR,
+            self::ICON_CLASS,
+        ];
+
+        return in_array($name, $list);
     }
 }

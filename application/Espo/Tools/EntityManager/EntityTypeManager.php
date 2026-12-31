@@ -53,6 +53,15 @@ use RuntimeException;
 
 /**
  * Administration > Entity Manager.
+ *
+ * @phpstan-type AdditionalParamDefs array{
+ *     location?: string | null,
+ *     param: string,
+ *     fieldDefs: array{
+ *         type: string,
+ *         ...<string, mixed>,
+ *     },
+ * }
  */
 class EntityTypeManager
 {
@@ -91,6 +100,7 @@ class EntityTypeManager
         private InjectableFactory $injectableFactory,
         private NameUtil $nameUtil,
         private LinkManager $linkManager,
+        private AdditionalParamValidator $additionalParamValidator,
     ) {}
 
     /**
@@ -318,6 +328,7 @@ class EntityTypeManager
     }
 
     /**
+     * @throws BadRequest
      * @throws Error
      * @throws Conflict
      */
@@ -337,6 +348,8 @@ class EntityTypeManager
         if ($this->getScopeMetadataParam($name, 'statusFieldLocked')) {
             $params = $params->without(EntityTypeUpdateParams::STATUS_FIELD);
         }
+
+        $this->assertUpdateParamsValid($name, $params);
 
         $initialData = [
             EntityTypeUpdateParams::OPTIMISTIC_CONCURRENCY_CONTROL =>
@@ -787,6 +800,21 @@ class EntityTypeManager
         $data[EntityTypeUpdateParams::PROGRESS_BAR] = $this->getClientDefsMetadataParam($scope, 'progressBar');
         $data[EntityTypeUpdateParams::DISABLED] = $this->getScopeMetadataParam($scope, 'disabled');
         $data[EntityTypeUpdateParams::STREAM] = $this->getScopeMetadataParam($scope, 'stream');
+        $data[EntityTypeUpdateParams::KANBAN_STATUS_IGNORE_LIST] =
+            $this->getScopeMetadataParam($scope, 'kanbanStatusIgnoreList');
+        $data[EntityTypeUpdateParams::COLOR] = $this->getClientDefsMetadataParam($scope, 'color');
+        $data[EntityTypeUpdateParams::ICON_CLASS] = $this->getClientDefsMetadataParam($scope, 'iconClass');
+        $data[EntityTypeUpdateParams::LABEL_SINGULAR] = $this->language->translateLabel($scope, 'scopeNames');
+        $data[EntityTypeUpdateParams::LABEL_PLURAL] = $this->language->translateLabel($scope, 'scopeNamesPlural');
+
+        /** @var array<string, mixed> $collectionDefs */
+        $collectionDefs = $this->metadata->get("entityDefs.$scope.collection") ?? [];
+
+        $data[EntityTypeUpdateParams::SORT_BY] = $collectionDefs['orderBy'] ?? null;
+        $data[EntityTypeUpdateParams::SORT_DIRECTION] = $collectionDefs['order'] ?? null;
+        $data[EntityTypeUpdateParams::TEXT_FILTER_FIELDS] = $collectionDefs['textFilterFields'] ?? null;
+        $data[EntityTypeUpdateParams::FULL_TEXT_SEARCH] = $collectionDefs['fullTextSearch'] ?? null;
+        $data[EntityTypeUpdateParams::COUNT_DISABLED] = $collectionDefs['countDisabled'] ?? null;
 
         return $data;
     }
@@ -796,14 +824,7 @@ class EntityTypeManager
      */
     private function getAdditionalParamLocationMap(string $scope): array
     {
-        $templateType = $this->getScopeMetadataParam($scope, 'type');
-
-        $map1 = $this->metadata->get(['app', 'entityManagerParams', 'Global']) ?? [];
-        $map2 = $this->metadata->get(['app', 'entityManagerParams', '@' . ($templateType ?? '_')]) ?? [];
-        $map3 = $this->metadata->get(['app', 'entityManagerParams', $scope]) ?? [];
-
-        /** @var array<string, array<string, mixed>> $params */
-        $params = [...$map1, ...$map2, ...$map3];
+        $params = $this->getAllAdditionalParamDefs($scope);
 
         $result = [];
 
@@ -1034,5 +1055,51 @@ class EntityTypeManager
     private function getClientDefsMetadataParam(string $scope, string $param): mixed
     {
         return $this->metadata->get("clientDefs.$scope.$param");
+    }
+
+    /**
+     * @throws Error
+     * @throws BadRequest
+     */
+    private function assertUpdateParamsValid(string $scope, EntityTypeUpdateParams $params): void
+    {
+        $allAdditionalDefs = $this->getAllAdditionalParamDefs($scope);
+
+        $additionalMap = array_fill_keys(array_keys($allAdditionalDefs), true);
+
+        foreach (array_keys($params->toAssoc()) as $param) {
+            if (EntityTypeUpdateParams::isBuiltInParam($param)) {
+                continue;
+            }
+
+            if (array_key_exists($param, $additionalMap)) {
+                continue;
+            }
+
+            throw new Error("Not supported parameter '$param'.");
+        }
+
+        $this->additionalParamValidator->assertValid(
+            entityType: $scope,
+            fieldDefsMap: array_map(fn ($defs) => $defs['fieldDefs'], $allAdditionalDefs),
+            currentValues: $this->getCurrentParams($scope),
+            values: $params->toAssoc(),
+        );
+    }
+
+    /**
+     *
+     * @return array<string, AdditionalParamDefs>
+     */
+    private function getAllAdditionalParamDefs(string $scope): array
+    {
+        $templateType = $this->getScopeMetadataParam($scope, 'type');
+
+        $map1 = $this->metadata->get(['app', 'entityManagerParams', 'Global']) ?? [];
+        $map2 = $this->metadata->get(['app', 'entityManagerParams', '@' . ($templateType ?? '_')]) ?? [];
+        $map3 = $this->metadata->get(['app', 'entityManagerParams', $scope]) ?? [];
+
+        /** @var array<string, AdditionalParamDefs> */
+        return [...$map1, ...$map2, ...$map3];
     }
 }

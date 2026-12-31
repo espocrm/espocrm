@@ -64,6 +64,7 @@ class FieldValidationManager
         private Defs $defs,
         private ConditionCheckerFactory $conditionCheckerFactory,
         private Log $log,
+        private MetadataProvider $metadataProvider,
     ) {
         $this->checkerFactory = $factory;
     }
@@ -157,12 +158,20 @@ class FieldValidationManager
      */
     private function getMandatoryValidationList(string $entityType, string $field): array
     {
+        $list = $this->metadata->get("entityDefs.$entityType.fields.$field.mandatoryValidationList");
+
+        if ($list !== null) {
+            return $list;
+        }
+
         /** @var ?string $fieldType */
         $fieldType = $this->fieldUtil->getEntityTypeFieldParam($entityType, $field, 'type');
 
-        return
-            $this->metadata->get(['entityDefs', $entityType, 'fields', $field, 'mandatoryValidationList']) ??
-            $this->metadata->get(['fields', $fieldType ?? '', 'mandatoryValidationList']) ?? [];
+        if (!$fieldType) {
+            return [];
+        }
+
+        return $this->metadataProvider->getFieldTypeMandatoryValidationList($fieldType);
     }
 
     /**
@@ -170,12 +179,20 @@ class FieldValidationManager
      */
     private function getValidationList(string $entityType, string $field): array
     {
+        $list = $this->metadata->get("entityDefs.$entityType.fields.$field.validationList");
+
+        if ($list !== null) {
+            return $list;
+        }
+
         /** @var ?string $fieldType */
         $fieldType = $this->fieldUtil->getEntityTypeFieldParam($entityType, $field, 'type');
 
-        return
-            $this->metadata->get(['entityDefs', $entityType, 'fields', $field, 'validationList']) ??
-            $this->metadata->get(['fields', $fieldType ?? '', 'validationList']) ?? [];
+        if (!$fieldType) {
+            return [];
+        }
+
+        return $this->metadataProvider->getFieldTypeValidationList($fieldType);
     }
 
     /**

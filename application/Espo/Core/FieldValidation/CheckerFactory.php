@@ -29,7 +29,6 @@
 
 namespace Espo\Core\FieldValidation;
 
-use Espo\Core\Utils\Metadata;
 use Espo\Core\InjectableFactory;
 
 use RuntimeException;
@@ -40,8 +39,9 @@ class CheckerFactory
     private $classNameCache = [];
 
     public function __construct(
-        private Metadata $metadata,
-        private InjectableFactory $injectableFactory
+        private MetadataProvider $metadataProvider,
+        private InjectableFactory $injectableFactory,
+        private CheckerClassNameProvider $checkerClassNameProvider,
     ) {}
 
     /**
@@ -87,29 +87,18 @@ class CheckerFactory
      */
     private function getClassNameNoCache(string $entityType, string $field): ?string
     {
-        $className1 = $this->metadata
-            ->get(['entityDefs', $entityType, 'fields', $field, 'validatorClassName']);
+        $className = $this->metadataProvider->getFieldValidatorClassName($entityType, $field);
 
-        if ($className1) {
-            return $className1;
+        if ($className) {
+            return $className;
         }
 
-        $fieldType = $this->metadata
-            ->get(['entityDefs', $entityType, 'fields', $field, 'type']);
+        $fieldType = $this->metadataProvider->getFieldType($entityType, $field);
 
-        $className2 = $this->metadata
-            ->get(['fields', $fieldType, 'validatorClassName']);
-
-        if ($className2) {
-            return $className2;
+        if (!$fieldType) {
+            return null;
         }
 
-        $className3 = 'Espo\\Classes\\FieldValidators\\' . ucfirst($fieldType) . 'Type';
-
-        if (class_exists($className3)) {
-            return $className3;
-        }
-
-        return null;
+        return $this->checkerClassNameProvider->getForFieldType($fieldType);
     }
 }

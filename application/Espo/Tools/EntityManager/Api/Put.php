@@ -75,6 +75,10 @@ class Put implements Action
     {
         $data = get_object_vars($request->getParsedBody());
 
+        // Sent by the form but cannot be updated.
+        unset($data['name']);
+        unset($data['type']);
+
         $params = EntityTypeUpdateParams::create();
 
         try {
