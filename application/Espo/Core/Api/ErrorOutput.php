@@ -312,9 +312,6 @@ class ErrorOutput
         return [$message, $logMessage];
     }
 
-    /**
-     * @return int
-     */
     private function getStatusCode(Throwable $exception): int
     {
         $statusCode = $this->statusCodeMap[$exception::class] ?? $exception->getCode();

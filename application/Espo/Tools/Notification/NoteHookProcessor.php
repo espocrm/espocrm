@@ -363,7 +363,6 @@ class NoteHookProcessor
     /**
      * @param string[] $teamIdList
      * @param string[] $userIdList
-     * @return bool
      */
     private function checkUserAccess(
         User $user,

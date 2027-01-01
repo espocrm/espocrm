@@ -130,7 +130,6 @@ class Language
     /**
      * Translate a label.
      *
-     * @return string
      */
     public function translateLabel(string $label, string $category = 'labels', string $scope = 'Global'): string
     {

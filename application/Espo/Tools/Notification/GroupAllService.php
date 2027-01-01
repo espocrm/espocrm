@@ -239,7 +239,6 @@ class GroupAllService
     }
 
     /**
-     * @return SelectBuilder
      * @throws BadRequest
      * @throws Forbidden
      */

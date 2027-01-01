@@ -57,7 +57,6 @@ class Data
     /**
      * A scope context.
      *
-     * @return mixed
      */
     public function getContext(): mixed
     {
@@ -77,7 +76,6 @@ class Data
     /**
      * Specified helper options (parameters).
      *
-     * @return stdClass
      */
     public function getOptions(): stdClass
     {

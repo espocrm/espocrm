@@ -40,17 +40,11 @@ class ProcessData
         private array $routeParams
     ) {}
 
-    /**
-     * @return Route
-     */
     public function getRoute(): Route
     {
         return $this->route;
     }
 
-    /**
-     * @return string
-     */
     public function getBasePath(): string
     {
         return $this->basePath;

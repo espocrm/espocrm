@@ -587,7 +587,6 @@ class AclManager
      * @param string $scope A scope (entity type).
      * @param string $field A field to check.
      * @param Table::ACTION_READ|Table::ACTION_EDIT $action An action.
-     * @return bool
      * @noinspection PhpDocSignatureInspection
      */
     public function checkField(User $user, string $scope, string $field, string $action = Table::ACTION_READ): bool

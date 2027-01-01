@@ -59,7 +59,6 @@ interface Relations
     /**
      * Get set (updated) record or records.
      *
-     * @return Entity|null
      */
     public function getSet(string $relation): Entity|null;
 

@@ -990,7 +990,6 @@ class Manager
      * Get parent dir name/path.
      *
      * @param boolean $isFullPath
-     * @return string
      */
     public function getParentDirName(string $path, bool $isFullPath = true): string
     {

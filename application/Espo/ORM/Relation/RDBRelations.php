@@ -108,9 +108,6 @@ class RDBRelations implements Relations
         return array_key_exists($relation, $this->setData);
     }
 
-    /**
-     * @return Entity|null
-     */
     public function getSet(string $relation): Entity|null
     {
         if (!array_key_exists($relation, $this->setData)) {

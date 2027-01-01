@@ -241,7 +241,6 @@ class HtmlComposer
     /**
      *
      * @param array<string, mixed> $data
-     * @return string
      */
     private function composeBarcode(array $data): string
     {

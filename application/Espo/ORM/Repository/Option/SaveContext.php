@@ -97,7 +97,6 @@ class SaveContext
     /**
      * Obtain from save options.
      *
-     * @return ?self
      * @since 9.2.0.
      */
     public static function obtainFromOptions(SaveOptions $options): ?self
@@ -115,7 +114,6 @@ class SaveContext
      * Obtain from raw save options.
      *
      * @param array<string, mixed> $options
-     * @return ?self
      * @since 9.2.0.
      */
     public static function obtainFromRawOptions(array $options): ?self

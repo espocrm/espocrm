@@ -71,7 +71,6 @@ class AndGroup implements WhereItem
 
     /**
      * @param array<string|int, mixed> $whereClause
-     * @return self
      */
     public static function fromRaw(array $whereClause): self
     {
