@@ -98,7 +98,7 @@ class IntegrityUtilTest extends TestCase
         $this->assertTrue($this->util->verify($this->path, $integrity));
     }
 
-    #[DataProvider('algorithmProvider')]
+    #[DataProvider('algorithmProvider', false)]
     public function testVerifyComputedRoundTrip(string $algorithm): void
     {
         $integrity = $this->util->compute($this->path, $algorithm);
