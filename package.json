@@ -43,7 +43,7 @@
     "archiver": "^7",
     "chromedriver": ">=155.0.0",
     "espo-frontend-build-tools": "https://github.com/espocrm/frontend-build-tools/releases/download/0.5.1/espo-frontend-build-tools-0.5.1.tgz",
-    "glob": "^14.0.7",
+    "glob": "^15",
     "grunt": "^1.6.3",
     "grunt-contrib-concat": "^2.0.0",
     "grunt-contrib-copy": "~1.0.0",
