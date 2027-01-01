@@ -207,6 +207,12 @@ class LayoutConverter {
                         continue;
                     }
 
+                    const isRecordId = name === 'id';
+
+                    if (isRecordId && options.model.isNew()) {
+                        continue;
+                    }
+
                     let selector;
 
                     if (view && typeof view === 'object') {
@@ -224,7 +230,7 @@ class LayoutConverter {
                         panelFieldListMap[panel.name].push(name);
                     }
 
-                    const type = cellDefs.type || options.model.getFieldType(name) || 'base';
+                    const type = cellDefs.type || options.model.getFieldType(name) || (isRecordId ? 'id' : 'base');
 
                     view = view ||
                         options.model.getFieldParam(name, 'view') ||
@@ -243,7 +249,7 @@ class LayoutConverter {
                         o.readOnly = true;
                     }
 
-                    if (cellDefs.readOnly) {
+                    if (cellDefs.readOnly || isRecordId) {
                         o.readOnly = true;
                         o.readOnlyLocked = true;
                     }

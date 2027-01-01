@@ -293,13 +293,13 @@ class LayoutDetailView extends LayoutGridView {
      * @param {Record[]} layout
      */
     readDataFromLayout(model, layout) {
-        const allFields = [];
+        const fieldNames = new Set(Object.keys(model.defs.fields ?? {}));
 
-        for (const field in model.defs.fields) {
-            if (this.isFieldEnabled(model, field)) {
-                allFields.push(field);
-            }
+        if (['detail', 'detailSmall'].includes(this.realType)) {
+            fieldNames.add('id');
         }
+
+        const allFields = [...fieldNames].filter(field => this.isFieldEnabled(model, field));
 
         this.enabledFields = [];
         this.disabledFields = [];
