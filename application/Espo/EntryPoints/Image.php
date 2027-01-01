@@ -395,7 +395,6 @@ class Image implements EntryPoint
     }
 
     /**
-     * @param string $filePath
      * @return ?int
      */
     private function getOrientation(string $filePath)

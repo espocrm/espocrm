@@ -78,9 +78,7 @@ class RelationConverter
     ) {}
 
     /**
-     * @param string $name
      * @param array<string, mixed> $params
-     * @param string $entityType
      * @return ?array<string, mixed>
      */
     public function process(string $name, array $params, string $entityType): ?array

@@ -35,9 +35,7 @@ use Espo\Core\Console\Command;
 readonly class CommandDefinition
 {
     /**
-     * @param string $name
      * @param class-string<Command> $className
-     * @param string $description
      * @param array<string, string> $arguments Argument usage => description.
      * @param array<string, string> $flags Flag name (camelCase) => description.
      * @param array<string, string> $options Option name (camelCase) => description.

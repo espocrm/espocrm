@@ -120,7 +120,6 @@ class RateEntryProvider
     /**
      * Get rate against the base currency.
      *
-     * @param string $code
      * @return ?numeric-string
      * @throws NotEnabled
      */

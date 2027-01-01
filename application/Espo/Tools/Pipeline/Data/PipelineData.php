@@ -32,7 +32,6 @@ namespace Espo\Tools\Pipeline\Data;
 readonly class PipelineData
 {
     /**
-     * @param string $entityType
      * @param StageData[] $stages
      * @param string[] $teamIds
      */

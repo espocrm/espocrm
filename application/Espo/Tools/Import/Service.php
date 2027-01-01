@@ -71,7 +71,6 @@ class Service
 
     /**
      * @param string[] $attributeList
-     * @param string $attachmentId
      * @throws Forbidden
      * @throws Error
      */

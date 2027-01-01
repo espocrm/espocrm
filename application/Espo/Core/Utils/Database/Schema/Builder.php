@@ -279,7 +279,6 @@ class Builder
     /**
      * Prepare a relation table for the manyMany relation.
      *
-     * @param string $entityType
      * @param array<string, Table> $tables
      * @throws SchemaException
      */

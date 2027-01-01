@@ -68,7 +68,6 @@ class Sender
     ) {}
 
     /**
-     * @param Meeting|Call $entity
      * @param ?Invitee[] $targets
      * @return Entity[] Entities an invitation was sent to.
      * @throws Forbidden
@@ -79,7 +78,6 @@ class Sender
     }
 
     /**
-     * @param Meeting|Call $entity
      * @param ?Invitee[] $targets
      * @return Entity[] Entities an invitation was sent to.
      * @throws Forbidden

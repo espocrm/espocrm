@@ -260,7 +260,6 @@ class UserRecordService
     }
 
     /**
-     * @param SearchParams $searchParams
      * @param Select[] $queryList
      */
     private function buildSubscriptionQueries(
@@ -307,7 +306,6 @@ class UserRecordService
     }
 
     /**
-     * @param SearchParams $searchParams
      * @param Select[] $queryList
      */
     private function buildSubscriptionSuperQuery(

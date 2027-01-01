@@ -59,9 +59,6 @@ class EmptyRelations implements Relations
         $this->data[$relation] = $related;
     }
 
-    /**
-     * @param Entity|null $related
-     */
     public function set(string $relation, Entity|null $related): void
     {
         $this->setData[$relation] = $related;

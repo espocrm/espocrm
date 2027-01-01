@@ -1006,7 +1006,6 @@ abstract class AbstractAction
     }
 
     /**
-     * @param string $string
      * @param string[] $array
      * @return string[]
      */

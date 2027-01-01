@@ -1237,7 +1237,6 @@ class Import
 
     /**
      * @param string[] $attributeList
-     * @param CoreEntity $entity
      */
     private function processForeignNames(array $attributeList, CoreEntity $entity): void
     {
@@ -1269,7 +1268,6 @@ class Import
 
     /**
      * @param string[] $attributeList
-     * @param CoreEntity $entity
      */
     private function processForeignFields(array $attributeList, CoreEntity $entity): void
     {

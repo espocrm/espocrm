@@ -126,7 +126,6 @@ class ActionManager
     }
 
     /**
-     * @param ?string $actionName
      * @throws Error
      */
     private function getActionClassInternal(?string $actionName = null): AbstractAction

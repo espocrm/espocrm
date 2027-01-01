@@ -41,9 +41,6 @@ class LanguageProxy
     /**
      * Translate a label.
      *
-     * @param string $label
-     * @param string $category
-     * @param string $scope
      * @return string
      */
     public function translateLabel(string $label, string $category = 'labels', string $scope = 'Global'): string

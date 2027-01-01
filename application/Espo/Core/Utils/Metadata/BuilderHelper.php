@@ -62,7 +62,6 @@ class BuilderHelper
     /**
      * Get additional field list based on field definition in metadata 'fields'.
      *
-     * @param string $field
      * @param array<string, mixed> $params
      * @param array<string, mixed> $defs
      * @return ?array<string, mixed>

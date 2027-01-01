@@ -64,7 +64,6 @@ class ClassNameProvider
     }
 
     /**
-     * @param string $entityType
      * @return class-string<Entity>
      */
     public function getEntityClassName(string $entityType): string
@@ -77,7 +76,6 @@ class ClassNameProvider
     }
 
     /**
-     * @param string $entityType
      * @return class-string<Repository<Entity>>
      */
     public function getRepositoryClassName(string $entityType): string
@@ -90,7 +88,6 @@ class ClassNameProvider
     }
 
     /**
-     * @param string $entityType
      * @return class-string<Entity>
      */
     private function findEntityClassName(string $entityType): string
@@ -125,7 +122,6 @@ class ClassNameProvider
     }
 
     /**
-     * @param string $entityType
      * @return class-string<Repository<Entity>>
      */
     private function findRepositoryClassName(string $entityType): string

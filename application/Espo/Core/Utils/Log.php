@@ -49,7 +49,6 @@ class Log implements LoggerInterface
     /**
      * @param list<HandlerInterface> $handlers
      * @param callable[] $processors
-     * @param ?DateTimeZone $timezone
      */
     public function __construct(
         string $name,

@@ -284,7 +284,6 @@ class GlobalRecordService
 
     /**
      * @param Select[] $queryList
-     * @param int $maxSize
      * @return SthCollection<Note>
      */
     private function fetchCollection(array $queryList, int $maxSize): SthCollection

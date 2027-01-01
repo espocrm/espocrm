@@ -97,8 +97,6 @@ class Service
     }
 
     /**
-     * @param string $name
-     * @param string|null $scope
      * @return stdClass & object{body: string, subject: string}
      */
     private function read(string $name, ?string $scope): stdClass

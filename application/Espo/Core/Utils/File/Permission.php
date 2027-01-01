@@ -215,9 +215,7 @@ class Permission
     /**
      * Change permissions.
      *
-     * @param string $path
      * @param int|array<int|string, string|int|null>|string $octal Ex. `0755`, `[0644, 0755]`, `['file' => 0644, 'dir' => 0755]`.
-     * @param bool $recurse
      */
     public function chmod(string $path, $octal, bool $recurse = false): bool
     {
@@ -617,7 +615,6 @@ class Permission
     /**
      * Get count of a search string in an array.
      *
-     * @param string $search
      * @param string[] $array
      */
     private function getSearchCount(string $search, array $array): int

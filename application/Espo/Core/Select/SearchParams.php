@@ -243,7 +243,6 @@ class SearchParams
     /**
      * With a primary filter.
      *
-     * @param string|null $primaryFilter
      */
     public function withPrimaryFilter(?string $primaryFilter): self
     {

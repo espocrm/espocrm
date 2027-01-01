@@ -129,9 +129,6 @@ class RDBRelations implements Relations
         $this->data[$relation] = $related;
     }
 
-    /**
-     * @param Entity|null $related
-     */
     public function set(string $relation, Entity|null $related): void
     {
         if (!$this->entity) {
@@ -212,7 +209,6 @@ class RDBRelations implements Relations
     }
 
     /**
-     * @param string $relation
      * @return Entity|EntityCollection<Entity>|null
      */
     private function get(string $relation): Entity|EntityCollection|null

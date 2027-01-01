@@ -75,8 +75,6 @@ class Util
     /**
      * Replace slashes and backslashes with a delimiter. E.g. Espo\Utils to Espo/Utils.
      *
-     * @param string $name
-     * @param string $delimiter
      * @return string
      */
     public static function toFormat(string $name, string $delimiter = '/'): string

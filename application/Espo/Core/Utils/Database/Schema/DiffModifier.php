@@ -269,7 +269,6 @@ class DiffModifier
     }
 
     /**
-     * @param ColumnDiff $columnDiff
      * @return array{ColumnDiff, bool}
      */
     private function amendColumnDiffAutoincrement(ColumnDiff $columnDiff): array

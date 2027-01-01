@@ -146,7 +146,6 @@ class Expression implements WhereItem
     /**
      * 'COUNT' function.
      *
-     * @param Expression $expression
      */
     public static function count(Expression $expression): self
     {
@@ -156,7 +155,6 @@ class Expression implements WhereItem
     /**
      * 'MIN' function.
      *
-     * @param Expression $expression
      */
     public static function min(Expression $expression): self
     {
@@ -166,7 +164,6 @@ class Expression implements WhereItem
     /**
      * 'MAX' function.
      *
-     * @param Expression $expression
      */
     public static function max(Expression $expression): self
     {
@@ -176,7 +173,6 @@ class Expression implements WhereItem
     /**
      * 'SUM' function.
      *
-     * @param Expression $expression
      */
     public static function sum(Expression $expression): self
     {
@@ -186,7 +182,6 @@ class Expression implements WhereItem
     /**
      * 'AVG' function.
      *
-     * @param Expression $expression
      */
     public static function average(Expression $expression): self
     {
@@ -256,8 +251,6 @@ class Expression implements WhereItem
      * 'NULLIF' function. If $arg1 = $arg2, returns NULL,
      * otherwise returns the first argument.
      *
-     * @param Expression|string|int|float|bool $argument1
-     * @param Expression|string|int|float|bool $argument2
      */
     public static function nullIf(
         Expression|string|int|float|bool $argument1,
@@ -283,8 +276,6 @@ class Expression implements WhereItem
     /**
      * '=' operator.
      *
-     * @param Expression|string|int|float|bool $argument1
-     * @param Expression|string|int|float|bool $argument2
      */
     public static function equal(
         Expression|string|int|float|bool $argument1,
@@ -297,8 +288,6 @@ class Expression implements WhereItem
     /**
      * '<>' operator.
      *
-     * @param Expression|string|int|float|bool $argument1
-     * @param Expression|string|int|float|bool $argument2
      */
     public static function notEqual(
         Expression|string|int|float|bool $argument1,
@@ -311,8 +300,6 @@ class Expression implements WhereItem
     /**
      * '>' operator.
      *
-     * @param Expression|string|int|float|bool $argument1
-     * @param Expression|string|int|float|bool $argument2
      */
     public static function greater(
         Expression|string|int|float|bool $argument1,
@@ -325,8 +312,6 @@ class Expression implements WhereItem
     /**
      * '<' operator.
      *
-     * @param Expression|string|int|float|bool $argument1
-     * @param Expression|string|int|float|bool $argument2
      */
     public static function less(
         Expression|string|int|float|bool $argument1,
@@ -339,8 +324,6 @@ class Expression implements WhereItem
     /**
      * '>=' operator.
      *
-     * @param Expression|string|int|float|bool $argument1
-     * @param Expression|string|int|float|bool $argument2
      */
     public static function greaterOrEqual(
         Expression|string|int|float|bool $argument1,
@@ -353,8 +336,6 @@ class Expression implements WhereItem
     /**
      * '<=' operator.
      *
-     * @param Expression|string|int|float|bool $argument1
-     * @param Expression|string|int|float|bool $argument2
      */
     public static function lessOrEqual(
         Expression|string|int|float|bool $argument1,
@@ -367,7 +348,6 @@ class Expression implements WhereItem
     /**
      * 'IS NULL' operator.
      *
-     * @param Expression $expression
      */
     public static function isNull(Expression $expression): self
     {
@@ -377,7 +357,6 @@ class Expression implements WhereItem
     /**
      * 'IS NOT NULL' operator.
      *
-     * @param Expression $expression
      */
     public static function isNotNull(Expression $expression): self
     {
@@ -387,7 +366,6 @@ class Expression implements WhereItem
     /**
      * 'IN' operator. Check whether a value is within a set of values.
      *
-     * @param Expression $expression
      * @param Expression[]|string[]|int[]|float[]|bool[] $values
      */
     public static function in(Expression $expression, array $values): self
@@ -398,7 +376,6 @@ class Expression implements WhereItem
     /**
      * 'NOT IN' operator. Check whether a value is not within a set of values.
      *
-     * @param Expression $expression
      * @param Expression[]|string[]|int[]|float[]|bool[] $values
      */
     public static function notIn(Expression $expression, array $values): self
@@ -417,7 +394,6 @@ class Expression implements WhereItem
     /**
      * 'MONTH' function. Returns a month number of a passed date or date-time.
      *
-     * @param Expression $date
      */
     public static function month(Expression $date): self
     {
@@ -427,7 +403,6 @@ class Expression implements WhereItem
     /**
      * 'WEEK' function. Returns a week number of a passed date or date-time.
      *
-     * @param Expression $date
      * @param int $weekStart A week start. `0` for Sunday, `1` for Monday.
      */
     public static function week(Expression $date, int $weekStart = 0): self
@@ -446,7 +421,6 @@ class Expression implements WhereItem
     /**
      * 'DAYOFWEEK' function. A day of week of a passed date or date-time. 1..7.
      *
-     * @param Expression $date
      */
     public static function dayOfWeek(Expression $date): self
     {
@@ -456,7 +430,6 @@ class Expression implements WhereItem
     /**
      * 'DAYOFMONTH' function. A day of month of a passed date or date-time. 1..31.
      *
-     * @param Expression $date
      */
     public static function dayOfMonth(Expression $date): self
     {
@@ -466,7 +439,6 @@ class Expression implements WhereItem
     /**
      * 'YEAR' function. A year number of a passed date or date-time.
      *
-     * @param Expression $date
      */
     public static function year(Expression $date): self
     {
@@ -476,7 +448,6 @@ class Expression implements WhereItem
     /**
      * 'YEAR' function taking into account a fiscal year start.
      *
-     * @param Expression $date
      * @param int $fiscalYearStart A month number of a fiscal year start. 1..12.
      */
     public static function yearFiscal(Expression $date, int $fiscalYearStart = 1): self
@@ -491,7 +462,6 @@ class Expression implements WhereItem
     /**
      * 'QUARTER' function. A quarter number of a passed date or date-time. 1..4.
      *
-     * @param Expression $date
      */
     public static function quarter(Expression $date): self
     {
@@ -501,7 +471,6 @@ class Expression implements WhereItem
     /**
      * 'HOUR' function. A hour number of a passed date-time. 0..23.
      *
-     * @param Expression $dateTime
      */
     public static function hour(Expression $dateTime): self
     {
@@ -511,7 +480,6 @@ class Expression implements WhereItem
     /**
      * 'MINUTE' function. A minute number of a passed date-time. 0..59.
      *
-     * @param Expression $dateTime
      */
     public static function minute(Expression $dateTime): self
     {
@@ -521,7 +489,6 @@ class Expression implements WhereItem
     /**
      * 'SECOND' function. A second number of a passed date-time. 0..59.
      *
-     * @param Expression $dateTime
      */
     public static function second(Expression $dateTime): self
     {
@@ -531,7 +498,6 @@ class Expression implements WhereItem
     /**
      * 'UNIX_TIMESTAMP' function. Seconds.
      *
-     * @param Expression $dateTime
      * @since 9.0.0
      */
     public static function unixTimestamp(Expression $dateTime): self
@@ -590,7 +556,6 @@ class Expression implements WhereItem
     /**
      * 'DATE' function. Returns a date part of a date-time.
      *
-     * @param Expression $dateTime
      */
     public static function date(Expression $dateTime): self
     {
@@ -600,7 +565,6 @@ class Expression implements WhereItem
     /**
      * Time zone conversion function. Converts a passed data-time applying a hour offset.
      *
-     * @param Expression $date
      */
     public static function convertTimezone(Expression $date, float $offset): self
     {
@@ -685,7 +649,6 @@ class Expression implements WhereItem
      * 'FIELD' operator (in MySQL). Returns an index (position) of an expression
      * in a list. Returns `0` if not found. The first index is `1`.
      *
-     * @param Expression $expression
      * @param Expression[]|string[]|int[]|float[] $list
      */
     public static function positionInList(Expression $expression, array $list): self
@@ -696,7 +659,6 @@ class Expression implements WhereItem
     /**
      * 'ADD' function. Adds two or more numbers.
      *
-     * @param Expression|int|float ...$arguments
      */
     public static function add(Expression|int|float ...$arguments): self
     {
@@ -710,7 +672,6 @@ class Expression implements WhereItem
     /**
      * 'SUB' function. Subtraction.
      *
-     * @param Expression|int|float ...$arguments
      */
     public static function subtract(Expression|int|float ...$arguments): self
     {
@@ -724,7 +685,6 @@ class Expression implements WhereItem
     /**
      * 'MUL' function. Multiplication.
      *
-     * @param Expression|int|float ...$arguments
      */
     public static function multiply(Expression|int|float ...$arguments): self
     {
@@ -738,7 +698,6 @@ class Expression implements WhereItem
     /**
      * 'DIV' function. Division.
      *
-     * @param Expression|int|float ...$arguments
      */
     public static function divide(Expression|int|float ...$arguments): self
     {
@@ -752,7 +711,6 @@ class Expression implements WhereItem
     /**
      * 'MOD' function. Returns a remainder of a number divided by another number.
      *
-     * @param Expression|int|float ...$arguments
      */
     public static function modulo(Expression|int|float ...$arguments): self
     {

@@ -189,7 +189,6 @@ class TeamCalendar implements Calendar
     }
 
     /**
-     * @param WorkingTimeRange $range
      * @return WorkingDate[]
      */
     private function rangeToDates(WorkingTimeRange $range): array

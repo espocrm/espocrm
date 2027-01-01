@@ -112,7 +112,6 @@ class DataProvider
     }
 
     /**
-     * @param string $hookDir
      * @param array<string, array<string, mixed>> $hookData
      * @return array<string, array<string, mixed>>
      */

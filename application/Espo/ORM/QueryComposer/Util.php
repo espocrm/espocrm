@@ -141,7 +141,6 @@ class Util
     }
 
     /**
-     * @param string $expression
      * @return string[]
      */
     public static function getAllAttributesFromComplexExpression(string $expression): array

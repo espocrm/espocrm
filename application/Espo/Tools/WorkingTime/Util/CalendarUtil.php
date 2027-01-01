@@ -43,7 +43,6 @@ class CalendarUtil
     }
 
     /**
-     * @param WorkingTimeRange $range
      * @return WorkingDate[]
      */
     public function rangeToDates(WorkingTimeRange $range): array

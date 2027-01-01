@@ -222,7 +222,6 @@ class Manager
     /**
      * Get file contents.
      *
-     * @param string $path
      * @throws FileError If the file could not be read.
      */
     public function getContents(string $path): string
@@ -495,7 +494,6 @@ class Manager
     /**
      * Create a new dir.
      *
-     * @param string $path
      * @param int $permission Example: `0755`.
      */
     public function mkdir(string $path, $permission = null): bool
@@ -546,9 +544,6 @@ class Manager
      * Example: $sourcePath = 'data/uploads/extensions/file.json',
      * $destPath = 'data/uploads/backup', result will be data/uploads/backup/data/uploads/backup/file.json.
      *
-     * @param string $sourcePath
-     * @param string $destPath
-     * @param bool $recursively
      * @param ?string[] $fileList List of files that should be copied.
      * @param bool $copyOnlyFiles Copy only files, instead of full path with directories.
      *   Example:
@@ -944,7 +939,6 @@ class Manager
     /**
      * Get a filename without a file extension.
      *
-     * @param string $fileName
      * @param string $extension Extension, example: `.json`.
      */
     public function getFileName(string $fileName, string $extension = ''): string
@@ -995,7 +989,6 @@ class Manager
     /**
      * Get parent dir name/path.
      *
-     * @param string $path
      * @param boolean $isFullPath
      * @return string
      */
