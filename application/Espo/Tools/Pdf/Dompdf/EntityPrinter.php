@@ -29,7 +29,8 @@
 
 namespace Espo\Tools\Pdf\Dompdf;
 
-use Dompdf\Adapter\CPDF;
+use Dompdf\Adapter\CPDF as CPdfAdapter;
+use Dompdf\Cpdf;
 use Dompdf\Dompdf;
 use Espo\Core\FileStorage\Manager;
 use Espo\ORM\Entity;
@@ -41,6 +42,9 @@ use Espo\Tools\Pdf\Params;
 use Espo\Tools\Pdf\Template;
 use RuntimeException;
 
+/**
+ * @noinspection PhpUnused
+ */
 class EntityPrinter implements EntityPrinterInterface
 {
     public function __construct(
@@ -63,6 +67,7 @@ class EntityPrinter implements EntityPrinterInterface
         $pdf->render();
 
         $this->addAttachments($pdf, $data);
+        $this->addXmpMetadata($pdf, $data);
 
         return new DompdfContents($pdf);
     }
@@ -73,13 +78,7 @@ class EntityPrinter implements EntityPrinterInterface
             return;
         }
 
-        $canvas = $pdf->getCanvas();
-
-        if (!$canvas instanceof CPDF) {
-            throw new RuntimeException("Non CPDF canvas");
-        }
-
-        $cPdf = $canvas->get_cpdf();
+        $cPdf = $this->getCPdf($pdf);
 
         foreach ($data->getAttachments() as $i => $attachmentWrapper) {
             $attachment = $attachmentWrapper->getAttachment();
@@ -90,7 +89,35 @@ class EntityPrinter implements EntityPrinterInterface
             $description = $attachmentWrapper->getDescription() ?? '';
             $mimeType = $attachment->getType() ?? 'application/octet-stream';
 
-            $cPdf->addEmbeddedFile($path, $name, $description, $mimeType, [$cPdf->catalogId => 'Data']);
+            $cPdf->addEmbeddedFile(
+                $path,
+                $name,
+                $description,
+                $mimeType,
+                [$cPdf->catalogId => $attachmentWrapper->getRelationship()->value],
+            );
         }
+    }
+
+    private function addXmpMetadata(Dompdf $pdf, Data $data): void
+    {
+        $rdf = $data->getAdditionalXmpRdf();
+
+        if ($rdf === null) {
+            return;
+        }
+
+        $this->getCPdf($pdf)->setAdditionalXmpRdf($rdf);
+    }
+
+    private function getCPdf(Dompdf $pdf): Cpdf
+    {
+        $canvas = $pdf->getCanvas();
+
+        if (!$canvas instanceof CPdfAdapter) {
+            throw new RuntimeException("Non CPDF canvas.");
+        }
+
+        return $canvas->get_cpdf();
     }
 }
