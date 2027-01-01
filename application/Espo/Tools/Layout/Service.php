@@ -36,6 +36,7 @@ use Espo\Core\Exceptions\BadRequest;
 use Espo\Core\Exceptions\Error;
 use Espo\Core\Exceptions\Forbidden;
 use Espo\Core\Exceptions\NotFound;
+use Espo\Core\Name\Field;
 use Espo\Core\ORM\EntityManager;
 use Espo\Core\Utils\Json;
 use Espo\Core\Utils\Metadata;
@@ -90,7 +91,7 @@ class Service
             $result = Json::decode($data);
         }
 
-        if ($result === false && $name === 'bottomPanelsDetail') {
+        if ($result === false && $name === LayoutName::BOTTOM_PANEL_DETAIL) {
             return $this->getOriginalBottomPanelsDetail($scope);
         }
 
@@ -141,7 +142,7 @@ class Service
 
         if (
             !$this->user->isEffectiveAdmin() &&
-            $name === 'relationships' &&
+            $name === LayoutName::RELATIONSHIPS &&
             is_array($data)
         ) {
             foreach ($data as $i => $item) {
@@ -166,7 +167,7 @@ class Service
             $data = array_values($data);
         }
 
-        if ($data === false && $name === 'bottomPanelsDetail') {
+        if ($data === false && $name === LayoutName::BOTTOM_PANEL_DETAIL) {
             return $this->getForFrontendBottomPanelsDetail($scope);
         }
 
@@ -204,8 +205,8 @@ class Service
         return $this->entityManager
             ->getRDBRepositoryByClass(LayoutRecord::class)
             ->where([
-                'layoutSetId' => $setId,
-                'name' => $fullName,
+                LayoutRecord::ATTR_LAYOUT_SET_ID => $setId,
+                Field::NAME => $fullName,
             ])
             ->findOne();
     }
@@ -280,7 +281,7 @@ class Service
 
         $this->layoutManager->resetToDefault($scope, $name);
 
-        if ($name === 'bottomPanelsDetail') {
+        if ($name === LayoutName::BOTTOM_PANEL_DETAIL) {
             $this->resetToDefaultBottomPanelsDetail($scope);
         }
 
@@ -293,7 +294,7 @@ class Service
      */
     private function getOriginalBottomPanelsDetail(string $scope): stdClass
     {
-        $relationships = $this->getOriginal($scope, 'relationships') ?? [];
+        $relationships = $this->getOriginal($scope, LayoutName::RELATIONSHIPS) ?? [];
 
         if (!is_array($relationships)) {
             throw new Error("Bad 'relationships' layout.");
@@ -338,7 +339,7 @@ class Service
 
     private function resetToDefaultBottomPanelsDetail(string $scope): void
     {
-        $this->layoutManager->resetToDefault($scope, 'relationships');
+        $this->layoutManager->resetToDefault($scope, LayoutName::RELATIONSHIPS);
     }
 
     private function getUserLayoutSetId(): ?string
@@ -352,15 +353,11 @@ class Service
 
             $portal = $this->entityManager
                 ->getRDBRepositoryByClass(Portal::class)
-                ->select(['layoutSetId'])
+                ->select([Portal::ATTR_LAYOUT_SET_ID])
                 ->where([Attribute::ID => $portalId])
                 ->findOne();
 
-            if (!$portal) {
-                return null;
-            }
-
-            return $portal->getLayoutSet()?->getId();
+            return $portal?->getLayoutSet()?->getId();
         }
 
         if ($this->user->getLayoutSet()) {
@@ -375,15 +372,11 @@ class Service
 
         $team = $this->entityManager
             ->getRDBRepositoryByClass(Team::class)
-            ->select(['layoutSetId'])
+            ->select([Team::ATTR_LAYOUT_SET_ID])
             ->where([Attribute::ID => $teamId])
             ->findOne();
 
-        if (!$team) {
-            return null;
-        }
-
-        return $team->getLayoutSet()?->getId();
+        return $team?->getLayoutSet()?->getId();
     }
 
     private function isCustomizable(string $scope): bool

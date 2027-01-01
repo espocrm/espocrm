@@ -32,6 +32,7 @@ namespace Espo\Tools\Layout\Validation;
 use Espo\Core\Exceptions\BadRequest;
 use Espo\Core\InjectableFactory;
 use Espo\Core\Utils\Metadata;
+use Espo\Tools\Layout\LayoutName;
 use Espo\Tools\Layout\Validation\Validators\DetailValidator;
 use Espo\Tools\Layout\Validation\Validators\ListValidator;
 use Espo\Tools\Layout\Validation\Validators\NamedItemListValidator;
@@ -46,24 +47,24 @@ class LayoutValidator
 {
     /** @var array<string, class-string<LayoutTypeValidator>> */
     private array $validatorClassNameMap = [
-        'detail' => DetailValidator::class,
-        'detailSmall' => DetailValidator::class,
-        'detailConvert' => DetailValidator::class,
-        'list' => ListValidator::class,
-        'listSmall' => ListValidator::class,
-        'kanban' => ListValidator::class,
-        'filters' => NameListValidator::class,
-        'massUpdate' => NameListValidator::class,
-        'relationships' => RelationshipListValidator::class,
-        'defaultSidePanel' => NamedItemListValidator::class,
-        'sidePanelsDetail' => PanelMapValidator::class,
-        'sidePanelsEdit' => PanelMapValidator::class,
-        'sidePanelsDetailSmall' => PanelMapValidator::class,
-        'sidePanelsEditSmall' => PanelMapValidator::class,
-        'bottomPanelsDetail' => PanelMapValidator::class,
-        'bottomPanelsEdit' => PanelMapValidator::class,
-        'bottomPanelsDetailSmall' => PanelMapValidator::class,
-        'bottomPanelsEditSmall' => PanelMapValidator::class,
+        LayoutName::DETAIL => DetailValidator::class,
+        LayoutName::DETAIL_SMALL => DetailValidator::class,
+        LayoutName::DETAIL_CONVERT => DetailValidator::class,
+        LayoutName::LIST => ListValidator::class,
+        LayoutName::LIST_SMALL => ListValidator::class,
+        LayoutName::KANBAN => ListValidator::class,
+        LayoutName::FILTERS => NameListValidator::class,
+        LayoutName::MASS_UPDATE => NameListValidator::class,
+        LayoutName::RELATIONSHIPS => RelationshipListValidator::class,
+        LayoutName::DEFAULT_SIDE_PANEL => NamedItemListValidator::class,
+        LayoutName::SIDE_PANEL_DETAIL => PanelMapValidator::class,
+        LayoutName::SIDE_PANEL_EDIT => PanelMapValidator::class,
+        LayoutName::SIDE_PANEL_DETAIL_SMALL => PanelMapValidator::class,
+        LayoutName::SIDE_PANEL_EDIT_SMALL => PanelMapValidator::class,
+        LayoutName::BOTTOM_PANEL_DETAIL => PanelMapValidator::class,
+        LayoutName::BOTTOM_PANEL_EDIT => PanelMapValidator::class,
+        LayoutName::BOTTOM_PANEL_DETAIL_SMALL => PanelMapValidator::class,
+        LayoutName::BOTTOM_PANEL_EDIT_SMALL => PanelMapValidator::class,
     ];
 
     public function __construct(

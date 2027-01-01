@@ -36,6 +36,9 @@ class LayoutRecord extends Entity
 {
     public const string ENTITY_TYPE = 'LayoutRecord';
 
+    /** @since 11.0.0 */
+    public const string ATTR_LAYOUT_SET_ID = 'layoutSetId';
+
     public function getData(): mixed
     {
         return $this->get('data');

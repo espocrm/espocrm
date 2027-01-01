@@ -42,6 +42,9 @@ class Team extends Entity
 
     public const LINK_ROLES = 'roles';
 
+    /** @since 11.0.0 */
+    public const string ATTR_LAYOUT_SET_ID = 'layoutSetId';
+
     /** @since 10.1.7 */
     public const string LINK_USERS = 'users';
 
