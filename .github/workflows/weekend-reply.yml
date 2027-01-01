@@ -36,7 +36,7 @@ jobs:
           CREATED_AT: ${{ github.event.issue.created_at || github.event.pull_request.created_at }}
           MESSAGE: |
 
-            It's the weekend.
+            It's the weekend. A good time to rest rather than work. We'll take a look after the weekend.
         run: |
           day=$(date -d "$CREATED_AT" +%u)
           hour=$(date -d "$CREATED_AT" +%-H)
