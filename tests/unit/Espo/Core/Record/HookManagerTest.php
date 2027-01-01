@@ -202,7 +202,6 @@ class HookManagerTest extends \PHPUnit\Framework\TestCase
         $entity = $this->createMock(Entity::class);
 
         $entity
-            ->expects($this->any())
             ->method('getEntityType')
             ->willReturn($entityType);
 
@@ -212,7 +211,6 @@ class HookManagerTest extends \PHPUnit\Framework\TestCase
     private function initHooks(string $type, array $hookClassNameList, array $hookList): void
     {
         $this->metadata
-            ->expects($this->any())
             ->method('get')
             ->willReturnMap([
                 ["app.record.{$type}HookClassNameList", [], []],
@@ -221,7 +219,6 @@ class HookManagerTest extends \PHPUnit\Framework\TestCase
 
         foreach ($hookClassNameList as $i => $className) {
             $this->injectableFactory
-                ->expects($this->any())
                 ->method('createWithBinding')
                 ->with($className, $this->bindingContainer)
                 ->willReturn($hookList[$i]);

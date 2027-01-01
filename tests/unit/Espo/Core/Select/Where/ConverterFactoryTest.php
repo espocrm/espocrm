@@ -84,7 +84,6 @@ class ConverterFactoryTest extends TestCase
         $entityType = 'Test';
 
         $this->metadata
-            ->expects($this->any())
             ->method('get')
             ->willReturnMap([
                 [['selectDefs', $entityType, 'whereDateTimeItemTransformerClassName'], null, $className1],

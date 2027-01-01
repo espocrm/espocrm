@@ -52,7 +52,7 @@ class PickerTest extends TestCase
         foreach ($ids as $id) {
             $job = $this->createMock(Job::class);
 
-            $job->expects($this->any())
+            $job
                 ->method('getId')
                 ->willReturn($id);
 
@@ -107,7 +107,7 @@ class PickerTest extends TestCase
             $collections[] = $this->createCollection($ids);
         }
 
-        $util->expects($this->any())
+        $util
             ->method('getPendingJobs')
             ->willReturnOnConsecutiveCalls(...$collections);
 

@@ -67,17 +67,14 @@ class ConfigWriterTest extends TestCase
         $this->stateConfigPath = 'stateSomePath';
 
         $this->config
-            ->expects($this->any())
             ->method('getConfigPath')
             ->willReturn($this->configPath);
 
         $this->config
-            ->expects($this->any())
             ->method('getInternalConfigPath')
             ->willReturn($this->internalConfigPath);
 
         $this->config
-            ->expects($this->any())
             ->method('getStateConfigPath')
             ->willReturn($this->stateConfigPath);
     }
@@ -123,7 +120,6 @@ class ConfigWriterTest extends TestCase
             ->method('update');
 
         $this->fileManager
-            ->expects($this->any())
             ->method('isFile')
             ->willReturnMap([
                 [$this->configPath, true],
@@ -153,7 +149,6 @@ class ConfigWriterTest extends TestCase
         $this->configWriter->set('k2', 'v2');
 
         $this->internalConfigHelper
-            ->expects($this->any())
             ->method('isParamForInternalConfig')
             ->willReturnMap(
                 [
@@ -164,7 +159,6 @@ class ConfigWriterTest extends TestCase
             );
 
         $this->internalConfigHelper
-            ->expects($this->any())
             ->method('isParamForStateConfig')
             ->willReturnMap(
                 [
@@ -229,7 +223,6 @@ class ConfigWriterTest extends TestCase
         $this->configWriter->set('k2', 'v2');
 
         $this->internalConfigHelper
-            ->expects($this->any())
             ->method('isParamForInternalConfig')
             ->willReturnMap(
                 [
@@ -240,7 +233,6 @@ class ConfigWriterTest extends TestCase
             );
 
         $this->internalConfigHelper
-            ->expects($this->any())
             ->method('isParamForStateConfig')
             ->willReturnMap(
                 [
@@ -304,7 +296,6 @@ class ConfigWriterTest extends TestCase
         $this->configWriter->remove('k1');
 
         $this->internalConfigHelper
-            ->expects($this->any())
             ->method('isParamForInternalConfig')
             ->willReturnMap(
                 [
@@ -314,7 +305,6 @@ class ConfigWriterTest extends TestCase
             );
 
         $this->internalConfigHelper
-            ->expects($this->any())
             ->method('isParamForStateConfig')
             ->willReturnMap(
                 [

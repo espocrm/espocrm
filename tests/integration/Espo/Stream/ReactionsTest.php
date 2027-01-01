@@ -84,7 +84,7 @@ class ReactionsTest extends BaseTestCase
 
         $request = $this->createMock(Request::class);
 
-        $request->expects($this->any())
+        $request
             ->method('getRouteParam')
             ->willReturnMap([
                 ['id', $note1->getId()],
@@ -105,7 +105,7 @@ class ReactionsTest extends BaseTestCase
 
         $request = $this->createMock(Request::class);
 
-        $request->expects($this->any())
+        $request
             ->method('getRouteParam')
             ->willReturnMap([
                 ['id', $note1->getId()],
@@ -129,7 +129,7 @@ class ReactionsTest extends BaseTestCase
         try {
             $request = $this->createMock(Request::class);
 
-            $request->expects($this->any())
+            $request
                 ->method('getRouteParam')
                 ->willReturnMap([
                     ['id', $note2->getId()],
@@ -153,7 +153,7 @@ class ReactionsTest extends BaseTestCase
         try {
             $request = $this->createMock(Request::class);
 
-            $request->expects($this->any())
+            $request
                 ->method('getRouteParam')
                 ->willReturnMap([
                     ['id', $note2->getId()],
@@ -177,7 +177,7 @@ class ReactionsTest extends BaseTestCase
         try {
             $request = $this->createMock(Request::class);
 
-            $request->expects($this->any())
+            $request
                 ->method('getRouteParam')
                 ->willReturnMap([
                     ['id', $note1->getId()],

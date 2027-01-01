@@ -68,7 +68,6 @@ class EmailAddressGroupFactoryTest extends TestCase
         $this->factory = new EmailAddressGroupFactory($this->metadata, $entityManager);
 
         $entityManager
-            ->expects($this->any())
             ->method('getRepository')
             ->with('EmailAddress')
             ->willReturn($this->emailAddressRepository);
@@ -77,7 +76,6 @@ class EmailAddressGroupFactoryTest extends TestCase
     private function initField(string $entityType, string $field, string $type) : void
     {
         $this->metadata
-            ->expects($this->any())
             ->method('get')
             ->with(['entityDefs', $entityType, 'fields', $field, 'type'])
             ->willReturn($type);
@@ -88,7 +86,6 @@ class EmailAddressGroupFactoryTest extends TestCase
         $entity = $this->createMock(Entity::class);
 
         $entity
-            ->expects($this->any())
             ->method('getEntityType')
             ->willReturn($entityType);
 

@@ -44,7 +44,6 @@ class MimeTypeTest extends \PHPUnit\Framework\TestCase
     public function testGetMimeTypeByExtension(): void
     {
         $this->metadata
-            ->expects($this->any())
             ->method('get')
             ->with(['app', 'file', 'extensionMimeTypeMap', 'csv'])
             ->willReturn(['text/csv']);

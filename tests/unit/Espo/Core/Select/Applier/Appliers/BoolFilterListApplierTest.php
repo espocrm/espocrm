@@ -121,12 +121,10 @@ class BoolFilterListApplierTest extends TestCase
         }
 
         $this->boolFilterFactory
-            ->expects($this->any())
             ->method('has')
             ->willReturnMap($hasMap);
 
         $this->boolFilterFactory
-            ->expects($this->any())
             ->method('create')
             ->willReturnMap($createMap);
     }
@@ -138,12 +136,10 @@ class BoolFilterListApplierTest extends TestCase
         $whereClause = $this->createMock(WhereClause::class);
 
         $whereClause
-            ->expects($this->any())
             ->method('getRawValue')
             ->willReturn($rawWhereClause);
 
         $filter
-            ->expects($this->any())
             ->method('apply')
             ->with($this->queryBuilder, $this->isInstanceOf(OrGroupBuilder::class));
 

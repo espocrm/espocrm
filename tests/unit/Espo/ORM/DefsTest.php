@@ -49,7 +49,6 @@ class DefsTest extends \PHPUnit\Framework\TestCase
         $this->metadataDataProvider = $this->createMock(MetadataDataProvider::class);
 
         $this->metadataDataProvider
-            ->expects($this->any())
             ->method('get')
             ->willReturn($data);
 

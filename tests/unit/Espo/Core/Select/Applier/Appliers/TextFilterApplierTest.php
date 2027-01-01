@@ -74,15 +74,15 @@ class TextFilterApplierTest extends TestCase
 
         $acl = $this->createMock(Acl::class);
 
-        $acl->expects($this->any())
+        $acl
             ->method('checkLink')
             ->willReturn(true);
 
-        $acl->expects($this->any())
+        $acl
             ->method('tryCheck')
             ->willReturn(true);
 
-        $acl->expects($this->any())
+        $acl
             ->method('getScopeForbiddenAttributeList')
             ->willReturn([]);
 
@@ -121,12 +121,10 @@ class TextFilterApplierTest extends TestCase
         $filterParams = $this->createMock(FilterParams::class);
 
         $filterParams
-            ->expects($this->any())
             ->method('noFullTextSearch')
             ->willReturn($noFullTextSearch);
 
         $this->config
-            ->expects($this->any())
             ->method('get')
             ->willReturnMap(
 
@@ -153,13 +151,11 @@ class TextFilterApplierTest extends TestCase
             );
 
         $this->metadataProvider
-            ->expects($this->any())
             ->method('getFullTextSearchOrderType')
             ->with($this->entityType)
             ->willReturn(null);
 
         $this->metadataProvider
-            ->expects($this->any())
             ->method('getAttributeType')
             ->willReturnMap(
 
@@ -174,25 +170,21 @@ class TextFilterApplierTest extends TestCase
             );
 
         $this->metadataProvider
-            ->expects($this->any())
             ->method('getAttributeRelationParam')
             ->with($this->entityType, 'fieldForeign')
             ->willReturn('link1');
 
         $this->metadataProvider
-            ->expects($this->any())
             ->method('getRelationType')
             ->with($this->entityType, 'link2')
             ->willReturn(Entity::HAS_MANY);
 
         $this->metadataProvider
-            ->expects($this->any())
             ->method('getRelationEntityType')
             ->with($this->entityType, 'link2')
             ->willReturn('ForeignEntityType');
 
         $this->metadataProvider
-            ->expects($this->any())
             ->method('getTextFilterAttributeList')
             ->with($this->entityType)
             ->willReturn(
@@ -267,17 +259,14 @@ class TextFilterApplierTest extends TestCase
             ->willReturn($fullTextSearchDataComposer);
 
         $fullTextSearchData
-            ->expects($this->any())
             ->method('getFieldList')
             ->willReturn($fieldList);
 
         $fullTextSearchData
-            ->expects($this->any())
             ->method('getExpression')
             ->willReturn(Expr::create($expression));
 
         $fullTextSearchDataComposer
-            ->expects($this->any())
             ->method('compose')
             ->with($filter, $fullTextSearchDataComposerParams)
             ->willReturn($fullTextSearchData);

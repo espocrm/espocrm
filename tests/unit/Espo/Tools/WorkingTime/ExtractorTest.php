@@ -53,7 +53,6 @@ class ExtractorTest extends \PHPUnit\Framework\TestCase
     private function initCalendar1(): void
     {
         $this->calendar
-            ->expects($this->any())
             ->method('getTimeZone')
             ->willReturn(new DateTimeZone('UTC'));
 
@@ -63,7 +62,6 @@ class ExtractorTest extends \PHPUnit\Framework\TestCase
         ];
 
         $this->calendar
-            ->expects($this->any())
             ->method('getWorkingDates')
             ->willReturn([
                 new WorkingDate(
@@ -81,7 +79,6 @@ class ExtractorTest extends \PHPUnit\Framework\TestCase
             ]);
 
         $this->calendar
-            ->expects($this->any())
             ->method('getNonWorkingDates')
             ->willReturn([
                 new WorkingDate(new Date('2022-01-06')),
@@ -89,7 +86,6 @@ class ExtractorTest extends \PHPUnit\Framework\TestCase
             ]);
 
         $this->calendar
-            ->expects($this->any())
             ->method('getWorkingWeekdays')
             ->willReturn([
                 new WorkingWeekday(1, $ranges),

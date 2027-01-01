@@ -83,7 +83,6 @@ class FilterFactoryTest extends TestCase
         $entityType = 'Test';
 
         $this->metadata
-            ->expects($this->any())
             ->method('get')
             ->willReturnMap([
                 [['selectDefs', $entityType, 'accessControlFilterClassNameMap', $name], null, $className],
@@ -131,7 +130,6 @@ class FilterFactoryTest extends TestCase
         );
 
         $this->metadata
-            ->expects($this->any())
             ->method('get')
             ->willReturnMap([
                 [['selectDefs', $entityType, 'accessControlFilterClassNameMap', 'badName'], null, null],

@@ -68,7 +68,6 @@ class BindingContainerTest extends TestCase
         $this->binder = new Binder($data);
 
         $this->loader
-            ->expects($this->any())
             ->method('load')
             ->willReturn($data);
     }
@@ -78,7 +77,6 @@ class BindingContainerTest extends TestCase
         $class = $this->createMock(ReflectionClass::class);
 
         $class
-            ->expects($this->any())
             ->method('getName')
             ->willReturn($className);
 
@@ -97,33 +95,27 @@ class BindingContainerTest extends TestCase
             $class = $this->createClassMock($className);
 
             $type
-                ->expects($this->any())
                 ->method('isBuiltin')
                 ->willReturn(false);
 
             $type
-                ->expects($this->any())
                 ->method('getName')
                 ->willReturn($className);
         }
 
         $type
-            ->expects($this->any())
             ->method('isBuiltin')
             ->willReturn(true);
 
         $param
-            ->expects($this->any())
             ->method('getType')
             ->willReturn($type);
 
         $param
-            ->expects($this->any())
             ->method('getName')
             ->willReturn($name);
 
         $param
-            ->expects($this->any())
             ->method('getClass')
             ->willReturn($class);
 

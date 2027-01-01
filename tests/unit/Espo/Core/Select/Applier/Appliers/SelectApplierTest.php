@@ -100,37 +100,30 @@ class SelectApplierTest extends TestCase
         }
 
         $this->user
-            ->expects($this->any())
             ->method('isPortal')
             ->willReturn($isPortal);
 
         $this->searchParams
-            ->expects($this->any())
             ->method('getMaxTextAttributeLength')
             ->willReturn(100);
 
         $this->searchParams
-            ->expects($this->any())
             ->method('getSelect')
             ->willReturn($select);
 
         $this->searchParams
-            ->expects($this->any())
             ->method('getOrderBy')
             ->willReturn($orderBy);
 
         $this->metadataProvider
-            ->expects($this->any())
             ->method('getAclAttributeList')
             ->willReturn($aclAttributeList);
 
         $this->metadataProvider
-            ->expects($this->any())
             ->method('getAclPortalAttributeList')
             ->willReturn($aclPortalAttributeList);
 
         $this->metadataProvider
-            ->expects($this->any())
             ->method('getSelectAttributesDependencyMap')
             ->with($this->entityType)
             ->willReturn($dependencyMap);
@@ -142,7 +135,6 @@ class SelectApplierTest extends TestCase
             ->willReturn([$orderBy]);
 
         $this->metadataProvider
-            ->expects($this->any())
             ->method('hasAttribute')
             ->willReturnMap(
                     [
@@ -158,12 +150,10 @@ class SelectApplierTest extends TestCase
             );
 
         $this->metadataProvider
-            ->expects($this->any())
             ->method('isAttributeNotStorable')
             ->willReturn(false);
 
         $this->metadataProvider
-            ->expects($this->any())
             ->method('getAttributeType')
             ->willReturnMap(
                 [

@@ -65,31 +65,26 @@ class CommandManagerTest extends TestCase
         ?int $maxArgumentCount = null,
     ) {
         $this->metadataProvider
-            ->expects($this->any())
             ->method('noSystemUser')
             ->with('CommandName')
             ->willReturn(false);
 
         $this->metadataProvider
-            ->expects($this->any())
             ->method('getAllowedOptions')
             ->with('CommandName')
             ->willReturn($allowedOptions);
 
         $this->metadataProvider
-            ->expects($this->any())
             ->method('getAllowedFlags')
             ->with('CommandName')
             ->willReturn($allowedFlags);
 
         $this->metadataProvider
-            ->expects($this->any())
             ->method('getMaxArgumentCount')
             ->with('CommandName')
             ->willReturn($maxArgumentCount);
 
         $this->commandFactory
-            ->expects($this->any())
             ->method('create')
             ->with('CommandName')
             ->willReturn($this->command);

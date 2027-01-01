@@ -43,13 +43,11 @@ class CurrencyConverterTest extends \PHPUnit\Framework\TestCase
         $currencyConfigDataProvider = $this->createMock(CurrencyConfigDataProvider::class);
 
         $currencyConfigDataProvider
-            ->expects($this->any())
             ->method('hasCurrency')
             ->with('EUR')
             ->willReturn(true);
 
         $currencyConfigDataProvider
-            ->expects($this->any())
             ->method('getCurrencyRate')
             ->willReturnMap([
                 ['USD', 1.0],
@@ -72,13 +70,11 @@ class CurrencyConverterTest extends \PHPUnit\Framework\TestCase
         $currencyConfigDataProvider = $this->createMock(CurrencyConfigDataProvider::class);
 
         $currencyConfigDataProvider
-            ->expects($this->any())
             ->method('hasCurrency')
             ->with('EUR')
             ->willReturn(true);
 
         $currencyConfigDataProvider
-            ->expects($this->any())
             ->method('getCurrencyRate')
             ->willReturnMap([
                 ['USD', 1.0],
@@ -102,18 +98,15 @@ class CurrencyConverterTest extends \PHPUnit\Framework\TestCase
         $currencyConfigDataProvider = $this->createMock(CurrencyConfigDataProvider::class);
 
         $currencyConfigDataProvider
-            ->expects($this->any())
             ->method('getDefaultCurrency')
             ->willReturn('USD');
 
         $currencyConfigDataProvider
-            ->expects($this->any())
             ->method('hasCurrency')
             ->with('USD')
             ->willReturn(true);
 
         $currencyConfigDataProvider
-            ->expects($this->any())
             ->method('getCurrencyRate')
             ->willReturnMap([
                 ['USD', 1.0],

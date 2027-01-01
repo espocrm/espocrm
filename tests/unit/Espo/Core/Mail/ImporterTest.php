@@ -91,7 +91,6 @@ class ImporterTest extends TestCase
         $mimeType = $this->createMock(MimeType::class);
 
         $this->parserFactory
-            ->expects($this->any())
             ->method('create')
             ->willReturnCallback(
                 function () use ($mimeType) {
@@ -103,27 +102,22 @@ class ImporterTest extends TestCase
             );
 
         $emailRepository
-            ->expects($this->any())
             ->method('where')
             ->willReturn($selectBuilder);
 
         $emailRepository
-            ->expects($this->any())
             ->method('select')
             ->willReturn($selectBuilder);
 
         $entityManager
-            ->expects($this->any())
             ->method('getMetadata')
             ->willReturn($metadata);
 
         $metadata
-            ->expects($this->any())
             ->method('get')
             ->willReturn(null);
 
         $emptyRepository
-            ->expects($this->any())
             ->method('where')
             ->willReturn($selectBuilder);
 
@@ -140,7 +134,6 @@ class ImporterTest extends TestCase
         $valueAccessorFactory = $this->createMock(ValueAccessorFactory::class);
 
         $valueAccessorFactory
-            ->expects($this->any())
             ->method('create')
             ->willReturn(
                 $valueAccessor
@@ -153,7 +146,6 @@ class ImporterTest extends TestCase
         //$attachment = new Attachment('Attachment', $attachmentDefs, $entityManager, $valueAccessorFactory);
 
         $this->assignmentNotificatorFactory
-            ->expects($this->any())
             ->method('create')
             ->willReturn(
                 $this->createMock(AssignmentNotificator::class)
@@ -172,7 +164,6 @@ class ImporterTest extends TestCase
         $email = $this->email;
 
         $entityManager
-            ->expects($this->any())
             ->method('getRDBRepositoryByClass')
             ->willReturnMap($this->repositoryMap);
 
@@ -190,7 +181,6 @@ class ImporterTest extends TestCase
             ->willReturn($email);
 
         $config
-            ->expects($this->any())
             ->method('get')
             ->willReturnMap(
                 [
@@ -256,7 +246,6 @@ class ImporterTest extends TestCase
         $valueAccessorFactory = $this->createMock(ValueAccessorFactory::class);
 
         $valueAccessorFactory
-            ->expects($this->any())
             ->method('create')
             ->willReturn($this->createMock(ValueAccessor::class));
 
@@ -292,7 +281,6 @@ class ImporterTest extends TestCase
         $parser = $this->createMock(Parser::class);
 
         $parser
-            ->expects($this->any())
             ->method('getAddressNameMap')
             ->willReturn((object) []);
 
@@ -307,12 +295,10 @@ class ImporterTest extends TestCase
             });
 
         $entityManager
-            ->expects($this->any())
             ->method('getRDBRepositoryByClass')
             ->willReturnMap($this->repositoryMap);
 
         $entityManager
-            ->expects($this->any())
             ->method('saveEntity')
             ->willReturnCallback(function ($entity) {
                 if ($entity instanceof Email) {

@@ -147,7 +147,6 @@ class FilterResolverTest extends TestCase
 
         if ($method) {
             $acl
-                ->expects($this->any())
                 ->method($method)
                 ->with($this->entityType)
                 ->willReturn(true);

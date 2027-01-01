@@ -74,7 +74,6 @@ class PhoneNumberGroupFactoryTest extends TestCase
         $this->factory = new PhoneNumberGroupFactory($this->metadata, $this->entityManager);
 
         $this->entityManager
-            ->expects($this->any())
             ->method('getRepository')
             ->with('PhoneNumber')
             ->willReturn($this->phoneNumberRepository);
@@ -83,7 +82,6 @@ class PhoneNumberGroupFactoryTest extends TestCase
     private function initField(string $entityType, string $field, string $type) : void
     {
         $this->metadata
-            ->expects($this->any())
             ->method('get')
             ->with(['entityDefs', $entityType, 'fields', $field, 'type'])
             ->willReturn($type);
@@ -94,7 +92,6 @@ class PhoneNumberGroupFactoryTest extends TestCase
         $entity = $this->createMock(Entity::class);
 
         $entity
-            ->expects($this->any())
             ->method('getEntityType')
             ->willReturn($entityType);
 

@@ -70,7 +70,6 @@ class MapTest extends TestCase
         }
 
         $this->table
-            ->expects($this->any())
             ->method('getScopeData')
             ->willReturnMap($returnMap1);
 
@@ -83,7 +82,6 @@ class MapTest extends TestCase
         }
 
         $this->table
-            ->expects($this->any())
             ->method('getFieldData')
             ->willReturnMap($returnMap2);
 
@@ -94,7 +92,6 @@ class MapTest extends TestCase
         }
 
         $this->table
-            ->expects($this->any())
             ->method('getPermissionLevel')
             ->willReturnMap($returnMap3);
     }
@@ -104,17 +101,14 @@ class MapTest extends TestCase
         $dataBuilder = new DataBuilder($this->metadataProvider, $this->fieldUtil);
 
         $this->metadataProvider
-            ->expects($this->any())
             ->method('getScopeList')
             ->willReturn(['Test1', 'Test2', 'Test3', 'Test4', 'Test5']);
 
         $this->metadataProvider
-            ->expects($this->any())
             ->method('getPermissionList')
             ->willReturn(['assignment', 'portal']);
 
         $this->metadataProvider
-            ->expects($this->any())
             ->method('isScopeEntity')
             ->willReturnMap([
                 ['Test1', true],
@@ -125,7 +119,6 @@ class MapTest extends TestCase
             ]);
 
         $this->metadataProvider
-            ->expects($this->any())
             ->method('getScopeFieldList')
             ->willReturnMap([
                 ['Test1', ['field1', 'field2', 'field3', 'field4']],
@@ -136,7 +129,6 @@ class MapTest extends TestCase
             ]);
 
         $this->fieldUtil
-            ->expects($this->any())
             ->method('getAttributeList')
             ->willReturnMap([
                 ['Test1', 'field1', ['attr1a', 'attr1b']],

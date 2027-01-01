@@ -81,7 +81,6 @@ class MapperTest extends TestCase
     {
         $this->pdo = $this->getMockBuilder(PDO::class)->disableOriginalConstructor()->getMock();
         $this->pdo
-            ->expects($this->any())
             ->method('quote')
             ->willReturnCallback(function() {
                 $args = func_get_args();
@@ -94,7 +93,6 @@ class MapperTest extends TestCase
         $metadataDataProvider = $this->createMock(MetadataDataProvider::class);
 
         $metadataDataProvider
-            ->expects($this->any())
             ->method('get')
             ->willReturn($ormMetadata);
 
@@ -110,7 +108,6 @@ class MapperTest extends TestCase
         $this->entityFactory = $this->createMock(EntityFactory::class);
 
         $this->entityFactory
-            ->expects($this->any())
             ->method('create')
             ->willReturnCallback(
                 function () use ($entityManager) {
@@ -176,7 +173,7 @@ class MapperTest extends TestCase
                 ->willReturnOnConsecutiveCalls(...$values);
         }
 
-        $sth->expects($this->any())
+        $sth
             ->method('fetchAll')
             ->willReturn($data);
 
@@ -223,7 +220,6 @@ class MapperTest extends TestCase
         })();
 
         $collection
-            ->expects($this->any())
             ->method('getIterator')
             ->willReturn(
                 $generator

@@ -63,7 +63,6 @@ class PostgresqlQueryComposerTest extends TestCase
         $metadataDataProvider = $this->createMock(MetadataDataProvider::class);
 
         $metadataDataProvider
-            ->expects($this->any())
             ->method('get')
             ->willReturn($ormMetadata);
 
@@ -73,7 +72,6 @@ class PostgresqlQueryComposerTest extends TestCase
 
         $pdo = $this->createMock('MockPDO');
         $pdo
-            ->expects($this->any())
             ->method('quote')
             ->willReturnCallback(function() {
                 $args = func_get_args();
@@ -85,7 +83,6 @@ class PostgresqlQueryComposerTest extends TestCase
         $entityFactory = $this->createMock(EntityFactory::class);
 
         $entityFactory
-            ->expects($this->any())
             ->method('create')
             ->willReturnCallback(
                 function () use ($metadata) {

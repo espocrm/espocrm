@@ -55,13 +55,11 @@ class CheckerFactoryTest extends TestCase
         $userAclFilterResolver = $this->createMock(UserAclManagerProvider::class);
 
         $aclManager
-            ->expects($this->any())
             ->method('createUserAcl')
             ->with($this->user)
             ->willReturn($this->acl);
 
         $userAclFilterResolver
-            ->expects($this->any())
             ->method('get')
             ->with($this->user)
             ->willReturn($aclManager);

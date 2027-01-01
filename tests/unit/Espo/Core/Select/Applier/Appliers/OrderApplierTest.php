@@ -92,17 +92,14 @@ class OrderApplierTest extends TestCase
         $order = SearchParams::ORDER_DESC;
 
         $this->params
-            ->expects($this->any())
             ->method('forceDefault')
             ->willReturn(true);
 
         $this->params
-            ->expects($this->any())
             ->method('getOrder')
             ->willReturn($order);
 
         $this->metadataProvider
-            ->expects($this->any())
             ->method('getDefaultOrderBy')
             ->with($this->entityType)
             ->willReturn('testField');
@@ -118,22 +115,18 @@ class OrderApplierTest extends TestCase
         $orderBy = 'testField';
 
         $this->params
-            ->expects($this->any())
             ->method('forceDefault')
             ->willReturn(false);
 
         $this->params
-            ->expects($this->any())
             ->method('getOrder')
             ->willReturn($order);
 
         $this->params
-            ->expects($this->any())
             ->method('getOrderBy')
             ->willReturn($orderBy);
 
         $this->metadataProvider
-            ->expects($this->any())
             ->method('getDefaultOrderBy')
             ->with($this->entityType)
             ->willReturn($orderBy);
@@ -149,22 +142,18 @@ class OrderApplierTest extends TestCase
         $orderBy = 'testField';
 
         $this->params
-            ->expects($this->any())
             ->method('forceDefault')
             ->willReturn(false);
 
         $this->params
-            ->expects($this->any())
             ->method('getOrder')
             ->willReturn($order);
 
         $this->params
-            ->expects($this->any())
             ->method('getOrderBy')
             ->willReturn($orderBy);
 
         $this->metadataProvider
-            ->expects($this->any())
             ->method('getDefaultOrderBy')
             ->with($this->entityType)
             ->willReturn($orderBy);
@@ -184,22 +173,18 @@ class OrderApplierTest extends TestCase
         $orderBy = 'testField';
 
         $this->params
-            ->expects($this->any())
             ->method('forceDefault')
             ->willReturn(false);
 
         $this->params
-            ->expects($this->any())
             ->method('getOrder')
             ->willReturn($order);
 
         $this->params
-            ->expects($this->any())
             ->method('getOrderBy')
             ->willReturn($orderBy);
 
         $this->metadataProvider
-            ->expects($this->any())
             ->method('getDefaultOrderBy')
             ->with($this->entityType)
             ->willReturn($orderBy);
@@ -215,17 +200,14 @@ class OrderApplierTest extends TestCase
         $orderBy = 'testField';
 
         $this->params
-            ->expects($this->any())
             ->method('forceDefault')
             ->willReturn(false);
 
         $this->params
-            ->expects($this->any())
             ->method('getOrder')
             ->willReturn($order);
 
         $this->params
-            ->expects($this->any())
             ->method('getOrderBy')
             ->willReturn($orderBy);
 
@@ -259,7 +241,6 @@ class OrderApplierTest extends TestCase
         bool $notExisting = false
     ) {
         $this->metadataProvider
-            ->expects($this->any())
             ->method('getFieldType')
             ->with($this->entityType, $orderBy)
             ->willReturn($fieldType);
@@ -273,7 +254,6 @@ class OrderApplierTest extends TestCase
             );
 
             $this->metadataProvider
-                ->expects($this->any())
                 ->method('hasAttribute')
                 ->willReturnMap(
                         [

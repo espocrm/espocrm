@@ -88,7 +88,6 @@ class ItemConverterFactoryTest extends TestCase
 
         if (!$className1) {
             $this->metadata
-                ->expects($this->any())
                 ->method('get')
                 ->willReturnMap([
                     [['selectDefs', $entityType, 'orderItemConverterClassNameMap', $field], null, $className1],
@@ -97,7 +96,6 @@ class ItemConverterFactoryTest extends TestCase
                 ]);
         } else {
             $this->metadata
-                ->expects($this->any())
                 ->method('get')
                 ->willReturnMap([
                     [['selectDefs', $entityType, 'orderItemConverterClassNameMap', $field], null, $className1],
@@ -147,7 +145,6 @@ class ItemConverterFactoryTest extends TestCase
         $type = 'varchar';
 
         $this->metadata
-            ->expects($this->any())
             ->method('get')
             ->willReturnMap([
                 [['selectDefs', $entityType, 'orderItemConverterClassNameMap', 'badName'], null, null],

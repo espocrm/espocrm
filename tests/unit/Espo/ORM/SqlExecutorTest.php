@@ -51,7 +51,6 @@ class SqlExecutorTest extends TestCase
 
         $pdoProvider = $this->createMock(PDOProvider::class);
         $pdoProvider
-            ->expects($this->any())
             ->method('get')
             ->willReturn($this->pdo);
 

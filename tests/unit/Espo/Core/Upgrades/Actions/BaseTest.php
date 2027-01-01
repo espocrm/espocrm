@@ -93,19 +93,16 @@ class BaseTest extends TestCase
 
         $idGenerator = $this->createMock(RecordIdGenerator::class);
         $idGenerator
-            ->expects($this->any())
             ->method('generate')
             ->willReturn(Util::generateId());
 
         $injectableFactory
-            ->expects($this->any())
             ->method('createResolved')
             ->willReturnMap([
                 [RecordIdGenerator::class, null, $idGenerator]
             ]);
 
         $injectableFactory
-            ->expects($this->any())
             ->method('create')
             ->with(ConfigWriter::class)
             ->willReturn($configWriter);

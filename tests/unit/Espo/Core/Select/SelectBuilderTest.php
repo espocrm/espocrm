@@ -82,55 +82,46 @@ class SelectBuilderTest extends TestCase
         $this->additionalApplier = $this->createMock(AdditionalApplier::class);
 
         $applierFactory
-            ->expects($this->any())
             ->method('createWhere')
             ->with($this->entityType, $user)
             ->willReturn($this->whereApplier);
 
         $applierFactory
-            ->expects($this->any())
             ->method('createSelect')
             ->with($this->entityType, $user)
             ->willReturn($selectApplier);
 
         $applierFactory
-            ->expects($this->any())
             ->method('createOrder')
             ->with($this->entityType, $user)
             ->willReturn($this->orderApplier);
 
         $applierFactory
-            ->expects($this->any())
             ->method('createLimit')
             ->with($this->entityType, $user)
             ->willReturn($this->limitApplier);
 
         $applierFactory
-            ->expects($this->any())
             ->method('createAccessControlFilter')
             ->with($this->entityType, $user)
             ->willReturn($this->accessControlFilterApplier);
 
         $applierFactory
-            ->expects($this->any())
             ->method('createTextFilter')
             ->with($this->entityType, $user)
             ->willReturn($this->textFilterApplier);
 
         $applierFactory
-            ->expects($this->any())
             ->method('createPrimaryFilter')
             ->with($this->entityType, $user)
             ->willReturn($this->primaryFilterApplier);
 
         $applierFactory
-            ->expects($this->any())
             ->method('createBoolFilterList')
             ->with($this->entityType, $user)
             ->willReturn($this->boolFilterListApplier);
 
         $applierFactory
-            ->expects($this->any())
             ->method('createAdditional')
             ->with($this->entityType, $user)
             ->willReturn($this->additionalApplier);

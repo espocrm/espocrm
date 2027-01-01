@@ -49,7 +49,6 @@ class FieldUtilTest extends TestCase
     private function initMetadata(array $data): void
     {
         $this->metadata
-            ->expects($this->any())
             ->method('get')
             ->willReturnCallback(function ($key, $default) use ($data) {
                 return Util::getValueByKey($data, $key, $default);

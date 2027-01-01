@@ -92,7 +92,6 @@ class CheckerTest extends TestCase
         $foreignEntity = $this->createMock(Entity::class);
 
         $this->entityManager
-            ->expects($this->any())
             ->method('getNewEntity')
             ->willReturnMap([
                 [$this->entityType, $this->entity],
@@ -104,12 +103,10 @@ class CheckerTest extends TestCase
     public function testAttributeExistence1()
     {
         $this->params
-            ->expects($this->any())
             ->method('forbidComplexExpressions')
             ->willReturn(false);
 
         $this->params
-            ->expects($this->any())
             ->method('applyPermissionCheck')
             ->willReturn(false);
 
@@ -168,12 +165,10 @@ class CheckerTest extends TestCase
     public function testAttributeExistence2()
     {
         $this->params
-            ->expects($this->any())
             ->method('forbidComplexExpressions')
             ->willReturn(false);
 
         $this->params
-            ->expects($this->any())
             ->method('applyPermissionCheck')
             ->willReturn(false);
 
@@ -204,12 +199,10 @@ class CheckerTest extends TestCase
     public function testAttributeExistence3()
     {
         $this->params
-            ->expects($this->any())
             ->method('forbidComplexExpressions')
             ->willReturn(false);
 
         $this->params
-            ->expects($this->any())
             ->method('applyPermissionCheck')
             ->willReturn(false);
 
@@ -239,12 +232,10 @@ class CheckerTest extends TestCase
     public function testPermissions1()
     {
         $this->params
-            ->expects($this->any())
             ->method('forbidComplexExpressions')
             ->willReturn(false);
 
         $this->params
-            ->expects($this->any())
             ->method('applyPermissionCheck')
             ->willReturn(true);
 
@@ -270,24 +261,20 @@ class CheckerTest extends TestCase
         ]);
 
         $this->entity
-            ->expects($this->any())
             ->method('hasAttribute')
             ->willReturn(true);
 
         $this->entity
-            ->expects($this->any())
             ->method('hasRelation')
             ->with('test3')
             ->willReturn(true);
 
         $this->entity
-            ->expects($this->any())
             ->method('getRelationParam')
             ->with('test3', 'entity')
             ->willReturn($this->foreignEntityType);
 
         $this->acl
-            ->expects($this->any())
             ->method('getScopeForbiddenAttributeList')
             ->willReturnMap([
                 [$this->entityType, Table::ACTION_READ, Table::LEVEL_NO, []],
@@ -295,19 +282,16 @@ class CheckerTest extends TestCase
             ]);
 
         $this->acl
-            ->expects($this->any())
             ->method('getScopeForbiddenFieldList')
             ->with($this->entityType)
             ->willReturn([]);
 
         $this->acl
-            ->expects($this->any())
             ->method('getScopeForbiddenLinkList')
             ->with($this->entityType)
             ->willReturn([]);
 
         $this->acl
-            ->expects($this->any())
             ->method('checkScope')
             ->with($this->foreignEntityType)
             ->willReturn(true);
@@ -315,14 +299,12 @@ class CheckerTest extends TestCase
         $foreign = $this->createMock(Entity::class);
 
         $this->entityManager
-            ->expects($this->any())
             ->method('getEntityById')
             ->willReturnMap([
                 [$this->foreignEntityType, 'value3', $foreign]
             ]);
 
         $this->acl
-            ->expects($this->any())
             ->method('checkEntityRead')
             ->willReturnMap([
                 [$foreign, true]
@@ -347,12 +329,10 @@ class CheckerTest extends TestCase
     public function testPermissions2()
     {
         $this->params
-            ->expects($this->any())
             ->method('forbidComplexExpressions')
             ->willReturn(false);
 
         $this->params
-            ->expects($this->any())
             ->method('applyPermissionCheck')
             ->willReturn(true);
 
@@ -368,18 +348,15 @@ class CheckerTest extends TestCase
         ]);
 
         $this->entity
-            ->expects($this->any())
             ->method('hasAttribute')
             ->willReturn(true);
 
         $this->entity
-            ->expects($this->any())
             ->method('hasRelation')
             ->with('test3')
             ->willReturn(true);
 
         $this->acl
-            ->expects($this->any())
             ->method('getScopeForbiddenAttributeList')
             ->with($this->entityType)
             ->willReturn(['test1']);
@@ -394,12 +371,10 @@ class CheckerTest extends TestCase
     public function testPermissions3()
     {
         $this->params
-            ->expects($this->any())
             ->method('forbidComplexExpressions')
             ->willReturn(false);
 
         $this->params
-            ->expects($this->any())
             ->method('applyPermissionCheck')
             ->willReturn(true);
 
@@ -415,24 +390,20 @@ class CheckerTest extends TestCase
         ]);
 
         $this->entity
-            ->expects($this->any())
             ->method('hasAttribute')
             ->willReturn(true);
 
         $this->entity
-            ->expects($this->any())
             ->method('hasRelation')
             ->with('test3')
             ->willReturn(true);
 
         $this->entity
-            ->expects($this->any())
             ->method('getRelationParam')
             ->with('test3', 'entity')
             ->willReturn($this->foreignEntityType);
 
         $this->acl
-            ->expects($this->any())
             ->method('checkScope')
             ->with($this->foreignEntityType)
             ->willReturn(false);
@@ -446,12 +417,10 @@ class CheckerTest extends TestCase
     public function testPermissions4()
     {
         $this->params
-            ->expects($this->any())
             ->method('forbidComplexExpressions')
             ->willReturn(false);
 
         $this->params
-            ->expects($this->any())
             ->method('applyPermissionCheck')
             ->willReturn(true);
 
@@ -467,24 +436,20 @@ class CheckerTest extends TestCase
         ]);
 
         $this->entity
-            ->expects($this->any())
             ->method('hasAttribute')
             ->willReturn(true);
 
         $this->entity
-            ->expects($this->any())
             ->method('hasRelation')
             ->with('test3')
             ->willReturn(true);
 
         $this->entity
-            ->expects($this->any())
             ->method('getRelationParam')
             ->with('test3', 'entity')
             ->willReturn($this->foreignEntityType);
 
         $this->acl
-            ->expects($this->any())
             ->method('checkScope')
             ->with($this->foreignEntityType)
             ->willReturn(false);
@@ -498,12 +463,10 @@ class CheckerTest extends TestCase
     public function testComplexExpressions1()
     {
         $this->params
-            ->expects($this->any())
             ->method('forbidComplexExpressions')
             ->willReturn(true);
 
         $this->params
-            ->expects($this->any())
             ->method('applyPermissionCheck')
             ->willReturn(false);
 

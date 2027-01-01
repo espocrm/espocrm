@@ -73,7 +73,6 @@ class SyncTest extends TestCase
     public function testNormalizeUsername(): void
     {
         $this->config
-            ->expects($this->any())
             ->method('get')
             ->with('userNameRegularExpression')
             ->willReturn('[^a-z0-9\-@_\.\s]');

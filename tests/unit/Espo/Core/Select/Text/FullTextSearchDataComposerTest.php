@@ -61,7 +61,6 @@ class FullTextSearchDataComposerTest extends TestCase
         $filter = 'test filter';
 
         $this->config
-            ->expects($this->any())
             ->method('get')
             ->willReturnMap(
 
@@ -72,7 +71,6 @@ class FullTextSearchDataComposerTest extends TestCase
             );
 
         $this->metadataProvider
-            ->expects($this->any())
             ->method('isFieldNotStorable')
             ->willReturnMap(
 
@@ -84,7 +82,6 @@ class FullTextSearchDataComposerTest extends TestCase
             );
 
         $this->metadataProvider
-            ->expects($this->any())
             ->method('isFullTextSearchSupportedForField')
             ->willReturnMap(
 
@@ -96,13 +93,11 @@ class FullTextSearchDataComposerTest extends TestCase
             );
 
         $this->metadataProvider
-            ->expects($this->any())
             ->method('hasFullTextSearch')
             ->with($this->entityType)
             ->willReturn(true);
 
         $this->metadataProvider
-            ->expects($this->any())
             ->method('getFullTextSearchColumnList')
             ->with($this->entityType)
             ->willReturn(
@@ -110,7 +105,6 @@ class FullTextSearchDataComposerTest extends TestCase
             );
 
         $this->metadataProvider
-            ->expects($this->any())
             ->method('getTextFilterAttributeList')
             ->with($this->entityType)
             ->willReturn(
@@ -137,7 +131,6 @@ class FullTextSearchDataComposerTest extends TestCase
         $filter = 'bad';
 
         $this->config
-            ->expects($this->any())
             ->method('get')
             ->willReturnMap(
 
@@ -159,7 +152,6 @@ class FullTextSearchDataComposerTest extends TestCase
         $filter = 'test filter';
 
         $this->config
-            ->expects($this->any())
             ->method('get')
             ->willReturnMap(
 

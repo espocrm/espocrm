@@ -105,7 +105,6 @@ class MetadataTest extends \PHPUnit\Framework\TestCase
         $metadataDataProvider = $this->createMock(MetadataDataProvider::class);
 
         $metadataDataProvider
-            ->expects($this->any())
             ->method('get')
             ->willReturn($data);
 

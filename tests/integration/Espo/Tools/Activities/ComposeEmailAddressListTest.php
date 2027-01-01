@@ -56,7 +56,6 @@ class ComposeEmailAddressListTest extends BaseTestCase
         $request = $this->createMock(Request::class);
 
         $request
-            ->expects($this->any())
             ->method('getRouteParam')
             ->willReturnMap([
                 ['parentType', CaseObj::ENTITY_TYPE],

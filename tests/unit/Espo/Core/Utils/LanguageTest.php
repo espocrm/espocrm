@@ -59,7 +59,7 @@ class LanguageTest extends TestCase
         $dataCache = $this->createMock(DataCache::class);
         $metadata = $this->createMock(Metadata::class);
 
-        $metadata->expects($this->any())
+        $metadata
             ->method('getModuleList')
             ->willReturn(
                 [

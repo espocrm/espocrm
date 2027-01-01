@@ -65,14 +65,12 @@ class FiltersTest extends TestCase
         $this->user->set('id', 'user-id');
 
         $this->user
-            ->expects($this->any())
             ->method('getId')
             ->willReturn('user-id');
 
         $this->entityType = 'Test';
 
         $this->user
-            ->expects($this->any())
             ->method('getTeamIdList')
             ->willReturn(['team-id']);
     }
@@ -107,7 +105,6 @@ class FiltersTest extends TestCase
         );
 
         $metadataProvider
-            ->expects($this->any())
             ->method('getContactLink')
             ->willReturn(
                 RelationDefs::fromRaw([
@@ -117,7 +114,6 @@ class FiltersTest extends TestCase
             );
 
         $metadataProvider
-            ->expects($this->any())
             ->method('getAccountLink')
             ->willReturn(
                 RelationDefs::fromRaw([
@@ -129,14 +125,12 @@ class FiltersTest extends TestCase
             );
 
         $this->user
-            ->expects($this->any())
             ->method('getAccounts')
             ->willReturn(LinkMultiple::create([
                 LinkMultipleItem::create('account-id')
             ]));
 
         $this->user
-            ->expects($this->any())
             ->method('getContactId')
             ->willReturn('contact-id');
 
@@ -181,13 +175,11 @@ class FiltersTest extends TestCase
         );
 
         $this->user
-            ->expects($this->any())
             ->method('getLinkMultipleIdList')
             ->with('accounts')
             ->willReturn([]);
 
         $this->user
-            ->expects($this->any())
             ->method('get')
             ->with('contactId')
             ->willReturn(null);
@@ -222,7 +214,6 @@ class FiltersTest extends TestCase
         );
 
         $this->user
-            ->expects($this->any())
             ->method('getContactId')
             ->willReturn('contact-id');
 
@@ -270,7 +261,6 @@ class FiltersTest extends TestCase
         );
 
         $this->user
-            ->expects($this->any())
             ->method('get')
             ->with('contactId')
             ->willReturn(null);
