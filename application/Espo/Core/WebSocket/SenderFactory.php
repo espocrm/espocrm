@@ -40,7 +40,7 @@ use RuntimeException;
  */
 class SenderFactory implements Factory
 {
-    private const DEFAULT_MESSAGER = 'ZeroMQ';
+    private const string DEFAULT_MESSAGER = 'ZeroMQ';
 
     public function __construct(
         private InjectableFactory $injectableFactory,

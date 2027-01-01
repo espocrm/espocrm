@@ -47,7 +47,7 @@ use Espo\ORM\EntityManager;
  */
 class PostNotePin implements Action
 {
-    private const PINNED_MAX_COUNT = 5;
+    private const int PINNED_MAX_COUNT = 5;
 
     public function __construct(
         private Config $config,

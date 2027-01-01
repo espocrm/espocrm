@@ -47,8 +47,8 @@ use Espo\ORM\EntityManager;
  */
 class Meeting implements AssignmentNotificator
 {
-    private const ATTR_USERS_IDS = 'usersIds';
-    private const NOTIFICATION_TYPE_EVENT_ATTENDEE = 'EventAttendee';
+    private const string ATTR_USERS_IDS = 'usersIds';
+    private const string NOTIFICATION_TYPE_EVENT_ATTENDEE = 'EventAttendee';
 
     public function __construct(
         private DefaultAssignmentNotificator $defaultAssignmentNotificator,

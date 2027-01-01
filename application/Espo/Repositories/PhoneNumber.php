@@ -53,10 +53,10 @@ class PhoneNumber extends Database implements
     use Di\AclManagerSetter;
     use Di\ConfigSetter;
 
-    private const ERASED_PREFIX = 'ERASED:';
+    private const string ERASED_PREFIX = 'ERASED:';
 
-    private const LOOKUP_SMALL_MAX_SIZE = 20;
-    private const LOOKUP_MAX_SIZE = 50;
+    private const int LOOKUP_SMALL_MAX_SIZE = 20;
+    private const int LOOKUP_MAX_SIZE = 50;
 
     /**
      * @param string[] $numberList

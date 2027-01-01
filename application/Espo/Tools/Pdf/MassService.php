@@ -55,9 +55,9 @@ use Espo\Tools\Pdf\Jobs\RemoveMassFile;
 
 class MassService
 {
-    private const DEFAULT_ENGINE = 'Dompdf';
-    private const ATTACHMENT_MASS_PDF_ROLE = 'Mass Pdf';
-    private const REMOVE_MASS_PDF_PERIOD = '1 hour';
+    private const string DEFAULT_ENGINE = 'Dompdf';
+    private const string ATTACHMENT_MASS_PDF_ROLE = 'Mass Pdf';
+    private const string REMOVE_MASS_PDF_PERIOD = '1 hour';
 
     public function __construct(
         private ServiceContainer $serviceContainer,

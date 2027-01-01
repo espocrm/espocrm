@@ -35,7 +35,7 @@ use stdClass;
 
 class DefaultKeyFactory implements KeyFactory
 {
-    private const TYPE_RSA = 'RSA';
+    private const string TYPE_RSA = 'RSA';
 
     public function create(stdClass $raw): Key
     {

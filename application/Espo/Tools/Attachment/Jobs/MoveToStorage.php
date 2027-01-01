@@ -47,7 +47,7 @@ use LogicException;
 
 class MoveToStorage implements Job
 {
-    private const REMOVE_FILE_PERIOD = '3 hours';
+    private const string REMOVE_FILE_PERIOD = '3 hours';
 
     private EntityManager $entityManager;
 

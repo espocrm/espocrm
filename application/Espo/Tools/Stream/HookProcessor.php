@@ -65,7 +65,7 @@ class HookProcessor
     /** @var array<string, bool> */
     private $isLinkObservableInStreamCache = [];
 
-    private const FIELD_ASSIGNED_USERS = Field::ASSIGNED_USERS;
+    private const string FIELD_ASSIGNED_USERS = Field::ASSIGNED_USERS;
 
     public function __construct(
         private Metadata $metadata,

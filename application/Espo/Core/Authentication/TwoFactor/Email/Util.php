@@ -55,27 +55,27 @@ class Util
     /**
      * A lifetime of a code.
      */
-    private const CODE_LIFETIME_PERIOD = '10 minutes';
+    private const string CODE_LIFETIME_PERIOD = '10 minutes';
 
     /**
      * A max number of attempts to try a single code.
      */
-    private const CODE_ATTEMPTS_COUNT = 5;
+    private const int CODE_ATTEMPTS_COUNT = 5;
 
     /**
      * A length of a code.
      */
-    private const CODE_LENGTH = 7;
+    private const int CODE_LENGTH = 7;
 
     /**
      * A max number of codes tried by a user in a period defined by `CODE_LIMIT_PERIOD`.
      */
-    private const CODE_LIMIT = 5;
+    private const int CODE_LIMIT = 5;
 
     /**
      * A period for limiting trying to too many codes.
      */
-    private const CODE_LIMIT_PERIOD = '10 minutes';
+    private const string CODE_LIMIT_PERIOD = '10 minutes';
 
     public function __construct(
         private EntityManager $entityManager,

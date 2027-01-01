@@ -33,7 +33,7 @@ use Espo\ORM\Entity;
 
 class UrlMultipleType extends ArrayType
 {
-    private const MAX_ITEM_LENGTH = 255;
+    private const int MAX_ITEM_LENGTH = 255;
 
     public function checkNoEmptyString(Entity $entity, string $field, ?bool $validationValue): bool
     {

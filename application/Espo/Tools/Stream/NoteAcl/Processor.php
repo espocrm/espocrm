@@ -54,9 +54,9 @@ class Processor
      * When a record is re-assigned, ACL will be recalculated for related notes
      * created within the period.
      */
-    private const NOTE_ACL_PERIOD = '3 days';
-    private const NOTE_ACL_LIMIT = 50;
-    private const NOTE_NOTIFICATION_PERIOD = '1 hour';
+    private const string NOTE_ACL_PERIOD = '3 days';
+    private const int NOTE_ACL_LIMIT = 50;
+    private const string NOTE_NOTIFICATION_PERIOD = '1 hour';
 
     public function __construct(
         private EntityManager $entityManager,

@@ -38,7 +38,7 @@ use Espo\ORM\Query\DeleteBuilder;
 
 class AppLog implements Cleanup
 {
-    private const PERIOD = '30 days';
+    private const string PERIOD = '30 days';
 
     public function __construct(
         private EntityManager $entityManager,

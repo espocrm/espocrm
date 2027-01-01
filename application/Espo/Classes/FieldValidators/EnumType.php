@@ -39,7 +39,7 @@ class EnumType
     private Metadata $metadata;
     private Defs $defs;
 
-    private const DEFAULT_MAX_LENGTH = 255;
+    private const int DEFAULT_MAX_LENGTH = 255;
 
     public function __construct(Metadata $metadata, Defs $defs)
     {

@@ -44,7 +44,7 @@ use Espo\Tools\Stream\Service as StreamService;
  */
 class FollowersLoader implements LoaderInterface
 {
-    private const FOLLOWERS_LIMIT = 6;
+    private const int FOLLOWERS_LIMIT = 6;
 
     public function __construct(
         private StreamService $streamService,

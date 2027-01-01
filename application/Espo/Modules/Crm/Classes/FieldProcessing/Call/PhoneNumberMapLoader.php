@@ -47,7 +47,7 @@ use stdClass;
  */
 class PhoneNumberMapLoader implements Loader
 {
-    private const ERASED_PART = 'ERASED:';
+    private const string ERASED_PART = 'ERASED:';
 
     public function __construct(private EntityManager $entityManager)
     {}

@@ -50,8 +50,8 @@ class Checker
 {
     private ?Entity $seed = null;
 
-    private const TYPE_IN_CATEGORY = 'inCategory';
-    private const TYPE_IS_USER_FROM_TEAMS = 'isUserFromTeams';
+    private const string TYPE_IN_CATEGORY = 'inCategory';
+    private const string TYPE_IS_USER_FROM_TEAMS = 'isUserFromTeams';
 
     /** @var string[] */
     private $nestingTypeList = [

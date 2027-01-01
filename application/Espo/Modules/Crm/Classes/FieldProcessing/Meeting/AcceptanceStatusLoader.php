@@ -44,7 +44,7 @@ class AcceptanceStatusLoader implements Loader
     private EntityManager $entityManager;
     private User $user;
 
-    private const ATTR_ACCEPTANCE_STATUS = 'acceptanceStatus';
+    private const string ATTR_ACCEPTANCE_STATUS = 'acceptanceStatus';
 
     public function __construct(EntityManager $entityManager, User $user)
     {

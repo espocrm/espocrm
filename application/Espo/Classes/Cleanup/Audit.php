@@ -41,7 +41,7 @@ use Espo\ORM\EntityManager;
  */
 class Audit implements Cleanup
 {
-    private const PERIOD = '3 months';
+    private const string PERIOD = '3 months';
 
     public function __construct(
         private Metadata $metadata,

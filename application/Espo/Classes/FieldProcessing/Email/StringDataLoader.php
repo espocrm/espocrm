@@ -45,7 +45,7 @@ use Espo\Entities\User;
  */
 class StringDataLoader implements Loader
 {
-    private const LINK_EMAIL_ADDRESSES = Link::EMAIL_ADDRESSES;
+    private const string LINK_EMAIL_ADDRESSES = Link::EMAIL_ADDRESSES;
 
     /** @var array<string, string> */
     private $fromEmailAddressNameCache = [];

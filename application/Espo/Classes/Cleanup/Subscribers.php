@@ -40,7 +40,7 @@ use Espo\ORM\Query\Part\Condition as Cond;
 
 class Subscribers implements Cleanup
 {
-    private const PERIOD = '2 months';
+    private const string PERIOD = '2 months';
 
     public function __construct(
         private Metadata $metadata,

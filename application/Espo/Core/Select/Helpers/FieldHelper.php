@@ -49,16 +49,16 @@ class FieldHelper
 {
     private ?Entity $seed = null;
 
-    private const LINK_CONTACTS = 'contacts';
-    private const LINK_CONTACT = 'contact';
-    private const LINK_ACCOUNTS = 'accounts';
-    private const LINK_ACCOUNT = 'account';
-    private const LINK_PARENT = Field::PARENT;
-    private const LINK_TEAMS = Field::TEAMS;
-    private const LINK_ASSIGNED_USERS = Field::ASSIGNED_USERS;
-    private const LINK_ASSIGNED_USER = Field::ASSIGNED_USER;
-    private const LINK_CREATED_BY = Field::CREATED_BY;
-    private const LINK_COLLABORATORS = Field::COLLABORATORS;
+    private const string LINK_CONTACTS = 'contacts';
+    private const string LINK_CONTACT = 'contact';
+    private const string LINK_ACCOUNTS = 'accounts';
+    private const string LINK_ACCOUNT = 'account';
+    private const string LINK_PARENT = Field::PARENT;
+    private const string LINK_TEAMS = Field::TEAMS;
+    private const string LINK_ASSIGNED_USERS = Field::ASSIGNED_USERS;
+    private const string LINK_ASSIGNED_USER = Field::ASSIGNED_USER;
+    private const string LINK_CREATED_BY = Field::CREATED_BY;
+    private const string LINK_COLLABORATORS = Field::COLLABORATORS;
 
     public function __construct(
         private string $entityType,

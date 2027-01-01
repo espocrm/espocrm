@@ -38,8 +38,8 @@ class Integration extends Entity
 {
     public const ENTITY_TYPE = 'Integration';
 
-    private const ATTR_DATA = 'data';
-    private const ATTR_ENABLED = 'enabled';
+    private const string ATTR_DATA = 'data';
+    private const string ATTR_ENABLED = 'enabled';
 
     public function has(string $attribute): bool
     {

@@ -54,9 +54,9 @@ use RuntimeException;
 
 class AddressService
 {
-    private const ERASED_PREFIX = 'ERASED:';
+    private const string ERASED_PREFIX = 'ERASED:';
 
-    private const ATTR_EMAIL_ADDRESS = 'emailAddress';
+    private const string ATTR_EMAIL_ADDRESS = 'emailAddress';
 
     public function __construct(
         private Config $config,

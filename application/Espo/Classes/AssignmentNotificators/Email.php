@@ -59,7 +59,7 @@ use Espo\Tools\Email\Util;
  */
 class Email implements AssignmentNotificator
 {
-    private const DAYS_THRESHOLD = 2;
+    private const int DAYS_THRESHOLD = 2;
 
     public function __construct(
         private User $user,

@@ -39,8 +39,8 @@ class SystemUser
      */
     public const NAME = 'system';
 
-    private const ID = 'system';
-    private const UUID = 'ffffffff-ffff-ffff-ffff-ffffffffffff';
+    private const string ID = 'system';
+    private const string UUID = 'ffffffff-ffff-ffff-ffff-ffffffffffff';
 
     private string $id;
 

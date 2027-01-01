@@ -44,8 +44,8 @@ use RuntimeException;
  */
 class ServiceFactory
 {
-    private const RECORD_SERVICE_NAME = 'Record';
-    private const RECORD_TREE_SERVICE_NAME = 'RecordTree';
+    private const string RECORD_SERVICE_NAME = 'Record';
+    private const string RECORD_TREE_SERVICE_NAME = 'RecordTree';
 
     /** @var array<string, string> */
     private $defaultTypeMap = [

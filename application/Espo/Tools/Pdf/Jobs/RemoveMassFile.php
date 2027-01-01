@@ -37,7 +37,7 @@ use RuntimeException;
 
 class RemoveMassFile implements Job
 {
-    private const ATTACHMENT_MASS_PDF_ROLE = 'Mass Pdf';
+    private const string ATTACHMENT_MASS_PDF_ROLE = 'Mass Pdf';
     private EntityManager $entityManager;
 
     public function __construct(EntityManager $entityManager)

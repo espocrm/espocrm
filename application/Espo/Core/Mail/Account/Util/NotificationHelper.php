@@ -41,8 +41,8 @@ use Espo\ORM\Name\Attribute;
 
 class NotificationHelper
 {
-    private const PERIOD = '1 day';
-    private const WAIT_PERIOD = '10 minutes';
+    private const string PERIOD = '1 day';
+    private const string WAIT_PERIOD = '10 minutes';
 
     public function __construct(
         private EntityManager $entityManager,

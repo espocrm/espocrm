@@ -38,7 +38,7 @@ use Espo\ORM\Name\Attribute;
 
 class GroupService
 {
-    private const LIMIT = 100;
+    private const int LIMIT = 100;
 
     public function __construct(
         private EntityManager $entityManager,

@@ -59,7 +59,7 @@ use RuntimeException;
 
 class Service
 {
-    private const REVERT_PERMANENTLY_REMOVE_PERIOD_DAYS = 2;
+    private const int REVERT_PERMANENTLY_REMOVE_PERIOD_DAYS = 2;
 
     public function __construct(
         private ImportFactory $factory,

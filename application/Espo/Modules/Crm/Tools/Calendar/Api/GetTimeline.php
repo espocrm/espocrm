@@ -48,7 +48,7 @@ use stdClass;
  */
 class GetTimeline implements Action
 {
-    private const MAX_CALENDAR_RANGE = 123;
+    private const int MAX_CALENDAR_RANGE = 123;
 
     public function __construct(
         private Service $calendarService,

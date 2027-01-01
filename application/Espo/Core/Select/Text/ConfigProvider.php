@@ -34,7 +34,7 @@ use libphonenumber\PhoneNumberUtil;
 
 class ConfigProvider
 {
-    private const MIN_LENGTH_FOR_CONTENT_SEARCH = 4;
+    private const int MIN_LENGTH_FOR_CONTENT_SEARCH = 4;
 
     public function __construct(private Config $config)
     {}

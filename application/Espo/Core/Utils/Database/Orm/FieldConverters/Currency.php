@@ -44,8 +44,8 @@ use Espo\ORM\Type\AttributeType;
 
 class Currency implements FieldConverter
 {
-    private const DEFAULT_PRECISION = 13;
-    private const DEFAULT_SCALE = 4;
+    private const int DEFAULT_PRECISION = 13;
+    private const int DEFAULT_SCALE = 4;
 
     public function __construct(
         private Config $config,

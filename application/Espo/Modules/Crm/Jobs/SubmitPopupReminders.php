@@ -49,7 +49,7 @@ use DateTime;
  */
 class SubmitPopupReminders implements JobDataLess
 {
-    private const REMINDER_PAST_HOURS = 24;
+    private const int REMINDER_PAST_HOURS = 24;
 
     public function __construct(
         private EntityManager $entityManager,

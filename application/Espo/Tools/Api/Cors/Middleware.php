@@ -38,8 +38,8 @@ use Slim\Psr7\Factory\ResponseFactory;
 
 class Middleware implements MiddlewareInterface
 {
-    private const DEFAULT_SUCCESS_STATUS = 204;
-    private const DEFAULT_MAX_AGE = 86400;
+    private const int DEFAULT_SUCCESS_STATUS = 204;
+    private const int DEFAULT_MAX_AGE = 86400;
 
     public function __construct(private Helper $helper)
     {}

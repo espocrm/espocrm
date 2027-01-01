@@ -36,7 +36,7 @@ use Espo\ORM\EntityManager;
 
 class LoopReferenceChecker
 {
-    private const ATTR_PARENT_ID = 'parentId';
+    private const string ATTR_PARENT_ID = 'parentId';
 
     public function __construct(
         private EntityManager $entityManager,

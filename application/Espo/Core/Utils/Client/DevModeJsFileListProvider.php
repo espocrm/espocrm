@@ -37,7 +37,7 @@ use RuntimeException;
  */
 class DevModeJsFileListProvider
 {
-    private const LIBS_FILE = 'frontend/libs.json';
+    private const string LIBS_FILE = 'frontend/libs.json';
 
     public function __construct(private FileManager $fileManager)
     {}

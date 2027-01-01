@@ -35,7 +35,7 @@ use Espo\ORM\Defs\IndexDefs;
 
 class MysqlIndexHelper implements IndexHelper
 {
-    private const MAX_LENGTH = 60;
+    private const int MAX_LENGTH = 60;
 
     public function composeKey(IndexDefs $defs, string $entityType): string
     {

@@ -40,8 +40,8 @@ use Espo\ORM\Type\AttributeType;
 
 class Decimal implements FieldConverter
 {
-    private const DEFAULT_PRECISION = 13;
-    private const DEFAULT_SCALE = 4;
+    private const int DEFAULT_PRECISION = 13;
+    private const int DEFAULT_SCALE = 4;
 
     public function convert(FieldDefs $fieldDefs, string $entityType): EntityDefs
     {

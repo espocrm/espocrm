@@ -54,9 +54,9 @@ class Login implements LoginInterface
 {
     public const NAME = 'Oidc';
 
-    private const OIDC_USERNAME = '**oidc';
-    private const REQUEST_TIMEOUT = 10;
-    private const NONCE_HEADER = 'X-Oidc-Authorization-Nonce';
+    private const string OIDC_USERNAME = '**oidc';
+    private const int REQUEST_TIMEOUT = 10;
+    private const string NONCE_HEADER = 'X-Oidc-Authorization-Nonce';
 
     public const string SESSION_KEY_CODE_VERIFIER = 'oidcCodeVerifier';
 

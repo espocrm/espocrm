@@ -35,7 +35,7 @@ use RuntimeException;
 
 class PostgresqlPDOFactory implements PDOFactory
 {
-    private const DEFAULT_CHARSET = 'utf8';
+    private const string DEFAULT_CHARSET = 'utf8';
 
     public function create(DatabaseParams $databaseParams): PDO
     {

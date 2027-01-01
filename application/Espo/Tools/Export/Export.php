@@ -57,7 +57,7 @@ use LogicException;
 
 class Export
 {
-    private const DEFAULT_FORMAT = 'csv';
+    private const string DEFAULT_FORMAT = 'csv';
 
     /** @var ?Params */
     private ?Params $params = null;

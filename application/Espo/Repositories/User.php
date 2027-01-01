@@ -42,7 +42,7 @@ use Espo\Entities\User as UserEntity;
  */
 class User extends Database
 {
-    private const AUTHENTICATION_METHOD_HMAC = 'Hmac';
+    private const string AUTHENTICATION_METHOD_HMAC = 'Hmac';
 
     /**
      * @param UserEntity $entity

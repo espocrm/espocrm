@@ -35,7 +35,7 @@ use Espo\ORM\Defs\IndexDefs;
 
 class PostgresqlIndexHelper implements IndexHelper
 {
-    private const MAX_LENGTH = 59;
+    private const int MAX_LENGTH = 59;
 
     public function composeKey(IndexDefs $defs, string $entityType): string
     {

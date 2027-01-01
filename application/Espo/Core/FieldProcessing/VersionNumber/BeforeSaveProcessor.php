@@ -35,7 +35,7 @@ use Espo\ORM\Entity;
 
 class BeforeSaveProcessor
 {
-    private const ATTRIBUTE_VERSION_NUMBER = Field::VERSION_NUMBER;
+    private const string ATTRIBUTE_VERSION_NUMBER = Field::VERSION_NUMBER;
 
     public function __construct(private Metadata $metadata)
     {}

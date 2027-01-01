@@ -39,8 +39,8 @@ use LogicException;
  */
 class ApplicationState
 {
-    private const KEY_USER = 'user';
-    private const KEY_PORTAL = 'portal';
+    private const string KEY_USER = 'user';
+    private const string KEY_PORTAL = 'portal';
 
     public function __construct(private Container $container)
     {}

@@ -40,7 +40,7 @@ use ZMQ;
 
 class ZeroMQSubscriber implements Subscriber
 {
-    private const DSN = 'tcp://127.0.0.1:5555';
+    private const string DSN = 'tcp://127.0.0.1:5555';
 
     public function __construct(private Config $config)
     {}

@@ -50,8 +50,8 @@ use Espo\Tools\Pdf\ZipContents;
 
 class MailMergeGenerator
 {
-    private const DEFAULT_ENGINE = 'Dompdf';
-    private const ATTACHMENT_MAIL_MERGE_ROLE = 'Mail Merge';
+    private const string DEFAULT_ENGINE = 'Dompdf';
+    private const string ATTACHMENT_MAIL_MERGE_ROLE = 'Mail Merge';
 
     private EntityManager $entityManager;
     private DataLoaderManager $dataLoaderManager;

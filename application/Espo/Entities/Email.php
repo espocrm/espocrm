@@ -75,7 +75,7 @@ class Email extends Entity
     /** @since 10.1.5 */
     public const FIELD_STATUS = 'status';
 
-    private const ATTR_BODY_PLAIN = 'bodyPlain';
+    private const string ATTR_BODY_PLAIN = 'bodyPlain';
 
     /** @since 11.0.0 */
     public const string FIELD_IS_IMPORTED = 'isImported';

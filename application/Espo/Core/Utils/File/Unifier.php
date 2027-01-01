@@ -44,8 +44,8 @@ class Unifier
 {
     protected bool $useObjects = false;
     private string $unsetFileName = 'unset.json';
-    private const APPEND_VALUE = '__APPEND__';
-    private const ANY_KEY = '__ANY__';
+    private const string APPEND_VALUE = '__APPEND__';
+    private const string ANY_KEY = '__ANY__';
 
     public function __construct(
         private FileManager $fileManager,

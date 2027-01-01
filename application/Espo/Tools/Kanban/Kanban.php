@@ -47,8 +47,8 @@ use Espo\Tools\Pipeline\PipelineDataProvider;
 
 class Kanban
 {
-    private const DEFAULT_MAX_ORDER_NUMBER = 50;
-    private const MAX_GROUP_LENGTH = 100;
+    private const int DEFAULT_MAX_ORDER_NUMBER = 50;
+    private const int MAX_GROUP_LENGTH = 100;
 
     private ?string $entityType = null;
     private bool $countDisabled = false;

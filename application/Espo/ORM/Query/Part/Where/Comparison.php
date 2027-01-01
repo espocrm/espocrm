@@ -40,26 +40,26 @@ use RuntimeException;
  */
 class Comparison implements WhereItem
 {
-    private const OPERATOR_EQUAL = '=';
-    private const OPERATOR_NOT_EQUAL = '!=';
-    private const OPERATOR_GREATER = '>';
-    private const OPERATOR_GREATER_OR_EQUAL = '>=';
-    private const OPERATOR_LESS = '<';
-    private const OPERATOR_LESS_OR_EQUAL = '<=';
-    private const OPERATOR_LIKE = '*';
-    private const OPERATOR_NOT_LIKE = '!*';
-    private const OPERATOR_IN_SUB_QUERY = '=s';
-    private const OPERATOR_NOT_IN_SUB_QUERY = '!=s';
-    private const OPERATOR_NOT_EQUAL_ANY = '!=any';
-    private const OPERATOR_GREATER_ANY = '>any';
-    private const OPERATOR_GREATER_OR_EQUAL_ANY = '>=any';
-    private const OPERATOR_LESS_ANY = '<any';
-    private const OPERATOR_LESS_OR_EQUAL_ANY = '<=any';
-    private const OPERATOR_EQUAL_ALL = '=all';
-    private const OPERATOR_GREATER_ALL = '>all';
-    private const OPERATOR_GREATER_OR_EQUAL_ALL = '>=all';
-    private const OPERATOR_LESS_ALL = '<all';
-    private const OPERATOR_LESS_OR_EQUAL_ALL = '<=all';
+    private const string OPERATOR_EQUAL = '=';
+    private const string OPERATOR_NOT_EQUAL = '!=';
+    private const string OPERATOR_GREATER = '>';
+    private const string OPERATOR_GREATER_OR_EQUAL = '>=';
+    private const string OPERATOR_LESS = '<';
+    private const string OPERATOR_LESS_OR_EQUAL = '<=';
+    private const string OPERATOR_LIKE = '*';
+    private const string OPERATOR_NOT_LIKE = '!*';
+    private const string OPERATOR_IN_SUB_QUERY = '=s';
+    private const string OPERATOR_NOT_IN_SUB_QUERY = '!=s';
+    private const string OPERATOR_NOT_EQUAL_ANY = '!=any';
+    private const string OPERATOR_GREATER_ANY = '>any';
+    private const string OPERATOR_GREATER_OR_EQUAL_ANY = '>=any';
+    private const string OPERATOR_LESS_ANY = '<any';
+    private const string OPERATOR_LESS_OR_EQUAL_ANY = '<=any';
+    private const string OPERATOR_EQUAL_ALL = '=all';
+    private const string OPERATOR_GREATER_ALL = '>all';
+    private const string OPERATOR_GREATER_OR_EQUAL_ALL = '>=all';
+    private const string OPERATOR_LESS_ALL = '<all';
+    private const string OPERATOR_LESS_OR_EQUAL_ALL = '<=all';
 
     private string $rawKey;
     private mixed $rawValue;

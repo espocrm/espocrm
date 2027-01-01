@@ -37,7 +37,7 @@ use stdClass;
 
 class ConfigDataProvider
 {
-    private const JWKS_CACHE_PERIOD = '10 minutes';
+    private const string JWKS_CACHE_PERIOD = '10 minutes';
 
     private Config|AuthenticationProvider $object;
 

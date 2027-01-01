@@ -45,7 +45,7 @@ use const CURLOPT_USERAGENT;
 
 class GoogleMaps implements Helper
 {
-    private const DEFAULT_SIZE = '400x400';
+    private const string DEFAULT_SIZE = '400x400';
 
     public function __construct(
         private Metadata $metadata,

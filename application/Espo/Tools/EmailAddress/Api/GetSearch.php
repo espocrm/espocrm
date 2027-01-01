@@ -46,7 +46,7 @@ use Espo\Tools\Email\AddressService;
  */
 class GetSearch implements Action
 {
-    private const ADDRESS_MAX_SIZE = 50;
+    private const int ADDRESS_MAX_SIZE = 50;
 
     public function __construct(
         private AddressService $service,

@@ -57,10 +57,10 @@ class DefaultAccessChecker implements
     AccessEntityDeleteChecker,
     AccessEntityStreamChecker
 {
-    private const ATTR_CREATED_BY_ID = Field::CREATED_BY . 'Id';
-    private const ATTR_CREATED_AT = Field::CREATED_AT;
-    private const ATTR_ASSIGNED_USER_ID = Field::ASSIGNED_USER . 'Id';
-    private const ALLOW_DELETE_OWN_CREATED_PERIOD = '24 hours';
+    private const string ATTR_CREATED_BY_ID = Field::CREATED_BY . 'Id';
+    private const string ATTR_CREATED_AT = Field::CREATED_AT;
+    private const string ATTR_ASSIGNED_USER_ID = Field::ASSIGNED_USER . 'Id';
+    private const string ALLOW_DELETE_OWN_CREATED_PERIOD = '24 hours';
 
     public function __construct(
         private AclManager $aclManager,

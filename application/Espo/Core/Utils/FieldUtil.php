@@ -33,12 +33,12 @@ use Espo\ORM\Defs\Params\FieldParam;
 
 class FieldUtil
 {
-    private const PARAM_ACTUAL = 'actual';
-    private const PARAM_NOT_ACTUAL = 'notActual';
-    private const PARAM_NAMING = 'naming';
+    private const string PARAM_ACTUAL = 'actual';
+    private const string PARAM_NOT_ACTUAL = 'notActual';
+    private const string PARAM_NAMING = 'naming';
 
-    private const NAMING_PREFIX = 'prefix';
-    private const NAMING_SUFFIX = 'suffix';
+    private const string NAMING_PREFIX = 'prefix';
+    private const string NAMING_SUFFIX = 'suffix';
 
     /** @var array<string, array<string, string[]>> */
     private $fieldByTypeListCache = [];

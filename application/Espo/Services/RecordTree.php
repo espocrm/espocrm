@@ -59,7 +59,7 @@ use stdClass;
  */
 class RecordTree extends Record
 {
-    private const MAX_DEPTH = 2;
+    private const int MAX_DEPTH = 2;
 
     private ?Entity $seed = null;
 

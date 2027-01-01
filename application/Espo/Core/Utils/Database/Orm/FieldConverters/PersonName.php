@@ -43,9 +43,9 @@ use Espo\ORM\Type\AttributeType;
  */
 class PersonName implements FieldConverter
 {
-    private const FORMAT_LAST_FIRST = 'lastFirst';
-    private const FORMAT_LAST_FIRST_MIDDLE = 'lastFirstMiddle';
-    private const FORMAT_FIRST_MIDDLE_LAST = 'firstMiddleLast';
+    private const string FORMAT_LAST_FIRST = 'lastFirst';
+    private const string FORMAT_LAST_FIRST_MIDDLE = 'lastFirstMiddle';
+    private const string FORMAT_FIRST_MIDDLE_LAST = 'firstMiddleLast';
 
     public function __construct(private Config $config) {}
 

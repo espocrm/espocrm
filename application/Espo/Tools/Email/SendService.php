@@ -77,7 +77,7 @@ use const FILTER_VALIDATE_EMAIL;
  */
 class SendService
 {
-    private const LINK_EMAIL_ADDRESSES = Link::EMAIL_ADDRESSES;
+    private const string LINK_EMAIL_ADDRESSES = Link::EMAIL_ADDRESSES;
 
     /** @var string[] */
     private array $notAllowedStatusList = [

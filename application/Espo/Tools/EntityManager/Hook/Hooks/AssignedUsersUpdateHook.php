@@ -43,12 +43,12 @@ use Espo\Tools\EntityManager\Params;
  */
 class AssignedUsersUpdateHook implements UpdateHook
 {
-    private const PARAM = 'assignedUsers';
-    private const FIELD = Field::ASSIGNED_USERS;
-    private const RELATION_NAME = 'entityUser';
-    private const FIELD_ASSIGNED_USER = Field::ASSIGNED_USER;
+    private const string PARAM = 'assignedUsers';
+    private const string FIELD = Field::ASSIGNED_USERS;
+    private const string RELATION_NAME = 'entityUser';
+    private const string FIELD_ASSIGNED_USER = Field::ASSIGNED_USER;
 
-    private const DEFAULT_MAX_COUNT = 10;
+    private const int DEFAULT_MAX_COUNT = 10;
 
     public function __construct(
         private Metadata $metadata,

@@ -39,7 +39,7 @@ use Espo\Core\Acl\OwnershipOwnChecker;
  */
 class OwnershipChecker implements OwnershipOwnChecker
 {
-    private const ATTR_CREATED_BY_ID = 'createdById';
+    private const string ATTR_CREATED_BY_ID = 'createdById';
 
     public function checkOwn(User $user, Entity $entity): bool
     {

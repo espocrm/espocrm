@@ -40,7 +40,7 @@ use stdClass;
 
 class MetadataService
 {
-    private const ANY_KEY = '__ANY__';
+    private const string ANY_KEY = '__ANY__';
 
     public function __construct(
         private Acl $acl,

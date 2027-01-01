@@ -59,7 +59,7 @@ use RuntimeException;
 
 class Account implements AccountInterface
 {
-    private const PORTION_LIMIT = 10;
+    private const int PORTION_LIMIT = 10;
 
     private User $user;
     private Crypt $crypt;

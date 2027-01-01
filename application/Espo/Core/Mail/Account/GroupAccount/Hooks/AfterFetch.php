@@ -69,8 +69,8 @@ use DateTime;
 
 class AfterFetch implements AfterFetchInterface
 {
-    private const DEFAULT_AUTOREPLY_LIMIT = 5;
-    private const DEFAULT_AUTOREPLY_SUPPRESS_PERIOD = '2 hours';
+    private const int DEFAULT_AUTOREPLY_LIMIT = 5;
+    private const string DEFAULT_AUTOREPLY_SUPPRESS_PERIOD = '2 hours';
 
     public function __construct(
         private EntityManager $entityManager,

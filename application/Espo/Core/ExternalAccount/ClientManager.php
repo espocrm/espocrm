@@ -48,8 +48,8 @@ use RuntimeException;
 
 class ClientManager
 {
-    private const REFRESH_TOKEN_ATTEMPTS_LIMIT = 20;
-    private const REFRESH_TOKEN_ATTEMPTS_PERIOD = '1 day';
+    private const int REFRESH_TOKEN_ATTEMPTS_LIMIT = 20;
+    private const string REFRESH_TOKEN_ATTEMPTS_PERIOD = '1 day';
 
     /** @var array<string, (array<string, mixed> & array{externalAccountEntity: ExternalAccount})> */
     protected $clientMap = [];

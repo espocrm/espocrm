@@ -35,7 +35,7 @@ use RuntimeException;
 
 class MysqlPDOFactory implements PDOFactory
 {
-    private const DEFAULT_CHARSET = 'utf8mb4';
+    private const string DEFAULT_CHARSET = 'utf8mb4';
 
     public function create(DatabaseParams $databaseParams): PDO
     {

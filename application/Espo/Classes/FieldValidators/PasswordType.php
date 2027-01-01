@@ -33,7 +33,7 @@ use stdClass;
 
 class PasswordType
 {
-    private const DEFAULT_MAX_LENGTH = 255;
+    private const int DEFAULT_MAX_LENGTH = 255;
 
     public function rawCheckValid(stdClass $data, string $field): bool
     {

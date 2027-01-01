@@ -43,7 +43,7 @@ use LogicException;
  */
 class MaxCount implements Validator
 {
-    private const MAX_COUNT = 100;
+    private const int MAX_COUNT = 100;
 
     public function __construct(private Config $config) {}
 

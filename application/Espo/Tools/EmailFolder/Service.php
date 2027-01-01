@@ -60,7 +60,7 @@ class Service
         Folder::TRASH,
     ];
 
-    private const FOLDER_MAX_COUNT = 100;
+    private const int FOLDER_MAX_COUNT = 100;
 
     public function __construct(
         private EntityManager $entityManager,

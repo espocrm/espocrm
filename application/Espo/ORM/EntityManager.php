@@ -72,7 +72,7 @@ class EntityManager
     private TransactionManager $transactionManager;
     private Locker $locker;
 
-    private const RDB_MAPPER_NAME = 'RDB';
+    private const string RDB_MAPPER_NAME = 'RDB';
 
     /** @var array<string, Repository<Entity>> */
     private $repositoryHash = [];

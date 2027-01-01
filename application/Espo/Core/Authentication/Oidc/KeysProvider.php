@@ -43,8 +43,8 @@ use stdClass;
 
 class KeysProvider
 {
-    private const CACHE_KEY = 'oidcJwks';
-    private const REQUEST_TIMEOUT = 10;
+    private const string CACHE_KEY = 'oidcJwks';
+    private const int REQUEST_TIMEOUT = 10;
 
     public function __construct(
         private DataCache $dataCache,

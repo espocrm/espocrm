@@ -39,7 +39,7 @@ use Espo\Core\Utils\Crypt;
  */
 class ValueInputFilter implements Filter
 {
-    private const ATTR_VALUE = 'value';
+    private const string ATTR_VALUE = 'value';
 
     public function __construct(private Crypt $crypt) {}
 

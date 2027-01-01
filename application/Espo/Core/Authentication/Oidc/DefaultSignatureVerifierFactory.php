@@ -37,14 +37,14 @@ use RuntimeException;
 
 class DefaultSignatureVerifierFactory implements SignatureVerifierFactory
 {
-    private const RS256 = 'RS256';
-    private const RS384 = 'RS384';
-    private const RS512 = 'RS512';
-    private const HS256 = 'HS256';
-    private const HS384 = 'HS384';
-    private const HS512 = 'HS512';
+    private const string RS256 = 'RS256';
+    private const string RS384 = 'RS384';
+    private const string RS512 = 'RS512';
+    private const string HS256 = 'HS256';
+    private const string HS384 = 'HS384';
+    private const string HS512 = 'HS512';
 
-    private const ALGORITHM_VERIFIER_CLASS_NAME_MAP = [
+    private const array ALGORITHM_VERIFIER_CLASS_NAME_MAP = [
         self::RS256 => Rsa::class,
         self::RS384 => Rsa::class,
         self::RS512 => Rsa::class,

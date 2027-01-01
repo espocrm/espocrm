@@ -38,7 +38,7 @@ use Espo\Entities\Role as RoleEntity;
 
 class DefaultRoleListProvider implements RoleListProvider
 {
-    private const PARAM_BASELINE_ROLE_ID = 'baselineRoleId';
+    private const string PARAM_BASELINE_ROLE_ID = 'baselineRoleId';
 
     public function __construct(
         private User $user,

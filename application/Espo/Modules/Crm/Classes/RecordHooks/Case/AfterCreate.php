@@ -48,9 +48,9 @@ use RuntimeException;
  */
 class AfterCreate implements SaveHook
 {
-    private const EMAIL_REPLY_LEVEL = 3;
-    private const EMAIL_REPLY_LIMIT = 2;
-    private const EMAIL_REPLY_LIMIT_SECOND = 1;
+    private const int EMAIL_REPLY_LEVEL = 3;
+    private const int EMAIL_REPLY_LIMIT = 2;
+    private const int EMAIL_REPLY_LIMIT_SECOND = 1;
 
     public function __construct(
         private EntityManager $entityManager,

@@ -44,10 +44,10 @@ use Monolog\Logger;
 
 class LogLoader
 {
-    private const PATH = 'data/logs/espo.log';
+    private const string PATH = 'data/logs/espo.log';
 
-    private const MAX_FILE_NUMBER = 30;
-    private const DEFAULT_LEVEL = 'WARNING';
+    private const int MAX_FILE_NUMBER = 30;
+    private const string DEFAULT_LEVEL = 'WARNING';
 
     public function __construct(
         private readonly Config $config,

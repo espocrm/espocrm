@@ -43,7 +43,7 @@ use RuntimeException;
 
 class Finder
 {
-    private const LIMIT = 5;
+    private const int LIMIT = 5;
 
     /** @var array<string, ?WhereBuilder<Entity>> */
     private array $whereBuilderMap = [];

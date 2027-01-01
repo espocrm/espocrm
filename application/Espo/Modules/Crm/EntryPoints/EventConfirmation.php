@@ -53,11 +53,11 @@ class EventConfirmation implements EntryPoint
 {
     use NoAuth;
 
-    private const NOTE_TYPE = 'EventConfirmation';
+    private const string NOTE_TYPE = 'EventConfirmation';
 
-    private const ACTION_ACCEPT = 'accept';
-    private const ACTION_DECLINE = 'decline';
-    private const ACTION_TENTATIVE = 'tentative';
+    private const string ACTION_ACCEPT = 'accept';
+    private const string ACTION_DECLINE = 'decline';
+    private const string ACTION_TENTATIVE = 'tentative';
 
     public function __construct(
         private EntityManager $entityManager,

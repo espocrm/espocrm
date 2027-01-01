@@ -65,8 +65,8 @@ use RuntimeException;
 
 class UpcomingService
 {
-    private const UPCOMING_ACTIVITIES_FUTURE_DAYS = 1;
-    private const UPCOMING_ACTIVITIES_TASK_FUTURE_DAYS = 7;
+    private const int UPCOMING_ACTIVITIES_FUTURE_DAYS = 1;
+    private const int UPCOMING_ACTIVITIES_TASK_FUTURE_DAYS = 7;
 
     public function __construct(
         private WhereConverterFactory $whereConverterFactory,
