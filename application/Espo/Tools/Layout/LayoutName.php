@@ -46,12 +46,12 @@ class LayoutName
     public const string MASS_UPDATE = 'massUpdate';
     public const string RELATIONSHIPS = 'relationships';
     public const string DEFAULT_SIDE_PANEL = 'defaultSidePanel';
-    public const string SIDE_PANEL_DETAIL = 'sidePanelsDetail';
-    public const string SIDE_PANEL_EDIT = 'sidePanelsEdit';
-    public const string SIDE_PANEL_DETAIL_SMALL = 'sidePanelsDetailSmall';
-    public const string SIDE_PANEL_EDIT_SMALL = 'sidePanelsEditSmall';
-    public const string BOTTOM_PANEL_DETAIL = 'bottomPanelsDetail';
-    public const string BOTTOM_PANEL_EDIT = 'bottomPanelsEdit';
-    public const string BOTTOM_PANEL_DETAIL_SMALL = 'bottomPanelsDetailSmall';
-    public const string BOTTOM_PANEL_EDIT_SMALL = 'bottomPanelsEditSmall';
+    public const string SIDE_PANELS_DETAIL = 'sidePanelsDetail';
+    public const string SIDE_PANELS_EDIT = 'sidePanelsEdit';
+    public const string SIDE_PANELS_DETAIL_SMALL = 'sidePanelsDetailSmall';
+    public const string SIDE_PANELS_EDIT_SMALL = 'sidePanelsEditSmall';
+    public const string BOTTOM_PANELS_DETAIL = 'bottomPanelsDetail';
+    public const string BOTTOM_PANELS_EDIT = 'bottomPanelsEdit';
+    public const string BOTTOM_PANELS_DETAIL_SMALL = 'bottomPanelsDetailSmall';
+    public const string BOTTOM_PANELS_EDIT_SMALL = 'bottomPanelsEditSmall';
 }

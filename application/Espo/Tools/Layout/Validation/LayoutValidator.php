@@ -57,14 +57,14 @@ class LayoutValidator
         LayoutName::MASS_UPDATE => NameListValidator::class,
         LayoutName::RELATIONSHIPS => RelationshipListValidator::class,
         LayoutName::DEFAULT_SIDE_PANEL => NamedItemListValidator::class,
-        LayoutName::SIDE_PANEL_DETAIL => PanelMapValidator::class,
-        LayoutName::SIDE_PANEL_EDIT => PanelMapValidator::class,
-        LayoutName::SIDE_PANEL_DETAIL_SMALL => PanelMapValidator::class,
-        LayoutName::SIDE_PANEL_EDIT_SMALL => PanelMapValidator::class,
-        LayoutName::BOTTOM_PANEL_DETAIL => PanelMapValidator::class,
-        LayoutName::BOTTOM_PANEL_EDIT => PanelMapValidator::class,
-        LayoutName::BOTTOM_PANEL_DETAIL_SMALL => PanelMapValidator::class,
-        LayoutName::BOTTOM_PANEL_EDIT_SMALL => PanelMapValidator::class,
+        LayoutName::SIDE_PANELS_DETAIL => PanelMapValidator::class,
+        LayoutName::SIDE_PANELS_EDIT => PanelMapValidator::class,
+        LayoutName::SIDE_PANELS_DETAIL_SMALL => PanelMapValidator::class,
+        LayoutName::SIDE_PANELS_EDIT_SMALL => PanelMapValidator::class,
+        LayoutName::BOTTOM_PANELS_DETAIL => PanelMapValidator::class,
+        LayoutName::BOTTOM_PANELS_EDIT => PanelMapValidator::class,
+        LayoutName::BOTTOM_PANELS_DETAIL_SMALL => PanelMapValidator::class,
+        LayoutName::BOTTOM_PANELS_EDIT_SMALL => PanelMapValidator::class,
     ];
 
     public function __construct(

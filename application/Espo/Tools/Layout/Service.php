@@ -91,7 +91,7 @@ class Service
             $result = Json::decode($data);
         }
 
-        if ($result === false && $name === LayoutName::BOTTOM_PANEL_DETAIL) {
+        if ($result === false && $name === LayoutName::BOTTOM_PANELS_DETAIL) {
             return $this->getOriginalBottomPanelsDetail($scope);
         }
 
@@ -167,7 +167,7 @@ class Service
             $data = array_values($data);
         }
 
-        if ($data === false && $name === LayoutName::BOTTOM_PANEL_DETAIL) {
+        if ($data === false && $name === LayoutName::BOTTOM_PANELS_DETAIL) {
             return $this->getForFrontendBottomPanelsDetail($scope);
         }
 
@@ -281,7 +281,7 @@ class Service
 
         $this->layoutManager->resetToDefault($scope, $name);
 
-        if ($name === LayoutName::BOTTOM_PANEL_DETAIL) {
+        if ($name === LayoutName::BOTTOM_PANELS_DETAIL) {
             $this->resetToDefaultBottomPanelsDetail($scope);
         }
 
