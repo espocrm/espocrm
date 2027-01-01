@@ -435,7 +435,6 @@ class EmailTest extends TestCase
         $this->attachmentRepository = $this->createMock(RDBRepository::class);
 
         $entityManager
-            ->expects($this->any())
             ->method('getRDBRepositoryByClass')
             ->willReturnMap([
                 [Attachment::class, $this->attachmentRepository],
@@ -444,7 +443,6 @@ class EmailTest extends TestCase
         $repository = $this->createMock(Database::class);
 
         $entityManager
-            ->expects($this->any())
             ->method('getRepository')
             ->willReturn($repository);
 
@@ -474,7 +472,6 @@ class EmailTest extends TestCase
         $attachment = $this->createMock(Attachment::class);
 
         $attachment
-            ->expects($this->any())
             ->method('getId')
             ->willReturn('Id01');
 

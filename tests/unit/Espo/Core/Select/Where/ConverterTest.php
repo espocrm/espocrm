@@ -83,12 +83,10 @@ class ConverterTest extends TestCase
         $baseQueryBuilder = $this->createMock(BaseQueryBuilder::class);
 
         $entityManager
-            ->expects($this->any())
             ->method('getMetadata')
             ->willReturn($ormMetadata);
 
         $entityManager
-            ->expects($this->any())
             ->method('getQueryBuilder')
             ->willReturn($baseQueryBuilder);
 
@@ -97,12 +95,10 @@ class ConverterTest extends TestCase
         $this->queryBuilder = $this->createMock(QueryBuilder::class);
 
         $randomStringGenerator
-            ->expects($this->any())
             ->method('generate')
             ->willReturn('Random');
 
         $applicationConfig
-            ->expects($this->any())
             ->method('getTimeZone')
             ->willReturn('UTC');
 
@@ -338,7 +334,6 @@ class ConverterTest extends TestCase
         ]);
 
         $this->ormDefs
-            ->expects($this->any())
             ->method('getEntity')
             ->with($this->entityType)
             ->willReturn(

@@ -81,7 +81,6 @@ class MysqlQueryComposerTest extends TestCase
 
         $this->pdo = $this->createMock('MockPDO');
         $this->pdo
-            ->expects($this->any())
             ->method('quote')
             ->willReturnCallback(function() {
                 $args = func_get_args();
@@ -102,14 +101,12 @@ class MysqlQueryComposerTest extends TestCase
         $metadataDataProvider = $this->createMock(MetadataDataProvider::class);
 
         $metadataDataProvider
-            ->expects($this->any())
             ->method('get')
             ->willReturn($ormMetadata);
 
         $this->metadata = new Metadata($metadataDataProvider);
 
         $this->entityFactory
-            ->expects($this->any())
             ->method('create')
             ->willReturnCallback(
                     function () {
@@ -3881,7 +3878,6 @@ class MysqlQueryComposerTest extends TestCase
         $metadataDataProvider = $this->createMock(MetadataDataProvider::class);
 
         $metadataDataProvider
-            ->expects($this->any())
             ->method('get')
             ->willReturn($ormMetadata);
 

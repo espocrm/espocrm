@@ -58,19 +58,16 @@ class ScannerTest extends TestCase
         $query = $this->createMock(Query::class);
 
         $query
-            ->expects($this->any())
             ->method('getFrom')
             ->willReturn($entityType);
 
         $this->queryBuilder
-            ->expects($this->any())
             ->method('build')
             ->willReturn($query);
 
         $this->entity = $this->createMock(Entity::class);
 
         $entityManager
-            ->expects($this->any())
             ->method('getNewEntity')
             ->with($entityType)
             ->willReturn($this->entity);
@@ -105,7 +102,6 @@ class ScannerTest extends TestCase
         ]);
 
         $this->entity
-            ->expects($this->any())
             ->method('hasRelation')
             ->willReturnMap(
                 [
@@ -141,7 +137,6 @@ class ScannerTest extends TestCase
             ->method('distinct');*/
 
         $this->entity
-            ->expects($this->any())
             ->method('getAttributeType')
             ->willReturnMap(
                 [
@@ -151,7 +146,6 @@ class ScannerTest extends TestCase
             );
 
         $this->entity
-            ->expects($this->any())
             ->method('getRelationType')
             ->willReturnMap(
                 [
@@ -161,7 +155,6 @@ class ScannerTest extends TestCase
             );
 
         $this->entity
-            ->expects($this->any())
             ->method('getAttributeParam')
             ->willReturnMap(
 
@@ -184,7 +177,6 @@ class ScannerTest extends TestCase
             ->willReturn($entity);
 
         $entity
-            ->expects($this->any())
             ->method('hasRelation')
             ->willReturnMap(
                 [
@@ -194,7 +186,6 @@ class ScannerTest extends TestCase
             );
 
         $entity
-            ->expects($this->any())
             ->method('getRelationType')
             ->willReturnMap(
                 [

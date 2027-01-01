@@ -40,27 +40,22 @@ class CheckerTest extends TestCase
         $configProvider = $this->createMock(ConfigProvider::class);
 
         $configProvider
-            ->expects($this->any())
             ->method('getStrengthLength')
             ->willReturn(6);
 
         $configProvider
-            ->expects($this->any())
             ->method('getStrengthLetterCount')
             ->willReturn(2);
 
         $configProvider
-            ->expects($this->any())
             ->method('getStrengthNumberCount')
             ->willReturn(1);
 
         $configProvider
-            ->expects($this->any())
             ->method('getStrengthBothCases')
             ->willReturn(true);
 
         $configProvider
-            ->expects($this->any())
             ->method('getStrengthSpecialCharacterCount')
             ->willReturn(1);
 

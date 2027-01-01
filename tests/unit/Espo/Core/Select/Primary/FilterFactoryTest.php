@@ -74,7 +74,6 @@ class FilterFactoryTest extends TestCase
         $entityType = 'Test';
 
         $this->metadata
-            ->expects($this->any())
             ->method('get')
             ->willReturnMap([
                 [['selectDefs', $entityType, 'primaryFilterClassNameMap', $name], null, $className],

@@ -84,7 +84,6 @@ class FilterResolverFactoryTest extends TestCase
     public function testCreatePortal()
     {
         $this->user
-            ->expects($this->any())
             ->method('isPortal')
             ->willReturn(true);
 

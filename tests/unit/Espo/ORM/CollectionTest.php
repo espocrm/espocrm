@@ -55,7 +55,6 @@ class CollectionTest extends TestCase
         $metadataDataProvider = $this->createMock(MetadataDataProvider::class);
 
         $metadataDataProvider
-            ->expects($this->any())
             ->method('get')
             ->willReturn($ormMetadata);
 
@@ -66,7 +65,6 @@ class CollectionTest extends TestCase
         $this->entityManager = $this->createMock(EntityManager::class);
 
         $this->entityManager
-            ->expects($this->any())
             ->method('getDefs')
             ->willReturn($defs);
     }

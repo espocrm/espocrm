@@ -64,12 +64,10 @@ class ValueMapPreparatorTest extends TestCase
         $entity = $this->createMock(Entity::class);
 
         $entity
-            ->expects($this->any())
             ->method('has')
             ->willReturn(true);
 
         $entity
-            ->expects($this->any())
             ->method('get')
             ->willReturnCallback(
                     function ($attribute) {

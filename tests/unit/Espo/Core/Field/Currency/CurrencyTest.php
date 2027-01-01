@@ -164,7 +164,6 @@ class CurrencyTest extends TestCase
         $entity = $this->createMock(Entity::class);
 
         $entity
-            ->expects($this->any())
             ->method('get')
             ->willReturnMap([
                 ['test', 10.0],
@@ -172,7 +171,6 @@ class CurrencyTest extends TestCase
             ]);
 
         $entity
-            ->expects($this->any())
             ->method('has')
             ->willReturnMap([
                 ['test', true],
@@ -192,7 +190,6 @@ class CurrencyTest extends TestCase
         $entity = $this->createMock(Entity::class);
 
         $entity
-            ->expects($this->any())
             ->method('get')
             ->willReturnMap([
                 ['test', 5],
@@ -211,7 +208,6 @@ class CurrencyTest extends TestCase
         $entity = $this->createMock(Entity::class);
 
         $entity
-            ->expects($this->any())
             ->method('get')
             ->willReturnMap([
                 ['test', 5.0],

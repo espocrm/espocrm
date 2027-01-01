@@ -47,7 +47,6 @@ class RequestTest extends TestCase
     protected function createRequest(array $queryParams, array $routeParams = []) : RequestWrapper
     {
         $this->request
-            ->expects($this->any())
             ->method('getQueryParams')
             ->willReturn($queryParams);
 
@@ -119,23 +118,19 @@ class RequestTest extends TestCase
         $body = $this->createMock(StreamInterface::class);
 
         $body
-            ->expects($this->any())
             ->method('getContents')
             ->willReturn($contents);
 
         $this->request
-            ->expects($this->any())
             ->method('getBody')
             ->willReturn($body);
 
         $this->request
-            ->expects($this->any())
             ->method('hasHeader')
             ->with('Content-Type')
             ->willReturn(true);
 
         $this->request
-            ->expects($this->any())
             ->method('getHeader')
             ->with('Content-Type')
             ->willReturn(['application/json']);

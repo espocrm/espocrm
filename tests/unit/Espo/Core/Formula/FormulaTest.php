@@ -138,7 +138,6 @@ class FormulaTest extends TestCase
         }
 
         $entity
-            ->expects($this->any())
             ->method('get')
             ->willReturnMap($map);
     }
@@ -151,7 +150,6 @@ class FormulaTest extends TestCase
         }
 
         $entity
-            ->expects($this->any())
             ->method('getFetched')
             ->willReturnMap($map);
     }
@@ -913,7 +911,6 @@ class FormulaTest extends TestCase
             ->willReturn($parent);
 
         $this->entity
-            ->expects($this->any())
             ->method('hasRelation')
             ->with('parent')
             ->willReturn(true);
@@ -3061,7 +3058,6 @@ class FormulaTest extends TestCase
 
         $config = $this->createMock(Config::class);
         $config
-            ->expects($this->any())
             ->method('get')
             ->willReturnMap([
                 ['timeZone', null, 'UTC']
@@ -3089,7 +3085,6 @@ class FormulaTest extends TestCase
 
         $applicationConfig = $this->createMock(Config\ApplicationConfig::class);
         $applicationConfig
-            ->expects($this->any())
             ->method('getTimeZone')
             ->willReturn('UTC');
 
@@ -3099,7 +3094,6 @@ class FormulaTest extends TestCase
         $user->set('id', '1');
 
         $user
-            ->expects($this->any())
             ->method('get')
             ->willReturnMap([
                 ['id', '1']

@@ -88,7 +88,6 @@ class RunnerTest extends TestCase
             ]);
 
         $this->stepsRunner
-            ->expects($this->any())
             ->method('runPrepare')
             ->willReturnMap([
                 ['8.2', true],
@@ -96,7 +95,6 @@ class RunnerTest extends TestCase
             ]);
 
         $this->stepsRunner
-            ->expects($this->any())
             ->method('runAfterUpgrade')
             ->willReturnMap([
                 ['8.1', true],

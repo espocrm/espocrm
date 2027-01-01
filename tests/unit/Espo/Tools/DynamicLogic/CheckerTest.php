@@ -48,7 +48,6 @@ class CheckerTest extends TestCase
         $entity = $this->createMock(Entity::class);
 
         $entity
-            ->expects($this->any())
             ->method('get')
             ->willReturnCallback(fn ($attribute) => $map[$attribute] ?? null);
 
@@ -1249,7 +1248,7 @@ class CheckerTest extends TestCase
 
         $user = $this->createMock(User::class);
 
-        $user->expects($this->any())
+        $user
             ->method('getId')
             ->willReturn('ID');
 
@@ -1281,7 +1280,7 @@ class CheckerTest extends TestCase
 
         $user = $this->createMock(User::class);
 
-        $user->expects($this->any())
+        $user
             ->method('getTeamIdList')
             ->willReturn(['ID']);
 

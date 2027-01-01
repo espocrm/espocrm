@@ -48,7 +48,6 @@ class TransactionManagerTest extends TestCase
         $composer = $this->createMock(MysqlQueryComposer::class);
 
         $composer
-            ->expects($this->any())
             ->method('composeCreateSavepoint')
             ->willReturnCallback(
                 function ($name) {
@@ -57,7 +56,6 @@ class TransactionManagerTest extends TestCase
             );
 
         $composer
-            ->expects($this->any())
             ->method('composeReleaseSavepoint')
             ->willReturnCallback(
                 function ($name) {
@@ -66,7 +64,6 @@ class TransactionManagerTest extends TestCase
             );
 
         $composer
-            ->expects($this->any())
             ->method('composeRollbackToSavepoint')
             ->willReturnCallback(
                 function ($name) {

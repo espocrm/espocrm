@@ -45,7 +45,6 @@ class StepsProviderTest extends TestCase
             ->willReturn(['V7_5_1', 'V8_0', 'V8_1', 'V8_2', 'V8_2_2']);
 
         $fileManager
-            ->expects($this->any())
             ->method('isFile')
             ->willReturn(true);
 

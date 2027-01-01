@@ -102,7 +102,6 @@ class AddressTest extends \PHPUnit\Framework\TestCase
         $entity = $this->createMock(Entity::class);
 
         $entity
-            ->expects($this->any())
             ->method('get')
             ->willReturnMap([
                 ['addressStreet', 'street'],

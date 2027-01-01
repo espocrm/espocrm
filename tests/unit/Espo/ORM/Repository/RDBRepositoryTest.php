@@ -109,7 +109,6 @@ class RDBRepositoryTest extends TestCase
         $metadataDataProvider = $this->createMock(MetadataDataProvider::class);
 
         $metadataDataProvider
-            ->expects($this->any())
             ->method('get')
             ->willReturn($ormMetadata);
 
@@ -143,7 +142,6 @@ class RDBRepositoryTest extends TestCase
         })();
 
         $collection
-            ->expects($this->any())
             ->method('getIterator')
             ->willReturn(
                 $generator

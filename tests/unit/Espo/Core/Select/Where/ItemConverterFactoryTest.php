@@ -92,7 +92,6 @@ class ItemConverterFactoryTest extends TestCase
         $type = 'someType';
 
         $this->metadata
-            ->expects($this->any())
             ->method('get')
             ->with([
                 'app', 'select', 'whereItemConverterClassNameMap', $type
@@ -149,7 +148,6 @@ class ItemConverterFactoryTest extends TestCase
         $attribute = 'test';
 
         $this->metadata
-            ->expects($this->any())
             ->method('get')
             ->with([
                 'selectDefs', $entityType, 'whereItemConverterClassNameMap', $attribute . '_' . $type

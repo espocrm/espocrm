@@ -107,7 +107,6 @@ class AutoloadTest extends TestCase
             ->willReturn(false);
 
         $this->fileManager
-            ->expects($this->any())
             ->method('isFile')
             ->willReturnMap(
 
@@ -143,7 +142,6 @@ class AutoloadTest extends TestCase
         ];
 
         $this->fileManager
-            ->expects($this->any())
             ->method('getContents')
             ->willReturnMap(
                 [

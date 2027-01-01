@@ -68,7 +68,6 @@ class FactoryTest extends TestCase
         $this->aclManager = $this->createMock(AclManager::class);
 
         $userAclManagerProvider
-            ->expects($this->any())
             ->method('get')
             ->willReturn($this->aclManager);
 
@@ -80,7 +79,6 @@ class FactoryTest extends TestCase
         $this->acl = $this->createMock(Acl::class);
 
         $this->aclManager
-            ->expects($this->any())
             ->method('createUserAcl')
             ->willReturn($this->acl);
     }

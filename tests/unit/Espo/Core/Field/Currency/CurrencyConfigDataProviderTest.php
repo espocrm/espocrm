@@ -107,7 +107,6 @@ class CurrencyConfigDataProviderTest extends TestCase
     public function testCurrencyRate1()
     {
         $this->ratesProvider
-            ->expects($this->any())
             ->method('get')
             ->willReturn([
                 'EUR' => 1.2,
@@ -142,7 +141,6 @@ class CurrencyConfigDataProviderTest extends TestCase
     public function testCurrencyRate2()
     {
         $this->ratesProvider
-            ->expects($this->any())
             ->method('get')
             ->willReturn([
                 'EUR' => 1.2,

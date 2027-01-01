@@ -57,7 +57,6 @@ class CalendarUtilityTest extends TestCase
         $to = DateTime::fromString('2023-01-01 00:00:00');
 
         $this->extractor
-            ->expects($this->any())
             ->method('extractAllDay')
             ->with($this->calendar, $from, $to)
             ->willReturn([
@@ -76,7 +75,6 @@ class CalendarUtilityTest extends TestCase
         $to = DateTime::fromString('2023-01-02 00:00:00');
 
         $this->extractor
-            ->expects($this->any())
             ->method('extract')
             ->with($this->calendar, $from, $to)
             ->willReturn([
@@ -95,7 +93,6 @@ class CalendarUtilityTest extends TestCase
         $to = DateTime::fromString('2023-01-02 00:00:00');
 
         $this->extractor
-            ->expects($this->any())
             ->method('extract')
             ->with($this->calendar, $from, $to)
             ->willReturn([]);
@@ -109,7 +106,6 @@ class CalendarUtilityTest extends TestCase
         $to = DateTime::fromString('2023-01-02 00:00:00');
 
         $this->extractor
-            ->expects($this->any())
             ->method('extract')
             ->with($this->calendar, $from, $to)
             ->willReturn([
@@ -132,7 +128,6 @@ class CalendarUtilityTest extends TestCase
         $to = DateTime::fromString('2023-01-07 00:00:00');
 
         $this->extractor
-            ->expects($this->any())
             ->method('extractAllDay')
             ->with($this->calendar, $from, $to)
             ->willReturn([

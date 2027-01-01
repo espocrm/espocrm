@@ -72,7 +72,7 @@ class DatabaseParamsFactoryTest extends \PHPUnit\Framework\TestCase
     {
         $config = $this->createMock(Config::class);
 
-        $config->expects($this->any())
+        $config
             ->method('get')
             ->willReturnMap([
                 ['database', null, ['d' => 'd']],
