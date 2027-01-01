@@ -30,15 +30,22 @@
 namespace Espo\Tools\Pdf;
 
 use Espo\Entities\Attachment;
+use Espo\Tools\Pdf\Attachment\Relationship;
 
 /**
  * @since 9.2.0
  */
 readonly class AttachmentWrapper
 {
+    /**
+     * @param Attachment $attachment
+     * @param string|null $description
+     * @param Relationship $relationship Since 10.1.12.
+     */
     public function __construct(
         private Attachment $attachment,
         private ?string $description = null,
+        private Relationship $relationship = Relationship::Data,
     ) {}
 
     public function getAttachment(): Attachment
@@ -49,5 +56,13 @@ readonly class AttachmentWrapper
     public function getDescription(): ?string
     {
         return $this->description;
+    }
+
+    /**
+     * @since 10.1.12
+     */
+    public function getRelationship(): Relationship
+    {
+        return $this->relationship;
     }
 }

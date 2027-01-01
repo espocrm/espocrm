@@ -38,6 +38,29 @@ class Data
     /** @var AttachmentWrapper[] */
     private $attachments = [];
 
+    private ?string $additionalXmpRdf = null;
+
+    /**
+     * @since 10.1.12
+     */
+    public function getAdditionalXmpRdf(): ?string
+    {
+        return $this->additionalXmpRdf;
+    }
+
+    /**
+     * Trusted rdf:Description elements to include verbatim in the PDF/A XMP packet.
+     *
+     * @since 10.1.12
+     */
+    public function withAdditionalXmpRdf(string $rdf): self
+    {
+        $obj = clone $this;
+        $obj->additionalXmpRdf = $rdf;
+
+        return $obj;
+    }
+
     public function getAdditionalTemplateData(): stdClass
     {
         return (object) $this->additionalTemplateData;
