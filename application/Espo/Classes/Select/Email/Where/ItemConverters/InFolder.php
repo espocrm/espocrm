@@ -183,7 +183,10 @@ class InFolder implements ItemConverter
     {
         return WhereClause::fromRaw([
             'status' => Email::STATUS_DRAFT,
-            'createdById' => $this->user->getId(),
+            'OR' => [
+                'createdById' => $this->user->getId(),
+                'assignedUserId' => $this->user->getId(),
+            ],
         ]);
     }
 
