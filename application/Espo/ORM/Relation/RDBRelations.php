@@ -108,9 +108,6 @@ class RDBRelations implements Relations
         return array_key_exists($relation, $this->setData);
     }
 
-    /**
-     * @return Entity|null
-     */
     public function getSet(string $relation): Entity|null
     {
         if (!array_key_exists($relation, $this->setData)) {
@@ -129,9 +126,6 @@ class RDBRelations implements Relations
         $this->data[$relation] = $related;
     }
 
-    /**
-     * @param Entity|null $related
-     */
     public function set(string $relation, Entity|null $related): void
     {
         if (!$this->entity) {
@@ -212,7 +206,6 @@ class RDBRelations implements Relations
     }
 
     /**
-     * @param string $relation
      * @return Entity|EntityCollection<Entity>|null
      */
     private function get(string $relation): Entity|EntityCollection|null

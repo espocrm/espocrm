@@ -190,10 +190,6 @@ class CollaboratorsUpdateHook implements UpdateHook
         ]);
     }
 
-    /**
-     * @param string $entityType
-     * @return bool
-     */
     private function isEnabledByDefault(string $entityType): bool
     {
         return in_array($entityType, $this->enabledByDefaultEntityTypeList);

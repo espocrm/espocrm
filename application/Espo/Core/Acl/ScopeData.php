@@ -152,7 +152,6 @@ class ScopeData
      * Create from a raw table value.
      *
      * @param stdClass|bool $raw
-     * @return self
      */
     public static function fromRaw($raw): self
     {

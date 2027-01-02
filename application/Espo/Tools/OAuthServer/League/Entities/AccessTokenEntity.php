@@ -54,7 +54,6 @@ class AccessTokenEntity implements AccessTokenEntityInterface
 
     /**
      * @inheritDoc
-     * @return void
      */
     public function setPrivateKey(CryptKeyInterface $privateKey): void
     {}

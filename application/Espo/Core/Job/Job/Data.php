@@ -49,7 +49,6 @@ class Data
      * Create an instance.
      *
      * @param stdClass|array<string, mixed>|null $data Raw data.
-     * @return self
      */
     public static function create($data = null): self
     {

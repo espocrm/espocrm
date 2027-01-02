@@ -45,7 +45,6 @@ class LayoutRecord extends Entity
     }
 
     /**
-     * @param string $name
      * @since 11.0.0
      */
     public function setName(string $name): self

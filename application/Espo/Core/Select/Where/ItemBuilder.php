@@ -97,7 +97,6 @@ class ItemBuilder
      * Set nested where item list.
      *
      * @param Item[] $itemList
-     * @return self
      */
     public function setItemList(array $itemList): self
     {

@@ -318,9 +318,6 @@ class Service implements Crud,
         $loadProcessor->process($entity);
     }
 
-    /**
-     * @param Entity $entity
-     */
     private function loadListAdditionalFields(Entity $entity, ?SearchParams $searchParams = null): void
     {
         $params = new FieldLoaderParams();

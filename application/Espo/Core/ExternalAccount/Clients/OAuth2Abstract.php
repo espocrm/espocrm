@@ -161,7 +161,6 @@ abstract class OAuth2Abstract implements IClient
      *   expiresAt?: ?string,
      *   refreshToken?: ?string
      * } $data
-     * @return void
      * @throws Error
      */
     protected function afterTokenRefreshed(array $data): void

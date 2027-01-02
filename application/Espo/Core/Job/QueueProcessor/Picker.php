@@ -43,7 +43,6 @@ class Picker
     ) {}
 
     /**
-     * @param Params $params
      * @return iterable<Job>
      */
     public function pick(Params $params): iterable

@@ -90,7 +90,6 @@ class Comparison implements WhereItem
      *
      * @param Expression $argument1 An expression.
      * @param Expression|Select|string|int|float|bool|null $argument2 A scalar, expression or sub-query.
-     * @return self
      */
     public static function equal(
         Expression $argument1,
@@ -105,7 +104,6 @@ class Comparison implements WhereItem
      *
      * @param Expression $argument1 An expression.
      * @param Expression|Select|string|int|float|bool|null $argument2 A scalar, expression or sub-query.
-     * @return self
      */
     public static function notEqual(
         Expression $argument1,
@@ -120,7 +118,6 @@ class Comparison implements WhereItem
      *
      * @param Expression $subject What to test.
      * @param Expression|string $pattern A pattern.
-     * @return self
      */
     public static function like(Expression $subject, Expression|string $pattern): self
     {
@@ -132,7 +129,6 @@ class Comparison implements WhereItem
      *
      * @param Expression $subject What to test.
      * @param Expression|string $pattern A pattern.
-     * @return self
      */
     public static function notLike(Expression $subject, Expression|string $pattern): self
     {
@@ -144,7 +140,6 @@ class Comparison implements WhereItem
      *
      * @param Expression $argument1 An expression.
      * @param Expression|Select|string|int|float $argument2 A scalar, expression or sub-query.
-     * @return self
      */
     public static function greater(Expression $argument1, Expression|Select|string|int|float $argument2): self
     {
@@ -156,7 +151,6 @@ class Comparison implements WhereItem
      *
      * @param Expression $argument1 An expression.
      * @param Expression|Select|string|int|float $argument2 A scalar, expression or sub-query.
-     * @return self
      */
     public static function greaterOrEqual(Expression $argument1, Expression|Select|string|int|float $argument2): self
     {
@@ -168,7 +162,6 @@ class Comparison implements WhereItem
      *
      * @param Expression $argument1 An expression.
      * @param Expression|Select|string|int|float $argument2 A scalar, expression or sub-query.
-     * @return self
      */
     public static function less(Expression $argument1, Expression|Select|string|int|float $argument2): self
     {
@@ -180,7 +173,6 @@ class Comparison implements WhereItem
      *
      * @param Expression $argument1 An expression.
      * @param Expression|Select|string|int|float $argument2 A scalar, expression or sub-query.
-     * @return self
      */
     public static function lessOrEqual(Expression $argument1, Expression|Select|string|int|float $argument2): self
     {
@@ -192,7 +184,6 @@ class Comparison implements WhereItem
      *
      * @param Expression $subject What to test.
      * @param Select|scalar[] $set A set of values. A select query or array of scalars.
-     * @return self
      */
     public static function in(Expression $subject, Select|array $set): self
     {
@@ -208,7 +199,6 @@ class Comparison implements WhereItem
      *
      * @param Expression $subject What to test.
      * @param Select|scalar[] $set A set of values. A select query or array of scalars.
-     * @return self
      */
     public static function notIn(Expression $subject, Select|array $set): self
     {
@@ -224,7 +214,6 @@ class Comparison implements WhereItem
      *
      * @param Expression $argument An expression.
      * @param Select $subQuery A sub-query.
-     * @return self
      */
     public static function notEqualAny(Expression $argument, Select $subQuery): self
     {
@@ -236,7 +225,6 @@ class Comparison implements WhereItem
      *
      * @param Expression $argument An expression.
      * @param Select $subQuery A sub-query.
-     * @return self
      */
     public static function greaterAny(Expression $argument, Select $subQuery): self
     {
@@ -248,7 +236,6 @@ class Comparison implements WhereItem
      *
      * @param Expression $argument An expression.
      * @param Select $subQuery A sub-query.
-     * @return self
      */
     public static function lessAny(Expression $argument, Select $subQuery): self
     {
@@ -260,7 +247,6 @@ class Comparison implements WhereItem
      *
      * @param Expression $argument An expression.
      * @param Select $subQuery A sub-query.
-     * @return self
      */
     public static function greaterOrEqualAny(Expression $argument, Select $subQuery): self
     {
@@ -272,7 +258,6 @@ class Comparison implements WhereItem
      *
      * @param Expression $argument An expression.
      * @param Select $subQuery A sub-query.
-     * @return self
      */
     public static function lessOrEqualAny(Expression $argument, Select $subQuery): self
     {
@@ -284,7 +269,6 @@ class Comparison implements WhereItem
      *
      * @param Expression $argument An expression.
      * @param Select $subQuery A sub-query.
-     * @return self
      */
     public static function equalAll(Expression $argument, Select $subQuery): self
     {
@@ -296,7 +280,6 @@ class Comparison implements WhereItem
      *
      * @param Expression $argument An expression.
      * @param Select $subQuery A sub-query.
-     * @return self
      */
     public static function greaterAll(Expression $argument, Select $subQuery): self
     {
@@ -308,7 +291,6 @@ class Comparison implements WhereItem
      *
      * @param Expression $argument An expression.
      * @param Select $subQuery A sub-query.
-     * @return self
      */
     public static function lessAll(Expression $argument, Select $subQuery): self
     {
@@ -320,7 +302,6 @@ class Comparison implements WhereItem
      *
      * @param Expression $argument An expression.
      * @param Select $subQuery A sub-query.
-     * @return self
      */
     public static function greaterOrEqualAll(Expression $argument, Select $subQuery): self
     {
@@ -332,7 +313,6 @@ class Comparison implements WhereItem
      *
      * @param Expression $argument An expression.
      * @param Select $subQuery A sub-query.
-     * @return self
      */
     public static function lessOrEqualAll(Expression $argument, Select $subQuery): self
     {

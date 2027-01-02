@@ -259,7 +259,6 @@ class Params
 
     /**
      * @param string[] $fieldList
-     * @return self
      */
     public function withDefaultFieldList(?array $fieldList = null): self
     {

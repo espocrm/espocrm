@@ -189,7 +189,6 @@ class Applier
 
     /**
      * @param string[] $fieldList
-     * @param ?WhereItem $fullTextWhere
      */
     private function prepareFilterData(
         string $filter,

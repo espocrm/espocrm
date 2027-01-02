@@ -40,7 +40,6 @@ readonly class AttachmentContainer
     /**
      * Important: Use named parameters. Parameter order backward compatibility is not guaranteed.
      *
-     * @param Attachment $attachment
      * @param array<string, string> $contentTypeParams
      */
     public function __construct(

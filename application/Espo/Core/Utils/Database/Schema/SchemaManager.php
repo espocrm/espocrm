@@ -225,7 +225,6 @@ class SchemaManager
 
     /**
      * @param string[] $queries
-     * @return bool
      */
     private function runSql(array $queries): bool
     {

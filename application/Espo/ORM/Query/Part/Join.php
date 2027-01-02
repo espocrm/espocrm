@@ -148,8 +148,6 @@ class Join
     /**
      * Get a join type.
      *
-     * @return JoinType|null
-     *
      * @since 9.2.0
      */
     public function getType(): ?JoinType

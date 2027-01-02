@@ -35,7 +35,6 @@ namespace Espo\Tools\LinkManager;
 readonly class LinkCreateParams
 {
     /**
-     * @param string $foreignLink
      * @param ?string $foreignEntityType Null only for children-to-parent.
      * @param ?string $relationName Only for many-to-many. If not specified, it's generated from entity type names.
      * @param ?string[] $parentEntityTypeList Only for children-to-parent.

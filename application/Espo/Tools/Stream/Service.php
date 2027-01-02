@@ -1321,7 +1321,6 @@ class Service
     }
 
     /**
-     * @param Entity $entity
      * @return ?array<string, mixed>
      */
     private function getStatusUpdateDate(Entity $entity): ?array

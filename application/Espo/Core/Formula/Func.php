@@ -41,7 +41,6 @@ interface Func
     /**
      * Process.
      *
-     * @param EvaluatedArgumentList $arguments
      * @throws Error
      */
     public function process(EvaluatedArgumentList $arguments): mixed;

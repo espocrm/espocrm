@@ -337,7 +337,6 @@ class Extractor
     }
 
     /**
-     * @param DateTime $pointer
      * @param WorkingDate[] $dateList
      */
     private function findInDateList(DateTime $pointer, array $dateList): ?WorkingDate
@@ -362,7 +361,6 @@ class Extractor
     }
 
     /**
-     * @param DateTime $pointer
      * @param WorkingWeekday[] $dayList
      */
     private function findInWeekdayList(DateTime $pointer, array $dayList): ?WorkingWeekday

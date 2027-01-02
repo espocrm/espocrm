@@ -130,10 +130,6 @@ class Language
     /**
      * Translate a label.
      *
-     * @param string $label
-     * @param string $category
-     * @param string $scope
-     * @return string
      */
     public function translateLabel(string $label, string $category = 'labels', string $scope = 'Global'): string
     {
@@ -388,8 +384,6 @@ class Language
     /**
      * Remove a label.
      *
-     * @param string $scope
-     * @param string $category
      * @param string|string[] $name
      */
     public function delete(string $scope, string $category, $name): void

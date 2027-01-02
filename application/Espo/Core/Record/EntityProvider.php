@@ -70,7 +70,6 @@ class EntityProvider
     /**
      * Fetch an entity by an entity type.
      *
-     * @return Entity
      * @throws NotFound
      * @throws Forbidden
      * @since 9.0.0

@@ -47,14 +47,8 @@ interface Relations
      */
     public function resetAll(): void;
 
-    /**
-     * @param Entity|null $related
-     */
     public function setLoaded(string $relation, Entity|null $related): void;
 
-    /**
-     * @param Entity|null $related
-     */
     public function set(string $relation, Entity|null $related): void;
 
     /**
@@ -65,7 +59,6 @@ interface Relations
     /**
      * Get set (updated) record or records.
      *
-     * @return Entity|null
      */
     public function getSet(string $relation): Entity|null;
 

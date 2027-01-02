@@ -122,7 +122,6 @@ class Sender
     }
 
     /**
-     * @return string
      * @throws Error
      */
     private function getUrl(Webhook $webhook): string

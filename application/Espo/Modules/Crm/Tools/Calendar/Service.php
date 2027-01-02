@@ -739,7 +739,6 @@ class Service
 
     /**
      * @param string[] $teamIdList
-     * @param FetchParams $fetchParams
      * @return NonWorkingRange[]
      */
     private function fetchWorkingRangeListForTeams(array $teamIdList, FetchParams $fetchParams): array

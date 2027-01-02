@@ -59,9 +59,6 @@ class EmptyRelations implements Relations
         $this->data[$relation] = $related;
     }
 
-    /**
-     * @param Entity|null $related
-     */
     public function set(string $relation, Entity|null $related): void
     {
         $this->setData[$relation] = $related;
@@ -72,9 +69,6 @@ class EmptyRelations implements Relations
         return array_key_exists($relation, $this->setData);
     }
 
-    /**
-     * @return Entity|null
-     */
     public function getSet(string $relation): Entity|null
     {
         if (!array_key_exists($relation, $this->setData)) {

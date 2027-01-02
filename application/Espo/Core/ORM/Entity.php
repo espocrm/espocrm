@@ -130,7 +130,6 @@ class Entity extends BaseEntity
     }
 
     /**
-     * @param string $link
      * @return ?array{
      *     orderBy: string|array<int, array{string, string}>|null,
      *     order: ?string,

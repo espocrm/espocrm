@@ -71,7 +71,6 @@ class RetrieveType extends BaseFunction
     }
 
     /**
-     * @param string $path
      * @return string[]
      */
     private function splitPath(string $path): array

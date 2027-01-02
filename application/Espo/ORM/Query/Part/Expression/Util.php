@@ -58,7 +58,6 @@ class Util
     /**
      * Stringify an argument.
      *
-     * @param Expression|bool|int|float|string|null $argument
      */
     public static function stringifyArgument(Expression|bool|int|float|string|null $argument): string
     {

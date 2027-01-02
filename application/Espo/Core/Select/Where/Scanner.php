@@ -121,7 +121,6 @@ class Scanner
 
     /**
      * Checks whether the attribute is present. Sub-queries are not checked.
-     * @return bool
      * @since 10.1.5
      */
     public function hasAttribute(Item $item, string $attribute): bool
