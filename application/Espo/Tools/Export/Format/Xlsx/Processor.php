@@ -40,7 +40,7 @@ use Psr\Http\Message\StreamInterface;
 
 class Processor implements ProcessorInterface
 {
-    private const PARAM_LITE = 'lite';
+    private const string PARAM_LITE = 'lite';
 
     public function __construct(
         private PhpSpreadsheetProcessor $phpSpreadsheetProcessor,

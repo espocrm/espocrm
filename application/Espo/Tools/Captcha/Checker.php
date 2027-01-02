@@ -39,9 +39,9 @@ use RuntimeException;
 
 class Checker
 {
-    private const URL = 'https://www.google.com/recaptcha/api/siteverify';
-    private const SCORE_THRESHOLD = 0.2;
-    private const TIMEOUT = 20;
+    private const string URL = 'https://www.google.com/recaptcha/api/siteverify';
+    private const float SCORE_THRESHOLD = 0.2;
+    private const int TIMEOUT = 20;
 
     public function __construct(
         private EntityManager $entityManager,

@@ -69,9 +69,9 @@ use RuntimeException;
 
 class PhpSpreadsheetProcessor implements ProcessorInterface
 {
-    private const FORMAT = 'xlsx';
-    private const PARAM_RECORD_LINKS = 'recordLinks';
-    private const PARAM_TITLE = 'title';
+    private const string FORMAT = 'xlsx';
+    private const string PARAM_RECORD_LINKS = 'recordLinks';
+    private const string PARAM_TITLE = 'title';
 
     /** @var array<string, CellValuePreparator> */
     private array $preparatorsCache = [];

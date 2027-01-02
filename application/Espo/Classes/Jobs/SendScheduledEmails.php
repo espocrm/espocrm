@@ -54,7 +54,7 @@ use RuntimeException;
  */
 class SendScheduledEmails implements JobDataLess
 {
-    private const BATCH_COUNT = 10;
+    private const int BATCH_COUNT = 10;
 
     public function __construct(
         private EntityManager $entityManager,

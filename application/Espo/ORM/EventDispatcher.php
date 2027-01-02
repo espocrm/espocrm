@@ -39,7 +39,7 @@ class EventDispatcher
     /** @var array{'metadataUpdate': Closure[]} */
     private array $data;
 
-    private const METADATA_UPDATE = 'metadataUpdate';
+    private const string METADATA_UPDATE = 'metadataUpdate';
 
     public function __construct()
     {

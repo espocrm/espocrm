@@ -39,7 +39,7 @@ use Espo\Core\Utils\Crypt;
  */
 class GeneralFilter implements Filter
 {
-    private const ATTR_CLIENT_SECRET = 'clientSecret';
+    private const string ATTR_CLIENT_SECRET = 'clientSecret';
 
     public function __construct(private Crypt $crypt) {}
 

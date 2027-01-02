@@ -44,8 +44,8 @@ use Espo\Tools\Stream\Service as StreamService;
  */
 class Contacts implements AfterSave
 {
-    private const ATTR_CONTACT_ID = 'contactId';
-    private const RELATION_CONTACTS = 'contacts';
+    private const string ATTR_CONTACT_ID = 'contactId';
+    private const string RELATION_CONTACTS = 'contacts';
 
     public function __construct(
         private EntityManager $entityManager,

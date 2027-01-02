@@ -44,7 +44,7 @@ use Espo\ORM\EntityManager;
  */
 class BeforeSave implements SaveHook
 {
-    private const WEBHOOK_MAX_COUNT_PER_USER = 50;
+    private const int WEBHOOK_MAX_COUNT_PER_USER = 50;
 
     /** @var string[] */
     private $eventTypeList = [

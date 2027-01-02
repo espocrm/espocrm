@@ -46,10 +46,10 @@ use Espo\Repositories\User as UserRepository;
 
 class Helper
 {
-    private const ATTR_ASSIGNED_USER_ID = Field::ASSIGNED_USER . 'Id';
-    private const FIELD_TEAMS = Field::TEAMS;
-    private const FIELD_ASSIGNED_USERS = Field::ASSIGNED_USERS;
-    private const FIELD_COLLABORATORS = Field::COLLABORATORS;
+    private const string ATTR_ASSIGNED_USER_ID = Field::ASSIGNED_USER . 'Id';
+    private const string FIELD_TEAMS = Field::TEAMS;
+    private const string FIELD_ASSIGNED_USERS = Field::ASSIGNED_USERS;
+    private const string FIELD_COLLABORATORS = Field::COLLABORATORS;
 
     public function __construct(
         private EntityManager $entityManager,

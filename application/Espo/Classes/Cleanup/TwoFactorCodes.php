@@ -41,7 +41,7 @@ use DateTime;
 
 class TwoFactorCodes implements Cleanup
 {
-    private const PERIOD = '5 days';
+    private const string PERIOD = '5 days';
 
     private $config;
 

@@ -37,8 +37,8 @@ use Espo\ORM\Entity;
 
 class DateCompleted
 {
-    private const FIELD_DATE_COMPLETED = 'dateCompleted';
-    private const FIELD_STATUS = 'status';
+    private const string FIELD_DATE_COMPLETED = 'dateCompleted';
+    private const string FIELD_STATUS = 'status';
 
     public function __construct(
         private Metadata $metadata,

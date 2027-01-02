@@ -53,11 +53,11 @@ use stdClass;
  */
 class Queue
 {
-    private const EVENT_PORTION_SIZE = 20;
-    private const PORTION_SIZE = 20;
-    private const BATCH_SIZE = 50;
-    private const MAX_ATTEMPT_NUMBER = 4;
-    private const FAIL_ATTEMPT_PERIOD = '10 minutes';
+    private const int EVENT_PORTION_SIZE = 20;
+    private const int PORTION_SIZE = 20;
+    private const int BATCH_SIZE = 50;
+    private const int MAX_ATTEMPT_NUMBER = 4;
+    private const string FAIL_ATTEMPT_PERIOD = '10 minutes';
 
     public function __construct(
         private Sender $sender,

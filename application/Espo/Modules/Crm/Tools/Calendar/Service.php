@@ -74,7 +74,7 @@ use RuntimeException;
 
 class Service
 {
-    private const BUSY_RANGES_MAX_RANGE_DAYS = 20;
+    private const int BUSY_RANGES_MAX_RANGE_DAYS = 20;
     /** @var array<string, string[]> */
     private array $entityTypeCanceledStatusListCacheMap = [];
 

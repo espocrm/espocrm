@@ -41,21 +41,21 @@ use RuntimeException;
 
 class Rsa implements SignatureVerifier
 {
-    private const SUPPORTED_ALGORITHM_LIST = [
+    private const array SUPPORTED_ALGORITHM_LIST = [
         self::RS256,
         self::RS384,
         self::RS512,
     ];
 
-    private const ALGORITHM_MAP = [
+    private const array ALGORITHM_MAP = [
         self::RS256 => 'SHA256',
         self::RS384 => 'SHA384',
         self::RS512 => 'SHA512',
     ];
 
-    private const RS256 = 'RS256';
-    private const RS384 = 'RS384';
-    private const RS512 = 'RS512';
+    private const string RS256 = 'RS256';
+    private const string RS384 = 'RS384';
+    private const string RS512 = 'RS512';
 
     private string $algorithm;
     /** @var Key[] */

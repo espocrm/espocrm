@@ -44,7 +44,7 @@ use RuntimeException;
  */
 class LinkMultipleSaver
 {
-    private const RELATE_OPTION = 'linkMultiple';
+    private const string RELATE_OPTION = 'linkMultiple';
 
     public function __construct(private EntityManager $entityManager)
     {}

@@ -45,8 +45,8 @@ class DefaultAssignmentNotificator implements AssignmentNotificator
 {
     public const OPTION_FORCE_ASSIGNED_USER = 'forceAssignedUser';
 
-    private const FIELD_ASSIGNED_USERS = Field::ASSIGNED_USERS;
-    private const ATTR_ASSIGNED_USER_ID = 'assignedUserId';
+    private const string FIELD_ASSIGNED_USERS = Field::ASSIGNED_USERS;
+    private const string ATTR_ASSIGNED_USER_ID = 'assignedUserId';
 
     public function __construct(
         protected User $user,

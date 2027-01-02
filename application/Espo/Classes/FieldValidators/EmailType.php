@@ -39,8 +39,8 @@ use stdClass;
 
 class EmailType
 {
-    private const DEFAULT_MAX_LENGTH = 255;
-    private const MAX_COUNT = 10;
+    private const int DEFAULT_MAX_LENGTH = 255;
+    private const int MAX_COUNT = 10;
 
     public function __construct(
         private Metadata $metadata,

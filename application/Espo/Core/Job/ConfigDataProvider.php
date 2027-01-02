@@ -33,7 +33,7 @@ use Espo\Core\Utils\Config;
 
 class ConfigDataProvider
 {
-    private const MAX_PORTION = 15;
+    private const int MAX_PORTION = 15;
 
     public function __construct(
         private Config $config,

@@ -40,7 +40,7 @@ use Espo\Tools\EntityManager\Params;
  */
 class StreamUpdateHook implements UpdateHook
 {
-    private const PARAM = EntityTypeUpdateParams::STREAM;
+    private const string PARAM = EntityTypeUpdateParams::STREAM;
 
     public function __construct(
         private DataManager $dataManager,

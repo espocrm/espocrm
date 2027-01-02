@@ -81,8 +81,8 @@ class Cleanup implements JobDataLess
     private string $cleanupBackupPeriod = '2 month';
     private string $cleanupDeletedRecordsPeriod = '2 months';
 
-    private const LIMIT = 5000;
-    private const SCHEDULED_JOB_LOG_LIMIT = 10;
+    private const int LIMIT = 5000;
+    private const int SCHEDULED_JOB_LOG_LIMIT = 10;
 
     public function __construct(
         private Config $config,

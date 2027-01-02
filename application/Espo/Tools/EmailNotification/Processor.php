@@ -65,10 +65,10 @@ use Throwable;
 
 class Processor
 {
-    private const HOURS_THRESHOLD = 5;
-    private const PROCESS_MAX_COUNT = 200;
+    private const int HOURS_THRESHOLD = 5;
+    private const int PROCESS_MAX_COUNT = 200;
 
-    private const TYPE_STATUS = 'Status';
+    private const string TYPE_STATUS = 'Status';
 
     private ?Htmlizer $htmlizer = null;
 

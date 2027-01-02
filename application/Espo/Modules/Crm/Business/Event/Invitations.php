@@ -62,8 +62,8 @@ use DateTime;
  */
 class Invitations
 {
-    private const TYPE_INVITATION = 'invitation';
-    private const TYPE_CANCELLATION = 'cancellation';
+    private const string TYPE_INVITATION = 'invitation';
+    private const string TYPE_CANCELLATION = 'cancellation';
 
     /**
      * Some dependencies are unused to keep backward compatibility.

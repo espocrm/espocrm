@@ -40,7 +40,7 @@ use Espo\ORM\Repository\Option\SaveOptions;
  */
 class ClearCache implements AfterSave
 {
-    private const CACHE_KEY_PREFIX = 'leadCaptureForm';
+    private const string CACHE_KEY_PREFIX = 'leadCaptureForm';
 
     public function __construct(
         private DataCache $dataCache,

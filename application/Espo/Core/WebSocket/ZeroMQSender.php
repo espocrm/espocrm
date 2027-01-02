@@ -36,7 +36,7 @@ use ZMQ;
 
 class ZeroMQSender implements Sender
 {
-    private const DSN = 'tcp://localhost:5555';
+    private const string DSN = 'tcp://localhost:5555';
 
     public function __construct(private Config $config)
     {}

@@ -42,7 +42,7 @@ use RuntimeException;
 
 class CustomLayoutService
 {
-    private const TYPE_LIST = 'list';
+    private const string TYPE_LIST = 'list';
 
     public function __construct(
         private Metadata $metadata,

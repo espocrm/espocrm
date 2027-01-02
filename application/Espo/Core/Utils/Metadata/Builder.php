@@ -104,7 +104,7 @@ class Builder
         ['clientDefs', self::ANY_KEY, 'modalEditActionList'],
     ];
 
-    private const ANY_KEY = '__ANY__';
+    private const string ANY_KEY = '__ANY__';
 
     public function __construct(private ResourceReader $resourceReader) {}
 

@@ -47,8 +47,8 @@ use stdClass;
 
 class ReactionStreamService
 {
-    private const MAX_NOTE_COUNT = 100;
-    private const MAX_PERIOD = '2 hours';
+    private const int MAX_NOTE_COUNT = 100;
+    private const string MAX_PERIOD = '2 hours';
 
     public function __construct(
         private EntityManager $entityManager,

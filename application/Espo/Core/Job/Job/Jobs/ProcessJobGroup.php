@@ -36,7 +36,7 @@ use Espo\Core\Job\JobManager;
 
 class ProcessJobGroup implements Job
 {
-    private const PORTION_NUMBER = 100;
+    private const int PORTION_NUMBER = 100;
 
     public function __construct(
         private JobManager $jobManager,

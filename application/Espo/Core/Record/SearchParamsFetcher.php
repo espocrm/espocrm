@@ -42,7 +42,7 @@ use JsonException;
 
 class SearchParamsFetcher
 {
-    private const MAX_SIZE_LIMIT = 200;
+    private const int MAX_SIZE_LIMIT = 200;
 
     public function __construct(
         private Config $config,

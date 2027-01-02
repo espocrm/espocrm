@@ -42,9 +42,9 @@ use stdClass;
  */
 class LinkMultipleType
 {
-    private const COLUMN_TYPE_ENUM = 'enum';
-    private const COLUMN_TYPE_VARCHAR = 'varchar';
-    private const COLUMN_TYPE_BOOL = 'bool';
+    private const string COLUMN_TYPE_ENUM = 'enum';
+    private const string COLUMN_TYPE_VARCHAR = 'varchar';
+    private const string COLUMN_TYPE_BOOL = 'bool';
 
     public function __construct(private Metadata $metadata, private Defs $defs)
     {}

@@ -33,7 +33,7 @@ use SensitiveParameter;
 
 class Checker
 {
-    private const SPECIAL_CHARACTERS = "'-!\"#$%&()*,./:;?@[]^_`{|}~+<=>";
+    private const string SPECIAL_CHARACTERS = "'-!\"#$%&()*,./:;?@[]^_`{|}~+<=>";
 
     public function __construct(
         private ConfigProvider $configProvider,

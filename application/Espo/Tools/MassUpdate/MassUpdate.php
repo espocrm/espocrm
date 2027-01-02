@@ -47,7 +47,7 @@ use RuntimeException;
  */
 class MassUpdate
 {
-    private const ACTION = 'massUpdate';
+    private const string ACTION = 'massUpdate';
 
     public function __construct(
         private MassActionFactory $massActionFactory,

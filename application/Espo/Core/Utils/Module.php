@@ -36,7 +36,7 @@ use Espo\Core\Utils\File\Manager as FileManager;
  */
 class Module
 {
-    private const DEFAULT_ORDER = 11;
+    private const int DEFAULT_ORDER = 11;
 
     /** @var ?array<string, array<string, mixed>> */
     private $data = null;

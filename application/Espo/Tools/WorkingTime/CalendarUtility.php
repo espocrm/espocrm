@@ -35,8 +35,8 @@ use InvalidArgumentException;
 
 class CalendarUtility
 {
-    private const MAX_FIND_DAYS_PERIOD = 200;
-    private const MAX_YEARS_PERIOD = 2;
+    private const int MAX_FIND_DAYS_PERIOD = 200;
+    private const int MAX_YEARS_PERIOD = 2;
 
     private Calendar $calendar;
     private Extractor $extractor;

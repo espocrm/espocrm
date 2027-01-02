@@ -43,12 +43,12 @@ use Espo\Entities\User;
  */
 class DefaultOwnershipChecker implements OwnershipOwnChecker, OwnershipTeamChecker, OwnershipSharedChecker
 {
-    private const ATTR_CREATED_BY_ID = Field::CREATED_BY . 'Id';
-    private const ATTR_ASSIGNED_USER_ID = Field::ASSIGNED_USER . 'Id';
-    private const ATTR_ASSIGNED_TEAMS_IDS = Field::TEAMS . 'Ids';
-    private const FIELD_TEAMS = Field::TEAMS;
-    private const FIELD_ASSIGNED_USERS = Field::ASSIGNED_USERS;
-    private const FIELD_COLLABORATORS = Field::COLLABORATORS;
+    private const string ATTR_CREATED_BY_ID = Field::CREATED_BY . 'Id';
+    private const string ATTR_ASSIGNED_USER_ID = Field::ASSIGNED_USER . 'Id';
+    private const string ATTR_ASSIGNED_TEAMS_IDS = Field::TEAMS . 'Ids';
+    private const string FIELD_TEAMS = Field::TEAMS;
+    private const string FIELD_ASSIGNED_USERS = Field::ASSIGNED_USERS;
+    private const string FIELD_COLLABORATORS = Field::COLLABORATORS;
 
     public function checkOwn(User $user, Entity $entity): bool
     {

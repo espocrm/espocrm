@@ -53,8 +53,8 @@ class EmailAddress extends Database implements
     use Di\AclManagerSetter;
     use Di\ConfigSetter;
 
-    private const LOOKUP_SMALL_MAX_SIZE = 20;
-    private const LOOKUP_MAX_SIZE = 50;
+    private const int LOOKUP_SMALL_MAX_SIZE = 20;
+    private const int LOOKUP_MAX_SIZE = 50;
 
     /**
      * @param string[] $addressList

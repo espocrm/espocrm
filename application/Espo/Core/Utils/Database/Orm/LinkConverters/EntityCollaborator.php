@@ -43,7 +43,7 @@ use Espo\ORM\Type\RelationType;
  */
 class EntityCollaborator implements LinkConverter
 {
-    private const ENTITY_TYPE_LENGTH = 100;
+    private const int ENTITY_TYPE_LENGTH = 100;
 
     public function convert(LinkDefs $linkDefs, string $entityType): EntityDefs
     {

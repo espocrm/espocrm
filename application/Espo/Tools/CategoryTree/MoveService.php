@@ -44,8 +44,8 @@ use Espo\Tools\CategoryTree\Move\MoveParams;
 
 class MoveService
 {
-    private const ATTR_PARENT_ID = 'parentId';
-    private const ATTR_ORDER = 'order';
+    private const string ATTR_PARENT_ID = 'parentId';
+    private const string ATTR_ORDER = 'order';
 
     public function __construct(
         private EntityManager $entityManager,

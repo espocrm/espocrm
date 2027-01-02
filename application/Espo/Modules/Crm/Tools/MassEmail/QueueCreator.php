@@ -45,7 +45,7 @@ use stdClass;
 
 class QueueCreator
 {
-    private const ERASED_PREFIX = 'ERASED:';
+    private const string ERASED_PREFIX = 'ERASED:';
 
     /** @var string[] */
     protected array $targetLinkList;

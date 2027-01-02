@@ -41,7 +41,7 @@ use Espo\ORM\Type\RelationType;
 
 class BelongsToParent implements LinkConverter
 {
-    private const TYPE_LENGTH = 100;
+    private const int TYPE_LENGTH = 100;
 
     public function convert(LinkDefs $linkDefs, string $entityType): EntityDefs
     {

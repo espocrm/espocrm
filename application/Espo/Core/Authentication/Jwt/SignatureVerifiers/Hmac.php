@@ -36,21 +36,21 @@ use RuntimeException;
 
 class Hmac implements SignatureVerifier
 {
-    private const SUPPORTED_ALGORITHM_LIST = [
+    private const array SUPPORTED_ALGORITHM_LIST = [
         self::HS256,
         self::HS384,
         self::HS512,
     ];
 
-    private const ALGORITHM_MAP = [
+    private const array ALGORITHM_MAP = [
         self::HS256 => 'SHA256',
         self::HS384 => 'SHA384',
         self::HS512 => 'SHA512',
     ];
 
-    private const HS256 = 'HS256';
-    private const HS384 = 'HS384';
-    private const HS512 = 'HS512';
+    private const string HS256 = 'HS256';
+    private const string HS384 = 'HS384';
+    private const string HS512 = 'HS512';
 
     private string $algorithm;
     private string $key;

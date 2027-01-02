@@ -37,7 +37,7 @@ class VarcharType
 {
     private Metadata $metadata;
 
-    private const DEFAULT_MAX_LENGTH = 255;
+    private const int DEFAULT_MAX_LENGTH = 255;
     private Defs $defs;
 
     public function __construct(Metadata $metadata, Defs $defs)

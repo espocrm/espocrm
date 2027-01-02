@@ -39,7 +39,7 @@ use Espo\ORM\Type\AttributeType;
 
 class LinkParent implements FieldConverter
 {
-    private const TYPE_LENGTH = 100;
+    private const int TYPE_LENGTH = 100;
 
     public function convert(FieldDefs $fieldDefs, string $entityType): EntityDefs
     {

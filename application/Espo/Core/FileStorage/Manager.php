@@ -42,7 +42,7 @@ use RuntimeException;
  */
 class Manager
 {
-    private const DEFAULT_STORAGE = 'EspoUploadDir';
+    private const string DEFAULT_STORAGE = 'EspoUploadDir';
 
     /** @var array<string, Storage> */
     private array $implHash = [];

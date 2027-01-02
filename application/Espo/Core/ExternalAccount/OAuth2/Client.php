@@ -65,7 +65,7 @@ class Client
     /** @noinspection PhpUnused */
     const GRANT_TYPE_CLIENT_CREDENTIALS = 'client_credentials';
 
-    private const REFRESH_TOKEN_TIMEOUT = 10;
+    private const int REFRESH_TOKEN_TIMEOUT = 10;
     private const DEFAULT_TIMEOUT = 3600 * 2;
 
     /** @var ?string */

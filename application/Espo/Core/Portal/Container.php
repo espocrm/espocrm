@@ -40,9 +40,9 @@ use LogicException;
 
 class Container extends BaseContainer
 {
-    private const ID_PORTAL = 'portal';
-    private const ID_CONFIG = 'config';
-    private const ID_ACL_MANAGER = 'aclManager';
+    private const string ID_PORTAL = 'portal';
+    private const string ID_CONFIG = 'config';
+    private const string ID_ACL_MANAGER = 'aclManager';
 
     private bool $portalIsSet = false;
 

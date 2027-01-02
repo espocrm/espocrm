@@ -37,7 +37,7 @@ use SensitiveParameter;
 
 class UserInfoDataProvider
 {
-    private const REQUEST_TIMEOUT = 10;
+    private const int REQUEST_TIMEOUT = 10;
 
     public function __construct(
         private ConfigDataProvider $configDataProvider,

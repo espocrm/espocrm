@@ -58,7 +58,7 @@ use RuntimeException;
 
 class Account implements AccountInterface
 {
-    private const PORTION_LIMIT = 20;
+    private const int PORTION_LIMIT = 20;
 
     private ?LinkMultiple $users = null;
     private ?LinkMultiple $teams = null;

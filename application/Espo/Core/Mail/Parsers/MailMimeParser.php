@@ -84,8 +84,8 @@ class MailMimeParser implements Parser
 
     private ?WrappeeParser $parser = null;
 
-    private const FIELD_BODY = 'body';
-    private const FIELD_ATTACHMENTS = 'attachments';
+    private const string FIELD_BODY = 'body';
+    private const string FIELD_ATTACHMENTS = 'attachments';
 
     public const TYPE_MESSAGE_RFC822 = 'message/rfc822';
     public const TYPE_OCTET_STREAM  = 'application/octet-stream';

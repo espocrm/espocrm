@@ -56,19 +56,19 @@ class Email extends Database implements
 {
     use Di\EmailFilterManagerSetter;
 
-    private const ADDRESS_FROM = EmailEntity::ADDRESS_FROM;
-    private const ADDRESS_TO = EmailEntity::ADDRESS_TO;
-    private const ADDRESS_CC = EmailEntity::ADDRESS_CC;
-    private const ADDRESS_BCC = EmailEntity::ADDRESS_BCC;
-    private const ADDRESS_REPLY_TO = EmailEntity::ADDRESS_REPLY_TO;
+    private const string ADDRESS_FROM = EmailEntity::ADDRESS_FROM;
+    private const string ADDRESS_TO = EmailEntity::ADDRESS_TO;
+    private const string ADDRESS_CC = EmailEntity::ADDRESS_CC;
+    private const string ADDRESS_BCC = EmailEntity::ADDRESS_BCC;
+    private const string ADDRESS_REPLY_TO = EmailEntity::ADDRESS_REPLY_TO;
 
-    private const ATTR_FROM_EMAIL_ADDRESS_ID = 'fromEmailAddressId';
-    private const ATTR_FROM_EMAIL_ADDRESS_NAME = 'fromEmailAddressName';
+    private const string ATTR_FROM_EMAIL_ADDRESS_ID = 'fromEmailAddressId';
+    private const string ATTR_FROM_EMAIL_ADDRESS_NAME = 'fromEmailAddressName';
 
     /**
      * @private string[]
      */
-    private const ADDRESS_TYPE_LIST = [
+    private const array ADDRESS_TYPE_LIST = [
         self::ADDRESS_FROM,
         self::ADDRESS_TO,
         self::ADDRESS_CC,

@@ -47,10 +47,10 @@ class QueuePortionNumberProvider
         QueueName::E0 => 'jobE0MaxPortion',
     ];
 
-    private const Q0_PORTION_NUMBER = 200;
-    private const Q1_PORTION_NUMBER = 500;
-    private const E0_PORTION_NUMBER = 100;
-    private const DEFAULT_PORTION_NUMBER = 200;
+    private const int Q0_PORTION_NUMBER = 200;
+    private const int Q1_PORTION_NUMBER = 500;
+    private const int E0_PORTION_NUMBER = 100;
+    private const int DEFAULT_PORTION_NUMBER = 200;
 
     public function __construct(private Config $config)
     {}

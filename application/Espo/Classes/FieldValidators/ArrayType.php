@@ -38,7 +38,7 @@ use stdClass;
 
 class ArrayType
 {
-    private const DEFAULT_MAX_ITEM_LENGTH = 100;
+    private const int DEFAULT_MAX_ITEM_LENGTH = 100;
 
     public function __construct(protected Metadata $metadata, private Defs $defs)
     {}

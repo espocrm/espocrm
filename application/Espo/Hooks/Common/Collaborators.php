@@ -46,9 +46,9 @@ class Collaborators implements BeforeSave
 {
     public static int $order = 7;
 
-    private const FIELD_COLLABORATORS = Field::COLLABORATORS;
-    private const FIELD_ASSIGNED_USERS = Field::ASSIGNED_USERS;
-    private const FIELD_ASSIGNED_USER = Field::ASSIGNED_USER;
+    private const string FIELD_COLLABORATORS = Field::COLLABORATORS;
+    private const string FIELD_ASSIGNED_USERS = Field::ASSIGNED_USERS;
+    private const string FIELD_ASSIGNED_USER = Field::ASSIGNED_USER;
 
     public function __construct(
         private Metadata $metadata,

@@ -34,7 +34,7 @@ use Espo\Core\Utils\Metadata;
 
 class MetadataProvider
 {
-    private const DEFAULT_ID_LENGTH = 24;
+    private const int DEFAULT_ID_LENGTH = 24;
     private const DEFAULT_ID_DB_TYPE = Types::STRING;
 
     public function __construct(private Metadata $metadata)

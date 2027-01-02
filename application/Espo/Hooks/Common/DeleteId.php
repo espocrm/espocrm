@@ -46,8 +46,8 @@ use Espo\Core\Hook\Hook\BeforeSave;
  */
 class DeleteId implements BeforeSave, BeforeRemove
 {
-    private const ID_ATTR = 'deleteId';
-    private const DELETED_ATTR = Attribute::DELETED;
+    private const string ID_ATTR = 'deleteId';
+    private const string DELETED_ATTR = Attribute::DELETED;
 
     public function __construct(
         private Metadata $metadata,

@@ -42,8 +42,8 @@ use Espo\ORM\Entity;
 
 class InvitationService
 {
-    private const TYPE_INVITATION = 'invitation';
-    private const TYPE_CANCELLATION = 'cancellation';
+    private const string TYPE_INVITATION = 'invitation';
+    private const string TYPE_CANCELLATION = 'cancellation';
 
     public function __construct(
         private RecordServiceContainer $recordServiceContainer,

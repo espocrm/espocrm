@@ -49,11 +49,11 @@ use Espo\Tools\EntityManager\Params;
  */
 class CollaboratorsUpdateHook implements UpdateHook
 {
-    private const PARAM = 'collaborators';
-    private const FIELD = Field::COLLABORATORS;
-    private const RELATION_NAME = 'entityCollaborator';
+    private const string PARAM = 'collaborators';
+    private const string FIELD = Field::COLLABORATORS;
+    private const string RELATION_NAME = 'entityCollaborator';
 
-    private const DEFAULT_MAX_COUNT = 30;
+    private const int DEFAULT_MAX_COUNT = 30;
 
     /**
      * @var string[]

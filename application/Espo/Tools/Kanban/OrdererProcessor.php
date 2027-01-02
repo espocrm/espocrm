@@ -41,8 +41,8 @@ use LogicException;
 
 class OrdererProcessor
 {
-    private const MAX_GROUP_LENGTH = 100;
-    private const DEFAULT_MAX_NUMBER = 50;
+    private const int MAX_GROUP_LENGTH = 100;
+    private const int DEFAULT_MAX_NUMBER = 50;
 
     private ?string $entityType = null;
     private ?string $group = null;

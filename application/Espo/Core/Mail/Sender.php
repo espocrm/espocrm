@@ -78,7 +78,7 @@ class Sender
     private array $headers = [];
     private ?MessageContainer $messageContainer = null;
 
-    private const ATTACHMENT_ATTR_CONTENTS = 'contents';
+    private const string ATTACHMENT_ATTR_CONTENTS = 'contents';
 
     public function __construct(
         private Config $config,

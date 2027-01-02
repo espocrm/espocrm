@@ -43,7 +43,7 @@ use DateInterval;
 
 class SendEmailReminders implements JobDataLess
 {
-    private const MAX_PORTION_SIZE = 10;
+    private const int MAX_PORTION_SIZE = 10;
 
     public function __construct(
         private InjectableFactory $injectableFactory,

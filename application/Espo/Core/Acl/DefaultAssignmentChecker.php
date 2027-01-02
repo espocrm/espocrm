@@ -41,7 +41,7 @@ use Espo\Entities\User;
 class DefaultAssignmentChecker implements AssignmentChecker
 {
     protected const FIELD_ASSIGNED_USERS = Field::ASSIGNED_USERS;
-    private const FIELD_COLLABORATORS = Field::COLLABORATORS;
+    private const string FIELD_COLLABORATORS = Field::COLLABORATORS;
 
     public function __construct(
         private Helper $helper,

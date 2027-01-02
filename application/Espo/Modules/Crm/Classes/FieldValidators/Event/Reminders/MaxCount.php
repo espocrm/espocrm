@@ -40,7 +40,7 @@ use Espo\ORM\Entity;
  */
 class MaxCount implements Validator
 {
-    private const MAX_COUNT = 10;
+    private const int MAX_COUNT = 10;
 
     public function __construct(private Config $config)
     {}

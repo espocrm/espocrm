@@ -42,7 +42,7 @@ use DateTime;
  */
 class AuthTokenControl implements JobDataLess
 {
-    private const LIMIT = 500;
+    private const int LIMIT = 500;
 
     public function __construct(
         private Config $config,

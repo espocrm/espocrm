@@ -50,7 +50,7 @@ use RuntimeException;
 
 class RelationConverter
 {
-    private const DEFAULT_VARCHAR_LENGTH = 255;
+    private const int DEFAULT_VARCHAR_LENGTH = 255;
 
     /**
      * Parameters to merge from both sides.

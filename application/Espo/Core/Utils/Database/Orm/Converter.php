@@ -59,8 +59,8 @@ class Converter
 
     private string $defaultAttributeType = Entity::VARCHAR;
 
-    private const INDEX_TYPE_UNIQUE = 'unique';
-    private const INDEX_TYPE_INDEX = 'index';
+    private const string INDEX_TYPE_UNIQUE = 'unique';
+    private const string INDEX_TYPE_INDEX = 'index';
 
     /** @var array<string, int> */
     private array $defaultLengthMap = [
@@ -68,7 +68,7 @@ class Converter
         Entity::INT => 11,
     ];
 
-    private const FIELD_TYPE_BASE = 'base';
+    private const string FIELD_TYPE_BASE = 'base';
 
     /**
      * Mapping entityDefs => ORM.

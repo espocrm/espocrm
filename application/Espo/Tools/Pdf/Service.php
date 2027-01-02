@@ -45,7 +45,7 @@ use Espo\Tools\Pdf\Data\DataLoaderManager;
 
 class Service
 {
-    private const DEFAULT_ENGINE = 'Dompdf';
+    private const string DEFAULT_ENGINE = 'Dompdf';
 
     public function __construct(
         private EntityManager $entityManager,

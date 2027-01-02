@@ -46,7 +46,7 @@ class DompdfInitializer
     private string $cacheDir = 'data/cache/application/dompdf';
     private string $pdfaCacheDir = 'data/cache/application/pdfa-dompdf';
 
-    private const PT = 2.83465;
+    private const float PT = 2.83465;
 
     /** @var array<string, string> */
     private array $standardFontMapping = [
