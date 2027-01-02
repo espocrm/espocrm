@@ -72,6 +72,7 @@ class Main implements AdditionalApplier
 
         if ($folder === Folder::DRAFTS) {
             $queryBuilder->useIndex('createdById');
+            $queryBuilder->useIndex('assignedUserId');
 
             return;
         }
