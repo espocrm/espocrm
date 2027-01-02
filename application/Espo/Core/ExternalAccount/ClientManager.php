@@ -51,7 +51,7 @@ class ClientManager
     private const REFRESH_TOKEN_ATTEMPTS_LIMIT = 20;
     private const REFRESH_TOKEN_ATTEMPTS_PERIOD = '1 day';
 
-    /** @var array<string, (array<string, mixed> & array{externalAccountEntity: ExternalAccount})> */
+    /** @var array<int, (array<string, mixed> & array{externalAccountEntity: ExternalAccount})> */
     protected $clientMap = [];
 
     public function __construct(
@@ -274,7 +274,7 @@ class ClientManager
         ExternalAccount $account,
         string $userId
     ) {
-        $this->clientMap[spl_object_hash($client)] = [
+        $this->clientMap[spl_object_id($client)] = [
             'client' => $client,
             'userId' => $userId,
             'integration' => $integration->getId(),
@@ -289,7 +289,7 @@ class ClientManager
      */
     protected function getClientRecord($client): ExternalAccount
     {
-        $data = $this->clientMap[spl_object_hash($client)] ?? null;
+        $data = $this->clientMap[spl_object_id($client)] ?? null;
 
         if (!$data) {
             throw new Error("External Account: Client not found in hash.");

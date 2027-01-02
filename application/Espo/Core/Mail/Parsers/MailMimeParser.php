@@ -92,7 +92,7 @@ class MailMimeParser implements Parser
 
     private const string PATTERN_CID = '/\bcid:([^"\'\s<>()]++)/i';
 
-    /** @var array<string, IMessage> */
+    /** @var array<int, IMessage> */
     private array $messageHash = [];
 
     public function __construct(
@@ -113,7 +113,7 @@ class MailMimeParser implements Parser
     {
         $raw = $message->getFullRawContent();
 
-        $key = spl_object_hash($message);
+        $key = spl_object_id($message);
 
         $this->messageHash[$key] = $this->getParser()->parse($raw, false);
     }
@@ -123,7 +123,7 @@ class MailMimeParser implements Parser
      */
     private function getMessage(Message $message)
     {
-        $key = spl_object_hash($message);
+        $key = spl_object_id($message);
 
         if (!array_key_exists($key, $this->messageHash)) {
             $raw = $message->getRawHeader();

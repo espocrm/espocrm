@@ -172,7 +172,7 @@ class AttributeFetcher
 
     private function buildKey(Entity $entity, string $link): string
     {
-        return spl_object_hash($entity) . '-' . $link;
+        return spl_object_id($entity) . '-' . $link;
     }
 
     /**

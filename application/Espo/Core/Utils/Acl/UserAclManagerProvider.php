@@ -57,7 +57,7 @@ class UserAclManagerProvider
      */
     public function get(User $user): AclManager
     {
-        $key = $user->hasId() ? $user->getId() : spl_object_hash($user);
+        $key = $user->hasId() ? $user->getId() : 'object-' . spl_object_id($user);
 
         if (!isset($this->map[$key])) {
             $this->map[$key] = $this->load($user);

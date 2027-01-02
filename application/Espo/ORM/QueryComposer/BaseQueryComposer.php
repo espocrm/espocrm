@@ -2210,7 +2210,7 @@ abstract class BaseQueryComposer implements QueryComposer
             $order = 'ASC';
         }
 
-        if (is_integer($orderBy)) {
+        if (is_int($orderBy)) {
             return "$orderBy " . $order;
         }
 

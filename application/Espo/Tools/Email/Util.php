@@ -114,7 +114,7 @@ class Util
         ];
 
         foreach ($reList as $i => $re) {
-            $string = (string) mb_ereg_replace($re, $replaceList[$i], $string, 'i');
+            $string = (string) preg_replace('/' . $re . '/iu', $replaceList[$i], $string);
         }
 
 
